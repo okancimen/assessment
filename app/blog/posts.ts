@@ -237,6 +237,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'How UK Year 12 and Year 13 students can get finance work experience — Spring Insight weeks at Goldman Sachs, Barclays and JPMorgan, Big 4 accounting placements, and what actually makes an application stand out.',
     tldr: 'The main routes to finance work experience for UK sixth formers are: Spring Insight weeks at investment banks (Goldman Sachs, Barclays, HSBC, JPMorgan, UBS, Deutsche Bank — applications open September–November for February/March programmes); Big 4 accounting work experience schemes (KPMG, Deloitte, PwC, EY — Year 12 preference, applications typically open October–December); and direct approaches to smaller financial services firms. Competition for named bank programmes is high — applicants with a verified numerical aptitude score and clear commercial rationale consistently outperform those with generic interest statements.',
     date: '2026-10-27',
+    dateModified: '2026-12-07',
     readTime: '11 min read',
     tags: ['Internship', 'Career Development', 'Work Experience', 'Business', 'University Admissions'],
     faqs: [
@@ -284,6 +285,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       "What parents can actively do — from using their professional network to preparing their child for the first day — to make sure work experience at 14–16 is structured, documented, and genuinely useful for UCAS.",
     tldr: "Parents have more leverage than they realise: your professional network is the single highest-conversion route to a Year 10 or Year 11 work experience placement. An email from a parent to a manager they know converts at a far higher rate than a cold student application. The key is matching the placement to aptitude, ensuring the employer gives a real brief (not just observation), and building a post-placement reflection document that becomes the raw material for the UCAS personal statement.",
     date: '2026-10-27',
+    dateModified: '2026-12-07',
     readTime: '10 min read',
     tags: ['Internship', 'Work Experience', 'Career Development', 'Parent Guide', 'UK Education', 'University Admissions'],
     faqs: [
@@ -697,10 +699,10 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'nwea-map-scores-explained',
-    title: 'MAP Scores by Grade Level 2026 — NWEA RIT Charts, Averages & Gifted Cut-offs',
-    shortTitle: 'MAP Scores by Grade Level 2026 — NWEA RIT Percentile Chart',
+    title: 'NWEA MAP Scores by Grade Level 2026: RIT Averages + Percentile Chart (K–10)',
+    shortTitle: 'NWEA MAP Scores by Grade Level 2026: What\'s Average vs Gifted',
     description:
-      "Grade 3 Math avg = 188 RIT · Grade 5 = 205 · Grade 8 = 218. Free 2026 K–10 grade-by-grade tables (Math, Reading & Language) — instantly see your child's percentile.",
+      "Grade 3 avg = 188 · Grade 5 = 205 · Grade 8 = 218. See if your child is average (50th), above average (75th), or gifted range (90th) in Math and Reading with the full 2026 K–10 chart.",
     tldr: 'According to NWEA\'s 2020 national norming study — the current benchmark for 2025–26 — the national average MAP Math RIT score is 188 in Grade 3, 205 in Grade 5, and 218 in Grade 8. Reading averages: Grade 3 = 177, Grade 5 = 191, Grade 8 = 204. The 90th percentile (gifted referral threshold) for Grade 5 Math is RIT 225; Grade 8 Math is 238. Gifted identification programmes typically require the 90th–95th percentile depending on district.',
 
     date: '2026-06-17',
@@ -852,6 +854,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'A drop of 1–3 RIT points is within normal error. A drop of 4+ RIT points in a Fall-to-Spring window warrants action. This guide explains exactly what a lower MAP score means, what\'s normal by grade, and the steps to take.',
     tldr: 'A drop of 1–3 RIT points between consecutive testing windows is within normal measurement error for MAP Growth and does not indicate a genuine learning regression. A drop of 4+ RIT points — particularly in a Fall-to-Spring window — warrants investigation. According to NWEA research, summer learning loss in Math averages 2–3 RIT points for elementary students, making Fall scores routinely lower than the previous Spring.',
     date: '2026-10-22',
+    dateModified: '2026-12-07',
     readTime: '8 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'US Education', 'Assessment', 'Parent Guide'],
     faqs: [
@@ -887,6 +890,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'How to raise your child\'s MAP Reading RIT score — Lexile-matched reading, morphology vocabulary, inference practice, and grade-by-grade resources.',
     tldr: 'According to NWEA research published in the Journal of Research in Reading, children who read for pleasure 30 or more minutes per day gain 3–4 more RIT points per year than peers who do not. The two highest-leverage targeted interventions are reading at 100–200 Lexile above current level and explicit morphology-based vocabulary instruction. Inference — drawing conclusions not stated in the text — is the most frequently tested skill on MAP Reading above RIT 200.',
     date: '2026-10-22',
+    dateModified: '2026-12-07',
     readTime: '11 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'Reading', 'US Education', 'Assessment', 'Parent Guide'],
     faqs: [
@@ -948,6 +952,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'How to improve your child\'s MAP Math score — the fraction barrier at Grades 4–7, grade-by-grade strategies, resources mapped to each RIT band, and a 12-week plan.',
     tldr: 'According to NWEA\'s learning progression research, fraction fluency is the single most common growth barrier for US students in Grades 4–7, with fraction-related questions dominating the RIT 195–220 band. Below RIT 195, number sense and fact fluency are the bottleneck. Above RIT 220, proportional reasoning and algebraic thinking unlock the next tier. Realistic targeted improvement: 3–6 RIT points in a focused 12–16 week window.',
     date: '2026-10-22',
+    dateModified: '2026-12-07',
     readTime: '11 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'Mathematics', 'US Education', 'Assessment', 'Parent Guide'],
     faqs: [
@@ -1085,10 +1090,10 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'cogat-scores-explained',
-    title: 'CogAT Scores Explained 2026: SAS → Percentile → Stanine Full Chart',
-    shortTitle: 'CogAT Scores 2026: SAS → Percentile → Stanine — What Your Results Mean',
+    title: 'CogAT Scores Explained 2026: What SAS 121 Means + Full SAS-to-Percentile Chart',
+    shortTitle: 'CogAT Scores 2026: Is SAS 121 Gifted? Full Chart + What to Do Next',
     description:
-      'CogAT SAS 121 = 90th percentile — gifted range for most US districts. If your child\'s results just arrived, this 2026 chart maps every SAS from 70–145 to its exact percentile and stanine, plus battery breakdown and what it means for school placement.',
+      'CogAT SAS 121 = 90th percentile (gifted range). SAS 132 = 98th. This chart maps every score from 70–145 to its exact percentile and stanine — find where your child\'s results land and what it means for school placement.',
     tldr: 'The CogAT (Cognitive Abilities Test) reports a Standard Age Score (SAS) with a mean of 100 and a standard deviation of 16. A SAS of 116 places a child at approximately the 84th percentile; 132 is the 98th percentile. Most gifted programs require the 90th percentile or above, which corresponds to a CogAT SAS of approximately 121. The test has three batteries — Verbal, Quantitative, and Nonverbal — and a child\'s composite profile matters as much as the overall score.',
     date: '2026-10-17',
     dateModified: '2026-11-14',
@@ -1144,6 +1149,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'What does "on grade level" mean? MAP Math averages: Grade 3 = 188, Grade 4 = 197, Grade 5 = 205. Grade-by-grade benchmarks for Math and Reading, signs your child is ahead or behind, and what to do about it.',
     tldr: '"Grade level" is not a fixed point — it is a range. A child is "on grade level" if they score between the 25th and 75th national percentile on a standardised test. The national average MAP Math RIT score is approximately 188 in Grade 3, 197 in Grade 4, and 205 in Grade 5. School grades are a poor proxy — a child can receive As while performing below the 50th national percentile. The most direct way to check is a standardised adaptive assessment.',
     date: '2026-11-09',
+    dateModified: '2026-12-07',
     readTime: '8 min read',
     tags: ['Grade Level', 'NWEA MAP', 'US Education', 'Academic Assessment', 'Child Development'],
     faqs: [
@@ -1179,6 +1185,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'MAP scores are US-normed only. PISA 2022: the US scores 7 points below the OECD math average. A US student at the 90th national percentile (MAP RIT ≈ 225) is roughly the 75th international percentile. See where your child stands globally.',
     tldr: 'MAP Growth benchmarks your child against US students only — not global peers. PISA 2022 data shows the US ranks 26th in Mathematics among OECD countries, scoring 7 points below the OECD average. A US student at the 90th national percentile (Grade 5 Math RIT ≈ 225) would rank around the 75th international percentile. If your child is competing for university places internationally or aims for a global career, US-only norms tell only part of the story.',
     date: '2026-11-09',
+    dateModified: '2026-12-07',
     readTime: '8 min read',
     tags: ['NWEA MAP', 'PISA', 'International Education', 'Academic Assessment', 'US Education'],
     faqs: [
@@ -1210,6 +1217,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Most free online assessments test only maths and reading — missing verbal and non-verbal reasoning. What a genuine academic assessment covers, red flags to avoid, and how IRT adaptive testing works.',
     tldr: 'Most "free" online academic assessments fail on at least one of three criteria: they test only maths and reading (missing reasoning), they report a percentile against their own users rather than a normed reference population, or they use fixed rather than adaptive testing. A meaningful free assessment uses IRT adaptive technology, covers verbal and non-verbal reasoning alongside curriculum subjects, and reports against a national or international norm group.',
     date: '2026-11-09',
+    dateModified: '2026-12-07',
     readTime: '7 min read',
     tags: ['Academic Assessment', 'Online Testing', 'Child Assessment', 'Adaptive Testing', 'IRT'],
     faqs: [
@@ -1245,6 +1253,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Verbal reasoning tests language-based thinking; non-verbal reasoning tests abstract pattern recognition without reading. How they\'re used in CogAT and UK 11+, what scores mean by age, and free online options.',
     tldr: 'Verbal reasoning tests language-based logical thinking (analogies, word relationships, sequences). Non-verbal reasoning tests abstract pattern recognition using shapes only — no reading required, making it the most culture-fair domain. Both are tested in CogAT, UK 11+, and ISEE. A child\'s verbal reasoning reflects language exposure and logical thinking; non-verbal reasoning reflects abstract thinking and spatial capacity. The gap between the two is often as informative as either score alone.',
     date: '2026-11-09',
+    dateModified: '2026-12-07',
     readTime: '8 min read',
     tags: ['Verbal Reasoning', 'Non-Verbal Reasoning', 'CogAT', 'Gifted Testing', 'Child Assessment'],
     faqs: [
@@ -1280,6 +1289,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'CogAT measures reasoning ability (mean 100, SD 16); MAP measures curriculum mastery (RIT scale). How they\'re used together in gifted identification, what to do when scores diverge, and when to use each one.',
     tldr: 'The CogAT measures how your child reasons — the efficiency of their cognitive processing. MAP Growth and state achievement tests measure what your child has learned — curriculum mastery. Both matter for gifted identification, but they catch different things: a child with a high CogAT and modest MAP scores may be an underachiever with strong potential; a child with high MAP and modest CogAT may be a diligent learner who has maximised their curriculum exposure. Most gifted programmes require strong scores on both.',
     date: '2026-11-09',
+    dateModified: '2026-12-07',
     readTime: '8 min read',
     tags: ['CogAT', 'NWEA MAP', 'Achievement Testing', 'Gifted Programs', 'US Education'],
     faqs: [
@@ -1315,6 +1325,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'A 9-year-old typically spans Grades 3–4. MAP Math averages: Grade 3 = 188, Grade 4 = 197. Gifted range (90th %ile): Grade 3 = 208, Grade 4 = 217. Reading and reasoning benchmarks, plus when to consider additional testing.',
     tldr: 'A 9-year-old typically spans Grades 3–4. The national average MAP Math RIT for Grade 3 (fall) is 188; for Grade 4 it is 197. A score of 208+ in Grade 3 or 217+ in Grade 4 places a child at the 90th national percentile — the threshold for gifted referral in most US districts. For Reading: Grade 3 average is 177 (gifted range: 202+); Grade 4 average is 185 (gifted range: 210+). On a standardised reasoning assessment (mean 100, SD 15), a score of 119+ at age 9 is at the 90th percentile.',
     date: '2026-11-09',
+    dateModified: '2026-12-07',
     readTime: '8 min read',
     tags: ['Grade Level', 'NWEA MAP', 'Age 9', 'Gifted Programs', 'Academic Assessment'],
     faqs: [
@@ -3404,6 +3415,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'FSIQ 130 = 98th percentile = standard gifted threshold in most US programs. Plain-language guide to your child\'s WISC-V Full Scale IQ, five index scores (VCI, VSI, FRI, WMI, PSI), and what the report means for school placement.',
     tldr: 'A WISC-V Full Scale IQ (FSIQ) of 130 or above places a child at the 98th percentile and is the standard threshold for gifted identification in most US districts. An FSIQ of 120–129 is Superior range (91st–97th percentile). The test has five index scores: Verbal Comprehension (VCI), Visual Spatial (VSI), Fluid Reasoning (FRI), Working Memory (WMI), and Processing Speed (PSI). Most programmes use the FSIQ as the primary criterion — a child does not need to score in the gifted range on every index.',
     date: '2026-10-26',
+    dateModified: '2026-12-07',
     readTime: '11 min read',
     tags: ['WISC-V', 'IQ Test', 'Gifted Testing', 'US Education', 'Gifted Programs', 'Assessment'],
     faqs: [
@@ -3462,6 +3474,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'CogAT vs NWEA MAP for gifted identification: what each test measures, when districts use one or both, how scores compare, what to do when results conflict, and which programmes require which.',
     tldr: 'CogAT measures cognitive reasoning ability — how your child thinks. NWEA MAP measures academic achievement — what they have learned. Most gifted programmes use MAP for initial screening (typically 90th–95th percentile) and then require CogAT or WISC-V to confirm underlying cognitive ability. A high MAP score without a strong CogAT may reflect academic effort rather than giftedness; a high CogAT without high MAP may signal an underachieving gifted student.',
     date: '2026-10-26',
+    dateModified: '2026-12-07',
     readTime: '10 min read',
     tags: ['CogAT', 'NWEA MAP', 'Gifted Testing', 'US Education', 'Gifted Programs', 'RIT Scores', 'Assessment'],
     faqs: [
@@ -3510,10 +3523,10 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'what-is-a-good-nwea-map-score',
-    title: 'What Is a Good NWEA MAP Score? Grade-by-Grade Answer for Parents 2026',
+    title: 'What Is a Good NWEA MAP Score by Grade? 2026 RIT Benchmarks (K–10)',
     shortTitle: 'Good NWEA MAP Score by Grade 2026: RIT Benchmarks for Math & Reading',
     description:
-      'A good MAP score depends on grade. Grade 3 Math: strong = RIT 199 (75th pct), gifted = 208 (90th). Grade 5: strong = 216, gifted = 225. Grade 7: strong = 226, gifted = 233. Full K–10 tables for Math and Reading.',
+      'Grade 3 avg = 188; strong (75th) = 199; gifted range (90th) = 208. Grade 5: avg = 205, gifted = 225. Grade 8: avg = 218, gifted = 238. Why the same RIT can mean "gifted" in one grade and "average" in another — full K–10 tables.',
     tldr: 'A "good" MAP RIT score is grade-relative: RIT 220 in Math is extraordinary for a 3rd grader (≈99th percentile) but below average for an 8th grader. For Math, a strong score (75th percentile) is approximately RIT 199 at Grade 3 and RIT 226 at Grade 7. The 90th percentile in any subject for any grade typically triggers gifted programme screening in most US districts.',
     date: '2026-10-28',
     dateModified: '2026-11-20',
@@ -3591,6 +3604,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'A practical guide for parents on finding internships and work experience for students aged 14–22 globally — what to look for, where to search, and how to stand out.',
     tldr: 'Finding a student internship requires solving the experience paradox: most programmes want prior experience, but students need a placement to build it. The most accessible route in 2026 is a structured remote programme like the MGN Global Career Fellowship (ages 14–22), which accepts students on assessed potential rather than CV history and delivers a verifiable MD reference letter and a real work portfolio.',
     date: '2026-10-26',
+    dateModified: '2026-12-07',
     readTime: '10 min read',
     tags: ['Internship', 'Work Experience', 'Student Career', 'Parent Guide', 'University Preparation'],
     faqs: [
@@ -3644,6 +3658,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'A personality test reveals who your child is — values, motivations, character traits. An aptitude test measures what they can do — reasoning, working memory, cognitive ability. Here\'s what each predicts, how they interact, and why neither alone is enough.',
     tldr: 'A personality test (like VIA character strengths) identifies your child\'s motivations, values, and behavioural tendencies — it does not measure intelligence. An aptitude test measures cognitive ability: verbal reasoning, numerical reasoning, and abstract thinking. Research consistently shows that high aptitude with low self-regulation underperforms moderate aptitude with high perseverance. Knowing both tells you whether a performance gap is a capability issue or an engagement issue — two problems that need entirely different solutions. Eduentry\'s free assessment covers both: cognitive reasoning + 24 VIA character strengths, ages 6–22, in one sitting.',
     date: '2026-11-02',
+    dateModified: '2026-12-07',
     readTime: '9 min read',
     tags: ['Personality Assessment', 'Aptitude Test', 'Child Development', 'Parent Guide', 'Character Strengths'],
     faqs: [
@@ -3682,9 +3697,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'child-strengths-weaknesses-age-guide-7-14',
-    title: 'Child\'s Strengths and Weaknesses: Age-by-Age Guide for 7–14 Year Olds',
-    shortTitle: 'Child Strengths & Weaknesses: 7–14 Guide',
-    description: 'How do you identify your child\'s strengths and weaknesses at each age? Which cognitive skills develop when, which "weaknesses" are completely normal, and what can you do as a parent? A developmental guide for ages 7–14.',
+    title: 'Child\'s Strengths and Weaknesses Ages 7–14: What\'s Normal vs What Needs Support',
+    shortTitle: 'Child Strengths & Weaknesses Ages 7–14: Normal vs Needs Support',
+    description: 'Age 7–8: verbal strengths emerge, writing lags — normal. Age 11–12: executive load peaks, disorganisation is not laziness. Age 13–14: reasoning catches up. Which "weaknesses" are milestones and which need support, by age group.',
     tldr: 'Every child between 7 and 14 has a unique strengths and weaknesses profile; school grades don\'t reflect it. Verbal reasoning, numerical thinking, visual-spatial skills, and working memory develop at different rates — what looks "weak" at age 8 may mature by 10, and some gaps need real support. This guide covers four developmental windows (7–8, 9–10, 11–12, 13–14), what\'s typical at each stage, how to tell normal from concerning, and four methods to build an objective profile of your child.',
     date: '2026-11-22',
     dateModified: '2026-11-22',

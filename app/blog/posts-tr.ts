@@ -2887,6 +2887,50 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       href: '/tr/akademik-degerlendirme',
     },
   },
+  {
+    slug: 'cat4-puan-aciklamasi-yas-2026',
+    contentSlug: 'cat4-scores-by-age-2026',
+    title: 'CAT4 Puanı Ne Anlama Gelir? SAS, Stanin ve Yüzdelik Dilim Rehberi 2026',
+    shortTitle: 'CAT4 Puanı: SAS, Stanin ve Yüzdelik Dilim Tablosu 2026',
+    description: 'CAT4 SAS 115 = 84. yüzdelik dilim · SAS 120 = 91. yüzdelik dilim · SAS 127 = 96. yüzdelik dilim. Tam SAS → stanin → yüzdelik dilim tablosu ve İngiltere, BAE ve uluslararası okulların hangi eşikleri kullandığı.',
+    tldr: 'CAT4 SAS puanları yaşa göre normalleştirilmiştir — SAS 100, çocuğunuzun yaşından bağımsız olarak her zaman 50. yüzdelik dilime karşılık gelir. Temel eşikler: SAS 112+, stanin 7\'ye girer (ortalamanın üzeri); SAS 120+, stanin 8\'e girer (yüksek); SAS 127+, stanin 9\'a girer (çok yüksek). BAE uluslararası okulları genellikle üstün zekalı tanımlaması için SAS 112+ kullanır; BAE seçici okullar (Dubai College gibi) SAS 115–120+ arar. Dört pil (Sözel, Sayısal, Sözel Olmayan, Uzamsal) ayrı puanlar üretir — piller arasındaki profil genellikle ortalama SAS\'tan daha açıklayıcıdır.',
+    date: '2026-12-07',
+    dateModified: '2026-12-07',
+    readTime: '6 dk okuma',
+    tags: ['CAT4', 'BAE', 'Bilişsel Test', 'SAS Puanı', 'Değerlendirme', 'İngiliz Müfredatı'],
+    faqs: [
+      {
+        q: 'CAT4\'te iyi bir SAS puanı nedir?',
+        a: 'CAT4 SAS puanları zaten yaşa göre ayarlanmıştır — her yaş için "iyi puan" değişmez, çünkü puan zaten çocuğunuzun tam yaş grubundaki konumunu yansıtır. SAS 100, yaştan bağımsız olarak ortalamanın tam karşılığıdır; SAS 115, herhangi bir yaşta 84. yüzdelik dilimdir. Okul yerleştirme açısından: SAS 110+, genellikle "ortalamanın üzeri"; SAS 112+, çoğu BAE uluslararası okulunda üstün zekalı değerlendirmesi için tetikleyici; SAS 120+, seçici program girişi için rekabetçi bir değerdir.',
+      },
+      {
+        q: 'CAT4 SAS 110 ne anlama gelir?',
+        a: 'CAT4\'te SAS 110, yaklaşık 75. yüzdelik dilime karşılık gelir — çocuğunuz aynı yaştaki öğrencilerin yaklaşık %75\'inden daha iyi performans göstermiştir. Dokuz puanlı stanin ölçeğinde SAS 110, stanin 6\'nın ("ortalamanın biraz üzeri") üst sınırındadır. Çoğu okul bu sonucu ortalamanın güvenli biçimde üzerinde olarak değerlendirir ve genellikle zenginleştirme etkinlikleri için uygun görebilir, ancak üstün zeka tanımlaması için kullanılan tipik eşiğin (genellikle SAS 112+) hemen altında kalır.',
+      },
+      {
+        q: 'Yaş CAT4 puanlarını etkiler mi?',
+        a: 'Hayır — yaş düzenlemesi, SAS\'ı almadan önce puanlama sürecine dahil edilmiştir. GL Assessment, çocuğun ham puanını aynı ay doğanlarla karşılaştırır ve sabit bir ölçeğe dönüştürür. Eylül doğumlu bir çocuk ile Temmuz doğumlu bir çocuk, aynı okul yılında farklı yaş akranlarıyla karşılaştırılır, bu nedenle SAS puanları doğrudan karşılaştırılabilir. Aldığınız SAS, çocuğunuzun tam yaş grubundaki konumunu zaten yansıtmaktadır.',
+      },
+      {
+        q: 'CAT4\'ün dört pili arasındaki fark nedir?',
+        a: 'CAT4 dört ayrı SAS puanı üretir: Sözel Pil — kelime analogileri ve sözel sınıflandırma; dile bağlıdır, İngilizce ikinci dil olan öğrenciler burada daha düşük puan alabilir. Sayısal Pil — sayı serileri ve sayı analogları; sayısal akıl yürütmeyi ölçer, aritmetik bilgisini değil. Sözel Olmayan Pil — şekil sınıflandırma ve şekil matrisleri; tamamen dilden bağımsızdır, ikinci dil konuşucular için en adil pildir. Uzamsal Pil — kağıt katlama ve şekil tanıma; 3D uzamsal akıl yürütmeyi ölçer ve STEM yeteneğiyle ilişkilidir.',
+      },
+      {
+        q: 'CAT4 için ne kadar hazırlık yapılabilir?',
+        a: 'CAT4 bilgi testi değil akıl yürütme testidir, bu nedenle hazırlığın ne kadar yardımcı olduğu sınırlıdır. Ancak 3–6 aylık adaptif akıl yürütme pratiği — özellikle şekil matrisi bulmacaları ve sayı serisi alıştırmaları — puanları 5–10 SAS puanı artırabilmektedir. Sözel Olmayan ve Uzamsal piller pratiğe en çok yanıt verenlerdir; Sözel pil (dile bağımlı olduğundan) özellikle ikinci dil konuşucuları için hızla iyileştirmesi daha zordur.',
+      },
+      {
+        q: 'CAT4\'te stanin ile SAS arasındaki fark nedir?',
+        a: 'SAS (Standart Yaş Puanı), yaklaşık 60–140 aralığında sürekli bir ölçektir ve çocuğunuzun konumunun en kesin resmini verir. Staninler, aynı bilgiyi 9 geniş banda gruplandıran basitleştirilmiş bir sürümdür (1 = çok düşük, 9 = çok yüksek). Okullar her ikisini de raporlar: SAS hassasiyet sağlar; stanin etiketi (örn. "Ortalamanın Üzeri") hızlı yorumlama imkânı tanır.',
+      },
+    ],
+    cta: {
+      heading: 'Çocuğunuz CAT4 ile aynı ölçekte nasıl bir konumda?',
+      body: 'Eduentry\'nin ücretsiz adaptif değerlendirmesi CAT4 ile aynı ortalama 100, standart sapma 15 ölçeğini kullanır ve Sözel Akıl Yürütme, Sayısal Akıl Yürütme ve Soyut Akıl Yürütme alanlarını kapsar. Bir saatten az sürer, kayıt gerekmez.',
+      label: 'Ücretsiz değerlendirmeyi başlat',
+      href: '/tr/akademik-degerlendirme',
+    },
+  },
 ]
 
 export function getTurkishPostBySlug(slug: string) {

@@ -5164,7 +5164,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           Find your child&apos;s grade in the left column, then read across to see which percentile band their RIT score falls in. The <strong>50th percentile</strong> (middle column) is the national average — half of all students score above this, half below. The <strong>90th percentile</strong> is the most commonly used threshold for gifted programme referrals in US school districts.
         </p>
         <p className="text-sm text-gray-500 mb-2">
-          RIT scores sit on a vertical scale — the same RIT value means the same absolute level of knowledge regardless of grade. A Grade 5 student scoring 230 and a Grade 8 student scoring 230 have the same absolute knowledge level, even though 230 is extraordinary for Grade 5 and high-average for Grade 8.
+          RIT scores sit on a vertical scale — the same RIT value means the same absolute level of knowledge regardless of grade. A Grade 5 student scoring 230 and a Grade 8 student scoring 230 have the same absolute knowledge level, even though 230 is extraordinary for Grade 5 and high-average for Grade 8. For a full explanation of what these percentile bands mean for your child, see our guide{' '}
+          <Link href="/blog/what-is-a-good-nwea-map-score" className="text-indigo-600 hover:underline">
+            what is a good MAP score by grade
+          </Link>.
         </p>
       </section>
 
@@ -5211,7 +5214,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Reading RIT Percentile Chart (Fall 2026)</h2>
-        <p className="text-sm text-gray-500 mb-4">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+        <p className="text-sm text-gray-500 mb-4">Source: <a href="https://www.nwea.org/research/publication/map-growth-norms-student-school-achievement-status-growth-2020/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth</a>.</p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
           <table className="w-full text-sm">
             <thead className="bg-gray-50">
@@ -5327,8 +5330,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related NWEA Guides</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
-            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'MAP Scores by Grade Level 2026 — NWEA RIT Charts, Averages & Gifted Cut-offs' },
-            { href: '/blog/nwea-map-growth-norms', tag: 'Growth Norms', title: 'NWEA MAP Growth Norms 2026: Typical RIT Gains by Grade' },
+            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'NWEA MAP Scores by Grade Level 2026: RIT Averages + Percentile Chart (K–10)' },
+            { href: '/blog/what-is-a-good-nwea-map-score', tag: 'Benchmarks', title: 'What Is a Good MAP Score by Grade? 2026 RIT Benchmarks (K–10)' },
             { href: '/blog/nwea-map-score-dropped', tag: 'Troubleshooting', title: 'Why Did My Child\'s MAP Score Drop? Normal Drop vs. Real Setback' },
             { href: '/blog/gifted-program-testing-guide', tag: 'Gifted', title: 'US Gifted Program Testing 2026: Exact Thresholds and How to Prepare' },
           ].map((link) => (
@@ -5400,7 +5403,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500 mb-6">Source: GL Assessment CAT4 technical manual. SAS boundaries may vary slightly by test level and standardisation year.</p>
+        <p className="text-sm text-gray-500 mb-6">Source: <a href="https://www.gl-assessment.co.uk/assessments/products/cat4/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">GL Assessment CAT4</a> technical manual. SAS boundaries may vary slightly by test level and standardisation year.</p>
       </section>
 
       <section>
@@ -5521,9 +5524,9 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
             { href: '/blog/uae-cat4-test-guide', tag: 'UAE Guide', title: 'UAE CAT4 Test Guide 2026: SAS Bands, School Use, and How to Prepare' },
-            { href: '/blog/cogat-scores-explained', tag: 'CogAT', title: 'CogAT Scores Explained: SAS, Percentiles, and Gifted Programme Cut-Offs' },
-            { href: '/blog/gifted-program-testing-guide', tag: 'Gifted', title: 'US Gifted Program Testing 2026: Exact Thresholds and How to Prepare' },
-            { href: '/blog/nwea-map-scores-explained', tag: 'NWEA MAP', title: 'NWEA MAP Scores by Grade Level 2026 — RIT Charts and Gifted Cut-offs' },
+            { href: '/blog/cogat-scores-explained', tag: 'CogAT', title: 'CogAT Scores Explained 2026: What SAS 121 Means + Full SAS-to-Percentile Chart' },
+            { href: '/blog/what-is-a-standardised-score', tag: 'Scores', title: 'What Is a Standardised Score? Mean 100, SD 15 Explained for Parents' },
+            { href: '/blog/nwea-map-scores-explained', tag: 'NWEA MAP', title: 'NWEA MAP Scores by Grade Level 2026: RIT Averages + Percentile Chart (K–10)' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>

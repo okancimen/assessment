@@ -9702,6 +9702,125 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
+  'cat4-puan-aciklamasi-yas-2026': (
+    <>
+      <Callout>
+        CAT4 puanları <strong>yaşa göre normalleştirilmiştir</strong> — SAS (Standart Yaş Puanı) zaten çocuğunuzun tam yaşını hesaba katar. SAS 100, 7 yaşında da 15 yaşında da 50. yüzdelik dilime karşılık gelir. Her yaş grubu için ayrı bir tablo aramanıza gerek yoktur.
+      </Callout>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">SAS (Standart Yaş Puanı) Nedir?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          GL Assessment, her çocuğun ham CAT4 sonuçlarını, aynı ay doğanlardan oluşan büyük bir standartlaştırma örneğiyle karşılaştırarak Standart Yaş Puanına dönüştürür. Bu işlem yaş etkisini ortadan kaldırır: Eylül doğumlu bir çocuk, aynı okul yılındaki Temmuz doğumlu bir çocuğa karşı avantajlı değildir, çünkü her ikisi de yaş akranlarıyla karşılaştırılır.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          SAS ölçeği <strong>100 ortalama</strong> ve <strong>15 standart sapma</strong> ile kurulmuştur; bu, WISC-V IQ puanları ve Eduentry&apos;nin adaptif akademik değerlendirmesiyle aynı ölçektir. Bu sayede farklı araçlardan elde edilen sonuçlar tek bir profil içinde doğrudan karşılaştırılabilir.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Dört pilin her biri (Sözel, Sayısal, Sözel Olmayan, Uzamsal) kendi SAS&apos;ını üretir ve dört bireysel puandan genel bir ortalama SAS hesaplanır. Okul raporu tüm beş puanı gösterir. Piller arası profil, çoğunlukla tek ortalama puandan daha açıklayıcıdır.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">CAT4 SAS Puan Bantları ve Yüzdelik Dilimler</h2>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-center p-3 font-semibold text-gray-700">SAS Aralığı</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Stanin</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Yaklaşık Yüzdelik Dilim</th>
+                <th className="text-left p-3 font-semibold text-gray-700">Bant</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['128+', '9', 'İlk %3', 'Çok Yüksek'],
+                ['120–127', '8', '90.–97.', 'Yüksek'],
+                ['112–119', '7', '79.–89.', 'Ortalamanın Üzeri'],
+                ['104–111', '6', '61.–78.', 'Biraz Ortalamanın Üzeri'],
+                ['97–103', '5', '42.–60.', 'Ortalama'],
+                ['89–96', '4', '23.–41.', 'Biraz Ortalamanın Altı'],
+                ['81–88', '3', '10.–22.', 'Ortalamanın Altı'],
+                ['74–80', '2', '4.–9.', 'Düşük'],
+                ['73 ve altı', '1', 'Alt %4', 'Çok Düşük'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 text-center font-bold text-gray-900">{row[0]}</td>
+                  <td className="p-3 text-center text-gray-700">{row[1]}</td>
+                  <td className="p-3 text-center text-indigo-600 font-medium">{row[2]}</td>
+                  <td className="p-3 font-semibold text-gray-900">{row[3]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-gray-500 mb-6">Kaynak: <a href="https://www.gl-assessment.co.uk/assessments/products/cat4/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">GL Assessment CAT4</a> teknik kılavuzu. SAS sınırları test düzeyine ve standardizasyon yılına göre küçük farklılıklar gösterebilir.</p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Kritik SAS Referans Noktaları</h2>
+        <div className="grid sm:grid-cols-2 gap-3 mb-6">
+          {[
+            { sas: 'SAS 100', pct: '50. yüzdelik dilim', note: 'Ulusal ortalama — aynı sayıda öğrenci yukarıda ve aşağıda' },
+            { sas: 'SAS 110', pct: '75. yüzdelik dilim', note: 'Ulusal olarak ilk çeyrek; çoğu okul bağlamında ortalamanın üzeri' },
+            { sas: 'SAS 112', pct: '79. yüzdelik dilim', note: 'Stanin 7\'nin girişi — CAT4 raporundaki "Ortalamanın Üzeri" bandı' },
+            { sas: 'SAS 115', pct: '84. yüzdelik dilim', note: 'BAE ve İngiliz uluslararası okullarında yaygın üstün zeka eşiği' },
+            { sas: 'SAS 120', pct: '91. yüzdelik dilim', note: 'Stanin 8 (Yüksek) girişi — bağımsız okul burs aralığı' },
+            { sas: 'SAS 127', pct: '96. yüzdelik dilim', note: 'Stanin 9 girişi — CAT4 raporundaki "Çok Yüksek" bandı' },
+            { sas: 'SAS 130', pct: '98. yüzdelik dilim', note: 'İlk %2 — WISC-V\'e eşdeğer üstün zeka sınıflandırma eşiği' },
+          ].map(({ sas, pct, note }) => (
+            <div key={sas} className="border border-gray-100 rounded-xl p-4">
+              <div className="flex items-baseline gap-2 mb-1">
+                <span className="font-bold text-gray-900">{sas}</span>
+                <span className="text-indigo-600 font-medium text-sm">{pct}</span>
+              </div>
+              <p className="text-xs text-gray-500">{note}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Dört Pil ve Ölçtükleri</h2>
+        <div className="space-y-3 mb-4">
+          {[
+            { name: 'Sözel', desc: 'Kelime analogileri ve sözel sınıflandırma. Dile bağlıdır — İngilizce ikinci dil olan öğrenciler burada daha düşük puan alabilir.' },
+            { name: 'Sayısal', desc: 'Sayı serileri ve sayı analogları. Sayısal akıl yürütmeyi ölçer, aritmetik bilgisini değil. Sözel pilden daha az dile duyarlıdır.' },
+            { name: 'Sözel Olmayan', desc: 'Şekil sınıflandırma ve şekil matrisleri. Tamamen dilden bağımsızdır — ikinci dil öğrencileri için en adil pildir.' },
+            { name: 'Uzamsal', desc: 'Kağıt katlama ve şekil tanıma. 3D uzamsal akıl yürütmeyi ölçer — STEM yeteneğiyle ilişkilidir ve büyük ölçekli bilişsel testler arasında CAT4\'e özgüdür.' },
+          ].map(({ name, desc }) => (
+            <div key={name} className="border border-gray-100 rounded-xl p-4 flex gap-3">
+              <div className="text-xs font-bold text-indigo-600 w-28 shrink-0 pt-0.5">{name}</div>
+              <p className="text-sm text-gray-700">{desc}</p>
+            </div>
+          ))}
+        </div>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Sözel SAS 95 ve Sözel Olmayan SAS 125 olan bir çocuk, dengeli SAS 110 puanına sahip birinden çok farklı bir profile sahiptir. CAT4 yorumlamasında eğitimli okullar, özellikle akademik performansı yeteneğini yansıtmayan — sıklıkla iki kez istisnai öğrencilerde görülen — öğrencileri belirlemek için ortalamanın değil profilin tamamının dikkate alır. BAE okullarının CAT4 pil profillerini nasıl yorumladığını öğrenmek için{' '}
+          <Link href="/blog/uae-cat4-test-guide" className="text-indigo-600 hover:underline">
+            BAE CAT4 test rehberimize
+          </Link>{' '}bakabilirsiniz.
+        </p>
+      </section>
+
+      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
+        <div className="flex-1">
+          <p className="font-semibold text-gray-900 mb-1">Çocuğunuz CAT4 ile aynı ölçekte nasıl bir konumda?</p>
+          <p className="text-sm text-gray-600 leading-relaxed">
+            Eduentry&apos;nin ücretsiz adaptif değerlendirmesi CAT4 ile aynı ortalama 100, SD 15 ölçeğini kullanır; Sözel Akıl Yürütme, Sayısal Akıl Yürütme ve Soyut Akıl Yürütme alanlarını kapsar. Kayıt gerekmez, bir saatten az sürer.
+          </p>
+        </div>
+        <Link
+          href="/tr/akademik-degerlendirme"
+          className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap"
+        >
+          Ücretsiz değerlendirmeyi başlat →
+        </Link>
+      </div>
+    </>
+  ),
+
 }
 
 export function getTurkishBlogContent(slug: string): React.ReactNode {

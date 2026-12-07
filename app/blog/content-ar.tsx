@@ -4006,6 +4006,125 @@ export const AR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
+  'natayij-cat4-bi-hasab-al-umr-2026': (
+    <>
+      <Callout>
+        درجات CAT4 <strong>معيارية حسب العمر</strong> — تأخذ درجة SAS (الدرجة المعيارية للعمر) في الحسبان العمر الدقيق لطفلك. SAS 100 تعني المئين الخمسين سواء كان طفلك في السابعة أو الخامسة عشرة. لا تحتاج إلى جدول منفصل لكل فئة عمرية.
+      </Callout>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">ما هي درجة SAS (الدرجة المعيارية للعمر)؟</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          تحوّل GL Assessment نتائج CAT4 الخام لكل طفل إلى درجة SAS عن طريق مقارنة أدائه بعينة توحيد كبيرة من الأطفال المولودين في الشهر نفسه. يُزيل هذا تأثير العمر: الطفل المولود في سبتمبر لا يملك ميزة على طفل مولود في يوليو في نفس السنة الدراسية، لأن كلاً منهما يُقارن بأقرانه من العمر نفسه.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          يعمل مقياس SAS بـ<strong>متوسط 100</strong> و<strong>انحراف معياري 15</strong>، مما يجعله على نفس مقياس درجات الذكاء WISC-V والتقييم الأكاديمي التكيفي لـ Eduentry. هذا يتيح مقارنة النتائج من أدوات مختلفة مباشرةً ضمن ملف واحد.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          تنتج كل من البطاريات الأربع (اللفظية والكمية وغير اللفظية والمكانية) درجة SAS خاصة بها، ويُحسب متوسط SAS الكلي من الدرجات الأربع. يُظهر التقرير المدرسي جميع الدرجات الخمس.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">نطاقات درجات CAT4 SAS والمئينيات</h2>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3" dir="rtl">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-center p-3 font-semibold text-gray-700">نطاق SAS</th>
+                <th className="text-center p-3 font-semibold text-gray-700">ستانين</th>
+                <th className="text-center p-3 font-semibold text-gray-700">المئين التقريبي</th>
+                <th className="text-right p-3 font-semibold text-gray-700">النطاق</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['128+', '9', 'أعلى 3%', 'مرتفع جداً'],
+                ['120–127', '8', '90–97', 'مرتفع'],
+                ['112–119', '7', '79–89', 'فوق المتوسط'],
+                ['104–111', '6', '61–78', 'فوق المتوسط قليلاً'],
+                ['97–103', '5', '42–60', 'متوسط'],
+                ['89–96', '4', '23–41', 'دون المتوسط قليلاً'],
+                ['81–88', '3', '10–22', 'دون المتوسط'],
+                ['74–80', '2', '4–9', 'منخفض'],
+                ['73 فما دون', '1', 'أدنى 4%', 'منخفض جداً'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 text-center font-bold text-gray-900">{row[0]}</td>
+                  <td className="p-3 text-center text-gray-700">{row[1]}</td>
+                  <td className="p-3 text-center text-indigo-600 font-medium">{row[2]}</td>
+                  <td className="p-3 font-semibold text-gray-900 text-right">{row[3]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-gray-500 mb-6">المصدر: <a href="https://www.gl-assessment.co.uk/assessments/products/cat4/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">الدليل التقني لـ GL Assessment CAT4</a>. قد تختلف حدود SAS قليلاً حسب مستوى الاختبار وسنة المعايرة.</p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">نقاط مرجعية SAS الرئيسية</h2>
+        <div className="grid sm:grid-cols-2 gap-3 mb-6">
+          {[
+            { sas: 'SAS 100', pct: 'المئين الخمسون', note: 'المتوسط الوطني — نصف الطلاب فوق هذه الدرجة ونصفهم دونها' },
+            { sas: 'SAS 110', pct: 'المئين الخامس والسبعون', note: 'الربع الأعلى وطنياً؛ فوق المتوسط في معظم السياقات المدرسية' },
+            { sas: 'SAS 112', pct: 'المئين التاسع والسبعون', note: 'بداية الستانين 7 — نطاق "فوق المتوسط" في تقرير CAT4' },
+            { sas: 'SAS 115', pct: 'المئين الرابع والثمانون', note: 'عتبة "الاعتبار للموهوبين" الشائعة في مدارس الإمارات والمملكة المتحدة الدولية' },
+            { sas: 'SAS 120', pct: 'المئين الحادي والتسعون', note: 'بداية الستانين 8 (مرتفع) — نطاق المنح في المدارس المستقلة' },
+            { sas: 'SAS 127', pct: 'المئين السادس والتسعون', note: 'بداية الستانين 9 — نطاق "مرتفع جداً" في تقرير CAT4' },
+            { sas: 'SAS 130', pct: 'المئين الثامن والتسعون', note: 'أعلى 2% — عتبة تصنيف الموهبة المكافئة لـ WISC-V' },
+          ].map(({ sas, pct, note }) => (
+            <div key={sas} className="border border-gray-100 rounded-xl p-4">
+              <div className="flex items-baseline gap-2 mb-1 flex-row-reverse">
+                <span className="font-bold text-gray-900">{sas}</span>
+                <span className="text-indigo-600 font-medium text-sm">{pct}</span>
+              </div>
+              <p className="text-xs text-gray-500 text-right">{note}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">البطاريات الأربع وما تقيسه</h2>
+        <div className="space-y-3 mb-4">
+          {[
+            { name: 'اللفظية', desc: 'قياسات التناظر اللفظي والتصنيف اللفظي. تعتمد على اللغة — قد يحصل طلاب اللغة الإنجليزية كلغة ثانية على درجات أدنى هنا حتى مع قدرة استدلالية قوية.' },
+            { name: 'الكمية', desc: 'سلاسل الأرقام والتناظرات العددية. تقيس الاستدلال العددي لا المعرفة الحسابية. أقل حساسية للغة من البطارية اللفظية.' },
+            { name: 'غير اللفظية', desc: 'تصنيف الأشكال ومصفوفات الأشكال. مستقلة تماماً عن اللغة — الأكثر عدلاً لطلاب اللغة الإنجليزية كلغة ثانية.' },
+            { name: 'المكانية', desc: 'طي الورق والتعرف على الأشكال. تقيس الاستدلال المكاني ثلاثي الأبعاد — مرتبطة بالميول الأكاديمية في العلوم والتقنية والهندسة والرياضيات.' },
+          ].map(({ name, desc }) => (
+            <div key={name} className="border border-gray-100 rounded-xl p-4 flex gap-3 flex-row-reverse">
+              <div className="text-xs font-bold text-indigo-600 w-24 shrink-0 pt-0.5 text-right">{name}</div>
+              <p className="text-sm text-gray-700 text-right">{desc}</p>
+            </div>
+          ))}
+        </div>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          للاطلاع على دليل شامل حول كيفية استخدام مدارس الإمارات لملفات بطاريات CAT4، راجع{' '}
+          <Link href="/blog/uae-cat4-test-guide" className="text-indigo-600 hover:underline">
+            دليل اختبار CAT4 للإمارات
+          </Link>.
+        </p>
+      </section>
+
+      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose" dir="rtl">
+        <div className="flex-1">
+          <p className="font-semibold text-gray-900 mb-1">كيف يقف طفلك على نفس المقياس؟</p>
+          <p className="text-sm text-gray-600 leading-relaxed">
+            يستخدم تقييم Eduentry التكيفي المجاني نفس مقياس CAT4 (متوسط 100، انحراف معياري 15) ويشمل التفكير اللفظي والعددي والمجرد. أقل من ساعة، لا يلزم تسجيل.
+          </p>
+        </div>
+        <Link
+          href="/academic-assessment"
+          className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap"
+        >
+          ابدأ التقييم المجاني →
+        </Link>
+      </div>
+    </>
+  ),
+
 }
 
 export function getArabicBlogContent(slug: string): React.ReactNode {

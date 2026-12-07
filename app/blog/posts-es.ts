@@ -1563,9 +1563,9 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
   },
   {
     slug: 'fortalezas-debilidades-nino-7-14-anos',
-    title: 'Fortalezas y Debilidades de tu Hijo: Guía por Edades 7–14 Años',
-    shortTitle: 'Fortalezas y Debilidades del Niño (7–14) — Guía Cognitiva por Edad',
-    description: 'A los 8 años: memoria de trabajo en desarrollo, razonamiento verbal ya fuerte. A los 11: sobrecarga ejecutiva normal. Qué es debilidad real y qué es maduración — guía por etapas 7–14 años.',
+    title: 'Fortalezas y Debilidades de tu Hijo según la Edad (7–14 Años): Qué es Normal y Qué Necesita Apoyo',
+    shortTitle: 'Fortalezas y Debilidades del Niño 7–14: Qué es Normal vs Qué Necesita Apoyo',
+    description: 'A los 8: razonamiento verbal fuerte, escritura por desarrollar — normal. A los 11: sobrecarga ejecutiva, el desorden no es pereza. A los 13: pensamiento abstracto despega. Qué es maduración y qué necesita apoyo, etapa por etapa.',
     tldr: 'Cada niño entre 7 y 14 años tiene un perfil único de fortalezas y debilidades; las notas escolares no reflejan ese perfil. El razonamiento verbal, numérico, visoespacial y la memoria de trabajo se desarrollan a ritmos distintos — lo que parece "débil" a los 8 años puede madurar a los 10, y algo requiere apoyo real. Esta guía explica las cuatro ventanas de desarrollo, qué fortalezas/debilidades son típicas en cada etapa y cómo obtener un perfil objetivo de tu hijo.',
     date: '2026-11-22',
     dateModified: '2026-11-22',
