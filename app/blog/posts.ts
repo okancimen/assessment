@@ -698,13 +698,13 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'nwea-map-scores-explained',
     title: 'MAP Scores by Grade Level 2026 — NWEA RIT Charts, Averages & Gifted Cut-offs',
-    shortTitle: 'NWEA MAP Scores by Grade Level 2026–27: What\'s a Good RIT Score?',
+    shortTitle: 'MAP Scores by Grade Level 2026 — NWEA RIT Percentile Chart',
     description:
-      "What's a good MAP score? Grade 3 Math avg = 198, Grade 5 = 214, Grade 7 = 221. Free 2026–27 grade-by-grade RIT tables for K–10 Math, Reading & Language — find your child's exact percentile in 30 seconds.",
+      "Grade 3 Math avg = 188 RIT · Grade 5 = 205 · Grade 8 = 218. Free 2026 K–10 grade-by-grade tables (Math, Reading & Language) — instantly see your child's percentile.",
     tldr: 'According to NWEA\'s 2020 national norming study — the current benchmark for 2025–26 — the national average MAP Math RIT score is approximately 200 in Grade 3 and 221 in Grade 8. A score at the 95th percentile in Grade 5 is approximately RIT 230; the 99th percentile is approximately RIT 240. Gifted identification programmes typically require the 95th–99th percentile depending on selectivity.',
 
     date: '2026-06-17',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-07',
     readTime: '10 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'US Education', 'Gifted Programs', 'Assessment'],
     faqs: [
@@ -1499,9 +1499,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'uae-cat4-test-guide',
     title: 'UAE CAT4 Test Guide 2026: SAS Scores, Stanines & School Placement',
-    shortTitle: 'UAE CAT4 Test 2026: SAS Scores, Gifted Cut-offs & How to Interpret Results',
+    shortTitle: 'UAE CAT4 Test 2026: SAS Scores, Gifted Cut-offs & How Schools Use Results',
     description:
-      'CAT4 SAS 112 (stanine 7) = KHDA gifted threshold in UAE schools. SAS 115+ = Dubai College admission. Full 2026 score table: every SAS band mapped to stanine, percentile and UAE school implication — plus battery profile guide.',
+      'CAT4 SAS 112 = KHDA gifted consideration · SAS 115+ = Dubai College threshold. Free 2026 SAS/stanine/percentile table for UAE British-curriculum schools — Dubai, Abu Dhabi, ADEK.',
     tldr: 'CAT4 (Cognitive Abilities Test 4) produces a Standardised Age Score (SAS) with mean 100 and SD 15. A score of 100 is average for age; 115 is the 84th percentile; 127 is the 96th percentile. UAE schools use CAT4 scores for setting, gifted identification, and in some cases admissions — a score of 110+ typically qualifies a student for advanced teaching sets.',
     date: '2026-06-17',
     dateModified: '2026-11-20',

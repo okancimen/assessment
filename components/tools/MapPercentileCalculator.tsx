@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { NWEA_MATH_FALL, NWEA_READING_FALL, classifyRit } from '@/lib/nwea-rit-data'
 
 type Subject = 'math' | 'reading'
@@ -111,6 +112,22 @@ export default function MapPercentileCalculator() {
             A high MAP score is typically one input alongside a cognitive test (CogAT, NNAT) and teacher
             observations — criteria vary by district.
           </p>
+        </div>
+      )}
+
+      {/* Assessment bridge CTA — only show once a result is displayed */}
+      {band && (
+        <div className="rounded-2xl bg-indigo-600 p-5 flex flex-col sm:flex-row items-center gap-4 justify-between">
+          <div>
+            <p className="text-white font-bold text-sm mb-0.5">Now find out what your child actually needs to work on</p>
+            <p className="text-indigo-200 text-xs leading-relaxed">Free adaptive assessment · English, Maths, Verbal & Non-Verbal Reasoning · results in ~10 min</p>
+          </div>
+          <Link
+            href="/academic-assessment"
+            className="shrink-0 bg-white text-indigo-600 font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors whitespace-nowrap"
+          >
+            Start free assessment →
+          </Link>
         </div>
       )}
 

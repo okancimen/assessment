@@ -116,7 +116,10 @@ export default function MapPercentileCalculatorPage() {
             a gain of 6 RIT points means the same thing in Grade 3 as it does in Grade 7.
           </p>
           <p className="text-sm text-[#3d3d3f] leading-relaxed">
-            For prep strategies and a full grade-by-grade table, read{' '}
+            For the complete grade-by-grade norm tables, see{' '}
+            <Link href="/tools/map-scores-by-grade-level-2026" className="text-[#4F46E5] hover:underline font-medium">
+              MAP Scores by Grade Level 2026
+            </Link>. For prep strategies, read{' '}
             <Link href="/blog/nwea-map-test-prep" className="text-[#4F46E5] hover:underline font-medium">
               NWEA MAP Test Prep: What Actually Works
             </Link>{' '}
