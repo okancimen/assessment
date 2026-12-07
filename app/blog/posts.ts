@@ -701,7 +701,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: 'MAP Scores by Grade Level 2026 — NWEA RIT Percentile Chart',
     description:
       "Grade 3 Math avg = 188 RIT · Grade 5 = 205 · Grade 8 = 218. Free 2026 K–10 grade-by-grade tables (Math, Reading & Language) — instantly see your child's percentile.",
-    tldr: 'According to NWEA\'s 2020 national norming study — the current benchmark for 2025–26 — the national average MAP Math RIT score is approximately 200 in Grade 3 and 221 in Grade 8. A score at the 95th percentile in Grade 5 is approximately RIT 230; the 99th percentile is approximately RIT 240. Gifted identification programmes typically require the 95th–99th percentile depending on selectivity.',
+    tldr: 'According to NWEA\'s 2020 national norming study — the current benchmark for 2025–26 — the national average MAP Math RIT score is 188 in Grade 3, 205 in Grade 5, and 218 in Grade 8. Reading averages: Grade 3 = 177, Grade 5 = 191, Grade 8 = 204. The 90th percentile (gifted referral threshold) for Grade 5 Math is RIT 225; Grade 8 Math is 238. Gifted identification programmes typically require the 90th–95th percentile depending on district.',
 
     date: '2026-06-17',
     dateModified: '2026-12-07',

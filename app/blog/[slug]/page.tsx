@@ -96,9 +96,22 @@ const COUNTRY_LANG: Record<string, string> = {
   'singapore-':   'en-SG',
 }
 
-function getCountryLang(slug: string): string | null {
+const TAG_LANG: Array<[string[], string]> = [
+  [['UAE', 'Dubai', 'Abu Dhabi', 'ADEK', 'KHDA'], 'en-AE'],
+  [['Netherlands', 'Cito', 'VWO'], 'en-NL'],
+  [['Canada', 'Ontario', 'IPRC'], 'en-CA'],
+  [['Australia', 'NSW', 'NAPLAN', 'ACER'], 'en-AU'],
+  [['Singapore', 'GEP'], 'en-SG'],
+]
+
+function getCountryLang(slug: string, tags?: string[]): string | null {
   for (const [prefix, lang] of Object.entries(COUNTRY_LANG)) {
     if (slug.startsWith(prefix)) return lang
+  }
+  if (tags) {
+    for (const [tagSet, lang] of TAG_LANG) {
+      if (tags.some(t => tagSet.includes(t))) return lang
+    }
   }
   return null
 }
@@ -127,7 +140,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         ...(ruByContentSlug.has(slug) ? { ru: `${BASE_URL}/ru/blog/${ruByContentSlug.get(slug)}` } : {}),
         ...(zhByContentSlug.has(slug) ? { zh: `${BASE_URL}/zh/blog/${zhByContentSlug.get(slug)}` } : {}),
         'x-default': url,
-        ...(getCountryLang(slug) ? { [getCountryLang(slug)!]: url } : {}),
+        ...(getCountryLang(slug, post.tags) ? { [getCountryLang(slug, post.tags)!]: url } : {}),
       },
     },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
@@ -286,10 +299,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4 leading-tight">
             {post.title}
           </h1>
-          <div className="flex items-center gap-3 text-sm text-gray-500">
+          <div className="flex items-center gap-3 text-sm text-gray-500 flex-wrap">
             <time dateTime={post.date}>
               {new Date(post.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
             </time>
+            {post.dateModified && post.dateModified !== post.date && (
+              <>
+                <span>·</span>
+                <span className="text-green-700 font-medium">Updated <time dateTime={post.dateModified}>{new Date(post.dateModified).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}</time></span>
+              </>
+            )}
             <span>·</span>
             <span>{post.readTime}</span>
             <span>·</span>
@@ -369,6 +388,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         })()}
 
         <RelatedPostsGrid posts={related} basePath="/blog" heading="Related articles" />
+
+        {/* Cite this data — shown for reference/benchmark posts */}
+        {post.tags.some(t => ['Percentile Chart', 'RIT Scores', 'SAS Score', 'CAT4', 'CogAT', 'MAP Growth', 'NWEA MAP'].includes(t)) && (
+          <section className="mt-10 border border-gray-200 rounded-xl p-5 bg-gray-50/60">
+            <p className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">Cite this data</p>
+            <p className="text-xs text-gray-600 font-mono bg-white border border-gray-100 rounded-lg p-3 leading-relaxed select-all">
+              Çimen, Ö. ({new Date(post.dateModified ?? post.date).getFullYear()}). <em>{post.title}</em>. Eduentry. {url}
+            </p>
+            <p className="text-xs text-gray-400 mt-2">Data reproduced for educational purposes. Original sources: NWEA 2020 National Norms Study; GL Assessment CAT4 Technical Manual.</p>
+          </section>
+        )}
 
         {/* CTA */}
         <section className="text-center bg-indigo-600 rounded-2xl p-12 text-white">
