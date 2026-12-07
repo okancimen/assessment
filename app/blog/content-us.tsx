@@ -680,6 +680,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           <Link href="/blog/nwea-map-growth-norms" className="text-indigo-600 hover:underline">
             MAP growth norms guide
           </Link>
+          . For a grade-by-grade printable percentile chart covering all grades K–10, see the{' '}
+          <Link href="/blog/nwea-map-percentile-chart-2026" className="text-indigo-600 hover:underline">
+            NWEA MAP percentile chart 2026
+          </Link>
           . To see how US MAP scores compare globally, see{' '}
           <Link href="/blog/map-score-global-benchmark" className="text-indigo-600 hover:underline">
             what your child&apos;s MAP score means internationally
@@ -3763,7 +3767,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
             { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'NWEA MAP Scores by Grade Level: RIT Charts, Averages & Gifted Cut-offs' },
-            { href: '/blog/what-is-a-good-nwea-map-score', tag: 'Quick Reference', title: 'What Is a Good NWEA MAP Score? Grade-by-Grade Guide' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Percentile Chart', title: 'NWEA MAP Percentile Chart 2026: Grade-by-Grade Math & Reading Tables' },
             { href: '/blog/nwea-map-score-dropped', tag: 'Troubleshooting', title: 'Why Did My Child\'s MAP Score Drop?' },
             { href: '/blog/how-to-improve-map-reading-score', tag: 'Reading', title: 'How to Improve Your Child\'s MAP Reading Score' },
           ].map((link) => (
@@ -5141,6 +5145,392 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <Callout color="emerald">
           <strong>Bottom line:</strong> Your child&apos;s profile is not a verdict — it&apos;s a map. Knowing where they stand now is the most powerful tool you have for school choices, support decisions, and expectations about the future.
         </Callout>
+      </section>
+    </>
+  ),
+
+  'nwea-map-percentile-chart-2026': (
+    <>
+      <Callout>
+        This chart uses <strong>fall semester</strong> benchmarks from the NWEA 2020 national norming study — the current reference for the 2025–26 school year. Fall scores are taken at the start of the year (August–October). For spring scores or growth context, see{' '}
+        <Link href="/blog/nwea-map-scores-explained" className="text-indigo-600 hover:underline">
+          MAP scores by grade level explained
+        </Link>.
+      </Callout>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Use This Chart</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Find your child&apos;s grade in the left column, then read across to see which percentile band their RIT score falls in. The <strong>50th percentile</strong> (middle column) is the national average — half of all students score above this, half below. The <strong>90th percentile</strong> is the most commonly used threshold for gifted programme referrals in US school districts.
+        </p>
+        <p className="text-sm text-gray-500 mb-2">
+          RIT scores sit on a vertical scale — the same RIT value means the same absolute level of knowledge regardless of grade. A Grade 5 student scoring 230 and a Grade 8 student scoring 230 have the same absolute knowledge level, even though 230 is extraordinary for Grade 5 and high-average for Grade 8.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Math RIT Percentile Chart (Fall 2026)</h2>
+        <p className="text-sm text-gray-500 mb-4">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
+                <th className="text-center p-3 font-semibold text-gray-500">25th %ile</th>
+                <th className="text-center p-3 font-semibold text-gray-900">50th %ile<br /><span className="font-normal text-gray-500 text-xs">national avg</span></th>
+                <th className="text-center p-3 font-semibold text-indigo-700">75th %ile</th>
+                <th className="text-center p-3 font-semibold text-purple-700">90th %ile</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['Kindergarten', '137', '144', '154', '162'],
+                ['Grade 1', '155', '163', '173', '181'],
+                ['Grade 2', '170', '178', '188', '196'],
+                ['Grade 3', '180', '188', '199', '208'],
+                ['Grade 4', '190', '197', '208', '217'],
+                ['Grade 5', '197', '205', '216', '225'],
+                ['Grade 6', '203', '211', '222', '231'],
+                ['Grade 7', '207', '215', '226', '235'],
+                ['Grade 8', '211', '218', '229', '238'],
+                ['Grade 9', '212', '220', '231', '240'],
+                ['Grade 10', '213', '221', '232', '241'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
+                  <td className="p-3 text-center text-gray-500">{row[1]}</td>
+                  <td className="p-3 text-center text-gray-900 font-medium">{row[2]}</td>
+                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
+                  <td className="p-3 text-center text-purple-600 font-bold">{row[4]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Reading RIT Percentile Chart (Fall 2026)</h2>
+        <p className="text-sm text-gray-500 mb-4">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
+                <th className="text-center p-3 font-semibold text-gray-500">25th %ile</th>
+                <th className="text-center p-3 font-semibold text-gray-900">50th %ile<br /><span className="font-normal text-gray-500 text-xs">national avg</span></th>
+                <th className="text-center p-3 font-semibold text-indigo-700">75th %ile</th>
+                <th className="text-center p-3 font-semibold text-purple-700">90th %ile</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['Kindergarten', '131', '139', '150', '160'],
+                ['Grade 1', '149', '158', '170', '180'],
+                ['Grade 2', '160', '169', '181', '192'],
+                ['Grade 3', '167', '177', '191', '202'],
+                ['Grade 4', '175', '185', '199', '210'],
+                ['Grade 5', '181', '191', '206', '217'],
+                ['Grade 6', '186', '197', '212', '223'],
+                ['Grade 7', '190', '201', '217', '228'],
+                ['Grade 8', '193', '204', '220', '232'],
+                ['Grade 9', '195', '207', '222', '234'],
+                ['Grade 10', '196', '210', '225', '236'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
+                  <td className="p-3 text-center text-gray-500">{row[1]}</td>
+                  <td className="p-3 text-center text-gray-900 font-medium">{row[2]}</td>
+                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
+                  <td className="p-3 text-center text-purple-600 font-bold">{row[4]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">What the Percentile Bands Mean</h2>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-left p-3 font-semibold text-gray-700">Percentile</th>
+                <th className="text-left p-3 font-semibold text-gray-700">What it means</th>
+                <th className="text-left p-3 font-semibold text-gray-700 hidden sm:table-cell">Typical school use</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['Below 25th', 'Below average — fewer than 1 in 4 students score lower', 'Eligibility for academic support services'],
+                ['25th–50th', 'Below to around the national average', 'Monitor; may benefit from targeted support'],
+                ['50th–75th', 'At or above the national average', 'On track — no intervention typically needed'],
+                ['75th–90th', 'Above average — better than 3 in 4 students nationally', 'Strong; often considered for acceleration'],
+                ['90th–95th', 'Top 10% nationally', 'Gifted referral threshold in most US districts'],
+                ['95th–99th', 'Top 5% nationally', 'Competitive gifted programme entry; selective school target'],
+                ['99th and above', 'Top 1% nationally', 'Most selective gifted programmes; regional competitions'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 font-semibold text-gray-900 whitespace-nowrap">{row[0]}</td>
+                  <td className="p-3 text-gray-700">{row[1]}</td>
+                  <td className="p-3 text-gray-500 text-xs hidden sm:table-cell">{row[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Gifted Identification and the 90th Percentile</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Most US school districts that use MAP as a gifted screening tool trigger a referral at the <strong>90th percentile</strong> for the child&apos;s grade. The exact RIT value at the 90th percentile changes by grade (Grade 3 Math: 208; Grade 8 Math: 238), so a fixed number is never the right threshold — always compare to the grade-specific table above.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          A MAP referral typically initiates a more comprehensive evaluation (usually the CogAT group reasoning test, and in some cases an individual WISC-V). MAP alone is not sufficient for formal gifted placement in most districts. For the full pathway, see our{' '}
+          <Link href="/blog/gifted-program-testing-guide" className="text-indigo-600 hover:underline">
+            US gifted program testing guide
+          </Link>.
+        </p>
+        <Callout>
+          <strong>Important:</strong> These tables show <em>fall</em> norms. If your child&apos;s MAP score is from spring testing, the benchmark for the same grade is typically 5–8 RIT points higher in Math and 4–6 points higher in Reading. Using a spring score against fall norms makes the percentile appear artificially low.
+        </Callout>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Typical Annual Growth in RIT Points</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          RIT growth decelerates with age. A kindergartner grows about 11–12 points per year in Math; a Grade 8 student grows only 3–4 points. This is not because learning slows — the RIT scale is calibrated so that harder content corresponds to fewer points of gain. What matters is whether growth is at, above, or below the typical rate for the grade. For detailed growth norms, see the{' '}
+          <Link href="/blog/nwea-map-growth-norms" className="text-indigo-600 hover:underline">
+            NWEA MAP growth norms guide
+          </Link>.
+        </p>
+      </section>
+
+      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
+        <div className="flex-1">
+          <p className="font-semibold text-gray-900 mb-1">Convert any RIT score to an exact percentile</p>
+          <p className="text-sm text-gray-600 leading-relaxed">
+            Enter your child&apos;s grade and RIT score into our free calculator for the exact national percentile and whether it meets common gifted cut-offs.
+          </p>
+        </div>
+        <Link
+          href="/tools/nwea-rit-calculator"
+          className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap"
+        >
+          Open RIT Calculator →
+        </Link>
+      </div>
+
+      <section>
+        <h2 className="text-xl font-bold text-gray-900 mb-4">Related NWEA Guides</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
+          {[
+            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'MAP Scores by Grade Level 2026 — NWEA RIT Charts, Averages & Gifted Cut-offs' },
+            { href: '/blog/nwea-map-growth-norms', tag: 'Growth Norms', title: 'NWEA MAP Growth Norms 2026: Typical RIT Gains by Grade' },
+            { href: '/blog/nwea-map-score-dropped', tag: 'Troubleshooting', title: 'Why Did My Child\'s MAP Score Drop? Normal Drop vs. Real Setback' },
+            { href: '/blog/gifted-program-testing-guide', tag: 'Gifted', title: 'US Gifted Program Testing 2026: Exact Thresholds and How to Prepare' },
+          ].map((link) => (
+            <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
+              <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
+              <div className="font-semibold text-gray-900 text-sm leading-snug">{link.title}</div>
+            </Link>
+          ))}
+        </div>
+      </section>
+    </>
+  ),
+
+  'cat4-scores-by-age-2026': (
+    <>
+      <Callout>
+        CAT4 scores are <strong>age-normalised</strong> — the SAS (Standard Age Score) already accounts for your child&apos;s exact age. An SAS of 100 means the 50th percentile whether your child is 7 or 15. You do not need a separate table for each age group: the percentile your child is in is read directly from their SAS.
+      </Callout>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is SAS (Standard Age Score)?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          GL Assessment converts each child&apos;s raw CAT4 results into a Standard Age Score by comparing performance to a large standardisation sample of children born in the same month. This eliminates the age effect: an autumn-born child is not advantaged over a summer-born child of the same school year because they are compared to age-matched peers, not year-group peers.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          The SAS scale has a <strong>mean of 100</strong> and a <strong>standard deviation of 15</strong>, placing it on the same scale as WISC-V IQ scores and Eduentry&apos;s adaptive academic assessment. This makes CAT4 results directly comparable across those tools, allowing schools to combine scores from different assessments within a single profile.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Each of the four batteries (Verbal, Quantitative, Nonverbal, Spatial) produces its own SAS, and an overall mean SAS is calculated from the four individual scores. The school report shows all five scores.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">CAT4 SAS Score Bands and Percentiles</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          The table below shows the nine stanine bands used in CAT4 reporting, with the corresponding SAS range, approximate percentile, and interpretive label. The stanine label that appears on a school report directly corresponds to the band column.
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-center p-3 font-semibold text-gray-700">SAS Range</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Stanine</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Approx. Percentile</th>
+                <th className="text-left p-3 font-semibold text-gray-700">Band</th>
+                <th className="text-left p-3 font-semibold text-gray-700 hidden sm:table-cell">Typical significance</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['128+', '9', 'Top 3%', 'Very High', 'Gifted programme entry at selective schools; GL "exceptional" range'],
+                ['120–127', '8', '90th–97th', 'High', 'Competitive entry to top-set classes; scholarship consideration at independent schools'],
+                ['112–119', '7', '79th–89th', 'Above Average', 'Gifted consideration threshold (SAS 112+) used in many KHDA-inspected UAE schools'],
+                ['104–111', '6', '61st–78th', 'Slightly Above Average', 'Above the class average; eligible for extension activities'],
+                ['97–103', '5', '42nd–60th', 'Average', 'National average range; meets curriculum expectations'],
+                ['89–96', '4', '23rd–41st', 'Slightly Below Average', 'Below class average; monitor for specific skill gaps'],
+                ['81–88', '3', '10th–22nd', 'Below Average', 'Potential learning support need; teacher review recommended'],
+                ['74–80', '2', '4th–9th', 'Low', 'Learning support referral likely warranted'],
+                ['73 and below', '1', 'Bottom 4%', 'Very Low', 'Specialist assessment recommended'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 text-center font-bold text-gray-900">{row[0]}</td>
+                  <td className="p-3 text-center text-gray-700">{row[1]}</td>
+                  <td className="p-3 text-center text-indigo-600 font-medium">{row[2]}</td>
+                  <td className="p-3 font-semibold text-gray-900">{row[3]}</td>
+                  <td className="p-3 text-gray-500 text-xs hidden sm:table-cell">{row[4]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-gray-500 mb-6">Source: GL Assessment CAT4 technical manual. SAS boundaries may vary slightly by test level and standardisation year.</p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Quick SAS Reference Points</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          These are the most commonly cited SAS values that parents and schools use as thresholds:
+        </p>
+        <div className="grid sm:grid-cols-2 gap-3 mb-6">
+          {[
+            { sas: 'SAS 100', pct: '50th percentile', note: 'National average — exactly as many students score above as below' },
+            { sas: 'SAS 110', pct: '75th percentile', note: 'Top quarter nationally; above-average in most school contexts' },
+            { sas: 'SAS 112', pct: '79th percentile', note: 'Entry to stanine 7 — the \'above average\' band on the CAT4 report' },
+            { sas: 'SAS 115', pct: '84th percentile', note: 'Common \'gifted consideration\' threshold at UAE and UK international schools' },
+            { sas: 'SAS 120', pct: '91st percentile', note: 'Entry to stanine 8 (High) — selective school scholarship range' },
+            { sas: 'SAS 125', pct: '95th percentile', note: 'Top 5% — competitive gifted programme entry' },
+            { sas: 'SAS 127', pct: '96th percentile', note: 'Entry to stanine 9 — \'Very High\' band on CAT4 report' },
+            { sas: 'SAS 130', pct: '98th percentile', note: 'Top 2% — WISC-V equivalent gifted classification threshold' },
+          ].map(({ sas, pct, note }) => (
+            <div key={sas} className="border border-gray-100 rounded-xl p-4">
+              <div className="flex items-baseline gap-2 mb-1">
+                <span className="font-bold text-gray-900">{sas}</span>
+                <span className="text-indigo-600 font-medium text-sm">{pct}</span>
+              </div>
+              <p className="text-xs text-gray-500">{note}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">The Four Batteries and What They Measure</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          CAT4 produces four separate SAS scores, not just one overall number. The profile across batteries is often more informative than the mean:
+        </p>
+        <div className="space-y-3 mb-4">
+          {[
+            { name: 'Verbal', desc: 'Word analogies and verbal classification. Language-dependent — EAL students may score lower here even with strong underlying reasoning.' },
+            { name: 'Quantitative', desc: 'Number series and number analogies. Tests numerical reasoning, not arithmetic knowledge. Less language-sensitive than the Verbal battery.' },
+            { name: 'Non-Verbal', desc: 'Figure classification and figure matrices. Completely language-independent — the most equitable battery for students with EAL status.' },
+            { name: 'Spatial', desc: 'Paper folding and figure recognition. Measures 3D spatial reasoning — associated with STEM aptitude. Unique to CAT4 among major cognitive tests.' },
+          ].map(({ name, desc }) => (
+            <div key={name} className="border border-gray-100 rounded-xl p-4 flex gap-3">
+              <div className="text-xs font-bold text-indigo-600 w-24 shrink-0 pt-0.5">{name}</div>
+              <p className="text-sm text-gray-700">{desc}</p>
+            </div>
+          ))}
+        </div>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          A child with a Verbal SAS of 95 and a Non-Verbal SAS of 125 has a very different profile from one with balanced scores at SAS 110. Schools trained in CAT4 interpretation use the profile, not just the mean, to identify students whose academic performance doesn&apos;t reflect their ability — often the case in twice-exceptional students. For a full guide to how UAE schools interpret CAT4 battery profiles, see our{' '}
+          <Link href="/blog/uae-cat4-test-guide" className="text-indigo-600 hover:underline">
+            UAE CAT4 test guide
+          </Link>.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">What SAS Score Do Different Schools Look For?</h2>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-left p-3 font-semibold text-gray-700">School context</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Typical SAS threshold</th>
+                <th className="text-left p-3 font-semibold text-gray-700 hidden sm:table-cell">How it&apos;s used</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['UK independent schools — top set', '110–115', 'Internal streaming; set allocation for GCSE choices'],
+                ['UK independent schools — scholarship', '120+', 'Academic scholarship consideration alongside interview'],
+                ['UAE international schools — gifted identification', '112+', 'KHDA-compliant gifted programme referral'],
+                ['UAE selective schools (Dubai College, JESS)', '115–120+', 'Admissions screening combined with other assessments'],
+                ['Singapore international schools', '115+', 'Advanced stream consideration; EAL profile also reviewed'],
+                ['UK grammar schools (11+ equivalent scale)', '~118+', 'CAT4 not used directly; GL 11+ standard score uses a comparable scale'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 font-semibold text-gray-900 text-sm">{row[0]}</td>
+                  <td className="p-3 text-center text-indigo-600 font-bold">{row[1]}</td>
+                  <td className="p-3 text-gray-500 text-xs hidden sm:table-cell">{row[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-gray-500 mb-4">Thresholds are indicative. Schools vary; always verify directly with the school admissions office.</p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">What If One Battery Score Is Very Different?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          A spread of more than 15–20 SAS points between your child&apos;s highest and lowest batteries is called a significant within-profile variation. This is not unusual — roughly 30% of students show this pattern. It is diagnostic, not alarming:
+        </p>
+        <ul className="space-y-2 mb-4">
+          <Bullet><strong>High Verbal, Low Non-Verbal:</strong> Strong language-based reasoning; may find abstract or spatial tasks harder. Often does well in humanities, may struggle with GCSE Physics or Design.</Bullet>
+          <Bullet><strong>High Non-Verbal, Low Verbal:</strong> Common in EAL students and twice-exceptional profiles. Strong abstract reasoning may be masked by weaker language output. Schools should not interpret this as generally lower ability.</Bullet>
+          <Bullet><strong>High Spatial, Low Verbal:</strong> Classic STEM profile — can be an indicator of genuine scientific or engineering aptitude that is not yet visible in academic results.</Bullet>
+          <Bullet><strong>Low Spatial only:</strong> Does not predict academic underperformance in most subjects, but may flag difficulty with Maths that involves geometric or 3D visualisation.</Bullet>
+        </ul>
+      </section>
+
+      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
+        <div className="flex-1">
+          <p className="font-semibold text-gray-900 mb-1">How does your child compare on the same scale?</p>
+          <p className="text-sm text-gray-600 leading-relaxed">
+            Eduentry&apos;s free adaptive assessment uses the same mean-100, SD-15 scale as CAT4 and benchmarks across Verbal Reasoning, Numerical Reasoning, and Abstract Reasoning. No registration needed, results in under an hour.
+          </p>
+        </div>
+        <Link
+          href="/academic-assessment"
+          className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap"
+        >
+          Start free assessment →
+        </Link>
+      </div>
+
+      <section>
+        <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
+          {[
+            { href: '/blog/uae-cat4-test-guide', tag: 'UAE Guide', title: 'UAE CAT4 Test Guide 2026: SAS Bands, School Use, and How to Prepare' },
+            { href: '/blog/cogat-scores-explained', tag: 'CogAT', title: 'CogAT Scores Explained: SAS, Percentiles, and Gifted Programme Cut-Offs' },
+            { href: '/blog/gifted-program-testing-guide', tag: 'Gifted', title: 'US Gifted Program Testing 2026: Exact Thresholds and How to Prepare' },
+            { href: '/blog/nwea-map-scores-explained', tag: 'NWEA MAP', title: 'NWEA MAP Scores by Grade Level 2026 — RIT Charts and Gifted Cut-offs' },
+          ].map((link) => (
+            <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
+              <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
+              <div className="font-semibold text-gray-900 text-sm leading-snug">{link.title}</div>
+            </Link>
+          ))}
+        </div>
       </section>
     </>
   ),

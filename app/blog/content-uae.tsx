@@ -171,7 +171,11 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           <Check>Do not attempt to &quot;prepare&quot; for the verbal battery through vocabulary drilling if English is not your child&apos;s first language. Schools should account for EAL status in interpreting verbal battery scores.</Check>
         </ul>
         <p className="text-gray-700 leading-relaxed mt-4">
-          For more on how UAE schools use CAT4 scores in admissions and what to expect from the
+          For a full SAS-to-percentile reference table and stanine band guide, see{' '}
+          <Link href="/blog/cat4-scores-by-age-2026" className="text-indigo-600 hover:underline">
+            CAT4 scores by age 2026
+          </Link>
+          . For more on how UAE schools use CAT4 scores in admissions and what to expect from the
           process, see our guide to{' '}
           <Link href="/blog/uae-british-curriculum-school-admissions" className="text-indigo-600 hover:underline">
             British curriculum school admissions in Dubai and Abu Dhabi

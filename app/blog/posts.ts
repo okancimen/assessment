@@ -3704,6 +3704,90 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       href: '/academic-assessment',
     },
   },
+  {
+    slug: 'nwea-map-percentile-chart-2026',
+    title: 'NWEA MAP Percentile Chart 2026: Grade-by-Grade Math & Reading Tables',
+    shortTitle: 'NWEA MAP Percentile Chart 2026: Math & Reading by Grade',
+    description:
+      'Fall 2026 MAP RIT benchmarks for every grade K–10, Math and Reading. Printable percentile chart: 25th, 50th (national average), 75th, and 90th percentile cut-offs from NWEA 2020 national norms.',
+    tldr: 'Fall 2026 MAP national average RIT scores: Grade 3 Math = 188, Grade 5 Math = 205, Grade 8 Math = 218. Grade 3 Reading = 177, Grade 5 = 191, Grade 8 = 204. The 90th percentile cut-off — the most common gifted referral threshold — is Grade 3 Math: 208; Grade 5 Math: 225; Grade 8 Math: 238. Source: NWEA 2020 national norming study, the current benchmark for 2025–26.',
+    date: '2026-12-07',
+    dateModified: '2026-12-07',
+    readTime: '5 min read',
+    tags: ['NWEA MAP', 'RIT Scores', 'US Education', 'Gifted Programs', 'Assessment', 'Percentile Chart'],
+    faqs: [
+      {
+        q: 'What is the average MAP score by grade level for fall 2026?',
+        a: 'Average fall 2026 MAP RIT scores from NWEA 2020 national norms: Math — Kindergarten 144, Grade 1 163, Grade 2 178, Grade 3 188, Grade 4 197, Grade 5 205, Grade 6 211, Grade 7 215, Grade 8 218. Reading — Kindergarten 139, Grade 1 158, Grade 2 169, Grade 3 177, Grade 4 185, Grade 5 191, Grade 6 197, Grade 7 201, Grade 8 204. These are national averages (50th percentile); half of students score above these levels.',
+      },
+      {
+        q: 'What MAP score is the 90th percentile for each grade?',
+        a: 'Fall 2026 MAP 90th percentile RIT scores by grade (from NWEA 2020 national norms): Math — Grade 3: 208, Grade 4: 217, Grade 5: 225, Grade 6: 231, Grade 7: 235, Grade 8: 238. Reading — Grade 3: 202, Grade 4: 210, Grade 5: 217, Grade 6: 223, Grade 7: 228, Grade 8: 232. The 90th percentile is the most commonly used trigger for gifted programme referral in US school districts.',
+      },
+      {
+        q: 'Are the NWEA MAP norms changing for 2026?',
+        a: 'No. NWEA published new national norms in 2020, and those norms remain the current reference for the 2025–26 school year. NWEA does not publish annual norm updates — the 2020 norms replaced the previous 2011 norms and will remain current until a future renorming study is published. Parents searching for "2026 MAP norms" or "NWEA norms 2026" should use the 2020 published values.',
+      },
+      {
+        q: 'Should I use fall or spring norms for my child\'s MAP score?',
+        a: 'Always match the testing season to the norm table. Fall norms apply to scores taken in August–October; spring norms apply to scores taken in March–May. Comparing a spring score to a fall norm will make your child appear to score lower than they actually rank, because spring norms are higher (students have had more instructional time). The tables on this page are fall norms only.',
+      },
+      {
+        q: 'What is a good MAP score for grade 3?',
+        a: 'For fall Grade 3: a Math score above 188 is at or above the national average (50th percentile); above 199 is in the top quarter (75th percentile); above 208 meets the typical gifted referral threshold (90th percentile). For Reading: above 177 is average; above 191 is above average (75th); above 202 is the 90th percentile. What counts as "good" depends on the context — for gifted programme referral, 90th percentile is the most common bar.',
+      },
+    ],
+    cta: {
+      heading: 'MAP shows US norms — this shows the world',
+      body: 'Eduentry benchmarks the same reasoning skills MAP measures against an international peer group. Free, under an hour. See where your child stands beyond the US national average.',
+      label: 'Get the international benchmark',
+      href: '/academic-assessment',
+    },
+  },
+  {
+    slug: 'cat4-scores-by-age-2026',
+    title: 'CAT4 Scores by Age 2026: What Your Child\'s SAS Score Actually Means',
+    shortTitle: 'CAT4 Scores by Age 2026: SAS Bands & Percentiles',
+    description:
+      'CAT4 SAS 115 = 84th percentile · SAS 120 = 91st percentile · SAS 127 = 96th percentile. Full SAS-to-stanine-to-percentile table, four battery breakdowns, and what thresholds UK, UAE, and international schools actually use.',
+    tldr: 'CAT4 SAS scores are age-normalised — SAS 100 is always the 50th percentile regardless of your child\'s age. Key thresholds: SAS 112+ enters stanine 7 (above average); SAS 120+ enters stanine 8 (high); SAS 127+ enters stanine 9 (very high). UAE international schools typically use SAS 112+ for gifted identification; UAE selective schools (Dubai College) look for SAS 115–120+. The four batteries (Verbal, Quantitative, Non-Verbal, Spatial) produce separate scores — the profile across batteries is often more informative than the mean SAS alone.',
+    date: '2026-12-07',
+    dateModified: '2026-12-07',
+    readTime: '6 min read',
+    tags: ['CAT4', 'UAE', 'British Curriculum', 'Cognitive Testing', 'Assessment', 'SAS Score'],
+    faqs: [
+      {
+        q: 'What is a good CAT4 SAS score for my child\'s age?',
+        a: 'CAT4 SAS scores are already age-adjusted — there is no "good score for age X" because the score already reflects your child\'s standing within their exact age group. An SAS of 100 is average regardless of age; an SAS of 115 is the 84th percentile at any age. For school placement purposes: SAS 110+ is typically "above average"; SAS 112+ triggers gifted consideration at most UAE international schools; SAS 120+ is competitive for selective programme entry.',
+      },
+      {
+        q: 'What does CAT4 SAS 110 mean?',
+        a: 'An SAS of 110 on the CAT4 corresponds approximately to the 75th percentile — your child performed better than roughly 75% of students of the same age. On the nine-point stanine scale, SAS 110 sits at the top of stanine 6 ("slightly above average"). Most schools would consider this a comfortably above-average result that may qualify the student for enrichment activities but falls just below the typical gifted referral threshold (usually SAS 112+).',
+      },
+      {
+        q: 'Does age affect CAT4 scores?',
+        a: 'No — the age adjustment is built into the scoring process before you receive the SAS. GL Assessment compares your child\'s raw score to a sample of children born in the same month, then converts to a standard scale. A September-born child and a July-born child in the same school year are scored against different age-peers, so their SAS scores are directly comparable. The SAS you receive already reflects your child\'s standing within their exact age cohort.',
+      },
+      {
+        q: 'What CAT4 score do UK grammar schools require?',
+        a: 'UK grammar schools do not typically use CAT4 as the entrance test — they use GL Assessment 11+ standardised tests or CEM tests. However, the GL 11+ standard score scale is similar (mean 100, SD ~15), so an SAS of 115–120 on CAT4 is roughly equivalent in cognitive profile to the range that successful grammar school applicants show. For independent school scholarship entry, schools typically look for CAT4 mean SAS of 120+.',
+      },
+      {
+        q: 'What is the difference between CAT4 stanine and SAS?',
+        a: 'SAS (Standard Age Score) is the continuous scale from roughly 60–140 that gives the most precise picture of where your child stands. Stanines are a simplified 9-band version of the same information — they group SAS scores into broad bands (1 = very low, 9 = very high). Schools report both: the SAS gives precision; the stanine label (e.g. "Above Average") gives quick interpretation. If you receive only a stanine label, ask for the SAS to get the precise figure.',
+      },
+      {
+        q: 'Can my child prepare for the CAT4?',
+        a: 'CAT4 is a reasoning test rather than a knowledge test, which limits how much preparation helps. However, 3–6 months of adaptive reasoning practice — particularly figure matrix puzzles and number sequence exercises — has been shown to improve scores by 5–10 SAS points. The non-verbal and spatial batteries respond most to practice; the verbal battery (which is language-dependent) is harder to improve quickly, especially for EAL students.',
+      },
+    ],
+    cta: {
+      heading: 'How does your child compare on the same scale?',
+      body: 'Eduentry\'s free adaptive assessment uses the same mean-100, SD-15 scale as CAT4 and covers Verbal, Numerical, and Abstract Reasoning. Under an hour, no registration needed.',
+      label: 'Start free assessment',
+      href: '/academic-assessment',
+    },
+  },
 ]
 
 export function getPostBySlug(slug: string) {
