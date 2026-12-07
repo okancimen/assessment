@@ -52,14 +52,16 @@ export default async function AdminGuestsPage() {
   const db = createAdminClient()
 
   const [guestAssessmentsResult, guestPersonalityResult, guestAcademicAll, guestPersonalityAll] = await Promise.all([
+    // Embed session data to avoid a separate .in() query that can fail with hundreds of UUIDs (URL length limit)
     db.from('assessments')
-      .select('id, guest_name, guest_age, guest_country, guest_city, guest_email, reminder_sent_at, assessment_type, status, created_at')
+      .select('id, guest_name, guest_age, guest_country, guest_city, guest_email, reminder_sent_at, assessment_type, status, created_at, assessment_sessions(completed_subjects, question_index)')
       .not('guest_token', 'is', null)
       .is('child_id', null)
       .order('created_at', { ascending: false })
       .limit(500),
+    // Embed answer count to avoid a separate .in() query
     db.from('personality_assessments')
-      .select('id, guest_name, guest_age, guest_country, guest_city, age_tier, status, created_at')
+      .select('id, guest_name, guest_age, guest_country, guest_city, age_tier, status, created_at, personality_answers(assessment_id)')
       .not('guest_token', 'is', null)
       .is('child_id', null)
       .order('created_at', { ascending: false })
@@ -78,54 +80,45 @@ export default async function AdminGuestsPage() {
 
   const academicRows = guestAssessmentsResult.data ?? []
   const personalityRows = guestPersonalityResult.data ?? []
-  const academicIds = academicRows.map((g) => g.id)
-  const personalityIds = personalityRows.map((g) => g.id)
 
-  // Live progress: academic from assessment_sessions, personality from answer counts.
-  const [sessionsResult, answersResult] = await Promise.all([
-    academicIds.length
-      ? db.from('assessment_sessions').select('assessment_id, completed_subjects, question_index').in('assessment_id', academicIds)
-      : Promise.resolve({ data: [] as { assessment_id: string; completed_subjects: string[] | null; question_index: number | null }[] }),
-    personalityIds.length
-      ? db.from('personality_answers').select('assessment_id').in('assessment_id', personalityIds)
-      : Promise.resolve({ data: [] as { assessment_id: string }[] }),
-  ])
+  type SessionRow = { completed_subjects: string[] | null; question_index: number | null }
+  type AnswerRow  = { assessment_id: string }
 
-  const sessionByAssessment = new Map(
-    (sessionsResult.data ?? []).map((s) => [s.assessment_id, s]),
-  )
-  const answerCountByAssessment = new Map<string, number>()
-  for (const a of answersResult.data ?? []) {
-    answerCountByAssessment.set(a.assessment_id, (answerCountByAssessment.get(a.assessment_id) ?? 0) + 1)
-  }
+  const academicGuests: GuestRow[] = academicRows.map((g) => {
+    const sessions = (g as unknown as { assessment_sessions: SessionRow[] }).assessment_sessions
+    const session  = Array.isArray(sessions) && sessions.length > 0 ? sessions[0] : undefined
+    return {
+      id: g.id,
+      guest_name: g.guest_name,
+      guest_age: g.guest_age,
+      guest_country: g.guest_country,
+      guest_city: g.guest_city,
+      guest_email: (g as Record<string, unknown>).guest_email as string | null ?? null,
+      reminder_sent_at: (g as Record<string, unknown>).reminder_sent_at as string | null ?? null,
+      assessment_type: g.assessment_type ?? 'academic',
+      status: g.status,
+      progress: academicPct(g.status, session),
+      created_at: g.created_at,
+    }
+  })
 
-  const academicGuests: GuestRow[] = academicRows.map((g) => ({
-    id: g.id,
-    guest_name: g.guest_name,
-    guest_age: g.guest_age,
-    guest_country: g.guest_country,
-    guest_city: g.guest_city,
-    guest_email: (g as Record<string, unknown>).guest_email as string | null ?? null,
-    reminder_sent_at: (g as Record<string, unknown>).reminder_sent_at as string | null ?? null,
-    assessment_type: g.assessment_type ?? 'academic',
-    status: g.status,
-    progress: academicPct(g.status, sessionByAssessment.get(g.id)),
-    created_at: g.created_at,
-  }))
-
-  const personalityGuests: GuestRow[] = personalityRows.map((g) => ({
-    id: g.id,
-    guest_name: g.guest_name,
-    guest_age: g.guest_age,
-    guest_country: g.guest_country,
-    guest_city: g.guest_city,
-    guest_email: null,
-    reminder_sent_at: null,
-    assessment_type: 'personality',
-    status: g.status,
-    progress: personalityPct(g.status, g.age_tier as Tier, answerCountByAssessment.get(g.id) ?? 0),
-    created_at: g.created_at,
-  }))
+  const personalityGuests: GuestRow[] = personalityRows.map((g) => {
+    const answers     = (g as unknown as { personality_answers: AnswerRow[] }).personality_answers
+    const answerCount = Array.isArray(answers) ? answers.length : 0
+    return {
+      id: g.id,
+      guest_name: g.guest_name,
+      guest_age: g.guest_age,
+      guest_country: g.guest_country,
+      guest_city: g.guest_city,
+      guest_email: null,
+      reminder_sent_at: null,
+      assessment_type: 'personality',
+      status: g.status,
+      progress: personalityPct(g.status, g.age_tier as Tier, answerCount),
+      created_at: g.created_at,
+    }
+  })
 
   const guestAssessments = [...academicGuests, ...personalityGuests].sort(
     (a, b) => new Date(b.created_at).getTime() - new Date(a.created_at).getTime(),
