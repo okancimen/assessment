@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
+import { trackEvent } from '@/lib/analytics'
 
 type Strings = {
   namePlaceholder: string
@@ -146,6 +147,7 @@ export default function GuestAcademicStartForm({ locale = 'en' }: { locale?: str
     }
     localStorage.setItem(`guestToken_${data.assessmentId}`, data.guestToken)
     localStorage.setItem(`guestAcMeta_${data.assessmentId}`, JSON.stringify({ assessmentId: data.assessmentId, name: name.trim() }))
+    trackEvent('guest_assessment_started', { label: locale })
     router.push(`/assessment/${data.assessmentId}/question?name=${encodeURIComponent(name.trim())}`)
   }
 

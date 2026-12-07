@@ -560,6 +560,12 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           <Link href="/blog/gifted-program-testing-guide" className="text-indigo-600 hover:underline">
             gifted program testing guide
           </Link>.
+          If your school doesn&apos;t use MAP, or you want an international benchmark across all four
+          domains — English, Maths, Verbal Reasoning, and Non-Verbal Reasoning — the{' '}
+          <Link href="/academic-assessment" className="text-indigo-600 hover:underline font-medium">
+            free Eduentry academic assessment
+          </Link>{' '}
+          uses the same adaptive IRT approach and benchmarks your child against UK, US, PISA, and IB standards.
         </p>
       </section>
 

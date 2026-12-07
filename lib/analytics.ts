@@ -11,6 +11,7 @@ type GaEventName =
   | 'assessment_start'
   | 'assessment_begin'
   | 'assessment_complete'
+  | 'assessment_subject_complete'
   | 'results_view'
   | 'recommendation_generate'
   | 'print_results'
@@ -19,6 +20,11 @@ type GaEventName =
   | 'internship_apply'
   | 'get_insights'
   | 'share_results'
+  | 'guest_assessment_started'
+  | 'guest_results_viewed'
+  | 'guest_email_report'
+  | 'guest_signup_cta'
+  | 'guest_signin_cta'
 
 interface GaEventParams {
   method?: string

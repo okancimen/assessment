@@ -638,9 +638,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'gifted-program-testing-guide',
     title: 'Gifted Program Testing Guide: How US Gifted Identification Works and How to Prepare',
-    shortTitle: 'US Gifted Program Testing 2026: Does Your Child Qualify?',
+    shortTitle: 'US Gifted Program Testing 2026: Exact Thresholds and How to Prepare',
     description:
-      'CogAT SAS 121+ (90th percentile) for enrichment; WISC-V IQ 130+ (98th percentile) for formal gifted ID. NYC G&T thresholds, what each test actually measures, and how to prepare your child.',
+      'CogAT SAS 121+ (90th percentile) qualifies for most enrichment programs. WISC-V IQ 130+ (98th percentile) for formal gifted ID. NYC G&T cut-offs, what each test actually measures, and what parents can do before testing day.',
     tldr: 'According to the National Association for Gifted Children (NAGC), most US gifted programs require an IQ of 130 or above (98th+ percentile) for formal identification. New York City\'s Gifted & Talented programme has historically required the 99th percentile. Pull-out enrichment programmes typically accept the 90th–95th percentile. The most widely used group screening test is the CogAT; the standard individual IQ test is the WISC-V.',
     date: '2026-06-17',
     dateModified: '2026-10-28',
@@ -847,9 +847,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'nwea-map-score-dropped',
     title: 'My Child\'s MAP Score Went Down: What It Means and What to Do Next',
-    shortTitle: 'MAP Score Dropped: What It Means and What to Do',
+    shortTitle: 'Child\'s MAP Score Dropped? Normal Drop vs. Real Setback — What to Do',
     description:
-      'A lower MAP RIT score doesn\'t always mean your child fell behind. This guide explains why MAP scores drop, how much is normal, and the exact steps to take.',
+      'A drop of 1–3 RIT points is within normal error. A drop of 4+ RIT points in a Fall-to-Spring window warrants action. This guide explains exactly what a lower MAP score means, what\'s normal by grade, and the steps to take.',
     tldr: 'A drop of 1–3 RIT points between consecutive testing windows is within normal measurement error for MAP Growth and does not indicate a genuine learning regression. A drop of 4+ RIT points — particularly in a Fall-to-Spring window — warrants investigation. According to NWEA research, summer learning loss in Math averages 2–3 RIT points for elementary students, making Fall scores routinely lower than the previous Spring.',
     date: '2026-10-22',
     readTime: '8 min read',
@@ -1088,7 +1088,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'CogAT Scores Explained 2026: SAS → Percentile → Stanine Full Chart',
     shortTitle: 'CogAT Scores 2026: SAS → Percentile → Stanine — What Your Results Mean',
     description:
-      'CogAT SAS 121 = 90th percentile = gifted range for most US districts. Full 2026 chart: every SAS from 70–145 mapped to percentile and stanine — plus battery breakdown and what it means for school placement.',
+      'CogAT SAS 121 = 90th percentile — gifted range for most US districts. If your child\'s results just arrived, this 2026 chart maps every SAS from 70–145 to its exact percentile and stanine, plus battery breakdown and what it means for school placement.',
     tldr: 'The CogAT (Cognitive Abilities Test) reports a Standard Age Score (SAS) with a mean of 100 and a standard deviation of 16. A SAS of 116 places a child at approximately the 84th percentile; 132 is the 98th percentile. Most gifted programs require the 90th percentile or above, which corresponds to a CogAT SAS of approximately 121. The test has three batteries — Verbal, Quantitative, and Nonverbal — and a child\'s composite profile matters as much as the overall score.',
     date: '2026-10-17',
     dateModified: '2026-11-14',
@@ -3511,7 +3511,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'what-is-a-good-nwea-map-score',
     title: 'What Is a Good NWEA MAP Score? Grade-by-Grade Answer for Parents 2026',
-    shortTitle: 'What Is a Good NWEA MAP Score? 2026 Grade-Level Answers for Parents',
+    shortTitle: 'Good NWEA MAP Score by Grade 2026: RIT Benchmarks for Math & Reading',
     description:
       'A good MAP score depends on grade. Grade 3 Math: strong = RIT 199 (75th pct), gifted = 208 (90th). Grade 5: strong = 216, gifted = 225. Grade 7: strong = 226, gifted = 233. Full K–10 tables for Math and Reading.',
     tldr: 'A "good" MAP RIT score is grade-relative: RIT 220 in Math is extraordinary for a 3rd grader (≈99th percentile) but below average for an 8th grader. For Math, a strong score (75th percentile) is approximately RIT 199 at Grade 3 and RIT 226 at Grade 7. The 90th percentile in any subject for any grade typically triggers gifted programme screening in most US districts.',

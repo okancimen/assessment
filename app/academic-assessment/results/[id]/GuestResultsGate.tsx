@@ -1,8 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { SUBJECT_LABELS } from '@/types'
+import { trackEvent } from '@/lib/analytics'
 
 type SubjectResult = {
   standardized_score: number
@@ -24,6 +25,10 @@ export default function GuestResultsGate({ assessmentId, guestToken, childName, 
   const [email, setEmail]     = useState('')
   const [state, setState]     = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
 
+  useEffect(() => {
+    trackEvent('guest_results_viewed', { label: assessmentId })
+  }, [assessmentId])
+
   async function handleEmail(e: React.FormEvent) {
     e.preventDefault()
     if (!email) return
@@ -34,6 +39,7 @@ export default function GuestResultsGate({ assessmentId, guestToken, childName, 
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, assessmentId, guestToken }),
       })
+      if (res.ok) trackEvent('guest_email_report', { label: assessmentId })
       setState(res.ok ? 'sent' : 'error')
     } catch {
       setState('error')
@@ -133,12 +139,14 @@ export default function GuestResultsGate({ assessmentId, guestToken, childName, 
         <div className="flex flex-col sm:flex-row gap-2 w-full max-w-xs">
           <Link
             href={`/auth/register?redirect=${encodeURIComponent(claimUrl)}`}
+            onClick={() => trackEvent('guest_signup_cta', { label: assessmentId })}
             className="flex-1 bg-[#4F46E5] hover:bg-indigo-700 text-white font-bold text-sm px-5 py-3 rounded-xl transition-colors text-center"
           >
             Create Free Account
           </Link>
           <Link
             href={`/auth/login?redirect=${encodeURIComponent(claimUrl)}`}
+            onClick={() => trackEvent('guest_signin_cta', { label: assessmentId })}
             className="flex-1 border border-[#d2d2d7] text-[#1d1d1f] font-semibold text-sm px-5 py-3 rounded-xl hover:bg-[#f5f5f7] transition-colors text-center"
           >
             Sign In

@@ -7,6 +7,7 @@ import ProgressBar from '@/components/assessment/ProgressBar'
 import QuestionCard from '@/components/assessment/QuestionCard'
 import Button from '@/components/ui/Button'
 import { getScoreLabel, getScoreColor } from '@/lib/assessment/adaptive'
+import { trackEvent } from '@/lib/analytics'
 
 
 // ── Loading screen (between questions) ────────────────────────────────────────
@@ -380,6 +381,12 @@ export default function AssessmentClient({ assessmentId, urlGuestToken, loggedIn
       setError(result.message)
       setPhase('error')
     } else if (result.type === 'break') {
+      if (result.score) {
+        trackEvent('assessment_subject_complete', {
+          label: result.score.completedSubject,
+          standardized_score: result.score.standardized,
+        })
+      }
       setSubjectBreak(result.nextSubject)
       setBreakScore(result.score)
       setPhase('break')

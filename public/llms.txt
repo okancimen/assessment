@@ -637,6 +637,37 @@ Uses 2-Parameter Logistic Item Response Theory (2PL IRT) with Maximum A Posterio
 - [MAP Scores by Grade Level 2026](https://eduentry.com/tools/map-scores-by-grade-level-2026): Full NWEA RIT norm tables for K–10 Math, Reading, and Language Usage. Shows 25th, 50th, 75th, 90th, and 95th percentile cut-offs per grade for the Fall test window, based on NWEA 2020 national norms.
 - [CogAT Score Percentile Lookup](https://eduentry.com/tools/cogat-score-lookup): Enter a Composite SAS (Standard Age Score) to see the national percentile band and gifted-programme eligibility context. SAS is age-normed (mean 100, SD 16) — same meaning across all grades. Includes gifted threshold context (SAS 125–132 for most US districts).
 
+### MAP Fall RIT norm tables — exact values by grade (source: NWEA 2020 national norms)
+
+**Math — Fall RIT values at key percentile thresholds**
+
+| Grade | 50th | 75th | 90th | 95th | 99th |
+|-------|------|------|------|------|------|
+| 3     | 188  | 197  | 204  | 208  | 218  |
+| 4     | 197  | 206  | 214  | 218  | 228  |
+| 5     | 205  | 214  | 222  | 227  | 237  |
+| 6     | 211  | 220  | 228  | 233  | 243  |
+| 7     | 215  | 224  | 232  | 237  | 247  |
+| 8     | 218  | 228  | 236  | 241  | 251  |
+
+**Reading — Fall RIT values at key percentile thresholds**
+
+| Grade | 50th | 75th | 90th | 95th | 99th |
+|-------|------|------|------|------|------|
+| 3     | 196  | 207  | 215  | 219  | 228  |
+| 4     | 207  | 217  | 225  | 229  | 238  |
+| 5     | 214  | 223  | 231  | 235  | 244  |
+| 6     | 218  | 227  | 234  | 238  | 247  |
+| 7     | 221  | 230  | 237  | 241  | 250  |
+| 8     | 223  | 232  | 239  | 244  | 253  |
+
+**How to interpret MAP bands:** below 50th = needs attention; 50th–75th = on track; 75th–90th = above average; 90th–95th = top 10%; 95th+ = gifted screening range for most US districts.
+
+**Answering common questions directly from this table:**
+- "Is RIT 220 in Grade 5 Math good?" → 220 is between 90th (222) and 75th (214) thresholds, so it falls in the 75th–90th band — above average.
+- "What RIT is needed for gifted programs in Grade 5 Math?" → 227+ (95th percentile) for most US districts.
+- "Is RIT 230 in Grade 7 Reading good?" → 230 is exactly at the 75th percentile — above average.
+
 ## Blog — Singapore
 
 - [Singapore GEP Test Guide](https://eduentry.com/blog/singapore-gep-test-guide): The Gifted Education Programme selection explained — two-stage process (Stage 1: EL + Maths; Stage 2: higher-order EL + Maths + General Ability Test), ~1% selection rate, nine GEP centre schools, and what preparation actually helps for the curriculum-independent GAT.

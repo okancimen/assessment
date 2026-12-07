@@ -2812,8 +2812,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
     slug: 'ib-diploma-nedir-turkiye-universite-avantaji',
     title: 'IB Diploma Nedir? Türkiye\'de IB Okulları, MYP vs DP ve Üniversite Avantajı',
-    shortTitle: 'IB Diploma Rehberi: Türkiye\'de IB Okulları ve Üniversite Avantajı',
-    description: 'IB Diploma programı nedir, MYP\'den farkı ne, Türkiye\'de hangi okullar IB veriyor? Oxford, ABD ve Hollanda üniversitelerine başvuruda IB avantajı, A-Level ile karşılaştırma, maliyetler ve çocuğunuzun IB\'ye hazır olup olmadığını nasıl anlarsınız.',
+    shortTitle: 'IB Diploma Türkiye 2026: Okullar, Maliyetler ve Oxford Avantajı',
+    description: 'Türkiye\'de 20\'den fazla IB okulu var — Robert Kolej, Hisar, Enka, TED Ankara. IB Diploma ile Oxford, Ivy League ve Hollanda üniversitelerine başvuruda somut avantajlar, A-Level ile tam karşılaştırma ve çocuğunuzun IB\'ye hazır olup olmadığının testi.',
     tldr: 'IB Diploma Programı (DP), 16–19 yaş için iki yıllık, 6 ders + Genişletilmiş Deneme + Bilgi Teorisi + CAS\'tan oluşan uluslararası bir müfredattır. Türkiye\'den Oxford, Cambridge, ABD Ivy League ve Hollanda üniversitelerine en doğrudan yolu açar. Türkiye\'de Robert Kolej, Hisar School, Enka Schools, TED Ankara Koleji ve Bilkent Lab School dahil 20\'den fazla IB okulu bulunur. MEB diplomasından temel farkı: ezber değil eleştirel düşünce, ulusal sınav değil uluslararası tanınma. Bu rehber PYP/MYP/DP farkını, MEB ve A-Level\'larla karşılaştırmayı, üniversite avantajlarını, Türkiye\'deki okul listesini ve çocuğunuzun hazır olup olmadığını nasıl anlayacağınızı kapsar.',
     date: '2026-11-22',
     dateModified: '2026-11-22',

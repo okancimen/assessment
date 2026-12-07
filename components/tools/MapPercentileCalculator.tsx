@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { NWEA_MATH_FALL, NWEA_READING_FALL, classifyRit } from '@/lib/nwea-rit-data'
+import { trackEvent } from '@/lib/analytics'
 
 type Subject = 'math' | 'reading'
 
@@ -124,6 +125,7 @@ export default function MapPercentileCalculator() {
           </div>
           <Link
             href="/academic-assessment"
+            onClick={() => trackEvent('cta_click', { label: 'map_calculator_result' })}
             className="shrink-0 bg-white text-indigo-600 font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors whitespace-nowrap"
           >
             Start free assessment →

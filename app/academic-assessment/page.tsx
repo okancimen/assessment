@@ -202,7 +202,7 @@ export default function AcademicAssessmentPage() {
             <span className="text-[#4F46E5]">Stands Academically</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            An adaptive assessment covering English, Maths, Verbal &amp; Non-Verbal Reasoning — scored on the same standardised scale used by UK selective schools. No account needed, and your progress saves as you go.
+            Start with one subject — takes about 8 minutes. English, Maths, Verbal &amp; Non-Verbal Reasoning, each scored on the same standardised scale used by UK selective schools. No account needed, and your progress saves as you go.
           </p>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-[#6e6e73] mb-5">
             {['Free · no account needed', 'Instant standardised score', 'Pause & resume anytime', 'Ages 6–20'].map((t) => (
