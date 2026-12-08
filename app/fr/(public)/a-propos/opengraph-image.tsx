@@ -1,6 +1,5 @@
 import { ImageResponse } from 'next/og'
 
-export const runtime = 'edge'
 export const alt = 'À propos d\'Eduentry — Évaluation académique gratuite pour les enfants'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'

@@ -1,6 +1,5 @@
 import { ImageResponse } from 'next/og'
 
-export const runtime = 'edge'
 export const alt = 'Metodología de evaluación — Cómo funciona Eduentry'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
