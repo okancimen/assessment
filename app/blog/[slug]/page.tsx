@@ -262,6 +262,65 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       }
     : null
 
+  // Dataset schema for posts that are primarily reference-data tables.
+  // Signals to LLMs and AI crawlers that this page is a citable data source.
+  const DATASET_POSTS: Record<string, { name: string; description: string; keywords: string[]; url: string }> = {
+    'nwea-map-percentile-chart-2026': {
+      name: 'NWEA MAP RIT Percentile Norms — Fall 2026 (K–10)',
+      description: 'Grade-by-grade NWEA MAP Growth RIT score benchmarks for Math and Reading, Fall 2026. Percentile cut-offs at 25th, 50th, 75th, and 90th for grades K–10 based on NWEA 2020 national norms.',
+      keywords: ['NWEA MAP', 'RIT score', 'percentile', 'MAP Growth norms', 'gifted screening', 'K-10 benchmarks'],
+      url: `${BASE_URL}/api/data/map-norms`,
+    },
+    'cat4-scores-by-age-2026': {
+      name: 'CAT4 Standard Age Score (SAS) Norms — 2026',
+      description: 'CAT4 SAS to stanine to percentile lookup table, age-normalised. Covers all stanine bands (1–9), UAE and UK admissions thresholds, and four-battery breakdowns for Verbal, Quantitative, Non-Verbal, and Spatial Reasoning.',
+      keywords: ['CAT4', 'SAS score', 'stanine', 'percentile', 'GL Assessment', 'UAE gifted', 'UK schools'],
+      url: `${BASE_URL}/api/data/cat4-norms`,
+    },
+    'cogat-scores-explained': {
+      name: 'CogAT Composite SAS Percentile Reference — 2026',
+      description: 'CogAT Standard Age Score (SAS) to percentile conversion table (SD 16). Gifted programme thresholds for US school districts. SAS 100 = 50th percentile; SAS 125 = 95th percentile.',
+      keywords: ['CogAT', 'SAS', 'percentile', 'gifted', 'standard age score', 'SD 16'],
+      url: `${BASE_URL}/api/data/cogat-norms`,
+    },
+    'what-is-a-good-nwea-map-score': {
+      name: 'NWEA MAP RIT Score Benchmarks by Grade — 2026',
+      description: 'Grade-relative MAP RIT benchmarks (grades K–10) explaining what constitutes average, above average, and gifted-range scores for each grade level in Math and Reading.',
+      keywords: ['NWEA MAP', 'good MAP score', 'RIT benchmark', 'grade level', 'gifted range'],
+      url: `${BASE_URL}/api/data/map-norms`,
+    },
+    'nwea-map-scores-explained': {
+      name: 'NWEA MAP RIT Score Interpretation Table — 2026',
+      description: 'NWEA MAP RIT average scores by grade and percentile band for Math and Reading, with gifted programme cut-off context.',
+      keywords: ['NWEA MAP scores', 'RIT score', 'MAP average', 'percentile chart', 'grade 3', 'grade 5', 'grade 8'],
+      url: `${BASE_URL}/api/data/map-norms`,
+    },
+    'wisc-v-scores-explained': {
+      name: 'WISC-V Full Scale IQ (FSIQ) Percentile Reference',
+      description: 'WISC-V FSIQ score bands and percentile equivalents. Standard score (mean 100, SD 15) to classification: Average (90–109), High Average (110–119), Superior (120–129), Very Superior (130+).',
+      keywords: ['WISC-V', 'FSIQ', 'IQ score', 'percentile', 'gifted', 'SD 15'],
+      url: `${BASE_URL}/blog/wisc-v-scores-explained`,
+    },
+  }
+
+  const datasetMeta = DATASET_POSTS[slug]
+  const datasetSchema = datasetMeta
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'Dataset',
+        '@id': `${url}#dataset`,
+        name: datasetMeta.name,
+        description: datasetMeta.description,
+        keywords: datasetMeta.keywords,
+        url: datasetMeta.url,
+        isPartOf: { '@id': `${url}#article` },
+        publisher: { '@id': 'https://eduentry.com/#organization' },
+        dateModified: post.dateModified ?? post.date,
+        license: 'https://creativecommons.org/licenses/by/4.0/',
+        isAccessibleForFree: true,
+      }
+    : null
+
   return (
     <div className="min-h-screen bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
@@ -269,6 +328,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
       {reviewSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />}
+      {datasetSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetSchema) }} />}
 
       <PublicNav />
 
