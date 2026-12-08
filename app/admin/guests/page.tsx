@@ -52,9 +52,9 @@ export default async function AdminGuestsPage() {
   const db = createAdminClient()
 
   const [guestAssessmentsResult, guestPersonalityResult, guestAcademicAll, guestPersonalityAll] = await Promise.all([
-    // Embed session data to avoid a separate .in() query that can fail with hundreds of UUIDs (URL length limit)
+    // Fetch without session embed — embed was silently returning empty; session joined separately below
     db.from('assessments')
-      .select('id, guest_name, guest_age, guest_country, guest_city, guest_email, reminder_sent_at, assessment_type, status, created_at, assessment_sessions(completed_subjects, question_index)')
+      .select('id, guest_name, guest_age, guest_country, guest_city, guest_email, reminder_sent_at, assessment_type, status, created_at')
       .not('guest_token', 'is', null)
       .is('child_id', null)
       .order('created_at', { ascending: false })
@@ -81,12 +81,22 @@ export default async function AdminGuestsPage() {
   const academicRows = guestAssessmentsResult.data ?? []
   const personalityRows = guestPersonalityResult.data ?? []
 
-  type SessionRow = { completed_subjects: string[] | null; question_index: number | null }
+  // Fetch sessions separately — the PostgREST embed for assessment_sessions was returning
+  // empty arrays despite valid sessions existing (likely a missing FK hint in the schema cache).
+  const academicIds = academicRows.map((r) => r.id)
+  const { data: sessionRows } = academicIds.length > 0
+    ? await db.from('assessment_sessions')
+        .select('assessment_id, completed_subjects, question_index')
+        .in('assessment_id', academicIds)
+    : { data: [] }
+  const sessionMap = new Map(
+    (sessionRows ?? []).map((s) => [s.assessment_id, s as { assessment_id: string; completed_subjects: string[] | null; question_index: number | null }])
+  )
+
   type AnswerRow  = { assessment_id: string }
 
   const academicGuests: GuestRow[] = academicRows.map((g) => {
-    const sessions = (g as unknown as { assessment_sessions: SessionRow[] }).assessment_sessions
-    const session  = Array.isArray(sessions) && sessions.length > 0 ? sessions[0] : undefined
+    const session = sessionMap.get(g.id)
     return {
       id: g.id,
       guest_name: g.guest_name,
