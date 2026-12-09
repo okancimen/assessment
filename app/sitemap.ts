@@ -127,6 +127,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/demo`,            lastModified: '2026-06-29', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/tools/nwea-rit-calculator`, lastModified: '2026-10-13', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/tools/map-percentile-calculator`, lastModified: '2026-10-20', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/tools/map-scores-by-grade-level-2026`, lastModified: '2026-12-07', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/tools/cogat-score-lookup`, lastModified: '2026-11-13', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/sample-report`,   lastModified: '2026-10-04', changeFrequency: 'monthly', priority: 0.8, alternates: SAMPLE_REPORT_ALTERNATES },
     { url: `${BASE}/sample-report/personality`, lastModified: '2026-10-13', changeFrequency: 'monthly', priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
@@ -319,7 +321,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/tr/kisilik-degerlendirmesi`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
     { url: `${BASE}/tr/akademik-degerlendirme`, lastModified: '2026-10-11', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
     { url: `${BASE}/tr/kisilik-ornek-rapor`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
-    { url: `${BASE}/tr/staj`, lastModified: '2026-11-10', changeFrequency: 'monthly' as const, priority: 0.8 },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.tr}`,
       lastModified: '2026-10-04',
