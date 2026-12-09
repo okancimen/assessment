@@ -83,6 +83,70 @@ const FAQ_SCHEMA = {
   })),
 }
 
+function SasBandsChart() {
+  const MIN = 85, MAX = 140, RANGE = MAX - MIN
+  const W = 640, CHART_W = W, BAR_H = 44, TOP = 36, BOTTOM = 26, H = TOP + BAR_H + BOTTOM
+
+  const toX = (s: number) => (Math.max(MIN, Math.min(s, MAX)) - MIN) / RANGE * CHART_W
+  const bandW = (from: number, to: number) => toX(Math.min(to, MAX)) - toX(Math.max(from, MIN))
+
+  const bands = [
+    { from: MIN, to: 99,  label: 'Below average', short: 'Below avg',  fill: '#e5e7eb', text: '#6b7280' },
+    { from: 100, to: 105, label: 'Average',        short: 'Average',   fill: '#bfdbfe', text: '#1e40af' },
+    { from: 106, to: 110, label: 'Kent range',     short: 'Kent',      fill: '#93c5fd', text: '#1e40af' },
+    { from: 111, to: 114, label: 'Borderline',     short: '±',         fill: '#818cf8', text: 'white'   },
+    { from: 115, to: 120, label: 'Selective',      short: 'Select.',   fill: '#7c3aed', text: 'white'   },
+    { from: 121, to: 129, label: 'Bucks / Herts',  short: 'Bucks+',   fill: '#5b21b6', text: 'white'   },
+    { from: 130, to: MAX, label: 'Super-selective', short: 'Top 2%',   fill: '#059669', text: 'white'   },
+  ]
+
+  const ticks = [100, 111, 115, 121, 130]
+
+  const ariaLabel = 'SAS score bands: below 100 is below average; 106–110 is Kent-range; 111–114 is borderline for most grammar schools; 115–120 is competitive; 121+ meets Buckinghamshire / highly selective thresholds; 130+ is top 2% super-selective.'
+
+  return (
+    <figure className="my-5 rounded-xl border border-[#d2d2d7] bg-white p-3 sm:p-4">
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={ariaLabel} className="w-full">
+        <title>11+ SAS Score Bands — Grammar School Thresholds 2026</title>
+        {bands.map((b) => {
+          const x1 = toX(b.from), w = bandW(b.from, b.to + 1), cx = x1 + w / 2
+          return (
+            <g key={b.from}>
+              <rect x={x1} y={TOP} width={w} height={BAR_H} fill={b.fill} />
+              {/* label above bar when wide enough */}
+              {w >= 55 && (
+                <text x={cx} y={TOP - 8} textAnchor="middle" fontSize={10} fill="#374151" fontWeight="600">
+                  {w >= 85 ? b.label : b.short}
+                </text>
+              )}
+              {/* in-bar label for narrow bands */}
+              {w < 55 && w >= 24 && (
+                <text x={cx} y={TOP + BAR_H / 2 + 4} textAnchor="middle" fontSize={9} fill={b.text} fontWeight="700">{b.short}</text>
+              )}
+            </g>
+          )
+        })}
+        {/* threshold tick marks */}
+        {ticks.map(s => {
+          const x = toX(s)
+          return (
+            <g key={s}>
+              <line x1={x} y1={TOP - 2} x2={x} y2={TOP + BAR_H + 8} stroke="#6b7280" strokeWidth={1} strokeDasharray="3,2" />
+              <text x={x} y={TOP + BAR_H + 20} textAnchor="middle" fontSize={10} fill="#374151" fontWeight="500">{s}</text>
+            </g>
+          )
+        })}
+        {/* scale end labels */}
+        <text x={toX(MIN) + 2} y={TOP + BAR_H + 20} textAnchor="start" fontSize={10} fill="#9ca3af">{MIN}</text>
+        <text x={toX(MAX) - 2} y={TOP + BAR_H + 20} textAnchor="end"   fontSize={10} fill="#9ca3af">{MAX}</text>
+      </svg>
+      <figcaption className="text-xs text-center text-[#6e6e73] mt-2">
+        11+ SAS scale (GL Assessment · mean 100 · SD 15) · Key thresholds: 111 most areas · 121 Buckinghamshire · 130+ super-selective
+      </figcaption>
+    </figure>
+  )
+}
+
 export default function ElevenPlusSasCheckerPage() {
   return (
     <div className="min-h-screen bg-[#f5f5f7]">
@@ -126,6 +190,13 @@ export default function ElevenPlusSasCheckerPage() {
         <div className="mb-12">
           <ElevenPlusSasChecker />
         </div>
+
+        {/* SAS bands visual chart */}
+        <section className="mb-12">
+          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-2">SAS score bands at a glance</h2>
+          <p className="text-sm text-[#6e6e73] mb-4">Where your child&rsquo;s score sits relative to grammar school thresholds</p>
+          <SasBandsChart />
+        </section>
 
         {/* SAS → Percentile table */}
         <section className="mb-12">

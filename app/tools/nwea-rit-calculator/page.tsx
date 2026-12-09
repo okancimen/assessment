@@ -74,6 +74,80 @@ const WEB_APP_SCHEMA = {
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
 }
 
+const MATH_NORMS_G3_G8 = [
+  { grade: 'Grade 3', p25: 180, p50: 188, p75: 199, p90: 208, p95: 213 },
+  { grade: 'Grade 4', p25: 190, p50: 197, p75: 208, p90: 217, p95: 222 },
+  { grade: 'Grade 5', p25: 197, p50: 205, p75: 216, p90: 225, p95: 230 },
+  { grade: 'Grade 6', p25: 203, p50: 211, p75: 222, p90: 231, p95: 236 },
+  { grade: 'Grade 7', p25: 207, p50: 215, p75: 226, p90: 235, p95: 240 },
+  { grade: 'Grade 8', p25: 211, p50: 218, p75: 229, p90: 238, p95: 243 },
+]
+
+function MapRITChart({ rows }: { rows: typeof MATH_NORMS_G3_G8 }) {
+  const minScore = Math.floor(Math.min(...rows.map(r => r.p25)) / 10) * 10 - 5
+  const maxScore = Math.ceil(Math.max(...rows.map(r => r.p95)) / 10) * 10 + 5
+
+  const W = 640, LEFT = 46, RIGHT = 10, TOP = 16, BOTTOM = 28
+  const ROW_H = 30, CHART_W = W - LEFT - RIGHT
+  const H = TOP + rows.length * ROW_H + BOTTOM
+
+  const toX = (v: number) => LEFT + ((v - minScore) / (maxScore - minScore)) * CHART_W
+  const ticks: number[] = []
+  for (let v = Math.ceil((minScore + 1) / 20) * 20; v <= maxScore; v += 20) ticks.push(v)
+
+  const shortGrade = (g: string) => g.replace('Grade ', 'G')
+
+  const ariaDesc = rows.map(r => `${r.grade}: avg ${r.p50}, 75th pct ${r.p75}, 90th pct ${r.p90}`).join('; ')
+
+  return (
+    <figure className="rounded-2xl border border-[#d2d2d7] bg-white p-4">
+      <svg viewBox={`0 0 ${W} ${H}`} role="img"
+        aria-label={`NWEA MAP Math RIT score percentile chart by grade, Fall 2026. ${ariaDesc}.`}
+        className="w-full"
+      >
+        <title>NWEA MAP Math RIT Scores by Grade — Percentile Bands Fall 2026</title>
+        {ticks.map(v => (
+          <line key={v} x1={toX(v)} y1={TOP} x2={toX(v)} y2={TOP + rows.length * ROW_H} stroke="#f3f4f6" strokeWidth={1} />
+        ))}
+        {rows.map((r, i) => {
+          const y = TOP + i * ROW_H
+          const barH = 18, barY = y + (ROW_H - barH) / 2
+          const p50x = toX(r.p50), p75x = toX(r.p75), indigoW = p75x - p50x
+          return (
+            <g key={r.grade}>
+              {i % 2 === 1 && <rect x={LEFT} y={y} width={CHART_W} height={ROW_H} fill="#f9fafb" />}
+              <text x={LEFT - 6} y={y + ROW_H / 2 + 4} textAnchor="end" fontSize={12} fill="#374151" fontWeight="500">
+                {shortGrade(r.grade)}
+              </text>
+              <rect x={toX(r.p25)} y={barY} width={p50x - toX(r.p25)} height={barH} fill="#bfdbfe" rx={3} />
+              <rect x={p50x} y={barY} width={p75x - p50x} height={barH} fill="#818cf8" rx={3} />
+              <rect x={p75x} y={barY} width={toX(r.p90) - p75x} height={barH} fill="#7c3aed" rx={3} />
+              <rect x={toX(r.p90)} y={barY} width={toX(r.p95) - toX(r.p90)} height={barH} fill="#059669" rx={3} />
+              {indigoW >= 22 && (
+                <text x={p50x + indigoW / 2} y={barY + barH / 2 + 4} textAnchor="middle" fontSize={10} fill="white" fontWeight="700">
+                  {r.p50}
+                </text>
+              )}
+            </g>
+          )
+        })}
+        {ticks.map(v => (
+          <text key={v} x={toX(v)} y={H - 10} textAnchor="middle" fontSize={10} fill="#9ca3af">{v}</text>
+        ))}
+      </svg>
+      <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 mt-2 text-xs text-[#6e6e73]">
+        <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-sm bg-blue-200" />25th–50th (below avg)</span>
+        <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-sm bg-indigo-400" />50th–75th (avg → above avg)</span>
+        <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-sm bg-purple-700" />75th–90th (above avg)</span>
+        <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-sm bg-emerald-600" />90th–95th (gifted range)</span>
+      </div>
+      <figcaption className="text-xs text-center text-[#6e6e73] mt-2">
+        Fall Math RIT percentile bands · Grades 3–8 · Numbers show national average (50th percentile) · Source: NWEA 2020 norms
+      </figcaption>
+    </figure>
+  )
+}
+
 export default function NweaRitCalculatorPage() {
   return (
     <div className="min-h-screen bg-[#f5f5f7] flex flex-col">
@@ -92,6 +166,13 @@ export default function NweaRitCalculatorPage() {
         </header>
 
         <NweaRitCalculator />
+
+        {/* Grade benchmark chart */}
+        <section className="space-y-2">
+          <h2 className="text-lg font-bold text-[#1d1d1f]">Fall Math RIT benchmarks by grade</h2>
+          <p className="text-sm text-[#6e6e73]">National averages and percentile bands — NWEA 2020 norms</p>
+          <MapRITChart rows={MATH_NORMS_G3_G8} />
+        </section>
 
         {/* Explainer */}
         <section className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-3">

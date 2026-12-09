@@ -83,6 +83,74 @@ const FAQ_SCHEMA = {
   })),
 }
 
+function Cat4StanineChart() {
+  const MIN = 68, MAX = 140, RANGE = MAX - MIN
+  const W = 640, CHART_W = W, BAR_H = 44, TOP = 36, BOTTOM = 26, H = TOP + BAR_H + BOTTOM
+
+  const toX = (s: number) => (Math.max(MIN, Math.min(s, MAX)) - MIN) / RANGE * CHART_W
+  const bandW = (from: number, to: number) => toX(Math.min(to, MAX)) - toX(Math.max(from, MIN))
+
+  const bands = [
+    { from: MIN, to: 72,  stanine: 1, label: 'St 1', fill: '#e5e7eb', text: '#6b7280' },
+    { from: 73,  to: 80,  stanine: 2, label: 'St 2', fill: '#d1d5db', text: '#374151' },
+    { from: 81,  to: 88,  stanine: 3, label: 'St 3', fill: '#bfdbfe', text: '#1e40af' },
+    { from: 89,  to: 95,  stanine: 4, label: 'St 4', fill: '#93c5fd', text: '#1e40af' },
+    { from: 96,  to: 103, stanine: 5, label: 'St 5', fill: '#60a5fa', text: 'white'   },
+    { from: 104, to: 111, stanine: 6, label: 'St 6', fill: '#818cf8', text: 'white'   },
+    { from: 112, to: 118, stanine: 7, label: 'St 7', fill: '#7c3aed', text: 'white'   },
+    { from: 119, to: 126, stanine: 8, label: 'St 8', fill: '#5b21b6', text: 'white'   },
+    { from: 127, to: MAX, stanine: 9, label: 'St 9', fill: '#059669', text: 'white'   },
+  ]
+
+  const ticks = [73, 89, 96, 112, 119, 127]
+  const ariaLabel = 'CAT4 Composite SAS bands: Stanine 1 (below 73) to Stanine 9 (127+, top 4%). National average is SAS 100, Stanine 5. Gifted identification typically starts at Stanine 7–8.'
+
+  return (
+    <figure className="my-5 rounded-xl border border-[#d2d2d7] bg-white p-3 sm:p-4">
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={ariaLabel} className="w-full">
+        <title>CAT4 Composite SAS — Stanine Bands 2026</title>
+        {bands.map((b) => {
+          const x1 = toX(b.from), w = bandW(b.from, b.to + 1), cx = x1 + w / 2
+          return (
+            <g key={b.stanine}>
+              <rect x={x1} y={TOP} width={w} height={BAR_H} fill={b.fill} />
+              {/* stanine number above bar */}
+              {w >= 20 && (
+                <text x={cx} y={TOP - 8} textAnchor="middle" fontSize={11} fill="#374151" fontWeight="700">
+                  {b.stanine}
+                </text>
+              )}
+              {/* label inside bar if wide enough */}
+              {w >= 32 && (
+                <text x={cx} y={TOP + BAR_H / 2 + 4} textAnchor="middle" fontSize={9} fill={b.text} fontWeight="600">
+                  {b.label}
+                </text>
+              )}
+            </g>
+          )
+        })}
+        {/* tick marks at band boundaries */}
+        {ticks.map(s => {
+          const x = toX(s)
+          return (
+            <g key={s}>
+              <line x1={x} y1={TOP - 2} x2={x} y2={TOP + BAR_H + 8} stroke="#6b7280" strokeWidth={1} strokeDasharray="3,2" />
+              <text x={x} y={TOP + BAR_H + 20} textAnchor="middle" fontSize={10} fill="#374151" fontWeight="500">{s}</text>
+            </g>
+          )
+        })}
+        <text x={toX(MIN) + 2} y={TOP + BAR_H + 20} textAnchor="start" fontSize={10} fill="#9ca3af">{MIN}</text>
+        <text x={toX(MAX) - 2} y={TOP + BAR_H + 20} textAnchor="end"   fontSize={10} fill="#9ca3af">{MAX}</text>
+        {/* "avg" marker at 100 */}
+        <line x1={toX(100)} y1={TOP} x2={toX(100)} y2={TOP + BAR_H} stroke="white" strokeWidth={2} strokeDasharray="4,3" />
+      </svg>
+      <figcaption className="text-xs text-center text-[#6e6e73] mt-2">
+        CAT4 Composite SAS scale · Mean 100 · SD 15 · Stanine 5 = national average · Gifted/G&amp;T: Stanine 7+ · Top 4%: Stanine 9 (SAS 127+)
+      </figcaption>
+    </figure>
+  )
+}
+
 export default function Cat4ScoreLookupPage() {
   return (
     <div className="min-h-screen bg-[#f5f5f7]">
@@ -126,6 +194,13 @@ export default function Cat4ScoreLookupPage() {
         <div className="mb-12">
           <Cat4ScoreLookup />
         </div>
+
+        {/* Stanine bands visual chart */}
+        <section className="mb-12">
+          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-2">CAT4 stanine bands at a glance</h2>
+          <p className="text-sm text-[#6e6e73] mb-4">SAS scale coloured by stanine — where your child&rsquo;s score sits</p>
+          <Cat4StanineChart />
+        </section>
 
         {/* Reference table */}
         <section className="mb-12">
