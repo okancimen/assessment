@@ -9,7 +9,7 @@ import { BLOG_POSTS } from '@/app/blog/posts'
 import CtaLink from '@/components/ui/CtaLink'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Eduentry — Academic, Personality & Internship Assessments for Children' },
+  title: { absolute: 'Eduentry: Free Adaptive Academic & 11+ Assessment (Ages 6–18)' },
   description:
     'See how your child compares internationally — free. Academic benchmark ages 6–17, character strengths profile 6–20, internship readiness 14+. Standardised scores and AI-generated reports, no subscription needed.',
   keywords: [
@@ -37,14 +37,14 @@ export const metadata: Metadata = {
   openGraph: {
     url: 'https://eduentry.com',
     siteName: 'Eduentry',
-    title: 'Eduentry — Academic, Personality & Internship Assessments for Children',
+    title: 'Eduentry: Free Adaptive Academic & 11+ Assessment (Ages 6–18)',
     description:
       'Free adaptive assessments — academic benchmarking (ages 6–17), VIA character strengths personality assessment (ages 6–20), and internship readiness (14+). AI-powered reports, free forever.',
     images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Eduentry — Academic Assessment & Internship Readiness Platform' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Eduentry — Academic, Personality & Internship Assessments for Children',
+    title: 'Eduentry: Free Adaptive Academic & 11+ Assessment (Ages 6–18)',
     description: 'Free adaptive assessments — academic benchmarking (ages 6–17), VIA character strengths (ages 6–20), and internship readiness (14+). AI-powered reports, free forever.',
     images: ['/opengraph-image'],
   },

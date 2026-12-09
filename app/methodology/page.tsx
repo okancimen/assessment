@@ -3,21 +3,23 @@ import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
 import CtaLink from '@/components/ui/CtaLink'
+import { AUTHOR_SCHEMA } from '@/components/blog/Author'
+import { REVIEWER_SCHEMA, ReviewedByStamp, ReviewedByBox } from '@/components/blog/ReviewedBy'
 
 export const metadata: Metadata = {
-  title: 'Assessment Methodology: How It Works',
+  title: '2PL IRT Adaptive Testing Methodology — How Eduentry Scores Work',
   description: 'How Eduentry uses 2PL Item Response Theory and MAP estimation to produce standardised academic scores for children aged 6–17, benchmarked internationally.',
   keywords: 'Item Response Theory children, IRT adaptive assessment, standardised score children, MAP estimation, educational benchmarking methodology, adaptive testing UK',
   alternates: { canonical: 'https://eduentry.com/methodology', languages: { 'en-GB': 'https://eduentry.com/methodology', es: 'https://eduentry.com/es/metodologia', tr: 'https://eduentry.com/tr/metodoloji', fr: 'https://eduentry.com/fr/methodologie', ar: 'https://eduentry.com/ar/manhajiyya', ru: 'https://eduentry.com/ru/metodologiya', zh: 'https://eduentry.com/zh/fangfalun', 'x-default': 'https://eduentry.com/methodology' } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
-    title: 'How Eduentry Works — IRT Adaptive Assessment Methodology',
+    title: '2PL IRT Adaptive Testing Methodology — How Eduentry Scores Work',
     description: '2PL Item Response Theory, MAP estimation, standardised scoring (mean 100, SD 15) and international benchmarking against UK National Curriculum, PISA, US and IB frameworks.',
     url: 'https://eduentry.com/methodology',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'How Eduentry Works — IRT Adaptive Assessment Methodology',
+    title: '2PL IRT Adaptive Testing Methodology — How Eduentry Scores Work',
     description: '2PL Item Response Theory, MAP estimation and international benchmarking against UK, PISA, US and IB frameworks. Ages 6–17.',
     images: ['https://eduentry.com/methodology/opengraph-image'],
   },
@@ -34,18 +36,21 @@ const BREADCRUMB_SCHEMA = {
 
 const METHODOLOGY_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: 'Eduentry Assessment Methodology',
-  description: 'Technical explanation of how Eduentry uses Item Response Theory to produce standardised academic scores and international percentile rankings for children aged 6–17.',
+  '@type': 'TechArticle',
+  headline: '2PL IRT Adaptive Testing Methodology — How Eduentry Scores Work',
+  description: 'Technical explanation of how Eduentry uses 2-Parameter Logistic Item Response Theory and MAP estimation to produce standardised academic scores and international percentile rankings for children aged 6–17.',
   url: 'https://eduentry.com/methodology',
   datePublished: '2026-01-01',
-  dateModified: '2026-06-01',
+  dateModified: '2026-12-09',
   image: 'https://eduentry.com/methodology/opengraph-image',
-  author: { '@id': 'https://eduentry.com/#organization' },
+  author: { '@id': 'https://eduentry.com/about#ozlem-cimen' },
+  reviewer: { '@id': 'https://eduentry.com/about#assessment-methodology-team' },
   publisher: { '@id': 'https://eduentry.com/#organization' },
   about: [
     { '@type': 'Thing', name: 'Item Response Theory' },
+    { '@type': 'Thing', name: '2-Parameter Logistic IRT Model' },
     { '@type': 'Thing', name: 'Adaptive Testing' },
+    { '@type': 'Thing', name: 'Maximum A Posteriori Estimation' },
     { '@type': 'Thing', name: 'Standardised Scoring' },
     { '@type': 'Thing', name: 'International Academic Benchmarking' },
   ],
@@ -89,6 +94,8 @@ export default function MethodologyPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(METHODOLOGY_SCHEMA) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(METHODOLOGY_FAQ_SCHEMA) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(AUTHOR_SCHEMA) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(REVIEWER_SCHEMA) }} />
 
       <PublicNav />
 
@@ -96,11 +103,26 @@ export default function MethodologyPage() {
         <div className="mb-12">
           <p className="text-sm font-semibold text-indigo-600 uppercase tracking-wide mb-3">Methodology</p>
           <h1 className="text-4xl font-bold text-gray-900 mb-4">How Eduentry&rsquo;s Adaptive Assessment Works</h1>
-          <p className="text-xl text-gray-500 leading-relaxed">
+          <p className="text-xl text-gray-500 leading-relaxed mb-6">
             Eduentry uses the same psychometric methodology as professional cognitive assessments —
             Item Response Theory with adaptive questioning — to produce accurate, internationally
             comparable scores for children aged 6–17.
           </p>
+          <div className="flex flex-col sm:flex-row gap-3 sm:items-center">
+            <div className="flex items-center gap-2 text-xs text-gray-500">
+              <picture className="flex-shrink-0">
+                <source srcSet="/authors/ozlem-cimen-160.webp" type="image/webp" />
+                <img src="/authors/ozlem-cimen-160.jpg" alt="Özlem Çimen" width={24} height={24} className="w-6 h-6 rounded-full object-cover object-top" />
+              </picture>
+              <span>
+                Written by <a href="https://eduentry.com/about#ozlem-cimen" rel="author" className="font-semibold text-gray-700 hover:text-indigo-700">Özlem Çimen</a>
+                <span className="text-gray-400 mx-1">·</span>
+                International Education Consultant
+              </span>
+            </div>
+            <span className="hidden sm:block text-gray-200">|</span>
+            <ReviewedByStamp />
+          </div>
         </div>
 
         <div className="prose prose-gray max-w-none space-y-12">
@@ -434,8 +456,13 @@ export default function MethodologyPage() {
 
         </div>
 
-        {/* Further reading */}
+        {/* E-E-A-T: Reviewer bio */}
         <div className="mt-16 mb-10">
+          <ReviewedByBox />
+        </div>
+
+        {/* Further reading */}
+        <div className="mt-10 mb-10">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">From the blog</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[

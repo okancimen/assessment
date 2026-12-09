@@ -82,6 +82,24 @@ export function AuthorName() {
   )
 }
 
+// Compact single-line byline for guides (not blog posts)
+export function AuthorByline() {
+  return (
+    <div className="flex items-center gap-2 text-xs text-gray-500">
+      <picture className="flex-shrink-0">
+        <source srcSet="/authors/ozlem-cimen-160.webp" type="image/webp" />
+        <img src="/authors/ozlem-cimen-160.jpg" alt="Özlem Çimen" width={24} height={24} className="w-6 h-6 rounded-full object-cover object-top" />
+      </picture>
+      <span>
+        Written by{' '}
+        <a href={PROFILE_URL} rel="author" className="font-semibold text-gray-700 hover:text-indigo-700">Özlem Çimen</a>
+        <span className="text-gray-400 mx-1">·</span>
+        International Education Consultant
+      </span>
+    </div>
+  )
+}
+
 export function AuthorBox({ locale }: { locale: Locale }) {
   const t = TEXT[locale]
   return (

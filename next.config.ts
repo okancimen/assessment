@@ -38,6 +38,9 @@ const nextConfig: NextConfig = {
       // Explicit blog post redirect — belt-and-suspenders over the host-conditional catch-all below
       // (covers cases where Plesk doesn't forward Host: eduentry.ai exactly)
       { source: '/blog/what-is-a-standardised-score', has: [{ type: 'host', value: 'eduentry.ai' }], destination: 'https://eduentry.com/blog/what-is-a-standardised-score', permanent: true },
+      // Pillar hub migrations: old flat URLs → nested silos
+      { source: '/11-plus-sas-scores', destination: '/11-plus/sas-scores', permanent: true },
+      { source: '/tools/cogat-score-lookup', destination: '/us/cogat-score-lookup', permanent: true },
       { source: '/internship/assessment/:id/question', destination: '/assessment/:id/question', permanent: true },
       { source: '/internship/assessment/:id/complete', destination: '/assessment/:id/complete', permanent: true },
       { source: '/internship/results/:id',             destination: '/assessment/:id/results',  permanent: true },

@@ -6,7 +6,7 @@ import PublicFooter from '@/components/layout/PublicFooter'
 import CtaLink from '@/components/ui/CtaLink'
 
 export const metadata: Metadata = {
-  title: 'Free 11+ Practice Tests with Instant SAS Scores',
+  title: 'Free 11+ Practice Test with Instant SAS Score & Percentile | Eduentry',
   description: 'Free adaptive 11+ practice tests in verbal and non-verbal reasoning, English and maths, with instant standardised scores on the GL Assessment scale.',
   keywords: '11 plus practice test free, 11+ verbal reasoning test, 11+ non-verbal reasoning free, free 11 plus test online, grammar school entrance test free, 11+ preparation UK, 11+ standardised score',
   alternates: { canonical: 'https://eduentry.com/11-plus', languages: { 'en-GB': 'https://eduentry.com/11-plus', 'x-default': 'https://eduentry.com/11-plus' } },
@@ -478,9 +478,47 @@ export default function ElevenPlusPage() {
           </div>
         </section>
 
+        {/* 11+ hub child pages */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">11+ preparation guides</h2>
+          <p className="text-gray-500 mb-6">Deep dives into every aspect of 11+ preparation.</p>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {[
+              { href: '/11-plus/sas-scores', title: 'SAS Scores Explained', desc: 'What 111, 115, 121 and 130 mean — full percentile table', accent: 'text-indigo-600', border: 'border-indigo-100' },
+              { href: '/11-plus/gl-vs-cem', title: 'GL Assessment vs CEM', desc: 'Which provider tests your area, format and timing differences', accent: 'text-indigo-600', border: 'border-indigo-100' },
+              { href: '/11-plus/verbal-reasoning', title: 'Verbal Reasoning Guide', desc: 'All question types, scoring, and preparation strategy', accent: 'text-indigo-600', border: 'border-indigo-100' },
+              { href: '/11-plus/non-verbal-reasoning', title: 'Non-Verbal Reasoning Guide', desc: 'Patterns, matrices, rotation — how to practise and score', accent: 'text-indigo-600', border: 'border-indigo-100' },
+            ].map(({ href, title, desc, accent, border }) => (
+              <Link key={href} href={href} className={`border ${border} rounded-2xl p-5 hover:shadow-sm transition-all`}>
+                <div className={`text-xs font-semibold mb-1 ${accent}`}>11+ Guide</div>
+                <div className="font-bold text-gray-900 mb-1">{title}</div>
+                <div className="text-sm text-gray-500">{desc}</div>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* 11+ tools */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">Free 11+ score tools</h2>
+          <p className="text-gray-500 mb-5">Interactive calculators to interpret your child&rsquo;s results instantly.</p>
+          <div className="grid sm:grid-cols-2 gap-4">
+            <Link href="/tools/11-plus-sas-checker" className="border border-purple-100 rounded-2xl p-5 hover:border-purple-300 hover:shadow-sm transition-all bg-purple-50/40">
+              <div className="text-xs font-semibold mb-1 text-purple-600">Free tool</div>
+              <div className="font-bold text-gray-900 mb-1">11+ SAS Score Checker</div>
+              <div className="text-sm text-gray-500">Enter a GL Assessment SAS to see the percentile and whether it clears grammar school cut-offs by region</div>
+            </Link>
+            <Link href="/tools/cat4-score-lookup" className="border border-indigo-100 rounded-2xl p-5 hover:border-indigo-300 hover:shadow-sm transition-all bg-indigo-50/40">
+              <div className="text-xs font-semibold mb-1 text-indigo-600">Free tool</div>
+              <div className="font-bold text-gray-900 mb-1">CAT4 Score Lookup</div>
+              <div className="text-sm text-gray-500">CAT4 Composite SAS → Stanine (1–9) → percentile → school placement meaning (UK &amp; UAE)</div>
+            </Link>
+          </div>
+        </section>
+
         {/* 11+ guides */}
         <section className="mb-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6">11+ guides</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">More 11+ blog guides</h2>
           <ElevenPlusGuideLinks />
         </section>
 
