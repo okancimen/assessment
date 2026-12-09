@@ -30,6 +30,8 @@ const nextConfig: NextConfig = {
       ...BLOG_POSTS_ZH.map(p => ({ source: `/blog/${p.slug}`, destination: `https://eduentry.com/zh/blog/${p.slug}`, permanent: true })),
     ]
     return [
+      // www.eduentry.com → eduentry.com (canonical domain; prevents alternate-with-canonical and redirect errors on www)
+      { source: '/:path*', has: [{ type: 'host', value: 'www.eduentry.com' }], destination: 'https://eduentry.com/:path*', permanent: true },
       // www.eduentry.ai → eduentry.ai (no www virtual host configured; return 5xx without this)
       { source: '/:path*', has: [{ type: 'host', value: 'www.eduentry.ai' }], destination: 'https://eduentry.ai/:path*', permanent: true },
       // Old eduentry.ai product URLs (pre-October 2026 site) — redirect to closest equivalents
