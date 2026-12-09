@@ -79,6 +79,7 @@ export default async function InsightPostPage({ params }: Props) {
     datePublished: '2026-10-15',
     dateModified: '2026-10-15',
     inLanguage: 'en',
+    image: { '@type': 'ImageObject', url: 'https://eduentry.ai/opengraph-image', width: 1200, height: 630 },
     keywords: post.tag,
     about: [{ '@type': 'Thing', name: post.tag }],
     isPartOf: { '@id': 'https://eduentry.ai/#website' },
