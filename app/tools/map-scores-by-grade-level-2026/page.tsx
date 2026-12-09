@@ -97,6 +97,121 @@ const LANGUAGE_NORMS = [
   { grade: 'Grade 10', p25: 198, p50: 209, p75: 221, p90: 228, p95: 234 },
 ]
 
+function MapRITChart({ rows, subject }: {
+  rows: { grade: string; p25: number; p50: number; p75: number; p90: number; p95: number }[]
+  subject: string
+}) {
+  const minScore = Math.floor(Math.min(...rows.map(r => r.p25)) / 10) * 10 - 5
+  const maxScore = Math.ceil(Math.max(...rows.map(r => r.p95)) / 10) * 10 + 5
+
+  const W = 640
+  const LEFT = 46
+  const RIGHT = 10
+  const TOP = 16
+  const BOTTOM = 28
+  const ROW_H = 28
+  const CHART_W = W - LEFT - RIGHT
+  const CHART_H = rows.length * ROW_H
+  const H = TOP + CHART_H + BOTTOM
+
+  const toX = (v: number) => LEFT + ((v - minScore) / (maxScore - minScore)) * CHART_W
+
+  const ticks: number[] = []
+  for (let v = Math.ceil((minScore + 1) / 20) * 20; v <= maxScore; v += 20) ticks.push(v)
+
+  const shortGrade = (g: string) => g === 'Kindergarten' ? 'K' : g.replace('Grade ', '')
+
+  const ariaDesc = rows
+    .map(r => `${r.grade}: avg ${r.p50}, 75th percentile ${r.p75}, 90th percentile ${r.p90}`)
+    .join('; ')
+
+  return (
+    <figure className="my-5 rounded-xl border border-gray-100 bg-white p-3 sm:p-4">
+      <svg
+        viewBox={`0 0 ${W} ${H}`}
+        role="img"
+        aria-label={`NWEA MAP ${subject} RIT score percentile chart by grade level, Fall 2026. ${ariaDesc}.`}
+        className="w-full"
+      >
+        <title>{`NWEA MAP ${subject} RIT Scores by Grade Level 2026 — Percentile Ranges`}</title>
+
+        {/* Grid lines */}
+        {ticks.map(v => (
+          <line key={v} x1={toX(v)} y1={TOP} x2={toX(v)} y2={TOP + CHART_H} stroke="#f3f4f6" strokeWidth={1} />
+        ))}
+
+        {rows.map((r, i) => {
+          const y = TOP + i * ROW_H
+          const barH = 16
+          const barY = y + (ROW_H - barH) / 2
+          const p25x = toX(r.p25)
+          const p50x = toX(r.p50)
+          const p75x = toX(r.p75)
+          const p90x = toX(r.p90)
+          const p95x = toX(r.p95)
+          const indigoW = p75x - p50x
+
+          return (
+            <g key={r.grade}>
+              {i % 2 === 1 && (
+                <rect x={LEFT} y={y} width={CHART_W} height={ROW_H} fill="#f9fafb" />
+              )}
+              <text x={LEFT - 6} y={y + ROW_H / 2 + 4} textAnchor="end" fontSize={12} fill="#374151" fontWeight="500">
+                {shortGrade(r.grade)}
+              </text>
+              {/* 25th–50th: below average */}
+              <rect x={p25x} y={barY} width={p50x - p25x} height={barH} fill="#bfdbfe" rx={3} />
+              {/* 50th–75th: average to above average */}
+              <rect x={p50x} y={barY} width={p75x - p50x} height={barH} fill="#818cf8" rx={3} />
+              {/* 75th–90th: above average */}
+              <rect x={p75x} y={barY} width={p90x - p75x} height={barH} fill="#7c3aed" rx={3} />
+              {/* 90th–95th: gifted screening range */}
+              <rect x={p90x} y={barY} width={p95x - p90x} height={barH} fill="#059669" rx={3} />
+              {/* National average label — white text centered in indigo segment */}
+              {indigoW >= 22 && (
+                <text
+                  x={p50x + indigoW / 2} y={barY + barH / 2 + 4}
+                  textAnchor="middle" fontSize={10} fill="white" fontWeight="700"
+                >
+                  {r.p50}
+                </text>
+              )}
+            </g>
+          )
+        })}
+
+        {/* X-axis labels */}
+        {ticks.map(v => (
+          <text key={v} x={toX(v)} y={H - 10} textAnchor="middle" fontSize={10} fill="#9ca3af">{v}</text>
+        ))}
+      </svg>
+
+      <div className="flex flex-wrap justify-center gap-x-4 gap-y-1 mt-2 text-xs text-gray-500">
+        <span className="flex items-center gap-1.5">
+          <span className="inline-block w-3 h-3 rounded-sm bg-blue-200" />
+          25th–50th (below avg)
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="inline-block w-3 h-3 rounded-sm bg-indigo-400" />
+          50th–75th (avg → above avg)
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="inline-block w-3 h-3 rounded-sm bg-purple-700" />
+          75th–90th (above avg)
+        </span>
+        <span className="flex items-center gap-1.5">
+          <span className="inline-block w-3 h-3 rounded-sm bg-emerald-600" />
+          90th–95th (gifted range)
+        </span>
+      </div>
+
+      <figcaption className="text-xs text-center text-gray-400 mt-2">
+        NWEA MAP {subject} RIT percentile bands by grade · Fall 2026 · Numbers show 50th percentile (national average) · Source: NWEA 2020 norms
+      </figcaption>
+    </figure>
+  )
+}
+
 function NormsTable({ rows }: { rows: typeof MATH_NORMS }) {
   return (
     <div className="overflow-x-auto rounded-xl border border-gray-100 mb-2">
@@ -165,6 +280,7 @@ export default function MapGradeLevelPage() {
           <p className="text-sm text-gray-500 mb-4">
             Mathematics — Kindergarten through Grade 10 · Fall test window · NWEA 2020 norms
           </p>
+          <MapRITChart rows={MATH_NORMS} subject="Math" />
           <NormsTable rows={MATH_NORMS} />
           <p className="text-xs text-gray-400 mt-1">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
         </section>
@@ -175,6 +291,7 @@ export default function MapGradeLevelPage() {
           <p className="text-sm text-gray-500 mb-4">
             Reading / ELA — Kindergarten through Grade 10 · Fall test window · NWEA 2020 norms
           </p>
+          <MapRITChart rows={READING_NORMS} subject="Reading" />
           <NormsTable rows={READING_NORMS} />
           <p className="text-xs text-gray-400 mt-1">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
         </section>
@@ -185,6 +302,7 @@ export default function MapGradeLevelPage() {
           <p className="text-sm text-gray-500 mb-4">
             Language Usage — Grade 2 through Grade 10 · Fall test window · NWEA 2020 norms
           </p>
+          <MapRITChart rows={LANGUAGE_NORMS} subject="Language Usage" />
           <NormsTable rows={LANGUAGE_NORMS} />
           <p className="text-xs text-gray-400 mt-1">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
         </section>
