@@ -71,6 +71,22 @@ export async function proxy(request: NextRequest) {
       return NextResponse.redirect(`https://eduentry.com${pathname}${request.nextUrl.search}`, 301)
     }
 
+    // eduentry.com-only content hubs: redirect to canonical rather than falling
+    // through to Nginx catch-all (which bounces unknown paths to / then /en)
+    if (
+      pathname === '/grammar-schools' || pathname.startsWith('/grammar-schools/') ||
+      pathname === '/11-plus'          || pathname.startsWith('/11-plus/') ||
+      pathname === '/uae'              || pathname.startsWith('/uae/') ||
+      pathname === '/us'               || pathname.startsWith('/us/') ||
+      pathname === '/subjects'         || pathname.startsWith('/subjects/') ||
+      pathname === '/tools'            || pathname.startsWith('/tools/') ||
+      pathname === '/your-childs-potential' ||
+      pathname === '/personality-assessment' || pathname.startsWith('/personality-assessment/') ||
+      pathname === '/academic-assessment'    || pathname.startsWith('/academic-assessment/')
+    ) {
+      return NextResponse.redirect(`https://eduentry.com${pathname}${request.nextUrl.search}`, 301)
+    }
+
     // Marketing, track pages, auth, sitemap, robots → /ai/*
     if (
       pathname === '/work-experience' || pathname.startsWith('/work-experience/') ||
