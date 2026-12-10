@@ -252,6 +252,20 @@ export default function Cat4ScoreLookupPage() {
           <ReviewedByBox />
         </div>
 
+        {/* Dubai school consulting CTA */}
+        <section className="bg-amber-50 rounded-3xl border border-amber-200 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
+          <div className="flex-1">
+            <p className="text-xs font-semibold text-amber-700 uppercase tracking-wider mb-1">Dubai School Application</p>
+            <h2 className="text-base font-bold text-[#1d1d1f] mb-1">Need help with CAT4 prep and school placement in Dubai?</h2>
+            <p className="text-sm text-[#6e6e73] leading-relaxed">
+              Edualist's consulting service handles school matching, CAT4 preparation, and application management for families relocating to Dubai — including a free 20-minute initial consultation.
+            </p>
+          </div>
+          <a href="https://www.edualist.com/dubai/" target="_blank" rel="noopener noreferrer" className="shrink-0 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors whitespace-nowrap text-center">
+            Free consultation →
+          </a>
+        </section>
+
         {/* Related links */}
         <section className="bg-white rounded-2xl border border-[#d2d2d7] p-6">
           <h2 className="text-lg font-bold text-[#1d1d1f] mb-4">Related guides and tools</h2>

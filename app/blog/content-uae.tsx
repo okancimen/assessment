@@ -1,6 +1,21 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 
+const EdualistCta = (
+  <div className="not-prose rounded-2xl bg-amber-50 border border-amber-200 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-5">
+    <div className="flex-1">
+      <p className="text-xs font-semibold text-amber-700 uppercase tracking-wider mb-2">Moving to Dubai?</p>
+      <h3 className="text-base font-bold text-gray-900 mb-1">Expert school placement support for families relocating to Dubai</h3>
+      <p className="text-sm text-gray-600 leading-relaxed">
+        Özlem Çimen's consulting service handles school selection, CAT4 preparation, and applications — from initial family profiling to offer acceptance. Free 20-minute consultation.
+      </p>
+    </div>
+    <a href="https://www.edualist.com/dubai/" target="_blank" rel="noopener noreferrer" className="shrink-0 bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors whitespace-nowrap">
+      Free consultation →
+    </a>
+  </div>
+)
+
 export const UAE_CONTENT: Record<string, React.ReactNode> = {
 
   'uae-cat4-test-guide': (
@@ -182,6 +197,8 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           </Link>.
         </p>
       </section>
+
+      {EdualistCta}
     </>
   ),
 
@@ -302,6 +319,8 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           ))}
         </div>
       </section>
+
+      {EdualistCta}
     </>
   ),
 
@@ -522,6 +541,8 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           most preparation work before the admissions assessment.
         </p>
       </section>
+
+      {EdualistCta}
     </>
   ),
 
@@ -676,6 +697,8 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           ))}
         </div>
       </section>
+
+      {EdualistCta}
     </>
   ),
 
@@ -810,6 +833,8 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           ))}
         </div>
       </section>
+
+      {EdualistCta}
     </>
   ),
 }

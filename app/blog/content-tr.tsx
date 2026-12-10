@@ -3,6 +3,21 @@ import { Bullet, Callout, Check, Cross } from './blog-components'
 import { US_CONTENT } from './content-us'
 import CtaLink from '@/components/ui/CtaLink'
 
+const EdualistCtaTR = (
+  <div className="not-prose rounded-2xl bg-amber-50 border border-amber-200 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-5">
+    <div className="flex-1">
+      <p className="text-xs font-semibold text-amber-700 uppercase tracking-wider mb-2">Dubai&apos;ye Taşınıyor Musunuz?</p>
+      <h3 className="text-base font-bold text-gray-900 mb-1">Uluslararası okul yerleştirme danışmanlığı</h3>
+      <p className="text-sm text-gray-600 leading-relaxed">
+        Özlem Çimen, Türk ailelerin Dubai&apos;de doğru okulu bulmalarına, CAT4&apos;e hazırlanmalarına ve başvuru sürecini yönetmelerine yardımcı oluyor. Ücretsiz 20 dakikalık ön görüşme.
+      </p>
+    </div>
+    <a href="https://www.edualist.com/dubai/" target="_blank" rel="noopener noreferrer" className="shrink-0 bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors whitespace-nowrap">
+      Ücretsiz görüşme →
+    </a>
+  </div>
+)
+
 export const TR_CONTENT: Record<string, React.ReactNode> = {
 
   'pisa-2025-global-education-crisis-what-parents-need-to-know': (
@@ -1537,6 +1552,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           ))}
         </div>
       </section>
+
+      {EdualistCtaTR}
     </>
   ),
 
@@ -3203,6 +3220,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           ))}
         </div>
       </section>
+
+      {EdualistCtaTR}
     </>
   ),
 
@@ -4713,6 +4732,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           ))}
         </div>
       </section>
+
+      {EdualistCtaTR}
     </>
   ),
 
@@ -9818,6 +9839,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Ücretsiz değerlendirmeyi başlat →
         </Link>
       </div>
+
+      {EdualistCtaTR}
     </>
   ),
 

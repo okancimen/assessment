@@ -182,6 +182,20 @@ export default async function GuestAcademicResultsPage({
           subjectScores={subjectScores}
         />
 
+        {/* Dubai consulting nudge */}
+        <div className="bg-amber-50 rounded-3xl border border-amber-200 p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div className="flex-1">
+            <p className="text-xs font-semibold text-amber-700 uppercase tracking-wider mb-1">Planning an international school application?</p>
+            <h3 className="text-base font-bold text-[#1d1d1f] mb-1">Use these scores for Dubai school placement</h3>
+            <p className="text-sm text-[#6e6e73] leading-relaxed">
+              Edualist helps families relocating to Dubai match their child&apos;s academic profile to the right school — including CAT4 preparation and application management.
+            </p>
+          </div>
+          <a href="https://www.edualist.com/dubai/" target="_blank" rel="noopener noreferrer" className="shrink-0 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors whitespace-nowrap text-center">
+            Free consultation →
+          </a>
+        </div>
+
         {/* Personality nudge */}
         <div className="bg-[#fffbeb] rounded-3xl border border-[#fde68a] p-6 text-center space-y-3">
           <p className="text-xs font-semibold text-amber-600 uppercase tracking-wider">One more thing</p>
