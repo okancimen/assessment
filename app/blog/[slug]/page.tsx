@@ -211,6 +211,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     isPartOf: { '@type': 'WebSite', '@id': 'https://eduentry.com/#website' },
     about: post.tags.map(tag => ({ '@type': 'Thing', name: tag })),
+    teaches: post.tags,
+    audience: { '@type': 'Audience', audienceType: 'Parents and school students' },
+    educationalLevel: 'Primary and Secondary Education',
+    license: 'https://creativecommons.org/licenses/by/4.0/',
     wordCount: Math.round((post.readTime?.match(/\d+/)?.[0] ?? 8) as number * 200),
     inLanguage: 'en',
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.blog-tldr'] },
@@ -304,6 +308,22 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     },
   }
 
+  const definedTermSchema = post.definedTerm
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'DefinedTerm',
+        '@id': `${url}#term`,
+        name: post.definedTerm,
+        description: post.tldr ?? post.description,
+        url,
+        inDefinedTermSet: {
+          '@type': 'DefinedTermSet',
+          name: 'Educational Assessment Glossary — Eduentry',
+          '@id': 'https://eduentry.com/blog#glossary',
+        },
+      }
+    : null
+
   const datasetMeta = DATASET_POSTS[slug]
   const datasetSchema = datasetMeta
     ? {
@@ -331,6 +351,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
       {reviewSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />}
       {datasetSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetSchema) }} />}
+      {definedTermSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(definedTermSchema) }} />}
 
       <PublicNav />
 

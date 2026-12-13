@@ -161,6 +161,11 @@ const ORGANIZATION_SCHEMA = {
     'https://www.instagram.com/eduentrycom',
     'https://eduentry.ai',
   ],
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: 'https://eduentry.com/search?q={search_term_string}' },
+    'query-input': 'required name=search_term_string',
+  },
 }
 
 const ACADEMIC_PROGRAM_SCHEMA = {

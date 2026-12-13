@@ -17,6 +17,7 @@ export interface BlogPostMeta {
   faqs?: Faq[]
   cta?: { heading: string; body: string; label: string; href: string }
   howToSteps?: { name: string; text: string }[]
+  definedTerm?: string
   aggregateRating?: { ratingValue: number; reviewCount: number }
 }
 
@@ -505,6 +506,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
+    definedTerm: 'Standardised Score',
   },
   {
     slug: 'verbal-reasoning-11-plus-guide',
@@ -769,6 +771,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Get the international benchmark',
       href: '/academic-assessment',
     },
+    definedTerm: 'NWEA MAP RIT Score',
   },
   {
     slug: 'nwea-map-test-prep',
@@ -1139,6 +1142,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
+    definedTerm: 'CogAT SAS Score',
   },
   // Academic assessment funnel posts
   {
@@ -3222,6 +3226,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free assessment',
       href: 'https://eduentry.com',
     },
+    definedTerm: '11+ Exam',
   },
   {
     slug: 'via-character-strengths-children',
@@ -3266,6 +3271,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free character strengths assessment',
       href: '/personality-assessment',
     },
+    definedTerm: 'VIA Character Strengths',
   },
   {
     slug: 'character-strengths-academic-success',
@@ -3360,6 +3366,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free personality assessment',
       href: '/personality-assessment',
     },
+    definedTerm: 'Child Personality Assessment',
   },
   {
     slug: 'how-to-use-child-character-strengths-report',
@@ -3465,6 +3472,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free academic assessment',
       href: '/your-childs-potential',
     },
+    definedTerm: 'WISC-V Score',
   },
   {
     slug: 'cogat-vs-nwea-map-gifted',
@@ -3560,6 +3568,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Open RIT Calculator',
       href: '/tools/nwea-rit-calculator',
     },
+    definedTerm: 'Good NWEA MAP Score',
   },
   {
     slug: 'nwea-map-growth-norms',
@@ -3596,6 +3605,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Get international benchmark',
       href: '/your-childs-potential',
     },
+    definedTerm: 'NWEA MAP Growth Norms',
   },
   {
     slug: 'how-to-find-internship-as-a-student',
@@ -3758,6 +3768,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Get the international benchmark',
       href: '/academic-assessment',
     },
+    definedTerm: 'NWEA MAP Percentile',
   },
   {
     slug: 'cat4-scores-by-age-2026',
@@ -3802,6 +3813,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
+    definedTerm: 'CAT4 SAS Score',
   },
 ]
 
