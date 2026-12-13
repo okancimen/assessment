@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     'how to prepare for 11 plus',
     'standardised score explained',
   ],
-  alternates: { canonical: `${BASE_URL}/blog`, languages: { 'en-GB': `${BASE_URL}/blog`, es: `${BASE_URL}/es/blog`, tr: `${BASE_URL}/tr/blog`, fr: `${BASE_URL}/fr/blog`, ar: `${BASE_URL}/ar/blog`, ru: `${BASE_URL}/ru/blog`, zh: `${BASE_URL}/zh/blog`, 'x-default': `${BASE_URL}/blog` }, types: { 'application/rss+xml': `${BASE_URL}/blog/feed.xml` } },
+  alternates: { canonical: `${BASE_URL}/blog`, languages: { 'en-GB': `${BASE_URL}/blog`, es: `${BASE_URL}/es/blog`, tr: `${BASE_URL}/tr/blog`, fr: `${BASE_URL}/fr/blog`, ar: `${BASE_URL}/ar/blog`, ru: `${BASE_URL}/ru/blog`, zh: `${BASE_URL}/zh/blog`, 'x-default': `${BASE_URL}/blog` }, types: { 'application/rss+xml': `${BASE_URL}/blog/feed.xml`, 'application/feed+json': `${BASE_URL}/blog/feed.json` } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: '11+ Preparation, Grammar Schools & Gifted Testing Guides | Eduentry Blog',

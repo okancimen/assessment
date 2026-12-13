@@ -211,6 +211,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     about: post.tags.map(tag => ({ '@type': 'Thing', name: tag })),
     wordCount: Math.round((post.readTime?.match(/\d+/)?.[0] ?? 8) as number * 200),
     inLanguage: 'en',
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.blog-tldr'] },
   }
 
   const related = getRelatedPosts(slug)
@@ -398,7 +399,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         )}
 
         {post.tldr && (
-          <div className="mb-10 border-l-4 border-indigo-400 bg-indigo-50 rounded-r-xl px-5 py-4">
+          <div className="blog-tldr mb-10 border-l-4 border-indigo-400 bg-indigo-50 rounded-r-xl px-5 py-4">
             <p className="text-xs font-semibold text-indigo-600 uppercase tracking-wider mb-1">Quick answer</p>
             <p className="text-sm text-gray-700 leading-relaxed">{post.tldr}</p>
           </div>

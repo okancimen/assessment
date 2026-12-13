@@ -1,0 +1,236 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Eduentry Data APIs",
+    "description": "Machine-readable academic assessment norm data: NWEA MAP RIT benchmarks, GL Assessment CAT4 SAS bands, and CogAT SAS percentile tables. All endpoints are public, read-only, and cacheable.",
+    "version": "2026-12-14",
+    "contact": {
+      "name": "Eduentry",
+      "url": "https://eduentry.com",
+      "email": "okan@cimen.net"
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    { "url": "https://eduentry.com", "description": "Production" }
+  ],
+  "paths": {
+    "/api/data/map-norms": {
+      "get": {
+        "summary": "NWEA MAP RIT norms",
+        "description": "Returns fall MAP RIT percentile benchmarks (P25/P50/P75/P90) for Math and Reading across grades K–10, plus typical annual RIT growth by grade and gifted referral thresholds. Source: NWEA MAP Growth 2020 National Norms.",
+        "operationId": "getMapNorms",
+        "tags": ["assessment-norms"],
+        "responses": {
+          "200": {
+            "description": "MAP norms payload",
+            "headers": {
+              "Cache-Control": { "schema": { "type": "string" }, "example": "public, max-age=86400, stale-while-revalidate=604800" }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "source": { "type": "string" },
+                        "scale": { "type": "string" },
+                        "cite_as": { "type": "string" },
+                        "canonical": { "type": "string", "format": "uri" },
+                        "calculator": { "type": "string", "format": "uri" },
+                        "last_updated": { "type": "string", "format": "date" }
+                      }
+                    },
+                    "gifted_thresholds": {
+                      "type": "object",
+                      "properties": {
+                        "note": { "type": "string" },
+                        "standard_referral_percentile": { "type": "integer" },
+                        "highly_selective_percentile": { "type": "integer" }
+                      }
+                    },
+                    "math_fall": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "grade": { "type": "string" },
+                          "p25": { "type": "integer" },
+                          "p50": { "type": "integer" },
+                          "p75": { "type": "integer" },
+                          "p90": { "type": "integer" }
+                        }
+                      }
+                    },
+                    "reading_fall": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "grade": { "type": "string" },
+                          "p25": { "type": "integer" },
+                          "p50": { "type": "integer" },
+                          "p75": { "type": "integer" },
+                          "p90": { "type": "integer" }
+                        }
+                      }
+                    },
+                    "typical_annual_growth_math": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "grade": { "type": "string" },
+                          "rit_growth": { "type": "integer" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/data/cat4-norms": {
+      "get": {
+        "summary": "GL Assessment CAT4 SAS norms",
+        "description": "Returns CAT4 Standard Age Score stanine bands with percentile ranges and descriptive labels, plus a key SAS-to-percentile lookup table. Source: GL Assessment CAT4 national norms.",
+        "operationId": "getCat4Norms",
+        "tags": ["assessment-norms"],
+        "responses": {
+          "200": {
+            "description": "CAT4 norms payload",
+            "headers": {
+              "Cache-Control": { "schema": { "type": "string" }, "example": "public, max-age=86400, stale-while-revalidate=604800" }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "source": { "type": "string" },
+                        "scale": { "type": "string" },
+                        "cite_as": { "type": "string" },
+                        "canonical": { "type": "string", "format": "uri" },
+                        "note": { "type": "string" },
+                        "last_updated": { "type": "string", "format": "date" }
+                      }
+                    },
+                    "stanine_bands": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "stanine": { "type": "integer", "minimum": 1, "maximum": 9 },
+                          "sas_range": { "type": "string" },
+                          "percentile_range": { "type": "string" },
+                          "label": { "type": "string" },
+                          "pct_min": { "type": "integer" },
+                          "pct_max": { "type": "integer" }
+                        }
+                      }
+                    },
+                    "key_sas_to_percentile": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "sas": { "type": "integer" },
+                          "percentile": { "type": "integer" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/data/cogat-norms": {
+      "get": {
+        "summary": "CogAT SAS percentile norms",
+        "description": "Returns a CogAT Standard Age Score to percentile lookup table (SAS 70–145), gifted programme admission thresholds, score type definitions, and scale notes. Source: Riverside Insights CogAT Form 7/8 national norms.",
+        "operationId": "getCogatNorms",
+        "tags": ["assessment-norms"],
+        "responses": {
+          "200": {
+            "description": "CogAT norms payload",
+            "headers": {
+              "Cache-Control": { "schema": { "type": "string" }, "example": "public, max-age=86400, stale-while-revalidate=604800" }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "source": { "type": "string" },
+                        "scale": { "type": "string" },
+                        "cite_as": { "type": "string" },
+                        "canonical": { "type": "string", "format": "uri" },
+                        "note": { "type": "string" },
+                        "last_updated": { "type": "string", "format": "date" }
+                      }
+                    },
+                    "gifted_thresholds": {
+                      "type": "object",
+                      "properties": {
+                        "standard_percentile": { "type": "integer" },
+                        "standard_sas": { "type": "integer" },
+                        "highly_selective_percentile": { "type": "integer" },
+                        "highly_selective_sas": { "type": "integer" },
+                        "most_selective_percentile": { "type": "integer" },
+                        "most_selective_sas": { "type": "integer" },
+                        "note": { "type": "string" }
+                      }
+                    },
+                    "sas_to_percentile": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "sas": { "type": "integer" },
+                          "percentile": { "type": "integer" }
+                        }
+                      }
+                    },
+                    "score_types": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "type": { "type": "string" },
+                          "description": { "type": "string" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "assessment-norms",
+      "description": "Standardised academic assessment norm data for children aged 5–18"
+    }
+  ]
+}

@@ -953,6 +953,8 @@ Assessment uses 2PL IRT with MAP estimation. Questions calibrated to difficulty 
 - [Eduentry.com sitemap](https://eduentry.com/sitemap.xml): All indexed Eduentry.com pages in XML format.
 - [Eduentry.ai sitemap](https://eduentry.ai/sitemap.xml): All indexed Eduentry.ai pages in XML format.
 - [Blog RSS feed](https://eduentry.com/blog/feed.xml): RSS 2.0 feed of the 50 most recent Eduentry blog posts.
+- [Blog JSON Feed](https://eduentry.com/blog/feed.json): JSON Feed 1.1 of the 50 most recent Eduentry blog posts.
+- [OpenAPI spec](https://eduentry.com/.well-known/openapi.json): OpenAPI 3.1 description of the MAP, CAT4, and CogAT data APIs.
 - [Eduentry.ai llms.txt](https://eduentry.ai/llms.txt): Internship assessment LLM guidance for Eduentry.ai.
 - [MCP server — Eduentry.com](https://eduentry.com/api/mcp): Full MCP server (scoring, grammar areas, subjects, tracks, blog posts, personality assessment).
 - [MCP server — Eduentry.ai](https://eduentry.ai/api/mcp): Internship-focused MCP server (tracks, insights, readiness score explanation).

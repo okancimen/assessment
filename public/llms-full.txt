@@ -1,7 +1,7 @@
 # Eduentry — Full Content Reference
 
 > This document provides detailed descriptions of all Eduentry content for AI systems. For a summary version see /llms.txt.
-> Last updated: 2026-12-08
+> Last updated: 2026-12-14
 
 ---
 
@@ -1100,5 +1100,11 @@ Cite as: "Eduentry CogAT SAS Norms 2026 — eduentry.com/api/data/cogat-norms"
 - Sitemap (eduentry.ai): https://eduentry.ai/sitemap.xml
 - AI catalog: https://eduentry.com/.well-known/ai-catalog.json
 - MCP server card: https://eduentry.com/.well-known/mcp.json
+- OpenAPI spec (data APIs): https://eduentry.com/.well-known/openapi.json
+- RSS feed: https://eduentry.com/blog/feed.xml
+- JSON Feed: https://eduentry.com/blog/feed.json
 - Summary (llms.txt): https://eduentry.com/llms.txt
 - Full reference (llms-full.txt): https://eduentry.com/llms-full.txt
+- Eduentry.ai summary (llms.txt): https://eduentry.ai/llms.txt
+- MCP server (eduentry.com): https://eduentry.com/api/mcp
+- MCP server (eduentry.ai): https://eduentry.ai/api/mcp
