@@ -105,7 +105,7 @@ export default async function ARBlogPostPage({ params }: { params: Promise<{ slu
     author: AUTHOR_SCHEMA,
     publisher: { '@id': 'https://eduentry.com/#organization' },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    isPartOf: { '@id': 'https://eduentry.com/#website' },
+    isPartOf: { '@type': 'WebSite', '@id': 'https://eduentry.com/#website' },
   }
 
   const faqSchema = post.faqs && post.faqs.length > 0

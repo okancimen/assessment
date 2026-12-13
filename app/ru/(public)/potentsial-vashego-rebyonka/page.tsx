@@ -134,7 +134,7 @@ const PAGE_SCHEMA = {
   name: 'Каков Когнитивный Статус Моего Ребёнка? — Бесплатная Академическая Оценка',
   description: 'Узнайте реальный когнитивный статус вашего ребёнка менее чем за час. Бесплатная сравнительная оценка по стандартам PISA, SAT и GCSE.',
   inLanguage: 'ru',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const SERVICE_SCHEMA = {

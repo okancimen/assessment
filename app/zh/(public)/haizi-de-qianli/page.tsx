@@ -134,7 +134,7 @@ const PAGE_SCHEMA = {
   name: '孩子的真实认知现状如何？— 免费学业评估',
   description: '一小时了解孩子的真实认知现状。按照PISA、SAT和GCSE标准进行免费比较性评估。',
   inLanguage: 'zh',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const SERVICE_SCHEMA = {

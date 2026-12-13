@@ -103,7 +103,7 @@ const PAGE_SCHEMA = {
   name: 'Free Character Strengths Test for Children — 24 VIA Traits, Ages 6–20 | Eduentry',
   description: "Free character strengths test for children aged 6–20. Identifies top 5 Signature Strengths, 3 Growth Areas, and AI-personalised development activities.",
   inLanguage: 'en',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const APP_SCHEMA = {

@@ -82,7 +82,7 @@ export default async function InsightPostPage({ params }: Props) {
     image: { '@type': 'ImageObject', url: 'https://eduentry.ai/opengraph-image', width: 1200, height: 630 },
     keywords: post.tag,
     about: [{ '@type': 'Thing', name: post.tag }],
-    isPartOf: { '@id': 'https://eduentry.ai/#website' },
+    isPartOf: { '@type': 'WebSite', '@id': 'https://eduentry.ai/#website' },
     author: { '@id': 'https://eduentry.ai/#organization' },
     publisher: {
       '@type': 'Organization',

@@ -127,7 +127,7 @@ const WEBPAGE_SCHEMA = {
   name: 'İngiltere Staj Değerlendirmesi — Ücretsiz Yapay Zeka Raporu | Eduentry.ai',
   description: '14–18 yaş lise öğrencileri için ücretsiz yapay zeka destekli staj hazırlık değerlendirmesi. 34 soru, 4 aşama. Anında kişiselleştirilmiş hazırlık raporu.',
   inLanguage: 'tr',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
   about: { '@id': `${BASE_URL}/#service` },
 }
 

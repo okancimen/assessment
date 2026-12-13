@@ -134,7 +134,7 @@ const PAGE_SCHEMA = {
   name: 'ما هو الوضع المعرفي لطفلي؟ — تقييم أكاديمي مجاني',
   description: 'اكتشف الوضع المعرفي الحقيقي لطفلك في أقل من ساعة. تقييم مقارن مجاني وفق معايير PISA وSAT وGCSE.',
   inLanguage: 'ar',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const SERVICE_SCHEMA = {

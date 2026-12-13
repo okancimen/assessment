@@ -132,7 +132,7 @@ const WEBPAGE_SCHEMA = {
   name: 'Evaluación de prácticas Reino Unido — Informe de IA gratuito | Eduentry.ai',
   description: 'Evaluación de preparación para prácticas gratuita con IA para estudiantes de 14 a 18 años. 34 preguntas adaptativas en 4 áreas. Informe personalizado al instante.',
   inLanguage: 'es',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
   about: { '@id': `${BASE_URL}/#service` },
 }
 

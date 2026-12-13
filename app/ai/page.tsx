@@ -124,7 +124,7 @@ const WEBPAGE_SCHEMA = {
   name: 'Internship Readiness Assessment UK — Free AI Report | Eduentry.ai',
   description: 'Free AI-powered internship assessment for high school students aged 14–18. 34 adaptive questions. Instant personalised readiness report.',
   inLanguage: 'en-GB',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
   about: { '@id': `${BASE_URL}/#service` },
 }
 

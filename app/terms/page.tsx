@@ -30,7 +30,7 @@ const WEBPAGE_SCHEMA = {
   name: 'Terms of Service — Eduentry',
   description: 'Terms and conditions for using Eduentry\'s free academic assessment platform. Read about eligibility, acceptable use, intellectual property, and your rights.',
   inLanguage: 'en-GB',
-  isPartOf: { '@id': 'https://eduentry.com/#website' },
+  isPartOf: { '@type': 'WebSite', '@id': 'https://eduentry.com/#website' },
 }
 
 export default function TermsPage() {

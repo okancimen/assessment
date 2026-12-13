@@ -134,7 +134,7 @@ const PAGE_SCHEMA = {
   name: 'Quel est le Statut Cognitif de Mon Enfant? — Évaluation Académique Gratuite',
   description: "Découvrez le vrai statut cognitif de votre enfant en moins d'une heure. Évaluation comparative gratuite selon les normes PISA, SAT et GCSE.",
   inLanguage: 'fr',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const SERVICE_SCHEMA = {

@@ -102,7 +102,7 @@ export default async function ZHBlogPostPage({ params }: { params: Promise<{ slu
     wordCount: Math.round(Number(post.readTime?.match(/\d+/)?.[0] ?? 8) * 200),
     publisher: { '@id': 'https://eduentry.com/#organization' },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    isPartOf: { '@id': 'https://eduentry.com/#website' },
+    isPartOf: { '@type': 'WebSite', '@id': 'https://eduentry.com/#website' },
   }
 
   const faqSchema = post.faqs && post.faqs.length > 0

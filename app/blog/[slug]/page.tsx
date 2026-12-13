@@ -207,7 +207,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       logo: { '@type': 'ImageObject', url: `${BASE_URL}/logo.png`, width: 512, height: 512 },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    isPartOf: { '@id': 'https://eduentry.com/#website' },
+    isPartOf: { '@type': 'WebSite', '@id': 'https://eduentry.com/#website' },
     about: post.tags.map(tag => ({ '@type': 'Thing', name: tag })),
     wordCount: Math.round((post.readTime?.match(/\d+/)?.[0] ?? 8) as number * 200),
     inLanguage: 'en',
@@ -246,12 +246,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const reviewSchema = post.aggregateRating
     ? {
         '@context': 'https://schema.org',
-        '@type': 'Service',
+        '@type': 'Product',
         '@id': `${url}#service`,
         name: post.shortTitle,
         description: post.description,
-        serviceType: 'Work Experience',
-        areaServed: 'Worldwide',
         aggregateRating: {
           '@type': 'AggregateRating',
           ratingValue: post.aggregateRating.ratingValue.toString(),
@@ -313,7 +311,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         description: datasetMeta.description,
         keywords: datasetMeta.keywords,
         url: datasetMeta.url,
-        isPartOf: { '@id': `${url}#article` },
+        creator: { '@type': 'Organization', '@id': 'https://eduentry.com/#organization' },
+        isPartOf: { '@type': 'BlogPosting', '@id': `${url}#article` },
         publisher: { '@id': 'https://eduentry.com/#organization' },
         dateModified: post.dateModified ?? post.date,
         license: 'https://creativecommons.org/licenses/by/4.0/',

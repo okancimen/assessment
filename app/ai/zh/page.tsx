@@ -128,7 +128,7 @@ const WEBPAGE_SCHEMA = {
   name: '实习准备评估 — 免费AI报告 | Eduentry.ai',
   description: '面向14至18岁高中生的免费AI评估，34道自适应题目，4个专业方向，即时生成个性化报告。',
   inLanguage: 'zh',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
   about: { '@id': `${BASE_URL}/#service` },
 }
 

@@ -129,7 +129,7 @@ const WEBPAGE_SCHEMA = {
   name: 'تقييم التدريب المهني — تقرير ذكاء اصطناعي مجاني | Eduentry.ai',
   description: 'تقييم مجاني بالذكاء الاصطناعي لطلاب الثانوية من 14 إلى 18 عاماً. 34 سؤالاً تكيفياً في 4 مجالات. تقرير شخصي فوري.',
   inLanguage: 'ar',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
   about: { '@id': `${BASE_URL}/#service` },
 }
 

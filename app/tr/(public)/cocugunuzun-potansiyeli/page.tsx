@@ -144,7 +144,7 @@ const PAGE_SCHEMA = {
   name: 'Çocuğumun Bilişsel Durumu Nedir? — Ücretsiz Akademik Değerlendirme',
   description: 'Çocuğunuzun gerçek bilişsel durumunu bir saat içinde öğrenin. PISA, SAT ve GCSE standartlarına göre akranlarıyla karşılaştırmalı ücretsiz değerlendirme.',
   inLanguage: 'tr',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const SERVICE_SCHEMA = {

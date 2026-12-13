@@ -175,7 +175,7 @@ const PAGE_SCHEMA = {
   name: "What Is My Child's Cognitive Status? — Free Academic Assessment",
   description: "Discover your child's true cognitive status within an hour. Free adaptive assessment benchmarked against PISA, SAT and GCSE — see how they compare to peers worldwide.",
   inLanguage: 'en',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const SERVICE_SCHEMA = {

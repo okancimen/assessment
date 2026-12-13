@@ -130,7 +130,7 @@ const WEBPAGE_SCHEMA = {
   name: 'Évaluation de stage — Rapport IA gratuit | Eduentry.ai',
   description: 'Évaluation gratuite par IA pour lycéens de 14 à 18 ans. 34 questions adaptatives en 4 domaines. Rapport personnalisé immédiat.',
   inLanguage: 'fr',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
   about: { '@id': `${BASE_URL}/#service` },
 }
 

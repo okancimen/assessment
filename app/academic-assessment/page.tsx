@@ -99,7 +99,7 @@ const PAGE_SCHEMA = {
   name: 'Free Child Academic Assessment | AI-Powered — Eduentry',
   description: "Measure your child's academic ability across English, Mathematics, Verbal & Non-Verbal Reasoning with our adaptive AI assessment.",
   inLanguage: 'en',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
 
 const APP_SCHEMA = {

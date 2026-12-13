@@ -30,7 +30,7 @@ const WEBPAGE_SCHEMA = {
   name: 'Privacy Policy — Eduentry',
   description: 'How Eduentry collects, uses, and protects your personal data and your child\'s assessment results. GDPR and UK GDPR compliant.',
   inLanguage: 'en-GB',
-  isPartOf: { '@id': 'https://eduentry.com/#website' },
+  isPartOf: { '@type': 'WebSite', '@id': 'https://eduentry.com/#website' },
 }
 
 export default function PrivacyPage() {

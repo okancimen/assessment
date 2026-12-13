@@ -130,7 +130,7 @@ const WEBPAGE_SCHEMA = {
   name: 'Оценка готовности к стажировке — Бесплатный ИИ-отчёт | Eduentry.ai',
   description: 'Бесплатная ИИ-оценка для старшеклассников 14–18 лет. 34 адаптивных вопроса в 4 областях. Персонализированный отчёт сразу.',
   inLanguage: 'ru',
-  isPartOf: { '@id': `${BASE_URL}/#website` },
+  isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
   about: { '@id': `${BASE_URL}/#service` },
 }
 
