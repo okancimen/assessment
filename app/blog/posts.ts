@@ -1320,6 +1320,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
+    definedTerm: 'CogAT vs Achievement Test',
   },
   {
     slug: 'good-academic-score-9-year-old',
@@ -3704,6 +3705,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       label: 'Start free assessment',
       href: '/your-childs-potential',
     },
+    definedTerm: 'Personality Test vs Aptitude Test',
   },
   {
     slug: 'child-strengths-weaknesses-age-guide-7-14',

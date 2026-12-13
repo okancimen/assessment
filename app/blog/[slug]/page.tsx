@@ -131,6 +131,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     keywords: post.tags,
     alternates: {
       canonical: url,
+      types: { 'application/rss+xml': `${BASE_URL}/blog/feed.xml`, 'application/feed+json': `${BASE_URL}/blog/feed.json` },
       languages: {
         'en-GB': url,
         ...(trByContentSlug.has(slug) ? { tr: `${BASE_URL}/tr/blog/${trByContentSlug.get(slug)}` } : {}),
@@ -240,6 +241,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         '@type': 'HowTo',
         name: post.title,
         description: post.description,
+        datePublished: post.date,
+        dateModified: post.dateModified ?? post.date,
         totalTime: `PT${post.readTime?.match(/\d+/)?.[0] ?? 8}M`,
         step: post.howToSteps.map((s, i) => ({
           '@type': 'HowToStep',
