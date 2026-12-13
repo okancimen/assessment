@@ -12,6 +12,8 @@ Allow: /11-plus
 Allow: /personality-assessment
 Allow: /your-childs-potential
 Allow: /llms.txt
+Allow: /api/data/
+Allow: /.well-known/
 Disallow: /admin/
 Disallow: /dashboard/
 Disallow: /results/
@@ -32,6 +34,8 @@ Allow: /11-plus
 Allow: /personality-assessment
 Allow: /your-childs-potential
 Allow: /llms.txt
+Allow: /api/data/
+Allow: /.well-known/
 Disallow: /admin/
 Disallow: /dashboard/
 Disallow: /results/
@@ -52,6 +56,77 @@ Allow: /11-plus
 Allow: /personality-assessment
 Allow: /your-childs-potential
 Allow: /llms.txt
+Allow: /api/data/
+Allow: /.well-known/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /results/
+Disallow: /auth/
+Disallow: /api/
+
+# Common Crawl — base dataset for most LLM pre-training (OpenAI, Anthropic, Cohere, etc.)
+User-agent: CCBot
+Allow: /blog/
+Allow: /tr/blog/
+Allow: /es/blog/
+Allow: /fr/blog/
+Allow: /ru/blog/
+Allow: /ar/blog/
+Allow: /zh/blog/
+Allow: /tools/
+Allow: /academic-assessment
+Allow: /11-plus
+Allow: /personality-assessment
+Allow: /your-childs-potential
+Allow: /llms.txt
+Allow: /api/data/
+Allow: /.well-known/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /results/
+Disallow: /auth/
+Disallow: /api/
+
+# Allen AI / Semantic Scholar
+User-agent: ai2-bot
+Allow: /blog/
+Allow: /tr/blog/
+Allow: /es/blog/
+Allow: /fr/blog/
+Allow: /ru/blog/
+Allow: /ar/blog/
+Allow: /zh/blog/
+Allow: /tools/
+Allow: /academic-assessment
+Allow: /11-plus
+Allow: /personality-assessment
+Allow: /your-childs-potential
+Allow: /llms.txt
+Allow: /api/data/
+Allow: /.well-known/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /results/
+Disallow: /auth/
+Disallow: /api/
+
+# Cohere AI
+User-agent: cohere-ai
+Allow: /blog/
+Allow: /tr/blog/
+Allow: /es/blog/
+Allow: /fr/blog/
+Allow: /ru/blog/
+Allow: /ar/blog/
+Allow: /zh/blog/
+Allow: /tools/
+Allow: /academic-assessment
+Allow: /11-plus
+Allow: /personality-assessment
+Allow: /your-childs-potential
+Allow: /llms.txt
+Allow: /api/data/
+Allow: /.well-known/
 Disallow: /admin/
 Disallow: /dashboard/
 Disallow: /results/

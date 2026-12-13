@@ -126,6 +126,22 @@ const nextConfig: NextConfig = {
       { source: '/zh/', destination: '/zh', permanent: true },
       { source: '/fr/', destination: '/fr', permanent: true },
       { source: '/ar/', destination: '/ar', permanent: true },
+      // /.well-known/llms.txt → /llms.txt (some LLM agents hard-code this discovery path)
+      { source: '/.well-known/llms.txt', destination: '/llms.txt', permanent: false },
+    ]
+  },
+  async headers() {
+    return [
+      {
+        // Explicitly opt in to text/data mining (W3C TDM spec)
+        source: '/(.*)',
+        headers: [{ key: 'Tdm-Reservation', value: '0' }],
+      },
+      {
+        // Point API crawlers at the OpenAPI spec
+        source: '/api/data/:path*',
+        headers: [{ key: 'Link', value: '<https://eduentry.com/.well-known/openapi.json>; rel="describedby"' }],
+      },
     ]
   },
   compress: true,

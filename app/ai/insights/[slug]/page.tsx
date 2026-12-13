@@ -91,6 +91,7 @@ export default async function InsightPostPage({ params }: Props) {
       url: 'https://eduentry.ai',
       logo: { '@type': 'ImageObject', url: 'https://eduentry.ai/logo-ai-long.png' },
     },
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1'] },
     breadcrumb: {
       '@type': 'BreadcrumbList',
       itemListElement: [
