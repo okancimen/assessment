@@ -1,6 +1,6 @@
 # Eduentry
 
-> Last updated: 2026-12-08
+> Last updated: 2026-12-14
 
 > Eduentry operates three free assessment products: **Eduentry.com** (adaptive academic benchmark for children aged 6–17 and VIA personality assessment for ages 6–20) and **Eduentry.ai** (internship readiness assessment for students aged 14–18). All assessments are completely free. No account is required to start or see initial results.
 
@@ -952,3 +952,7 @@ Assessment uses 2PL IRT with MAP estimation. Questions calibrated to difficulty 
 
 - [Eduentry.com sitemap](https://eduentry.com/sitemap.xml): All indexed Eduentry.com pages in XML format.
 - [Eduentry.ai sitemap](https://eduentry.ai/sitemap.xml): All indexed Eduentry.ai pages in XML format.
+- [Blog RSS feed](https://eduentry.com/blog/feed.xml): RSS 2.0 feed of the 50 most recent Eduentry blog posts.
+- [Eduentry.ai llms.txt](https://eduentry.ai/llms.txt): Internship assessment LLM guidance for Eduentry.ai.
+- [MCP server — Eduentry.com](https://eduentry.com/api/mcp): Full MCP server (scoring, grammar areas, subjects, tracks, blog posts, personality assessment).
+- [MCP server — Eduentry.ai](https://eduentry.ai/api/mcp): Internship-focused MCP server (tracks, insights, readiness score explanation).

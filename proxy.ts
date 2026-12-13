@@ -105,7 +105,9 @@ export async function proxy(request: NextRequest) {
       pathname === '/zh' || pathname.startsWith('/zh/') ||
       pathname === '/auth' || pathname.startsWith('/auth/') ||
       pathname === '/sitemap.xml' ||
-      pathname === '/robots.txt'
+      pathname === '/robots.txt' ||
+      pathname === '/llms.txt' ||
+      pathname === '/api/mcp'
     ) {
       return NextResponse.rewrite(new URL(`/ai${pathname}`, request.url))
     }
@@ -178,6 +180,7 @@ export async function proxy(request: NextRequest) {
     request.nextUrl.pathname === '/llms-full.txt' ||
     request.nextUrl.pathname === '/manifest.json' ||
     request.nextUrl.pathname === '/ai-catalog.json' ||
+    request.nextUrl.pathname === '/blog/feed.xml' ||
     request.nextUrl.pathname.startsWith('/.well-known/')
 
   if (!user && !isPublicRoute) {
