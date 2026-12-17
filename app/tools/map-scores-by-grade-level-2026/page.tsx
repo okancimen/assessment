@@ -3,6 +3,7 @@ import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
 import CtaLink from '@/components/ui/CtaLink'
+import { AuthorByline } from '@/components/blog/Author'
 
 const URL = 'https://eduentry.com/tools/map-scores-by-grade-level-2026'
 
@@ -261,9 +262,12 @@ export default function MapGradeLevelPage() {
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4 leading-tight">
           MAP Scores by Grade Level 2026 — NWEA RIT Norms Table
         </h1>
-        <p className="text-gray-500 text-sm mb-8">
+        <p className="text-gray-500 text-sm mb-3">
           Based on NWEA 2020 national norms (the current benchmark for 2025–26 and 2026–27) · Fall testing window
         </p>
+        <div className="mb-6">
+          <AuthorByline />
+        </div>
 
         <div className="mb-8 border-l-4 border-indigo-400 bg-indigo-50 rounded-r-xl px-5 py-4">
           <p className="text-xs font-semibold text-indigo-600 uppercase tracking-wider mb-1">Quick reference</p>

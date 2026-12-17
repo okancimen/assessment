@@ -1,3 +1,4 @@
+import { AuthorByline } from '@/components/blog/Author'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
@@ -163,6 +164,9 @@ export default function NweaRitCalculatorPage() {
             Enter your child&rsquo;s grade and Fall Math RIT score to see which percentile band it falls in and
             whether it&rsquo;s above or below the national average for the grade.
           </p>
+          <div className="mt-3">
+            <AuthorByline />
+          </div>
         </header>
 
         <NweaRitCalculator />

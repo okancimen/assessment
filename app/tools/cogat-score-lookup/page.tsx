@@ -3,6 +3,7 @@ import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
 import CogAtScoreLookup from '@/components/tools/CogAtScoreLookup'
+import { AuthorByline } from '@/components/blog/Author'
 
 const URL = 'https://eduentry.com/tools/cogat-score-lookup'
 
@@ -102,6 +103,9 @@ export default function CogAtScoreLookupPage() {
             Enter your child&rsquo;s Composite SAS and grade to see the exact national percentile band —
             and whether it reaches the range used for gifted programme screening.
           </p>
+          <div className="mt-3">
+            <AuthorByline />
+          </div>
         </header>
 
         <CogAtScoreLookup />

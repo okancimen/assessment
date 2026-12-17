@@ -174,6 +174,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       alternates: ACADEMIC_ALTERNATES,
     },
+    {
+      url: `${BASE}/internship`,
+      lastModified: '2026-12-17',
+      changeFrequency: 'monthly',
+      priority: 0.9,
+      alternates: { languages: { 'en-GB': `${BASE}/internship`, tr: `${BASE}/tr/staj`, 'x-default': `${BASE}/internship` } },
+    },
   ]
 
   const subjectPages: MetadataRoute.Sitemap = SUBJECTS.map((slug) => ({

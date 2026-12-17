@@ -1,3 +1,4 @@
+import { AuthorByline } from '@/components/blog/Author'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
@@ -97,6 +98,9 @@ export default function MapPercentileCalculatorPage() {
             Enter your child&rsquo;s grade, subject, and Fall RIT score to see the exact percentile band —
             and whether it meets the threshold used for gifted screening.
           </p>
+          <div className="mt-3">
+            <AuthorByline />
+          </div>
         </header>
 
         <MapPercentileCalculator />

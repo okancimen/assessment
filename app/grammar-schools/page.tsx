@@ -5,6 +5,7 @@ import PublicFooter from '@/components/layout/PublicFooter'
 import { ElevenPlusGuideLinks } from './cluster'
 import CtaLink from '@/components/ui/CtaLink'
 import { GRAMMAR_AREAS } from './data'
+import { AuthorByline } from '@/components/blog/Author'
 
 const BASE_URL = 'https://eduentry.com'
 
@@ -82,11 +83,12 @@ export default function GrammarSchoolsIndexPage() {
           <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 leading-tight">
             Grammar school entry requirements by area
           </h1>
-          <p className="text-xl text-gray-500 leading-relaxed max-w-2xl">
+          <p className="text-xl text-gray-500 leading-relaxed max-w-2xl mb-4">
             SAS score benchmarks, exam board details and entry advice for grammar schools across England.
             Select your area to see school-specific information.{' '}
             <Link href="/11-plus-sas-scores" className="text-indigo-600 hover:underline text-lg">What is an SAS score?</Link>
           </p>
+          <AuthorByline />
         </div>
 
         <div className="grid sm:grid-cols-2 gap-5 mb-14">

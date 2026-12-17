@@ -23,9 +23,9 @@ const BASE_URL = 'https://eduentry.com'
 const SERVICE_LINKS = [
   {
     tags: ['Internship', 'Work Experience', 'Career Development'],
-    href: 'https://eduentry.ai/en',
+    href: '/internship',
     title: 'Internship Readiness Assessment',
-    desc: 'Free 34-question adaptive test for students aged 14+. Personalised readiness report and AI career insights.',
+    desc: 'Free 34-question adaptive test for students aged 14–22. Discover your best-fit track (Tech, Business, Data, Marketing) and get a personalised readiness report.',
   },
   {
     tags: ['11+', 'Verbal Reasoning', 'Non-Verbal Reasoning'],

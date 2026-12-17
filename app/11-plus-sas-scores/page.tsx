@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
+import { AuthorByline } from '@/components/blog/Author'
 
 const URL = 'https://eduentry.com/11-plus-sas-scores'
 
@@ -89,12 +90,19 @@ export default function ElevenPlusSasScoresPage() {
             <span className="text-gray-700">SAS Scores</span>
           </nav>
           <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">11+ SAS Scores Explained</h1>
-          <p className="text-lg text-gray-600 leading-relaxed">
+          <p className="text-lg text-gray-600 leading-relaxed mb-4">
             A <strong>standardised age score (SAS)</strong> is how 11+ results are reported — a score on a
             common scale with a <strong>mean of 100</strong> and a <strong>standard deviation of 15</strong>,
             adjusted for your child&rsquo;s exact age. This guide explains what the number means, how it maps to
             a percentile, and what grammar schools typically require.
           </p>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 mb-4">
+            <AuthorByline />
+            <span className="hidden sm:block text-gray-200">|</span>
+            <Link href="/tools/11-plus-sas-checker" className="text-xs text-indigo-600 hover:underline font-medium">
+              Enter your child&rsquo;s score → SAS Checker tool
+            </Link>
+          </div>
         </header>
 
         <section className="space-y-3">

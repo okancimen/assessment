@@ -4,6 +4,7 @@ import { ElevenPlusGuideLinks, GrammarAreaLinks } from '@/app/grammar-schools/cl
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
 import CtaLink from '@/components/ui/CtaLink'
+import { AuthorByline } from '@/components/blog/Author'
 
 export const metadata: Metadata = {
   title: 'Free 11+ Practice Test with Instant SAS Score & Percentile | Eduentry',
@@ -241,9 +242,12 @@ export default function ElevenPlusPage() {
               Find out exactly where your child stands —{' '}
               <span className="text-indigo-600">before the 11+ does</span>
             </h1>
-            <p className="text-lg text-gray-500 leading-relaxed mb-8 max-w-lg">
+            <p className="text-lg text-gray-500 leading-relaxed mb-5 max-w-lg">
               Most practice tests give you a percentage. Eduentry gives you a standardised score on the same scale as GL Assessment and CAT4 — so you know whether your child is actually on track for grammar school entry.
             </p>
+            <div className="mb-7">
+              <AuthorByline />
+            </div>
             <div className="flex flex-wrap gap-3 mb-8">
               <CtaLink href="/academic-assessment" label="11plus_hero_cta" className="bg-indigo-600 text-white px-7 py-3.5 rounded-xl font-semibold hover:bg-indigo-700 transition-colors shadow-md shadow-indigo-100">
                 Start free 11+ test
