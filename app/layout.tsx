@@ -123,7 +123,11 @@ export default async function RootLayout({
               "sameAs": [
                 "https://eduentry.ai",
                 "https://twitter.com/eduentrycom"
-              ]
+              ],
+              "parentOrganization": {
+                "@type": "Organization",
+                "name": "Magenta Networks Pte Ltd"
+              }
             },
             {
               "@type": "WebSite",

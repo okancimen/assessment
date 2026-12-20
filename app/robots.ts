@@ -8,8 +8,9 @@ const PRIVATE = [
   '/api/',
   '/auth/',
   '/admin/',
-  // Internship paths — all redirect cross-domain to eduentry.ai; prefix covers apply/register too.
-  '/internship',
+  // /internship is an indexed landing page; block only the application sub-flows.
+  '/internship/apply',
+  '/internship/register',
   // '/tr/staj' is a real indexed hub page — not blocked
   '/es/practicas',
   '/fr/stage',

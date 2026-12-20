@@ -104,7 +104,7 @@ const PAGE_SCHEMA = {
 
 const APP_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
+  '@type': 'WebApplication',
   '@id': `${BASE_URL}/academic-assessment#app`,
   name: 'Eduentry Child Academic Assessment',
   applicationCategory: 'EducationalApplication',

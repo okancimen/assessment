@@ -70,7 +70,7 @@ const FAQ_SCHEMA = {
 
 const SOFTWARE_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
+  '@type': 'WebApplication',
   name: 'Eduentry',
   url: 'https://eduentry.com',
   applicationCategory: 'EducationalApplication',
@@ -161,6 +161,10 @@ const ORGANIZATION_SCHEMA = {
     'https://www.instagram.com/eduentrycom',
     'https://eduentry.ai',
   ],
+  parentOrganization: {
+    '@type': 'Organization',
+    name: 'Magenta Networks Pte Ltd',
+  },
   potentialAction: {
     '@type': 'SearchAction',
     target: { '@type': 'EntryPoint', urlTemplate: 'https://eduentry.com/search?q={search_term_string}' },

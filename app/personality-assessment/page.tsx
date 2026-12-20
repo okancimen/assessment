@@ -108,7 +108,7 @@ const PAGE_SCHEMA = {
 
 const APP_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
+  '@type': 'WebApplication',
   '@id': `${BASE_URL}/personality-assessment#app`,
   name: 'Eduentry Child Personality Assessment',
   applicationCategory: 'EducationalApplication',
