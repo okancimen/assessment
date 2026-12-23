@@ -4280,7 +4280,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Türkiye bağlamında bu dinamiğin özel bir boyutu vardır. LGS, 8. sınıf sonunda uygulanan ve öğrencileri Anadolu lisesi, fen lisesi, sosyal bilimler lisesi veya meslek lisesi gibi farklı türlerdeki liselere yerleştiren yüksek riskli bir sınavdır. Anadolu lisesi ile diğer lise türleri arasındaki akademik ortam ve üniversiteye hazırlık açısındaki fark, salt bir puan farkını aşar; öğrencinin önündeki tüm eğitim yolculuğunu şekillendirir. Bu kadar belirleyici bir sınavda, zayıf yönlerin 7. sınıfta değil 5. ya da 6. sınıfta tespit edilmesi, reaktif değil proaktif bir müdahaleye olanak tanır.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye'nin PISA sonuçları bu bağlamda aydınlatıcı bir referans sunar. PISA 2022 verileri, Türkiye'nin matematik okur-yazarlığında OECD ortalamasının altında kaldığını ortaya koymaktadır. Bu fark, ezber ve prosedür odaklı öğrenimden analitik ve uygulamalı düşünme gerektiren ortaöğretim müfredatına geçişte en çok hissedilen alandır. Erken tespit, bu geçiş dönemindeki düşüşü önlemenin en kanıta dayalı yoludur.
+          Türkiye'nin PISA sonuçları bu bağlamda aydınlatıcı bir referans sunar. PISA 2025'te Türkiye matematikte 462 puanla OECD ortalamasının (463) hemen gerisinde kaldı; Singapur 563 puan aldı. Zorluk, ezber ve prosedür odaklı öğrenimden analitik ve uygulamalı düşünme gerektiren ortaöğretim müfredatına geçişte en çok hissedilir. Erken tespit, bu geçiş dönemindeki düşüşü önlemenin en kanıta dayalı yoludur.
         </p>
         <Callout>
           <strong className="text-indigo-900">Erken müdahalenin maliyeti neden bu kadar düşüktür?</strong> Bilişsel beceriler, ergenlik öncesinde en yüksek nöroplastisite dönemindedir. 10–12 yaşında tespit edilen bir çalışan bellek zayıflığı, 13 yaşında tespit edilene kıyasla çok daha az müdahale gerektirir — çünkü beynin öğrenme kapasitesi henüz doruk esnekliğindedir.
@@ -5489,7 +5489,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <tbody className="divide-y divide-gray-50">
               {[
                 ['İlköğretim Kabulü (11+ Yaş)', 'Standartlaştırılmış Yaş Puanı (SAS)', '115–121+', 'GL Assessment / CEM / ISEB'],
-                ['Orta Kademe Taban (14–15 Yaş)', 'Ölçek Puanları / Yeterlilik Bantları', 'Seviye 4+ (PISA Taban)', 'OECD / Ulusal Değerlendirme'],
+                ['Orta Kademe Taban (14–15 Yaş)', 'Ölçek Puanları / Yeterlilik Bantları', 'Seviye 2+ (PISA Taban)', 'OECD / Ulusal Değerlendirme'],
                 ['ABD Üniversite Yolu', 'Dijital Ölçek Puanı (400–1600)', '1450+ (Ivy Ortalama: 1540+)', 'College Board (Dijital SAT)'],
                 ['İngiltere/Milletler Topluluğu Üniversite Yolu', 'Not Sınırları (A*–U / 9–1)', '3× A-Level A*/A', 'UCAS / Pearson / Cambridge'],
                 ['IB Diploma', 'Puan (1–45)', '40+ puan', 'IB Örgütü (Cenevre)'],
@@ -6186,7 +6186,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">4. Finansal Okuryazarlık</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          OECD'nin 2023 PISA Finansal Okuryazarlık değerlendirmesine göre 15 yaşındaki gençlerin yalnızca %33'ü temel finansal kavramları anlıyor. Bütçeleme, birikim, yatırım ve borç yönetimi bilgisi çoğu müfredatta yer almıyor — ve bu boşluk ilerleyen hayatta ağır bedeller ödettiriyor.
+          OECD'nin PISA 2022 finansal okuryazarlık değerlendirmesinde, katılan OECD ülkelerindeki 15 yaşındakilerin %18'i temel düzeye ulaşamadı; üst düzeye çıkanların oranı yalnızca %11. Bütçeleme, birikim, yatırım ve borç yönetimi bilgisi çoğu müfredatta yer almıyor — ve bu boşluk ilerleyen hayatta ağır bedeller ödettiriyor.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Finansal okuryazarlık kuru kural ezberlemek değil, parayla sağlıklı bir ilişki kurmaktır. Bu ilişki erken yaşta şekillenir. Harçlık bir öğretme aracıdır: "Bu ay 100 liranı nasıl harcayacaksın?" sorusu, ilerideki her bütçe kararının temelini atıyor.
@@ -8266,8 +8266,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <Callout>
         <strong>Temel bulgu:</strong> ABD, PISA 2025 Matematik&apos;te 463 puanla OECD ortalamasında ve OECD ülkeleri arasında
         22. sırada; Türkiye 462 puanla hemen ardından 23. sırada.
-        ABD 90. yüzdelik dilimindeki bir öğrenci küresel ölçekte yaklaşık 75. yüzdelik dilime
-        karşılık gelir.
+        MAP puanlarını PISA&apos;ya çeviren resmî bir tablo yoktur.
       </Callout>
 
       <section>
@@ -8343,40 +8342,16 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       </div>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Puanı ile Küresel Yüzdelik Dilim Yaklaşık Çizelgesi</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Puanı Küresel Ölçekte Nasıl Yorumlanır?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Resmi bir MAP–PISA dönüşüm tablosu mevcut değildir. Ancak PISA–NAEP bağlantı
-          çalışmalarından elde edilen yaklaşık tahminler şunlardır:
+          Ne NWEA ne de OECD, MAP RIT puanlarını PISA&apos;ya çeviren bir tablo yayımlıyor. Bu yüzden bir MAP puanı için
+          verilen kesin “küresel yüzdelik” tahminden ibarettir. PISA 2025 yalnızca iki referans grubunu karşılaştırmaya yarar:
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-4 font-semibold text-gray-700">5. Sınıf Matematik MAP RIT</th>
-                <th className="text-left p-4 font-semibold text-gray-700">ABD Yüzdelik Dilimi</th>
-                <th className="text-left p-4 font-semibold text-gray-700">Tahmini Küresel Yüzdelik Dilim</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                [`RIT ${mathRit(5, 25)}`, '25.', '~18.'],
-                [`RIT ${mathRit(5, 50)}`, '50.', '~43.'],
-                [`RIT ${mathRit(5, 75)}`, '75.', '~62.'],
-                [`RIT ${mathRit(5, 90)}`, '90.', '~75.'],
-                [`RIT ${mathRit(5, 95)}+`, '95.+', '~85.+'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-4 font-mono text-gray-900 text-xs">{row[0]}</td>
-                  <td className="p-4 text-gray-600 text-xs">{row[1]}</td>
-                  <td className="p-4 text-indigo-700 text-xs font-semibold">{row[2]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-sm text-gray-500 mb-4">
-          Bu tahminler NAEP–PISA bağlantı çalışmalarına dayanmaktadır; resmi NWEA verileri değildir.
-        </p>
+        <ul className="space-y-3">
+          <Check><strong>ABD 50. yüzdelik (5. sınıf matematik RIT {mathRit(5, 50)}):</strong> ABD ve OECD matematik ortalaması aynı olduğu için OECD ülkeleri arasında da kabaca ortalama düzeydir.</Check>
+          <Check><strong>ABD 90. yüzdelik (RIT {mathRit(5, 90)}):</strong> OECD ortalamasının epey üzerindedir; ancak Singapur&apos;daki ortalama öğrenci de öyledir.</Check>
+          <Check><strong>ABD 99. yüzdelik (RIT {mathRit(5, 99)}+):</strong> her ülkede güçlü bir sonuçtur.</Check>
+        </ul>
       </section>
 
       <section>
@@ -8396,7 +8371,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           {[
             ['MAP ABD dışında kullanılıyor mu?', 'MAP bazı uluslararası okullarda kullanılır, ancak normları yalnızca ABD öğrencileridir. Yüzdelik dilim sıralaması küresel bir sıralama değil, ABD ulusal akranlarına göre bir sıralamalardır.'],
             ['Türkiye PISA 2025\'te Matematik\'te kaçıncı sıradadır?', 'Türkiye 462 puanla 91 ülke ve ekonomi arasında 28., 38 OECD ülkesi arasında 23. sıradadır. OECD ortalaması 463\'tür.'],
-            ['Çocuğum hangi MAP puanıyla uluslararası ölçekte rekabetçi sayılır?', `5. sınıf Matematik için ABD 95. yüzdelik dilimi (RIT ${mathRit(5, 95)}+) küresel ölçekte gerçek anlamda rekabetçidir. 90. yüzdelik dilim (RIT ${mathRit(5, 90)}) ise yaklaşık küresel 75. yüzdelik dilime karşılık gelir.`],
+            ['Çocuğum hangi MAP puanıyla uluslararası ölçekte rekabetçi sayılır?', `Resmî bir MAP–PISA dönüşümü yoktur. ABD ve OECD matematik ortalaması aynı olduğundan ABD yüzdeliği kabaca bir ilk fikir verir. 5. sınıf matematikte ABD 95. yüzdelik ve üzeri (RIT ${mathRit(5, 95)}+) güçlü bir sonuçtur.`],
           ].map(([q, a]) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
               <p className="font-semibold text-gray-900 mb-2 text-sm">{q}</p>

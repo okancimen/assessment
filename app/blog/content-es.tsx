@@ -561,7 +561,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           El problema se vuelve concreto cuando los niños empiezan a competir por oportunidades disputadas internacionalmente: plazas universitarias con grandes grupos de solicitantes extranjeros, becas evaluadas por ranking global, o programas de graduados en empresas multinacionales que contratan simultáneamente en docenas de países. En cada uno de esos momentos de decisión, la pregunta no es «¿cómo se compara este estudiante con otros estudiantes del Reino Unido?» Es «¿cómo se compara con el grupo global?»
         </p>
         <Callout color="indigo">
-          El estudio PISA de la OCDE — la mayor comparación global del rendimiento académico de estudiantes de 15 años — muestra de forma consistente que los estudiantes de los países con mejor desempeño superan a sus pares del Reino Unido en el equivalente de dos a tres años escolares. Un estudiante en la media nacional del Reino Unido en Matemáticas se sitúa, según los estándares PISA, en torno al percentil 46 global.
+          El estudio PISA de la OCDE — la mayor comparación global del rendimiento académico de estudiantes de 15 años — muestra lo grandes que son las diferencias entre países. En matemáticas, en PISA 2025, Singapur obtuvo 563 puntos, el Reino Unido 488 y España 457, con una media OCDE de 463. La OCDE considera que unos 20 puntos equivalen a un año de aprendizaje.
         </Callout>
       </section>
 
@@ -572,7 +572,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
-            <strong>PISA (Programa para la Evaluación Internacional de Alumnos):</strong> Evalúa a estudiantes de 15 años en Matemáticas, Lectura y Ciencias en más de 80 países. La media de la OCDE es 472 (Matemáticas). Singapur lidera con 575. La media del Reino Unido ronda 495–510. Cada 30–40 puntos PISA representa aproximadamente un año escolar de aprendizaje. La brecha es real.
+            <strong>PISA (Programa para la Evaluación Internacional de Alumnos):</strong> Evalúa a estudiantes de 15 años en Matemáticas, Lectura y Ciencias en 91 países y economías. En matemáticas, en PISA 2025: OCDE 463, España 457, Reino Unido 488 y Singapur 563. Unos 20 puntos PISA equivalen a un año de aprendizaje.
           </Bullet>
           <Bullet>
             <strong>TIMSS (Estudio Internacional de Tendencias en Matemáticas y Ciencias):</strong> Evalúa los cursos equivalentes a 4.º y 8.º. La media internacional se fija en 500. Inglaterra suele puntuar alrededor de 520–540 en Matemáticas — respetable, pero muy por debajo de Singapur (618), Corea del Sur (600) y Taiwán (594).
@@ -622,13 +622,13 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
               <tr>
                 <td className="py-3 px-4 text-gray-700">Media nacional UK</td>
                 <td className="py-3 px-4 text-gray-700">GCSE 4–5</td>
-                <td className="py-3 px-4 text-gray-700">~Percentil 46–52</td>
+                <td className="py-3 px-4 text-gray-700">Algo por encima de la media OCDE</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          Son aproximaciones — PISA, GCSE y las evaluaciones cognitivas miden constructos que se solapan pero no son idénticos. Pero la tabla ilustra el punto clave: un niño que rinde bien según los estándares del Reino Unido puede estar en la mitad global o ligeramente por encima. Para las familias que consideran colegios selectivos, becas internacionales o solicitudes a universidades de primer nivel, este contexto es esencial.
+          Son aproximaciones — PISA, GCSE y las evaluaciones cognitivas miden constructos que se solapan pero no son idénticos. Pero la tabla ilustra el punto clave: un niño en la media del Reino Unido está algo por encima de la media de la OCDE, pero muy por detrás de la media de los sistemas asiáticos líderes. Para las familias que consideran colegios selectivos, becas internacionales o solicitudes a universidades de primer nivel, este contexto es esencial.
         </p>
       </section>
 
@@ -638,10 +638,10 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Cuando un estudiante del Reino Unido solicita estudiar Medicina en UCL, Economía en LSE o Informática en Imperial, no compite principalmente con otros estudiantes del Reino Unido. Compite con estudiantes de:
         </p>
         <ul className="space-y-3 mb-6">
-          <Check><strong>Singapur y Hong Kong,</strong> donde el estudiante medio de 15 años rinde en el percentil 75–80 global en Matemáticas — el equivalente a lo que el Reino Unido solo produce en su 20–25% superior.</Check>
-          <Check><strong>China (regiones participantes),</strong> donde las cohortes de las principales ciudades promedian puntuaciones PISA de Matemáticas por encima de 590 — casi 100 puntos por encima de la media del Reino Unido.</Check>
-          <Check><strong>Corea del Sur y Japón,</strong> cuyas medias nacionales (535–545) equivaldrían a situarse en el 20% superior de las cohortes del Reino Unido.</Check>
-          <Check><strong>India y Europa del Este,</strong> que no participan plenamente en PISA pero aportan un número muy elevado de solicitantes de alto rendimiento a las universidades del Reino Unido, especialmente en materias STEM.</Check>
+          <Check><strong>Singapur y Hong Kong,</strong> con medias de 563 y 522 en Matemáticas en PISA 2025, frente a 488 en el Reino Unido.</Check>
+          <Check><strong>China (regiones participantes),</strong> donde Pekín, Shanghái, Jiangsu y Zhejiang promediaron 612 en Matemáticas en PISA 2025 — 124 puntos por encima de la media del Reino Unido.</Check>
+          <Check><strong>Corea del Sur y Japón,</strong> cuyas medias nacionales (522 y 525) superan en unos 35 puntos la del Reino Unido.</Check>
+          <Check><strong>India,</strong> que no participó en PISA 2025 pero aporta un número muy elevado de solicitantes de alto rendimiento a las universidades del Reino Unido, especialmente en materias STEM.</Check>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           Nada de esto es motivo de alarma. Pero sí es motivo para tener una perspectiva informada. El niño que está a la cabeza de su año en un instituto comprensivo del Reino Unido puede estar rindiendo en el percentil 60 global. Estas distinciones importan para la planificación vital.
@@ -1413,7 +1413,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-crisis-educativa-mundial-que-deben-saber-los-padres': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        En septiembre de 2026, la OCDE publicó los resultados de PISA 2025 — el Programa para la Evaluación Internacional de Alumnos — y el titular paralizó a ministros de educación, directores de colegios y padres por igual. Por primera vez en la historia de la evaluación, los países de la OCDE registraron sus puntuaciones medias más bajas en los tres dominios principales simultáneamente: matemáticas, lectura y ciencias. Más de 760.000 estudiantes de 91 países y economías participaron, representando a 33 millones de jóvenes de 15 años en todo el mundo. La escala del estudio hace imposible descartarlo como ruido estadístico.
+        En septiembre de 2026, la OCDE publicó los resultados de PISA 2025 — el Programa para la Evaluación Internacional de Alumnos — y el titular paralizó a ministros de educación, directores de colegios y padres por igual. Los países de la OCDE registraron sus medias más bajas hasta ahora en matemáticas (463) y lectura (461). Ciencias se mantuvo bastante estable, en 482. Más de 760.000 estudiantes de 91 países y economías participaron, representando a 33 millones de jóvenes de 15 años en todo el mundo. La escala del estudio hace imposible descartarlo como ruido estadístico.
       </p>
       <p className="text-gray-700 leading-relaxed">
         Esto no es una anomalía puntual. Es la aceleración de una tendencia de diez años que se ha ido construyendo a través de ciclos PISA sucesivos, amplificada por los años de pandemia y agravada por los cambios estructurales en cómo los jóvenes leen, aprenden e interactúan con la tecnología. Los propios investigadores de la OCDE describen los resultados como un &ldquo;toque de atención&rdquo; para los sistemas educativos que han permitido que la distracción, el aprendizaje superficial y el uso acrítico de la IA erosionen las habilidades fundamentales que todo niño necesita para tener éxito en la vida adulta.
@@ -1425,7 +1425,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">¿Qué es PISA y por qué importa?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA es el Programa para la Evaluación Internacional de Alumnos de la OCDE, que se realiza cada tres años desde el año 2000. Evalúa a estudiantes de 15 años en matemáticas, comprensión lectora y ciencias. En 2025, participaron 91 países y economías, y los resultados representan a unos 33 millones de estudiantes en todo el mundo. PISA importa porque es el único termómetro global genuino: hace las mismas preguntas a todos los estudiantes en las mismas condiciones y sitúa cada puntuación en la misma escala internacional. Para los padres que toman decisiones sobre educación, proporciona el único punto de referencia fiable para saber dónde se sitúa el sistema educativo de un país en un contexto global.
+          PISA es el Programa para la Evaluación Internacional de Alumnos de la OCDE, que se realizó por primera vez en el año 2000. Hasta 2018 era cada tres años y, después de 2025, pasa a un ciclo de cuatro: la próxima edición es PISA 2029. Evalúa a estudiantes de 15 años en matemáticas, comprensión lectora y ciencias. En 2025, participaron 91 países y economías, y los resultados representan a unos 33 millones de estudiantes en todo el mundo. PISA importa porque es el único termómetro global genuino: hace las mismas preguntas a todos los estudiantes en las mismas condiciones y sitúa cada puntuación en la misma escala internacional. Para los padres que toman decisiones sobre educación, proporciona el único punto de referencia fiable para saber dónde se sitúa el sistema educativo de un país en un contexto global.
         </p>
       </section>
 
@@ -1505,7 +1505,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Evalúa a tu hijo con Eduentry</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry es una plataforma de evaluación adaptativa que utiliza la Teoría de Respuesta al Ítem (TRI) — la misma metodología psicométrica que subyace a PISA — para situar a cada niño de 6 a 17 años en la misma escala internacional. La evaluación se adapta en tiempo real, tarda menos de una hora, y proporciona una puntuación estandarizada y un rango percentil global. Es completamente gratuita, sin registro requerido.
+          Eduentry es una plataforma de evaluación adaptativa que utiliza la Teoría de Respuesta al Ítem (TRI) — la misma metodología psicométrica que subyace a PISA — para dar a cada niño de 6 a 17 años una puntuación estandarizada. La evaluación se adapta en tiempo real, tarda menos de una hora, y proporciona una puntuación estandarizada y un rango percentil global. Es completamente gratuita, sin registro requerido.
         </p>
         <ul className="space-y-4 mb-6">
           <Check>
@@ -1521,7 +1521,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <strong>Razonamiento no verbal</strong> — razonamiento abstracto y espacial
           </Check>
           <Check>
-            <strong>Rango percentil global</strong> — en la misma escala internacional que PISA
+            <strong>Rango percentil global</strong> — respecto a estudiantes de su misma edad
           </Check>
           <Check>
             <strong>Gratuito, sin registro requerido</strong> — tarda menos de una hora
@@ -1540,7 +1540,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Conclusión</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Los resultados de PISA 2025 son aleccionadores, pero no son un motivo de desesperación. Los mismos datos que identifican la crisis también identifican lo que funciona: altas expectativas, relaciones sólidas entre profesores y alumnos, una cultura de lectura profunda, y un enfoque de la tecnología que construye habilidades en lugar de reemplazarlas. Como padre, la acción más poderosa que puedes tomar ahora mismo es pasar de las estadísticas nacionales a la posición individual de tu propio hijo. Eduentry hace exactamente eso — de forma gratuita, en menos de una hora, con un resultado en la misma escala internacional que PISA.
+          Los resultados de PISA 2025 son aleccionadores, pero no son un motivo de desesperación. Los mismos datos que identifican la crisis también identifican lo que funciona: altas expectativas, relaciones sólidas entre profesores y alumnos, una cultura de lectura profunda, y un enfoque de la tecnología que construye habilidades en lugar de reemplazarlas. Como padre, la acción más poderosa que puedes tomar ahora mismo es pasar de las estadísticas nacionales a la posición individual de tu propio hijo. Eduentry hace exactamente eso — de forma gratuita, en menos de una hora, con una puntuación estandarizada y un percentil.
         </p>
       </section>
     </>
@@ -1549,7 +1549,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-work-experience-student-readiness': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        En diciembre de 2025, la OCDE publicó los resultados del ciclo PISA 2025 — la mayor comparación educativa internacional del mundo. Los titulares fueron inequívocos: más de 760.000 estudiantes de 15 años en 91 países fueron evaluados, y los puntajes promedio de la OCDE en lectura, matemáticas y ciencias alcanzaron sus niveles más bajos jamás registrados. La lectura cayó 28 puntos entre 2015 y 2025; las matemáticas, 22 puntos. La &ldquo;lectura apresurada&rdquo; — escanear texto sin comprensión real — casi se duplicó, pasando del 4,5% al 9% de los estudiantes. Estos no son datos menores. Representan una crisis sistémica en cómo los sistemas educativos preparan a los jóvenes para el mundo adulto.
+        En septiembre de 2026, la OCDE publicó los resultados del ciclo PISA 2025 — la mayor comparación educativa internacional del mundo. Los titulares fueron inequívocos: más de 760.000 estudiantes de 15 años en 91 países fueron evaluados, y los puntajes promedio de la OCDE en lectura y matemáticas alcanzaron sus niveles más bajos jamás registrados, mientras que ciencias se mantuvo bastante estable. La lectura cayó 28 puntos entre 2015 y 2025; las matemáticas, 22 puntos. La &ldquo;lectura apresurada&rdquo; — escanear texto sin comprensión real — casi se duplicó entre 2018 y 2025, hasta el 9%. Estos no son datos menores. Representan una crisis sistémica en cómo los sistemas educativos preparan a los jóvenes para el mundo adulto.
       </p>
       <p className="text-gray-700 leading-relaxed">
         La respuesta instintiva de muchos países ha sido pedir más presión académica: más deberes, más exámenes, estándares curriculares más altos. Pero esta respuesta ignora lo que los propios datos de PISA señalan: la crisis no es simplemente de conocimiento académico. Es una crisis de habilidades aplicadas, pensamiento crítico, comunicación y resolución de problemas en el mundo real. Y las investigaciones sobre lo que cierra esa brecha apuntan de forma consistente a algo que las escuelas rara vez pueden ofrecer: la experiencia laboral temprana.
@@ -1561,7 +1561,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           El estudio PISA 2025 es el más exhaustivo hasta la fecha. Con más de 760.000 estudiantes de 91 países que representan a 33 millones de jóvenes de 15 años, sus hallazgos ofrecen la imagen más completa disponible del rendimiento educativo global. Y esa imagen es preocupante.
         </p>
         <Callout color="indigo">
-          <strong className="text-indigo-900">Los datos clave de PISA 2025:</strong> Los puntajes OCDE promedio en lectura, matemáticas y ciencias están en sus niveles más bajos jamás registrados. Lectura: -28 puntos desde 2015. Matemáticas: -22 puntos desde 2015. La &ldquo;lectura apresurada&rdquo; casi se duplicó (4,5% → 9%). Los estudiantes que usan IA para tareas escolares obtienen aproximadamente 20 puntos menos — equivalente a un año escolar completo.
+          <strong className="text-indigo-900">Los datos clave de PISA 2025:</strong> Los puntajes OCDE promedio en lectura y matemáticas están en sus niveles más bajos jamás registrados. Lectura: -28 puntos desde 2015. Matemáticas: -22 puntos desde 2015. La &ldquo;lectura apresurada&rdquo; casi se duplicó desde 2018, hasta el 9%. Los estudiantes que usan IA para tareas escolares obtienen aproximadamente 20 puntos menos — equivalente a un año escolar completo.
         </Callout>
         <p className="text-gray-700 leading-relaxed mb-4">
           Los sistemas con mejor desempeño son los de siempre: China (regiones BSJZ), Singapur, Estonia, Japón, Corea del Sur y el Reino Unido se sitúan entre los países líderes. Pero incluso en estos sistemas, los investigadores identifican señales de alarma: la desconexión entre lo que las escuelas enseñan y lo que el mercado laboral y la vida adulta requieren no es exclusiva de los sistemas con bajo rendimiento.
@@ -1726,7 +1726,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">¿Qué es PISA?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA son las siglas de <em>Programme for International Student Assessment</em> — Programa para la Evaluación Internacional de Alumnos. Es una evaluación diseñada y coordinada por la OCDE (Organización para la Cooperación y el Desarrollo Económicos) que se aplica cada tres años en 91 países a estudiantes de 15 años. Participan aproximadamente 690.000 jóvenes por ciclo, seleccionados mediante muestras representativas de cada sistema educativo.
+          PISA son las siglas de <em>Programme for International Student Assessment</em> — Programa para la Evaluación Internacional de Alumnos. Es una evaluación diseñada y coordinada por la OCDE (Organización para la Cooperación y el Desarrollo Económicos) para estudiantes de 15 años. En el ciclo de 2025 participaron más de 760.000 jóvenes de 91 países y economías, seleccionados mediante muestras representativas de cada sistema educativo.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Lo que distingue a PISA de un examen ordinario es su enfoque: no mide lo que los estudiantes han memorizado, sino su capacidad para <em>aplicar</em> ese conocimiento a situaciones del mundo real. Un problema de matemáticas PISA no pregunta cuánto es 327 × 14; pregunta cómo calcular el coste más eficiente de un trayecto en tren usando una tarifa con tramos. Un ejercicio de lectura no pide resumir un texto literario; pide evaluar la credibilidad de dos fuentes contradictorias sobre un tema científico.
@@ -1742,10 +1742,10 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">¿Qué es PISA 2025?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025 es el ciclo más reciente de la evaluación. Los estudiantes fueron evaluados durante el curso 2024–2025 y los resultados se publicaron en 2026. A nivel global, los datos muestran una tendencia preocupante: las puntuaciones medias de la OCDE en lectura y matemáticas han descendido respecto a ciclos anteriores. La caída acumulada desde 2015 supera los 20 puntos en ambas materias — una diferencia equivalente a casi un año completo de aprendizaje.
+          PISA 2025 es el ciclo más reciente de la evaluación. Los estudiantes fueron evaluados durante el curso 2024–2025 y los resultados se publicaron en 2026. A nivel global, los datos muestran una tendencia preocupante: las puntuaciones medias de la OCDE en lectura y matemáticas han descendido respecto a ciclos anteriores. La caída acumulada desde 2015 supera los 20 puntos en ambas materias — más de un año de aprendizaje.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Los sistemas educativos de Asia Oriental continúan liderando con claridad: Singapur, Japón y Corea del Sur ocupan de forma consistente los primeros puestos en matemáticas, lectura y ciencias. La distancia entre estos países y la media de la OCDE se ha ampliado en 2025.
+          Los sistemas educativos de Asia Oriental continúan liderando con claridad. En matemáticas, cuatro jurisdicciones chinas (612), Singapur (563), Japón (525) y Corea del Sur (522) superan con holgura la media de la OCDE (463). España obtiene 457.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           La novedad más relevante de este ciclo es la incorporación de la resolución de problemas computacionales. Los resultados en este dominio revelan diferencias significativas entre países — y una señal clara sobre cuáles sistemas están preparando a sus estudiantes para la economía digital y cuáles no.
@@ -1764,7 +1764,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           No. No existe PISA 2026. La confusión es comprensible y muy frecuente: los resultados de PISA 2025 se publicaron en 2026, lo que lleva a mucha gente a buscar &quot;PISA 2026&quot; creyendo que es el ciclo más reciente.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA sigue un ciclo trienal: PISA 2019, PISA 2022, PISA 2025. El próximo ciclo será <strong>PISA 2028</strong>, con resultados previstos para 2029. Si tu hijo tiene hoy entre 12 y 15 años, será parte de la cohorte evaluada en ese ciclo — o habrá ya terminado el instituto cuando se publiquen los resultados. La ventana para influir en su preparación está abierta ahora.
+          PISA se realizaba cada tres años hasta 2018. La pandemia retrasó la edición de 2021 a 2022, y después llegó PISA 2025. Ahora el ciclo pasa a cuatro años: la próxima edición será <strong>PISA 2029</strong>. Evaluará a quienes tengan entonces 15 años, es decir, unos 12 o 13 hoy.
         </p>
       </section>
 
@@ -1812,7 +1812,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Para responderla es necesario usar la misma metodología que PISA: la Teoría de Respuesta al Ítem (TRI o IRT en inglés). La TRI es un sistema de medición adaptativo que ajusta las preguntas en tiempo real según las respuestas del estudiante, permitiendo posicionar con precisión tanto a los estudiantes muy por debajo como muy por encima de la media en la misma escala internacional.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          La evaluación académica de Eduentry está construida exactamente sobre esta metodología. Para niños de 6 a 17 años, presenta preguntas adaptativas en matemáticas, comprensión lectora y razonamiento; al final genera una puntuación estandarizada alineada con la escala internacional de PISA. El resultado no dice dónde está tu hijo respecto a su clase — dice dónde está respecto a los 690.000 estudiantes evaluados en 91 países.
+          La evaluación académica de Eduentry está construida exactamente sobre esta metodología. Para niños de 6 a 17 años, presenta preguntas adaptativas en matemáticas, comprensión lectora y razonamiento; al final genera una puntuación estandarizada (media 100) y un percentil. No es una puntuación PISA. El resultado no dice dónde está tu hijo respecto a su clase — lo sitúa respecto a estudiantes de su misma edad.
         </p>
         <Callout color="emerald">
           <strong className="text-emerald-900">Cómo leer la puntuación:</strong> Una puntuación de 100 equivale a la media internacional. 115 corresponde aproximadamente al percentil 84 global (top 16%). 130 corresponde aproximadamente al percentil 98 (top 2%). La nota del boletín escolar mira hacia adentro — hacia el aula. Esta evaluación mira hacia afuera — hacia el mundo.
@@ -2649,7 +2649,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Las notas también son un mapa particularmente pobre para la identificación de necesidades educativas especiales (NEE) en el extremo superior. Los alumnos con altas capacidades no identificadas —cuyo perfil cognitivo está significativamente por encima de la media pero que no han sido evaluados formalmente— pueden pasar toda la ESO con notas de suficiente o bien simplemente porque el currículo no les exige lo suficiente para que su aptitud real sea visible. Según datos del Ministerio de Educación español, la tasa de identificación formal de altas capacidades en España se sitúa muy por debajo de la estimada estadísticamente, lo que sugiere que una parte significativa de este alumnado llega al bachillerato sin el andamiaje pedagógico adecuado a su perfil.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Los datos PISA añaden una dimensión internacional a este problema. España obtuvo en PISA 2022 una puntuación media de 474 en matemáticas, ligeramente por encima de la media OCDE de 472, pero con una dispersión interna significativa: el percentil 90 español se sitúa notablemente por debajo del percentil 90 de los sistemas de mayor rendimiento. Esto significa que un alumno en la cima de su clase en un centro español medio puede estar en una posición considerablemente más baja en la distribución global de lo que sus notas sugerirían.
+          Los datos PISA añaden una dimensión internacional a este problema. España obtuvo en PISA 2025 una media de 457 en matemáticas, 6 puntos por debajo de la media OCDE (463) y 106 por debajo de Singapur (563). Esto significa que un alumno en la cima de su clase en un centro español medio puede estar en una posición considerablemente más baja en la distribución global de lo que sus notas sugerirían.
         </p>
       </section>
 
@@ -3605,14 +3605,14 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Referencias de Rendimiento Global 2026</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>Las referencias académicas globales de 2026 son: la entrada a colegios selectivos del Reino Unido requiere SAS 115+ (percentil 84); la media PISA de la OCDE es 472–476 con Singapur liderando con 575; una puntuación competitiva en el SAT Digital es 1480+; y el Diploma IB para universidades de élite requiere 40+ puntos sobre 45.</strong> Estos umbrales son las métricas que los colegios y comités de admisiones utilizan activamente al evaluar candidatos para la entrada selectiva.
+          <strong>Las referencias académicas globales de 2026 son: la entrada a colegios selectivos del Reino Unido requiere SAS 115+ (percentil 84); la media de la OCDE en matemáticas en PISA 2025 es 463, y la de Singapur 563; una puntuación competitiva en el SAT Digital es 1480+; y el Diploma IB para universidades de élite requiere 40+ puntos sobre 45.</strong> Estos umbrales son las métricas que los colegios y comités de admisiones utilizan activamente al evaluar candidatos para la entrada selectiva.
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
             <strong>Tendencia de Razonamiento Verbal 11+ (2026):</strong> La Puntuación de Edad Estandarizada (SAS) de referencia es 100. Los colegios más selectivos de Londres requieren entre 127 y 132, colocando a los candidatos en el percentil 98 o superior.
           </Bullet>
           <Bullet>
-            <strong>Competencia Matemática Global (PISA/TIMSS 2026):</strong> Singapur, Hong Kong y Estonia mantienen puntuaciones de 540–575, frente a la mediana de la OCDE de 472. El promedio nacional del Reino Unido es de aproximadamente 495–510.
+            <strong>Competencia Matemática Global (PISA 2025):</strong> Singapur obtiene 563, Hong Kong 522 y Estonia 508, con una media OCDE de 463. El Reino Unido está en 488.
           </Bullet>
           <Bullet>
             <strong>El Cambio Preuniversitario (SAT Digital):</strong> La puntuación mediana del 10% superior de solicitantes globales se ha consolidado en 1480+ en el SAT Digital. El cambio a MST ha aumentado la importancia de la precisión en el primer módulo.
@@ -3641,7 +3641,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <tbody className="divide-y divide-gray-50">
               {[
                 ['Admisión Primaria (11+ años)', 'Puntuación de Edad Estandarizada (SAS)', '115–121+', 'GL Assessment / CEM / ISEB'],
-                ['Base Secundaria (14–15 años)', 'Puntuaciones Escala / Bandas', 'Nivel 4+ (Base PISA)', 'OCDE / Marcos Nacionales'],
+                ['Base Secundaria (14–15 años)', 'Puntuaciones Escala / Bandas', 'Nivel 2+ (Base PISA)', 'OCDE / Marcos Nacionales'],
                 ['Vía Universidad EE.UU.', 'Puntuación Digital (400–1600)', '1450+ (Ivy: 1540+)', 'College Board (SAT Digital)'],
                 ['Vía Universidad RU/Commonwealth', 'Límites de Nota (A*–U / 9–1)', '3× A-Level A*/A', 'UCAS / Pearson / Cambridge'],
                 ['Diploma IB', 'Puntos (1–45)', '40+ puntos', 'Organización IB (Ginebra)'],
@@ -3684,7 +3684,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Referencias</h2>
         <ul className="space-y-2 text-sm text-gray-600">
-          <li>OCDE — Resultados Internacionales PISA 2022 en Matemáticas, Lectura y Ciencias.</li>
+          <li>OCDE — Resultados de PISA 2025 (Volumen I), septiembre de 2026.</li>
           <li>IEA — Resultados Internacionales TIMSS 2023 en Matemáticas y Ciencias.</li>
           <li>College Board — Informe sobre Métricas de Rendimiento del SAT Digital y Escalado de Cohortes 2025–2026.</li>
           <li>GL Assessment — Manual Técnico para el Cálculo de la Puntuación de Edad Estandarizada (edición 2025).</li>
@@ -3737,7 +3737,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">4. Educación Financiera</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          La evaluación PISA de Educación Financiera de la OCDE de 2023 encontró que solo el 33% de los jóvenes de 15 años demuestran una comprensión básica de los conceptos financieros. La educación financiera no se trata de memorizar reglas; se trata de desarrollar una relación saludable con el dinero. Esa relación se forma temprano.
+          En la evaluación de competencia financiera de PISA 2022, el 18% de los estudiantes de 15 años de los países de la OCDE participantes no alcanzó el nivel básico y solo el 11% logró un rendimiento alto. La educación financiera no se trata de memorizar reglas; se trata de desarrollar una relación saludable con el dinero. Esa relación se forma temprano.
         </p>
         <ul className="space-y-3 mb-4">
           <Check><strong>Edades 6–10:</strong> Sistema de tres frascos — gastar, ahorrar, dar</Check>

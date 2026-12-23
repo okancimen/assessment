@@ -102,7 +102,7 @@ export default function GuanyuWomenPage() {
             Eduentry使用两参数逻辑模型（2PL）的项目反应理论（IRT）——与PISA、GCSE和SAT使用的模型相同。这意味着每道题目都经过难度和区分度参数的校准，系统在每次回答后实时更新学生的能力估计。
           </p>
           <p className="text-[#636366] leading-relaxed">
-            结果使用均值100、标准差15的标准化量表——这一量表与PISA相同，可直接与国际学术标准进行比较。
+            结果使用均值100、标准差15的标准化量表——这一量表与CAT4相同。
           </p>
           <div className="mt-5">
             <Link href="/zh/fangfalun" className="text-[#4F46E5] font-semibold hover:underline text-sm">

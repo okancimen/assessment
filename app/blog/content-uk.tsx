@@ -151,7 +151,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">2026 Global Performance Baselines &amp; Data-Driven Milestones</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>The 2026 global academic benchmarks are: UK grammar school entry requires a Standardised Age Score of 115+ (84th percentile); the OECD PISA average is 472–476 with Singapore leading at 575; a competitive Digital SAT score is 1480+; and IB Diploma entry to elite universities requires 40+ points out of 45.</strong> These thresholds are the metrics that schools and admissions panels actively use when evaluating candidates for selective entry.
+          <strong>The 2026 global academic benchmarks are: UK grammar school entry requires a Standardised Age Score of 115+ (84th percentile); the OECD average in PISA 2025 maths is 463, with Singapore at 563; a competitive Digital SAT score is 1480+; and IB Diploma entry to elite universities requires 40+ points out of 45.</strong> These thresholds are the metrics that schools and admissions panels actively use when evaluating candidates for selective entry.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           To evaluate student trajectories accurately, educational consultants analyse raw scores translated into
@@ -168,10 +168,9 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             regularly fall between 127 and 132, placing candidates well above the 98th percentile.
           </Bullet>
           <Bullet>
-            <strong>Global Mathematics Competency (PISA/TIMSS 2026 Baselines):</strong> Top-performing
-            international hubs including Singapore, Hong Kong, and Estonia maintain a mathematics scale score
-            of 540–575, compared to the OECD median of 472. The UK national average sits at approximately
-            495–510 depending on the year. Students targeting international school entry or scholarship
+            <strong>Global Mathematics Competency (PISA 2025):</strong> Top-performing
+            systems in PISA 2025 maths include Singapore (563), Hong Kong (522) and Estonia (508), compared
+            to the OECD average of 463. The UK average is 488. Students targeting international school entry or scholarship
             programmes typically need to demonstrate performance in the 90th percentile or above
             relative to their national cohort.
           </Bullet>
@@ -222,7 +221,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <tbody className="divide-y divide-gray-50">
               {[
                 ['Primary Admissions (Age 11+)', 'Standardised Age Score (SAS)', '115–121+', 'GL Assessment / CEM / ISEB'],
-                ['Middle Years Baseline (Age 14–15)', 'Scale Scores / Proficiency Bands', 'Level 4+ (PISA Baseline)', 'OECD / National Assessment Frameworks'],
+                ['Middle Years Baseline (Age 14–15)', 'Scale Scores / Proficiency Bands', 'Level 2+ (PISA Baseline)', 'OECD / National Assessment Frameworks'],
                 ['US University Track', 'Digital Scale Score (400–1600)', '1450+ (Ivy Average: 1540+)', 'College Board (Digital SAT)'],
                 ['UK/Commonwealth University Track', 'Grade Boundaries (A*–U / 9–1)', '3× A-Level at A*/A', 'UCAS / Pearson / Cambridge'],
                 ['IB Diploma', 'Points (1–45)', '40+ points', 'IB Organisation (Geneva)'],
@@ -404,7 +403,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">References</h2>
         <ul className="space-y-2 text-sm text-gray-600">
-          <li>OECD — PISA 2022 International Results in Mathematics, Reading and Science.</li>
+          <li>OECD — PISA 2025 Results (Volume I), September 2026.</li>
           <li>IEA — TIMSS 2023 International Results in Mathematics and Science.</li>
           <li>The College Board — 2025–2026 Report on Digital SAT Performance Metrics and Cohort Scaling.</li>
           <li>GL Assessment — Technical Manual for Standardised Age Score Computation (2025 edition).</li>
@@ -2433,7 +2432,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           The problem becomes concrete when children begin competing for internationally contested opportunities: university places with strong overseas applicant pools, scholarships assessed by global ranking, or graduate schemes at multinational employers who recruit from dozens of countries simultaneously. At every one of these decision points, the question is not &ldquo;how does this student compare to other UK students?&rdquo; It is &ldquo;how does this student compare to the global pool?&rdquo;
         </p>
         <Callout color="indigo">
-          The OECD&apos;s PISA study — the largest global comparison of 15-year-old academic performance — consistently shows that students in top-performing countries outperform UK peers by the equivalent of two to three school years. A student performing at the UK national average in Mathematics is, by PISA standards, performing at roughly the 46th global percentile.
+          The OECD&apos;s PISA study — the largest global comparison of 15-year-old academic performance — shows how large the gaps between countries are. In PISA 2025 maths the UK scored 488, above the OECD average of 463 but 75 points behind Singapore. The OECD treats about 20 points as one year of learning gains.
         </Callout>
       </section>
 
@@ -2444,7 +2443,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
-            <strong>PISA (Programme for International Student Assessment):</strong> Tests 15-year-olds in Mathematics, Reading, and Science across 80+ countries. OECD mean is 472 (Mathematics). Singapore leads at 575. The UK average sits at approximately 495–510 — above the OECD mean, but roughly 65–80 points below top-performing Asian systems. Each 30–40 PISA points represents roughly one school year of learning. That gap is real.
+            <strong>PISA (Programme for International Student Assessment):</strong> Tests 15-year-olds in Mathematics, Reading, and Science across 91 countries and economies. In PISA 2025 maths the OECD average was 463, the UK 488, Japan 525 and Singapore 563. About 20 PISA points represents one year of learning gains.
           </Bullet>
           <Bullet>
             <strong>TIMSS (Trends in International Mathematics and Science Study):</strong> Tests Years 4 and 8. The international average is set at 500. England typically scores around 520–540 in Mathematics at Year 4 and Year 8 — respectable, but well below Singapore (618), South Korea (600), and Chinese Taipei (594). England&apos;s Year 4 results have improved notably since 2015, but the performance gap with the very top systems remains substantial.
@@ -2494,13 +2493,13 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
               <tr>
                 <td className="py-3 px-4 text-gray-700">UK national average</td>
                 <td className="py-3 px-4 text-gray-700">Grade 4–5 GCSE</td>
-                <td className="py-3 px-4 text-gray-700">~46th–52nd percentile</td>
+                <td className="py-3 px-4 text-gray-700">Just above the OECD average</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          These are approximations — PISA, GCSE, and cognitive assessments measure overlapping but not identical constructs. But the table illustrates the key point: a child performing strongly by UK standards may be performing at or slightly above the global middle. For families considering selective schools, international scholarships, or top university applications, this context is essential.
+          These are approximations — PISA, GCSE, and cognitive assessments measure overlapping but not identical constructs. But the table illustrates the key point: a child who is average by UK standards is somewhat above the OECD average, but well behind the average in the leading East Asian systems. For families considering selective schools, international scholarships, or top university applications, this context is essential.
         </p>
       </section>
 
@@ -2510,11 +2509,11 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           When a UK student applies to study Medicine at UCL, Economics at LSE, or Computer Science at Imperial, they are not competing primarily with other UK students. They are competing with students from:
         </p>
         <ul className="space-y-3 mb-6">
-          <Check><strong>Singapore and Hong Kong,</strong> where the average 15-year-old performs at the 75th–80th global percentile in Mathematics — the equivalent of what the UK produces only in its top 20–25%.</Check>
-          <Check><strong>China (participating regions),</strong> where top-city cohorts average PISA Mathematics scores above 590 — nearly 100 points above the UK mean.</Check>
-          <Check><strong>South Korea and Japan,</strong> where consistent academic culture produces national averages (535–545) that would rank a student in the top 20% of UK cohorts.</Check>
-          <Check><strong>The United States,</strong> which has a lower national average than the UK (465–470 in Mathematics) but produces the highest concentration of top-tier performers globally at the 95th+ percentile through its selective private and magnet school pipeline.</Check>
-          <Check><strong>India and Eastern Europe,</strong> which do not participate fully in PISA but contribute very large numbers of high-achieving applicants to UK universities, particularly in STEM subjects.</Check>
+          <Check><strong>Singapore and Hong Kong,</strong> which averaged 563 and 522 in PISA 2025 Mathematics, against 488 for the UK.</Check>
+          <Check><strong>China (participating regions),</strong> where Beijing, Shanghai, Jiangsu and Zhejiang averaged 612 in PISA 2025 Mathematics — 124 points above the UK mean.</Check>
+          <Check><strong>South Korea and Japan,</strong> where national averages of 522 and 525 are about 35 points above the UK.</Check>
+          <Check><strong>The United States,</strong> which has a lower national average than the UK (463 in PISA 2025 Mathematics) but produces the highest concentration of top-tier performers globally at the 95th+ percentile through its selective private and magnet school pipeline.</Check>
+          <Check><strong>India,</strong> which did not take part in PISA 2025 but contributes very large numbers of high-achieving applicants to UK universities, particularly in STEM subjects.</Check>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           None of this is a reason for alarm. But it is a reason for informed perspective. The child who is top of their year group in a UK comprehensive school may be performing at the 60th global percentile. The child who consistently achieves above 70th in their class at a selective independent may be performing at the 85th percentile globally. These distinctions matter for life planning.
@@ -3029,7 +3028,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-global-education-crisis-what-parents-need-to-know': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        In September 2026, the OECD released the results of PISA 2025 — the Programme for International Student Assessment — and the headline stopped education ministers, school leaders, and parents in their tracks. For the first time in the assessment&apos;s history, OECD countries recorded their lowest ever average performance simultaneously across all three core domains: mathematics, reading, and science. More than 760,000 students across 91 countries and economies participated, representing 33 million 15-year-olds worldwide. The sheer scale of the assessment makes it impossible to dismiss as statistical noise.
+        In September 2026, the OECD released the results of PISA 2025 — the Programme for International Student Assessment — and the headline stopped education ministers, school leaders, and parents in their tracks. OECD countries recorded their lowest average scores so far in mathematics (463) and reading (461). Science was broadly stable, at 482. More than 760,000 students across 91 countries and economies participated, representing 33 million 15-year-olds worldwide. The sheer scale of the assessment makes it impossible to dismiss as statistical noise.
       </p>
       <p className="text-gray-700 leading-relaxed">
         This is not a blip. It is the acceleration of a decade-long trend that has been building through successive PISA cycles, amplified by the pandemic years and compounded by structural changes in how young people read, learn, and interact with technology. The OECD&apos;s own researchers describe the results as a &ldquo;wake-up call&rdquo; for education systems that have allowed distraction, surface-level engagement, and uncritical AI use to erode the foundational skills that every child needs to succeed in adult life.
@@ -3041,7 +3040,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is PISA and Why Does It Matter?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA is the OECD&apos;s Programme for International Student Assessment, conducted every three years since 2000. It tests 15-year-olds — the age at which most students in developed countries are approaching the end of compulsory schooling — in mathematics, reading literacy, and science. In 2025, 91 countries and economies participated, and the results represent an estimated 33 million students globally. No other educational study comes close to this scale or methodological rigour.
+          PISA is the OECD&apos;s Programme for International Student Assessment, first run in 2000. It took place every three years until 2018 and moves to a four-year cycle after 2025, so the next round is PISA 2029. It tests 15-year-olds — the age at which most students in developed countries are approaching the end of compulsory schooling — in mathematics, reading literacy, and science. In 2025, 91 countries and economies participated, and the results represent an estimated 33 million students globally. No other educational study comes close to this scale or methodological rigour.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           PISA matters because it is the only genuine global yardstick. National exams tell you how children compare within a country&apos;s own system — useful, but limited. PISA asks every student the same questions under the same conditions and places every score on the same international scale. When Singapore scores 563 in computational problem-solving and the OECD average is 500, that gap is real and measurable. For parents making decisions about education, PISA provides the only reliable reference point for where a national system, and therefore their child&apos;s education, sits in a global context. It is also the assessment that selective universities, scholarship committees, and international schools use when they refer to &ldquo;international standards.&rdquo;
@@ -3057,7 +3056,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           The top performers remain concentrated in East Asia. Chinese jurisdictions — Beijing, Shanghai, Jiangsu, and Zhejiang, collectively known as B-S-J-Z — and Singapore continue to lead the world by a considerable margin, performing at levels that represent multiple years of learning advantage over the OECD average. Estonia, Japan, South Korea, Macao (China), Chinese Taipei, and the United Kingdom also sit in the global top ten. These are education systems characterised by high expectations, strong teacher quality, a culture that takes mathematics seriously, and — notably — relatively limited digital distraction during school hours.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The United Kingdom features in the global top ten in mathematics despite seeing its scores decline in line with broad global trends. This is a genuinely ambiguous result: it means the UK has performed better than most, but it also means that even UK students — who are relatively well-served by their education system — are sitting at a lower mathematical level than the generation before them. For parents whose children are preparing for GCSEs and A-levels in mathematics-intensive subjects such as physics, economics, or computer science, that context matters for how much additional support is appropriate.
+          The United Kingdom features in the global top ten in mathematics, and its score barely moved between 2022 and 2025 (489 to 488) while the OECD average fell by 9 points. That is a better result than most countries achieved, but Japan and South Korea are still about 35 points ahead, and Singapore 75. For parents whose children are preparing for GCSEs and A-levels in mathematics-intensive subjects such as physics, economics, or computer science, that context matters for how much additional support is appropriate.
         </p>
         <Callout color="amber">
           <strong>The year-of-schooling yardstick:</strong> Every 20 PISA points approximately equals one year of schooling. The OECD&apos;s 22-point maths decline since 2015 means the average child today is entering adulthood with more than a year&apos;s less mathematical capability than the average child in 2015 — despite spending the same number of years in school.
@@ -3139,7 +3138,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           The United Kingdom&apos;s PISA 2025 results deserve careful interpretation, because they contain both genuine good news and significant caveats. The good news is real: the UK ranks in the global top ten across the assessed domains, and is one of only four OECD countries to have improved its science score since the 2022 cycle. For a major, highly diverse education system serving millions of students across four nations with varying curricula and resources, this is a meaningful achievement.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The caveats are also real. UK reading and mathematics scores have still fallen in line with global trends, meaning that even the UK&apos;s above-average performance masks a decline from previous cycles. The 20-point AI performance gap is especially relevant in the UK context, where smartphone use among teenagers is among the highest in the OECD and where AI tools are widely accessible and heavily used for schoolwork. The skills that have fallen most sharply — critical reading, evaluating sources, sustained mathematical reasoning — are precisely the skills that children in an AI-saturated environment most need, and most struggle to develop when AI is completing their cognitive work for them.
+          The caveats are also real. UK reading and mathematics scores did not improve between 2022 and 2025: reading stayed at 494 and mathematics moved from 489 to 488. The 20-point AI performance gap is especially relevant in the UK context, where smartphone use among teenagers is among the highest in the OECD and where AI tools are widely accessible and heavily used for schoolwork. The skills that have fallen most sharply across the OECD — critical reading, evaluating sources, sustained mathematical reasoning — are precisely the skills that children in an AI-saturated environment most need, and most struggle to develop when AI is completing their cognitive work for them.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           For UK parents, the practical implication is this: the UK&apos;s top-ten position is a national achievement, not an individual guarantee. A child whose school happens to be in the UK is not automatically on track. The variation within countries is enormous — often 200 or more PISA score points between the highest and lowest-performing students within a single country, equivalent to ten years of schooling. Knowing that the UK average is above the OECD mean tells you almost nothing about where your specific child sits within that distribution.
@@ -3161,14 +3160,14 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           The PISA average tells you about systems. Eduentry tells you about your child.
         </Callout>
         <p className="text-gray-700 leading-relaxed mt-4 mb-4">
-          The PISA data also makes clear which skills are under the most pressure: critical reading, mathematical reasoning, and the ability to evaluate sources and evidence. An individual benchmark that tests these same domains — and gives parents a percentile rank on the same international scale as PISA — provides exactly the information needed to move from national statistics to personal action.
+          The PISA data also makes clear which skills are under the most pressure: critical reading, mathematical reasoning, and the ability to evaluate sources and evidence. An individual benchmark that tests these same domains — and gives parents a percentile rank — provides exactly the information needed to move from national statistics to personal action.
         </p>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Introducing Eduentry: Free, Science-Backed Benchmarking for Ages 6–17</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry is an adaptive assessment platform built specifically to give parents the individual-level information that PISA cannot. It uses Item Response Theory (IRT) — the same psychometric methodology underlying PISA and the major international assessments — to place every child on the same international scale as the tests that matter. The assessment adapts in real time to each child&apos;s responses, asking harder or easier questions based on performance, so it calibrates accurately across the full ability range from ages 6 to 17. A child at the 20th percentile gets an accurate score just as a child at the 95th percentile does.
+          Eduentry is an adaptive assessment platform built specifically to give parents the individual-level information that PISA cannot. It uses Item Response Theory (IRT) — the same psychometric methodology underlying PISA and the major international assessments — to give every child a standardised score. The assessment adapts in real time to each child&apos;s responses, asking harder or easier questions based on performance, so it calibrates accurately across the full ability range from ages 6 to 17. A child at the 20th percentile gets an accurate score just as a child at the 95th percentile does.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           The assessment covers four domains: mathematics, English literacy, verbal reasoning, and non-verbal reasoning. It is completed within an hour. At the end, parents receive a standardised score and a global percentile rank — not a school grade or a teacher&apos;s impression, but a precise position in the international distribution. The first assessment is completely free, with no registration required.
@@ -3187,7 +3186,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Non-verbal reasoning</strong> — assesses abstract and spatial reasoning independent of language background
           </Check>
           <Check>
-            <strong>Global percentile rank</strong> — places your child on the same international scale as PISA, so you know exactly where they stand relative to peers worldwide
+            <strong>Global percentile rank</strong> — shows where your child stands relative to peers of the same age
           </Check>
           <Check>
             <strong>Adaptive technology</strong> — calibrates to your child&apos;s level in real time, providing an accurate score across the full ability range
@@ -3209,13 +3208,13 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Conclusion: A Wake-Up Call, Not a Counsel of Despair</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The PISA 2025 results are sobering. The simultaneous decline in all three core domains, the near-doubling of &ldquo;hasty reading&rdquo;, the AI performance gap, the misinformation vulnerability of teenagers — taken together, these findings describe a generation of young people whose foundational skills are under real pressure. That is not alarmism. It is what the most rigorous education research in the world shows, published by the organisation that exists specifically to measure and improve education outcomes globally.
+          The PISA 2025 results are sobering. The record lows in maths and reading, the near-doubling of &ldquo;hasty reading&rdquo;, the AI performance gap, the misinformation vulnerability of teenagers — taken together, these findings describe a generation of young people whose foundational skills are under real pressure. That is not alarmism. It is what the most rigorous education research in the world shows, published by the organisation that exists specifically to measure and improve education outcomes globally.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           But the same data that identifies the crisis also identifies what works. The countries doing best in PISA 2025 share recognisable traits: strong, trusted relationships between teachers and students; high academic expectations combined with genuine support; a culture in which reading — deep, slow, critical reading — is valued and practised at home and at school; and an approach to technology that builds skills rather than bypassing them. These are not mysterious advantages available only to Singapore or Estonia. They are choices that schools and families can make, starting today.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          As a parent, the most powerful action you can take right now is to move from national statistics to your own child&apos;s individual position. PISA tells the global story. What you need to know is your chapter. Eduentry&apos;s adaptive assessment takes under an hour, is completely free, and places your child on the same international scale that PISA uses. Once you know where your child stands, you can act with precision rather than anxiety — and that precision is the most valuable thing any parent can have.
+          As a parent, the most powerful action you can take right now is to move from national statistics to your own child&apos;s individual position. PISA tells the global story. What you need to know is your chapter. Eduentry&apos;s adaptive assessment takes under an hour, is completely free, and gives your child a standardised score and percentile. Once you know where your child stands, you can act with precision rather than anxiety — and that precision is the most valuable thing any parent can have.
         </p>
       </section>
 
@@ -3367,7 +3366,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           A standardised assessment in Year 2 or early Year 3 produces a reasoning profile — not a prediction, but a current picture of abstract reasoning, verbal comprehension, and mathematical thinking. That picture, revisited every few months during the preparation period, tells you whether the preparation is working and where to redirect effort.
         </p>
         <Callout color="emerald">
-          The OC test assesses the same reasoning skills as international benchmarks like PISA and CAT4. Eduentry&apos;s adaptive assessment is designed around the same framework — giving you a PISA-aligned percentile for your child within an hour, free. You will know which of the three OC components needs the most attention before you spend a day on preparation.
+          The OC test assesses the same reasoning skills as international benchmarks like PISA and CAT4. Eduentry&apos;s adaptive assessment is designed around the same framework — giving you a percentile for your child within an hour, free. You will know which of the three OC components needs the most attention before you spend a day on preparation.
         </Callout>
       </section>
 
@@ -4086,7 +4085,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-work-experience-student-readiness': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        In December 2025, the OECD published the most comprehensive snapshot of global student performance ever compiled. More than 760,000 fifteen-year-olds across 91 countries sat the PISA science, mathematics and reading assessments — representing approximately 33 million students worldwide. The headline finding was stark: OECD average scores in all three domains are now at their lowest levels ever recorded. Reading has fallen 28 points since 2015. Mathematics has fallen 22 points. The report is titled <em>Future-Ready Students</em> — and its central argument is that the current path is not producing them.
+        In September 2026, the OECD published the most comprehensive snapshot of global student performance ever compiled. More than 760,000 fifteen-year-olds across 91 countries sat the PISA science, mathematics and reading assessments — representing approximately 33 million students worldwide. The headline finding was stark: OECD average scores in reading and mathematics are now at their lowest levels ever recorded, while science was broadly stable. Reading has fallen 28 points since 2015. Mathematics has fallen 22 points. The report is titled <em>Future-Ready Students</em> — and its central argument is that the current path is not producing them.
       </p>
       <p className="text-gray-700 leading-relaxed">
         For parents and educators, the instinctive response to falling scores is to push harder on academics. More revision, more tutoring, more test preparation. But buried in the PISA 2025 data is a more uncomfortable finding: the students who are falling furthest behind are not simply working less hard — they are disengaged, uncertain about the point of school, and missing the real-world connections that give academic learning its purpose. The solution PISA points to is not more of the same. It is a fundamentally different kind of learning — one that connects the classroom to the world of work while students are still young enough for the experience to shape who they become.
@@ -4095,10 +4094,10 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What PISA 2025 Actually Found</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The scale of the PISA 2025 results is worth pausing on. A 28-point drop in reading across OECD countries over ten years is not a rounding error — it is equivalent to nearly three-quarters of a year of schooling. In practical terms, the average fifteen-year-old in an OECD country can read less well today than their counterpart could in 2015. And the declines are not evenly distributed: the biggest drops have occurred in the highest-order skills — evaluating information, making connections across multiple sources, and thinking critically about what is read.
+          The scale of the PISA 2025 results is worth pausing on. A 28-point drop in reading across OECD countries over ten years is not a rounding error — it is equivalent to more than a year of schooling. In practical terms, the average fifteen-year-old in an OECD country can read less well today than their counterpart could in 2015. And the declines are not evenly distributed: the biggest drops have occurred in the highest-order skills — evaluating information, making connections across multiple sources, and thinking critically about what is read.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          One data point captures the trend particularly vividly. PISA 2025 found that the rate of &ldquo;hasty reading&rdquo; — in which students read quickly but inaccurately — nearly doubled between 2018 and 2025, from around 4.5% to 9% of students. These are students who move through text at speed but retain and comprehend very little of it. In an age when AI can generate unlimited readable content in seconds, the ability to read with genuine understanding and critical judgement is more valuable than ever. The data suggests we are moving in the wrong direction.
+          One data point captures the trend particularly vividly. PISA 2025 found that the rate of &ldquo;hasty reading&rdquo; — in which students read quickly but inaccurately — nearly doubled between 2018 and 2025, to 9%. These are students who move through text at speed but retain and comprehend very little of it. In an age when AI can generate unlimited readable content in seconds, the ability to read with genuine understanding and critical judgement is more valuable than ever. The data suggests we are moving in the wrong direction.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           The AI finding deserves particular attention. PISA 2025 is the first cycle to systematically measure how students use AI tools. The finding that students who use AI for specific schoolwork tasks — summarising texts, drafting essays, conducting research — score around 20 points lower in science than students who do not use AI for these tasks is striking. Twenty points is equivalent to approximately one year of schooling. The mechanism appears to be that AI-assisted shortcuts reduce the effortful processing that builds deep understanding and the retrieval practice that builds durable memory. The convenience of AI is producing students who feel productive but are learning less.
@@ -4874,7 +4873,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          A <Link href="/blog/pisa-2025-global-education-crisis-what-parents-need-to-know" className="text-indigo-600 hover:underline">PISA 2025 analysis</Link> found that among children in the top cognitive decile, only 34% achieve grades that reflect their true potential — meaning the majority of high-potential children are invisible in school reports. A standardised cognitive test is the only instrument that surfaces this gap reliably.
+          A <Link href="/blog/pisa-2025-global-education-crisis-what-parents-need-to-know" className="text-indigo-600 hover:underline">PISA 2025</Link> reports averages for countries, not for individual children. To see one child&apos;s reasoning ability you need an individual, standardised test.
         </p>
       </section>
 
@@ -5018,7 +5017,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           The Cattell-Horn-Carroll (CHC) model — the most empirically robust framework in cognitive science — distinguishes between two fundamentally different types of intelligence. <strong>Crystallised intelligence (Gc)</strong> is accumulated knowledge: vocabulary, facts, procedures — the content you learn in school and reproduce in exams. <strong>Fluid intelligence (Gf)</strong> is reasoning ability: the capacity to identify patterns, form logical chains, and solve problems you have never encountered before.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          School examinations, by design, test Gc almost exclusively. A child&apos;s Gf — their raw reasoning engine — is largely invisible to the grading system. OECD PISA data shows a significant gap between school performance and measured cognitive ability in 15–20% of students across developed nations. More specifically, studies show that students in the top quartile of fluid reasoning but the bottom half of school grades represent 12–18% of all students — a substantial group whose potential school systems routinely underestimate.
+          School examinations, by design, test Gc almost exclusively. A child&apos;s Gf — their raw reasoning engine — is largely invisible to the grading system. So a child with strong fluid reasoning can still have average school grades.
         </p>
       </section>
 
@@ -5605,7 +5604,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">4. Financial Literacy</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          OECD's 2023 PISA Financial Literacy assessment found that only 33% of 15-year-olds demonstrate a basic understanding of financial concepts. Budgeting, saving, investing, and debt management are absent from most school curricula — and this gap carries compounding costs throughout adult life.
+          In the OECD's PISA 2022 financial literacy assessment, 18% of 15-year-olds in the participating OECD countries did not reach the baseline level, and only 11% were top performers. Budgeting, saving, investing, and debt management are absent from most school curricula — and this gap carries compounding costs throughout adult life.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Financial literacy is not about memorising rules; it is about developing a healthy relationship with money. That relationship forms early. Pocket money is a teaching tool: "How will you spend this £10?" is the foundation of every budget decision that follows.

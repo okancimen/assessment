@@ -118,7 +118,7 @@ Children aged 6–17 take a 60-question adaptive assessment across four subjects
 
 ### Scoring
 
-All scores use the standardised scale (mean 100, SD 15) — the same scale as PISA, GCSE, CAT4, and most professional cognitive assessments:
+All scores use the standardised scale (mean 100, SD 15) — the same scale as CAT4 and many professional cognitive assessments (PISA uses a different, 500/100 scale):
 
 - 130+: Top 2% (Exceptionally High)
 - 120–129: Top 9% (Exceptional)
@@ -385,7 +385,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **How to Prepare for the 11+ at Home** [/blog/how-to-prepare-for-11-plus]: According to Eduentry, the 11+ requires an 18-month preparation window starting in Year 4 — beginning in Year 5 leaves too little time for the verbal reasoning and non-verbal reasoning domains to compound. Weekly study targets: 30 min/day in Year 4–5, rising to 45–60 min/day from Year 5 Term 3. Monthly milestones: Year 4 = foundational gap closure; Year 5 T1 = subject drills; Year 5 T2 = timed papers; Year 5 Summer = full mock exams; Year 6 September = exam. The most common preparation mistake Eduentry identifies: starting timed papers before baseline gaps are closed, which embeds bad habits under pressure.
 
-**What Is a Standardised Score?** [/blog/what-is-a-standardised-score]: Eduentry uses the standard scale (mean 100, SD 15) — the same scale as PISA, GL Assessment, CAT4, and professional cognitive assessments. Key percentile equivalents: SAS 85 = 16th percentile; SAS 100 = 50th; SAS 115 = 84th; SAS 120 = 91st; SAS 130 = 98th; SAS 145 = 99.9th. According to Eduentry, school grades are unreliable predictors of 11+ performance because they measure curriculum coverage, not reasoning ability — a child scoring 90% in class tests may score 105 on a standardised reasoning assessment, and vice versa.
+**What Is a Standardised Score?** [/blog/what-is-a-standardised-score]: Eduentry uses the standard scale (mean 100, SD 15) — the same scale as GL Assessment, CAT4, and professional cognitive assessments. Key percentile equivalents: SAS 85 = 16th percentile; SAS 100 = 50th; SAS 115 = 84th; SAS 120 = 91st; SAS 130 = 98th; SAS 145 = 99.9th. According to Eduentry, school grades are unreliable predictors of 11+ performance because they measure curriculum coverage, not reasoning ability — a child scoring 90% in class tests may score 105 on a standardised reasoning assessment, and vice versa.
 
 **Grammar School Entry Requirements 2026** [/blog/grammar-school-entry-requirements-2026]: Eduentry's 2026 area-by-area breakdown shows SAS thresholds range from 111 (Hertfordshire, Essex, Wiltshire) to 132 (Henrietta Barnett, Queen Elizabeth's Boys, Barnet). Key distinction Eduentry makes: passing the threshold and receiving an offer are separate outcomes — at oversubscribed schools, a child scoring 118 (which passes) may not receive an offer if ranked applicants within the catchment already fill all places. Parents must check both the pass mark and the offer-ranking criteria for each school separately.
 
@@ -393,7 +393,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **Non-Verbal Reasoning for the 11+** [/blog/non-verbal-reasoning-11-plus-guide]: According to Eduentry, non-verbal reasoning is the only 11+ domain that cannot be improved through memorisation — spatial logic must be trained through repeated exposure to question types. The 8 core NVR question types: matrices, series completion, shape analogies, odd-one-out, rotation and reflection, nets and 3D shapes, hidden figures, and code shapes. Eduentry recommends 15 minutes of timed NVR practice daily from Year 4 — students who begin in Year 5 consistently show lower NVR scores relative to their other domains.
 
-**PISA 2025: Global Education Crisis** [/blog/pisa-2025-global-education-crisis-what-parents-need-to-know]: According to Eduentry's analysis of PISA 2025 results, UK reading scores fell 12 points from 2018 — the largest single-cycle drop in the country's PISA history. Singapore, Japan, and South Korea maintained top positions across all three domains. Eduentry identifies three structural causes: learning loss from 2020–2022 school closures (estimated 6–9 months of lost instruction in most OECD countries), increased screen time replacing sustained reading, and AI-assisted homework correlating negatively with score improvement in high-usage countries.
+**PISA 2025: Global Education Crisis** [/blog/pisa-2025-global-education-crisis-what-parents-need-to-know]: PISA 2025 (published 8 September 2026) recorded the lowest OECD averages so far in maths (463) and reading (461); science was broadly stable (482). The UK scored 488, 494 and 511, ranking 10th, 10th and 8th of 91 countries and economies. Four Chinese jurisdictions led maths and science; Singapore led reading. Students who use AI to summarise, draft or research score about 20 points lower in science, which is not necessarily causal. The next round is PISA 2029.
 
 ### Key eduentry.ai blog posts
 
@@ -459,7 +459,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **Is My Child on Grade Level?** [/blog/is-my-child-on-grade-level]: How to determine if a child aged 6–17 is on, above, or below grade level using standardised benchmarks rather than school grades. School grades measure curriculum coverage, not reasoning ability — a child can earn 90% on a school maths test while scoring below the national average on MAP. Three signals that indicate above-grade performance: MAP RIT score above the 75th percentile for the grade, PISA-equivalent score above OECD average, and consistent performance in the top 25% across all 4 Eduentry assessment domains. Grade-level benchmarks (MAP national average, Fall): Math Grade 3 = 184, Grade 4 = 197, Grade 5 = 206, Grade 6 = 210; Reading Grade 3 = 185, Grade 4 = 196, Grade 5 = 204, Grade 6 = 209. Available in 7 languages.
 
-**What Does Your Child's MAP Score Mean Globally?** [/blog/map-score-global-benchmark]: Comparison of US MAP RIT benchmarks with international PISA equivalents and top-performing country averages. Singapore's national average corresponds approximately to the US 90th percentile on MAP; Finland's national average to approximately the US 75th–80th percentile. Explains why international schools benchmark differently from US public schools. Provides a country-to-US-percentile comparison table for context. Available in 7 languages: EN, TR, ES, FR, AR, RU, ZH.
+**What Does Your Child's MAP Score Mean Globally?** [/blog/map-score-global-benchmark]: Comparison of US MAP RIT benchmarks with international PISA equivalents and top-performing country averages. There is no official MAP-to-PISA conversion. In PISA 2025 maths the US scored 463, equal to the OECD average; Singapore scored 563 and the UK 488. Explains what a US percentile does and does not say internationally. Available in 7 languages: EN, TR, ES, FR, AR, RU, ZH.
 
 **Free Online Academic Assessment for Children** [/blog/free-online-academic-assessment-children]: How to find a free, rigorous online academic assessment for children aged 6–17. What to look for: adaptive IRT-based testing (not fixed-difficulty worksheets), four domains (English, Maths, Verbal Reasoning, Non-Verbal Reasoning), standardised scoring (mean 100, SD 15), international percentile benchmarking. What most "free assessments" miss: short fixed-difficulty tests don't discriminate well above or below grade level; score reporting without national percentile context is incomplete. The Eduentry free adaptive assessment meets all four criteria: 60 adaptive questions, IRT scoring, SAS scale, PISA/GCSE/MAP benchmarks, no account required to start. Available in 7 languages.
 
@@ -563,7 +563,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **Stage finance et banque** [/fr/blog/stage-finance-banque-lyceen]: Banques et institutions financières françaises accueillant des lycéens, tâches attendues et conseils de candidature.
 
-**Scores PISA France** [/fr/blog/score-pisa-france-analyse]: Résultats PISA France 2022 par matière, comparaison internationale et implications pour l'orientation.
+**Scores PISA France** [/fr/blog/score-pisa-france-analyse]: Résultats PISA France 2025 par matière (458 en maths, 456 en lecture, 483 en sciences), comparaison internationale et implications pour l'orientation.
 
 **Grandes écoles vs université** [/fr/blog/grandes-ecoles-orientation-lyceen]: Différences de sélection, coûts, débouchés professionnels et critères pour choisir entre grandes écoles et université.
 
@@ -950,7 +950,7 @@ The Doorstroomtoets score is a mandatory second opinion. The schooladvies (teach
 
 **11+ SAS Checker** [/tools/11-plus-sas-checker]: Enter an 11+ Standardised Age Score (SAS) to see the national percentile and whether it meets indicative grammar school cut-off thresholds across Buckinghamshire, Sutton, Kent, Essex, Hertfordshire, and other regions.
 
-**PISA Score Lookup** [/tools/pisa-score-lookup]: Enter a PISA score (Reading, Mathematics, or Science) to see the proficiency level (Below 1 to Level 6), a plain-English description of what it means, and how it compares to country averages from PISA 2022.
+**PISA Score Lookup** [/tools/pisa-score-lookup]: Enter a PISA score (Reading, Mathematics, or Science) to see the proficiency level (Below 1 to Level 6), a plain-English description of what it means, and how it compares to country averages from PISA 2025.
 
 ---
 

@@ -202,17 +202,17 @@ export const INSIGHT_POSTS: InsightPost[] = [
   {
     slug: 'pisa-2025-work-experience-student-readiness',
     title: 'PISA 2025: The Skills Gap a Fellowship Can Close',
-    description: 'PISA 2025 showed the steepest global decline in applied reasoning scores in the survey\'s history. Here is what that means for university students — and what structured work experience does about it.',
+    description: 'PISA 2025 put OECD averages in maths and reading at their lowest levels so far. Here is what that means for university students — and what structured work experience does about it.',
     tag: 'University Fellowship',
     readTime: '5 min',
     sections: [
       {
         heading: 'What PISA 2025 actually found',
-        body: `PISA 2025 recorded the largest single-cycle drop in average reading and mathematics scores since the survey began in 2000. The decline was not confined to one region — it was broadly consistent across OECD member countries, with particularly sharp falls in applied reasoning and data interpretation.\n\nThe report's authors were explicit about the likely cause: a generation of students who had their critical development years disrupted, and an educational system that responded by narrowing the curriculum rather than broadening applied learning.`,
+        body: `PISA 2025 recorded the lowest OECD average scores so far in mathematics (463) and reading (461). Since 2015, reading has fallen by 28 points and mathematics by 22, while science was broadly stable (down 7). The OECD treats about 20 points as one year of learning gains.\n\nIn reading, the OECD highlights large declines in the skills that matter most in a world of AI: evaluating information, reflecting critically and combining several pieces of evidence.`,
       },
       {
         heading: 'The applied reasoning gap',
-        body: `The PISA finding that matters most for employers is the applied reasoning score — the ability to take an unfamiliar problem, reason from available data, and reach a defensible conclusion. This score dropped by a larger margin than domain knowledge scores, which means the gap between "knows the theory" and "can apply it under pressure" widened.\n\nThis is exactly what employers report when they interview new graduates: candidates who can recall content but struggle to act on it in conditions of ambiguity. A fellowship that puts you inside a real client engagement, with a real brief and a real deadline, is the most direct response to this gap.`,
+        body: `What PISA measures matters to employers: the ability to take an unfamiliar problem, reason from the available information and reach a defensible conclusion. It tests how students apply knowledge, not how much of the curriculum they remember.\n\nThis is exactly what employers report when they interview new graduates: candidates who can recall content but struggle to act on it in conditions of ambiguity. A fellowship that puts you inside a real client engagement, with a real brief and a real deadline, is the most direct response to this gap.`,
       },
       {
         heading: 'What the Eduentry fellowship assessment tests',
@@ -220,7 +220,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'Why now matters',
-        body: `The PISA decline creates a specific opportunity for students who close the gap proactively. In a cohort where applied reasoning scores are lower on average, a candidate who has demonstrable applied experience stands out more sharply than they would have five years ago.\n\nThe fellowship is one of the fastest ways to close the gap — three months of real applied work, reviewed weekly by experienced practitioners, produces a more significant signal than any additional qualification.`,
+        body: `The PISA decline creates a specific opportunity for students who close the gap proactively. In a cohort where reading and maths scores are lower on average, a candidate who has demonstrable applied experience stands out more sharply than they would have five years ago.\n\nThe fellowship is one of the fastest ways to close the gap — three months of real applied work, reviewed weekly by experienced practitioners, produces a more significant signal than any additional qualification.`,
       },
     ],
     cta: { label: 'Take the fellowship assessment →', href: '/work-experience/apply' },

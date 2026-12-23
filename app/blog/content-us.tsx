@@ -1703,7 +1703,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">If Your Child Doesn&apos;t Get Into GEP</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Not making the GEP is not an academic verdict. The GEP selects roughly the top 1% — children who just miss that threshold are often in the top 2–5%, highly capable, and well-served by strong mainstream schools. Singapore&apos;s mainstream primary system is itself among the highest-performing in the world; PISA consistently ranks Singapore first or second globally in Mathematics and Reading.
+          Not making the GEP is not an academic verdict. The GEP selects roughly the top 1% — children who just miss that threshold are often in the top 2–5%, highly capable, and well-served by strong mainstream schools. Singapore&apos;s mainstream primary system is itself among the highest-performing in the world; in PISA 2025 Singapore ranked second in Mathematics and first in Reading.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Children who are high-performing but outside GEP have several strong pathways. The PSLE Distinction Programme (formerly called Higher Mother Tongue streams) allows academically strong students to take more challenging language papers. Many mainstream primary schools have internal enrichment programmes. At secondary level, Integrated Programme (IP) schools — which lead directly to the IB Diploma or A-levels without the O-levels — are accessible based on PSLE results and attract many students who were not GEP.
@@ -3867,7 +3867,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'map-score-global-benchmark': (
     <>
       <Callout>
-        MAP Growth scores are benchmarked against US students only. PISA 2022 data shows the US ranks 26th in Mathematics among OECD countries, scoring 465 — 7 points below the OECD average of 472. A US student at the 90th national percentile in Grade 5 Math (MAP RIT {mathRit(5, 90)}) would rank around the 75th international percentile. If your child is competing for university places internationally — or will work in a global economy — US-only norms tell only part of the story.
+        MAP Growth scores are benchmarked against US students only. In PISA 2025 the US scored 463 in Mathematics — exactly the OECD average, 22nd among OECD countries and 100 points behind Singapore. If your child is competing for university places internationally — or will work in a global economy — US-only norms tell only part of the story.
       </Callout>
 
       <section>
@@ -3884,31 +3884,31 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">How the US Compares Internationally (PISA 2022)</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">How the US Compares Internationally (PISA 2025)</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          PISA (Programme for International Student Assessment), run by the OECD every three years, is the most rigorous international benchmark of academic performance. PISA 2022 tested 690,000 students across 81 countries in Mathematics, Reading, and Science at age 15.
+          PISA (Programme for International Student Assessment), run by the OECD, is the most widely used international benchmark of academic performance. PISA 2025 tested more than 760,000 students across 91 countries and economies in Mathematics, Reading, and Science at age 15.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-5">
           <table className="w-full text-sm">
             <thead className="bg-gray-50">
               <tr>
                 <th className="text-left p-3 font-semibold text-gray-700">Country</th>
-                <th className="text-center p-3 font-semibold text-gray-700">PISA 2022 Math</th>
-                <th className="text-center p-3 font-semibold text-gray-700">vs. OECD average (472)</th>
+                <th className="text-center p-3 font-semibold text-gray-700">PISA 2025 Math</th>
+                <th className="text-center p-3 font-semibold text-gray-700">vs. OECD average (463)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Singapore', '575', '+103'],
-                ['Japan', '536', '+64'],
-                ['South Korea', '527', '+55'],
-                ['Canada', '497', '+25'],
-                ['United Kingdom', '489', '+17'],
-                ['Australia', '487', '+15'],
-                ['United States', '465', '−7'],
-                ['OECD average', '472', 'baseline'],
+                ['Singapore', '563', '+100'],
+                ['Japan', '525', '+62'],
+                ['South Korea', '522', '+59'],
+                ['United Kingdom', '488', '+25'],
+                ['Canada*', '485', '+22'],
+                ['Australia', '478', '+15'],
+                ['United States*', '463', '0'],
+                ['OECD average', '463', 'baseline'],
               ].map((row) => (
-                <tr key={row[0]} className={`hover:bg-gray-50/50 ${row[0] === 'United States' ? 'bg-amber-50' : ''}`}>
+                <tr key={row[0]} className={`hover:bg-gray-50/50 ${row[0] === 'United States*' ? 'bg-amber-50' : ''}`}>
                   <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
                   <td className="p-3 text-center text-gray-700 font-medium">{row[1]}</td>
                   <td className={`p-3 text-center text-sm font-medium ${row[2].startsWith('+') ? 'text-emerald-600' : row[2].startsWith('−') ? 'text-red-500' : 'text-gray-500'}`}>{row[2]}</td>
@@ -3917,44 +3917,22 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500 mb-4">Source: PISA 2022 Results (OECD, 2023). Scores are for 15-year-olds.</p>
+        <p className="text-sm text-gray-500 mb-4">Source: PISA 2025 Results (OECD, September 2026). Scores are for 15-year-olds. * One or more PISA sampling standards were not met.</p>
         <p className="text-gray-700 leading-relaxed">
-          The US scores 7 points below the OECD average in Mathematics — roughly equivalent to 3–4 months of learning behind the OECD average student. Against Singapore, the gap represents approximately 2.5 years of additional schooling.
+          The US is level with the OECD average in Mathematics, and above it in Reading (490 vs 461) and Science (502 vs 482). Against Singapore the maths gap is 100 points. The OECD treats about 20 points as one year of learning gains, so that is a very large difference.
         </p>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Your Child&apos;s MAP Score Means Globally</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          The table below gives approximate international context for US Grade 5 MAP Math percentiles, based on PISA–NAEP linking studies and NWEA RIT–PISA correlations. These are approximations, not official NWEA or OECD figures.
+          Neither NWEA nor the OECD publishes a conversion between MAP RIT scores and PISA, so any exact “international percentile” for a MAP score is a guess. What PISA 2025 does show is how the two reference groups compare:
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-5">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">MAP Math RIT (Grade 5)</th>
-                <th className="text-center p-3 font-semibold text-gray-700">US national %ile</th>
-                <th className="text-center p-3 font-semibold text-indigo-700">Approx. OECD %ile</th>
-                <th className="text-left p-3 font-semibold text-gray-700">International context</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                [mathRit(5, 50), '50th (avg)', '~43rd', 'Below OECD average — typical US student'],
-                [mathRit(5, 75), '75th', '~63rd', 'Above OECD average'],
-                [mathRit(5, 90), '90th', '~75th', 'Strong internationally'],
-                [`${mathRit(5, 99)}+`, '99th', '~90th+', 'Top international performers'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-mono font-medium text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-700">{row[1]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[2]}</td>
-                  <td className="p-3 text-gray-600 text-sm">{row[3]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ul className="space-y-3">
+          <Check><strong>US 50th percentile (Grade 5 Math RIT {mathRit(5, 50)}):</strong> roughly average among OECD countries too, because the US and OECD maths averages are the same.</Check>
+          <Check><strong>US 90th percentile (RIT {mathRit(5, 90)}):</strong> well above the OECD average, but the average student in Singapore is also far above it.</Check>
+          <Check><strong>US 99th percentile (RIT {mathRit(5, 99)}+):</strong> strong in any country.</Check>
+        </ul>
       </section>
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
@@ -3976,7 +3954,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           But parents who want global context — either because they are educating with international universities in mind, because they are expats or internationally mobile, or simply because they want the most rigorous benchmark available — benefit from an international reference point.
         </p>
         <Callout>
-          <strong className="text-indigo-900">Key insight:</strong> A US Grade 5 student at the 90th national percentile (MAP Math RIT {mathRit(5, 90)}) is performing at approximately the 75th international percentile — still strong globally. But a student at the 50th US percentile (RIT {mathRit(5, 50)}) is performing at approximately the 43rd international percentile — slightly below the global median. The gap matters more at the average than at the top.
+          <strong className="text-indigo-900">Key insight:</strong> The US average and the OECD average in maths are now the same, so a MAP percentile is a fair first guide to where a child stands among OECD countries. It says little about how they compare with the leading East Asian systems.
         </Callout>
       </section>
 
@@ -3994,7 +3972,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'Which countries have the highest academic standards internationally?',
-              a: 'Singapore consistently ranks first globally across PISA subjects. East Asian education systems (Japan, South Korea, Taiwan, Hong Kong, China) dominate the top 10. Within Europe, Switzerland, the Netherlands, and Estonia perform significantly above the OECD average. Canada and Australia perform above the US average across all three PISA domains.',
+              a: 'In PISA 2025, four Chinese jurisdictions ranked first in maths and science, and Singapore ranked first in reading. Japan, South Korea, Chinese Taipei, Macao and Hong Kong are also in the maths top 10, with Estonia, Switzerland and the UK. Canada and Australia are ahead of the US in maths and science, and close to it in reading.',
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">

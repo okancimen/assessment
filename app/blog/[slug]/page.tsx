@@ -44,7 +44,7 @@ const SERVICE_LINKS = [
     tags: ['Standardised Testing', 'International Benchmarks', 'PISA', 'Scores', 'Percentile', 'Child Development', 'Future of Work', 'Automation', 'Financial Literacy'],
     href: '/methodology',
     title: 'Our Assessment Methodology',
-    desc: 'Adaptive IRT scoring on the same 100-point scale used by PISA, GCSE, and CAT4.',
+    desc: 'Adaptive IRT scoring on the same mean-100 scale used by CAT4.',
   },
   {
     tags: ['NWEA MAP', 'RIT Scores'],

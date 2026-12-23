@@ -1,7 +1,8 @@
 // PISA (Programme for International Student Assessment) proficiency level data.
-// Based on PISA 2022 published cut scores (OECD) for Reading, Mathematics, and Science.
-// Scores are approximately comparable across subjects but are set independently per domain.
-// Country averages are from PISA 2022 results (OECD, 2023).
+// Cut scores are the OECD's for Mathematics; Reading and Science cut scores differ slightly.
+// Country averages are derived from the PISA 2025 results in lib/pisa-2025-data.ts.
+
+import { PISA_2025, PISA_2025_OECD_AVERAGE } from '@/lib/pisa-2025-data'
 
 export interface PisaLevel {
   level: string
@@ -51,7 +52,7 @@ export const PISA_LEVELS: PisaLevel[] = [
     scoreRange: '482–544',
     minScore: 482,
     maxScore: 544,
-    description: 'Moderate (above OECD average of ~490)',
+    description: 'Moderate (above the 2025 OECD average of 469)',
     canDo: 'Can perform procedures, integrate information, and explain outcomes in straightforward contexts. Likely to continue into further education.',
     color: 'text-blue-600',
   },
@@ -99,17 +100,31 @@ export interface PisaCountryAvg {
   avg: number
 }
 
-// PISA 2022 average composite scores (Reading + Maths + Science average, rounded)
-export const COUNTRY_AVERAGES: PisaCountryAvg[] = [
-  { country: 'Singapore', flag: '🇸🇬', avg: 561 },
-  { country: 'Japan', flag: '🇯🇵', avg: 530 },
-  { country: 'South Korea', flag: '🇰🇷', avg: 527 },
-  { country: 'Canada', flag: '🇨🇦', avg: 516 },
-  { country: 'Australia', flag: '🇦🇺', avg: 498 },
-  { country: 'United Kingdom', flag: '🇬🇧', avg: 494 },
-  { country: 'OECD Average', flag: '🌍', avg: 490 },
-  { country: 'United States', flag: '🇺🇸', avg: 489 },
-  { country: 'UAE', flag: '🇦🇪', avg: 450 },
-  { country: 'Turkey', flag: '🇹🇷', avg: 444 },
-  { country: 'Saudi Arabia', flag: '🇸🇦', avg: 388 },
+const composite = (s: { math: number | null; reading: number | null; science: number | null }) =>
+  Math.round((s.math! + s.reading! + s.science!) / 3)
+
+const COMPARED: [name: string, label: string, flag: string][] = [
+  ['B-S-J-Z (China)', 'China (B-S-J-Z)', '🇨🇳'],
+  ['Singapore', 'Singapore', '🇸🇬'],
+  ['Japan', 'Japan', '🇯🇵'],
+  ['Korea', 'South Korea', '🇰🇷'],
+  ['United Kingdom', 'United Kingdom', '🇬🇧'],
+  ['Canada', 'Canada', '🇨🇦'],
+  ['Australia', 'Australia', '🇦🇺'],
+  ['United States', 'United States', '🇺🇸'],
+  ['Türkiye', 'Türkiye', '🇹🇷'],
+  ['France', 'France', '🇫🇷'],
+  ['Spain', 'Spain', '🇪🇸'],
+  ['United Arab Emirates', 'UAE', '🇦🇪'],
+  ['Saudi Arabia', 'Saudi Arabia', '🇸🇦'],
 ]
+
+// PISA 2025 composite scores (mean of Maths, Reading and Science, rounded), highest first
+export const COUNTRY_AVERAGES: PisaCountryAvg[] = [
+  { country: 'OECD Average', flag: '🌍', avg: composite(PISA_2025_OECD_AVERAGE) },
+  ...COMPARED.map(([name, country, flag]) => ({
+    country,
+    flag,
+    avg: composite(PISA_2025.find((c) => c.name === name)!),
+  })),
+].sort((a, b) => b.avg - a.avg)

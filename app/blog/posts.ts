@@ -330,9 +330,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: 'Global Academic Benchmarks Report 2026',
     description:
       'International standardised testing 2026: SAS scores, PISA/TIMSS benchmarks, Digital SAT adaptive testing, and percentile thresholds for selective admissions.',
-    tldr: 'The OECD average PISA score across maths, reading, and science is approximately 472–476. The UK performs above the OECD average in reading and science and at or slightly above average in maths. Singapore leads globally in all three subjects, scoring 70–100 PISA points above the UK — a gap equivalent to approximately 2–3 years of schooling.',
+    tldr: 'In PISA 2025 the OECD average was 463 in maths, 461 in reading and 482 in science. The UK is above average in all three (488, 494, 511). Singapore scored 563 in maths, 75 points ahead of the UK; the OECD treats about 20 points as one year of learning gains, so that gap is worth more than three years.',
     date: '2026-06-16',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-23',
     readTime: '9 min read',
     tags: ['Standardised Testing', 'International Benchmarks', '11+', 'Digital SAT', 'PISA', 'Grammar Schools', 'Percentile', 'SAS', 'CAT4', 'IB'],
     faqs: [
@@ -346,11 +346,11 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What is the average PISA score for the UK?',
-        a: 'The UK typically scores around 495–510 in PISA Mathematics, above the OECD average of 472 but below top-performing countries such as Singapore (575), Japan (536), and South Korea (527). In Reading, the UK scores approximately 494, broadly in line with the OECD average.',
+        a: 'In PISA 2025 the UK scored 488 in maths, 494 in reading and 511 in science, above the OECD averages of 463, 461 and 482. In maths it trails Singapore (563), Japan (525) and South Korea (522).',
       },
       {
         q: 'What is a good PISA score for a child?',
-        a: 'PISA scores are reported on a scale where the OECD average is approximately 472–476. A score above 545 (Level 5) places a student in the top 8–10% globally and is considered excellent. Scores above 505 are above the OECD average. Singapore leads globally with a Mathematics score of 575, roughly 2–3 school years ahead of the OECD average.',
+        a: 'PISA does not give individual students a score, so there is no PISA score for a child. As a guide to the maths scale, about 420 points is basic proficiency (Level 2), 545 is the start of Level 4 and 607 the start of Level 5, where the OECD counts students as top performers. The OECD average in maths in 2025 was 463.',
       },
       {
         q: 'What is a Standardised Age Score (SAS) and how is it calculated?',
@@ -358,7 +358,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How does Singapore compare to the UK in education standards?',
-        a: 'Singapore consistently leads global PISA rankings, scoring approximately 575 in Mathematics versus the UK\'s 495–510 — a gap of roughly 70–80 points, equivalent to 2–3 years of schooling. Singapore achieves this through a highly structured national curriculum, intensive home tutoring culture, and a strong emphasis on mathematical problem-solving from primary school.',
+        a: 'In PISA 2025 maths Singapore scored 563 and the UK 488, a gap of 75 points. The OECD treats about 20 points as one year of learning gains, so the gap is worth more than three years. In reading (535 vs 494) and science (560 vs 511) the gap is smaller, at 41 and 49 points.',
       },
       {
         q: 'How does the Digital SAT work in 2026?',
@@ -461,7 +461,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Score of 100 = average. 115 = 84th percentile. 130 = 98th percentile (grammar school range). Understand your child\'s standardised score exactly — what it means, what\'s strong, and how the 11+, CAT4 and NWEA MAP all use the same scale.',
     tldr: 'A standardised score of 100 is exactly average for age; 115 is the 84th percentile; 130 is the 98th percentile. For 11+ grammar school entry, most areas outside London require a Standardised Age Score (SAS) of 111–118; Barnet and Sutton selective schools require 121–132.',
     date: '2026-06-17',
-    dateModified: '2026-09-24',
+    dateModified: '2026-12-23',
     readTime: '6 min read',
     tags: ['Standardised Testing', 'Scores', 'Percentile', 'Parent Guide'],
     faqs: [
@@ -508,7 +508,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Get your child\'s standardised score',
-      body: 'Free adaptive assessment on the same mean-100, SD-15 scale used by PISA, GL Assessment, and professional cognitive tests.',
+      body: 'Free adaptive assessment on the same mean-100, SD-15 scale used by GL Assessment and professional cognitive tests.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -827,7 +827,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Singapore GEP selects the top 1% of Primary 3 students. Stage 1 August (English + Maths), Stage 2 October (GAT — reasoning, not curriculum). Nine GEP centres, results November. What preparation actually helps.',
     tldr: 'GEP selects approximately 1% of the Primary 3 cohort (~1,000 students). Stage 1 (August, all P3 students): English Language and Mathematics. Stage 2 (October, top ~5%): EL and Maths at a higher level, plus the General Ability Test (GAT) — a curriculum-independent test of verbal, quantitative, and spatial reasoning. Results in November. The GAT is the key differentiator and cannot be prepared for through syllabus study alone; the best long-term preparation is broad intellectual enrichment.',
     date: '2026-10-20',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-23',
     readTime: '9 min read',
     tags: ['Singapore', 'GEP', 'Gifted Education', 'Assessment', 'Primary School'],
     faqs: [
@@ -1192,8 +1192,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'What Does Your Child\'s MAP Score Mean Globally? US vs. International Benchmarks',
     shortTitle: 'MAP Score Global Context: US vs. International Benchmarks',
     description:
-      `MAP compares your child with US students only. A 90th-percentile Grade 5 Math score (RIT ${mathRit(5, 90)}) is roughly the 75th percentile internationally.`,
-    tldr: `MAP Growth benchmarks your child against US students only — not global peers. PISA 2022 data shows the US ranks 26th in Mathematics among OECD countries, scoring 7 points below the OECD average. A US student at the 90th national percentile (Grade 5 Math RIT ${mathRit(5, 90)}) would rank around the 75th international percentile. If your child is competing for university places internationally or aims for a global career, US-only norms tell only part of the story.`,
+      'MAP compares your child with US students only. In PISA 2025 the US scored 463 in maths, exactly the OECD average and 100 points behind Singapore.',
+    tldr: 'MAP Growth benchmarks your child against US students only — not global peers. In PISA 2025 the US scored 463 in maths, exactly the OECD average and 22nd among OECD countries, while Singapore scored 563. An average US student is therefore close to the OECD average in maths but far behind the leading systems. There is no official conversion from MAP RIT scores to PISA.',
     date: '2026-11-09',
     dateModified: '2026-12-23',
     readTime: '8 min read',
@@ -1205,11 +1205,11 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How does the US compare internationally in academic performance?',
-        a: 'PISA 2022, the most recent international benchmark, shows the US scoring 465 in Mathematics — 7 points below the OECD average of 472. Singapore leads at 575. Canada scores 497, the UK 489, and Australia 487 — all above the US. The US performance gap is roughly equivalent to 3–4 months of learning behind the OECD average student, and approximately 2.5 years behind Singapore.',
+        a: 'PISA 2025, the most recent international benchmark, shows the US scoring 463 in maths — exactly the OECD average. Singapore scored 563, Japan 525, the UK 488, Canada 485 and Australia 478. The US is above the OECD average in reading (490 vs 461) and science (502 vs 482). The OECD asks readers to treat the US figures with caution because one or more sampling standards were not met.',
       },
       {
         q: 'What MAP RIT score is internationally competitive?',
-        a: `There is no perfect MAP-to-PISA conversion, but as a rough guide for Grade 5 Math: a US 50th-percentile student (RIT ${mathRit(5, 50)}) performs at approximately the 43rd international percentile. A 90th-percentile student (RIT ${mathRit(5, 90)}) performs at approximately the 75th international percentile. Students above the 95th US percentile (RIT ${mathRit(5, 95)}+) are genuinely competitive internationally. These are approximations based on PISA–NAEP linking studies, not official NWEA figures.`,
+        a: `There is no official MAP-to-PISA conversion. Because the US maths average matches the OECD average, a US 50th-percentile student (Grade 5 Math RIT ${mathRit(5, 50)}) is roughly average among OECD countries too. The leading systems are far ahead: Singapore averages 100 PISA points more than the US. Students at or above the 95th US percentile (RIT ${mathRit(5, 95)}+) are the safest bet for strong international standing.`,
       },
     ],
     cta: {
@@ -2238,24 +2238,24 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'pisa-2025-global-education-crisis-what-parents-need-to-know',
     title: 'PISA 2025 Results: Global Education Is in Crisis — What Every Parent Needs to Know',
-    shortTitle: 'PISA 2025: Lowest Scores Since 2000 and What Parents Can Do',
-    description: 'OECD maths fell to 470 — lowest since PISA began. UK dropped to 27th. 32 countries declined. Where your country ranks in 2025 and how to benchmark your child against global standards — with a free assessment.',
-    tldr: 'PISA 2025 recorded the lowest average OECD maths score since the programme began — 470 in maths, 474 in reading and 475 in science. The UK fell to 27th in maths and 13th in reading. Singapore, Japan and South Korea led all three domains. Post-pandemic recovery has stalled across most OECD countries.',
+    shortTitle: 'PISA 2025 Results: Maths and Reading at Record Lows',
+    description: 'PISA 2025: OECD averages fell to 463 in maths and 461 in reading, the lowest on record. The UK is in the top 10. Scores by country and what parents can do.',
+    tldr: 'PISA 2025 recorded the lowest OECD averages so far in maths (463) and reading (461); science was broadly stable at 482. The UK ranked in the top 10 in all three subjects (488, 494 and 511). Four Chinese jurisdictions led maths and science, and Singapore led reading.',
     date: '2026-09-10',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '14 min read',
     tags: ['PISA', 'Academic Benchmarking', 'Global Education', 'UK Education', 'Maths', 'Reading'],
     faqs: [
-      { q: 'What is PISA and why does it matter?', a: 'PISA (Programme for International Student Assessment) tests 15-year-olds in 91 countries on maths, reading and science every three years. It is the world\'s largest standardised education benchmark and the most authoritative measure of how education systems compare globally.' },
-      { q: 'How did UK students perform in PISA 2025?', a: 'The United Kingdom ranked in the top 10 globally in PISA 2025, making it one of only four OECD countries to improve its science score since 2022. However, UK students still saw declines in reading and mathematics, reflecting the global trend.' },
+      { q: 'What is PISA and why does it matter?', a: 'PISA (Programme for International Student Assessment) is the OECD\'s comparison of 15-year-olds in maths, reading and science. More than 760,000 students in 91 countries and economies took part in 2025. It ran every three years until 2018; after 2025 it moves to a four-year cycle, so the next round is PISA 2029.' },
+      { q: 'How did UK students perform in PISA 2025?', a: 'The UK scored 488 in maths, 494 in reading and 511 in science, ranking 10th, 10th and 8th of 91 countries and economies. Maths and reading were almost unchanged from 2022 (489 and 494), and science rose by about 12 points. The UK is one of only four OECD countries whose science score improved.' },
       { q: 'Why did maths and reading scores fall so much?', a: 'Researchers point to multiple factors: pandemic-related learning loss, increased digital distraction (28% of students say classmates disrupt science lessons with devices), and the rise of "hasty reading" — skimming content quickly without full comprehension. The hasty reading rate nearly doubled between 2018 and 2025.' },
-      { q: 'How did Turkey, France, Spain and Saudi Arabia perform in PISA 2025?', a: 'PISA 2025 maths averages: Singapore 575, Japan 536, South Korea 524, UK 495, France 475, Spain 472, OECD average 472, Turkey 463, Saudi Arabia 394. Reading: Singapore 543, Japan 516, OECD average 476, Spain 488, France 479, Turkey 479, Saudi Arabia 404. Spain stands out with a reading score of 488 — well above the OECD average and higher than France. Turkey exceeded the OECD average in reading despite falling below it in maths. Saudi Arabia ranked significantly below average in both domains.' },
-      { q: 'How can I find out if my child is on track internationally?', a: 'The most reliable method is a standardised adaptive assessment that benchmarks your child against a large national or international cohort. Look for one that reports a score on the mean-100, SD-15 scale used by PISA, GL Assessment, and CAT4 — this lets you compare results over time and across different tests. National school grades only show your child\'s position within their class; a standardised score shows their position in the wider distribution.' },
+      { q: 'How did Turkey, France, Spain and Saudi Arabia perform in PISA 2025?', a: 'PISA 2025 maths averages: Singapore 563, Japan 525, South Korea 522, UK 488, OECD average 463, Türkiye 462, France 458, Spain 457, Saudi Arabia 390. Reading: Singapore 535, Japan 503, UK 494, Türkiye 472, OECD average 461, France 456, Spain 451, Saudi Arabia 387. In science, Türkiye scored 494, France 483 and Spain 477 against an OECD average of 482. Saudi Arabia scored 413, up since 2022.' },
+      { q: 'How can I find out if my child is on track internationally?', a: 'The most reliable method is a standardised adaptive assessment that benchmarks your child against a large national or international cohort. Look for one that reports a score on the mean-100, SD-15 scale used by GL Assessment and CAT4 — this lets you compare results over time and across different tests. National school grades only show your child\'s position within their class; a standardised score shows their position in the wider distribution.' },
       { q: 'Does using AI for homework hurt my child\'s learning?', a: 'PISA 2025 found that students who use AI for specific tasks like summarising texts, drafting or research score around 20 points lower in science than peers who don\'t — equivalent to roughly one year of schooling. General AI use for learning purposes showed no negative effect when paired with AI literacy education.' },
     ],
     cta: {
       heading: 'Find out where your child stands — for free',
-      body: 'Eduentry\'s adaptive assessment tests ages 6–17 across maths, English, verbal and non-verbal reasoning on the same international scale as PISA. Get a global percentile rank within an hour.',
+      body: 'Eduentry\'s adaptive assessment tests ages 6–17 across maths, English, verbal and non-verbal reasoning, with a standardised score (mean 100). Get a global percentile rank within an hour.',
       label: 'Start Free Assessment',
       href: '/academic-assessment',
     },
@@ -2266,20 +2266,20 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: 'How Your Child Compares Globally: 2026 Benchmarks',
     description:
       'Selective schools think in global percentiles — not national grades. What the international data shows and what it means for your child\'s future.',
-    tldr: 'The OECD average PISA maths score is 472. The UK national average is approximately 495–510 — above the OECD mean but approximately 65–80 points below Singapore (575) and 40 points below Japan (536). A difference of 40 PISA points equates to approximately one year of schooling.',
+    tldr: 'In PISA 2025 the OECD average in maths was 463. The UK scored 488: above the OECD average, but 75 points below Singapore (563) and 37 below Japan (525). The OECD treats about 20 PISA points as one year of learning gains.',
 
     date: '2026-07-02',
-    dateModified: '2026-07-02',
+    dateModified: '2026-12-23',
     readTime: '10 min read',
     tags: ['International Benchmarks', 'PISA', 'Parent Guide', 'Standardised Testing', 'Assessment', 'Gifted Programs', 'Child Development'],
     faqs: [
       {
         q: 'How can I find out where my child stands academically compared to students worldwide?',
-        a: 'The most direct approach is a standardised assessment that produces a percentile score relative to a national or international cohort. PISA itself only tests 15-year-olds, but assessments aligned to the same mean-100, SD-15 scale — such as CAT4, CogAT, or adaptive benchmark platforms — give younger children a comparable global context. National school grades tell you where your child sits in their class or year group; a standardised score tells you where they sit in the broader distribution.',
+        a: 'The most direct approach is a standardised assessment that produces a percentile score relative to a national or international cohort. PISA itself only tests 15-year-olds, but assessments that report on a mean-100, SD-15 scale — such as CAT4, CogAT, or adaptive benchmark platforms — give younger children a comparable global context. National school grades tell you where your child sits in their class or year group; a standardised score tells you where they sit in the broader distribution.',
       },
       {
         q: 'What is a "good" PISA score for my child\'s age?',
-        a: 'PISA tests 15-year-olds specifically. The OECD average is 472 in Mathematics. A score above 500 puts a student above the OECD mean; above 550 places them in approximately the top 20% globally; above 600 is roughly top 5%. The UK national average sits at approximately 495–510, meaning a UK child scoring at their national average is already slightly above the OECD mean — but well behind top-performing countries like Singapore (575) and Japan (536).',
+        a: 'PISA tests 15-year-olds only and does not give individual scores, so country averages are the comparison. In PISA 2025 maths the OECD average was 463, the UK 488, Japan 525 and Singapore 563. On the maths scale, about 420 points is basic proficiency (Level 2), 545 is the start of Level 4 and 607 the start of Level 5.',
       },
       {
         q: 'Does my child\'s school ranking tell me how they compare globally?',
@@ -2291,15 +2291,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How does the UK compare to other countries in global education rankings?',
-        a: 'The UK performs above the OECD average in Reading and Science, and around or slightly above average in Mathematics. This sounds reassuring until you consider that the top-performing Asian education systems — Singapore, Hong Kong, South Korea, Japan — score 60–100 PISA points above the UK. In practical terms, a UK student at the national average in Maths is performing at roughly the same level as an average student in Japan or South Korea would score in their lowest quartile.',
+        a: 'The UK is above the OECD average in all three PISA 2025 subjects: maths 488 (OECD 463), reading 494 (461) and science 511 (482). In maths, Japan (525) and South Korea (522) are about 35 points ahead, or nearly two years of learning, and Singapore (563) is 75 points ahead.',
       },
       {
         q: 'What is PISA and who runs it?',
-        a: 'PISA (Programme for International Student Assessment) is a triennial assessment run by the OECD that tests 15-year-olds in Reading, Mathematics, and Science. It is the world\'s largest international education study — the 2022 round covered 690,000 students across 81 countries. PISA scores are reported on a scale centred at 500, with each 40-point difference equivalent to approximately one academic year of schooling.',
+        a: 'PISA (Programme for International Student Assessment) is run by the OECD and tests 15-year-olds in reading, mathematics and science. The 2025 round covered more than 760,000 students in 91 countries and economies. The scale was set with an OECD average of 500, though today\'s averages are lower, and about 20 points equals one year of learning gains. The next round is PISA 2029.',
       },
       {
         q: 'Which country has the best education system in the world?',
-        a: 'Singapore consistently ranks first in PISA Mathematics, with an average score of 575 — more than 100 points above the OECD mean. Japan, South Korea, Estonia, and Taiwan also consistently top the rankings across all three subjects. The highest-performing systems share common features: high teacher status, centralised curriculum quality, strong parental engagement, and consistent expectations across schools regardless of socio-economic area.',
+        a: 'In PISA 2025, four Chinese jurisdictions (Beijing, Shanghai, Jiangsu and Zhejiang) ranked first in mathematics with 612 points, followed by Singapore (563), Macao (549), Chinese Taipei (546) and Japan (525). The OECD average was 463.',
       },
       {
         q: 'How do I compare my child to international standards at home?',
@@ -2311,7 +2311,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What is the average PISA score for the UK?',
-        a: 'In PISA 2022, the UK scored approximately 489 in Mathematics, 494 in Reading, and 503 in Science — placing it above the OECD average of 472 in Maths. The UK ranks approximately 15th globally in Maths, 13th in Reading, and 12th in Science. While this is a strong performance relative to OECD peers, it is notably below Singapore (575), Japan (536), South Korea (527), and Estonia (510) in Mathematics.',
+        a: 'In PISA 2025 the UK scored 488 in mathematics, 494 in reading and 511 in science, ranking 10th, 10th and 8th of 91 countries and economies. The OECD averages were 463, 461 and 482. In maths the UK is behind Singapore (563), Japan (525), South Korea (522) and Estonia (508).',
       },
     ],
     cta: {
@@ -2328,7 +2328,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'NSW OC test 2026: taken in Year 3, for enriched Year 5–6 classes across 75 public schools. Tests Thinking Skills + Reading. ~4,200 places ranked by merit score. Typical cutoffs and how to prepare.',
     tldr: 'NSW Opportunity Classes run from Year 5 in public primary schools across NSW. The entry test is taken in Year 3 and covers two components: Thinking Skills and Reading. Offers are made on an ordered merit score combining both. Approximately 4,200 places are available annually across around 75 public schools.',
     date: '2026-09-11',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11 min read',
     tags: ['NSW Education', 'OC Test', 'Selective Schools', 'Australia', 'Academic Assessment'],
     faqs: [
@@ -2590,17 +2590,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: 'pisa-2025-work-experience-student-readiness',
     title: 'PISA 2025 Says Grades Are Falling — Here\'s Why Work Experience Is the Missing Answer',
     shortTitle: 'PISA 2025 Scores: Why Work Experience Matters',
-    description: 'PISA 2025: lowest academic scores ever. Countries with strong work-based learning outperform — what OECD data shows about early work experience.',
-    tldr: 'PISA 2025 assessed 690,000 15-year-olds across 91 countries. Countries with stronger work-based learning integration in secondary education (Germany, Switzerland, Austria) consistently score above OECD averages. PISA data shows a positive correlation between structured professional experience during secondary school and science and maths performance.',
+    description: 'PISA 2025: OECD maths and reading averages are the lowest on record. What the results say about applied skills, and where early work experience fits in.',
+    tldr: 'PISA 2025 assessed more than 760,000 15-year-olds in 91 countries and economies. OECD averages in maths and reading fell to their lowest levels so far, while science was broadly stable. PISA measures how well students apply knowledge to real problems, and well-structured work experience is one way to build that skill.',
 
     date: '2026-09-11',
-    dateModified: '2026-09-23',
+    dateModified: '2026-12-23',
     readTime: '13 min read',
     tags: ['Work Experience', 'Internship', 'Student Skills', 'Future of Education', 'Career Development'],
     faqs: [
       {
         q: 'What did PISA 2025 find about student performance?',
-        a: 'PISA 2025 tested over 760,000 students across 91 countries and found that OECD average scores in reading, maths and science are at their lowest levels ever recorded. Reading fell 28 points and maths fell 22 points between 2015 and 2025 across OECD countries. The report also found that students who use AI for schoolwork (summarising, researching) score around 20 points lower than those who do not — equivalent to one year of schooling.',
+        a: 'PISA 2025 tested over 760,000 students across 91 countries and found that OECD average scores in reading and maths are at their lowest levels ever recorded, while science was broadly stable (down 7 points since 2015). Reading fell 28 points and maths fell 22 points between 2015 and 2025 across OECD countries. The report also found that students who use AI for schoolwork (summarising, researching) score around 20 points lower in science than those who do not. The OECD notes this is not necessarily cause and effect.',
       },
       {
         q: 'Why is early work experience important for students?',
@@ -2760,7 +2760,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       "School reports show grades, not potential. How adaptive assessment reveals strengths and gaps in reasoning, maths and English for ages 6–17.",
     tldr: "Eduentry's adaptive assessment uses AI to measure the four cognitive domains that predict school success and career outcomes: verbal reasoning, non-verbal reasoning, mathematical skills, and English proficiency. The system adjusts in real time to every answer, mapping a child's true ceiling and development areas without exam anxiety.",
     date: '2026-09-30',
-    dateModified: '2026-09-30',
+    dateModified: '2026-12-23',
     readTime: '8 min read',
     tags: ['Academic Assessment', 'Child Development', 'Parent Guide', 'Cognitive Profile', 'Verbal Reasoning', 'Non-Verbal Reasoning'],
     faqs: [
@@ -2782,7 +2782,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: "What can I do with the results?",
-        a: "The report gives a standardised score for each of the four domains (calibrated to the same PISA 100-point scale) plus a composite score. Practically: strong verbal reasoning → invest in language-rich activities. High non-verbal reasoning → explore coding, robotics, or design. Mathematical skill below the norm → find targeted support before it compounds in secondary school. Each domain score is a decision-making input, not just a number.",
+        a: "The report gives a standardised score for each of the four domains (on a scale with a mean of 100) plus a composite score. Practically: strong verbal reasoning → invest in language-rich activities. High non-verbal reasoning → explore coding, robotics, or design. Mathematical skill below the norm → find targeted support before it compounds in secondary school. Each domain score is a decision-making input, not just a number.",
       },
     ],
     cta: {
@@ -2799,7 +2799,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: "Grades measure recall, not cognitive potential. Our free adaptive test measures verbal, numerical and spatial reasoning separately — international percentile report. Ages 6–16, results in under an hour.",
     tldr: "A free adaptive test measuring verbal reasoning, numerical reasoning, and visual-spatial thinking independently — giving parents an international-percentile report within an hour. Built on Computer Adaptive Testing (CAT) and Item Response Theory, the same methodology behind CAT4 and NWEA MAP.",
     date: '2026-10-01',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-23',
     readTime: '10 min read',
     tags: ['Free Academic Test', 'Child Strengths', 'Child Weaknesses', 'Cognitive Assessment', 'Adaptive Test', 'Parent Guide', 'CAT4', 'Child Development'],
     faqs: [
@@ -2859,7 +2859,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'School grades measure recall, not intelligence. 5 scientific reasons why bright children underperform — fluid reasoning, working memory, and curriculum mismatch — and what parents can do.',
     tldr: 'Smart children get bad grades when there is a mismatch between their cognitive profile and how school measures performance. School grades primarily measure crystallised intelligence — what has been memorised and reproduced — while many bright children have exceptional fluid intelligence: the ability to reason, spot patterns, and solve novel problems that standardised tests rarely capture.',
     date: '2026-10-01',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-23',
     readTime: '9 min read',
     tags: ['Smart Child Bad Grades', 'Child Underperforming', 'Cognitive Assessment', 'Gifted Underachiever', 'Child Potential', 'Academic Performance', 'Working Memory', 'Parent Guide'],
     faqs: [
@@ -3115,7 +3115,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'The WEF ranks critical thinking and AI literacy as the top skills for 2030 — yet none are consistently taught in schools. This guide covers eight specific habits parents can build in children before 18 to protect them from automation and prepare them for careers that do not yet exist.',
     tldr: 'McKinsey estimates 375 million workers globally — 14% of the workforce — will need to change occupations by 2030. But the skills hardest for AI to replicate are consistent across every major study: critical thinking, creativity, emotional intelligence, and initiative. These are not built by grades; they are built by habits formed early.',
     date: '2026-10-04',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-23',
     readTime: '13 min read',
     tags: ['Child Development', 'Career Development', 'Future of Work', 'Digital Literacy', 'Automation', 'Parent Guide', 'Financial Literacy'],
     howToSteps: [

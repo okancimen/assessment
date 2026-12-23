@@ -357,7 +357,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Plusieurs systèmes permettent de comparer les élèves à l'échelle internationale :
         </p>
         <ul className="space-y-3 mb-6">
-          <Bullet><strong>PISA (OCDE)</strong> : évalue les compétences en lecture, mathématiques et sciences des élèves de 15 ans dans 80+ pays. Moyenne OCDE : 500 points.</Bullet>
+          <Bullet><strong>PISA (OCDE)</strong> : évalue les compétences en lecture, mathématiques et sciences des élèves de 15 ans dans 91 pays et économies. Moyenne OCDE en 2025 : 463 en mathématiques.</Bullet>
           <Bullet><strong>TIMSS</strong> : évalue les mathématiques et les sciences en CM1 et 4e, avec une comparaison internationale des acquis scolaires.</Bullet>
           <Bullet><strong>CAT4 (UK)</strong> : évaluation cognitive utilisée dans de nombreuses écoles britanniques, avec scores normalisés (moyenne 100, écart-type 15).</Bullet>
           <Bullet><strong>Eduentry</strong> : évaluation adaptive en ligne, même échelle que CAT4, disponible en français, mesure 4 domaines cognitifs.</Bullet>
@@ -731,13 +731,13 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
   'score-pisa-france-analyse': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        Les résultats PISA 2022 ont fait couler beaucoup d'encre : une baisse des scores dans la plupart des pays, des débats sur le niveau scolaire, et beaucoup de confusion sur ce que ces chiffres signifient réellement pour votre enfant. Ce guide démêle le vrai du faux et vous donne des outils concrets pour interpréter ces résultats.
+        Les résultats de PISA 2025, publiés en septembre 2026, ont fait couler beaucoup d'encre : une baisse des scores dans la plupart des pays, des débats sur le niveau scolaire, et beaucoup de confusion sur ce que ces chiffres signifient réellement pour votre enfant. Ce guide démêle le vrai du faux et vous donne des outils concrets pour interpréter ces résultats.
       </p>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Ce que dit vraiment PISA sur la France</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Les résultats PISA 2022 montrent que la France se situe légèrement en dessous de la moyenne OCDE en mathématiques (490 vs 472 pour la moyenne — la France fait mieux que la moyenne mais moins bien que certains voisins européens), et dans la moyenne en lecture et sciences.
+          À PISA 2025, la France obtient 458 points en mathématiques (moyenne OCDE : 463), 456 en lecture (461) et 483 en sciences (482). Elle se classe 33e, 28e et 27e sur 91 pays et économies. Par rapport à 2022, elle recule de 16 points en mathématiques, de 18 en lecture et de 4 en sciences ; l&apos;OCDE assimile environ 20 points à une année d&apos;apprentissage.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Plus important que le classement absolu : la France présente l'une des inégalités scolaires les plus marquées de l'OCDE. L'écart de performance entre les élèves favorisés et défavorisés est parmi les plus importants des pays développés — ce qui signifie que la position individuelle de votre enfant dans cette distribution varie considérablement selon son contexte.
@@ -750,7 +750,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           La principale limite des notes scolaires est leur variabilité : un 15/20 dans un lycée de banlieue défavorisée et un 15/20 dans un lycée parisien sélectif correspondent souvent à des niveaux de compétences très différents. Cette variabilité est documentée dans les rapports de l'Inspection générale.
         </p>
         <Callout>
-          <strong className="text-indigo-900">L'utilité d'une mesure standardisée :</strong> Un score sur une échelle standardisée (comme PISA ou Eduentry) donne une position objective indépendante du contexte local. Il ne remplace pas les notes scolaires mais les complète avec un repère de référence internationale.
+          <strong className="text-indigo-900">L'utilité d'une mesure standardisée :</strong> Un score sur une échelle standardisée donne une position objective indépendante du contexte local. Il ne remplace pas les notes scolaires mais les complète avec un repère de référence internationale.
         </Callout>
       </section>
 
@@ -811,7 +811,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-work-experience-student-readiness': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        En septembre 2026, l&apos;OCDE a publié les résultats de PISA 2025 — et le monde de l&apos;éducation a reçu un signal d&apos;alarme sans précédent. Plus de 760 000 élèves dans 91 pays, représentant 33 millions de jeunes de 15 ans, ont participé à la plus grande évaluation éducative internationale jamais organisée. Le verdict est sans appel : les scores moyens de l&apos;OCDE en lecture, en mathématiques et en sciences sont à leurs niveaux les plus bas depuis la création du programme. La lecture a reculé de 28 points depuis 2015. Les mathématiques ont perdu 22 points. Ces chiffres ne sont pas des variations statistiques mineures — ils représentent plus d&apos;une année scolaire perdue par génération.
+        En septembre 2026, l&apos;OCDE a publié les résultats de PISA 2025 — et le monde de l&apos;éducation a reçu un signal d&apos;alarme sans précédent. Plus de 760 000 élèves dans 91 pays, représentant 33 millions de jeunes de 15 ans, ont participé à la plus grande évaluation éducative internationale jamais organisée. Le verdict est sans appel : les scores moyens de l&apos;OCDE en lecture et en mathématiques sont à leurs niveaux les plus bas depuis la création du programme ; les sciences restent globalement stables. La lecture a reculé de 28 points depuis 2015. Les mathématiques ont perdu 22 points. Ces chiffres ne sont pas des variations statistiques mineures — ils représentent plus d&apos;une année scolaire perdue par génération.
       </p>
       <p className="text-gray-700 leading-relaxed">
         La réaction instinctive des systèmes éducatifs face à de tels résultats est prévisible : plus de cours, plus de devoirs, plus d&apos;examens. Plus de pression académique. Mais PISA 2025 lui-même suggère que cette réponse est non seulement insuffisante — elle est potentiellement contre-productive. Car les données révèlent quelque chose de plus profond qu&apos;une simple baisse de performances scolaires : une déconnexion croissante entre ce que l&apos;école enseigne et les compétences dont les jeunes ont réellement besoin pour réussir dans la vie adulte. Et parmi les solutions que les recherches internationales identifient avec constance, une ressort avec une clarté particulière&nbsp;: l&apos;expérience professionnelle précoce.
@@ -823,7 +823,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Ce que PISA 2025 a trouvé : au-delà des gros titres</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Les chiffres globaux de PISA 2025 sont frappants, mais les données sous-jacentes révèlent des dynamiques encore plus préoccupantes. La baisse de 28 points en lecture entre 2015 et 2025 masque un changement qualitatif dans la façon dont les jeunes lisent. La proportion d&apos;élèves pratiquant la &laquo;&nbsp;lecture rapide&nbsp;&raquo; — parcourir les textes en privilégiant la vitesse à la compréhension profonde — a presque doublé, passant de 4,5 % à 9 % des élèves de l&apos;OCDE. Ce n&apos;est pas simplement lire moins bien. C&apos;est développer des habitudes cognitives fondamentalement différentes.
+          Les chiffres globaux de PISA 2025 sont frappants, mais les données sous-jacentes révèlent des dynamiques encore plus préoccupantes. La baisse de 28 points en lecture entre 2015 et 2025 masque un changement qualitatif dans la façon dont les jeunes lisent. La proportion d&apos;élèves pratiquant la &laquo;&nbsp;lecture rapide&nbsp;&raquo; — parcourir les textes en privilégiant la vitesse à la compréhension profonde — a presque doublé entre 2018 et 2025, pour atteindre 9 %. Ce n&apos;est pas simplement lire moins bien. C&apos;est développer des habitudes cognitives fondamentalement différentes.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Le résultat le plus révélateur concerne l&apos;intelligence artificielle. PISA 2025 est le premier cycle à examiner systématiquement l&apos;utilisation de l&apos;IA par les élèves. La découverte centrale : les élèves qui utilisent l&apos;IA pour des tâches scolaires spécifiques — résumer des textes, rédiger des travaux, faire des recherches — obtiennent environ 20 points de moins en sciences que leurs pairs qui effectuent ces tâches par leur propre effort cognitif. Vingt points PISA correspondent approximativement à une année scolaire complète. En d&apos;autres termes, déléguer le travail cognitif à l&apos;IA pour les devoirs coûte aux élèves l&apos;équivalent d&apos;une année d&apos;apprentissage.
@@ -994,7 +994,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-crise-education-mondiale-ce-que-les-parents-doivent-savoir': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        En septembre 2026, l&apos;OCDE a publié les résultats de PISA 2025 — le Programme International pour le Suivi des Acquis des élèves — et le bilan a stupéfié ministres, directeurs d&apos;établissements et parents. Pour la première fois dans l&apos;histoire de cette évaluation, les pays de l&apos;OCDE ont enregistré simultanément leurs moyennes les plus basses dans les trois domaines fondamentaux : mathématiques, lecture et sciences. Plus de 760 000 élèves dans 91 pays et économies ont participé, représentant 33 millions de jeunes de 15 ans dans le monde. L&apos;ampleur du programme rend impossible tout rejet de ces résultats comme simple bruit statistique.
+        En septembre 2026, l&apos;OCDE a publié les résultats de PISA 2025 — le Programme International pour le Suivi des Acquis des élèves — et le bilan a stupéfié ministres, directeurs d&apos;établissements et parents. Les pays de l&apos;OCDE ont enregistré leurs moyennes les plus basses à ce jour en mathématiques (463) et en lecture (461). Les sciences sont restées globalement stables, à 482. Plus de 760 000 élèves dans 91 pays et économies ont participé, représentant 33 millions de jeunes de 15 ans dans le monde. L&apos;ampleur du programme rend impossible tout rejet de ces résultats comme simple bruit statistique.
       </p>
       <p className="text-gray-700 leading-relaxed">
         Il ne s&apos;agit pas d&apos;un accident passager. C&apos;est l&apos;accélération d&apos;une tendance décennale qui s&apos;est construite à travers plusieurs cycles PISA successifs, amplifiée par les années de pandémie et aggravée par les changements structurels dans la façon dont les jeunes lisent, apprennent et interagissent avec la technologie. Les chercheurs de l&apos;OCDE eux-mêmes qualifient ces résultats de &ldquo;signal d&apos;alarme&rdquo; pour les systèmes éducatifs qui ont laissé la distraction, l&apos;apprentissage superficiel et l&apos;utilisation non critique de l&apos;IA éroder les compétences fondamentales dont chaque enfant a besoin pour réussir dans la vie adulte.
@@ -1006,7 +1006,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Qu&apos;est-ce que PISA et pourquoi est-ce important ?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA est le Programme International pour le Suivi des Acquis des élèves de l&apos;OCDE, mené tous les trois ans depuis 2000. Il évalue les élèves de 15 ans — l&apos;âge auquel la plupart des élèves dans les pays développés approchent de la fin de la scolarité obligatoire — en mathématiques, compréhension de l&apos;écrit et sciences. En 2025, 91 pays et économies ont participé, et les résultats représentent environ 33 millions d&apos;élèves dans le monde. Aucune autre étude éducative n&apos;approche cette échelle ou cette rigueur méthodologique.
+          PISA est le Programme International pour le Suivi des Acquis des élèves de l&apos;OCDE, mené pour la première fois en 2000. Il avait lieu tous les trois ans jusqu&apos;en 2018 et passe à un rythme de quatre ans après 2025 : le prochain cycle est PISA 2029. Il évalue les élèves de 15 ans — l&apos;âge auquel la plupart des élèves dans les pays développés approchent de la fin de la scolarité obligatoire — en mathématiques, compréhension de l&apos;écrit et sciences. En 2025, 91 pays et économies ont participé, et les résultats représentent environ 33 millions d&apos;élèves dans le monde. Aucune autre étude éducative n&apos;approche cette échelle ou cette rigueur méthodologique.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           PISA est important parce que c&apos;est le seul véritable étalon mondial. Les examens nationaux vous indiquent comment les enfants se comparent au sein du propre système d&apos;un pays — utile, mais limité. PISA pose les mêmes questions à tous les élèves dans les mêmes conditions et place chaque score sur la même échelle internationale. Lorsque Singapour obtient 563 en résolution computationnelle de problèmes et que la moyenne de l&apos;OCDE est 500, cet écart est réel et mesurable. Pour les parents qui prennent des décisions éducatives, PISA fournit le seul point de référence fiable sur la position d&apos;un système national dans un contexte mondial.
@@ -1102,7 +1102,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Évaluez votre enfant avec Eduentry : gratuit et scientifiquement fondé</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry est une plateforme d&apos;évaluation adaptative construite spécifiquement pour donner aux parents les informations au niveau individuel que PISA ne peut pas fournir. Elle utilise la Théorie de la Réponse à l&apos;Item (TRI) — la même méthodologie psychométrique qui sous-tend PISA — pour placer chaque enfant de 6 à 17 ans sur la même échelle internationale. L&apos;évaluation s&apos;adapte en temps réel aux réponses de chaque enfant, prenant moins d’une heure, et fournit un score standardisé et un rang percentile mondial. La première évaluation est entièrement gratuite, sans inscription requise.
+          Eduentry est une plateforme d&apos;évaluation adaptative construite spécifiquement pour donner aux parents les informations au niveau individuel que PISA ne peut pas fournir. Elle utilise la Théorie de la Réponse à l&apos;Item (TRI) — la même méthodologie psychométrique qui sous-tend PISA — pour donner à chaque enfant de 6 à 17 ans un score standardisé. L&apos;évaluation s&apos;adapte en temps réel aux réponses de chaque enfant, prenant moins d’une heure, et fournit un score standardisé et un rang percentile mondial. La première évaluation est entièrement gratuite, sans inscription requise.
         </p>
         <ul className="space-y-4 mb-6">
           <Check>
@@ -1118,7 +1118,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
             <strong>Raisonnement non verbal</strong> — raisonnement abstrait et spatial indépendant de la langue
           </Check>
           <Check>
-            <strong>Rang percentile mondial</strong> — place votre enfant sur la même échelle internationale que PISA
+            <strong>Rang percentile mondial</strong> — situe votre enfant par rapport aux élèves de son âge
           </Check>
           <Check>
             <strong>Gratuit, sans inscription requise</strong> — l&apos;évaluation complète prend moins d’une heure
@@ -1137,10 +1137,10 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Conclusion : un signal d&apos;alarme, pas un motif de désespoir</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Les résultats de PISA 2025 sont sobres. Le déclin simultané dans les trois domaines fondamentaux, le quasi-doublement de la &ldquo;lecture hâtive&rdquo;, l&apos;écart de performance lié à l&apos;IA, la vulnérabilité des adolescents à la désinformation — pris ensemble, ces résultats décrivent une génération de jeunes dont les compétences fondamentales sont sous une pression réelle. Mais les mêmes données qui identifient la crise identifient aussi ce qui fonctionne : des attentes élevées, de solides relations enseignants-élèves, une culture de lecture profonde et critique, et une approche de la technologie qui construit des compétences plutôt que de les remplacer.
+          Les résultats de PISA 2025 sont sobres. Les niveaux les plus bas jamais mesurés en mathématiques et en lecture, le quasi-doublement de la &ldquo;lecture hâtive&rdquo;, l&apos;écart de performance lié à l&apos;IA, la vulnérabilité des adolescents à la désinformation — pris ensemble, ces résultats décrivent une génération de jeunes dont les compétences fondamentales sont sous une pression réelle. Mais les mêmes données qui identifient la crise identifient aussi ce qui fonctionne : des attentes élevées, de solides relations enseignants-élèves, une culture de lecture profonde et critique, et une approche de la technologie qui construit des compétences plutôt que de les remplacer.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          En tant que parent, l&apos;action la plus puissante que vous pouvez prendre maintenant est de passer des statistiques nationales à la position individuelle de votre propre enfant. PISA raconte l&apos;histoire mondiale. Ce que vous devez savoir, c&apos;est votre chapitre. L&apos;évaluation adaptative d&apos;Eduentry prend moins d’une heure, est entièrement gratuite et place votre enfant sur la même échelle internationale que PISA. Une fois que vous savez où se situe votre enfant, vous pouvez agir avec précision plutôt qu&apos;avec anxiété.
+          En tant que parent, l&apos;action la plus puissante que vous pouvez prendre maintenant est de passer des statistiques nationales à la position individuelle de votre propre enfant. PISA raconte l&apos;histoire mondiale. Ce que vous devez savoir, c&apos;est votre chapitre. L&apos;évaluation adaptative d&apos;Eduentry prend moins d’une heure, est entièrement gratuite et donne à votre enfant un score standardisé et un percentile. Une fois que vous savez où se situe votre enfant, vous pouvez agir avec précision plutôt qu&apos;avec anxiété.
         </p>
       </section>
     </>
@@ -1158,7 +1158,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Qu&apos;est-ce que PISA ?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA est l&apos;acronyme de <em>Programme for International Student Assessment</em> — Programme International pour le Suivi des Acquis des élèves. C&apos;est une évaluation conçue et coordonnée par l&apos;OCDE (Organisation de Coopération et de Développement Économiques) qui se déroule tous les trois ans dans 91 pays auprès d&apos;élèves de 15 ans. Environ 690 000 jeunes y participent par cycle, sélectionnés via des échantillons représentatifs de chaque système éducatif.
+          PISA est l&apos;acronyme de <em>Programme for International Student Assessment</em> — Programme International pour le Suivi des Acquis des élèves. C&apos;est une évaluation conçue et coordonnée par l&apos;OCDE (Organisation de Coopération et de Développement Économiques) auprès d&apos;élèves de 15 ans. Plus de 760 000 jeunes de 91 pays et économies ont participé au cycle 2025, sélectionnés via des échantillons représentatifs de chaque système éducatif.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Ce qui distingue PISA d&apos;un examen ordinaire, c&apos;est son approche : il ne mesure pas ce que les élèves ont mémorisé, mais leur capacité à <em>appliquer</em> ces connaissances à des situations du monde réel. Un problème de mathématiques PISA ne demande pas combien font 327 × 14 ; il demande comment calculer le trajet le plus économique en train en utilisant une tarification par tranches. Un exercice de lecture ne consiste pas à résumer un texte littéraire ; il s&apos;agit d&apos;évaluer la crédibilité de deux sources contradictoires sur un sujet scientifique.
@@ -1177,10 +1177,10 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Qu&apos;est-ce que PISA 2025 ?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025 est le cycle le plus récent de l&apos;évaluation. Les élèves ont été évalués durant l&apos;année scolaire 2024–2025, et les résultats ont été publiés en 2026. À l&apos;échelle mondiale, les données révèlent une tendance préoccupante : les scores moyens de l&apos;OCDE en lecture et en mathématiques ont baissé par rapport aux cycles précédents. La baisse cumulée depuis 2015 dépasse les 20 points dans les deux matières — une différence équivalente à près d&apos;une année complète d&apos;apprentissage.
+          PISA 2025 est le cycle le plus récent de l&apos;évaluation. Les élèves ont été évalués durant l&apos;année scolaire 2024–2025, et les résultats ont été publiés en 2026. À l&apos;échelle mondiale, les données révèlent une tendance préoccupante : les scores moyens de l&apos;OCDE en lecture et en mathématiques ont baissé par rapport aux cycles précédents. La baisse cumulée depuis 2015 dépasse les 20 points dans les deux matières — soit plus d&apos;une année d&apos;apprentissage.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Les systèmes éducatifs d&apos;Asie orientale continuent de dominer nettement : Singapour, le Japon et la Corée du Sud occupent de façon constante les premières places en mathématiques, lecture et sciences. L&apos;écart entre ces pays et la moyenne de l&apos;OCDE s&apos;est encore creusé en 2025.
+          Les systèmes éducatifs d&apos;Asie orientale continuent de dominer nettement. En mathématiques, quatre juridictions chinoises (612), Singapour (563), le Japon (525) et la Corée du Sud (522) devancent largement la moyenne de l&apos;OCDE (463). La France obtient 458.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           La nouveauté la plus marquante de ce cycle est l&apos;introduction de la résolution de problèmes computationnels. Les résultats dans ce domaine révèlent des différences significatives entre pays — et un signal clair sur quels systèmes préparent leurs élèves à l&apos;économie numérique et lesquels ne le font pas.
@@ -1199,7 +1199,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Non. Il n&apos;existe pas de PISA 2026. La confusion est compréhensible et très fréquente : les résultats de PISA 2025 ont été publiés en 2026, ce qui pousse beaucoup de personnes à chercher « PISA 2026 » en croyant qu&apos;il s&apos;agit du cycle le plus récent.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA suit un cycle triennal : PISA 2019, PISA 2022, PISA 2025. Le prochain cycle sera <strong>PISA 2028</strong>, avec des résultats prévus pour 2029. Si votre enfant a entre 12 et 15 ans aujourd&apos;hui, il fera partie de la cohorte évaluée lors de ce cycle — ou aura déjà terminé le lycée quand les résultats seront publiés. La fenêtre pour agir sur sa préparation est ouverte maintenant.
+          PISA avait lieu tous les trois ans jusqu&apos;en 2018. La pandémie a décalé l&apos;édition 2021 à 2022, puis est venu PISA 2025. Le rythme passe maintenant à quatre ans : le prochain cycle sera <strong>PISA 2029</strong>. Il concernera les élèves qui auront alors 15 ans, soit environ 12 ou 13 ans aujourd&apos;hui.
         </p>
       </section>
 
@@ -1250,7 +1250,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Pour y répondre, il faut utiliser la même méthodologie que PISA : la Théorie de Réponse à l&apos;Item (TRI). La TRI est un système de mesure adaptatif qui ajuste les questions en temps réel selon les réponses de l&apos;élève, permettant de positionner avec précision sur une même échelle internationale aussi bien les élèves très en dessous que très au-dessus de la moyenne.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          L&apos;évaluation académique d&apos;Eduentry est construite exactement sur cette méthodologie. Pour les enfants de 6 à 17 ans, elle présente des questions adaptatives en mathématiques, compréhension de lecture et raisonnement ; à la fin, elle génère un score standardisé aligné sur l&apos;échelle internationale du PISA. Le résultat ne dit pas où se situe votre enfant dans sa classe — il dit où il se situe par rapport aux 690 000 élèves évalués dans 91 pays.
+          L&apos;évaluation académique d&apos;Eduentry est construite exactement sur cette méthodologie. Pour les enfants de 6 à 17 ans, elle présente des questions adaptatives en mathématiques, compréhension de lecture et raisonnement ; à la fin, elle génère un score standardisé (moyenne 100) et un percentile. Ce n&apos;est pas un score PISA. Le résultat ne dit pas où se situe votre enfant dans sa classe — il le situe par rapport aux élèves de son âge.
         </p>
         <Callout color="emerald">
           <strong className="text-emerald-900">Comment lire le score :</strong> Un score de 100 équivaut à la moyenne internationale. 115 correspond approximativement au percentile 84 mondial (top 16 %). 130 correspond approximativement au percentile 98 (top 2 %). La note du bulletin scolaire regarde vers l&apos;intérieur — vers la classe. Cette évaluation regarde vers l&apos;extérieur — vers le monde.
@@ -2928,7 +2928,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Le modèle Cattell-Horn-Carroll (CHC) — le cadre le plus solide empiriquement en sciences cognitives — distingue deux types fondamentalement différents d&apos;intelligence. L&apos;<strong>intelligence cristallisée (Gc)</strong> est la connaissance accumulée : vocabulaire, faits, procédures — le contenu que l&apos;on apprend à l&apos;école et que l&apos;on restitue aux examens. L&apos;<strong>intelligence fluide (Gf)</strong> est la capacité de raisonnement : la capacité d&apos;identifier des patterns, former des chaînes logiques et résoudre des problèmes jamais rencontrés auparavant.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Les examens scolaires, par conception, évaluent presque exclusivement le Gc. Le Gf d&apos;un enfant — son moteur de raisonnement brut — est largement invisible pour le système de notation. Les données PISA de l&apos;OCDE montrent un écart significatif entre la performance scolaire et la capacité cognitive mesurée chez 15 à 20% des élèves dans les pays développés. Plus précisément, les études montrent que les élèves dans le quartile supérieur du raisonnement fluide mais dans la moitié inférieure des notes scolaires représentent 12 à 18% de tous les élèves.
+          Les examens scolaires, par conception, évaluent presque exclusivement le Gc. Le Gf d&apos;un enfant — son moteur de raisonnement brut — est largement invisible pour le système de notation. Un enfant au raisonnement fluide solide peut donc avoir des notes scolaires moyennes.
         </p>
       </section>
 
@@ -3103,14 +3103,14 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Références de Performance Mondiale 2026</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>Les références académiques mondiales de 2026 sont: l&apos;entrée dans les grammar schools du RU exige un SAS de 115+ (84e percentile); la moyenne PISA de l&apos;OCDE est de 472–476 avec Singapour en tête à 575; un score compétitif au SAT Numérique est 1480+; et le Diplôme IB pour les universités d&apos;élite exige 40+ points sur 45.</strong> Ces seuils sont les métriques que les écoles et comités d&apos;admission utilisent activement lors de l&apos;évaluation des candidats.
+          <strong>Les références académiques mondiales de 2026 sont: l&apos;entrée dans les grammar schools du RU exige un SAS de 115+ (84e percentile); la moyenne de l&apos;OCDE en mathématiques à PISA 2025 est de 463, et celle de Singapour de 563; un score compétitif au SAT Numérique est 1480+; et le Diplôme IB pour les universités d&apos;élite exige 40+ points sur 45.</strong> Ces seuils sont les métriques que les écoles et comités d&apos;admission utilisent activement lors de l&apos;évaluation des candidats.
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
             <strong>Tendance Raisonnement Verbal 11+ (2026):</strong> Le Score d&apos;Âge Standardisé (SAS) de référence est 100. Les écoles londonniennes les plus compétitives (QE Boys, Henrietta Barnett) exigent 127–132, plaçant les candidats au-dessus du 98e percentile.
           </Bullet>
           <Bullet>
-            <strong>Compétence Mathématique Mondiale (PISA/TIMSS 2026):</strong> Singapour, Hong Kong et l&apos;Estonie maintiennent des scores de 540–575, contre une médiane OCDE de 472. La moyenne nationale britannique est d&apos;environ 495–510.
+            <strong>Compétence Mathématique Mondiale (PISA 2025):</strong> Singapour obtient 563, Hong Kong 522 et l&apos;Estonie 508, pour une moyenne OCDE de 463. Le Royaume-Uni est à 488.
           </Bullet>
           <Bullet>
             <strong>La Transition Pré-Universitaire (SAT Numérique):</strong> La médiane pour le top 10% des candidats mondiaux s&apos;est consolidée à 1480+ au SAT Numérique. Le passage au MST a renforcé l&apos;importance de la précision dans le premier module.
@@ -3139,7 +3139,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
             <tbody className="divide-y divide-gray-50">
               {[
                 ['Admission Primaire (11+ ans)', 'Score d\'Âge Standardisé (SAS)', '115–121+', 'GL Assessment / CEM / ISEB'],
-                ['Base Secondaire (14–15 ans)', 'Scores d\'Échelle / Bandes', 'Niveau 4+ (Base PISA)', 'OCDE / Cadres Nationaux'],
+                ['Base Secondaire (14–15 ans)', 'Scores d\'Échelle / Bandes', 'Niveau 2+ (Base PISA)', 'OCDE / Cadres Nationaux'],
                 ['Voie Université USA', 'Score Numérique (400–1600)', '1450+ (Ivy: 1540+)', 'College Board (SAT Numérique)'],
                 ['Voie Université RU/Commonwealth', 'Limites de Notes (A*–U / 9–1)', '3× A-Level A*/A', 'UCAS / Pearson / Cambridge'],
                 ['Diplôme IB', 'Points (1–45)', '40+ points', 'Organisation IB (Genève)'],
@@ -3182,7 +3182,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Références</h2>
         <ul className="space-y-2 text-sm text-gray-600">
-          <li>OCDE — Résultats Internationaux PISA 2022 en Mathématiques, Lecture et Sciences.</li>
+          <li>OCDE — Résultats du PISA 2025 (Volume I), septembre 2026.</li>
           <li>IEA — Résultats Internationaux TIMSS 2023 en Mathématiques et Sciences.</li>
           <li>College Board — Rapport sur les Métriques de Performance du SAT Numérique 2025–2026.</li>
           <li>GL Assessment — Manuel Technique pour le Calcul du Score d&apos;Âge Standardisé (édition 2025).</li>
@@ -3673,7 +3673,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">4. Culture Financière</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          L'évaluation PISA de culture financière de l'OCDE 2023 a révélé que seulement 33% des jeunes de 15 ans démontrent une compréhension de base des concepts financiers. La culture financière n'est pas mémoriser des règles ; c'est développer une relation saine avec l'argent. Cette relation se forme tôt.
+          Lors de l&apos;évaluation PISA 2022 de culture financière, 18 % des élèves de 15 ans des pays de l&apos;OCDE participants n&apos;atteignaient pas le niveau de base, et seuls 11 % étaient très performants. La culture financière n'est pas mémoriser des règles ; c'est développer une relation saine avec l'argent. Cette relation se forme tôt.
         </p>
         <ul className="space-y-3 mb-4">
           <Check><strong>6–10 ans :</strong> Système des trois bocaux — dépenser, épargner, donner</Check>

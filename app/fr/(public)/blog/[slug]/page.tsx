@@ -176,7 +176,7 @@ export default async function FRBlogPostPage({ params }: { params: Promise<{ slu
         <div className="space-y-4">
           {[
             { href: 'https://eduentry.ai/fr', title: 'Évaluation de Préparation au Stage', desc: 'Test adaptatif gratuit de 34 questions pour lycéens de 14+. Rapport personnalisé et insights IA sur votre carrière.' },
-            { href: '/fr/methodologie', title: 'Notre Méthodologie d\'Évaluation', desc: 'Score IRT adaptatif sur la même échelle de 100 points que PISA, GCSE et CAT4.' },
+            { href: '/fr/methodologie', title: 'Notre Méthodologie d\'Évaluation', desc: 'Score IRT adaptatif sur la même échelle de moyenne 100 que le CAT4.' },
             { href: '/fr', title: 'Évaluation Académique', desc: 'Des maths à l\'anglais, du raisonnement verbal au non-verbal — test adaptatif gratuit pour 6–17 ans.' },
           ].map((link) => (
             <a key={link.href} href={link.href} className="flex items-start gap-3 group">
