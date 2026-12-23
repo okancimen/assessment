@@ -63,6 +63,13 @@ const nextConfig: NextConfig = {
       { source: '/tr/blog/business-work-experience-high-school-uk',      destination: 'https://eduentry.com/tr/blog/is-deneyimi-lise-ingiltere',                permanent: true },
       { source: '/tr/blog/how-to-get-tech-internship-before-university', destination: 'https://eduentry.com/tr/blog/universiteden-once-teknoloji-staji',        permanent: true },
       { source: '/tr/blog/how-does-your-child-compare-globally',         destination: 'https://eduentry.com/tr/blog/cocugunuz-dunyada-nerede-duruyor',          permanent: true },
+      // Turkish PISA posts merged: five overlapping articles → “PISA nedir” and “kaçıncı sırada”
+      { source: '/tr/blog/pisa-nedir-is-hayatini-sekillendiren-sinav', destination: 'https://eduentry.com/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', permanent: true },
+      { source: '/blog/pisa-nedir-is-hayatini-sekillendiren-sinav', destination: 'https://eduentry.com/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', permanent: true },
+      { source: '/tr/blog/pisa-2025-kuresel-egitim-krizi-ebeveynlerin-bilmesi-gerekenler', destination: 'https://eduentry.com/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada', permanent: true },
+      { source: '/blog/pisa-2025-kuresel-egitim-krizi-ebeveynlerin-bilmesi-gerekenler', destination: 'https://eduentry.com/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada', permanent: true },
+      { source: '/tr/blog/pisa-2025-global-egitim-krizi-ebeveyn-rehberi', destination: 'https://eduentry.com/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada', permanent: true },
+      { source: '/blog/pisa-2025-global-egitim-krizi-ebeveyn-rehberi', destination: 'https://eduentry.com/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada', permanent: true },
       // ES blog post slug redirects (old English slugs → Spanish slugs)
       { source: '/es/blog/early-internship-child-development-career',    destination: 'https://eduentry.com/es/blog/practicas-tempranas-desarrollo-infantil-carrera', permanent: true },
       { source: '/es/blog/high-school-internship-benefits-university',   destination: 'https://eduentry.com/es/blog/practicas-instituto-beneficios-universidad',       permanent: true },

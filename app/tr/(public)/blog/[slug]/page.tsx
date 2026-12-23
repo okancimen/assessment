@@ -186,7 +186,7 @@ export default async function TRBlogPostPage({ params }: { params: Promise<{ slu
         <div className="space-y-4">
           {[
             { href: 'https://eduentry.ai/tr', title: 'Staj Hazırlık Değerlendirmesi', desc: '14 yaş üstü lise öğrencileri için ücretsiz 34 soruluk adaptif test. Kişiselleştirilmiş rapor ve yapay zeka kariyer içgörüleri.' },
-            { href: '/tr/metodoloji', title: 'Değerlendirme Metodolojimiz', desc: 'PISA, GCSE ve CAT4 ile aynı 100 puanlık ölçekte adaptif IRT puanlaması.' },
+            { href: '/tr/metodoloji', title: 'Değerlendirme Metodolojimiz', desc: 'CAT4 ile aynı 100 ortalamalı ölçekte adaptif IRT puanlaması.' },
             { href: '/tr', title: 'Akademik Değerlendirme', desc: 'Matematikten İngilizceye, sözlü akıldan sayısal akıla — 6-17 yaş arası için ücretsiz adaptif test.' },
           ].map((link) => (
             <a key={link.href} href={link.href} className="flex items-start gap-3 group">
