@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { POTENTIAL_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 
 const BASE_URL = 'https://eduentry.com'
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: `${BASE_URL}/ar/imkaniyat-tiflik`,
+    languages: POTENTIAL_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {

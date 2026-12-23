@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { METHODOLOGY_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 
 const BASE_URL = 'https://eduentry.com'
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   keywords: 'Teoría de Respuesta al Ítem niños, evaluación adaptativa TRI, puntuación estandarizada niños, estimación MAP, metodología evaluación educativa, prueba adaptativa',
   alternates: {
     canonical: `${BASE_URL}/es/metodologia`,
-    languages: { es: `${BASE_URL}/es/metodologia`, 'en-GB': `${BASE_URL}/methodology`, tr: `${BASE_URL}/tr/metodoloji`, fr: `${BASE_URL}/fr/methodologie`, 'x-default': `${BASE_URL}/methodology` },
+    languages: METHODOLOGY_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {

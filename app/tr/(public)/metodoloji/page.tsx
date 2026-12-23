@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { METHODOLOGY_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 
 const BASE_URL = 'https://eduentry.com'
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   keywords: 'madde yanıt teorisi çocuklar, uyarlanabilir test MYT, standartlaştırılmış puan çocuklar, MAP tahmini, VIA karakter güçleri, ebeveyn değerlendirmesi, eğitim değerlendirme metodolojisi',
   alternates: {
     canonical: `${BASE_URL}/tr/metodoloji`,
-    languages: { 'en-GB': `${BASE_URL}/methodology`, es: `${BASE_URL}/es/metodologia`, fr: `${BASE_URL}/fr/methodologie`, tr: `${BASE_URL}/tr/metodoloji`, ar: `${BASE_URL}/ar/manhajiyya`, ru: `${BASE_URL}/ru/metodologiya`, zh: `${BASE_URL}/zh/fangfalun`, 'x-default': `${BASE_URL}/methodology` },
+    languages: METHODOLOGY_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { METHODOLOGY_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 
 const BASE_URL = 'https://eduentry.com'
@@ -9,15 +10,7 @@ export const metadata: Metadata = {
   keywords: ['自适应测试方法论', 'IRT项目反应理论', 'PISA评估标准', '标准化分数量表', '2PL模型儿童评估'],
   alternates: {
     canonical: `${BASE_URL}/zh/fangfalun`,
-    languages: {
-      zh: `${BASE_URL}/zh/fangfalun`,
-      tr: `${BASE_URL}/tr/metodoloji`,
-      es: `${BASE_URL}/es/metodologia`,
-      'en-GB': `${BASE_URL}/methodology`,
-      fr: `${BASE_URL}/fr/methodologie`,
-      ru: `${BASE_URL}/ru/metodologiya`,
-      'x-default': `${BASE_URL}/methodology`,
-    },
+    languages: METHODOLOGY_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {

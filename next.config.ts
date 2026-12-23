@@ -79,6 +79,11 @@ const nextConfig: NextConfig = {
       { source: '/blog/nwea-map-rit-scores-by-grade-level-2026', destination: '/blog/nwea-map-percentile-chart-2026', permanent: true },
       // Merged into the percentile chart: both answered "is this a good MAP score?"
       { source: '/blog/what-is-a-good-nwea-map-score', destination: '/blog/nwea-map-percentile-chart-2026', permanent: true },
+      // Same guide published twice; the removed copies showed the English article
+      { source: '/blog/comment-trouver-stage-etudiant', destination: '/fr/blog/comment-trouver-un-stage-etudiant', permanent: true },
+      { source: '/fr/blog/comment-trouver-stage-etudiant', destination: '/fr/blog/comment-trouver-un-stage-etudiant', permanent: true },
+      { source: '/blog/como-encontrar-practicas-estudiante', destination: '/es/blog/como-encontrar-practicas-siendo-estudiante', permanent: true },
+      { source: '/es/blog/como-encontrar-practicas-estudiante', destination: '/es/blog/como-encontrar-practicas-siendo-estudiante', permanent: true },
       { source: '/blog/us-gifted-program-testing-guide', destination: '/blog/gifted-program-testing-guide', permanent: true },
       // Post linked from content-uae.tsx but never written — redirect to closest UAE equivalent
       { source: '/blog/a-level-what-is-it', destination: '/blog/dubai-high-school-gcse-ib-guide', permanent: true },

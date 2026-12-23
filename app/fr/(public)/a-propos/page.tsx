@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { ABOUT_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 
 const BASE_URL = 'https://eduentry.com'
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   keywords: ['à propos Eduentry', 'plateforme évaluation enfants gratuite', 'référence académique internationale', 'test adaptatif enfants', 'évaluation académique 6 17 ans', 'évaluation stage lycée'],
   alternates: {
     canonical: `${BASE_URL}/fr/a-propos`,
-    languages: { fr: `${BASE_URL}/fr/a-propos`, 'en-GB': `${BASE_URL}/about`, tr: `${BASE_URL}/tr/hakkimizda`, es: `${BASE_URL}/es/sobre-nosotros`, 'x-default': `${BASE_URL}/about` },
+    languages: ABOUT_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {

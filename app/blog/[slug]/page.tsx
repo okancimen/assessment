@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { englishPostLanguages } from '@/lib/blog-alternates'
 import { brandedTitle, metaDescription } from '@/lib/seo'
 import { ELEVEN_PLUS_GUIDE_SLUGS, ElevenPlusClusterBox, NWEA_GIFTED_SLUGS, NweaGiftedClusterBox } from '@/app/grammar-schools/cluster'
 import Link from 'next/link'
@@ -23,7 +24,7 @@ const BASE_URL = 'https://eduentry.com'
 const SERVICE_LINKS = [
   {
     tags: ['Internship', 'Work Experience', 'Career Development'],
-    href: '/internship',
+    href: 'https://eduentry.ai/en',
     title: 'Internship Readiness Assessment',
     desc: 'Free 34-question adaptive test for students aged 14–22. Discover your best-fit track (Tech, Business, Data, Marketing) and get a personalised readiness report.',
   },
@@ -88,34 +89,6 @@ const arByContentSlug = new Map(BLOG_POSTS_AR.filter(p => p.contentSlug).map(p =
 const ruByContentSlug = new Map(BLOG_POSTS_RU.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
 const zhByContentSlug = new Map(BLOG_POSTS_ZH.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
 
-const COUNTRY_LANG: Record<string, string> = {
-  'netherlands-': 'en-NL',
-  'uae-':         'en-AE',
-  'canada-':      'en-CA',
-  'australia-':   'en-AU',
-  'singapore-':   'en-SG',
-}
-
-const TAG_LANG: Array<[string[], string]> = [
-  [['UAE', 'Dubai', 'Abu Dhabi', 'ADEK', 'KHDA'], 'en-AE'],
-  [['Netherlands', 'Cito', 'VWO'], 'en-NL'],
-  [['Canada', 'Ontario', 'IPRC'], 'en-CA'],
-  [['Australia', 'NSW', 'NAPLAN', 'ACER'], 'en-AU'],
-  [['Singapore', 'GEP'], 'en-SG'],
-]
-
-function getCountryLang(slug: string, tags?: string[]): string | null {
-  for (const [prefix, lang] of Object.entries(COUNTRY_LANG)) {
-    if (slug.startsWith(prefix)) return lang
-  }
-  if (tags) {
-    for (const [tagSet, lang] of TAG_LANG) {
-      if (tags.some(t => tagSet.includes(t))) return lang
-    }
-  }
-  return null
-}
-
 export function generateStaticParams() {
   return BLOG_POSTS.map((p) => ({ slug: p.slug }))
 }
@@ -132,17 +105,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: {
       canonical: url,
       types: { 'application/rss+xml': `${BASE_URL}/blog/feed.xml`, 'application/feed+json': `${BASE_URL}/blog/feed.json` },
-      languages: {
-        'en-GB': url,
-        ...(trByContentSlug.has(slug) ? { tr: `${BASE_URL}/tr/blog/${trByContentSlug.get(slug)}` } : {}),
-        ...(esByContentSlug.has(slug) ? { es: `${BASE_URL}/es/blog/${esByContentSlug.get(slug)}` } : {}),
-        ...(frByContentSlug.has(slug) ? { fr: `${BASE_URL}/fr/blog/${frByContentSlug.get(slug)}` } : {}),
-        ...(arByContentSlug.has(slug) ? { ar: `${BASE_URL}/ar/blog/${arByContentSlug.get(slug)}` } : {}),
-        ...(ruByContentSlug.has(slug) ? { ru: `${BASE_URL}/ru/blog/${ruByContentSlug.get(slug)}` } : {}),
-        ...(zhByContentSlug.has(slug) ? { zh: `${BASE_URL}/zh/blog/${zhByContentSlug.get(slug)}` } : {}),
-        'x-default': url,
-        ...(getCountryLang(slug, post.tags) ? { [getCountryLang(slug, post.tags)!]: url } : {}),
-      },
+      languages: englishPostLanguages(slug),
     },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
     openGraph: {
@@ -253,23 +216,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       }
     : null
 
-  const reviewSchema = post.aggregateRating
-    ? {
-        '@context': 'https://schema.org',
-        '@type': 'Product',
-        '@id': `${url}#service`,
-        name: post.shortTitle,
-        description: post.description,
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: post.aggregateRating.ratingValue.toString(),
-          bestRating: '5',
-          worstRating: '1',
-          reviewCount: post.aggregateRating.reviewCount,
-        },
-      }
-    : null
-
   // Dataset schema for posts that are primarily reference-data tables.
   // Signals to LLMs and AI crawlers that this page is a citable data source.
   const DATASET_POSTS: Record<string, { name: string; description: string; keywords: string[]; url: string }> = {
@@ -346,7 +292,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
-      {reviewSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />}
       {datasetSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetSchema) }} />}
       {definedTermSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(definedTermSchema) }} />}
 

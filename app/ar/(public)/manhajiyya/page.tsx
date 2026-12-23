@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { METHODOLOGY_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 
 const BASE_URL = 'https://eduentry.com'
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   keywords: 'نظرية الاستجابة للبند أطفال, تقييم تكيفي IRT, درجة معيارية أطفال, تقدير MAP, منهجية تقييم تعليمية, اختبار تكيفي',
   alternates: {
     canonical: `${BASE_URL}/ar/manhajiyya`,
-    languages: { ar: `${BASE_URL}/ar/manhajiyya`, 'en-GB': `${BASE_URL}/methodology`, tr: `${BASE_URL}/tr/metodoloji`, es: `${BASE_URL}/es/metodologia`, fr: `${BASE_URL}/fr/methodologie`, 'x-default': `${BASE_URL}/methodology` },
+    languages: METHODOLOGY_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
