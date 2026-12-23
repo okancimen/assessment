@@ -1,9 +1,7 @@
-import Anthropic from '@anthropic-ai/sdk'
+import { anthropic } from './client'
 import { Subject, Question, QuestionOption, DifficultyLevel, SUBJECT_TOPICS } from '@/types'
 import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { LANGUAGE_NAMES, LANGUAGE_RULES, isInLanguage, isTranslated } from './language'
-
-const client = new Anthropic()
 
 function getAgeDescriptor(age: number): string {
   if (age <= 7) return 'early primary (age 6-7)'
@@ -204,7 +202,7 @@ Fields:
 Inside any field, write every quotation with ${QUOTES[locale]} and never with the straight double quote character (U+0022).`
 
   const message = await withOverloadRetry(() =>
-    client.messages.create({
+    anthropic.messages.create({
       model: 'claude-haiku-4-5-20251001',
       // Arabic, Russian and Turkish text needs more tokens than English.
       max_tokens: isTranslated(locale) ? 2048 : 1024,

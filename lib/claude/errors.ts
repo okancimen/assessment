@@ -18,6 +18,8 @@ export function classifyAiError(err: unknown): ClassifiedAiError {
   // operator fixes it. Retrying won't help, so don't signal the client to.
   if (
     raw.includes('credit balance') ||
+    raw.includes('usage limits') ||
+    raw.includes('enforced_spend_limit') ||
     raw.includes('billing') ||
     raw.includes('insufficient') ||
     raw.includes('quota') ||

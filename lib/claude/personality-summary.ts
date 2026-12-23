@@ -1,7 +1,5 @@
-import Anthropic from '@anthropic-ai/sdk'
+import { anthropic } from './client'
 import { Trait, TRAIT_LABELS } from '@/lib/personality-questions'
-
-const client = new Anthropic()
 
 const LANG_NAMES: Record<string, string> = {
   en: 'English', fr: 'French', es: 'Spanish', ar: 'Arabic',
@@ -46,7 +44,7 @@ Write a warm, specific, 2–3 paragraph narrative summary of ${childName}'s pers
 - Do NOT mention VIA, character strengths framework, or any assessment methodology by name
 - Write in ${lang}`
 
-  const message = await client.messages.create({
+  const message = await anthropic.messages.create({
     model: 'claude-haiku-4-5-20251001',
     max_tokens: 1024,
     messages: [{ role: 'user', content: prompt }],

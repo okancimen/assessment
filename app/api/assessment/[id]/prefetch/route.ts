@@ -42,7 +42,7 @@ export async function POST(
     if (isGuest) {
       if (!guestToken || assessment.guest_token !== guestToken) return NextResponse.json({ ok: false })
       const guestChild = { parent_id: '', student_user_id: null, date_of_birth: guestAgeToDob(assessment.guest_age ?? 10) }
-      return handleAcademicPrefetch(id, db, session, guestChild, toAssessmentLocale(assessment.locale))
+      return await handleAcademicPrefetch(id, db, session, guestChild, toAssessmentLocale(assessment.locale))
     }
 
     if (!user) return NextResponse.json({ ok: false })
@@ -53,9 +53,9 @@ export async function POST(
     if (!authorized) return NextResponse.json({ ok: false })
 
     if (isInternship) {
-      return handleInternshipPrefetch(id, db, session, isUniversity)
+      return await handleInternshipPrefetch(id, db, session, isUniversity)
     }
-    return handleAcademicPrefetch(id, db, session, child, toAssessmentLocale(assessment.locale))
+    return await handleAcademicPrefetch(id, db, session, child, toAssessmentLocale(assessment.locale))
   } catch {
     return NextResponse.json({ ok: false })
   }

@@ -4,9 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { isAdminEmail } from '@/lib/admin'
 import { withOverloadRetry } from '@/lib/claude/questions'
 import { INTERNSHIP_PHASE_LABELS } from '@/types'
-import Anthropic from '@anthropic-ai/sdk'
-
-const ai = new Anthropic()
+import { anthropic } from '@/lib/claude/client'
 
 export async function POST(
   _request: NextRequest,
@@ -84,7 +82,7 @@ Respond with ONLY valid JSON:
 }`
 
     const msg = await withOverloadRetry(() =>
-      ai.messages.create({
+      anthropic.messages.create({
         model: 'claude-sonnet-4-6',
         max_tokens: 800,
         messages: [{ role: 'user', content: prompt }],
