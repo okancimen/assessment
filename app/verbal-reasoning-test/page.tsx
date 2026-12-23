@@ -9,7 +9,7 @@ const BASE = 'https://eduentry.com'
 const CANONICAL = `${BASE}/verbal-reasoning-test`
 
 export const metadata: Metadata = {
-  title: 'Free Verbal Reasoning Practice Test (Ages 6–18) | Eduentry',
+  title: { absolute: 'Free Verbal Reasoning Test (Ages 6–18) | Eduentry' },
   description:
     'Free verbal reasoning practice test for children ages 6–18. Analogies, codes, sequences — adaptive difficulty. Instant standardised score and percentile rank.',
   keywords:

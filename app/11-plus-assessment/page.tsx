@@ -9,7 +9,7 @@ const BASE = 'https://eduentry.com'
 const CANONICAL = `${BASE}/11-plus-assessment`
 
 export const metadata: Metadata = {
-  title: 'Free Adaptive 11+ Assessment & Score Guide | Eduentry',
+  title: { absolute: 'Free Adaptive 11+ Assessment & Score Guide | Eduentry' },
   description:
     'Free 11+ assessment: instant SAS score, UK percentile rank and breakdown across VR, NVR, English and Maths. Adaptive questions, results in under an hour.',
   keywords:

@@ -7,9 +7,9 @@ import { AUTHOR_SCHEMA, AuthorBox } from '@/components/blog/Author'
 const URL = 'https://eduentry.com/11-plus/gl-vs-cem'
 
 export const metadata: Metadata = {
-  title: 'GL Assessment vs CEM 11+: Key Differences, Areas and How to Prepare',
+  title: { absolute: 'GL Assessment vs CEM 11+: Key Differences and Areas' },
   description:
-    'GL Assessment uses separate papers (VR, NVR, English, Maths) with a 1-hour format. CEM mixes all subjects in a single multi-part paper with strict timing. Find out which provider tests your area and what that means for preparation.',
+    'GL uses separate papers for VR, NVR, English and Maths. CEM mixes subjects under strict timing. See which provider tests your area and how to prepare.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

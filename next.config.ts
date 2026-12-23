@@ -75,8 +75,10 @@ const nextConfig: NextConfig = {
       { source: '/blog/grammar-school-entry-requirements', destination: '/blog/grammar-school-entry-requirements-2026', permanent: true },
       { source: '/blog/grammar-school-entry-requirements-release', destination: '/blog/grammar-school-entry-requirements-2026', permanent: true },
       { source: '/blog/grammar-school-entry-requirements-requirements-2026-scores-percentiles-and-how-to-qualify', destination: '/blog/grammar-school-entry-requirements-2026', permanent: true },
-      { source: '/blog/nwea-map-rit-score-by-grade', destination: '/blog/nwea-map-scores-explained', permanent: true },
-      { source: '/blog/nwea-map-rit-scores-by-grade-level-2026', destination: '/blog/nwea-map-scores-explained', permanent: true },
+      { source: '/blog/nwea-map-rit-score-by-grade', destination: '/blog/nwea-map-percentile-chart-2026', permanent: true },
+      { source: '/blog/nwea-map-rit-scores-by-grade-level-2026', destination: '/blog/nwea-map-percentile-chart-2026', permanent: true },
+      // Merged into the percentile chart: both answered "is this a good MAP score?"
+      { source: '/blog/what-is-a-good-nwea-map-score', destination: '/blog/nwea-map-percentile-chart-2026', permanent: true },
       { source: '/blog/us-gifted-program-testing-guide', destination: '/blog/gifted-program-testing-guide', permanent: true },
       // Post linked from content-uae.tsx but never written — redirect to closest UAE equivalent
       { source: '/blog/a-level-what-is-it', destination: '/blog/dubai-high-school-gcse-ib-guide', permanent: true },

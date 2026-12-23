@@ -7,9 +7,9 @@ import { AUTHOR_SCHEMA, AuthorBox } from '@/components/blog/Author'
 const URL = 'https://eduentry.com/11-plus/non-verbal-reasoning'
 
 export const metadata: Metadata = {
-  title: '11+ Non-Verbal Reasoning Guide 2026: Patterns, Matrices and How to Prepare',
+  title: { absolute: '11+ Non-Verbal Reasoning Guide 2026: Types and Practice' },
   description:
-    'Complete guide to 11+ non-verbal reasoning: pattern completion, matrix puzzles, figure series, spatial rotation and shape codes. Covers GL Assessment and CEM, scoring, and preparation from Year 4.',
+    'A guide to 11+ non-verbal reasoning: matrices, figure series, rotation and shape codes, how GL and CEM score it, and how to prepare from Year 4.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

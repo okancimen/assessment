@@ -144,6 +144,5 @@ Disallow: /auth/
 Disallow: /api/
 Disallow: /*/opengraph-image
 Disallow: /opengraph-image
-Disallow: /_next/
 
 Sitemap: https://eduentry.com/sitemap.xml

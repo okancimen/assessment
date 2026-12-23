@@ -5,7 +5,7 @@ const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
   title: 'Méthodologie d\'évaluation : TRI et VIA',
-  description: 'Évaluation académique adaptative avec TRI à 2 paramètres et évaluation de la personnalité avec le cadre VIA des forces de caractère — deux méthodologies distinctes pour les enfants de 6 à 17 ans.',
+  description: 'Comment nous mesurons : évaluation académique adaptative (TRI à 2 paramètres) et évaluation de la personnalité selon le cadre VIA, de 6 à 17 ans.',
   keywords: 'Théorie de Réponse à l\'Item enfants, évaluation adaptative TRI, score standardisé enfants, estimation MAP, méthodologie évaluation éducative, test adaptatif',
   alternates: {
     canonical: `${BASE_URL}/fr/methodologie`,

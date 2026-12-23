@@ -6,9 +6,9 @@ import PublicFooter from '@/components/layout/PublicFooter'
 const URL = 'https://eduentry.com/uae'
 
 export const metadata: Metadata = {
-  title: 'UAE School Admissions & Gifted Testing Hub 2026 | Eduentry',
+  title: { absolute: 'UAE School Admissions & Gifted Testing Hub | Eduentry' },
   description:
-    'Complete guide to school admissions in the UAE: CAT4 test preparation and scores, Dubai gifted school programmes, KHDA inspections, and international school entrance in Dubai and Abu Dhabi.',
+    'UAE school entry for parents: CAT4 score requirements, gifted programmes in Dubai, KHDA inspection ratings and how to prepare your child.',
   keywords: 'UAE school admissions, CAT4 UAE, Dubai gifted schools, KHDA school admissions, UAE gifted programmes, CAT4 test guide UAE',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },

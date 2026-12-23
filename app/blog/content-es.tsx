@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { US_CONTENT } from './content-us'
+import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit } from '@/lib/nwea-rit-data'
 
 export const ES_CONTENT: Record<string, React.ReactNode> = {
 
@@ -2032,17 +2033,17 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           La puntuación que produce el MAP Growth se llama puntuación RIT (abreviatura de Rasch Unit). No es un porcentaje ni un equivalente de nivel escolar. Es una posición en una escala de intervalos iguales que abarca todo el currículo de kínder a 12.º grado.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Un alumno típico de kínder empieza el año con una puntuación RIT de Matemáticas de unos 140–150. Al final de 5.º grado, la media es de unos 210–215. La escala es continua y coherente: una puntuación RIT de 210 en Matemáticas significa el mismo nivel de conocimiento matemático tanto si corresponde a un alumno de 4.º grado como a uno de 2.º grado.
+          Un alumno típico de kínder empieza el año con una puntuación RIT de Matemáticas media de {mathRit('K', 50)}. Al final de 5.º grado, la media es de {mathRit(5, 50, 'spring')}. La escala es continua y coherente: una puntuación RIT de 210 en Matemáticas significa el mismo nivel de conocimiento matemático tanto si corresponde a un alumno de 4.º grado como a uno de 2.º grado.
         </p>
         <Callout>
-          <strong className="text-indigo-900">La clave sobre las puntuaciones RIT:</strong> Como la escala es coherente en todos los cursos, puedes comparar directamente la puntuación RIT de tu hijo con las normas de su nivel — y ver no solo si está al nivel esperado, sino cuánto por encima o por debajo. Un alumno de 3.º grado con un RIT de Matemáticas de 220 está rindiendo al nivel típico de un alumno de 6.º grado.
+          <strong className="text-indigo-900">La clave sobre las puntuaciones RIT:</strong> Como la escala es coherente en todos los cursos, puedes comparar directamente la puntuación RIT de tu hijo con las normas de su nivel — y ver no solo si está al nivel esperado, sino cuánto por encima o por debajo. Un alumno de 3.º grado con un RIT de Matemáticas de 220 está rindiendo a un nivel entre la media de 7.º y la de 8.º grado.
         </Callout>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Puntuaciones RIT de referencia por curso</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          La siguiente tabla muestra las normas nacionales de NWEA de 2020: las puntuaciones RIT medias de los estudiantes estadounidenses al inicio de cada curso, más lo que representa un rendimiento sólido (aproximadamente el percentil 75). Para consultar una puntuación concreta, utiliza nuestra{' '}
+          La siguiente tabla muestra las normas nacionales de NWEA de 2025: las puntuaciones RIT medias de los estudiantes estadounidenses al inicio de cada curso, más lo que representa un rendimiento sólido (aproximadamente el percentil 75). Para consultar una puntuación concreta, utiliza nuestra{' '}
           <Link href="/tools/nwea-rit-calculator" className="text-indigo-600 hover:underline font-medium">calculadora interactiva de puntuaciones RIT NWEA</Link>.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-4">
@@ -2058,15 +2059,15 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Kínder (otoño)', '144', '154', '139', '150'],
-                ['1.º grado (otoño)', '163', '173', '158', '170'],
-                ['2.º grado (otoño)', '178', '188', '169', '181'],
-                ['3.º grado (otoño)', '188', '199', '177', '191'],
-                ['4.º grado (otoño)', '197', '208', '185', '199'],
-                ['5.º grado (otoño)', '205', '216', '191', '206'],
-                ['6.º grado (otoño)', '211', '222', '197', '212'],
-                ['7.º grado (otoño)', '215', '226', '201', '217'],
-                ['8.º grado (otoño)', '218', '229', '204', '220'],
+                ['Kínder (otoño)', ...fallAverageAnd75thCells('K')],
+                ['1.º grado (otoño)', ...fallAverageAnd75thCells('1')],
+                ['2.º grado (otoño)', ...fallAverageAnd75thCells('2')],
+                ['3.º grado (otoño)', ...fallAverageAnd75thCells('3')],
+                ['4.º grado (otoño)', ...fallAverageAnd75thCells('4')],
+                ['5.º grado (otoño)', ...fallAverageAnd75thCells('5')],
+                ['6.º grado (otoño)', ...fallAverageAnd75thCells('6')],
+                ['7.º grado (otoño)', ...fallAverageAnd75thCells('7')],
+                ['8.º grado (otoño)', ...fallAverageAnd75thCells('8')],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
@@ -2078,7 +2079,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500">Fuente: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+        <p className="text-sm text-gray-500">Fuente: <a href={MAP_NORMS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="hover:underline">NWEA 2025 MAP Growth norms</a>.</p>
       </section>
 
       <section>
@@ -2106,10 +2107,10 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Una de las características más valiosas del MAP es el seguimiento del crecimiento. El crecimiento típico en RIT de Matemáticas de otoño a primavera:
         </p>
         <ul className="space-y-2 mb-4">
-          <Bullet><strong>Cursos K–2:</strong> aproximadamente 10–12 puntos RIT por año (crecimiento rápido en lectura y numeración tempranas)</Bullet>
-          <Bullet><strong>Cursos 3–5:</strong> aproximadamente 6–8 puntos RIT por año (el crecimiento se ralentiza a medida que el contenido se vuelve más complejo)</Bullet>
-          <Bullet><strong>Cursos 6–8:</strong> aproximadamente 3–5 puntos RIT por año (el crecimiento se ralentiza significativamente en la escuela media)</Bullet>
-          <Bullet><strong>Cursos 9–12:</strong> aproximadamente 1–3 puntos RIT por año (cerca del techo de la escala para estudiantes avanzados)</Bullet>
+          <Bullet><strong>Cursos K–2:</strong> aproximadamente 15–17 puntos RIT en Matemáticas, de otoño a primavera (crecimiento rápido en lectura y numeración tempranas)</Bullet>
+          <Bullet><strong>Cursos 3–5:</strong> aproximadamente 10–15 puntos RIT (el crecimiento se ralentiza a medida que el contenido se vuelve más complejo)</Bullet>
+          <Bullet><strong>Cursos 6–8:</strong> aproximadamente 7–10 puntos RIT (el crecimiento se ralentiza significativamente en la escuela media)</Bullet>
+          <Bullet><strong>Cursos 9–12:</strong> aproximadamente 3–5 puntos RIT (cerca del techo de la escala para estudiantes avanzados)</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           Un niño que crece más que estas normas típicas — que gana 12 puntos RIT en Matemáticas cuando la media es 7 — muestra un crecimiento acelerado. Un niño que solo gana 2 puntos en un año en que 7 es lo típico puede necesitar apoyo adicional en esa materia, aunque su puntuación absoluta aún esté por encima de la media del nivel escolar.

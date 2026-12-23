@@ -5,9 +5,9 @@ const BASE_URL = 'https://eduentry.com'
 const REGISTER_URL = '/tr/akademik-degerlendirme'
 
 export const metadata: Metadata = {
-  title: 'Çocuğumun Gerçek Bilişsel Durumu: Ücretsiz Değerlendirme',
+  title: { absolute: 'Çocuğumun Bilişsel Durumu: Ücretsiz Test | Eduentry' },
   description:
-    'Çocuğunuzun gerçek bilişsel durumunu bir saat içinde öğrenin. PISA, SAT ve GCSE standartlarıyla akranlarına göre tam konumunu gösteren ücretsiz bilişsel değerlendirme.',
+    'Çocuğunuzun bilişsel durumunu bir saat içinde öğrenin. PISA, SAT ve GCSE standartlarıyla akranlarına göre konumunu gösteren ücretsiz değerlendirme.',
   keywords: [
     'çocuğumun bilişsel durumu nedir',
     'çocuğun akranlar arasındaki akademik konumu',

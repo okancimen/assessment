@@ -3,26 +3,27 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
-import NweaRitCalculator from '@/components/tools/NweaRitCalculator'
+import MapPercentileCalculator from '@/components/tools/MapPercentileCalculator'
+import { mathRit } from '@/lib/nwea-rit-data'
 
 const URL = 'https://eduentry.com/tools/nwea-rit-calculator'
 
 export const metadata: Metadata = {
-  title: "NWEA MAP RIT Score Calculator 2026 — Is My Child's Score Good by Grade?",
+  title: { absolute: "MAP RIT Score Calculator 2026: Is My Child's Score Good?" },
   description:
-    "Free NWEA MAP RIT calculator: enter your child's grade and Fall Math RIT score to see the percentile band (50th–99th) and whether it's above or below the national average. Based on NWEA norms.",
+    "Check whether a MAP RIT score is above or below average for your child's grade. Fall, winter and spring, K–12, from the current NWEA 2025 norms.",
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {
     url: URL,
     title: "NWEA MAP RIT Score Calculator — Is My Child's Score Good?",
-    description: "Enter grade + Fall Math RIT to see the percentile band and whether it's above or below the national average.",
+    description: "Enter a RIT score, grade and season to see whether it is above or below the national average.",
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: "NWEA MAP RIT Score Calculator — Is My Child's Score Good?",
-    description: "Enter grade + Fall Math RIT to see the percentile band and whether it's above or below the national average.",
+    description: "Enter a RIT score, grade and season to see whether it is above or below the national average.",
     images: ['/opengraph-image'],
   },
 }
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: 'What is a good NWEA MAP RIT score by grade?',
-    a: 'A RIT at the 50th percentile is the national average for the grade (for example, about 188 in Grade 3 Fall Math, rising to about 218 by Grade 8). Scores at the 90th percentile and above are considered well above average, and the 95th–99th percentile range is where many gifted programmes screen.',
+    a: `A RIT at the 50th percentile is the national average for the grade: ${mathRit(3, 50)} in Grade 3 fall Math, rising to ${mathRit(8, 50)} by Grade 8. The 75th percentile is strong, and the 90th to 95th percentile is where many gifted programs screen.`,
   },
   {
     q: 'What does a RIT score actually mean?',
@@ -42,7 +43,7 @@ const FAQ = [
   },
   {
     q: 'How accurate are these numbers?',
-    a: 'The benchmarks are approximate, based on NWEA national norms for Fall MAP Growth Mathematics. Exact percentiles vary by test term (Fall/Winter/Spring) and subject. For official figures, consult the NWEA 2020 Norms Study.',
+    a: 'Percentiles are calculated from the means and standard deviations in the NWEA 2025 MAP Growth norms, the method NWEA itself uses. They assume testing in instructional week 4 (fall), 20 (winter) or 32 (spring), so a school report can differ by a few points if testing took place in another week.',
   },
 ]
 
@@ -65,24 +66,24 @@ const WEB_APP_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'NWEA MAP RIT Score Calculator',
-  description: 'Free calculator to see which percentile band a Fall MAP Growth Math RIT score falls in for any grade, and whether it meets gifted-programme screening thresholds. Based on NWEA national norms.',
+  description: 'Free calculator that shows whether a MAP Growth RIT score is above or below average for a grade, and its national percentile. Based on the NWEA 2025 norms.',
   url: URL,
   applicationCategory: 'EducationApplication',
   operatingSystem: 'Any',
   isAccessibleForFree: true,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-  featureList: 'RIT to percentile conversion, gifted screening threshold, national average comparison, Grades 3–8',
+  featureList: 'RIT to percentile conversion, national average comparison, gifted screening range, fall, winter and spring, Grades K–12',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
 }
 
-const MATH_NORMS_G3_G8 = [
-  { grade: 'Grade 3', p25: 180, p50: 188, p75: 199, p90: 208, p95: 213 },
-  { grade: 'Grade 4', p25: 190, p50: 197, p75: 208, p90: 217, p95: 222 },
-  { grade: 'Grade 5', p25: 197, p50: 205, p75: 216, p90: 225, p95: 230 },
-  { grade: 'Grade 6', p25: 203, p50: 211, p75: 222, p90: 231, p95: 236 },
-  { grade: 'Grade 7', p25: 207, p50: 215, p75: 226, p90: 235, p95: 240 },
-  { grade: 'Grade 8', p25: 211, p50: 218, p75: 229, p90: 238, p95: 243 },
-]
+const MATH_NORMS_G3_G8 = [3, 4, 5, 6, 7, 8].map((g) => ({
+  grade: `Grade ${g}`,
+  p25: mathRit(g, 25),
+  p50: mathRit(g, 50),
+  p75: mathRit(g, 75),
+  p90: mathRit(g, 90),
+  p95: mathRit(g, 95),
+}))
 
 function MapRITChart({ rows }: { rows: typeof MATH_NORMS_G3_G8 }) {
   const minScore = Math.floor(Math.min(...rows.map(r => r.p25)) / 10) * 10 - 5
@@ -143,7 +144,7 @@ function MapRITChart({ rows }: { rows: typeof MATH_NORMS_G3_G8 }) {
         <span className="flex items-center gap-1.5"><span className="inline-block w-3 h-3 rounded-sm bg-emerald-600" />90th–95th (gifted range)</span>
       </div>
       <figcaption className="text-xs text-center text-[#6e6e73] mt-2">
-        Fall Math RIT percentile bands · Grades 3–8 · Numbers show national average (50th percentile) · Source: NWEA 2020 norms
+        Fall Math RIT percentile bands · Grades 3–8 · Numbers show national average (50th percentile) · Source: NWEA 2025 norms
       </figcaption>
     </figure>
   )
@@ -161,20 +162,20 @@ export default function NweaRitCalculatorPage() {
         <header>
           <h1 className="text-3xl font-bold text-[#1d1d1f] tracking-tight">NWEA MAP RIT Score Calculator</h1>
           <p className="text-[#6e6e73] mt-2 leading-relaxed">
-            Enter your child&rsquo;s grade and Fall Math RIT score to see which percentile band it falls in and
-            whether it&rsquo;s above or below the national average for the grade.
+            Enter your child&rsquo;s RIT score, grade and test season to see whether it is above or below the
+            national average for the grade.
           </p>
           <div className="mt-3">
             <AuthorByline />
           </div>
         </header>
 
-        <NweaRitCalculator />
+        <MapPercentileCalculator />
 
         {/* Grade benchmark chart */}
         <section className="space-y-2">
           <h2 className="text-lg font-bold text-[#1d1d1f]">Fall Math RIT benchmarks by grade</h2>
-          <p className="text-sm text-[#6e6e73]">National averages and percentile bands — NWEA 2020 norms</p>
+          <p className="text-sm text-[#6e6e73]">National averages and percentile bands — NWEA 2025 norms</p>
           <MapRITChart rows={MATH_NORMS_G3_G8} />
         </section>
 
@@ -188,7 +189,10 @@ export default function NweaRitCalculatorPage() {
             the most useful signal is often <strong>growth</strong> over time rather than a single number.
           </p>
           <p className="text-sm text-[#3d3d3f] leading-relaxed">
-            For the full breakdown by grade and percentile, read{' '}
+            For every cut-off by grade, see the{' '}
+            <Link href="/blog/nwea-map-percentile-chart-2026" className="text-[#4F46E5] hover:underline font-medium">
+              NWEA MAP percentile chart
+            </Link>. For what the scores mean, read{' '}
             <Link href="/blog/nwea-map-scores-explained" className="text-[#4F46E5] hover:underline font-medium">
               NWEA MAP Scores Explained
             </Link>.
@@ -211,7 +215,7 @@ export default function NweaRitCalculatorPage() {
           <h2 className="text-lg font-bold text-[#1d1d1f]">Related MAP and gifted-testing guides</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {[
-              { href: '/blog/nwea-map-scores-explained', label: 'NWEA MAP RIT Scores by Grade — 2026 Charts', tag: 'Scores' },
+              { href: '/tools/map-scores-by-grade-level-2026', label: 'MAP Scores by Grade Level 2026: Fall, Winter & Spring', tag: 'Table' },
               { href: '/blog/cogat-scores-explained', label: 'CogAT Scores Explained: SAS, Percentile & Stanine', tag: 'CogAT' },
               { href: '/tools/map-percentile-calculator', label: 'MAP Percentile Calculator — Math & Reading', tag: 'Tool' },
               { href: '/blog/gifted-program-testing-guide', label: 'Gifted Program Testing: Complete Parent Guide', tag: 'Guide' },

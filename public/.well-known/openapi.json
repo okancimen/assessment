@@ -4,15 +4,8 @@
     "title": "Eduentry Data APIs",
     "description": "Machine-readable academic assessment norm data: NWEA MAP RIT benchmarks, GL Assessment CAT4 SAS bands, and CogAT SAS percentile tables. All endpoints are public, read-only, and cacheable.",
     "version": "2026-12-14",
-    "contact": {
-      "name": "Eduentry",
-      "url": "https://eduentry.com",
-      "email": "okan@cimen.net"
-    },
-    "license": {
-      "name": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    "contact": { "name": "Eduentry", "url": "https://eduentry.com", "email": "okan@cimen.net" },
+    "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" }
   },
   "servers": [
     { "url": "https://eduentry.com", "description": "Production" }
@@ -21,14 +14,17 @@
     "/api/data/map-norms": {
       "get": {
         "summary": "NWEA MAP RIT norms",
-        "description": "Returns fall MAP RIT percentile benchmarks (P25/P50/P75/P90) for Math and Reading across grades K–10, plus typical annual RIT growth by grade and gifted referral thresholds. Source: NWEA MAP Growth 2020 National Norms.",
+        "description": "Returns MAP RIT percentile benchmarks (P25/P50/P75/P90/P95) for Math, Reading and Language Usage by grade (K–12) in fall, winter and spring, plus average fall-to-spring RIT growth and gifted referral thresholds. Source: NWEA 2025 MAP Growth norms.",
         "operationId": "getMapNorms",
         "tags": ["assessment-norms"],
         "responses": {
           "200": {
             "description": "MAP norms payload",
             "headers": {
-              "Cache-Control": { "schema": { "type": "string" }, "example": "public, max-age=86400, stale-while-revalidate=604800" }
+              "Cache-Control": {
+                "schema": { "type": "string" },
+                "example": "public, max-age=86400, stale-while-revalidate=604800"
+              }
             },
             "content": {
               "application/json": {
@@ -43,7 +39,8 @@
                         "cite_as": { "type": "string" },
                         "canonical": { "type": "string", "format": "uri" },
                         "calculator": { "type": "string", "format": "uri" },
-                        "last_updated": { "type": "string", "format": "date" }
+                        "last_updated": { "type": "string", "format": "date" },
+                        "source_url": { "type": "string", "format": "uri" }
                       }
                     },
                     "gifted_thresholds": {
@@ -54,39 +51,32 @@
                         "highly_selective_percentile": { "type": "integer" }
                       }
                     },
-                    "math_fall": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "grade": { "type": "string" },
-                          "p25": { "type": "integer" },
-                          "p50": { "type": "integer" },
-                          "p75": { "type": "integer" },
-                          "p90": { "type": "integer" }
-                        }
-                      }
-                    },
-                    "reading_fall": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "grade": { "type": "string" },
-                          "p25": { "type": "integer" },
-                          "p50": { "type": "integer" },
-                          "p75": { "type": "integer" },
-                          "p90": { "type": "integer" }
-                        }
-                      }
-                    },
+                    "math_fall": { "$ref": "#/components/schemas/MapNormTable" },
+                    "math_winter": { "$ref": "#/components/schemas/MapNormTable" },
+                    "math_spring": { "$ref": "#/components/schemas/MapNormTable" },
+                    "reading_fall": { "$ref": "#/components/schemas/MapNormTable" },
+                    "reading_winter": { "$ref": "#/components/schemas/MapNormTable" },
+                    "reading_spring": { "$ref": "#/components/schemas/MapNormTable" },
+                    "language_usage_fall": { "$ref": "#/components/schemas/MapNormTable" },
+                    "language_usage_winter": { "$ref": "#/components/schemas/MapNormTable" },
+                    "language_usage_spring": { "$ref": "#/components/schemas/MapNormTable" },
                     "typical_annual_growth_math": {
                       "type": "array",
                       "items": {
                         "type": "object",
                         "properties": {
                           "grade": { "type": "string" },
-                          "rit_growth": { "type": "integer" }
+                          "rit_growth": { "type": "number" }
+                        }
+                      }
+                    },
+                    "typical_annual_growth_reading": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "grade": { "type": "string" },
+                          "rit_growth": { "type": "number" }
                         }
                       }
                     }
@@ -108,7 +98,10 @@
           "200": {
             "description": "CAT4 norms payload",
             "headers": {
-              "Cache-Control": { "schema": { "type": "string" }, "example": "public, max-age=86400, stale-while-revalidate=604800" }
+              "Cache-Control": {
+                "schema": { "type": "string" },
+                "example": "public, max-age=86400, stale-while-revalidate=604800"
+              }
             },
             "content": {
               "application/json": {
@@ -168,7 +161,10 @@
           "200": {
             "description": "CogAT norms payload",
             "headers": {
-              "Cache-Control": { "schema": { "type": "string" }, "example": "public, max-age=86400, stale-while-revalidate=604800" }
+              "Cache-Control": {
+                "schema": { "type": "string" },
+                "example": "public, max-age=86400, stale-while-revalidate=604800"
+              }
             },
             "content": {
               "application/json": {
@@ -228,9 +224,24 @@
     }
   },
   "tags": [
-    {
-      "name": "assessment-norms",
-      "description": "Standardised academic assessment norm data for children aged 5–18"
+    { "name": "assessment-norms", "description": "Standardised academic assessment norm data for children aged 5–18" }
+  ],
+  "components": {
+    "schemas": {
+      "MapNormTable": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "grade": { "type": "string" },
+            "p25": { "type": "integer" },
+            "p50": { "type": "integer" },
+            "p75": { "type": "integer" },
+            "p90": { "type": "integer" },
+            "p95": { "type": "integer" }
+          }
+        }
+      }
     }
-  ]
+  }
 }

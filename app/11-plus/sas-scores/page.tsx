@@ -8,9 +8,9 @@ import { REVIEWER_SCHEMA, ReviewedByStamp } from '@/components/blog/ReviewedBy'
 const URL = 'https://eduentry.com/11-plus/sas-scores'
 
 export const metadata: Metadata = {
-  title: '11+ SAS Scores Explained 2026: What 111, 115, 121 and 130 Actually Mean',
+  title: { absolute: '11+ SAS Scores Explained: What 111, 115 and 121 Mean' },
   description:
-    '11+ SAS 111 = 75th percentile; 115 = 84th; 121 = 91st; 130 = 98th. Full SAS-to-percentile table, what Kent / Bucks / London grammar schools require, and why GL and CEM scores differ.',
+    '11+ SAS 111 is about the 75th percentile, 115 the 84th, 121 the 91st and 130 the 98th. Full table, plus what Kent, Bucks and London schools require.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

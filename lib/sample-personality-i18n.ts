@@ -65,9 +65,9 @@ export const SAMPLE_PERSONALITY_I18N: Record<SampleLocale, SamplePersonalityCont
       'Free, about 5 minutes, no account needed. You’ll see their top strengths, growth areas, and a personalised AI summary.',
     closingCtaLabel: 'Start free assessment →',
     academicSampleLabel: 'See the academic sample report',
-    metaTitle: 'Sample Personality Report — VIA Character Strengths | Eduentry',
+    metaTitle: 'Sample Character Strengths Report (VIA)',
     metaDescription:
-      'See exactly what Eduentry’s free character-strengths report looks like before you start — a fictional sample across all 24 VIA traits, 6 virtues, radar chart, peer comparison, and an AI summary.',
+      'See what the free character strengths report looks like before you start: all 24 VIA traits, 6 virtues, peer comparison and an AI summary.',
     aiSummary: `Maya leads with a bright, questioning mind. Her strongest traits — curiosity, kindness, and creativity — paint the picture of a child who is energised by discovering how things work and quick to bring others along with her. This combination is a real asset: she is the kind of learner who asks "why" one more time than her peers, and the kind of friend who notices when someone is left out.
 
 Her curiosity (4.8/5) is well above the average for her age group, and it pairs naturally with her creativity (4.6/5) — she doesn’t just want to understand things, she wants to make something new with what she learns. Channelled well, this is the engine behind strong writing, inventive problem-solving, and a genuine love of projects. Her kindness (4.7/5) means she tends to use these strengths in the service of others.
@@ -89,9 +89,9 @@ A few simple habits tend to help children with this profile: breaking a project 
       'Ücretsiz, yaklaşık 5 dakika, hesap gerekmez. En güçlü yönlerini, gelişim alanlarını ve kişiselleştirilmiş bir yapay zeka özetini göreceksiniz.',
     closingCtaLabel: 'Ücretsiz değerlendirmeyi başlat →',
     academicSampleLabel: 'Akademik örnek raporu görün',
-    metaTitle: 'Örnek Kişilik Raporu — VIA Karakter Güçleri | Eduentry',
+    metaTitle: 'Örnek Kişilik Raporu: VIA Karakter Güçleri',
     metaDescription:
-      'Başlamadan önce Eduentry’nin ücretsiz karakter güçleri raporunun nasıl göründüğünü görün — 24 VIA özelliği, 6 erdem, radar grafiği, akran karşılaştırması ve yapay zeka özeti.',
+      'Ücretsiz karakter güçleri raporunun nasıl göründüğünü görün: 24 VIA özelliği, 6 erdem, akran karşılaştırması ve yapay zeka özeti.',
     aiSummary: `Maya, meraklı ve sorgulayan bir zihinle öne çıkıyor. En güçlü özellikleri — merak, nezaket ve yaratıcılık — bir şeylerin nasıl işlediğini keşfetmekten enerji alan ve başkalarını da peşinden sürükleyen bir çocuk tablosu çiziyor. Bu bileşim gerçek bir avantajdır.
 
 Maya’nın merakı (4.8/5) yaş grubunun ortalamasının oldukça üzerinde ve yaratıcılığıyla (4.6/5) doğal olarak örtüşüyor — sadece bir şeyleri anlamak değil, öğrendikleriyle yeni bir şey yaratmak istiyor. Nezaketi (4.7/5), bu güçlü yönleri başkalarının yararına kullandığı anlamına gelir.
@@ -113,9 +113,9 @@ Bu profildeki çocuklara birkaç basit alışkanlık yardımcı olur: bir projey
       'Gratis, unos 5 minutos, sin necesidad de cuenta. Verás sus principales fortalezas, áreas de crecimiento y un resumen personalizado con IA.',
     closingCtaLabel: 'Empezar evaluación gratuita →',
     academicSampleLabel: 'Ver el informe académico de ejemplo',
-    metaTitle: 'Informe de Personalidad de Ejemplo — Fortalezas de Carácter VIA | Eduentry',
+    metaTitle: 'Informe de Personalidad de Ejemplo (VIA)',
     metaDescription:
-      'Mira cómo es el informe gratuito de fortalezas de carácter de Eduentry antes de empezar — un ejemplo con los 24 rasgos VIA, 6 virtudes, gráfico radar, comparación con pares y un resumen con IA.',
+      'Mira cómo es el informe gratuito de fortalezas de carácter: los 24 rasgos VIA, 6 virtudes, comparación con pares y un resumen con IA.',
     aiSummary: `Maya destaca por una mente brillante y curiosa. Sus rasgos más fuertes — curiosidad, amabilidad y creatividad — dibujan a una niña que se entusiasma descubriendo cómo funcionan las cosas y que rápidamente lleva a los demás consigo. Esta combinación es una verdadera ventaja.
 
 Su curiosidad (4.8/5) está muy por encima de la media de su grupo de edad y se combina de forma natural con su creatividad (4.6/5): no solo quiere entender las cosas, quiere crear algo nuevo con lo que aprende. Su amabilidad (4.7/5) significa que suele poner estas fortalezas al servicio de los demás.
@@ -137,9 +137,9 @@ Algunos hábitos sencillos ayudan a los niños con este perfil: dividir un proye
       'Gratuit, environ 5 minutes, sans compte. Vous verrez ses principales forces, ses axes de progrès et un résumé personnalisé par IA.',
     closingCtaLabel: 'Commencer l’évaluation gratuite →',
     academicSampleLabel: 'Voir le rapport académique exemple',
-    metaTitle: 'Rapport de Personnalité Exemple — Forces de Caractère VIA | Eduentry',
+    metaTitle: 'Exemple de Rapport de Personnalité (VIA)',
     metaDescription:
-      'Découvrez à quoi ressemble le rapport gratuit des forces de caractère d’Eduentry avant de commencer — un exemple sur les 24 traits VIA, 6 vertus, graphique radar, comparaison aux pairs et résumé IA.',
+      'À quoi ressemble le rapport gratuit des forces de caractère : les 24 traits VIA, 6 vertus, comparaison aux pairs et résumé par IA.',
     aiSummary: `Maya se distingue par un esprit vif et curieux. Ses traits les plus forts — curiosité, gentillesse et créativité — dessinent une enfant qui s’énergise en découvrant comment les choses fonctionnent et qui entraîne volontiers les autres avec elle. Cette combinaison est un vrai atout.
 
 Sa curiosité (4,8/5) est bien au-dessus de la moyenne de son âge et s’associe naturellement à sa créativité (4,6/5) : elle ne veut pas seulement comprendre, elle veut créer quelque chose de nouveau avec ce qu’elle apprend. Sa gentillesse (4,7/5) fait qu’elle met souvent ces forces au service des autres.
@@ -161,7 +161,7 @@ Quelques habitudes simples aident les enfants à ce profil : découper un projet
       'مجانًا، حوالي 5 دقائق، دون حاجة لحساب. سترى أبرز نقاط قوته ومجالات نموه وملخصًا مخصصًا بالذكاء الاصطناعي.',
     closingCtaLabel: 'ابدأ التقييم المجاني →',
     academicSampleLabel: 'اطلع على التقرير الأكاديمي النموذجي',
-    metaTitle: 'تقرير شخصية نموذجي — نقاط القوة الشخصية VIA | Eduentry',
+    metaTitle: 'تقرير شخصية نموذجي: نقاط القوة VIA',
     metaDescription:
       'شاهد شكل تقرير نقاط القوة المجاني من Eduentry قبل أن تبدأ — نموذج عبر سمات VIA الـ 24، 6 فضائل، مخطط رادار، مقارنة بالأقران وملخص بالذكاء الاصطناعي.',
     aiSummary: `تتميز مايا بعقل متوقد وفضولي. سماتها الأقوى — الفضول واللطف والإبداع — ترسم صورة طفلة تستمد طاقتها من اكتشاف كيف تعمل الأشياء وتأخذ الآخرين معها. هذا المزيج ميزة حقيقية.
@@ -185,9 +185,9 @@ Quelques habitudes simples aident les enfants à ce profil : découper un projet
       'Бесплатно, около 5 минут, без регистрации. Вы увидите его главные сильные стороны, зоны роста и персональное резюме от ИИ.',
     closingCtaLabel: 'Начать бесплатную оценку →',
     academicSampleLabel: 'Смотреть академический пример отчёта',
-    metaTitle: 'Пример отчёта о личности — сильные стороны характера VIA | Eduentry',
+    metaTitle: 'Пример отчёта о личности ребёнка (VIA)',
     metaDescription:
-      'Посмотрите, как выглядит бесплатный отчёт Eduentry о сильных сторонах характера — пример по всем 24 чертам VIA, 6 добродетелей, диаграмма-радар, сравнение со сверстниками и резюме от ИИ.',
+      'Как выглядит бесплатный отчёт о сильных сторонах характера: 24 черты VIA, 6 добродетелей, сравнение со сверстниками и резюме от ИИ.',
     aiSummary: `Майя выделяется ярким, пытливым умом. Её самые сильные черты — любознательность, доброта и творчество — рисуют ребёнка, который заряжается энергией, открывая, как устроен мир, и легко увлекает других. Это сочетание — настоящее преимущество.
 
 Её любознательность (4.8/5) заметно выше среднего для её возраста и естественно сочетается с творчеством (4.6/5): она хочет не просто понять, а создать новое из того, что узнала. Доброта (4.7/5) означает, что она часто направляет эти сильные стороны на помощь другим.
@@ -209,7 +209,7 @@ Quelques habitudes simples aident les enfants à ce profil : découper un projet
       '免费，约5分钟，无需账户。您将看到他们的核心优势、成长领域以及个性化的AI摘要。',
     closingCtaLabel: '开始免费测评 →',
     academicSampleLabel: '查看学术示例报告',
-    metaTitle: '性格示例报告 — VIA品格优势 | Eduentry',
+    metaTitle: '性格示例报告：VIA品格优势',
     metaDescription:
       '开始前先看看Eduentry免费品格优势报告的样子 — 涵盖全部24项VIA特质、6大美德、雷达图、同龄对比和AI摘要。',
     aiSummary: `Maya 拥有聪慧、爱探究的头脑。她最突出的特质 — 好奇心、善良和创造力 — 勾勒出一个因探索事物运作方式而充满活力、并乐于带动他人的孩子。这种组合是真正的优势。

@@ -9,7 +9,7 @@ const BASE = 'https://eduentry.com'
 const CANONICAL = `${BASE}/non-verbal-reasoning-test`
 
 export const metadata: Metadata = {
-  title: 'Free Non-Verbal Reasoning Test Online | Eduentry',
+  title: { absolute: 'Free Non-Verbal Reasoning Test Online | Eduentry' },
   description:
     'Free non-verbal reasoning test, ages 6–18. Patterns, matrices, sequences and spatial reasoning. Instant SAS score (mean 100, SD 15) and UK percentile rank.',
   keywords:

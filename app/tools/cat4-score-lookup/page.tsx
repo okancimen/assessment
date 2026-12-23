@@ -10,9 +10,9 @@ import { REVIEWER_SCHEMA, ReviewedByStamp, ReviewedByBox } from '@/components/bl
 const URL = 'https://eduentry.com/tools/cat4-score-lookup'
 
 export const metadata: Metadata = {
-  title: 'CAT4 Score Lookup: SAS to Stanine & Percentile Calculator 2026',
+  title: { absolute: 'CAT4 Score Lookup: SAS to Stanine & Percentile | Eduentry' },
   description:
-    'Enter your child\'s CAT4 Composite SAS to instantly see their Stanine (1–9), national percentile, and what it means for school placement and gifted programmes in the UK and UAE.',
+    'Enter a CAT4 SAS to see the stanine (1–9), the national percentile and what it means for school placement and gifted programmes in the UK and UAE.',
   keywords: 'CAT4 score lookup, CAT4 SAS stanine calculator, CAT4 percentile, CAT4 score meaning, GL Assessment CAT4 results, UAE CAT4 gifted',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },

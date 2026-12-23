@@ -2,6 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { US_CONTENT } from './content-us'
+import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit } from '@/lib/nwea-rit-data'
 
 export const AR_CONTENT: Record<string, React.ReactNode> = {
 
@@ -1601,7 +1602,7 @@ export const AR_CONTENT: Record<string, React.ReactNode> = {
           الدرجة التي يُنتجها MAP Growth تُسمّى درجة RIT (اختصار Rasch Unit). ليست نسبةً مئويةً، وليست مكافئًا لمستوى الصف. إنها موقع على مقياس متساوي الأبعاد يمتد عبر كامل المنهج من الروضة حتى الثانوي — نفس المقياس من الروضة حتى الصف الثاني عشر.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          طفل في الروضة يبدأ عادةً بدرجة RIT في الرياضيات تتراوح بين 140 و150. بنهاية الصف الخامس، يكون المتوسط حول 210-215. وبنهاية الصف العاشر، يتراوح بين 220 و225. المقياس مستمر ومتسق: درجة RIT 210 في الرياضيات تعني نفس المستوى المعرفي بغضّ النظر عن الصف الدراسي لصاحبها.
+          طفل في الروضة يبدأ عادةً بدرجة RIT في الرياضيات متوسطها {mathRit('K', 50)}. بنهاية الصف الخامس، يكون المتوسط {mathRit(5, 50, 'spring')}. وبنهاية الصف العاشر، يبلغ {mathRit(10, 50, 'spring')}. المقياس مستمر ومتسق: درجة RIT 210 في الرياضيات تعني نفس المستوى المعرفي بغضّ النظر عن الصف الدراسي لصاحبها.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           الأهمية الكبرى لهذا: يمكنك مقارنة درجة طفلك الآن بدرجته في اختبار سابق، وترى بوضوح مقدار التقدم الفعلي — وليس فقط ما إذا كان فوق أو دون المتوسط. للتحقق من درجة بعينها بسرعة، استخدم{' '}
@@ -1621,14 +1622,14 @@ export const AR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['الروضة', '144', '154', '139', '150'],
-                ['الصف 1', '163', '173', '158', '170'],
-                ['الصف 2', '178', '188', '169', '181'],
-                ['الصف 3', '188', '199', '177', '191'],
-                ['الصف 4', '197', '208', '185', '199'],
-                ['الصف 5', '205', '216', '191', '206'],
-                ['الصف 6', '211', '222', '197', '212'],
-                ['الصف 7', '215', '226', '201', '217'],
+                ['الروضة', ...fallAverageAnd75thCells('K')],
+                ['الصف 1', ...fallAverageAnd75thCells('1')],
+                ['الصف 2', ...fallAverageAnd75thCells('2')],
+                ['الصف 3', ...fallAverageAnd75thCells('3')],
+                ['الصف 4', ...fallAverageAnd75thCells('4')],
+                ['الصف 5', ...fallAverageAnd75thCells('5')],
+                ['الصف 6', ...fallAverageAnd75thCells('6')],
+                ['الصف 7', ...fallAverageAnd75thCells('7')],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
@@ -1640,7 +1641,7 @@ export const AR_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500">المصدر: معايير MAP Growth الوطنية لعام 2020 — NWEA.</p>
+        <p className="text-sm text-gray-500">المصدر: <a href={MAP_NORMS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="hover:underline">معايير MAP Growth الوطنية لعام 2025 — NWEA</a>.</p>
       </section>
 
       <section dir="rtl">

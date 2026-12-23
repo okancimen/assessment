@@ -10,9 +10,9 @@ import { REVIEWER_SCHEMA, ReviewedByStamp, ReviewedByBox } from '@/components/bl
 const URL = 'https://eduentry.com/tools/pisa-score-lookup'
 
 export const metadata: Metadata = {
-  title: 'PISA Score Lookup: Proficiency Level & Country Comparison Tool 2026',
+  title: { absolute: 'PISA Score Lookup: Level & Country Comparison | Eduentry' },
   description:
-    'Enter a PISA score to see the proficiency level (1–6), what it means, and how it compares to country averages from PISA 2022. Covers Reading, Mathematics, and Science.',
+    'Enter a PISA score to see its proficiency level and how it compares with country averages in Reading, Mathematics and Science (PISA 2022).',
   keywords: 'PISA score lookup, PISA proficiency level calculator, PISA score meaning, PISA 2022 results, OECD PISA levels explained, PISA country comparison',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },

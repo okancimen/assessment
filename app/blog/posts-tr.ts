@@ -1,4 +1,5 @@
 import type { BlogPostMeta } from './posts'
+import { mathRit, readingRit } from '../../lib/nwea-rit-data'
 
 export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
@@ -286,7 +287,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
     slug: 'a-level-programlari-nedir',
     title: 'A Level Programları Nedir? GCSE Farkı, Ders Seçimi ve Türk Öğrenciler İçin Rehber',
-    shortTitle: 'A Level Programları Nedir? GCSE, Üniversite ve Türkiye Denkliği',
+    shortTitle: 'A Level Nedir? GCSE, Üniversite ve Türkiye Denkliği',
     description:
       'A Level nedir, hangi programlar var? İngiltere\'de 16–18 yaş için üniversite hazırlık programı: GCSE farkı, ders seçimi, puan sistemi ve Türkiye YÖK denkliği.',
     tldr: 'A-Level, İngiltere\'de 16–18 yaş arası öğrencilerin üniversite öncesinde aldığı iki yıllık bir yeterlilik programıdır. Öğrenciler tipik olarak 3 veya 4 ders seçer; her ders bağımsız sınav ve değerlendirmelerle belirlenir. Önde gelen sınav kurulları Cambridge, Edexcel ve OCR\'dır.',
@@ -339,7 +340,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
     slug: 'dubai-egitim-sistemi-rehberi',
     title: 'Dubai\'de Lise ve Eğitim Sistemi: Türk Aileler için Kapsamlı Rehber',
-    shortTitle: 'Dubai Eğitim Sistemi 2026: Okul Seçimi, Müfredatlar ve Maliyetler',
+    shortTitle: 'Dubai Eğitim Sistemi 2026: Okullar, Müfredat, Maliyet',
     description:
       'Dubai eğitim sistemi nasıl çalışır? KHDA derecelendirmesi, İngiliz/IB/Amerikan müfredatları, yıllık okul ücretleri ve expatriate Türk aileler için okul seçimi rehberi.',
     tldr: 'Dubai okulları KHDA tarafından 5 kademede derecelendiriliyor: Outstanding (Üstün), Very Good (Çok İyi), Good (İyi), Acceptable (Kabul Edilebilir) ve Weak (Zayıf). Şehirde Britanya, Amerikan, IB ve Fransız müfredatı dahil 200\'den fazla farklı müfredat sunan özel okul bulunuyor.',
@@ -381,7 +382,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     slug: 'cocugunuz-dunyada-nerede-duruyor',
     contentSlug: 'how-does-your-child-compare-globally',
     title: 'Çocuğunuz Dünya Genelinde Nerede Duruyor? Uluslararası Akademik Kıyaslama Rehberi',
-    shortTitle: 'Çocuğunuzun Akademik Seviyesi Dünyada Nerede? Ücretsiz Uluslararası Kıyaslama',
+    shortTitle: 'Çocuğunuzun Akademik Seviyesi Dünyada Nerede?',
     description:
       'Çocuğunuzun sınıf sıralamasını değil, küresel yüzdeliğini öğrenin. PISA 2025 verileriyle Türkiye, Singapur, İngiltere ve OECD ortalaması kıyası.',
     tldr: 'OECD PISA matematik ortalaması 472 puandır. Türkiye, PISA 2022\'de matematikte 453 puan alarak OECD ortalamasının altında kaldı. Singapur (575 puan) ile Türkiye arasındaki yaklaşık 120 puanlık fark, yaklaşık 3 yıllık okul eğitimine karşılık geliyor.',
@@ -546,7 +547,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
     slug: 'staj-icin-cv-nasil-yazilir',
     title: 'Staj İçin CV Nasıl Yazılır: 16-18 Yaş Öğrencileri için Adım Adım Rehber',
-    shortTitle: 'Staj İçin CV Nasıl Yazılır: Şablon ve Örnekler — Lise Öğrencisi Rehberi 2026',
+    shortTitle: 'Staj İçin CV Nasıl Yazılır? Şablon ve Örnekler (2026)',
     description: 'Staj CV\'si (16–18 yaş): öğrenim, ilgili dersler, yetkinlikler, öğretmen referansı — tek sayfa yeterli. Deneyim olmadan hangi başlıklar kullanılır, sık yapılan 3 hata ve örnek şablon.',
     tldr: 'Staj başvurusu için hazırlanan CV şu bölümleri içermelidir: iletişim bilgileri, öğrenim (okul, sınıf, not ortalaması), ilgili dersler veya projeler, yetkinlikler (diller, yazılımlar) ve referans olarak gösterilebilecek öğretmenler. İş deneyimi olmayan lise öğrencileri için tek sayfalık bir CV en etkili format olmaya devam ediyor.',
 
@@ -697,7 +698,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
     slug: 'pisa-2025-turkiye-sonuclari-kacinci-sirada',
     title: 'PISA 2025 Türkiye Sonuçları: Türkiye Kaçıncı Sırada?',
-    shortTitle: 'PISA 2025 Türkiye: Kaçıncı Sırada, Puan Tablosu ve Çıkarımlar',
+    shortTitle: 'PISA 2025 Türkiye Kaçıncı Sırada? Puan Tablosu',
     description: 'Türkiye PISA 2025\'te matematik 463 ile 81 ülke arasında ~36. sırada. Okuma 479 ile OECD ortalamasını geçti. Tam ülke sıralaması, Türkiye\'nin 2000\'den bu yana yolculuğu ve çocuğunuz için pratik çıkarımlar.',
     tldr: 'Türkiye, PISA 2025\'te matematik alanında 81 ülke arasında yaklaşık 36. sıradadır (463 puan, OECD ortalaması 472). Okuma alanında ise 479 puanla OECD ortalamasının (476) üzerine çıktı. Fen bilimlerinde 2022\'ye göre iyileşme kaydeden az sayıdaki ülkeden biridir. Matematikte Singapur (575) ile aradaki 112 puanlık fark yaklaşık beş yıllık öğrenme avantajına karşılık gelir.',
 
@@ -967,7 +968,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
     slug: 'pisa-nedir-is-hayatini-sekillendiren-sinav',
     title: 'PISA 2025 Türkiye Sıralaması: Matematik ve Okuma Kariyeri Nasıl Etkiler?',
-    shortTitle: 'PISA 2025 Türkiye Sıralaması: Çocuğunuzun Kariyerini Nasıl Etkiler?',
+    shortTitle: 'PISA Nedir? 2025 Türkiye Sıralaması ve Kariyere Etkisi',
     description:
       'Türkiye PISA 2025: okuma 479 ile 81 ülke arasında üst yarıda, OECD ort. 476. Matematik 463 (OECD: 472). PISA\'nın ölçtüğü sayısal muhakeme ve okuma becerileri gelecekteki kariyer fırsatlarını nasıl şekillendiriyor — verilerle.',
     tldr: 'PISA, OECD\'nin her üç yılda bir 91 ülkede 15 yaşındaki öğrencilere uyguladığı bir değerlendirme programıdır. Matematik, okuma ve fen bilimlerini ölçer; OECD ortalaması yaklaşık 472–476 puan civarındadır. PISA\'nın ölçtüğü beceriler — sayısal muhakeme, okuduğunu anlama ve problem çözme — günümüz iş dünyasının en çok aradığı yetkinliklerle örtüşüyor.',
@@ -1034,7 +1035,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     slug: 'uluslararasi-staj-programlari',
     contentSlug: 'international-internship-programs-tr',
     title: 'Yurtdışı Staj 2026: Erasmus+, AIESEC, IAESTE — Türk Öğrenciler İçin Tam Rehber',
-    shortTitle: 'Yurtdışı Staj 2026: Erasmus+, AIESEC, IAESTE ve Başvuru Rehberi',
+    shortTitle: 'Yurtdışı Staj 2026: Erasmus+, AIESEC, IAESTE Başvurusu',
     description:
       'Yurtdışı staj 2026: Erasmus+ (Avrupa hibeleri), AIESEC (küresel değişim), IAESTE (fen-mühendislik). Başvurular 6–12 ay öncesinden yapılır — lise ve üniversite öğrencileri için şartlar ve takvim.',
     tldr: 'Yurtdışı staj için başlıca fırsatlar: AIESEC (öğrenci liderliğinde küresel staj değişimi), Erasmus+ (Avrupa çalışma yerleştirme hibeleri), IAESTE (fen ve mühendislikte uluslararası değişim), Microsoft TEALS, Google STEP ve Amazon Future Engineer gibi çok uluslu şirket programları. Başvurular genellikle 6–12 ay öncesinden yapılır.',
@@ -1088,7 +1089,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     slug: 'cocugunuzun-guclu-zayif-yonleri-liseye-hazirlik',
     contentSlug: 'understanding-child-strengths-weaknesses-high-school',
     title: 'Çocuğun Güçlü ve Zayıf Yönleri Nelerdir? Lise Hazırlığı İçin Bilişsel Profil Rehberi',
-    shortTitle: 'Lise Hazırlığı: Çocuğunuzun Güçlü ve Zayıf Yönlerini Bilişsel Testle Belirleyin',
+    shortTitle: 'Lise Hazırlığı: Çocuğunuzun Güçlü ve Zayıf Yönleri',
     description:
       'Çocuğun güçlü ve zayıf yönleri ücretsiz adaptif testle belirlenir — okul notları değil. Sözel, sayısal ve uzamsal alanlarda lise hazırlığı için bilişsel profil.',
     tldr: 'Okul notları, öğrencilerin sınıf içindeki göreli başarısını ölçer — ancak altta yatan bilişsel profili ortaya koymaz. Sözel akıl yürütme, sayısal yetenek, çalışan bellek ve uzamsal beceri alanlarındaki güçlü ve zayıf yönleri lise öncesinde belirlemek, ebeveynlere ve öğretmenlere belirsiz bir karne yerine somut bir yol haritası sunar.',
@@ -1296,7 +1297,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     slug: 'cocugunuzun-guclu-yonlerini-ucretsiz-test-ile-kesfet',
     contentSlug: 'discover-child-strengths-free-academic-test',
     title: 'Çocuğunuzun Güçlü Yönleri: Ücretsiz Akademik Test — 1 Saatte Sonuç',
-    shortTitle: 'Çocuğunuzun Akademik Güçlü Yönleri: Ücretsiz Adaptif Test — Sözel, Sayısal, Uzamsal',
+    shortTitle: 'Çocuğunuzun Akademik Güçlü Yönleri: Ücretsiz Test',
     description: 'Ücretsiz adaptif test: sözel, sayısal ve görsel-uzamsal zekayı ayrı ayrı ölçer — 1 saatte uluslararası yüzdelik dilim raporu. Karne notları potansiyeli göstermez; bu test gösterir. 6–16 yaş.',
     tldr: 'Sözel akıl yürütme, sayısal muhakeme ve görsel-uzamsal düşünmeyi bağımsız olarak ölçen ücretsiz adaptif test — bir saat içinde uluslararası yüzdelik dilim raporu. CAT ve IRT metodolojisiyle, CAT4 ve NWEA MAP ile aynı bilimsel temel.',
     date: '2026-10-01',
@@ -1608,18 +1609,18 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     title: 'NWEA MAP Puanları Açıklandı: RIT Puanları Ne Anlama Gelir?',
     shortTitle: 'NWEA MAP Puanları 2026: Sınıfa Göre RIT Aralıkları',
     description: 'Sınıfa göre NWEA MAP RIT puanları: okuma, matematik ve fen için 2025–26 yüzdelikleri, sınıf ortalamaları ve üstün yetenek programı eşikleri.',
-    tldr: 'NWEA MAP Growth, yüzde doğru değil RIT (Rasch Birimi) ölçeği kullanır. Ulusal ortalama RIT puanı 3. Sınıf\'ta yaklaşık 188 ve 8. Sınıf\'ta yaklaşık 218\'dir. 5. Sınıf\'ta 95. yüzdelik yaklaşık RIT 216\'ya karşılık gelir; 99. yüzdelik ise yaklaşık RIT 230\'dur. Üstün yetenekli tanımlama programları genellikle seçiciliğe bağlı olarak 95–99. yüzdelikteki puanları gerektirir.',
+    tldr: `NWEA MAP Growth, yüzde doğru değil RIT (Rasch Birimi) ölçeği kullanır. Güz döneminde ulusal Matematik ortalaması 3. Sınıfta ${mathRit(3, 50)}, 8. Sınıfta ${mathRit(8, 50)} puandır. 5. Sınıfta 95. yüzdelik RIT ${mathRit(5, 95)}, 99. yüzdelik RIT ${mathRit(5, 99)} puana karşılık gelir. Üstün yetenekli tanımlama programları genellikle seçiciliğe bağlı olarak 95–99. yüzdelikteki puanları gerektirir.`,
     date: '2026-10-03',
-    dateModified: '2026-10-03',
+    dateModified: '2026-12-23',
     readTime: '8 dk okuma',
     tags: ['NWEA MAP', 'RIT Puanları', 'ABD Eğitimi', 'Üstün Yetenekli Programlar', 'Değerlendirme'],
     faqs: [
-      { q: 'NWEA MAP testinde RIT puanı nedir?', a: 'RIT (Rasch Birimi) puanı, K–12 müfredatının tamamını kapsayan sürekli eşit aralıklı bir ölçekteki konumdur. Yüzde puanından farklı olarak, aynı RIT puanı hangi sınıf düzeyinde olursa olsun aynı bilgi düzeyi anlamına gelir. Tipik bir anaokulu öğrencisi Matematikte yaklaşık RIT 144–150 ile başlar; ortalama 5. Sınıf öğrencisi yaklaşık 205\'tir.' },
-      { q: 'Çocuğumun sınıfı için iyi bir MAP puanı nedir?', a: 'Sonbahar MAP Matematik RIT ortalama puanları: 3. Sınıf ≈ 188, 4. Sınıf ≈ 197, 5. Sınıf ≈ 205, 6. Sınıf ≈ 211, 7. Sınıf ≈ 215. Sınıf ortalamasının 10+ puan üzerinde bir puan (yaklaşık 75. yüzdelik) güçlü kabul edilir. Ortalamanın 15+ puan üzerinde bir puan (yaklaşık 90. yüzdelik) pek çok bölgede üstün yetenekli değerlendirme yönlendirmesini tetikler.' },
+      { q: 'NWEA MAP testinde RIT puanı nedir?', a: `RIT (Rasch Birimi) puanı, K–12 müfredatının tamamını kapsayan sürekli eşit aralıklı bir ölçekteki konumdur. Yüzde puanından farklı olarak, aynı RIT puanı hangi sınıf düzeyinde olursa olsun aynı bilgi düzeyi anlamına gelir. Güz döneminde Matematik ortalaması anaokulunda RIT ${mathRit('K', 50)}, 5. Sınıfta ${mathRit(5, 50)} puandır.` },
+      { q: 'Çocuğumun sınıfı için iyi bir MAP puanı nedir?', a: `Sonbahar MAP Matematik RIT ortalama puanları: 3. Sınıf ${mathRit(3, 50)}, 4. Sınıf ${mathRit(4, 50)}, 5. Sınıf ${mathRit(5, 50)}, 6. Sınıf ${mathRit(6, 50)}, 7. Sınıf ${mathRit(7, 50)}. Sınıf ortalamasının yaklaşık 11 puan üzerinde bir puan (75. yüzdelik) güçlü kabul edilir. Ortalamanın yaklaşık 21 puan üzerinde bir puan (yaklaşık 90. yüzdelik) pek çok bölgede üstün yetenekli değerlendirme yönlendirmesini tetikler.` },
       { q: 'Hangi MAP puanı çocuğu üstün yetenekli programlara uygun kılar?', a: 'Üstün yetenekli yönlendirme için MAP kullanan çoğu bölge, çocuğun sınıfı için 90 veya 95. yüzdelikte değerlendirme başlatır. Bu yüzdeliklere karşılık gelen RIT puanı sınıfa göre değişir. Örneğin 4. Sınıf öğrencisinin Matematik RIT 215 puanı yaklaşık 90. yüzdeliğe karşılık gelir. Eşikler önemli ölçüde farklılık gösterdiğinden bölgenizin spesifik politikasını kontrol edin.' },
       { q: 'NWEA MAP testi ne sıklıkla verilir?', a: 'Çoğu okul MAP Growth testini yılda iki veya üç kez uygular — genellikle sonbahar, kış ve ilkbahar dönemlerinde. Bu, mevcut başarı düzeyinin yanı sıra zaman içindeki büyümeyi de takip etmeyi sağlar. Büyüme eğrisi (öğrencinin yılda kaç RIT puan kazandığı), akademik açıdan ileri öğrencileri belirlemede mutlak puandan çoğunlukla daha yararlı bir bilgidir.' },
       { q: 'RIT puanı ile yüzdelik arasındaki fark nedir?', a: 'RIT puanı mutlak bir ölçüdür — çocuğunuzun sınıfından bağımsız olarak K–12 bilgi sürekliliğinde nerede durduğunu gösterir. Yüzdelik ise göreli bir ölçüdür — çocuğunuzun RIT puanını okulun aynı dönemindeki aynı sınıftaki ulusal norm grubuyla karşılaştırır. Üstün yetenekli tanımlama için yüzdelik daha yaygın kullanılan ölçüttür.' },
-      { q: 'Büyüme takibi neden önemlidir?', a: 'MAP\'ın en değerli özelliklerinden biri büyüme takibidir. NWEA yalnızca durum için değil, büyüme için de normlar yayımlar. Tipik büyüme: K–2. Sınıf yılda yaklaşık 10–12 RIT puan; 3–5. Sınıf yılda yaklaşık 6–8 RIT puan; 6–8. Sınıf yılda yaklaşık 3–5 RIT puan. Bu normların üzerinde büyüyen bir çocuk hızlandırılmış büyüme göstermektedir.' },
+      { q: 'Büyüme takibi neden önemlidir?', a: 'MAP\'ın en değerli özelliklerinden biri büyüme takibidir. NWEA yalnızca durum için değil, büyüme için de normlar yayımlar. Matematikte güzden ilkbahara tipik büyüme: K–2. Sınıf yaklaşık 15–17 RIT puan; 3–5. Sınıf yaklaşık 10–15 RIT puan; 6–8. Sınıf yaklaşık 7–10 RIT puan. Bu normların üzerinde büyüyen bir çocuk hızlandırılmış büyüme göstermektedir.' },
       { q: 'Yüksek MAP puanı üstün yetenekli tanımlama için ne anlama gelir?', a: 'Pek çok bölgede yüksek MAP Growth puanı, üstün yetenekli yönlendirmeyi tetikleyen temel göstergelerden biridir. Yaygın eşikler bir veya daha fazla alanda 90 veya 95. yüzdeliktir. Çocuğunuzun MAP puanı bu eşiklerde veya üzerindeyse okuldan açıkça üstün yetenekli değerlendirme yönlendirmesi istemek yerinde olur.' },
       { q: 'Düşük MAP puanına ne yapmalıyım?', a: '25. yüzdeliğin altında MAP puanı veya normun önemli ölçüde altında büyüme eğrisi, çocuğunuzun ek akademik destek ihtiyacı olabileceğini gösterir. İlk adım, MAP sonucunun sınıf performansıyla tutarlı olup olmadığını anlamak için öğretmenle görüşmektir. MAP tek bir veri noktasıdır; sınıf performansı güçlüyse ama MAP puanları düşükse bu tutarsızlık incelenmeye değer.' },
       { q: 'MAP puanları Eduentry gibi uluslararası değerlendirmelerle nasıl karşılaştırılır?', a: 'MAP\'ın RIT ölçeği doğrudan uluslararası standartlaştırılmış puanlarla (ortalama 100, SD 15) karşılaştırılamaz çünkü farklı ölçüm sistemleri kullanırlar. Ancak ikisi de adaptif testleri ve IRT kalibrasyonunu kullanan psikometrik olarak sağlam değerlendirmelerdir. Uluslararası konumlandırma için Eduentry gibi uluslararası normlarla kıyaslayan değerlendirmeler daha doğrudan karşılaştırma sağlar.' },
@@ -2160,7 +2161,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     slug: 'dubai-lise-rehberi',
     contentSlug: 'dubai-high-school-gcse-ib-guide',
     title: 'Dubai\'de Lise Eğitimi: GCSE, A Level ve IB Rehberi — Türk Aileler İçin',
-    shortTitle: 'Dubai\'de Lise Eğitimi: GCSE mi, A Level mı, IB mi? 2026 Rehberi',
+    shortTitle: 'Dubai\'de Lise 2026: GCSE mi, A Level mı, IB mi?',
     description:
       'Dubai\'de lise hangi müfredatla okunmalı? GCSE + A Level vs IB Diploma karşılaştırması, KHDA Outstanding okullar, Türkiye ve UK üniversitelerine başvuru yolu — Dubai\'deki Türk aileler için.',
     tldr: 'Dubai\'de lise eğitimi KHDA lisanslı özel okullarda verilir. En yaygın müfredat İngiliz sistemidir (GCSE + A Level); ardından IB Diploma Programı ve Amerikan müfredatı gelir. A Level, UK ve uluslararası üniversiteler için; IB ise ABD ve Kanada dahil küresel seçenekler için güçlü bir temeldir.',
@@ -2206,10 +2207,10 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     title: 'MAP Testi Nedir? NWEA MAP Ölçeği, Türkiye\'deki Yeri ve PISA ile Karşılaştırması',
     shortTitle: 'MAP Testi Nedir? NWEA MAP Ölçeği ve PISA Karşılaştırması',
     description:
-      'MAP (NWEA MAP Growth) testi: 5. sınıf ortalaması mat RIT 208, okuma 196. 10. sınıf: mat 232, okuma 220. RIT puanı nasıl okunur, hangi uluslararası okullarda uygulanır, PISA ve CAT4\'ten farkı — Türkiye rehberi 2025–26.',
+      `MAP (NWEA MAP Growth) testi: 5. sınıf ortalaması mat RIT ${mathRit(5, 50)}, okuma ${readingRit(5, 50)}. 10. sınıf: mat ${mathRit(10, 50)}, okuma ${readingRit(10, 50)}. RIT puanı nasıl okunur, hangi uluslararası okullarda uygulanır, PISA ve CAT4\'ten farkı — Türkiye rehberi 2025–26.`,
     tldr: 'MAP (Measures of Academic Progress), NWEA\'nın geliştirdiği adaptif akademik değerlendirme sistemidir. RIT (Rasch Unit) puanlaması kullanır; her doğru yanıt bir sonraki soruyu zorlaştırır. 5 milyondan fazla öğrenciye normlanan sistem, öğrencinin gerçek öğrenme düzeyini sınıf ortalamasından bağımsız olarak ölçer. PISA ile aynı madde tepki teorisi (IRT) altyapısını paylaşır.',
     date: '2026-10-20',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-23',
     readTime: '9 dk okuma',
     tags: ['MAP Testi', 'NWEA MAP', 'Akademik Değerlendirme', 'Uluslararası Okul', 'RIT Puanı', 'Adaptif Test', 'Ebeveyn Rehberi'],
     faqs: [
@@ -2249,7 +2250,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     slug: 'cocuk-kisilik-degerlendirmesi-rehberi',
     contentSlug: 'child-personality-assessment-guide',
     title: 'Çocuk Kişilik Değerlendirmesi Nedir? VIA Karakter Güçleri Testi Rehberi',
-    shortTitle: 'Ücretsiz Çocuk Kişilik Testi: 24 VIA Karakter Özelliği Rehberi',
+    shortTitle: 'Ücretsiz Çocuk Kişilik Testi: 24 VIA Karakter Özelliği',
     description: '24 VIA karakter özelliğini 5 dakikada ücretsiz test edin (6–20 yaş). Çocuğunuzun imza güçleri, gelişim alanları ve yapay zeka destekli kişisel aktiviteler — anında sonuç, kayıt gerekmez.',
     tldr: 'Eduentry\'nin ücretsiz VIA destekli kişilik değerlendirmesi (6–20 yaş) 5 dakikada tamamlanır, çocuğunuzun ilk 5 İmza Gücünü ve 3 Gelişim Alanını belirler, yapay zeka destekli kişisel aktiviteler üretir. Hesap gerekmez.',
     date: '2026-10-23',
@@ -2432,9 +2433,10 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     contentSlug: 'is-my-child-on-grade-level',
     title: 'Çocuğum Sınıf Düzeyinde mi? Bunu Gerçekten Nasıl Öğrenirsiniz',
     shortTitle: 'Çocuğum Sınıf Düzeyinde mi? Gerçekten Nasıl Anlarız',
-    description: '"Sınıf düzeyi" sabit bir nokta değil, bir aralıktır. MAP Matematik ortalamaları: 3. sınıf = RIT 188, 4. sınıf = 197, 5. sınıf = 205. Sınıf sınıf kıyaslamalar, ileri/geride olma işaretleri ve ne yapmanız gerektiği.',
-    tldr: '"Sınıf düzeyi" sabit bir nokta değil, bir aralıktır. Çocuğunuz standart bir testte ulusal 25.–75. yüzdelik dilim arasında puan alıyorsa "sınıf düzeyindedir". MAP Matematik ulusal ortalaması 3. sınıfta yaklaşık RIT 188, 4. sınıfta 197, 5. sınıfta 205\'tir. Okul notları zayıf bir göstergedir — bir çocuk A alırken ulusal 50. yüzdelik dilimin altında olabilir. En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir.',
+    description: `"Sınıf düzeyi" sabit bir nokta değil, bir aralıktır. MAP Matematik ortalamaları: 3. sınıf = RIT ${mathRit(3, 50)}, 4. sınıf = ${mathRit(4, 50)}, 5. sınıf = ${mathRit(5, 50)}. Sınıf sınıf kıyaslamalar, ileri/geride olma işaretleri ve ne yapmanız gerektiği.`,
+    tldr: `"Sınıf düzeyi" sabit bir nokta değil, bir aralıktır. Çocuğunuz standart bir testte ulusal 25.–75. yüzdelik dilim arasında puan alıyorsa "sınıf düzeyindedir". MAP Matematik ulusal ortalaması güz döneminde 3. sınıfta RIT ${mathRit(3, 50)}, 4. sınıfta ${mathRit(4, 50)}, 5. sınıfta ${mathRit(5, 50)} puandır. Okul notları zayıf bir göstergedir — bir çocuk A alırken ulusal 50. yüzdelik dilimin altında olabilir. En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir.`,
     date: '2026-11-09',
+    dateModified: '2026-12-23',
     readTime: '8 dk okuma',
     tags: ['Sınıf Düzeyi', 'NWEA MAP', 'ABD Eğitimi', 'Akademik Değerlendirme', 'Çocuk Gelişimi'],
     faqs: [
@@ -2444,7 +2446,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Sınıf düzeyi için hangi MAP RIT puanı gerekir?',
-        a: 'Sınıf düzeyi = MAP\'ta ulusal 25.–75. yüzdelik dilim arasında puan almak. Matematik için (güz dönemi): 1. sınıf yaklaşık RIT 155–173; 3. sınıf 180–199; 5. sınıf 197–216; 7. sınıf 207–226. Okuma için: 3. sınıf yaklaşık 167–191; 5. sınıf 181–206; 7. sınıf 190–217. 25. yüzdelik dilimin altındaki bir puan çoğu okulda müdahale desteğini tetikler.',
+        a: `Sınıf düzeyi = MAP\'ta ulusal 25.–75. yüzdelik dilim arasında puan almak. Matematik için (güz dönemi): 1. sınıf RIT ${mathRit(1, 25)}–${mathRit(1, 75)}; 3. sınıf ${mathRit(3, 25)}–${mathRit(3, 75)}; 5. sınıf ${mathRit(5, 25)}–${mathRit(5, 75)}; 7. sınıf ${mathRit(7, 25)}–${mathRit(7, 75)}. Okuma için: 3. sınıf ${readingRit(3, 25)}–${readingRit(3, 75)}; 5. sınıf ${readingRit(5, 25)}–${readingRit(5, 75)}; 7. sınıf ${readingRit(7, 25)}–${readingRit(7, 75)}. 25. yüzdelik dilimin altındaki bir puan çoğu okulda müdahale desteğini tetikler.`,
       },
       {
         q: 'Bir çocuk bir derste sınıf düzeyinde olup diğerinde olmayabilir mi?',
@@ -2467,9 +2469,10 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     contentSlug: 'map-score-global-benchmark',
     title: 'Çocuğunuzun MAP Puanı Küresel Olarak Ne Anlama Gelir? ABD ve Uluslararası Karşılaştırma',
     shortTitle: 'MAP Puanı Küresel Bağlam: ABD ve Uluslararası Kıyaslama',
-    description: 'MAP puanları yalnızca ABD\'ye göre normlara dayanır. PISA 2022: ABD, OECD matematik ortalamasının 7 puan altında. Türkiye: Matematik 453, Okuma 479. ABD\'de 90. yüzdelik dilim (MAP RIT ≈ 225) küresel 75. yüzdelik dilime karşılık gelir.',
-    tldr: 'MAP Growth çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır — küresel akranlarıyla değil. PISA 2022 verileri ABD\'nin OECD ülkeleri arasında Matematik\'te 26. sırada yer aldığını ve OECD ortalamasının 7 puan altında kaldığını gösteriyor. ABD\'de 90. yüzdelik dilimde olan bir öğrenci (5. sınıf Matematik RIT ≈ 225) küresel ölçekte yaklaşık 75. yüzdelik dilime denk gelir. Türkiye\'nin PISA 2022 Matematik puanı 453\'tür — OECD ortalamasının altında. Çocuğunuz uluslararası üniversiteye veya küresel kariyere hedef koyuyorsa yalnızca ABD normları hikâyenin tamamını anlatmaz.',
+    description: `MAP puanları yalnızca ABD\'ye göre normlara dayanır. PISA 2022: ABD, OECD matematik ortalamasının 7 puan altında. Türkiye: Matematik 453, Okuma 479. ABD\'de 90. yüzdelik dilim (5. sınıf MAP RIT ${mathRit(5, 90)}) küresel 75. yüzdelik dilime karşılık gelir.`,
+    tldr: `MAP Growth çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır — küresel akranlarıyla değil. PISA 2022 verileri ABD\'nin OECD ülkeleri arasında Matematik\'te 26. sırada yer aldığını ve OECD ortalamasının 7 puan altında kaldığını gösteriyor. ABD\'de 90. yüzdelik dilimde olan bir öğrenci (5. sınıf Matematik RIT ${mathRit(5, 90)}) küresel ölçekte yaklaşık 75. yüzdelik dilime denk gelir. Türkiye\'nin PISA 2022 Matematik puanı 453\'tür — OECD ortalamasının altında. Çocuğunuz uluslararası üniversiteye veya küresel kariyere hedef koyuyorsa yalnızca ABD normları hikâyenin tamamını anlatmaz.`,
     date: '2026-11-09',
+    dateModified: '2026-12-23',
     readTime: '8 dk okuma',
     tags: ['NWEA MAP', 'PISA', 'Uluslararası Eğitim', 'Akademik Değerlendirme', 'ABD Eğitimi'],
     faqs: [
@@ -2483,7 +2486,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Hangi MAP RIT puanı uluslararası düzeyde rekabetçidir?',
-        a: 'Resmi bir MAP–PISA dönüşümü yoktur; ancak kabaca bir kılavuz olarak 5. sınıf Matematik için: ABD 50. yüzdelik dilim (RIT ≈ 205) uluslararası yaklaşık 43. yüzdelik dilime karşılık gelir. 90. yüzdelik dilim (RIT ≈ 225) ise uluslararası yaklaşık 75. yüzdelik dilime denk gelir. ABD 95. yüzdelik dilimin üzerindeki (RIT ≈ 230+) öğrenciler küresel ölçekte gerçekten rekabetçidir.',
+        a: `Resmi bir MAP–PISA dönüşümü yoktur; ancak kabaca bir kılavuz olarak 5. sınıf Matematik için: ABD 50. yüzdelik dilim (RIT ${mathRit(5, 50)}) uluslararası yaklaşık 43. yüzdelik dilime karşılık gelir. 90. yüzdelik dilim (RIT ${mathRit(5, 90)}) ise uluslararası yaklaşık 75. yüzdelik dilime denk gelir. ABD 95. yüzdelik dilimin üzerindeki (RIT ${mathRit(5, 95)}+) öğrenciler küresel ölçekte gerçekten rekabetçidir.`,
       },
     ],
     cta: {
@@ -2497,7 +2500,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     slug: 'cocuklar-icin-ucretsiz-cevrimici-akademik-degerlendirme',
     contentSlug: 'free-online-academic-assessment-children',
     title: 'Çocuklar İçin Ücretsiz Çevrimiçi Akademik Değerlendirme: Nelere Dikkat Edilmeli',
-    shortTitle: 'Ücretsiz Çevrimiçi Akademik Değerlendirme: Nelere Dikkat Edilmeli',
+    shortTitle: 'Ücretsiz Çevrimiçi Akademik Değerlendirme Rehberi',
     description: 'Çoğu ücretsiz çevrimiçi değerlendirme yalnızca matematik ve okumayı test eder — muhakemeyi atlayarak. Gerçek bir akademik değerlendirmenin neleri kapsadığı, kaçınılacak kırmızı bayraklar ve IRT uyarlanabilir testin nasıl işlediği.',
     tldr: '"Ücretsiz" çevrimiçi akademik değerlendirmelerin çoğu üç kriterden en az birinde başarısız olur: yalnızca matematik ve okumayı test ederler (muhakemeyi atlayarak), kendi kullanıcılarına kıyasla bir yüzdelik dilim bildirirler (normlara dayalı değil) ya da sabit yerine uyarlanabilir test kullanırlar. Anlamlı bir ücretsiz değerlendirme IRT uyarlanabilir teknoloji kullanır, müfredat derslerinin yanı sıra sözel ve sözel olmayan muhakemeyi de kapsar ve ulusal veya uluslararası norm grubuna göre sonuç bildirir.',
     date: '2026-11-09',
@@ -2603,15 +2606,16 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     contentSlug: 'good-academic-score-9-year-old',
     title: '9 Yaşında İyi Akademik Puan Nedir? Matematik, Okuma ve Muhakeme Kriterleri',
     shortTitle: '9 Yaşında İyi Akademik Puan: 3.–4. Sınıf Kıyaslamaları',
-    description: '9 yaşındaki bir çocuk genellikle 3.–4. sınıf aralığındadır. MAP Matematik ortalamaları: 3. sınıf = 188, 4. sınıf = 197. Üstün zekâ aralığı (90. yüzdelik dilim): 3. sınıf = 208, 4. sınıf = 217. Okuma ve muhakeme kıyaslamaları ve ek test ne zaman değerlendirilmeli.',
-    tldr: '9 yaşındaki bir çocuk genellikle 3.–4. sınıf aralığındadır. Ulusal MAP Matematik RIT ortalaması 3. sınıfta (güz) 188; 4. sınıfta 197\'dir. 3. sınıfta 208+ veya 4. sınıfta 217+ puan çocuğu ulusal 90. yüzdelik dilime yerleştirir — çoğu ABD bölgesinde üstün zekâ sevkinin eşiği. Okuma için: 3. sınıf ortalaması 177 (üstün zekâ aralığı: 202+); 4. sınıf ortalaması 185 (üstün zekâ aralığı: 210+). Standartlaştırılmış muhakeme değerlendirmesinde (ortalama 100, SD 15) 9 yaşında 119+ puan 90. yüzdelik dilime karşılık gelir.',
+    description: `9 yaşındaki bir çocuk genellikle 3.–4. sınıf aralığındadır. MAP Matematik ortalamaları: 3. sınıf = ${mathRit(3, 50)}, 4. sınıf = ${mathRit(4, 50)}. Üstün zekâ aralığı (90. yüzdelik dilim): 3. sınıf = ${mathRit(3, 90)}, 4. sınıf = ${mathRit(4, 90)}. Okuma ve muhakeme kıyaslamaları ve ek test ne zaman değerlendirilmeli.`,
+    tldr: `9 yaşındaki bir çocuk genellikle 3.–4. sınıf aralığındadır. Ulusal MAP Matematik RIT ortalaması 3. sınıfta (güz) ${mathRit(3, 50)}; 4. sınıfta ${mathRit(4, 50)} puandır. 3. sınıfta ${mathRit(3, 90)}+ veya 4. sınıfta ${mathRit(4, 90)}+ puan çocuğu ulusal 90. yüzdelik dilime yerleştirir — çoğu ABD bölgesinde üstün zekâ sevkinin eşiği. Okuma için: 3. sınıf ortalaması ${readingRit(3, 50)} (üstün zekâ aralığı: ${readingRit(3, 90)}+); 4. sınıf ortalaması ${readingRit(4, 50)} (üstün zekâ aralığı: ${readingRit(4, 90)}+). Standartlaştırılmış muhakeme değerlendirmesinde (ortalama 100, SD 15) 9 yaşında 119+ puan 90. yüzdelik dilime karşılık gelir.`,
     date: '2026-11-09',
+    dateModified: '2026-12-23',
     readTime: '8 dk okuma',
     tags: ['Sınıf Düzeyi', 'NWEA MAP', '9 Yaş', 'Üstün Zekâ Programları', 'Akademik Değerlendirme'],
     faqs: [
       {
         q: '9 yaşında hangi MAP puanı iyi sayılır?',
-        a: 'Sınıfa bağlı olarak değişir. 3. sınıf için (çoğu 8–9 yaşlı): Matematik RIT 188 ortalama; 199 güçlü (75. yüzdelik dilim); 208+ üstün zekâ aralığı (90. yüzdelik dilim). 4. sınıf için: Matematik RIT 197 ortalama; 208 güçlü; 217+ üstün zekâ aralığı. Okuma için: 3. sınıf ortalaması 177 (güçlü ≈ 191, üstün zekâ ≈ 202+); 4. sınıf ortalaması 185 (güçlü ≈ 199, üstün zekâ ≈ 210+).',
+        a: `Sınıfa bağlı olarak değişir. 3. sınıf için (çoğu 8–9 yaşlı): güz döneminde Matematik RIT ${mathRit(3, 50)} ortalama; ${mathRit(3, 75)} güçlü (75. yüzdelik dilim); ${mathRit(3, 90)}+ üstün zekâ aralığı (90. yüzdelik dilim). 4. sınıf için: Matematik RIT ${mathRit(4, 50)} ortalama; ${mathRit(4, 75)} güçlü; ${mathRit(4, 90)}+ üstün zekâ aralığı. Okuma için: 3. sınıf ortalaması ${readingRit(3, 50)} (güçlü ${readingRit(3, 75)}, üstün zekâ ${readingRit(3, 90)}+); 4. sınıf ortalaması ${readingRit(4, 50)} (güçlü ${readingRit(4, 75)}, üstün zekâ ${readingRit(4, 90)}+).`,
       },
       {
         q: '9 yaşında MAP mı CogAT mı çocuğumun yeteneğini daha iyi ölçer?',
@@ -2623,7 +2627,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: '9 yaşında hangi okuma düzeyi beklenir?',
-        a: 'Sınıf düzeyinde Okuma\'daki 9 yaşında bir çocuğun yaklaşık Lexile 500–900L (3.–4. sınıf düzeyi) seviyesinde roman okuması beklenir. Ulusal 50. yüzdelik dilimde 3. sınıf öğrencisi (MAP Okuma RIT ≈ 177) yaklaşık Lexile 650–800L\'ye karşılık gelir. 90. yüzdelik dilimde (RIT ≈ 202) 3. sınıf öğrencisi yaklaşık Lexile 1100L+\'de okur — ortaokul üstü veya lise okuma düzeyine eşdeğer.',
+        a: `Sınıf düzeyinde Okuma\'daki 9 yaşında bir çocuğun yaklaşık Lexile 500–900L (3.–4. sınıf düzeyi) seviyesinde roman okuması beklenir. Ulusal 50. yüzdelik dilimde 3. sınıf öğrencisi (MAP Okuma RIT ${readingRit(3, 50)}) yaklaşık Lexile 650–800L\'ye karşılık gelir. 90. yüzdelik dilimde (RIT ${readingRit(3, 90)}) 3. sınıf öğrencisi yaklaşık Lexile 1100L+\'de okur — ortaokul üstü veya lise okuma düzeyine eşdeğer.`,
       },
     ],
     cta: {
@@ -2812,7 +2816,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
   {
     slug: 'ib-diploma-nedir-turkiye-universite-avantaji',
     title: 'IB Diploma Nedir? Türkiye\'de IB Okulları, MYP vs DP ve Üniversite Avantajı',
-    shortTitle: 'IB Diploma Türkiye 2026: Okullar, Maliyetler ve Oxford Avantajı',
+    shortTitle: 'IB Diploma Türkiye 2026: Okullar ve Maliyetler',
     description: 'Türkiye\'de 20\'den fazla IB okulu var — Robert Kolej, Hisar, Enka, TED Ankara. IB Diploma ile Oxford, Ivy League ve Hollanda üniversitelerine başvuruda somut avantajlar, A-Level ile tam karşılaştırma ve çocuğunuzun IB\'ye hazır olup olmadığının testi.',
     tldr: 'IB Diploma Programı (DP), 16–19 yaş için iki yıllık, 6 ders + Genişletilmiş Deneme + Bilgi Teorisi + CAS\'tan oluşan uluslararası bir müfredattır. Türkiye\'den Oxford, Cambridge, ABD Ivy League ve Hollanda üniversitelerine en doğrudan yolu açar. Türkiye\'de Robert Kolej, Hisar School, Enka Schools, TED Ankara Koleji ve Bilkent Lab School dahil 20\'den fazla IB okulu bulunur. MEB diplomasından temel farkı: ezber değil eleştirel düşünce, ulusal sınav değil uluslararası tanınma. Bu rehber PYP/MYP/DP farkını, MEB ve A-Level\'larla karşılaştırmayı, üniversite avantajlarını, Türkiye\'deki okul listesini ve çocuğunuzun hazır olup olmadığını nasıl anlayacağınızı kapsar.',
     date: '2026-11-22',

@@ -5,7 +5,7 @@ const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
   title: 'Metodología de evaluación: IRT y VIA',
-  description: 'Evaluación académica adaptativa con TRI de 2 parámetros y evaluación de la personalidad con el marco VIA de Fortalezas del Carácter — dos metodologías distintas para niños de 6 a 17 años.',
+  description: 'Cómo medimos: evaluación académica adaptativa con TRI de 2 parámetros y evaluación de la personalidad con el marco VIA, para niños de 6 a 17 años.',
   keywords: 'Teoría de Respuesta al Ítem niños, evaluación adaptativa TRI, puntuación estandarizada niños, estimación MAP, metodología evaluación educativa, prueba adaptativa',
   alternates: {
     canonical: `${BASE_URL}/es/metodologia`,

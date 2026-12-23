@@ -4,28 +4,32 @@ import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
 import CtaLink from '@/components/ui/CtaLink'
 import { AuthorByline } from '@/components/blog/Author'
+import { MapNormsBySeason } from '@/components/tools/MapNormsTables'
+import { MAP_NORMS, gradeLabel, mathRit, readingRit, ritAt, type MapSubject } from '@/lib/nwea-rit-data'
 
 const URL = 'https://eduentry.com/tools/map-scores-by-grade-level-2026'
 
 export const metadata: Metadata = {
-  title: 'MAP Scores by Grade Level 2026 — NWEA RIT Norms Table (Math & Reading)',
+  title: { absolute: 'MAP Scores by Grade Level 2026: Fall, Winter & Spring' },
   description:
-    'Free 2026 NWEA MAP scores by grade: Grade 3 Math avg = 188 RIT, Grade 5 = 205, Grade 8 = 218. Complete K–10 norm tables for Math, Reading & Language — with 25th, 50th, 75th, 90th, and 95th percentile cut-offs.',
+    `Average MAP scores for K–12 in Math, Reading and Language. Fall Math: Grade 3 = ${mathRit(3, 50)}, Grade 5 = ${mathRit(5, 50)}, Grade 8 = ${mathRit(8, 50)}. NWEA 2025 norms, every season.`,
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {
     url: URL,
-    title: 'MAP Scores by Grade Level 2026 — NWEA RIT Norms Table',
-    description: 'Complete 2026 NWEA MAP RIT norm tables for K–10 Math, Reading & Language. Instantly see the national average, 75th, 90th, and gifted-range cut-offs for every grade.',
+    title: 'MAP Scores by Grade Level 2026: Fall, Winter & Spring',
+    description: 'NWEA MAP RIT tables for K–12 Math, Reading and Language, with the average, 75th, 90th and 95th percentile for every grade and season.',
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'MAP Scores by Grade Level 2026 — NWEA RIT Norms Table',
-    description: 'Complete 2026 NWEA MAP RIT norm tables for K–10 Math, Reading & Language.',
+    title: 'MAP Scores by Grade Level 2026: Fall, Winter & Spring',
+    description: 'NWEA MAP RIT tables for K–12 Math, Reading and Language, for every season.',
     images: ['/opengraph-image'],
   },
 }
+
+const averages = (rit: typeof mathRit) => [3, 4, 5, 6, 7, 8].map((g) => `Grade ${g} = ${rit(g, 50)}`).join(', ')
 
 const FAQ_SCHEMA = {
   '@context': 'https://schema.org',
@@ -36,7 +40,7 @@ const FAQ_SCHEMA = {
       name: 'What are average MAP scores by grade level in 2026?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Fall 2026 MAP Math averages (50th percentile, NWEA 2020 norms): Grade 3 = 188, Grade 4 = 197, Grade 5 = 205, Grade 6 = 211, Grade 7 = 215, Grade 8 = 218. Reading averages: Grade 3 = 177, Grade 4 = 185, Grade 5 = 191, Grade 6 = 197, Grade 7 = 201, Grade 8 = 204. These are the current benchmark norms — NWEA has not published updated norms since 2020.',
+        text: `National averages for fall Math (NWEA 2025 norms): ${averages(mathRit)}. Reading: ${averages(readingRit)}.`,
       },
     },
     {
@@ -44,59 +48,29 @@ const FAQ_SCHEMA = {
       name: 'What is a good MAP score for each grade in 2026?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A score at the 75th percentile is above average; 90th percentile is strong; 95th–99th percentile is gifted-screening range. Grade 5 Math 75th %ile = 216 RIT, 90th %ile = 225, 95th %ile = 230. Grade 3 Math 75th %ile = 199, 90th %ile = 208, 95th %ile = 213.',
+        text: `The 75th percentile is strong, and the 90th to 95th percentile is where many gifted programs screen. In fall of Grade 3 Math, the 75th percentile is ${mathRit(3, 75)}, the 90th is ${mathRit(3, 90)} and the 95th is ${mathRit(3, 95)}. In Grade 5 Math they are ${mathRit(5, 75)}, ${mathRit(5, 90)} and ${mathRit(5, 95)}.`,
       },
     },
     {
       '@type': 'Question',
-      name: 'Are the 2026 NWEA MAP norms different from 2025?',
+      name: 'Which NWEA norms apply to 2026 MAP scores?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. NWEA published its most recent national norming study in 2020. Those norms apply to both the 2025–26 and 2026–27 school years. When you see references to "2026 MAP scores," they still use the 2020 NWEA norm tables.',
+        text: 'The 2025 norms. NWEA published new national norms in 2025, based on tests taken by 13.8 million students, and they replace the 2020 norms. Older charts that cite the 2020 norms show different percentiles for the same score.',
       },
     },
   ],
 }
 
-const MATH_NORMS = [
-  { grade: 'Kindergarten', p25: 137, p50: 144, p75: 154, p90: 162, p95: 168 },
-  { grade: 'Grade 1',      p25: 155, p50: 163, p75: 173, p90: 181, p95: 186 },
-  { grade: 'Grade 2',      p25: 170, p50: 178, p75: 188, p90: 196, p95: 201 },
-  { grade: 'Grade 3',      p25: 180, p50: 188, p75: 199, p90: 208, p95: 213 },
-  { grade: 'Grade 4',      p25: 190, p50: 197, p75: 208, p90: 217, p95: 222 },
-  { grade: 'Grade 5',      p25: 197, p50: 205, p75: 216, p90: 225, p95: 230 },
-  { grade: 'Grade 6',      p25: 203, p50: 211, p75: 222, p90: 231, p95: 236 },
-  { grade: 'Grade 7',      p25: 207, p50: 215, p75: 226, p90: 235, p95: 240 },
-  { grade: 'Grade 8',      p25: 211, p50: 218, p75: 229, p90: 238, p95: 243 },
-  { grade: 'Grade 9',      p25: 212, p50: 220, p75: 231, p90: 240, p95: 245 },
-  { grade: 'Grade 10',     p25: 213, p50: 221, p75: 232, p90: 241, p95: 246 },
-]
-
-const READING_NORMS = [
-  { grade: 'Kindergarten', p25: 131, p50: 139, p75: 150, p90: 160, p95: 165 },
-  { grade: 'Grade 1',      p25: 149, p50: 158, p75: 170, p90: 180, p95: 185 },
-  { grade: 'Grade 2',      p25: 160, p50: 169, p75: 181, p90: 192, p95: 197 },
-  { grade: 'Grade 3',      p25: 167, p50: 177, p75: 191, p90: 202, p95: 207 },
-  { grade: 'Grade 4',      p25: 175, p50: 185, p75: 199, p90: 210, p95: 215 },
-  { grade: 'Grade 5',      p25: 181, p50: 191, p75: 206, p90: 217, p95: 222 },
-  { grade: 'Grade 6',      p25: 186, p50: 197, p75: 212, p90: 223, p95: 228 },
-  { grade: 'Grade 7',      p25: 190, p50: 201, p75: 217, p90: 228, p95: 233 },
-  { grade: 'Grade 8',      p25: 193, p50: 204, p75: 220, p90: 232, p95: 237 },
-  { grade: 'Grade 9',      p25: 195, p50: 207, p75: 222, p90: 234, p95: 239 },
-  { grade: 'Grade 10',     p25: 196, p50: 210, p75: 225, p90: 236, p95: 241 },
-]
-
-const LANGUAGE_NORMS = [
-  { grade: 'Grade 2',  p25: 162, p50: 171, p75: 182, p90: 192, p95: 197 },
-  { grade: 'Grade 3',  p25: 170, p50: 179, p75: 191, p90: 196, p95: 202 },
-  { grade: 'Grade 4',  p25: 178, p50: 187, p75: 199, p90: 205, p95: 211 },
-  { grade: 'Grade 5',  p25: 183, p50: 193, p75: 205, p90: 210, p95: 216 },
-  { grade: 'Grade 6',  p25: 188, p50: 198, p75: 210, p90: 216, p95: 222 },
-  { grade: 'Grade 7',  p25: 191, p50: 201, p75: 214, p90: 220, p95: 226 },
-  { grade: 'Grade 8',  p25: 194, p50: 204, p75: 217, p90: 221, p95: 227 },
-  { grade: 'Grade 9',  p25: 196, p50: 207, p75: 220, p90: 225, p95: 231 },
-  { grade: 'Grade 10', p25: 198, p50: 209, p75: 221, p90: 228, p95: 234 },
-]
+const chartRows = (subject: MapSubject) =>
+  MAP_NORMS[subject].map(({ grade }) => ({
+    grade: gradeLabel(grade),
+    p25: ritAt(subject, grade, 25),
+    p50: ritAt(subject, grade, 50),
+    p75: ritAt(subject, grade, 75),
+    p90: ritAt(subject, grade, 90),
+    p95: ritAt(subject, grade, 95),
+  }))
 
 function MapRITChart({ rows, subject }: {
   rows: { grade: string; p25: number; p50: number; p75: number; p90: number; p95: number }[]
@@ -207,40 +181,9 @@ function MapRITChart({ rows, subject }: {
       </div>
 
       <figcaption className="text-xs text-center text-gray-400 mt-2">
-        NWEA MAP {subject} RIT percentile bands by grade · Fall 2026 · Numbers show 50th percentile (national average) · Source: NWEA 2020 norms
+        NWEA MAP {subject} RIT percentile bands by grade · Fall 2026 · Numbers show 50th percentile (national average) · Source: NWEA 2025 norms
       </figcaption>
     </figure>
-  )
-}
-
-function NormsTable({ rows }: { rows: typeof MATH_NORMS }) {
-  return (
-    <div className="overflow-x-auto rounded-xl border border-gray-100 mb-2">
-      <table className="w-full text-sm">
-        <thead className="bg-gray-50">
-          <tr>
-            <th className="text-left p-3 font-semibold text-gray-700">Grade (fall)</th>
-            <th className="text-center p-3 font-semibold text-gray-500">25th</th>
-            <th className="text-center p-3 font-semibold text-gray-800">50th avg</th>
-            <th className="text-center p-3 font-semibold text-indigo-700">75th</th>
-            <th className="text-center p-3 font-semibold text-purple-700">90th</th>
-            <th className="text-center p-3 font-semibold text-emerald-700">95th</th>
-          </tr>
-        </thead>
-        <tbody className="divide-y divide-gray-50">
-          {rows.map((r) => (
-            <tr key={r.grade} className="hover:bg-gray-50/50">
-              <td className="p-3 font-semibold text-gray-900">{r.grade}</td>
-              <td className="p-3 text-center text-gray-500">{r.p25}</td>
-              <td className="p-3 text-center font-bold text-gray-900">{r.p50}</td>
-              <td className="p-3 text-center text-indigo-600 font-medium">{r.p75}</td>
-              <td className="p-3 text-center text-purple-600 font-medium">{r.p90}</td>
-              <td className="p-3 text-center text-emerald-600 font-medium">{r.p95}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
   )
 }
 
@@ -260,10 +203,10 @@ export default function MapGradeLevelPage() {
         </nav>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4 leading-tight">
-          MAP Scores by Grade Level 2026 — NWEA RIT Norms Table
+          MAP Scores by Grade Level 2026
         </h1>
         <p className="text-gray-500 text-sm mb-3">
-          Based on NWEA 2020 national norms (the current benchmark for 2025–26 and 2026–27) · Fall testing window
+          NWEA 2025 national norms · Fall, winter and spring · Kindergarten to Grade 12
         </p>
         <div className="mb-6">
           <AuthorByline />
@@ -273,42 +216,31 @@ export default function MapGradeLevelPage() {
           <p className="text-xs font-semibold text-indigo-600 uppercase tracking-wider mb-1">Quick reference</p>
           <p className="text-sm text-gray-700 leading-relaxed">
             The 50th percentile column is the <strong>national average</strong> for the grade. The 90th and 95th
-            percentile columns are where most US districts begin gifted screening. NWEA has not published new
-            national norms since 2020 — these figures apply to both 2025–26 and 2026–27.
+            percentile columns are where many US districts begin gifted screening. Use the table for the season
+            your child was tested in. To convert one score, use the{' '}
+            <Link href="/tools/map-percentile-calculator" className="text-indigo-600 hover:underline font-medium">MAP percentile calculator</Link>.
           </p>
         </div>
 
-        {/* Math table */}
         <section className="mb-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Math RIT Scores by Grade Level (Fall 2026)</h2>
-          <p className="text-sm text-gray-500 mb-4">
-            Mathematics — Kindergarten through Grade 10 · Fall test window · NWEA 2020 norms
-          </p>
-          <MapRITChart rows={MATH_NORMS} subject="Math" />
-          <NormsTable rows={MATH_NORMS} />
-          <p className="text-xs text-gray-400 mt-1">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Math scores by grade level</h2>
+          <p className="text-sm text-gray-500 mb-4">Kindergarten to Grade 12. The chart shows fall; the tables cover all three seasons.</p>
+          <MapRITChart rows={chartRows('math')} subject="Math" />
+          <MapNormsBySeason subject="math" />
         </section>
 
-        {/* Reading table */}
         <section className="mb-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Reading RIT Scores by Grade Level (Fall 2026)</h2>
-          <p className="text-sm text-gray-500 mb-4">
-            Reading / ELA — Kindergarten through Grade 10 · Fall test window · NWEA 2020 norms
-          </p>
-          <MapRITChart rows={READING_NORMS} subject="Reading" />
-          <NormsTable rows={READING_NORMS} />
-          <p className="text-xs text-gray-400 mt-1">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Reading scores by grade level</h2>
+          <p className="text-sm text-gray-500 mb-4">Kindergarten to Grade 12. The chart shows fall; the tables cover all three seasons.</p>
+          <MapRITChart rows={chartRows('reading')} subject="Reading" />
+          <MapNormsBySeason subject="reading" />
         </section>
 
-        {/* Language Usage table */}
         <section className="mb-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Language Usage RIT Scores by Grade Level (Fall 2026)</h2>
-          <p className="text-sm text-gray-500 mb-4">
-            Language Usage — Grade 2 through Grade 10 · Fall test window · NWEA 2020 norms
-          </p>
-          <MapRITChart rows={LANGUAGE_NORMS} subject="Language Usage" />
-          <NormsTable rows={LANGUAGE_NORMS} />
-          <p className="text-xs text-gray-400 mt-1">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Language Usage scores by grade level</h2>
+          <p className="text-sm text-gray-500 mb-4">Grade 2 to Grade 11. The chart shows fall; the tables cover all three seasons.</p>
+          <MapRITChart rows={chartRows('language')} subject="Language Usage" />
+          <MapNormsBySeason subject="language" />
         </section>
 
         {/* Assessment CTA */}
@@ -333,10 +265,8 @@ export default function MapGradeLevelPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Read These Tables</h2>
           <div className="space-y-4 text-gray-700 leading-relaxed text-sm">
             <p>
-              Each row shows the RIT score at four percentile benchmarks for <strong>fall testing</strong>.
-              If your child was tested in winter or spring, their percentile will be slightly lower than
-              the fall norms shown here — students are expected to grow through the year, so the same RIT
-              is worth more in fall than in spring.
+              Each row shows the RIT score at five percentiles. Students are expected to grow through the year,
+              so the average rises each season: a score that is average in fall is below average by spring.
             </p>
             <p>
               <strong>50th percentile = national average.</strong> A score at or near the 50th percentile
@@ -376,12 +306,12 @@ export default function MapGradeLevelPage() {
               {
                 href: '/tools/map-percentile-calculator',
                 title: 'NWEA MAP Percentile Calculator',
-                desc: 'Enter your child\'s grade, subject and RIT score to instantly see the exact percentile band.',
+                desc: 'Enter a RIT score, grade and season to see the exact national percentile.',
               },
               {
-                href: '/tools/nwea-rit-calculator',
-                title: 'NWEA MAP RIT Score Calculator',
-                desc: 'Math-focused: enter grade and RIT to see the percentile band and gifted-screening context.',
+                href: '/blog/nwea-map-percentile-chart-2026',
+                title: 'NWEA MAP Percentile Chart 2026',
+                desc: 'What each percentile band means, what counts as a good score, and what to do next.',
               },
               {
                 href: '/blog/nwea-map-scores-explained',

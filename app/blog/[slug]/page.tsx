@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { brandedTitle } from '@/lib/seo'
+import { brandedTitle, metaDescription } from '@/lib/seo'
 import { ELEVEN_PLUS_GUIDE_SLUGS, ElevenPlusClusterBox, NWEA_GIFTED_SLUGS, NweaGiftedClusterBox } from '@/app/grammar-schools/cluster'
 import Link from 'next/link'
 import { AUTHOR_SCHEMA, AuthorBox, AuthorName } from '@/components/blog/Author'
@@ -55,7 +55,7 @@ const SERVICE_LINKS = [
     tags: ['NWEA MAP', 'RIT Scores', 'Gifted Testing', 'Gifted Programs', 'US Education', 'CogAT', 'MAP Growth'],
     href: '/tools/map-percentile-calculator',
     title: 'NWEA MAP Percentile Calculator',
-    desc: 'Enter grade, subject and Fall RIT score to instantly see the percentile band and gifted-screening eligibility range. Based on NWEA 2020 norms.',
+    desc: 'Enter a RIT score, grade and season to see the exact national percentile. Based on the NWEA 2025 norms.',
   },
   {
     tags: ['CogAT', 'Gifted Testing', 'Gifted Programs', 'US Education', 'MAP Growth'],
@@ -127,7 +127,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const url = `${BASE_URL}/blog/${slug}`
   return {
     title: brandedTitle(post.shortTitle),
-    description: post.description,
+    description: metaDescription(post.description),
     keywords: post.tags,
     alternates: {
       canonical: url,
@@ -274,9 +274,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   // Signals to LLMs and AI crawlers that this page is a citable data source.
   const DATASET_POSTS: Record<string, { name: string; description: string; keywords: string[]; url: string }> = {
     'nwea-map-percentile-chart-2026': {
-      name: 'NWEA MAP RIT Percentile Norms — Fall 2026 (K–10)',
-      description: 'Grade-by-grade NWEA MAP Growth RIT score benchmarks for Math and Reading, Fall 2026. Percentile cut-offs at 25th, 50th, 75th, and 90th for grades K–10 based on NWEA 2020 national norms.',
-      keywords: ['NWEA MAP', 'RIT score', 'percentile', 'MAP Growth norms', 'gifted screening', 'K-10 benchmarks'],
+      name: 'NWEA MAP RIT Percentile Norms: Fall, Winter and Spring (K–12)',
+      description: 'NWEA MAP Growth RIT scores at the 25th, 50th, 75th, 90th and 95th percentile for Math, Reading and Language Usage, by grade and season, from the NWEA 2025 norms.',
+      keywords: ['NWEA MAP', 'RIT score', 'percentile', 'MAP Growth norms', 'gifted screening', 'K-12 benchmarks'],
       url: `${BASE_URL}/api/data/map-norms`,
     },
     'cat4-scores-by-age-2026': {
@@ -290,12 +290,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       description: 'CogAT Standard Age Score (SAS) to percentile conversion table (SD 16). Gifted programme thresholds for US school districts. SAS 100 = 50th percentile; SAS 125 = 95th percentile.',
       keywords: ['CogAT', 'SAS', 'percentile', 'gifted', 'standard age score', 'SD 16'],
       url: `${BASE_URL}/api/data/cogat-norms`,
-    },
-    'what-is-a-good-nwea-map-score': {
-      name: 'NWEA MAP RIT Score Benchmarks by Grade — 2026',
-      description: 'Grade-relative MAP RIT benchmarks (grades K–10) explaining what constitutes average, above average, and gifted-range scores for each grade level in Math and Reading.',
-      keywords: ['NWEA MAP', 'good MAP score', 'RIT benchmark', 'grade level', 'gifted range'],
-      url: `${BASE_URL}/api/data/map-norms`,
     },
     'nwea-map-scores-explained': {
       name: 'NWEA MAP RIT Score Interpretation Table — 2026',
@@ -482,7 +476,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <p className="text-xs text-gray-600 font-mono bg-white border border-gray-100 rounded-lg p-3 leading-relaxed select-all">
               Çimen, Ö. ({new Date(post.dateModified ?? post.date).getFullYear()}). <em>{post.title}</em>. Eduentry. {url}
             </p>
-            <p className="text-xs text-gray-400 mt-2">Data reproduced for educational purposes. Original sources: NWEA 2020 National Norms Study; GL Assessment CAT4 Technical Manual.</p>
+            <p className="text-xs text-gray-400 mt-2">Data reproduced for educational purposes. Original sources: NWEA 2025 MAP Growth Norms; GL Assessment CAT4 Technical Manual.</p>
           </section>
         )}
 

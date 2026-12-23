@@ -11,7 +11,7 @@ const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
   title: 'Grammar Schools in England 2026: 11+ SAS by Area',
-  description: 'Kent (SAS 115–121), Bucks (118+), Barnet (121–132), Sutton (118–125) — entry requirements, registration deadlines and 11+ preparation guides for every grammar school area in England.',
+  description: 'Entry requirements, registration deadlines and 11+ guides for every grammar school area in England, including Kent, Bucks, Barnet and Sutton.',
   alternates: { canonical: `${BASE_URL}/grammar-schools`, languages: { 'en-GB': `${BASE_URL}/grammar-schools`, 'x-default': `${BASE_URL}/grammar-schools` } },
   keywords: ['grammar schools England', '11 plus entry requirements', 'grammar school score', 'SAS score grammar school', '11+ preparation', 'grammar school areas England', 'grammar school SAS threshold 2026'],
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },

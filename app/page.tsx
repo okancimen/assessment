@@ -9,9 +9,9 @@ import { BLOG_POSTS } from '@/app/blog/posts'
 import CtaLink from '@/components/ui/CtaLink'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Eduentry: Free Adaptive Academic & 11+ Assessment (Ages 6–18)' },
+  title: { absolute: 'Eduentry: Free Academic & 11+ Assessment for Ages 6–18' },
   description:
-    'See how your child compares internationally — free. Academic benchmark ages 6–17, character strengths profile 6–20, internship readiness 14+. Standardised scores and AI-generated reports, no subscription needed.',
+    'See how your child compares internationally. Free academic benchmark (ages 6–17), character strengths profile (6–20) and internship readiness test (14+).',
   keywords: [
     'free children academic assessment',
     'international benchmark children UK',

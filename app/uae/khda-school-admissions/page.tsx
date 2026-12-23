@@ -6,9 +6,9 @@ import PublicFooter from '@/components/layout/PublicFooter'
 const URL = 'https://eduentry.com/uae/khda-school-admissions'
 
 export const metadata: Metadata = {
-  title: 'KHDA School Admissions Dubai 2026: How Inspection Ratings Work and What They Mean',
+  title: { absolute: 'KHDA Ratings and Dubai School Admissions 2026' },
   description:
-    'Complete guide to KHDA school inspection ratings in Dubai — Outstanding, Very Good, Good, Acceptable and what each means for school selection. How to read a KHDA report and use it in admissions decisions.',
+    'What KHDA inspection ratings mean, how to use them when choosing a school in Dubai, and how the admissions process works.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

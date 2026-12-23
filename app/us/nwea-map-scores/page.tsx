@@ -2,19 +2,21 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
+import { MapNormsBySeason } from '@/components/tools/MapNormsTables'
+import { mathRit, readingRit } from '@/lib/nwea-rit-data'
 
 const URL = 'https://eduentry.com/us/nwea-map-scores'
 
 export const metadata: Metadata = {
-  title: 'NWEA MAP Scores by Grade Level 2026: What\'s Average, Good, and Gifted',
+  title: { absolute: 'MAP Scores for Gifted Programs: Cut-offs by Grade (2026)' },
   description:
-    'NWEA MAP RIT scores by grade — what\'s average, above average, and gifted-level by grade and subject. Fall, Winter, Spring norms, 50th and 95th percentile benchmarks, and tools to look up any score.',
+    'The MAP scores that reach the 90th, 95th and 99th percentile in each grade, K–8, and how US districts use them to identify gifted students.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {
     url: URL,
-    title: 'NWEA MAP Scores by Grade Level 2026: What\'s Average, Good, and Gifted',
-    description: 'MAP RIT benchmarks by grade — 50th percentile (average) and 95th percentile (gifted range) for Reading and Math, Fall 2026.',
+    title: 'MAP Scores for Gifted Programs: Cut-offs by Grade (2026)',
+    description: 'The 90th, 95th and 99th percentile MAP scores for K–8 Math and Reading, and how districts use them.',
   },
 }
 
@@ -31,7 +33,7 @@ const BREADCRUMB_SCHEMA = {
 const FAQ = [
   {
     q: 'What is a good NWEA MAP score for gifted identification?',
-    a: 'Most US gifted programmes that use MAP Growth as a criterion screen at the 90th–95th percentile or above. What counts as the 95th percentile varies by grade and subject — for Grade 3 Fall Math it is roughly RIT 212; for Grade 5 Fall Reading it is roughly RIT 221. Always check the norms table for the specific grade, subject, and test term (Fall, Winter, or Spring) since norms shift across all three.',
+    a: `Most US gifted programs that use MAP Growth screen at the 90th or 95th percentile. The score depends on grade, subject and season: the 95th percentile is ${mathRit(3, 95)} in Grade 3 fall Math and ${readingRit(5, 95)} in Grade 5 fall Reading (NWEA 2025 norms). Use the table for the season your child was tested in.`,
   },
   {
     q: 'What is a RIT score on NWEA MAP?',
@@ -43,7 +45,7 @@ const FAQ = [
   },
   {
     q: 'What is the difference between Fall, Winter, and Spring MAP norms?',
-    a: 'NWEA publishes separate national norms for Fall, Winter, and Spring because the national average grows across the year. A Grade 4 student who scores RIT 215 in Fall and RIT 219 in Spring has grown 4 points; whether that is above or below expected depends on which norm table you use. For gifted identification purposes, most districts use the Fall norms as the baseline.',
+    a: `NWEA publishes separate national norms for fall, winter and spring because the average grows across the year. In Grade 4 Math the average is ${mathRit(4, 50)} in fall and ${mathRit(4, 50, 'spring')} in spring, so a student who does not gain points during the year drops in percentile. Compare a score with the norms for the season it was taken in.`,
   },
   {
     q: 'What is the highest MAP RIT score possible?',
@@ -57,29 +59,7 @@ const FAQ_SCHEMA = {
   mainEntity: FAQ.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 }
 
-const MATH_NORMS = [
-  { grade: 'K', fall50: 148, fall95: 165, fall99: 173 },
-  { grade: '1', fall50: 162, fall95: 182, fall99: 191 },
-  { grade: '2', fall50: 177, fall95: 196, fall99: 205 },
-  { grade: '3', fall50: 188, fall95: 212, fall99: 221 },
-  { grade: '4', fall50: 198, fall95: 220, fall99: 230 },
-  { grade: '5', fall50: 206, fall95: 229, fall99: 238 },
-  { grade: '6', fall50: 212, fall95: 236, fall99: 245 },
-  { grade: '7', fall50: 218, fall95: 242, fall99: 251 },
-  { grade: '8', fall50: 221, fall95: 247, fall99: 257 },
-]
-
-const READING_NORMS = [
-  { grade: 'K', fall50: 149, fall95: 167, fall99: 176 },
-  { grade: '1', fall50: 162, fall95: 183, fall99: 191 },
-  { grade: '2', fall50: 174, fall95: 196, fall99: 204 },
-  { grade: '3', fall50: 184, fall95: 207, fall99: 215 },
-  { grade: '4', fall50: 193, fall95: 215, fall99: 223 },
-  { grade: '5', fall50: 198, fall95: 221, fall99: 229 },
-  { grade: '6', fall50: 203, fall95: 226, fall99: 234 },
-  { grade: '7', fall50: 207, fall95: 230, fall99: 238 },
-  { grade: '8', fall50: 210, fall95: 234, fall99: 242 },
-]
+const GRADES_K_TO_8 = ['K', '1', '2', '3', '4', '5', '6', '7', '8']
 
 export default function NweaMapScoresPage() {
   return (
@@ -100,73 +80,23 @@ export default function NweaMapScoresPage() {
           <div className="inline-flex items-center gap-2 bg-emerald-50 text-emerald-700 rounded-full px-4 py-1.5 text-sm font-medium mb-5 border border-emerald-100">
             K–8 · RIT Scale · Math &amp; Reading Norms
           </div>
-          <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">NWEA MAP Scores by Grade</h1>
+          <h1 className="text-4xl font-bold text-gray-900 leading-tight mb-4">NWEA MAP Scores for Gifted Programs, by Grade</h1>
           <p className="text-lg text-gray-600 leading-relaxed">
             NWEA MAP Growth uses a continuous <strong>RIT scale</strong> (Rasch Unit) that spans all grades.
-            This guide shows Fall norms — the 50th percentile (national average) and 95th percentile (gifted
-            identification range) — for Math and Reading from Kindergarten through Grade 8, with tools to
-            look up any specific score.
+            This guide shows the national average and the 90th, 95th and 99th percentile scores used for gifted
+            screening, in Math and Reading, from Kindergarten through Grade 8. For all percentiles, see the{' '}
+            <Link href="/blog/nwea-map-percentile-chart-2026" className="text-emerald-700 hover:underline font-medium">NWEA MAP percentile chart</Link>.
           </p>
         </header>
 
-        {/* Math norms */}
-        <section className="space-y-4">
-          <h2 className="text-2xl font-bold text-gray-900">MAP Math RIT by grade — Fall norms</h2>
-          <p className="text-gray-700 leading-relaxed text-sm">
-            Fall norms are the most commonly used for gifted identification purposes. Scores are approximate,
-            based on NWEA 2020 national norms.
-          </p>
-          <div className="overflow-x-auto rounded-xl border border-gray-100">
-            <table className="w-full text-sm">
-              <thead className="bg-gray-50">
-                <tr>
-                  <th className="text-left p-4 font-semibold text-gray-700">Grade</th>
-                  <th className="text-left p-4 font-semibold text-gray-700">50th percentile (avg)</th>
-                  <th className="text-left p-4 font-semibold text-gray-700 text-emerald-700">95th percentile</th>
-                  <th className="text-left p-4 font-semibold text-gray-700 text-indigo-700">99th percentile</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-50">
-                {MATH_NORMS.map(({ grade, fall50, fall95, fall99 }) => (
-                  <tr key={grade} className="hover:bg-gray-50/50">
-                    <td className="p-4 font-semibold text-gray-800">Grade {grade}</td>
-                    <td className="p-4 text-gray-600 tabular-nums">{fall50}</td>
-                    <td className="p-4 text-emerald-700 font-medium tabular-nums">{fall95}</td>
-                    <td className="p-4 text-indigo-700 font-medium tabular-nums">{fall99}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-gray-400">Source: NWEA 2020 Norms Study — Fall Mathematics. Approximate values.</p>
+        <section>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Math scores for gifted screening</h2>
+          <MapNormsBySeason subject="math" grades={GRADES_K_TO_8} percentiles={[50, 90, 95, 99]} />
         </section>
 
-        {/* Reading norms */}
-        <section className="space-y-4">
-          <h2 className="text-2xl font-bold text-gray-900">MAP Reading RIT by grade — Fall norms</h2>
-          <div className="overflow-x-auto rounded-xl border border-gray-100">
-            <table className="w-full text-sm">
-              <thead className="bg-gray-50">
-                <tr>
-                  <th className="text-left p-4 font-semibold text-gray-700">Grade</th>
-                  <th className="text-left p-4 font-semibold text-gray-700">50th percentile (avg)</th>
-                  <th className="text-left p-4 font-semibold text-gray-700 text-emerald-700">95th percentile</th>
-                  <th className="text-left p-4 font-semibold text-gray-700 text-indigo-700">99th percentile</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-50">
-                {READING_NORMS.map(({ grade, fall50, fall95, fall99 }) => (
-                  <tr key={grade} className="hover:bg-gray-50/50">
-                    <td className="p-4 font-semibold text-gray-800">Grade {grade}</td>
-                    <td className="p-4 text-gray-600 tabular-nums">{fall50}</td>
-                    <td className="p-4 text-emerald-700 font-medium tabular-nums">{fall95}</td>
-                    <td className="p-4 text-indigo-700 font-medium tabular-nums">{fall99}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="text-xs text-gray-400">Source: NWEA 2020 Norms Study — Fall Reading. Approximate values.</p>
+        <section>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Reading scores for gifted screening</h2>
+          <MapNormsBySeason subject="reading" grades={GRADES_K_TO_8} percentiles={[50, 90, 95, 99]} />
         </section>
 
         {/* MAP calculators */}
@@ -174,9 +104,9 @@ export default function NweaMapScoresPage() {
           <h2 className="text-2xl font-bold text-gray-900">MAP score calculators and tools</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[
-              { href: '/tools/nwea-rit-calculator', title: 'NWEA RIT Score Calculator', desc: 'Enter grade + Fall Math RIT to see the percentile band and whether it\'s above average.', cta: 'Use calculator →' },
+              { href: '/tools/nwea-rit-calculator', title: 'NWEA RIT Score Calculator', desc: 'Check whether a RIT score is above or below average for the grade.', cta: 'Use calculator →' },
               { href: '/tools/map-percentile-calculator', title: 'MAP Percentile Calculator', desc: 'Look up any MAP score across subjects, grades, and test terms (Fall/Winter/Spring).', cta: 'Use calculator →' },
-              { href: '/tools/map-scores-by-grade-level-2026', title: 'MAP Scores by Grade Level 2026', desc: 'Full table of MAP RIT norms for all grades and subjects, with gifted thresholds.', cta: 'View table →' },
+              { href: '/tools/map-scores-by-grade-level-2026', title: 'MAP Scores by Grade Level 2026', desc: 'MAP RIT tables for every grade, subject and season.', cta: 'View table →' },
               { href: '/us/cogat-score-lookup', title: 'CogAT Score Lookup', desc: 'Look up a CogAT Composite SAS to see the national percentile and gifted eligibility.', cta: 'Look up CogAT →' },
             ].map(({ href, title, desc, cta }) => (
               <Link key={href} href={href} className="border border-gray-100 rounded-xl p-5 hover:border-emerald-200 transition-colors">

@@ -9,9 +9,9 @@ const BASE = 'https://eduentry.com'
 const CANONICAL = `${BASE}/character-strengths-survey`
 
 export const metadata: Metadata = {
-  title: 'Free Child Character Strengths Survey (24 Traits) | Eduentry',
+  title: { absolute: 'Free Character Strengths Survey for Children | Eduentry' },
   description:
-    'Free 24-trait VIA character strengths survey for children aged 6–20. Parent-rated (5 min). Instant Signature Strengths, Growth Areas and AI-personalised activities.',
+    'Free character strengths survey for ages 6–20, based on the 24 VIA traits. Parents answer in about 5 minutes and get a personal report. No account needed.',
   keywords:
     'character strengths survey, VIA character strengths children, character strengths test, child character assessment, free character strengths survey, 24 character strengths, VIA survey children',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },

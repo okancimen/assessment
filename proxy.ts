@@ -160,6 +160,11 @@ export async function proxy(request: NextRequest) {
     request.nextUrl.pathname.startsWith('/about') ||
     request.nextUrl.pathname.startsWith('/11-plus') ||
     request.nextUrl.pathname.startsWith('/subjects') ||
+    request.nextUrl.pathname === '/uae' ||
+    request.nextUrl.pathname.startsWith('/uae/') ||
+    request.nextUrl.pathname === '/verbal-reasoning-test' ||
+    request.nextUrl.pathname === '/non-verbal-reasoning-test' ||
+    request.nextUrl.pathname === '/character-strengths-survey' ||
     request.nextUrl.pathname.startsWith('/blog') ||
     request.nextUrl.pathname.startsWith('/demo') ||
     request.nextUrl.pathname.startsWith('/tools') ||

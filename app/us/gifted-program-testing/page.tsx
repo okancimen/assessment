@@ -6,9 +6,9 @@ import PublicFooter from '@/components/layout/PublicFooter'
 const URL = 'https://eduentry.com/us/gifted-program-testing'
 
 export const metadata: Metadata = {
-  title: 'US Gifted Program Testing Guide 2026: Thresholds, Tests and How to Prepare',
+  title: { absolute: 'US Gifted Program Testing 2026: Tests and Thresholds' },
   description:
-    'Complete guide to US gifted program identification: which tests districts use (CogAT, NWEA MAP, NNAT), exact score thresholds, what the multi-criteria process looks like, and how to prepare your child.',
+    'Which tests US districts use for gifted identification (CogAT, NWEA MAP, NNAT), typical score thresholds, how the process works and how to prepare.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

@@ -8,8 +8,8 @@ import BlogPostCard from './BlogPostCard'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'Academic, Personality & Internship Assessment Guides',
-  description: 'Practical guides for parents on 11+ preparation, grammar school admissions, gifted testing, child personality assessment, VIA character strengths, and internship readiness for teenagers.',
+  title: { absolute: 'Assessment & School Admissions Guides | Eduentry' },
+  description: 'Practical guides for parents on 11+ preparation, grammar school entry, gifted testing, character strengths and internships for teenagers.',
   keywords: [
     '11+ preparation guide',
     'grammar school admissions 2026',

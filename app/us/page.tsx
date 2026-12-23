@@ -6,9 +6,9 @@ import PublicFooter from '@/components/layout/PublicFooter'
 const URL = 'https://eduentry.com/us'
 
 export const metadata: Metadata = {
-  title: 'US Gifted Program Testing Hub 2026 | CogAT, NWEA MAP & Gifted Identification',
+  title: { absolute: 'US Gifted Testing Hub 2026: CogAT & NWEA MAP | Eduentry' },
   description:
-    'Complete guide to US gifted program identification: CogAT score lookup, NWEA MAP scores by grade, gifted testing thresholds, how districts identify gifted students, and how to prepare.',
+    'US gifted program identification: CogAT score lookup, NWEA MAP scores by grade, common testing thresholds and how to prepare.',
   keywords: 'US gifted program testing, CogAT score lookup, NWEA MAP scores gifted, gifted identification US, gifted program requirements, CogAT SAS percentile',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },

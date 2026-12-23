@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { brandedTitle } from '@/lib/seo'
+import { brandedTitle, metaDescription } from '@/lib/seo'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
 import BlogLocaleLinks from '@/components/blog/BlogLocaleLinks'
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const enSlug = post.contentSlug && enSlugs.has(post.contentSlug) ? post.contentSlug : undefined
   return {
     title: brandedTitle(post.shortTitle),
-    description: post.description,
+    description: metaDescription(post.description),
     keywords: post.tags,
     alternates: {
       canonical: url,

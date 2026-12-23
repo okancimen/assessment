@@ -5,7 +5,7 @@ import GuestAcademicStartForm from '@/app/academic-assessment/GuestAcademicStart
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'Ücretsiz Çocuk Akademik Değerlendirmesi — Eduentry',
+  title: { absolute: 'Ücretsiz Çocuk Akademik Değerlendirmesi | Eduentry' },
   description:
     'Çocuğunuzun İngilizce, Matematik, Sözel ve Sözel Olmayan Muhakeme alanlarındaki akademik düzeyini ölçün. 6–20 yaş. Kayıt gerekmez. Anında sonuçlar.',
   keywords: [

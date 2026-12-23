@@ -6,7 +6,7 @@ const content: SampleReportContent = {
   inLanguage: 'fr',
   ogLocale: 'fr_FR',
   meta: {
-    title: 'Exemple de Rapport d\'Évaluation : Découvrez ce que Vous Recevrez',
+    title: 'Exemple de Rapport d\'Évaluation Académique',
     description: 'Découvrez un vrai rapport d\'évaluation Eduentry : score standardisé, rang percentile, détail par matière, analyse par thème et recommandations personnalisées.',
     keywords: ['exemple de rapport d\'évaluation', 'exemple rapport eduentry', 'exemple de bilan scolaire enfant', 'rapport de score standardisé', 'rapport percentile', 'résultats test gratuit enfant'],
     ogTitle: 'Exemple de Rapport d\'Évaluation — Eduentry',

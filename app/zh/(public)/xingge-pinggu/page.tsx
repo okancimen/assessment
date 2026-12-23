@@ -6,7 +6,7 @@ import HeroRadarCard from '@/components/personality/HeroRadarCard'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: '儿童免费性格优势测试 — 24个VIA特质，6–20岁 | Eduentry',
+  title: { absolute: '儿童免费性格优势测试：24个VIA特质（6–20岁）| Eduentry' },
   description:
     '通过我们由人工智能驱动的科学性格评估，发现您孩子独特的性格优势。适用年龄6–20岁。免费家长评分问卷。即时个性化成长报告。',
   keywords: [

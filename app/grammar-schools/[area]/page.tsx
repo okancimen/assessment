@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { brandedTitle } from '@/lib/seo'
+import { brandedTitle, metaDescription } from '@/lib/seo'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import PublicNav from '@/components/layout/PublicNav'
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ area: str
   const url = `${BASE_URL}/grammar-schools/${slug}`
   return {
     title: brandedTitle(area.metaTitle),
-    description: area.metaDescription,
+    description: metaDescription(area.metaDescription),
     alternates: { canonical: url, languages: { 'en-GB': url, 'x-default': url } },
     keywords: `grammar schools ${area.name}, 11 plus ${area.name}, ${area.name} 11+ entry requirements, grammar school ${area.name} score`,
     robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
