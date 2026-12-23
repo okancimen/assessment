@@ -1,8 +1,11 @@
-import { createClient as createAuthClient } from '@/lib/supabase/server'
-import { createClient } from '@supabase/supabase-js'
-import { redirect, notFound } from 'next/navigation'
+import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import Navbar from '@/components/dashboard/Navbar'
+import { AdminMain } from '@/components/admin/AdminUi'
+import { isUuid } from '@/lib/admin-api'
+import { requireAdminPage } from '@/lib/admin-auth'
+import { one } from '@/lib/admin-data'
+import { ASSESSMENT_TYPE_LABELS, formatDate, formatDateTime } from '@/lib/admin-format'
+import { createAdminClient } from '@/lib/supabase/admin'
 import ForceCompleteButton from './ForceCompleteButton'
 
 const AGE_TIER_LABEL: Record<number, string> = { 1: '6–9', 2: '10–13', 3: '14–17', 4: '18–20' }
@@ -62,22 +65,13 @@ export default async function AdminUserDetailPage({
 }) {
   const { id } = await params
 
-  const authClient = await createAuthClient()
-  const { data: { user: adminUser } } = await authClient.auth.getUser()
-  if (!adminUser) redirect('/auth/login')
-
-  const allowed = (process.env.ADMIN_EMAIL ?? '').split(',').map((e) => e.trim().toLowerCase())
-  if (!allowed.includes(adminUser.email?.toLowerCase() ?? '')) redirect('/dashboard')
-
-  const db = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY!,
-    { auth: { persistSession: false } },
-  )
+  await requireAdminPage()
+  if (!isUuid(id)) notFound()
+  const db = createAdminClient()
 
   const [authResult, profileResult, childrenResult] = await Promise.all([
     db.auth.admin.getUserById(id),
-    db.from('profiles').select('country, city, is_admin').eq('id', id).single(),
+    db.from('profiles').select('country, city, is_admin').eq('id', id).maybeSingle(),
     db.from('children')
       .select('id, name, date_of_birth, goals, subjects, outcome_goal, created_at')
       .or(`parent_id.eq.${id},student_user_id.eq.${id}`)
@@ -87,17 +81,19 @@ export default async function AdminUserDetailPage({
   const targetUser = authResult.data?.user
   if (!targetUser) notFound()
 
+  if (profileResult.error) throw new Error(`Database error: ${profileResult.error.message}`)
+  if (childrenResult.error) throw new Error(`Database error: ${childrenResult.error.message}`)
   const profile = profileResult.data
   const children = childrenResult.data ?? []
 
   // Fetch assessments for all children
   const childIds = children.map((c) => c.id)
-  const assessmentsResult = childIds.length > 0
-    ? await db.from('assessments')
+  const assessmentsResult = await db.from('assessments')
         .select('id, child_id, assessment_type, status, created_at, completed_at, reminder_sent_at, reminder_count, results(overall_score, standardized_score, subject_scores)')
         .in('child_id', childIds)
         .order('created_at', { ascending: false })
-    : { data: [] as { id: string; child_id: string; assessment_type: string; status: string; created_at: string; completed_at: string | null; reminder_sent_at: string | null; reminder_count: number | null; results: { overall_score: number | null; standardized_score: number | null; subject_scores: Record<string, number> | null }[] }[] }
+
+  if (assessmentsResult.error) throw new Error(`Database error: ${assessmentsResult.error.message}`)
 
   const assessmentsByChild: Record<string, typeof assessmentsResult.data> = {}
   for (const a of assessmentsResult.data ?? []) {
@@ -106,12 +102,12 @@ export default async function AdminUserDetailPage({
     assessmentsByChild[cid]!.push(a)
   }
 
-  const personalityResult = childIds.length > 0
-    ? await db.from('personality_assessments')
+  const personalityResult = await db.from('personality_assessments')
         .select('id, child_id, status, age_tier, created_at, personality_results(top_strengths)')
         .in('child_id', childIds)
         .order('created_at', { ascending: false })
-    : { data: [] as { id: string; child_id: string; status: string; age_tier: number; created_at: string; personality_results: { top_strengths: string[] }[] }[] }
+
+  if (personalityResult.error) throw new Error(`Database error: ${personalityResult.error.message}`)
 
   const personalityByChild: Record<string, typeof personalityResult.data> = {}
   for (const pa of personalityResult.data ?? []) {
@@ -124,11 +120,11 @@ export default async function AdminUserDetailPage({
     .filter((a) => a.status === 'in_progress')
     .map((a) => a.id as string)
 
-  const sessionsResult = inProgressIds.length > 0
-    ? await db.from('assessment_sessions')
+  const sessionsResult = await db.from('assessment_sessions')
         .select('assessment_id, subject_index, question_index')
         .in('assessment_id', inProgressIds)
-    : { data: [] as { assessment_id: string; subject_index: number; question_index: number }[] }
+
+  if (sessionsResult.error) throw new Error(`Database error: ${sessionsResult.error.message}`)
 
   const sessionsByAssessment: Record<string, { subject_index: number; question_index: number }> = {}
   for (const s of sessionsResult.data ?? []) {
@@ -138,13 +134,12 @@ export default async function AdminUserDetailPage({
   const fullName = (targetUser.user_metadata?.full_name as string | undefined) ?? null
 
   return (
-    <div className="min-h-screen bg-[#f5f5f7] flex flex-col">
-      <Navbar isAdmin />
-      <main className="max-w-3xl mx-auto w-full px-4 sm:px-6 py-10 space-y-6">
+    <AdminMain>
+      <div className="max-w-3xl space-y-6">
 
         <div className="flex items-center gap-3 mb-2">
           <Link href="/admin" className="text-xs font-medium text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">
-            ← Back to admin
+            ← Overview
           </Link>
         </div>
 
@@ -154,7 +149,7 @@ export default async function AdminUserDetailPage({
           </div>
           <div>
             <h1 className="text-xl font-bold text-[#1d1d1f] tracking-tight">{fullName ?? 'No name'}</h1>
-            <p className="text-sm text-[#6e6e73]">{targetUser.email}</p>
+            <p className="text-sm text-[#6e6e73] break-all">{targetUser.email}</p>
           </div>
           {profile?.is_admin && <Badge color="amber">Admin</Badge>}
         </div>
@@ -164,8 +159,8 @@ export default async function AdminUserDetailPage({
           <Row label="User ID" value={<span className="font-mono text-[10px]">{targetUser.id}</span>} />
           <Row label="Email" value={targetUser.email} />
           <Row label="Full name" value={fullName} />
-          <Row label="Registered" value={new Date(targetUser.created_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })} />
-          <Row label="Last sign in" value={targetUser.last_sign_in_at ? new Date(targetUser.last_sign_in_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : null} />
+          <Row label="Registered" value={formatDateTime(targetUser.created_at)} />
+          <Row label="Last sign in" value={targetUser.last_sign_in_at ? formatDateTime(targetUser.last_sign_in_at) : null} />
           <Row label="Location" value={[profile?.city, profile?.country].filter(Boolean).join(', ') || null} />
           <Row label="Provider" value={targetUser.app_metadata?.provider as string ?? 'email'} />
         </Section>
@@ -175,14 +170,15 @@ export default async function AdminUserDetailPage({
           <Section title={`Children (${children.length})`}>
             <div className="space-y-6">
               {children.map((child) => {
-                const age = Math.floor((Date.now() - new Date(child.date_of_birth as string).getTime()) / (365.25 * 24 * 60 * 60 * 1000))
+                const dob = child.date_of_birth as string | null
+                const age = dob ? Math.floor((new Date().getTime() - new Date(dob).getTime()) / (365.25 * 24 * 60 * 60 * 1000)) : null
                 const childAssessments = assessmentsByChild[child.id] ?? []
                 return (
                   <div key={child.id} className="border border-[#f5f5f7] rounded-2xl p-5 space-y-4">
                     <div className="flex items-center justify-between">
                       <div>
                         <p className="text-sm font-semibold text-[#1d1d1f]">{child.name as string}</p>
-                        <p className="text-xs text-[#6e6e73]">Age {age} · DOB {new Date(child.date_of_birth as string).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
+                        <p className="text-xs text-[#6e6e73]">{dob ? <>Age {age} · born {formatDate(dob)}</> : 'No date of birth'}</p>
                       </div>
                     </div>
 
@@ -224,8 +220,8 @@ export default async function AdminUserDetailPage({
                         <p className="text-[10px] font-semibold text-[#6e6e73] uppercase tracking-wide mb-2">Assessments</p>
                         <div className="space-y-3">
                           {childAssessments.map((a) => {
-                            const resultRow = (a.results as { overall_score?: number | null; standardized_score?: number | null; subject_scores?: Record<string, number> | null }[] | null)?.[0]
-                            const isInternship = a.assessment_type === 'internship'
+                            const resultRow = one<{ standardized_score: number | null; subject_scores: Record<string, number> | null }>(a.results)
+                            const isInternship = a.assessment_type === 'internship' || a.assessment_type === 'internship_university'
                             const session = a.status === 'in_progress' ? sessionsByAssessment[a.id as string] : null
                             const INTERNSHIP_CUMULATIVE = [0, 5, 10, 20, 28, 34]
                             const progressText = session
@@ -254,9 +250,9 @@ export default async function AdminUserDetailPage({
                               <div key={a.id as string} className="bg-[#f5f5f7] rounded-xl px-4 py-3 space-y-2.5">
                                 {/* Header row */}
                                 <div className="flex items-center justify-between">
-                                  <div className="flex items-center gap-2">
+                                  <div className="flex flex-wrap items-center gap-2">
                                     <Badge color={isInternship ? 'purple' : 'indigo'}>
-                                      {isInternship ? 'Internship' : 'Academic'}
+                                      {ASSESSMENT_TYPE_LABELS[a.assessment_type ?? 'academic'] ?? a.assessment_type}
                                     </Badge>
                                     <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full ${
                                       a.status === 'completed' ? 'bg-emerald-100 text-emerald-700'
@@ -269,7 +265,7 @@ export default async function AdminUserDetailPage({
                                       <span className="text-[10px] text-[#6e6e73] font-medium">{progressText} questions</span>
                                     )}
                                     <span className="text-[10px] text-[#6e6e73]">
-                                      {new Date(a.created_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+                                      {formatDate(a.created_at)}
                                     </span>
                                   </div>
                                   {a.status === 'completed' && (
@@ -325,7 +321,7 @@ export default async function AdminUserDetailPage({
                                       <div className="text-right">
                                         {lastSent && (
                                           <p className="text-[10px] text-[#6e6e73]">
-                                            Last: {new Date(lastSent).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}
+                                            Last: {formatDate(lastSent, { day: 'numeric', month: 'short' })}
                                           </p>
                                         )}
                                         {count < 3 && (
@@ -413,11 +409,11 @@ export default async function AdminUserDetailPage({
                         <p className="text-[10px] font-semibold text-[#6e6e73] uppercase tracking-wide mb-2">Personality</p>
                         <div className="space-y-3">
                           {(personalityByChild[child.id] ?? []).map((pa) => {
-                            const topStrengths = (pa.personality_results as { top_strengths: string[] }[] | null)?.[0]?.top_strengths ?? []
+                            const topStrengths = one<{ top_strengths: string[] | null }>(pa.personality_results)?.top_strengths ?? []
                             return (
                               <div key={pa.id as string} className="bg-[#f5f5f7] rounded-xl px-4 py-3 space-y-2.5">
                                 <div className="flex items-center justify-between">
-                                  <div className="flex items-center gap-2">
+                                  <div className="flex flex-wrap items-center gap-2">
                                     <Badge color="emerald">Personality</Badge>
                                     <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full ${
                                       pa.status === 'completed' ? 'bg-emerald-100 text-emerald-700'
@@ -430,7 +426,7 @@ export default async function AdminUserDetailPage({
                                       Ages {AGE_TIER_LABEL[pa.age_tier as number] ?? pa.age_tier}
                                     </span>
                                     <span className="text-[10px] text-[#6e6e73]">
-                                      {new Date(pa.created_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+                                      {formatDate(pa.created_at)}
                                     </span>
                                   </div>
                                   {pa.status === 'completed' && (
@@ -466,7 +462,7 @@ export default async function AdminUserDetailPage({
           </Section>
         )}
 
-      </main>
-    </div>
+      </div>
+    </AdminMain>
   )
 }

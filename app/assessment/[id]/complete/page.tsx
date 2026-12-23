@@ -36,7 +36,7 @@ export default async function CompletePage({
 
   const adminMode = isAdminEmail(user.email)
   const child = assessment.children as unknown as { parent_id: string; student_user_id: string | null; name: string }
-  const isInternship = assessment.assessment_type === 'internship'
+  const isInternship = assessment.assessment_type === 'internship' || assessment.assessment_type === 'internship_university'
 
   const authorized = adminMode || (isInternship
     ? child.parent_id === user.id || child.student_user_id === user.id

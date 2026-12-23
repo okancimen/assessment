@@ -42,7 +42,7 @@ export default function GrowthLineChart({ data }: { data: DailyPoint[] }) {
           formatter={(v) => [v, 'New users']}
         />
         <Line
-          type="monotone"
+          type="linear"
           dataKey="users"
           stroke="#4F46E5"
           strokeWidth={2}

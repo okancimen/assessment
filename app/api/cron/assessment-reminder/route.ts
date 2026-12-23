@@ -71,11 +71,10 @@ export async function GET(req: NextRequest) {
     if (!isDue) { skipped++; continue }
 
     const nextCount = (count + 1) as 1 | 2 | 3
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const child = (a.children as unknown) as { name: string; parent_id: string; student_user_id: string | null }
 
     try {
-      if (a.assessment_type === 'internship') {
+      if (a.assessment_type === 'internship' || a.assessment_type === 'internship_university') {
         // For internship: email the student directly (student_user_id) if self-registered,
         // otherwise fall back to parent
         const recipientId = child.student_user_id ?? child.parent_id

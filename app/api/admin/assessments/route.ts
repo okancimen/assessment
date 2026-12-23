@@ -1,35 +1,23 @@
-import { createClient as createAuthClient } from '@/lib/supabase/server'
-import { createClient } from '@supabase/supabase-js'
 import { NextResponse } from 'next/server'
+import { apiError, isUuid, withAdmin } from '@/lib/admin-api'
+import { logAdminAction } from '@/lib/admin-auth'
 
+/** Deletes a guest assessment. Assessments that belong to an account cannot be deleted here. */
 export async function DELETE(req: Request) {
-  const authClient = await createAuthClient()
-  const { data: { user } } = await authClient.auth.getUser()
-  if (!user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+  return withAdmin(async ({ admin, db }) => {
+    const { assessmentId, type } = await req.json()
+    if (!isUuid(assessmentId)) return apiError('Missing assessmentId', 400)
 
-  const allowed = (process.env.ADMIN_EMAIL ?? '').split(',').map((e) => e.trim().toLowerCase())
-  if (!allowed.includes(user.email?.toLowerCase() ?? '')) {
-    return NextResponse.json({ error: 'Forbidden' }, { status: 403 })
-  }
+    // Personality assessments live in their own table; everything else is in assessments.
+    const table = type === 'personality' ? 'personality_assessments' : 'assessments'
 
-  const { assessmentId, type } = await req.json()
-  if (!assessmentId || typeof assessmentId !== 'string') {
-    return NextResponse.json({ error: 'Missing assessmentId' }, { status: 400 })
-  }
+    // Sessions, answers and results go too (ON DELETE CASCADE).
+    const { data, error } = await db.from(table).delete()
+      .eq('id', assessmentId).is('child_id', null).select('id')
+    if (error) return apiError(error.message, 500)
+    if (!data?.length) return apiError('This assessment no longer exists, or it now belongs to an account.', 409)
 
-  // Personality assessments live in their own table; everything else is academic/internship.
-  const table = type === 'personality' ? 'personality_assessments' : 'assessments'
-
-  const db = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY!,
-    { auth: { persistSession: false } },
-  )
-
-  // Related rows (sessions, answers, results) reference the parent via
-  // ON DELETE CASCADE, so deleting the parent row removes them too.
-  const { error } = await db.from(table).delete().eq('id', assessmentId)
-  if (error) return NextResponse.json({ error: error.message }, { status: 500 })
-
-  return NextResponse.json({ success: true })
+    await logAdminAction(db, admin, 'delete', table, assessmentId)
+    return NextResponse.json({ success: true })
+  })
 }

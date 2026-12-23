@@ -1,7 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
-import { getInternshipSubjects, InternshipTrack } from '@/types'
+import { getInternshipSubjects, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
+
+// The database stores the English names; the Turkish form sends Turkish ones.
+const YEAR_GROUPS: Record<string, string> = {
+  'Year 1': 'Year 1', 'Year 2': 'Year 2', 'Placement Year': 'Placement Year', 'Final Year': 'Final Year',
+  '1. Yıl': 'Year 1', '2. Yıl': 'Year 2', 'Staj Yılı': 'Placement Year', 'Son Yıl': 'Final Year',
+}
 
 export async function POST(request: NextRequest) {
   try {
@@ -20,6 +26,18 @@ export async function POST(request: NextRequest) {
 
     if (!full_name || !university_name || !year_group || !track_preference) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 })
+    }
+
+    if (!INTERNSHIP_TRACKS.includes(track_preference)) {
+      return NextResponse.json({ error: 'Invalid track' }, { status: 400 })
+    }
+    const yearGroup = YEAR_GROUPS[year_group]
+    if (!yearGroup) return NextResponse.json({ error: 'Invalid year group' }, { status: 400 })
+
+    // The CV is a path in the private bucket, and must be in the student's own folder.
+    const cvPath = typeof cv_url === 'string' && cv_url ? cv_url : null
+    if (cvPath && !(cvPath.startsWith(`${user.id}/`) && /^[^/]+\/\d+\.pdf$/.test(cvPath))) {
+      return NextResponse.json({ error: 'Invalid CV' }, { status: 400 })
     }
 
     const primaryTrack = track_preference as InternshipTrack
@@ -52,53 +70,59 @@ export async function POST(request: NextRequest) {
     }
 
     // Check for existing active university assessment
-    const { data: existing } = await db
+    const { data: existing, error: existingError } = await db
       .from('assessments')
-      .select('id, status')
+      .select('id')
       .eq('child_id', childId)
       .eq('assessment_type', 'internship_university')
-      .in('status', ['not_started', 'in_progress'])
+      .in('status', ['pending', 'in_progress'])
+      .order('created_at', { ascending: false })
+      .limit(1)
       .maybeSingle()
+    if (existingError) return NextResponse.json({ error: existingError.message }, { status: 500 })
 
     if (existing) {
       return NextResponse.json({ assessment_id: existing.id })
     }
 
-    // Build subject sequence for this track
-    const subjects = getInternshipSubjects(primaryTrack)
-
-    // Create assessment
     const { data: assessment, error: assessmentError } = await db
       .from('assessments')
-      .insert({
-        child_id: childId,
-        assessment_type: 'internship_university',
-        status: 'not_started',
-        subjects,
-        subject_index: 0,
-        question_index: 0,
-      })
-      .select()
+      .insert({ child_id: childId, assessment_type: 'internship_university', status: 'pending' })
+      .select('id')
       .single()
 
     if (assessmentError) return NextResponse.json({ error: assessmentError.message }, { status: 500 })
 
-    // Store university-specific profile
     const { error: profileError } = await db
       .from('university_profiles')
       .insert({
         assessment_id: assessment.id,
         child_id: childId,
         university_name,
-        year_group,
+        year_group: yearGroup,
         track_preference: primaryTrack,
         personal_statement: personal_statement || null,
-        cv_url: cv_url || null,
+        cv_url: cvPath,
       })
 
-    if (profileError) {
-      // Non-fatal — assessment still created
-      console.error('[work-experience/apply] profile insert failed', profileError.message)
+    const { error: sessionError } = profileError ? { error: null } : await db
+      .from('assessment_sessions')
+      .insert({
+        assessment_id: assessment.id,
+        current_subject: getInternshipSubjects(primaryTrack)[0],
+        subject_index: 0,
+        question_index: 0,
+        difficulty_level: 5,
+        subject_scores: {},
+        completed_subjects: [],
+      })
+
+    const setupError = profileError ?? sessionError
+    if (setupError) {
+      // Without both rows the assessment cannot be taken, so remove it and let the student try again.
+      await db.from('assessments').delete().eq('id', assessment.id)
+      console.error('[work-experience/apply]', setupError.message)
+      return NextResponse.json({ error: 'We could not save your application. Please try again.' }, { status: 500 })
     }
 
     return NextResponse.json({ assessment_id: assessment.id })

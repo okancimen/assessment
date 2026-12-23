@@ -34,6 +34,11 @@ export async function sendInternshipConfirmationEmail(opts: {
   )
 }
 
+// Applicants type these themselves
+function esc(s: string) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+}
+
 export async function sendInternshipAdminAlertEmail(opts: {
   adminEmails: string[]
   applicantName: string
@@ -49,9 +54,9 @@ export async function sendInternshipAdminAlertEmail(opts: {
       `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
         <h1 style="font-size:20px;font-weight:700;margin:0 0 16px">New Internship Application</h1>
         <table style="width:100%;border-collapse:collapse;font-size:14px;margin-bottom:24px">
-          <tr><td style="padding:6px 0;color:#6b7280;width:120px">Name</td><td style="padding:6px 0;font-weight:600">${opts.applicantName}</td></tr>
-          <tr><td style="padding:6px 0;color:#6b7280">Track</td><td style="padding:6px 0;font-weight:600">${opts.track}</td></tr>
-          <tr><td style="padding:6px 0;color:#6b7280">School</td><td style="padding:6px 0">${opts.school}</td></tr>
+          <tr><td style="padding:6px 0;color:#6b7280;width:120px">Name</td><td style="padding:6px 0;font-weight:600">${esc(opts.applicantName)}</td></tr>
+          <tr><td style="padding:6px 0;color:#6b7280">Track</td><td style="padding:6px 0;font-weight:600">${esc(opts.track)}</td></tr>
+          <tr><td style="padding:6px 0;color:#6b7280">School</td><td style="padding:6px 0">${esc(opts.school)}</td></tr>
         </table>
         <a href="${siteUrl}/admin/internship/${opts.assessmentId}"
            style="display:block;background:#4f46e5;color:#fff;text-decoration:none;text-align:center;padding:14px;border-radius:10px;font-weight:600;font-size:14px;margin-bottom:28px">

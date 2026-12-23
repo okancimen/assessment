@@ -1,11 +1,10 @@
 'use client'
 
 import { useRouter, useSearchParams } from 'next/navigation'
-import { INTERNSHIP_TRACKS, INTERNSHIP_TRACK_LABELS, InternshipTrack } from '@/types'
+import { FIELD } from '@/components/admin/AdminUi'
+import { INTERNSHIP_TRACKS, INTERNSHIP_TRACK_LABELS } from '@/types'
 
-interface Cohort { id: string; name: string }
-
-export default function InternshipFilterBar({ cohorts }: { cohorts: Cohort[] }) {
+export default function InternshipFilterBar({ cohorts, testCount }: { cohorts: { id: string; name: string }[]; testCount: number }) {
   const router = useRouter()
   const sp = useSearchParams()
 
@@ -16,42 +15,24 @@ export default function InternshipFilterBar({ cohorts }: { cohorts: Cohort[] }) 
     router.push(`/admin/internship?${params.toString()}`)
   }
 
+  const select = (key: string, label: string, options: [string, string][]) => (
+    <select aria-label={label} value={sp.get(key) ?? ''} onChange={(e) => update(key, e.target.value)} className={FIELD}>
+      <option value="">{label}</option>
+      {options.map(([value, text]) => <option key={value} value={value}>{text}</option>)}
+    </select>
+  )
+
   return (
-    <div className="flex flex-wrap gap-3">
-      <select
-        value={sp.get('status') ?? ''}
-        onChange={(e) => update('status', e.target.value)}
-        className="border border-[#d2d2d7] rounded-xl px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#4F46E5]"
-      >
-        <option value="">All statuses</option>
-        <option value="completed">Completed</option>
-        <option value="in_progress">In progress</option>
-        <option value="pending">Pending</option>
-      </select>
-
-      <select
-        value={sp.get('track') ?? ''}
-        onChange={(e) => update('track', e.target.value)}
-        className="border border-[#d2d2d7] rounded-xl px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#4F46E5]"
-      >
-        <option value="">All tracks</option>
-        {INTERNSHIP_TRACKS.map((t) => (
-          <option key={t} value={t}>{INTERNSHIP_TRACK_LABELS[t]}</option>
-        ))}
-      </select>
-
-      {cohorts.length > 0 && (
-        <select
-          value={sp.get('cohort_id') ?? ''}
-          onChange={(e) => update('cohort_id', e.target.value)}
-          className="border border-[#d2d2d7] rounded-xl px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#4F46E5]"
-        >
-          <option value="">All cohorts</option>
-          <option value="none">No cohort</option>
-          {cohorts.map((c) => (
-            <option key={c.id} value={c.id}>{c.name}</option>
-          ))}
-        </select>
+    <div className="flex flex-wrap items-center gap-2 px-4 sm:px-5 py-3 border-b border-[#E2E6EF]">
+      {select('kind', 'School and university', [['school', 'School'], ['university', 'University']])}
+      {select('status', 'All statuses', [['completed', 'Completed'], ['in_progress', 'In progress'], ['pending', 'Pending']])}
+      {select('track', 'All tracks', INTERNSHIP_TRACKS.map((t) => [t, INTERNSHIP_TRACK_LABELS[t]]))}
+      {select('cohort_id', 'All cohorts', [['none', 'No cohort'], ...cohorts.map((c): [string, string] => [c.id, c.name])])}
+      {testCount > 0 && (
+        <label className="flex items-center gap-2 text-sm text-[#475569] ml-1">
+          <input type="checkbox" checked={sp.get('test') === '1'} onChange={(e) => update('test', e.target.checked ? '1' : '')} />
+          Show test records ({testCount})
+        </label>
       )}
     </div>
   )

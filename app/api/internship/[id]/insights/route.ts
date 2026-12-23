@@ -25,7 +25,7 @@ export async function POST(
       .from('assessments')
       .select('*, children(parent_id, student_user_id, name)')
       .eq('id', id)
-      .eq('assessment_type', 'internship')
+      .in('assessment_type', ['internship', 'internship_university'])
       .single()
 
     if (!assessment) return NextResponse.json({ error: 'Not found' }, { status: 404 })
@@ -62,7 +62,7 @@ export async function POST(
       ? Object.entries(scores.track_fit).map(([t, v]) => `${t.replace('_', ' ')}: ${v}%`).join(', ')
       : 'not available'
 
-    const prompt = `You are writing personalised phase insight cards for a high school student's internship assessment report.
+    const prompt = `You are writing personalised phase insight cards for a ${assessment.assessment_type === 'internship_university' ? 'university' : 'high school'} student's internship assessment report.
 
 Student: ${child.name}
 Overall readiness tier: ${scores.tier ?? 'Developing'}

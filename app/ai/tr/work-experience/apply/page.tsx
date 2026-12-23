@@ -79,15 +79,14 @@ export default function WorkExperienceApplyTRPage() {
         const path = `${user?.id ?? 'anon'}/${Date.now()}.pdf`
         const { error: uploadError } = await supabase.storage
           .from('fellowship-cvs')
-          .upload(path, cvFile, { contentType: 'application/pdf', upsert: true })
+          .upload(path, cvFile, { contentType: 'application/pdf' })
         if (uploadError) {
           setError(`CV yükleme başarısız: ${uploadError.message}`)
           setLoading(false)
           setUploadStatus('')
           return
         }
-        const { data: { publicUrl } } = supabase.storage.from('fellowship-cvs').getPublicUrl(path)
-        cvUrl = publicUrl
+        cvUrl = path // private bucket: admins open it through a short-lived link
         setUploadStatus('')
       }
 

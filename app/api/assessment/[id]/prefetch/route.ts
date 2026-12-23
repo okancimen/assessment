@@ -35,7 +35,8 @@ export async function POST(
     if (!assessment) return NextResponse.json({ ok: false })
 
     const isGuest = !assessment.child_id && !!assessment.guest_token
-    const isInternship = assessment.assessment_type === 'internship'
+    const isUniversity = assessment.assessment_type === 'internship_university'
+    const isInternship = assessment.assessment_type === 'internship' || isUniversity
 
     if (isGuest) {
       if (!guestToken || assessment.guest_token !== guestToken) return NextResponse.json({ ok: false })
@@ -51,7 +52,7 @@ export async function POST(
     if (!authorized) return NextResponse.json({ ok: false })
 
     if (isInternship) {
-      return handleInternshipPrefetch(id, db, session, user.id)
+      return handleInternshipPrefetch(id, db, session, isUniversity)
     }
     return handleAcademicPrefetch(id, db, session, child)
   } catch {
@@ -106,12 +107,16 @@ async function handleAcademicPrefetch(id: string, supabase: any, session: any, c
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-async function handleInternshipPrefetch(id: string, supabase: any, session: any, _userId: string) {
+async function handleInternshipPrefetch(id: string, supabase: any, session: any, isUniversity: boolean) {
   const { data: profile } = await supabase
-    .from('internship_profiles').select('track_preferences, admin_assigned_track').eq('assessment_id', id).single()
+    .from(isUniversity ? 'university_profiles' : 'internship_profiles')
+    .select(isUniversity ? 'track_preference' : 'track_preferences, admin_assigned_track')
+    .eq('assessment_id', id).single()
   if (!profile) return NextResponse.json({ ok: false })
 
-  const track = (profile.admin_assigned_track ?? profile.track_preferences?.[0]) as InternshipTrack
+  const track = (isUniversity
+    ? profile.track_preference
+    : profile.admin_assigned_track ?? profile.track_preferences?.[0]) as InternshipTrack
   if (!track) return NextResponse.json({ ok: false })
 
   const subjects = getInternshipSubjects(track)
@@ -147,7 +152,7 @@ async function handleInternshipPrefetch(id: string, supabase: any, session: any,
         .map((q: any) => (q.questions.options as { text: string }[]).map((o) => o.text))
     : []
 
-  const questionData = await generateInternshipQuestion(targetSubject, track, targetDifficulty, usedTexts, usedInterestOptions)
+  const questionData = await generateInternshipQuestion(targetSubject, track, targetDifficulty, usedTexts, usedInterestOptions, isUniversity)
 
   const { data: question } = await supabase.from('questions').insert({
     subject: targetSubject, topic: questionData.topic, difficulty: questionData.difficulty,

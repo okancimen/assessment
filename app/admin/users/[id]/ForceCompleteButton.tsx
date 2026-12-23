@@ -8,9 +8,9 @@ export default function ForceCompleteButton({ assessmentId }: { assessmentId: st
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [done, setDone] = useState(false)
+  const [confirming, setConfirming] = useState(false)
 
   async function handleForceComplete() {
-    if (!confirm('Force-complete this assessment? This will compute and save results from the answered questions.')) return
     setLoading(true)
     setError('')
     try {
@@ -33,14 +33,19 @@ export default function ForceCompleteButton({ assessmentId }: { assessmentId: st
 
   return (
     <div className="flex flex-col items-end gap-0.5">
-      <button
-        onClick={handleForceComplete}
-        disabled={loading}
-        className="text-[10px] text-amber-600 font-semibold hover:underline disabled:opacity-50"
-      >
-        {loading ? 'Processing…' : 'Force complete'}
-      </button>
-      {error && <span className="text-[9px] text-red-500">{error}</span>}
+      {confirming ? (
+        <span className="flex items-center gap-2 text-[11px] font-semibold">
+          <button onClick={handleForceComplete} disabled={loading} className="text-amber-700 hover:underline disabled:opacity-50">
+            {loading ? 'Processing…' : 'Save results now'}
+          </button>
+          {!loading && <button onClick={() => setConfirming(false)} className="text-[#6e6e73] hover:underline">Cancel</button>}
+        </span>
+      ) : (
+        <button onClick={() => setConfirming(true)} className="text-[11px] text-amber-700 font-semibold hover:underline">
+          Force complete
+        </button>
+      )}
+      {error && <span className="text-[11px] text-red-600">{error}</span>}
     </div>
   )
 }

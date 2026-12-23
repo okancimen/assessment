@@ -1,3 +1,4 @@
+import { isAdminEmail } from '@/lib/admin'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { redirect, notFound } from 'next/navigation'
@@ -62,12 +63,12 @@ export default async function StrengthsResultsPage({
   const pa = result.personality_assessments as unknown as {
     parent_id: string
     age_tier: number
-    children: { name: string; date_of_birth: string }
+    children: { name: string; date_of_birth: string } | null
   } | null
 
   const dashHref = locale !== 'en' ? `/${locale}/dashboard` : '/dashboard'
 
-  if (!pa || pa.parent_id !== user.id) redirect(dashHref)
+  if (!pa?.children || (pa.parent_id !== user.id && !isAdminEmail(user.email))) redirect(dashHref)
 
   const child = pa.children
   const age = getAge(child.date_of_birth)
@@ -82,7 +83,7 @@ export default async function StrengthsResultsPage({
   const { data: siblingAssessments } = await admin
     .from('personality_assessments')
     .select('id')
-    .eq('parent_id', user.id)
+    .eq('parent_id', pa.parent_id)
     .eq('status', 'completed')
     .neq('id', assessmentId)
 
