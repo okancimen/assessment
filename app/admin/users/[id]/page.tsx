@@ -220,7 +220,7 @@ export default async function AdminUserDetailPage({
                         <p className="text-[10px] font-semibold text-[#6e6e73] uppercase tracking-wide mb-2">Assessments</p>
                         <div className="space-y-3">
                           {childAssessments.map((a) => {
-                            const resultRow = one<{ standardized_score: number | null; subject_scores: Record<string, number> | null }>(a.results)
+                            const resultRow = one<{ standardized_score: number | null; subject_scores: unknown }>(a.results)
                             const isInternship = a.assessment_type === 'internship' || a.assessment_type === 'internship_university'
                             const session = a.status === 'in_progress' ? sessionsByAssessment[a.id as string] : null
                             const INTERNSHIP_CUMULATIVE = [0, 5, 10, 20, 28, 34]
@@ -232,7 +232,7 @@ export default async function AdminUserDetailPage({
 
                             // Academic scores
                             const stdScore = resultRow?.standardized_score
-                            const subjectScores = resultRow?.subject_scores as Record<string, number> | null | undefined
+                            const subjectScores = resultRow?.subject_scores as Record<string, { standardized_score?: number } | undefined> | null | undefined
 
                             // Internship scores
                             const internshipScores = isInternship ? (subjectScores as {
@@ -341,7 +341,7 @@ export default async function AdminUserDetailPage({
                                     {subjectScores && (
                                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
                                         {Object.entries(ACADEMIC_SUBJECT_LABELS).map(([key, label]) => {
-                                          const s = subjectScores[key]
+                                          const s = subjectScores[key]?.standardized_score
                                           if (s == null) return null
                                           return (
                                             <div key={key} className="bg-white rounded-lg px-2.5 py-1.5 text-center">
