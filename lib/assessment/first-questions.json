@@ -1,0 +1,3196 @@
+{
+ "en": {
+  "3": [
+   {
+    "topic": "grammar",
+    "question": "Which word finishes the sentence? Yesterday, we ___ to the park.",
+    "answers": [
+     "went",
+     "go",
+     "goes",
+     "going"
+    ],
+    "explanation": "‘Yesterday’ tells us it has already happened, so we say ‘went’. Well done for thinking about time!"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Which word means very big?",
+    "answers": [
+     "huge",
+     "tiny",
+     "quick",
+     "quiet"
+    ],
+    "explanation": "‘Huge’ means very, very big, like an elephant or a mountain."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which mark goes at the end of this sentence? Where is my hat___",
+    "answers": [
+     "A question mark",
+     "A full stop",
+     "A comma",
+     "An apostrophe"
+    ],
+    "explanation": "The sentence is asking something, so it needs a question mark at the end."
+   },
+   {
+    "topic": "grammar",
+    "question": "Which word means more than one child?",
+    "answers": [
+     "children",
+     "childs",
+     "childes",
+     "childrens"
+    ],
+    "explanation": "One child, two children. This word changes in a special way instead of just adding s."
+   },
+   {
+    "topic": "spelling",
+    "question": "Which word is spelt correctly?",
+    "answers": [
+     "said",
+     "sed",
+     "siad",
+     "sayd"
+    ],
+    "explanation": "‘Said’ is a tricky word. It sounds like ‘sed’, but we spell it s, a, i, d."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which sentence has its capital letters in the right places?",
+    "answers": [
+     "My dog is called Max.",
+     "my dog is called Max.",
+     "My dog is called max.",
+     "my Dog is called max."
+    ],
+    "explanation": "A sentence starts with a capital letter, and a name like Max needs one too."
+   },
+   {
+    "topic": "grammar",
+    "question": "Which word finishes the sentence? I would like ___ orange.",
+    "answers": [
+     "an",
+     "a",
+     "are",
+     "and"
+    ],
+    "explanation": "We use ‘an’ before a word that starts with a vowel sound, like ‘orange’."
+   },
+   {
+    "topic": "spelling",
+    "question": "Red, blue and green are all types of what? Pick the correct spelling.",
+    "answers": [
+     "colour",
+     "colur",
+     "coulor",
+     "collour"
+    ],
+    "explanation": "‘Colour’ is spelt c, o, l, o, u, r. Remember the u near the end!"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "What is the opposite of ‘hot’?",
+    "answers": [
+     "cold",
+     "big",
+     "soft",
+     "red"
+    ],
+    "explanation": "Opposites are very different from each other. Ice cream is cold, but soup is hot."
+   }
+  ],
+  "4": [
+   {
+    "topic": "grammar",
+    "question": "Which sentence is written correctly?",
+    "answers": [
+     "We were playing in the park.",
+     "We was playing in the park.",
+     "We is playing in the park.",
+     "We am playing in the park."
+    ],
+    "explanation": "We use ‘were’ with ‘we’ when talking about the past. ‘We were playing’ is just right!"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Which word means nearly the same as ‘happy’?",
+    "answers": [
+     "cheerful",
+     "gloomy",
+     "angry",
+     "tired"
+    ],
+    "explanation": "‘Cheerful’ means feeling or looking happy. A cheerful person often has a big smile."
+   },
+   {
+    "topic": "spelling",
+    "question": "Which word is spelt correctly?",
+    "answers": [
+     "favourite",
+     "favrite",
+     "favouritte",
+     "faverite"
+    ],
+    "explanation": "‘Favourite’ has ‘our’ in the middle and ends in ‘ite’. It has only one t."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which mark should go at the end of this sentence: ‘Where is my other sock’",
+    "answers": [
+     "A question mark",
+     "A full stop",
+     "A comma",
+     "An apostrophe"
+    ],
+    "explanation": "The sentence asks something, so it needs a question mark at the end."
+   },
+   {
+    "topic": "grammar",
+    "question": "Choose the correct word: ‘Yesterday, Mia ___ a picture of her cat.’",
+    "answers": [
+     "drew",
+     "drawed",
+     "drawn",
+     "draws"
+    ],
+    "explanation": "‘Yesterday’ tells us it happened in the past. The past tense of ‘draw’ is ‘drew’."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "What is the opposite of ‘ancient’?",
+    "answers": [
+     "modern",
+     "old",
+     "huge",
+     "broken"
+    ],
+    "explanation": "‘Ancient’ means very, very old. ‘Modern’ means new or from the present time, so it is the opposite."
+   },
+   {
+    "topic": "spelling",
+    "question": "What is the plural of ‘baby’?",
+    "answers": [
+     "babies",
+     "babys",
+     "babyes",
+     "babie's"
+    ],
+    "explanation": "When a word ends in a consonant and then y, we change the y to i and add ‘es’."
+   },
+   {
+    "topic": "grammar",
+    "question": "Which word is an adjective in this sentence: ‘The tiny mouse ran away.’",
+    "answers": [
+     "tiny",
+     "mouse",
+     "ran",
+     "away"
+    ],
+    "explanation": "An adjective describes a noun. ‘Tiny’ tells us what the mouse is like."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which sentence uses the apostrophe correctly?",
+    "answers": [
+     "Sam's dog is brown.",
+     "Sams' dog is brown.",
+     "Sams dog is brown.",
+     "Sam dog's is brown."
+    ],
+    "explanation": "The dog belongs to Sam, so we add an apostrophe and then s after his name."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Where would you go to borrow a book?",
+    "answers": [
+     "A library",
+     "A bakery",
+     "A chemist",
+     "A garage"
+    ],
+    "explanation": "A library lends books for you to read and then bring back."
+   }
+  ],
+  "6": [
+   {
+    "topic": "grammar",
+    "question": "Complete the sentence: By the time we reached the cinema, the film ___.",
+    "answers": [
+     "had already started",
+     "has already started",
+     "already starts",
+     "will already start"
+    ],
+    "explanation": "The film began before another past event (reaching the cinema), so we use 'had' plus 'started'."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Which word means the opposite of 'generous'?",
+    "answers": [
+     "mean",
+     "cheerful",
+     "wealthy",
+     "gentle"
+    ],
+    "explanation": "A generous person is happy to share, while a mean person does not like to give or share."
+   },
+   {
+    "topic": "spelling",
+    "question": "Which word is spelt correctly?",
+    "answers": [
+     "necessary",
+     "neccessary",
+     "necesary",
+     "neccesary"
+    ],
+    "explanation": "'Necessary' has one 'c' and two 's's. Think of a shirt: one collar and two sleeves!"
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which one shows bikes that belong to more than one girl?",
+    "answers": [
+     "the girls' bikes",
+     "the girl's bikes",
+     "the girls bikes",
+     "the girls bike's"
+    ],
+    "explanation": "For a plural owner ending in 's', the apostrophe goes after the 's': girls'."
+   },
+   {
+    "topic": "grammar",
+    "question": "Which sentence is correct?",
+    "answers": [
+     "Gran baked a cake for Sam and me.",
+     "Gran baked a cake for Sam and I.",
+     "Gran baked a cake for I and Sam.",
+     "Gran baked a cake for Sam and we."
+    ],
+    "explanation": "After 'for' we use 'me'. Try it without Sam: you would say 'a cake for me'."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Maya could not make out the tiny writing on the map. What does 'make out' mean here?",
+    "answers": [
+     "see clearly enough to read",
+     "copy very neatly",
+     "rub away completely",
+     "colour in carefully"
+    ],
+    "explanation": "Here, 'make out' means to manage to see something that is hard to see, such as tiny writing."
+   },
+   {
+    "topic": "spelling",
+    "question": "Choose the correct spelling: I will ___ be at your party on Saturday.",
+    "answers": [
+     "definitely",
+     "definately",
+     "definitly",
+     "definatly"
+    ],
+    "explanation": "'Definitely' has the word 'finite' hiding inside it: de-finite-ly."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which sentence is punctuated correctly?",
+    "answers": [
+     "'Where are you going?' asked Ben.",
+     "'Where are you going'? asked Ben.",
+     "'Where are you going? asked Ben.'",
+     "Where are you going? 'asked Ben.'"
+    ],
+    "explanation": "The speech marks go around the words spoken, and the question mark stays inside them."
+   },
+   {
+    "topic": "grammar",
+    "question": "Which word is the adverb in this sentence? The tired puppy slept peacefully.",
+    "answers": [
+     "peacefully",
+     "tired",
+     "puppy",
+     "slept"
+    ],
+    "explanation": "'Peacefully' is the adverb because it tells us how the puppy slept."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Which word is closest in meaning to 'reluctant'?",
+    "answers": [
+     "unwilling",
+     "eager",
+     "careless",
+     "relieved"
+    ],
+    "explanation": "If you are reluctant to do something, you do not really want to do it, so you are unwilling."
+   },
+   {
+    "topic": "spelling",
+    "question": "Which is the correct British spelling for the people who live next door?",
+    "answers": [
+     "neighbours",
+     "nieghbours",
+     "neighbors",
+     "neighbers"
+    ],
+    "explanation": "'Neighbours' has 'eigh', as in 'eight', and British spelling keeps the 'u' in 'our'."
+   }
+  ],
+  "7": [
+   {
+    "topic": "grammar",
+    "question": "Which sentence uses pronouns correctly?",
+    "answers": [
+     "The coach gave Sam and me a lift.",
+     "The coach gave Sam and I a lift.",
+     "The coach gave I and Sam a lift.",
+     "The coach gave Sam and myself and I a lift."
+    ],
+    "explanation": "Use 'me' because it receives the action. Try it without Sam: 'The coach gave me a lift.'"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Which word means 'lasting for only a very short time'?",
+    "answers": [
+     "ephemeral",
+     "perpetual",
+     "enormous",
+     "ambiguous"
+    ],
+    "explanation": "Something ephemeral is short-lived, like a rainbow that fades after a few moments."
+   },
+   {
+    "topic": "spelling",
+    "question": "Choose the correct word: You should ___ your speech before Friday.",
+    "answers": [
+     "practise",
+     "practice",
+     "practize",
+     "practiss"
+    ],
+    "explanation": "In British English, 'practise' with an s is the verb, while 'practice' with a c is the noun."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which phrase shows that one changing room is shared by several girls?",
+    "answers": [
+     "the girls' changing room",
+     "the girl's changing room",
+     "the girls changing room's",
+     "the girls's changing room"
+    ],
+    "explanation": "For a plural owner ending in s, such as 'girls', add the apostrophe after the s."
+   },
+   {
+    "topic": "grammar",
+    "question": "Complete the sentence: If I ___ about the concert, I would have bought a ticket.",
+    "answers": [
+     "had known",
+     "would have known",
+     "have known",
+     "am knowing"
+    ],
+    "explanation": "When imagining a different past, use 'had' plus the past participle after 'if': 'If I had known'."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Maya checks every tiny detail of her coursework with great care. Which word best describes her?",
+    "answers": [
+     "meticulous",
+     "negligent",
+     "impulsive",
+     "indifferent"
+    ],
+    "explanation": "A meticulous person pays very close and careful attention to details."
+   },
+   {
+    "topic": "spelling",
+    "question": "Which is the correct spelling of the word for a place to stay?",
+    "answers": [
+     "accommodation",
+     "accomodation",
+     "acommodation",
+     "accommadation"
+    ],
+    "explanation": "'Accommodation' has a double c and a double m, so there is room for both pairs!"
+   },
+   {
+    "topic": "grammar",
+    "question": "Which sentence makes it clear that Priya was the one running?",
+    "answers": [
+     "Running for the bus, Priya dropped her phone.",
+     "Running for the bus, Priya's phone fell out.",
+     "Priya dropped her phone, which was running for the bus.",
+     "Running for the bus, the phone slipped from Priya's hand."
+    ],
+    "explanation": "The opening phrase describes whoever comes straight after the comma, so 'Priya' needs to be there."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Which sentence is punctuated correctly?",
+    "answers": [
+     "The rain stopped; we carried on with the match.",
+     "The rain stopped, we carried on with the match.",
+     "The rain; stopped we carried on with the match.",
+     "The rain stopped we; carried on with the match."
+    ],
+    "explanation": "A semicolon can join two closely linked complete sentences. A comma on its own is not strong enough."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Which word is closest in meaning to 'candid'?",
+    "answers": [
+     "frank",
+     "secretive",
+     "sugary",
+     "nervous"
+    ],
+    "explanation": "Someone who is candid is open and honest, which is just what 'frank' means."
+   },
+   {
+    "topic": "spelling",
+    "question": "Which word, meaning 'careful to do your work well', is spelt correctly?",
+    "answers": [
+     "conscientious",
+     "consciencious",
+     "conscientous",
+     "consientious"
+    ],
+    "explanation": "'Conscientious' has 'sci' in the middle and ends in 'tious'. Thinking of 'science' can help with the middle."
+   }
+  ]
+ },
+ "tr": {
+  "3": [
+   {
+    "topic": "vocabulary",
+    "question": "“Büyük” sözcüğünün zıt anlamlısı hangisidir?",
+    "answers": [
+     "küçük",
+     "uzun",
+     "geniş",
+     "ağır"
+    ],
+    "explanation": "Zıt anlamlı sözcükler birbirinin tersini anlatır. “Büyük” sözcüğünün tersi “küçük” sözcüğüdür."
+   },
+   {
+    "topic": "spelling",
+    "question": "Hangisi doğru yazılmıştır?",
+    "answers": [
+     "her şey",
+     "herşey",
+     "her şiy",
+     "hersey"
+    ],
+    "explanation": "“Her şey” iki ayrı sözcüktür. Bu yüzden arasında boşluk bırakırız."
+   },
+   {
+    "topic": "punctuation",
+    "question": "“Adın ne” cümlesinin sonuna hangi işaret konur?",
+    "answers": [
+     "Soru işareti (?)",
+     "Nokta (.)",
+     "Virgül (,)",
+     "Kesme işareti (’)"
+    ],
+    "explanation": "“Adın ne?” cümlesi bir şey sorar. Soru cümlelerinin sonuna soru işareti koyarız."
+   },
+   {
+    "topic": "grammar",
+    "question": "Hangi cümle doğru söylenmiştir?",
+    "answers": [
+     "Biz okula gidiyoruz.",
+     "Biz okula gidiyorum.",
+     "Biz okula gidiyorsun.",
+     "Biz okula gidiyorsunuz."
+    ],
+    "explanation": "Cümle “biz” ile başlayınca sonu “gidiyoruz” olur. Böylece sözcükler birbiriyle uyumlu olur."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Elma, muz ve çileğin hepsine birden ne deriz?",
+    "answers": [
+     "meyve",
+     "sebze",
+     "oyuncak",
+     "hayvan"
+    ],
+    "explanation": "Elma, muz ve çilek tatlı yiyeceklerdir. Hepsine birden “meyve” deriz."
+   },
+   {
+    "topic": "spelling",
+    "question": "Hangi cümle doğru yazılmıştır?",
+    "answers": [
+     "Arkadaşım Elif gülüyor.",
+     "arkadaşım Elif gülüyor.",
+     "Arkadaşım elif gülüyor.",
+     "arkadaşım elif gülüyor."
+    ],
+    "explanation": "Cümleye büyük harfle başlarız. Elif bir kişinin adı olduğu için o da büyük harfle başlar."
+   },
+   {
+    "topic": "grammar",
+    "question": "Hangi cümle, yapılıp bitmiş bir işi anlatır?",
+    "answers": [
+     "Resim yaptım.",
+     "Resim yapacağım.",
+     "Resim yapıyorum.",
+     "Resim yapmalıyım."
+    ],
+    "explanation": "“Yaptım” sözcüğü, işin daha önce yapılıp bittiğini anlatır."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Top, Ali adlı çocuğun. Hangisi doğru yazılmıştır?",
+    "answers": [
+     "Ali’nin topu",
+     "Alinin topu",
+     "Ali,nin topu",
+     "Alin’in topu"
+    ],
+    "explanation": "Kişi adlarına gelen bu ekleri kesme işaretiyle ayırırız: Ali’nin."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“Siyah” ile aynı anlama gelen sözcük hangisidir?",
+    "answers": [
+     "kara",
+     "beyaz",
+     "mavi",
+     "sarı"
+    ],
+    "explanation": "“Siyah” ve “kara” aynı rengi anlatır. Bunlar eş anlamlı sözcüklerdir."
+   }
+  ],
+  "4": [
+   {
+    "topic": "grammar",
+    "question": "“Küçük kedi bahçede uyudu.” cümlesinin öznesi hangisidir?",
+    "answers": [
+     "Küçük kedi",
+     "bahçede",
+     "uyudu",
+     "bahçede uyudu"
+    ],
+    "explanation": "Uyuma işini yapan “küçük kedi” olduğu için cümlenin öznesi odur."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“Cesur” sözcüğünün eş anlamlısı hangisidir?",
+    "answers": [
+     "yürekli",
+     "korkak",
+     "yorgun",
+     "sessiz"
+    ],
+    "explanation": "“Cesur” ve “yürekli” sözcüklerinin ikisi de korkmadan davranan kişiyi anlatır."
+   },
+   {
+    "topic": "spelling",
+    "question": "Hangi cümlede “de” doğru yazılmıştır?",
+    "answers": [
+     "Ben de parka geleceğim.",
+     "Bende parka geleceğim.",
+     "Kalemim çantam da kaldı.",
+     "Ali’de bizimle oynadı."
+    ],
+    "explanation": "Bu cümlede “de”, “dahi” anlamına geldiği için ayrı yazılır."
+   },
+   {
+    "topic": "grammar",
+    "question": "“Biz yarın pikniğe ___.” Boşluğa hangisi gelmelidir?",
+    "answers": [
+     "gideceğiz",
+     "gittik",
+     "gideceksin",
+     "gidiyorlar"
+    ],
+    "explanation": "“Yarın” gelecek zamanı gösterir, “biz” öznesiyle de “gideceğiz” deriz."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Hangi cümlede virgül doğru kullanılmıştır?",
+    "answers": [
+     "Pazardan elma, armut ve muz aldık.",
+     "Pazardan elma, armut, ve muz aldık.",
+     "Pazardan elma armut, ve muz aldık.",
+     "Pazardan elma armut ve, muz aldık."
+    ],
+    "explanation": "Art arda sayılan sözcüklerin arasına virgül konur, “ve” bağlacının önüne ya da arkasına konmaz."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“Hafif” sözcüğünün zıt anlamlısı hangisidir?",
+    "answers": [
+     "ağır",
+     "küçük",
+     "yumuşak",
+     "ince"
+    ],
+    "explanation": "Hafif olan şeyi kolayca kaldırırız, bunun tersi ise “ağır” olandır."
+   },
+   {
+    "topic": "spelling",
+    "question": "Hangi soru cümlesi doğru yazılmıştır?",
+    "answers": [
+     "Bizimle oyun oynar mısın?",
+     "Bizimle oyun oynarmısın?",
+     "Bizimle oyun oynar mı sın?",
+     "Bizimle oyun oynarmı sın?"
+    ],
+    "explanation": "Soru eki “mı” önceki sözcükten ayrı yazılır, kendinden sonra gelen ek ise ona bitişir."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Hangi cümlede kesme işareti doğru kullanılmıştır?",
+    "answers": [
+     "Yazın İzmir’e gideceğiz.",
+     "Yazın İzmi’re gideceğiz.",
+     "Yazın İzmire’ gideceğiz.",
+     "Yazın’ İzmire gideceğiz."
+    ],
+    "explanation": "İzmir özel bir addır, bu yüzden ona gelen ek kesme işaretiyle ayrılır."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Kitapları ödünç alıp okuyabileceğimiz yere ne ad verilir?",
+    "answers": [
+     "kütüphane",
+     "eczane",
+     "postane",
+     "hastane"
+    ],
+    "explanation": "Kütüphanede birçok kitap bulunur ve onları ödünç alabiliriz."
+   },
+   {
+    "topic": "spelling",
+    "question": "Hangi cümlede büyük harfler doğru kullanılmıştır?",
+    "answers": [
+     "Elif pazartesi günü Ankara’ya gidecek.",
+     "elif pazartesi günü Ankara’ya gidecek.",
+     "Elif Pazartesi Günü ankara’ya gidecek.",
+     "Elif pazartesi Günü Ankara’ya Gidecek."
+    ],
+    "explanation": "Cümlenin başı, kişi adları ve şehir adları büyük harfle başlar; tarih belirtmeyen gün adları küçük yazılır."
+   }
+  ],
+  "6": [
+   {
+    "topic": "grammar",
+    "question": "“Akşam yemeğinden sonra ödevimi bitirdim.” cümlesinin öznesi hangisidir?",
+    "answers": [
+     "Ben (gizli özne)",
+     "ödevimi",
+     "Akşam yemeğinden sonra",
+     "bitirdim"
+    ],
+    "explanation": "Yükleme “Bitiren kim?” diye sorarsak “ben” cevabını alırız. Özne cümlede yazılmadığı için gizli öznedir."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“Öğretmenimiz çok hoşgörülü biridir.” cümlesindeki “hoşgörülü” sözcüğüne anlamca en yakın sözcük hangisidir?",
+    "answers": [
+     "anlayışlı",
+     "unutkan",
+     "çekingen",
+     "sabırsız"
+    ],
+    "explanation": "Hoşgörülü kişi, başkalarının hatalarını ve farklılıklarını anlayışla karşılar."
+   },
+   {
+    "topic": "spelling",
+    "question": "Hangi cümlede “de/da” doğru yazılmıştır?",
+    "answers": [
+     "Sen de bizimle gel.",
+     "Kalemim çantam da kaldı.",
+     "Ablamda sinemaya gelecek.",
+     "Kitabı masa da unuttum."
+    ],
+    "explanation": "“Sen de” sözündeki “de”, “dahi, bile” anlamı veren bir bağlaçtır ve ayrı yazılır. Bulunma eki olan “-de/-da” ise bitişik yazılır."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Hangi cümlede kesme işareti doğru kullanılmıştır?",
+    "answers": [
+     "İzmir’e yarın gideceğiz.",
+     "Okul’a yarın erken gideceğiz.",
+     "Kitab’ım masanın üstünde duruyor.",
+     "Kedi’ye biraz süt verdim."
+    ],
+    "explanation": "İzmir bir özel addır. Özel adlara gelen çekim ekleri kesme işaretiyle ayrılır."
+   },
+   {
+    "topic": "grammar",
+    "question": "Hangi cümlenin yüklemi gelecek zamanla çekimlenmiştir?",
+    "answers": [
+     "Hafta sonu dedemlere gideceğiz.",
+     "Hafta sonu dedemlere gittik.",
+     "Hafta sonları dedemlere gideriz.",
+     "Şimdi dedemlere gidiyoruz."
+    ],
+    "explanation": "“Gideceğiz” sözcüğündeki “-ecek” eki gelecek zaman ekidir."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“Kulak misafiri olmak” deyiminin anlamı nedir?",
+    "answers": [
+     "Yanında konuşulanları istemeden duymak",
+     "Bir evde yatılı konuk olarak kalmak",
+     "Söylenen sözleri hiç umursamamak",
+     "Yüksek sesle müzik dinlemek"
+    ],
+    "explanation": "Yakınımızda konuşulanları özellikle dinlemeden duyarsak kulak misafiri oluruz."
+   },
+   {
+    "topic": "spelling",
+    "question": "Aşağıdakilerden hangisinin yazımı doğrudur?",
+    "answers": [
+     "birkaç",
+     "herşey",
+     "hiçbirşey",
+     "yada"
+    ],
+    "explanation": "“Birkaç” bitişik yazılır. Diğerlerinin doğrusu “her şey”, “hiçbir şey” ve “ya da” şeklindedir."
+   },
+   {
+    "topic": "grammar",
+    "question": "Hangi cümlede neden-sonuç ilişkisi vardır?",
+    "answers": [
+     "Yağmur yağdığı için maç ertelendi.",
+     "Ders çalışmak için kütüphaneye gitti.",
+     "Erken çıkarsan otobüse yetişirsin.",
+     "Elma, armuttan daha tatlıydı."
+    ],
+    "explanation": "Maçın ertelenmesi sonuç, yağmurun yağması ise bunun nedenidir."
+   },
+   {
+    "topic": "punctuation",
+    "question": "“Çantama kalem___ silgi ve defter koydum.” cümlesinde boşluğa hangi işaret gelmelidir?",
+    "answers": [
+     "Virgül (,)",
+     "Nokta (.)",
+     "Soru işareti (?)",
+     "Kesme işareti (’)"
+    ],
+    "explanation": "Art arda sıralanan eş görevli sözcükleri ayırmak için virgül kullanılır."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Hem bir sayıyı hem de başımızın ön bölümünü anlatan sözcük hangisidir?",
+    "answers": [
+     "yüz",
+     "bin",
+     "alın",
+     "kırk"
+    ],
+    "explanation": "“Yüz” eş sesli bir sözcüktür: Hem 100 sayısını hem de çehremizi anlatır."
+   },
+   {
+    "topic": "spelling",
+    "question": "Hangi cümlede büyük harfler doğru kullanılmıştır?",
+    "answers": [
+     "Yazın Van Gölü’nü gezdik.",
+     "Yazın van Gölü’nü gezdik.",
+     "Yazın Van gölü’nü gezdik.",
+     "Yazın van gölü’nü gezdik."
+    ],
+    "explanation": "“Van Gölü” bir özel yer adıdır, bu yüzden iki sözcüğü de büyük harfle başlar."
+   }
+  ],
+  "7": [
+   {
+    "topic": "grammar",
+    "question": "Aşağıdaki cümlelerin hangisinde gizli özne vardır?",
+    "answers": [
+     "Yarın erkenden yola çıkacağız.",
+     "Rüzgâr bütün gece esti.",
+     "Annem nefis bir çorba yaptı.",
+     "Kardeşim erkenden uyudu."
+    ],
+    "explanation": "“Çıkacağız” yüklemindeki kişi ekinden öznenin “biz” olduğunu anlıyoruz. Özne cümlede yazılmadığı için gizli öznedir."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“Etekleri zil çalmak” deyimi ne anlama gelir?",
+    "answers": [
+     "Çok sevinmek",
+     "Çok korkmak",
+     "Aceleyle karar vermek",
+     "Boşuna beklemek"
+    ],
+    "explanation": "“Etekleri zil çalmak”, bir kişinin çok sevindiğini anlatır. Sevinçten yerinde duramayan birini düşünebilirsin."
+   },
+   {
+    "topic": "spelling",
+    "question": "Aşağıdaki cümlelerin hangisinde “de” doğru yazılmıştır?",
+    "answers": [
+     "Sen de bizimle gel.",
+     "Çantam okul da kalmış.",
+     "Bu şarkıyı bende seviyorum.",
+     "Kardeşim park da oynuyor."
+    ],
+    "explanation": "“Sen de” sözündeki “de” bağlaçtır ve ayrı yazılır. Bulunma eki olan “-de, -da” ise sözcüğe bitişik yazılır."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Aşağıdaki cümlelerin hangisinin sonuna soru işareti konmalıdır?",
+    "answers": [
+     "Bu akşam bize gelir misin",
+     "Güzel mi güzel bir bahçeleri var",
+     "Eve geldi mi hemen uyur",
+     "Ne zaman geleceğini bilmiyorum"
+    ],
+    "explanation": "“Bu akşam bize gelir misin” cümlesi yanıt bekleyen bir soru sorar. Diğer cümlelerde soru sözcükleri olsa da soru sorulmaz."
+   },
+   {
+    "topic": "grammar",
+    "question": "“Ayşe dün kütüphanede eski bir dergi buldu.” cümlesinin nesnesi hangisidir?",
+    "answers": [
+     "eski bir dergi",
+     "Ayşe",
+     "dün",
+     "kütüphanede"
+    ],
+    "explanation": "Yükleme “Ne buldu?” diye sorduğumuzda “eski bir dergi” yanıtını alırız. Bu öge belirtisiz nesnedir."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Aşağıdaki cümlelerin hangisinde “ağır” sözcüğü mecaz anlamda kullanılmıştır?",
+    "answers": [
+     "Bana çok ağır sözler söyledi.",
+     "Bu valiz benim için çok ağır.",
+     "Ağır kutuyu iki kişi taşıdık.",
+     "Terazide karpuz kavundan ağır geldi."
+    ],
+    "explanation": "“Ağır söz”, kırıcı ve incitici söz demektir. Burada sözcük, tartıyla ilgili gerçek anlamından uzaklaşmıştır."
+   },
+   {
+    "topic": "spelling",
+    "question": "Aşağıdakilerden hangisinin yazımı doğrudur?",
+    "answers": [
+     "birkaç",
+     "herşey",
+     "hiçbirşey",
+     "pekçok"
+    ],
+    "explanation": "“Birkaç” bitişik yazılır. Diğerlerinin doğrusu “her şey”, “hiçbir şey” ve “pek çok” biçimindedir."
+   },
+   {
+    "topic": "grammar",
+    "question": "Aşağıdaki cümlelerin hangisinde koşul (şart) anlamı vardır?",
+    "answers": [
+     "Ödevini bitirirsen sinemaya gideriz.",
+     "Yağmur yağdığı için maç ertelendi.",
+     "Spor yapmak için erken kalktı.",
+     "Keşke sen de gelseydin."
+    ],
+    "explanation": "Sinemaya gitmek, ödevin bitirilmesi koşuluna bağlanmıştır. “Bitirirsen” sözcüğündeki “-se” eki bu koşulu bildirir."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Aşağıdaki cümlelerin hangisinde kesme işareti doğru kullanılmıştır?",
+    "answers": [
+     "Yazın İzmir’e gideceğiz.",
+     "Akşam Ahmet’ler bize geldi.",
+     "Türkçe’yi çok seviyorum.",
+     "Kitap’ı masaya bıraktım."
+    ],
+    "explanation": "“İzmir” özel addır ve ona gelen yönelme eki kesme işaretiyle ayrılır. Dil adlarına gelen ekler, aile anlatan “-ler” eki ve cins adlara gelen ekler ayrılmaz."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Anlamca “özveri” sözcüğüne en yakın sözcük hangisidir?",
+    "answers": [
+     "fedakârlık",
+     "özgüven",
+     "öz eleştiri",
+     "tutumluluk"
+    ],
+    "explanation": "Özveri, bir amaç ya da başkası için kendi çıkarından vazgeçmektir. Bu da “fedakârlık” ile aynı anlama gelir."
+   },
+   {
+    "topic": "spelling",
+    "question": "Aşağıdaki cümlelerin hangisinde büyük harfler doğru kullanılmıştır?",
+    "answers": [
+     "Gezi 5 Mayıs 2026 Salı günü yapılacak.",
+     "Gezi 5 mayıs 2026 salı günü yapılacak.",
+     "Her Pazartesi yüzme kursuna giderim.",
+     "Bu yaz Ege denizi’nde yüzeceğiz."
+    ],
+    "explanation": "Belirli bir tarih bildiren ay ve gün adları büyük harfle başlar. Bu yüzden “Mayıs” ve “Salı” doğru yazılmıştır."
+   }
+  ]
+ },
+ "fr": {
+  "3": [
+   {
+    "topic": "grammar",
+    "question": "Complète la phrase : Les filles ___ dans la cour.",
+    "answers": [
+     "jouent",
+     "joue",
+     "joues",
+     "jouez"
+    ],
+    "explanation": "« Les filles », c’est comme « elles ». Avec « elles », le verbe jouer se termine par « -ent »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel est le contraire du mot « grand » ?",
+    "answers": [
+     "petit",
+     "gros",
+     "long",
+     "haut"
+    ],
+    "explanation": "Le contraire veut dire l’inverse. L’inverse de « grand », c’est « petit »."
+   },
+   {
+    "topic": "spelling",
+    "question": "Complète la phrase : Léo ___ un ballon rouge.",
+    "answers": [
+     "a",
+     "à",
+     "as",
+     "ah"
+    ],
+    "explanation": "On peut dire « Léo avait un ballon ». C’est le verbe avoir, donc on écrit « a » sans accent."
+   },
+   {
+    "topic": "grammar",
+    "question": "Complète : Zoé porte une robe ___.",
+    "answers": [
+     "verte",
+     "vert",
+     "verts",
+     "vertes"
+    ],
+    "explanation": "Il y a une seule robe et « robe » est un nom féminin. On ajoute un « e » : « verte »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Comment s’appelle le petit de la vache ?",
+    "answers": [
+     "le veau",
+     "l’agneau",
+     "le poulain",
+     "le chevreau"
+    ],
+    "explanation": "Le petit de la vache est le veau. L’agneau est le petit de la brebis, le poulain celui de la jument et le chevreau celui de la chèvre."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quel est le pluriel de « un gâteau » ?",
+    "answers": [
+     "des gâteaux",
+     "des gâteaus",
+     "des gâteau",
+     "des gâteauts"
+    ],
+    "explanation": "Au pluriel, « gâteau » prend un « x » à la fin : des gâteaux."
+   },
+   {
+    "topic": "grammar",
+    "question": "Quel pronom peut remplacer « Papa » dans la phrase « Papa chante » ?",
+    "answers": [
+     "il",
+     "elle",
+     "ils",
+     "nous"
+    ],
+    "explanation": "Papa est un homme et il est tout seul. On peut donc dire « Il chante »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel mot désigne un fruit ?",
+    "answers": [
+     "la poire",
+     "la carotte",
+     "le poireau",
+     "la chaise"
+    ],
+    "explanation": "La poire est un fruit. La carotte et le poireau sont des légumes, et la chaise est un meuble."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Dans quelle phrase la virgule est-elle bien placée ?",
+    "answers": [
+     "J’achète des pommes, des kiwis et des noix.",
+     "J’achète, des pommes des kiwis et des noix.",
+     "J’achète des pommes des kiwis et, des noix.",
+     "J’achète des pommes des, kiwis et des noix."
+    ],
+    "explanation": "Dans une liste, la virgule sépare les choses : ici, les pommes et les kiwis."
+   },
+   {
+    "topic": "spelling",
+    "question": "Complète la phrase : Le soir, je dors dans mon ___.",
+    "answers": [
+     "lit",
+     "lis",
+     "li",
+     "lie"
+    ],
+    "explanation": "Le meuble pour dormir s’écrit « lit », avec un « t » qu’on n’entend pas."
+   }
+  ],
+  "4": [
+   {
+    "topic": "grammar",
+    "question": "Complète la phrase : « Léa et Julie sont ___ au parc. »",
+    "answers": [
+     "allées",
+     "allés",
+     "allée",
+     "aller"
+    ],
+    "explanation": "Avec l’auxiliaire être, le participe passé s’accorde avec le sujet. Léa et Julie sont au féminin pluriel, donc on écrit « allées »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel mot veut dire presque la même chose que « content » ?",
+    "answers": [
+     "joyeux",
+     "fâché",
+     "fatigué",
+     "timide"
+    ],
+    "explanation": "« Joyeux » et « content » disent tous les deux que l’on se sent bien et de bonne humeur. Ce sont des synonymes."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quelle phrase est bien écrite ?",
+    "answers": [
+     "Lina a un vélo à réparer.",
+     "Lina à un vélo a réparer.",
+     "Lina a un vélo a réparer.",
+     "Lina à un vélo à réparer."
+    ],
+    "explanation": "On écrit « a » sans accent quand on peut dire « avait ». Sinon, ici, on écrit « à » avec un accent."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Quelle phrase est bien ponctuée ?",
+    "answers": [
+     "Où vas-tu ?",
+     "Où vas-tu.",
+     "Où vas-tu,",
+     "Où vas-tu :"
+    ],
+    "explanation": "Cette phrase pose une question. Elle se termine donc par un point d’interrogation."
+   },
+   {
+    "topic": "grammar",
+    "question": "Dans la phrase « Le petit chat dort. », quelle est la nature du mot « petit » ?",
+    "answers": [
+     "un adjectif",
+     "un verbe",
+     "un nom",
+     "un déterminant"
+    ],
+    "explanation": "« Petit » donne une précision sur le chat. C’est donc un adjectif."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel mot est de la même famille que « dent » ?",
+    "answers": [
+     "dentiste",
+     "danse",
+     "dedans",
+     "départ"
+    ],
+    "explanation": "Le dentiste est la personne qui soigne les dents. On retrouve « dent » dans ce mot, et leurs sens sont liés."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quel est le pluriel de « un cheval » ?",
+    "answers": [
+     "des chevaux",
+     "des chevals",
+     "des chevaus",
+     "des chevales"
+    ],
+    "explanation": "Beaucoup de noms qui finissent par « al » font leur pluriel en « aux ». On dit un cheval, des chevaux."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Dans quelle phrase les virgules sont-elles bien placées ?",
+    "answers": [
+     "J’achète des pommes, des poires et des kiwis.",
+     "J’achète, des pommes des poires et des kiwis.",
+     "J’achète des pommes des poires, et des kiwis.",
+     "J’achète des pommes, des poires et, des kiwis."
+    ],
+    "explanation": "Dans une liste, on sépare les éléments par une virgule. Avant le dernier, le mot « et » suffit."
+   },
+   {
+    "topic": "grammar",
+    "question": "Quelle phrase remplace bien « les fleurs » par un pronom dans « Emma arrose les fleurs. » ?",
+    "answers": [
+     "Emma les arrose.",
+     "Emma leur arrose.",
+     "Emma la arrose.",
+     "Emma lui arrose."
+    ],
+    "explanation": "« Les fleurs » est au pluriel et complète directement le verbe. On le remplace par le pronom « les »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel est le contraire du mot « ancien » ?",
+    "answers": [
+     "moderne",
+     "vieux",
+     "antique",
+     "usé"
+    ],
+    "explanation": "Ce qui est ancien date d’il y a longtemps. Ce qui est moderne est de notre époque : c’est le contraire."
+   },
+   {
+    "topic": "spelling",
+    "question": "Complète le mot avec la bonne lettre muette : un renar___",
+    "answers": [
+     "d",
+     "t",
+     "s",
+     "x"
+    ],
+    "explanation": "On écrit « renard » avec un « d » à la fin. Tu peux l’entendre dans le mot « renarde »."
+   }
+  ],
+  "6": [
+   {
+    "topic": "grammar",
+    "question": "Complète la phrase : « Les fleurs que Léa a ___ sentent très bon. »",
+    "answers": [
+     "cueillies",
+     "cueilli",
+     "cueillis",
+     "cueillie"
+    ],
+    "explanation": "Avec « avoir », le participe passé s’accorde avec le COD placé avant. Ici, « que » remplace « les fleurs », féminin pluriel : on écrit « cueillies »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Que veut dire l’expression « avoir un poil dans la main » ?",
+    "answers": [
+     "Être très paresseux",
+     "Être très adroit",
+     "Avoir très froid",
+     "Être très généreux"
+    ],
+    "explanation": "On imagine une personne qui travaille si peu qu’un poil a le temps de pousser dans sa main. Elle est donc très paresseuse !"
+   },
+   {
+    "topic": "spelling",
+    "question": "Quels mots complètent la phrase : « Tom ___ parti ___ la piscine. » ?",
+    "answers": [
+     "est / à",
+     "et / à",
+     "est / a",
+     "et / a"
+    ],
+    "explanation": "« Est » est le verbe être (on peut dire « était »). « À » prend un accent, car on ne peut pas le remplacer par « avait »."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Quelle phrase est correctement ponctuée ?",
+    "answers": [
+     "J’ai pris des pommes, des poires et des kiwis.",
+     "J’ai pris, des pommes des poires et des kiwis.",
+     "J’ai pris des pommes des poires, et, des kiwis.",
+     "J’ai pris des, pommes, des, poires et des, kiwis."
+    ],
+    "explanation": "Dans une liste, la virgule sépare les éléments. Ici, « et » relie les deux derniers, sans virgule."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel adjectif signifie « qui n’a pas peur du danger » ?",
+    "answers": [
+     "intrépide",
+     "craintif",
+     "étourdi",
+     "modeste"
+    ],
+    "explanation": "Une personne intrépide affronte le danger sans avoir peur. C’est le contraire d’une personne craintive."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quel est le pluriel de « un festival » ?",
+    "answers": [
+     "des festivals",
+     "des festivaux",
+     "des festivales",
+     "des festivalx"
+    ],
+    "explanation": "Beaucoup de noms en « -al » font leur pluriel en « -aux », mais « festival » est une exception : il prend simplement un « s »."
+   },
+   {
+    "topic": "grammar",
+    "question": "Complète la phrase : « Si j’avais des ailes, je ___ jusqu’aux nuages. »",
+    "answers": [
+     "volerais",
+     "volerai",
+     "volais",
+     "vole"
+    ],
+    "explanation": "Après « si » suivi de l’imparfait, le verbe principal se met au conditionnel présent : « je volerais »."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Quelle phrase utilise correctement les guillemets et les deux-points ?",
+    "answers": [
+     "Maman crie : « Le repas est prêt ! »",
+     "Maman crie « : Le repas est prêt ! »",
+     "« Maman crie » : Le repas est prêt !",
+     "Maman « crie : Le repas est prêt ! »"
+    ],
+    "explanation": "Les deux-points annoncent les paroles, puis les guillemets entourent seulement ce que Maman dit."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Dans le mot « illisible », que signifie le préfixe « il- » ?",
+    "answers": [
+     "Le contraire",
+     "La répétition",
+     "Ce qui vient avant",
+     "Le fait d’être ensemble"
+    ],
+    "explanation": "Le préfixe « il- » sert ici à dire le contraire : un texte illisible est un texte qu’on ne peut pas lire."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quel mot est correctement écrit ?",
+    "answers": [
+     "longtemps",
+     "longtemp",
+     "lontemps",
+     "lontans"
+    ],
+    "explanation": "« Longtemps » est formé de « long » et de « temps ». Il garde donc le « g » et le « s », même si on ne les entend pas."
+   }
+  ],
+  "7": [
+   {
+    "topic": "grammar",
+    "question": "Quelle forme complète correctement la phrase « Les photos que Léa a ___ hier sont superbes » ?",
+    "answers": [
+     "prises",
+     "pris",
+     "prise",
+     "prit"
+    ],
+    "explanation": "Avec l’auxiliaire avoir, le participe passé s’accorde avec le COD placé avant lui. Ici, « que » reprend « les photos », féminin pluriel : on écrit « prises »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel mot est un synonyme de « pérenne » ?",
+    "answers": [
+     "Durable",
+     "Passager",
+     "Fragile",
+     "Récent"
+    ],
+    "explanation": "Ce qui est pérenne dure longtemps : c’est donc quelque chose de durable."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quelle expression complète la phrase « ___ moi, je préfère aller au cinéma » ?",
+    "answers": [
+     "Quant à",
+     "Quand à",
+     "Qu’en à",
+     "Camp à"
+    ],
+    "explanation": "« Quant à » s’écrit avec un t et signifie « en ce qui concerne ». Le mot « quand », lui, sert à parler du temps."
+   },
+   {
+    "topic": "grammar",
+    "question": "Dans la phrase « Cette nouvelle série me semble passionnante », quelle est la fonction de « passionnante » ?",
+    "answers": [
+     "Attribut du sujet",
+     "Complément d’objet direct",
+     "Épithète",
+     "Complément circonstanciel de manière"
+    ],
+    "explanation": "« Sembler » est un verbe d’état : l’adjectif « passionnante » qualifie le sujet « cette nouvelle série » à travers ce verbe."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel mot complète la phrase « Soudain, mon petit frère a fait ___ dans ma chambre » ?",
+    "answers": [
+     "irruption",
+     "éruption",
+     "interruption",
+     "infraction"
+    ],
+    "explanation": "« Faire irruption » signifie entrer brusquement. Une éruption, elle, concerne par exemple un volcan."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quelle forme complète correctement la phrase « ___ soit ta décision, je te soutiendrai » ?",
+    "answers": [
+     "Quelle que",
+     "Quel que",
+     "Quelque",
+     "Quelle qu’"
+    ],
+    "explanation": "Devant le verbe être au subjonctif, on écrit « quel que » en deux mots. « Quel » s’accorde avec « décision », qui est féminin."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Quel signe de ponctuation doit terminer la phrase « Je me demande si le bus est déjà passé » ?",
+    "answers": [
+     "Un point",
+     "Un point d’interrogation",
+     "Une virgule",
+     "Un deux-points"
+    ],
+    "explanation": "C’est une interrogation indirecte : la phrase raconte qu’on se pose une question. Elle se termine donc par un simple point."
+   },
+   {
+    "topic": "grammar",
+    "question": "Quel pronom relatif complète la phrase « Voici le film ___ je t’ai parlé » ?",
+    "answers": [
+     "dont",
+     "que",
+     "qui",
+     "auquel"
+    ],
+    "explanation": "On parle « de » quelque chose : le pronom « dont » remplace justement un complément introduit par « de »."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Quel mot est le contraire de « prolixe » ?",
+    "answers": [
+     "Laconique",
+     "Bavard",
+     "Éloquent",
+     "Confus"
+    ],
+    "explanation": "Une personne prolixe parle ou écrit très longuement. Une personne laconique, au contraire, s’exprime en très peu de mots."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quel mot complète correctement la phrase « Mon cousin a les yeux ___ » ?",
+    "answers": [
+     "marron",
+     "marrons",
+     "marronds",
+     "marronnes"
+    ],
+    "explanation": "« Marron » vient du nom d’un fruit : employé comme adjectif de couleur, il reste invariable."
+   }
+  ]
+ },
+ "es": {
+  "3": [
+   {
+    "topic": "grammar",
+    "question": "¿Qué grupo de palabras está bien?",
+    "answers": [
+     "las flores rojas",
+     "las flores rojo",
+     "la flores rojas",
+     "las flor rojas"
+    ],
+    "explanation": "¡Muy bien! Hay varias flores, por eso las tres palabras van en plural: las flores rojas."
+   },
+   {
+    "topic": "grammar",
+    "question": "Ayer, Ana ___ una manzana.",
+    "answers": [
+     "comió",
+     "comerá",
+     "comemos",
+     "comen"
+    ],
+    "explanation": "La palabra «ayer» nos dice que ya pasó. Por eso decimos que Ana comió."
+   },
+   {
+    "topic": "grammar",
+    "question": "El gato ___ debajo de la mesa.",
+    "answers": [
+     "está",
+     "es",
+     "están",
+     "son"
+    ],
+    "explanation": "Para decir dónde está alguien usamos «estar». Como es un solo gato, decimos «está»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Qué palabra significa lo contrario de «grande»?",
+    "answers": [
+     "pequeño",
+     "alto",
+     "gordo",
+     "largo"
+    ],
+    "explanation": "Lo contrario de grande es pequeño. Un elefante es grande y una hormiga es pequeña."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Qué usas para cortar una hoja de papel?",
+    "answers": [
+     "las tijeras",
+     "el pegamento",
+     "el borrador",
+     "la mochila"
+    ],
+    "explanation": "Las tijeras sirven para cortar. ¡Úsalas siempre con cuidado!"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Luis está muy contento. ¿Qué palabra significa casi lo mismo que «contento»?",
+    "answers": [
+     "alegre",
+     "triste",
+     "enfadado",
+     "cansado"
+    ],
+    "explanation": "Contento y alegre quieren decir casi lo mismo: que te sientes muy bien."
+   },
+   {
+    "topic": "spelling",
+    "question": "¿Cómo se escribe el nombre del animal que relincha?",
+    "answers": [
+     "caballo",
+     "cavallo",
+     "cabayo",
+     "kaballo"
+    ],
+    "explanation": "«Caballo» se escribe con c al principio, con b y con ll."
+   },
+   {
+    "topic": "punctuation",
+    "question": "¿Qué pregunta está bien escrita?",
+    "answers": [
+     "¿Cómo te llamas?",
+     "Cómo te llamas?",
+     "¿Cómo te llamas",
+     "?Cómo te llamas¿"
+    ],
+    "explanation": "En español, las preguntas llevan un signo para abrir (¿) y otro para cerrar (?)."
+   },
+   {
+    "topic": "punctuation",
+    "question": "¿Qué oración tiene la coma bien puesta?",
+    "answers": [
+     "Tengo un perro, un gato y un pez.",
+     "Tengo, un perro un gato y un pez.",
+     "Tengo un perro un gato, y un pez.",
+     "Tengo un, perro un gato y un pez."
+    ],
+    "explanation": "En una lista, la coma separa las cosas. Antes de la última ponemos «y», sin coma."
+   }
+  ],
+  "4": [
+   {
+    "topic": "grammar",
+    "question": "¿Qué palabra completa bien la frase? «Mis zapatos nuevos son ___».",
+    "answers": [
+     "rojos",
+     "rojo",
+     "roja",
+     "rojas"
+    ],
+    "explanation": "«Zapatos» es masculino y plural, así que el color también va en masculino y plural: «rojos»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Qué palabra significa lo mismo que «contento»?",
+    "answers": [
+     "alegre",
+     "enojado",
+     "cansado",
+     "aburrido"
+    ],
+    "explanation": "Estar contento y estar alegre es sentirse feliz."
+   },
+   {
+    "topic": "spelling",
+    "question": "¿Cuál de estas palabras está bien escrita?",
+    "answers": [
+     "lápiz",
+     "lapiz",
+     "lapíz",
+     "làpiz"
+    ],
+    "explanation": "«Lápiz» suena más fuerte en «lá» y, como es una palabra llana que termina en z, lleva tilde en la a."
+   },
+   {
+    "topic": "punctuation",
+    "question": "¿Cuál de estas preguntas está bien escrita?",
+    "answers": [
+     "¿Quieres jugar conmigo?",
+     "Quieres jugar conmigo?",
+     "¿Quieres jugar conmigo",
+     "?Quieres jugar conmigo¿"
+    ],
+    "explanation": "En español, las preguntas llevan un signo al principio (¿) y otro al final (?)."
+   },
+   {
+    "topic": "grammar",
+    "question": "Completa la frase: «Ayer mi abuela y yo ___ un pastel».",
+    "answers": [
+     "horneamos",
+     "hornearemos",
+     "hornean",
+     "horneará"
+    ],
+    "explanation": "«Ayer» indica que ya pasó, y «mi abuela y yo» es como decir «nosotros»: por eso es «horneamos»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Qué palabra significa lo contrario de «ancho»?",
+    "answers": [
+     "estrecho",
+     "grande",
+     "largo",
+     "alto"
+    ],
+    "explanation": "Un camino ancho tiene mucho espacio de lado a lado; uno estrecho tiene poco."
+   },
+   {
+    "topic": "spelling",
+    "question": "¿Qué palabra está escrita correctamente?",
+    "answers": [
+     "nube",
+     "vurro",
+     "caveza",
+     "árvol"
+    ],
+    "explanation": "«Nube» se escribe con b. Las otras palabras también deben llevar b: «burro», «cabeza» y «árbol»."
+   },
+   {
+    "topic": "grammar",
+    "question": "Completa la frase: «Mi gorra es azul. ___ uso cuando hace sol».",
+    "answers": [
+     "La",
+     "Lo",
+     "Los",
+     "Las"
+    ],
+    "explanation": "Usamos «la» porque reemplaza a «gorra», que es femenina y singular."
+   },
+   {
+    "topic": "punctuation",
+    "question": "¿Cuál de estas oraciones usa bien las comas?",
+    "answers": [
+     "Compré peras, uvas y mangos.",
+     "Compré peras uvas y mangos.",
+     "Compré, peras uvas y mangos.",
+     "Compré peras, uvas, y, mangos."
+    ],
+    "explanation": "En una lista, separamos las cosas con comas, pero no ponemos coma junto a la «y» final."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Cómo se llama el lugar donde te prestan libros para leer?",
+    "answers": [
+     "biblioteca",
+     "librería",
+     "panadería",
+     "farmacia"
+    ],
+    "explanation": "En la biblioteca te prestan libros y luego los devuelves. En la librería, en cambio, se compran."
+   },
+   {
+    "topic": "spelling",
+    "question": "¿Cuál de estas palabras está bien escrita?",
+    "answers": [
+     "hormiga",
+     "uevo",
+     "ielo",
+     "ospital"
+    ],
+    "explanation": "«Hormiga» lleva h, aunque no suene. Las otras también la necesitan: «huevo», «hielo» y «hospital»."
+   }
+  ],
+  "6": [
+   {
+    "topic": "grammar",
+    "question": "Después de correr, Diego tiene sed. ¿Qué oración está bien escrita?",
+    "answers": [
+     "El agua está muy fría.",
+     "El agua está muy frío.",
+     "La agua está muy fría.",
+     "La agua está muy frío."
+    ],
+    "explanation": "«Agua» es femenina, por eso decimos «fría». Usamos «el» porque empieza con una «a» tónica."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Qué palabra significa lo mismo que «veloz»?",
+    "answers": [
+     "Rápido",
+     "Lento",
+     "Pesado",
+     "Tranquilo"
+    ],
+    "explanation": "«Veloz» y «rápido» son sinónimos: los dos describen algo que se mueve o actúa muy deprisa."
+   },
+   {
+    "topic": "spelling",
+    "question": "Vas a preparar tu estuche. ¿Qué palabra está bien escrita?",
+    "answers": [
+     "lápiz",
+     "lapiz",
+     "lapíz",
+     "lápíz"
+    ],
+    "explanation": "«Lápiz» es una palabra llana que termina en «z», así que lleva tilde en la «a»."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Quieres invitar a alguien a jugar. ¿Cuál de estas preguntas está bien escrita?",
+    "answers": [
+     "¿Quieres jugar conmigo?",
+     "Quieres jugar conmigo?",
+     "¿Quieres jugar conmigo.",
+     "?Quieres jugar conmigo¿"
+    ],
+    "explanation": "En español, las preguntas llevan un signo de apertura (¿) al principio y otro de cierre (?) al final."
+   },
+   {
+    "topic": "grammar",
+    "question": "Completa la oración: Si mañana ___ sol, iremos a la playa.",
+    "answers": [
+     "hace",
+     "hará",
+     "haría",
+     "hizo"
+    ],
+    "explanation": "Para hablar de una condición posible en el futuro, después de «si» usamos el presente: «si mañana hace sol»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Lucía siempre llega justo a la hora acordada. ¿Cómo es Lucía?",
+    "answers": [
+     "Puntual",
+     "Impaciente",
+     "Distraída",
+     "Lenta"
+    ],
+    "explanation": "Una persona puntual es la que llega o hace las cosas a la hora prevista."
+   },
+   {
+    "topic": "grammar",
+    "question": "«Regué las flores». ¿Cómo se dice sin repetir «las flores»?",
+    "answers": [
+     "Las regué.",
+     "Los regué.",
+     "Les regué.",
+     "La regué."
+    ],
+    "explanation": "«Las flores» es el complemento directo, femenino y plural, así que lo sustituimos por «las»."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Vas a anotar lo que compraste en el mercado. ¿Qué oración usa bien las comas?",
+    "answers": [
+     "Compré peras, uvas y kiwis.",
+     "Compré, peras uvas y kiwis.",
+     "Compré peras uvas, y kiwis.",
+     "Compré peras, uvas y, kiwis."
+    ],
+    "explanation": "En una enumeración separamos los elementos con comas, pero aquí no ponemos coma antes ni después de la «y» final."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Cuál es el antónimo, o contrario, de «generoso»?",
+    "answers": [
+     "Tacaño",
+     "Amable",
+     "Alegre",
+     "Valiente"
+    ],
+    "explanation": "Una persona generosa comparte con gusto; una persona tacaña evita dar o gastar."
+   },
+   {
+    "topic": "spelling",
+    "question": "Completa con la palabra bien escrita: Ayer los niños ___ un cuento.",
+    "answers": [
+     "leyeron",
+     "lelleron",
+     "leieron",
+     "lellieron"
+    ],
+    "explanation": "Se escribe «leyeron», con «y». En verbos como «leer», la «i» de la terminación se convierte en «y» entre vocales."
+   }
+  ],
+  "7": [
+   {
+    "topic": "grammar",
+    "question": "Hubo una fiesta en el barrio y quieres contarlo. ¿Qué oración es correcta?",
+    "answers": [
+     "Ayer hubo muchos conciertos en la plaza.",
+     "Ayer hubieron muchos conciertos en la plaza.",
+     "Ayer habieron muchos conciertos en la plaza.",
+     "Ayer han habido muchos conciertos en la plaza."
+    ],
+    "explanation": "Cuando «haber» indica que algo existe u ocurre, es impersonal y va en singular: «hubo muchos conciertos»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Un momento «efímero» es un momento:",
+    "answers": [
+     "pasajero",
+     "eterno",
+     "enorme",
+     "antiguo"
+    ],
+    "explanation": "«Efímero» significa que dura muy poco tiempo, así que es sinónimo de «pasajero»."
+   },
+   {
+    "topic": "spelling",
+    "question": "Se acerca fin de curso. ¿Cómo se escribe el plural de «examen»?",
+    "answers": [
+     "exámenes",
+     "examenes",
+     "examénes",
+     "exámenés"
+    ],
+    "explanation": "«Exámenes» es una palabra esdrújula, y las esdrújulas siempre llevan tilde."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Vas a invitar a Lucía por mensaje. ¿Cuál está bien puntuado?",
+    "answers": [
+     "Lucía, ¿vienes al cine?",
+     "Lucía ¿vienes al cine?",
+     "Lucía, vienes al cine?",
+     "¿Lucía vienes, al cine?"
+    ],
+    "explanation": "El nombre de la persona a quien te diriges se separa con coma, y la pregunta lleva signo de apertura y de cierre."
+   },
+   {
+    "topic": "grammar",
+    "question": "Completa la frase: Si hubiera salido antes, ___ el autobús.",
+    "answers": [
+     "habría alcanzado",
+     "habré alcanzado",
+     "haya alcanzado",
+     "alcanzo"
+    ],
+    "explanation": "Para hablar de algo que pudo pasar y no pasó, «si hubiera salido» se combina con el condicional compuesto: «habría alcanzado»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Cuál es el antónimo de «escasez»?",
+    "answers": [
+     "abundancia",
+     "carencia",
+     "pobreza",
+     "demora"
+    ],
+    "explanation": "«Escasez» es la falta de algo, y lo contrario es tenerlo en gran cantidad: «abundancia»."
+   },
+   {
+    "topic": "spelling",
+    "question": "Elige la oración bien escrita:",
+    "answers": [
+     "Mi hermano tuvo que volver.",
+     "Mi hermano tubo que volver.",
+     "Mi hermano tuvo que bolver.",
+     "Mi hermano tubo que bolver."
+    ],
+    "explanation": "«Tuvo», del verbo «tener», y «volver» se escriben con v. En cambio, un «tubo» es una pieza hueca."
+   },
+   {
+    "topic": "grammar",
+    "question": "Pruebas el agua de un río de montaña. ¿Cómo lo dices correctamente?",
+    "answers": [
+     "Esta agua está muy fría.",
+     "Este agua está muy fría.",
+     "Esta agua está muy frío.",
+     "Este agua está muy frío."
+    ],
+    "explanation": "«Agua» es femenino: decimos «el agua» por su sonido inicial, pero se mantienen «esta» y «fría»."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Se canceló el plan del sábado. ¿Qué oración usa bien la coma?",
+    "answers": [
+     "Sin embargo, el partido se suspendió.",
+     "Sin embargo el partido, se suspendió.",
+     "Sin, embargo el partido se suspendió.",
+     "Sin embargo el partido se, suspendió."
+    ],
+    "explanation": "Los conectores como «sin embargo», al comienzo de una oración, van seguidos de coma."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "¿Qué adjetivo describe a alguien que habla muchísimo?",
+    "answers": [
+     "locuaz",
+     "taciturno",
+     "sagaz",
+     "austero"
+    ],
+    "explanation": "Una persona «locuaz» habla mucho. Su contrario es «taciturno», es decir, callado."
+   },
+   {
+    "topic": "spelling",
+    "question": "Quieres ir a un concierto. ¿Qué oración está bien escrita?",
+    "answers": [
+     "Ojalá haya entradas.",
+     "Ojalá halla entradas.",
+     "Ojalá aya entradas.",
+     "Ojalá alla entradas."
+    ],
+    "explanation": "«Haya», del verbo «haber», se escribe con h y con y. «Halla» viene del verbo «hallar», que significa encontrar."
+   }
+  ]
+ },
+ "ar": {
+  "3": [
+   {
+    "topic": "grammar",
+    "question": "ما مُثنّى كلمة «قَلَم»؟",
+    "answers": [
+     "قَلَمانِ",
+     "أَقْلام",
+     "قَلَمونَ",
+     "قَلَمات"
+    ],
+    "explanation": "أحسنت! المثنّى يدلّ على اثنين، فنضيف «انِ» إلى «قلم» فتصير «قلمانِ»."
+   },
+   {
+    "topic": "grammar",
+    "question": "اختر الكلمة المناسبة: ___ مُعلِّمةٌ.",
+    "answers": [
+     "هذهِ",
+     "هذا",
+     "هذانِ",
+     "هؤلاءِ"
+    ],
+    "explanation": "«معلّمة» مفرد مؤنّث، لذلك نشير إليها بكلمة «هذهِ»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "ما ضِدُّ كلمة «كبير»؟",
+    "answers": [
+     "صغير",
+     "طويل",
+     "ثقيل",
+     "واسع"
+    ],
+    "explanation": "الضدّ هو عكس المعنى، وعكس «كبير» هو «صغير»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "أين يعالج الطبيبُ المرضى؟",
+    "answers": [
+     "في المستشفى",
+     "في المكتبة",
+     "في الملعب",
+     "في المخبز"
+    ],
+    "explanation": "المستشفى هو المكان الذي يعالج فيه الأطباء المرضى."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "ما الكلمة التي معناها مثل معنى «فَرْحان»؟",
+    "answers": [
+     "مسرور",
+     "حزين",
+     "غاضب",
+     "خائف"
+    ],
+    "explanation": "«فرحان» و«مسرور» كلمتان تدلّان على السعادة."
+   },
+   {
+    "topic": "spelling",
+    "question": "مكانٌ جميلٌ فيه أشجارٌ وأزهار. كيف نكتب اسمه؟",
+    "answers": [
+     "حديقة",
+     "حديقه",
+     "حديقت",
+     "حديقا"
+    ],
+    "explanation": "تنتهي كلمة «حديقة» بتاء مربوطة، وننطقها تاءً عندما نقول: «حديقةُ الحيوان»."
+   },
+   {
+    "topic": "spelling",
+    "question": "حيوانٌ صغيرٌ يحبّ الجُبن. كيف نكتب اسمه؟",
+    "answers": [
+     "فَأْر",
+     "فَئْر",
+     "فَؤْر",
+     "فَءْر"
+    ],
+    "explanation": "الهمزة هنا ساكنة وقبلها فتحة، لذلك نكتبها على الألف: «فأر»."
+   },
+   {
+    "topic": "spelling",
+    "question": "اختر الكتابة الصحيحة: ذهبَ سامي ___ المدرسةِ.",
+    "answers": [
+     "إلى",
+     "إلي",
+     "الى",
+     "إلا"
+    ],
+    "explanation": "حرف الجرّ «إلى» يبدأ بهمزة تحت الألف، وينتهي بألف مقصورة بلا نقطتين."
+   },
+   {
+    "topic": "punctuation",
+    "question": "ما العلامة المناسبة في الفراغ: أينَ حقيبتي ___",
+    "answers": [
+     "؟",
+     ".",
+     "،",
+     "؛"
+    ],
+    "explanation": "هذه جملة نسأل بها عن مكان الحقيبة، لذلك نضع في آخرها علامة الاستفهام."
+   },
+   {
+    "topic": "punctuation",
+    "question": "ما العلامة المناسبة في الفراغ: في حقيبتي كتابٌ ___ وقلمٌ، ودفترٌ.",
+    "answers": [
+     "،",
+     "؟",
+     ".",
+     "!"
+    ],
+    "explanation": "نضع الفاصلة بين الأشياء التي نعدّها واحدًا بعد الآخر."
+   }
+  ],
+  "4": [
+   {
+    "topic": "grammar",
+    "question": "في جملة «قَرَأَتْ مَرْيَمُ قِصَّةً جَمِيلَةً»، ما الفاعل؟",
+    "answers": [
+     "مَرْيَمُ",
+     "قَرَأَتْ",
+     "قِصَّةً",
+     "جَمِيلَةً"
+    ],
+    "explanation": "أحسنت! الفاعل هو من قام بالفعل، ومريم هي التي قرأت."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "ما ضدّ كلمة «سَرِيع»؟",
+    "answers": [
+     "بَطِيء",
+     "قَوِيّ",
+     "نَشِيط",
+     "طَوِيل"
+    ],
+    "explanation": "الضدّ هو عكس المعنى، وعكس السريع هو البطيء، مثل السلحفاة."
+   },
+   {
+    "topic": "spelling",
+    "question": "أيّ كلمة مكتوبة كتابةً صحيحة؟",
+    "answers": [
+     "فَأْر",
+     "فَئْر",
+     "فَؤْر",
+     "فَءْر"
+    ],
+    "explanation": "الهمزة هنا ساكنة وقبلها فتحة، لذلك نكتبها على الألف: فَأْر."
+   },
+   {
+    "topic": "punctuation",
+    "question": "ما العلامة التي نضعها في آخر جملة «أَيْنَ حَقِيبَتِي»؟",
+    "answers": [
+     "علامة الاستفهام (؟)",
+     "النقطة (.)",
+     "الفاصلة (،)",
+     "الفاصلة المنقوطة (؛)"
+    ],
+    "explanation": "هذه جملة تسأل عن مكان الحقيبة، لذلك نضع في آخرها علامة الاستفهام."
+   },
+   {
+    "topic": "grammar",
+    "question": "ما مثنّى كلمة «كِتَاب»؟",
+    "answers": [
+     "كِتَابَانِ",
+     "كُتُب",
+     "كِتَابُونَ",
+     "كِتَابَات"
+    ],
+    "explanation": "المثنّى يدلّ على اثنين، ونصنعه هنا بإضافة الألف والنون: كتابان."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "ما المكان الذي نستعير منه الكتب لنقرأها؟",
+    "answers": [
+     "المَكْتَبَة",
+     "المَخْبَز",
+     "المُسْتَشْفَى",
+     "المَلْعَب"
+    ],
+    "explanation": "رائع! المكتبة مليئة بالكتب، ويمكننا أن نستعير منها ما نحبّ قراءته."
+   },
+   {
+    "topic": "spelling",
+    "question": "ما الكتابة الصحيحة لاسم المكان الذي نتعلّم فيه؟",
+    "answers": [
+     "مَدْرَسَة",
+     "مَدْرَسَه",
+     "مَدْرَسَت",
+     "مَدْرَسَا"
+    ],
+    "explanation": "تنتهي كلمة «مدرسة» بتاء مربوطة، ننطقها تاءً عند الوصل وهاءً عند الوقف."
+   },
+   {
+    "topic": "grammar",
+    "question": "اختر اسم الإشارة المناسب: ___ بِنْتٌ مُجْتَهِدَةٌ.",
+    "answers": [
+     "هَذِهِ",
+     "هَذَا",
+     "هَذَانِ",
+     "هَؤُلَاءِ"
+    ],
+    "explanation": "كلمة «بنت» مفردة مؤنّثة، لذلك نشير إليها باسم الإشارة «هذه»."
+   },
+   {
+    "topic": "punctuation",
+    "question": "«فُصُولُ السَّنَةِ هِيَ: الرَّبِيعُ ___ وَالصَّيْفُ ___ وَالخَرِيفُ ___ وَالشِّتَاءُ.» ما العلامة المناسبة في الفراغات؟",
+    "answers": [
+     "الفاصلة (،)",
+     "النقطة (.)",
+     "علامة الاستفهام (؟)",
+     "الفاصلة المنقوطة (؛)"
+    ],
+    "explanation": "نضع الفاصلة بين الأشياء التي نعدّدها، مثل فصول السنة."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "أيّ كلمة معناها مثل معنى كلمة «سَعِيد»؟",
+    "answers": [
+     "مَسْرُور",
+     "حَزِين",
+     "غَاضِب",
+     "خَائِف"
+    ],
+    "explanation": "السعيد والمسرور كلاهما يشعر بالفرح."
+   },
+   {
+    "topic": "spelling",
+    "question": "ما الكتابة الصحيحة للكلمة الناقصة في جملة «ذَهَبَ سَامِي ___ الحَدِيقَةِ»؟",
+    "answers": [
+     "إِلَى",
+     "إِلَي",
+     "الَى",
+     "إِلَا"
+    ],
+    "explanation": "حرف الجرّ «إلى» يبدأ بهمزة تحت الألف، وينتهي بألف مقصورة بلا نقطتين."
+   }
+  ],
+  "6": [
+   {
+    "topic": "grammar",
+    "question": "ما الفاعل في جملة «قرأَ سامرٌ قصةً في المكتبةِ»؟",
+    "answers": [
+     "سامرٌ",
+     "قرأَ",
+     "قصةً",
+     "المكتبةِ"
+    ],
+    "explanation": "أحسنت التفكير! الفاعل هو من قام بالفعل، وسامرٌ هو الذي قرأ."
+   },
+   {
+    "topic": "spelling",
+    "question": "أيُّ كلمةٍ كُتبت همزتها كتابةً صحيحة؟",
+    "answers": [
+     "سُؤال",
+     "سُئال",
+     "سُأال",
+     "سُءال"
+    ],
+    "explanation": "الهمزة هنا مفتوحة وما قبلها مضموم، والضمة أقوى من الفتحة، فنكتبها على الواو."
+   },
+   {
+    "topic": "grammar",
+    "question": "أكمل الجملة بالخبر الصحيح: الطالبتانِ ___",
+    "answers": [
+     "مجتهدتانِ",
+     "مجتهدانِ",
+     "مجتهدةٌ",
+     "مجتهدونَ"
+    ],
+    "explanation": "الخبر يطابق المبتدأ، و«الطالبتان» مثنى مؤنث، فنقول «مجتهدتان»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "ما ضدُّ كلمة «الكَرَم»؟",
+    "answers": [
+     "البُخل",
+     "الجُود",
+     "الشجاعة",
+     "الصِّدق"
+    ],
+    "explanation": "الكريم يعطي الناس بسخاء، وعكس ذلك البخل، وهو الامتناع عن العطاء."
+   },
+   {
+    "topic": "spelling",
+    "question": "أيُّ كلمةٍ كُتب حرفها الأخير كتابةً صحيحة؟",
+    "answers": [
+     "حديقة",
+     "مياة",
+     "وجة",
+     "انتباة"
+    ],
+    "explanation": "«حديقة» تنتهي بتاء مربوطة ننطقها تاءً عند الوصل، أما الكلمات الأخرى فصوابها بالهاء: مياه، وجه، انتباه."
+   },
+   {
+    "topic": "grammar",
+    "question": "ما جمع المؤنث السالم لكلمة «مُعلِّمة»؟",
+    "answers": [
+     "مُعلِّمات",
+     "مُعلِّمون",
+     "مُعلِّمتان",
+     "مُعلِّمين"
+    ],
+    "explanation": "نصوغ جمع المؤنث السالم بحذف التاء المربوطة وإضافة ألف وتاء، فنقول «معلمات»."
+   },
+   {
+    "topic": "punctuation",
+    "question": "ما العلامة المناسبة بين القوسين: «نجحَ خالدٌ ( ) لأنَّه اجتهدَ في دراستِه»؟",
+    "answers": [
+     "؛",
+     "؟",
+     ":",
+     "."
+    ],
+    "explanation": "نضع الفاصلة المنقوطة بين جملتين إذا كانت الثانية سببًا للأولى، فاجتهاد خالد هو سبب نجاحه."
+   },
+   {
+    "topic": "spelling",
+    "question": "كيف نكتب الفعل الماضي الذي معناه «سارَ على قدميه»؟",
+    "answers": [
+     "مشى",
+     "مشا",
+     "مشة",
+     "مشأ"
+    ],
+    "explanation": "مضارع الفعل «يمشي»، فأصل ألفه ياء، ولذلك نكتبها ألفًا مقصورة: «مشى»."
+   }
+  ],
+  "7": [
+   {
+    "topic": "grammar",
+    "question": "اختر الجملة الصحيحة نحويًّا:",
+    "answers": [
+     "قرأتُ كتابَيْنِ مفيدَيْنِ.",
+     "قرأتُ كتابانِ مفيدانِ.",
+     "قرأتُ كتابَيْنِ مفيدانِ.",
+     "قرأتُ كتابانِ مفيدَيْنِ."
+    ],
+    "explanation": "«كتابَيْنِ» مفعول به منصوب وعلامة نصبه الياء لأنه مثنى، و«مفيدَيْنِ» نعت يتبعه في النصب."
+   },
+   {
+    "topic": "grammar",
+    "question": "أكمل بالكلمة الصحيحة: إنَّ ___ مخلصونَ في عملِهم.",
+    "answers": [
+     "المعلمِينَ",
+     "المعلمُونَ",
+     "المعلمَانِ",
+     "المعلمَيْنِ"
+    ],
+    "explanation": "اسم «إنَّ» منصوب، وجمع المذكر السالم يُنصب بالياء، لذلك نقول «المعلمِينَ»."
+   },
+   {
+    "topic": "grammar",
+    "question": "ما الفاعل في جملة: «أيقظَ الطفلَ صوتُ المنبِّهِ»؟",
+    "answers": [
+     "صوتُ",
+     "الطفلَ",
+     "المنبِّهِ",
+     "أيقظَ"
+    ],
+    "explanation": "الصوت هو الذي قام بالإيقاظ، ولذلك جاء «صوتُ» فاعلًا مرفوعًا، أما «الطفلَ» فمفعول به تقدَّم على الفاعل."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "ما معنى «دأبَ» في قولنا: «دأبَ الباحثُ على القراءةِ»؟",
+    "answers": [
+     "واظبَ",
+     "امتنعَ",
+     "تردَّدَ",
+     "ندمَ"
+    ],
+    "explanation": "«دأبَ على الشيء» أي واظب عليه واستمر في فعله بجدّ."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "ما ضدُّ كلمة «الإسهاب» في الكلام؟",
+    "answers": [
+     "الإيجاز",
+     "الإطناب",
+     "التكرار",
+     "الغموض"
+    ],
+    "explanation": "الإسهاب هو الإطالة في الكلام، وضده الإيجاز، أي التعبير عن المعنى بألفاظ قليلة."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "بماذا نصف شخصًا حين نقول إنه «رَحْبُ الصدرِ»؟",
+    "answers": [
+     "حليمٌ يتقبّل آراء غيره بهدوء",
+     "سريعُ الغضب من أيّ نقد",
+     "كثيرُ النسيان للمواعيد",
+     "شديدُ الحرص على ماله"
+    ],
+    "explanation": "«رحب الصدر» تعبير يدل على سعة الحِلم والصبر وتقبّل الآخرين."
+   },
+   {
+    "topic": "spelling",
+    "question": "أكمل بالكتابة الصحيحة: ازدادَ ___ الطلابِ بعد نجاحِهم.",
+    "answers": [
+     "تفاؤلُ",
+     "تفائلُ",
+     "تفاءلُ",
+     "تفاألُ"
+    ],
+    "explanation": "الهمزة هنا متوسطة مضمومة بعد ألف، فتُكتب على الواو: «تفاؤل»."
+   },
+   {
+    "topic": "spelling",
+    "question": "أيُّ الجمل الآتية صحيحة إملائيًّا؟",
+    "answers": [
+     "انتبهَ الطالبُ إلى شرحِ المعلمةِ.",
+     "انتبةَ الطالبُ إلى شرحِ المعلمةِ.",
+     "انتبهَ الطالبُ إلى شرحِ المعلمهِ.",
+     "انتبةَ الطالبُ إلى شرحِ المعلمهِ."
+    ],
+    "explanation": "الهاء في «انتبهَ» حرف أصلي من الفعل، أما «المعلمة» فتنتهي بتاء مربوطة تدل على التأنيث."
+   },
+   {
+    "topic": "spelling",
+    "question": "أيُّ فعلٍ من الأفعال الآتية كُتبت ألفه الأخيرة كتابةً صحيحة؟",
+    "answers": [
+     "دعا",
+     "رما",
+     "مشا",
+     "سعا"
+    ],
+    "explanation": "مضارع «دعا» هو «يدعو»، فأصل ألفه واو وتُكتب قائمة، أما «رمى» و«مشى» و«سعى» فتُكتب بالألف المقصورة."
+   },
+   {
+    "topic": "punctuation",
+    "question": "ما علامة الترقيم المناسبة في الفراغ: نجحَ سامي ___ لأنه اجتهدَ في دراسته.",
+    "answers": [
+     "؛",
+     "؟",
+     ":",
+     "."
+    ],
+    "explanation": "نضع الفاصلة المنقوطة «؛» قبل الجملة التي تبيّن سبب ما قبلها."
+   },
+   {
+    "topic": "punctuation",
+    "question": "اختر الجملة المرقَّمة ترقيمًا صحيحًا:",
+    "answers": [
+     "يا خالدُ، هل أنهيتَ بحثَك؟",
+     "يا خالدُ؟ هل أنهيتَ بحثَك،",
+     "يا خالدُ؛ هل أنهيتَ بحثَك.",
+     "يا خالدُ. هل أنهيتَ بحثَك؛"
+    ],
+    "explanation": "نضع الفاصلة «،» بعد المنادى، وعلامة الاستفهام «؟» في آخر السؤال."
+   }
+  ]
+ },
+ "ru": {
+  "3": [
+   {
+    "topic": "grammar",
+    "question": "Какое слово отвечает на вопрос «что делает?»",
+    "answers": [
+     "прыгает",
+     "прыжок",
+     "прыгучий",
+     "мяч"
+    ],
+    "explanation": "Слово «прыгает» называет действие и отвечает на вопрос «что делает?». Ты отлично замечаешь слова-действия!"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Как назвать одним словом стол, стул и шкаф?",
+    "answers": [
+     "мебель",
+     "посуда",
+     "одежда",
+     "обувь"
+    ],
+    "explanation": "Стол, стул и шкаф стоят в доме и помогают нам удобно жить. Всё это мебель."
+   },
+   {
+    "topic": "spelling",
+    "question": "Какое слово написано правильно?",
+    "answers": [
+     "машина",
+     "машына",
+     "мошина",
+     "мошына"
+    ],
+    "explanation": "Сочетание ШИ пишем с буквой И. А в начале слова «машина» пишем МА."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Какой знак нужно поставить в конце предложения: «Где лежит мой мячик…»",
+    "answers": [
+     "вопросительный знак",
+     "точку",
+     "запятую",
+     "тире"
+    ],
+    "explanation": "В этом предложении мы спрашиваем, где мячик. В конце вопроса ставится вопросительный знак."
+   },
+   {
+    "topic": "grammar",
+    "question": "Какое слово подходит к слову «яблоко»?",
+    "answers": [
+     "красное",
+     "красный",
+     "красная",
+     "красные"
+    ],
+    "explanation": "Яблоко какое? Красное! Слово «яблоко» среднего рода, и слово-признак тоже."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Какое слово противоположно по смыслу слову «высокий»?",
+    "answers": [
+     "низкий",
+     "большой",
+     "длинный",
+     "узкий"
+    ],
+    "explanation": "Дерево может быть высоким, а кустик низким. Эти слова противоположны по смыслу."
+   },
+   {
+    "topic": "spelling",
+    "question": "Какую букву нужно написать в слове «в…да»?",
+    "answers": [
+     "о",
+     "а",
+     "у",
+     "ы"
+    ],
+    "explanation": "Проверим словом «во́ды»: под ударением ясно слышно О. Значит, пишем «вода»."
+   },
+   {
+    "topic": "grammar",
+    "question": "Вставь нужное слово: «Котёнок пьёт молоко из ___.»",
+    "answers": [
+     "миски",
+     "миска",
+     "миске",
+     "миску"
+    ],
+    "explanation": "Пьёт из чего? Из миски! Так слова в предложении дружат друг с другом."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Кто лечит заболевших животных?",
+    "answers": [
+     "ветеринар",
+     "повар",
+     "продавец",
+     "строитель"
+    ],
+    "explanation": "Ветеринар — это доктор для животных. Он помогает кошкам, собакам и другим зверям."
+   },
+   {
+    "topic": "spelling",
+    "question": "В каком слове вместо точек нужен мягкий знак?",
+    "answers": [
+     "кон…ки",
+     "доч…ка",
+     "зон…тик",
+     "ноч…ник"
+    ],
+    "explanation": "В слове «коньки» звук Н мягкий, и это показывает мягкий знак. В остальных словах он не нужен."
+   }
+  ],
+  "4": [
+   {
+    "topic": "grammar",
+    "question": "В каком падеже стоит слово «лесу» в предложении «Мы гуляли в лесу»?",
+    "answers": [
+     "в предложном",
+     "в родительном",
+     "в дательном",
+     "в винительном"
+    ],
+    "explanation": "Мы гуляли где? В лесу. Слово с предлогом «в» отвечает здесь на вопрос «где?», значит, это предложный падеж."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Какое слово близко по значению к слову «смелый»?",
+    "answers": [
+     "храбрый",
+     "робкий",
+     "добрый",
+     "весёлый"
+    ],
+    "explanation": "«Смелый» и «храбрый» называют того, кто не боится трудностей и опасности. Такие слова называются синонимами."
+   },
+   {
+    "topic": "spelling",
+    "question": "В каком слове пропущена буква «о»?",
+    "answers": [
+     "в…да",
+     "тр…ва",
+     "з…мля",
+     "сн…га"
+    ],
+    "explanation": "Проверяем безударную гласную ударением: во́ды, значит, пишем «вода»."
+   },
+   {
+    "topic": "grammar",
+    "question": "Какой глагол отвечает на вопрос «что сделать?»?",
+    "answers": [
+     "нарисовать",
+     "рисовать",
+     "петь",
+     "читать"
+    ],
+    "explanation": "«Нарисовать» отвечает на вопрос «что сделать?». Это глагол совершенного вида, а остальные отвечают на вопрос «что делать?»."
+   },
+   {
+    "topic": "punctuation",
+    "question": "В каком предложении правильно расставлены знаки препинания?",
+    "answers": [
+     "Солнце зашло, и стало темно.",
+     "Солнце зашло и стало темно.",
+     "Солнце, зашло и стало темно.",
+     "Солнце зашло и, стало темно."
+    ],
+    "explanation": "Здесь две части: «солнце зашло» и «стало темно». Они соединены союзом «и», поэтому перед ним нужна запятая."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Что значит выражение «повесить нос»?",
+    "answers": [
+     "загрустить",
+     "обрадоваться",
+     "крепко уснуть",
+     "рассердиться"
+    ],
+    "explanation": "Когда человеку грустно, он часто опускает голову. Поэтому «повесить нос» значит загрустить."
+   },
+   {
+    "topic": "spelling",
+    "question": "Какое предложение написано без ошибок?",
+    "answers": [
+     "Котёнок любит умываться.",
+     "Котёнок любит умыватся.",
+     "Котёнок умываеться лапкой.",
+     "Котята умываються лапками."
+    ],
+    "explanation": "Котёнок любит что делать? Умываться. В вопросе есть мягкий знак, значит, он нужен и в глаголе."
+   },
+   {
+    "topic": "grammar",
+    "question": "Какой частью речи является слово «бег»?",
+    "answers": [
+     "имя существительное",
+     "глагол",
+     "имя прилагательное",
+     "наречие"
+    ],
+    "explanation": "Слово «бег» отвечает на вопрос «что?» и называет предмет речи. Значит, это имя существительное, хотя оно и связано с движением."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Где правильно оформлена прямая речь?",
+    "answers": [
+     "Мама сказала: «Пора обедать».",
+     "Мама сказала, «Пора обедать».",
+     "Мама сказала «Пора обедать».",
+     "Мама сказала: Пора «обедать»."
+    ],
+    "explanation": "Когда слова автора стоят перед прямой речью, после них ставим двоеточие, а саму прямую речь берём в кавычки."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Какое слово противоположно по значению слову «громкий»?",
+    "answers": [
+     "тихий",
+     "звонкий",
+     "быстрый",
+     "длинный"
+    ],
+    "explanation": "Голос может быть громким, а может быть тихим. Слова с противоположным значением называются антонимами."
+   },
+   {
+    "topic": "spelling",
+    "question": "Что написано правильно?",
+    "answers": [
+     "не знал",
+     "незнал",
+     "небыл",
+     "нехочу"
+    ],
+    "explanation": "Частица «не» с глаголами обычно пишется отдельно, поэтому правильно «не знал»."
+   }
+  ],
+  "6": [
+   {
+    "topic": "grammar",
+    "question": "Какой из этих глаголов совершенного вида?",
+    "answers": [
+     "построить",
+     "строить",
+     "плавать",
+     "читать"
+    ],
+    "explanation": "Глагол «построить» отвечает на вопрос «что сделать?», значит, это совершенный вид. Остальные глаголы отвечают на вопрос «что делать?»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Какое слово является синонимом к слову «отважный»?",
+    "answers": [
+     "смелый",
+     "осторожный",
+     "весёлый",
+     "упрямый"
+    ],
+    "explanation": "Отважный человек не боится опасности, то есть он смелый. Синонимы близки по значению."
+   },
+   {
+    "topic": "spelling",
+    "question": "В каком слове на месте пропуска пишется буква О?",
+    "answers": [
+     "в..лна",
+     "тр..ва",
+     "стр..на",
+     "св..ча"
+    ],
+    "explanation": "Проверяем безударную гласную ударением: волна – во́лны. В остальных словах проверка подсказывает другие буквы: тра́вы, стра́ны, све́чи."
+   },
+   {
+    "topic": "punctuation",
+    "question": "В каком предложении запятые расставлены правильно?",
+    "answers": [
+     "Мы остались дома, потому что шёл дождь.",
+     "Мы остались, дома потому что шёл дождь.",
+     "Мы остались дома потому что, шёл дождь.",
+     "Мы остались дома потому что шёл дождь."
+    ],
+    "explanation": "Это сложное предложение: «мы остались дома» и «шёл дождь». Придаточную часть с союзом «потому что» отделяем запятой."
+   },
+   {
+    "topic": "grammar",
+    "question": "В каком сочетании существительное стоит в творительном падеже?",
+    "answers": [
+     "любоваться закатом",
+     "подойти к реке",
+     "мечтать о море",
+     "увидеть белку"
+    ],
+    "explanation": "Любоваться (чем?) закатом: на вопросы «кем? чем?» отвечает творительный падеж."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Что означает выражение «бить баклуши»?",
+    "answers": [
+     "бездельничать",
+     "усердно трудиться",
+     "громко спорить",
+     "быстро бегать"
+    ],
+    "explanation": "«Бить баклуши» значит проводить время без дела. Это устойчивое выражение, или фразеологизм."
+   },
+   {
+    "topic": "spelling",
+    "question": "В каком слове на месте пропуска пишется НН?",
+    "answers": [
+     "стекля..ый",
+     "кожа..ый",
+     "гуси..ый",
+     "серебря..ый"
+    ],
+    "explanation": "«Стеклянный» – это слово-исключение, в нём пишется НН. В остальных словах пишется одна Н."
+   },
+   {
+    "topic": "grammar",
+    "question": "В каком сочетании слова согласованы правильно?",
+    "answers": [
+     "лёгкий тюль",
+     "сладкая повидло",
+     "душистая шампунь",
+     "удобный туфля"
+    ],
+    "explanation": "Слово «тюль» мужского рода, поэтому мы говорим «лёгкий тюль»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "В каком сочетании глагол употреблён правильно?",
+    "answers": [
+     "надеть куртку",
+     "одеть шапку",
+     "надеть младшего братишку",
+     "одеть перчатки"
+    ],
+    "explanation": "Надевают что-то (куртку), а одевают кого-то (братишку). Запомни: «надеть одежду, одеть Надежду»."
+   },
+   {
+    "topic": "punctuation",
+    "question": "В каком предложении прямая речь оформлена правильно?",
+    "answers": [
+     "Мама спросила: «Ты сделал уроки?»",
+     "Мама спросила, «Ты сделал уроки?»",
+     "Мама спросила «Ты сделал уроки?»",
+     "Мама спросила: ты сделал уроки?"
+    ],
+    "explanation": "Если слова автора стоят перед прямой речью, после них ставим двоеточие, а прямую речь пишем в кавычках с большой буквы."
+   },
+   {
+    "topic": "spelling",
+    "question": "Какое предложение написано без ошибок?",
+    "answers": [
+     "Щенок любит купаться.",
+     "Щенок начал кусатся.",
+     "Кот умываеться лапой.",
+     "Дети катаються с горки."
+    ],
+    "explanation": "Глагол «купаться» отвечает на вопрос «что делать?». В вопросе есть мягкий знак, поэтому он нужен и в слове."
+   }
+  ],
+  "7": [
+   {
+    "topic": "grammar",
+    "question": "Какое слово правильно дополняет предложение: «Мы отправимся в поход по ___ экзаменов»?",
+    "answers": [
+     "окончании",
+     "окончанию",
+     "окончание",
+     "окончанием"
+    ],
+    "explanation": "Предлог «по» в значении «после» требует предложного падежа: по окончании. Так же говорят «по прибытии» и «по приезде»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Что означает слово «лаконичный»?",
+    "answers": [
+     "краткий и ясный",
+     "подробный и обстоятельный",
+     "громкий и торжественный",
+     "запутанный и туманный"
+    ],
+    "explanation": "Лаконичный ответ содержит мало слов, но всё в нём понятно. Слово связано с Лаконией, жители которой славились умением говорить коротко."
+   },
+   {
+    "topic": "spelling",
+    "question": "В каком слове пишется одна буква «н»?",
+    "answers": [
+     "ветреный",
+     "стеклянный",
+     "деревянный",
+     "соломенный"
+    ],
+    "explanation": "Прилагательное «ветреный» пишется с одной «н». А «стеклянный» и «деревянный» относятся к исключениям с «нн», в «соломенный» же есть суффикс -енн-."
+   },
+   {
+    "topic": "punctuation",
+    "question": "В каком предложении запятые расставлены верно?",
+    "answers": [
+     "Книга, которую ты мне дал, оказалась интересной.",
+     "Книга, которую ты мне дал оказалась интересной.",
+     "Книга которую ты мне дал, оказалась интересной.",
+     "Книга которую ты мне дал оказалась интересной."
+    ],
+    "explanation": "Придаточное «которую ты мне дал» стоит внутри главного предложения, поэтому выделяется запятыми с обеих сторон."
+   },
+   {
+    "topic": "grammar",
+    "question": "Какой из этих глаголов относится к совершенному виду?",
+    "answers": [
+     "рассказать",
+     "рассказывать",
+     "объяснять",
+     "говорить"
+    ],
+    "explanation": "Глагол «рассказать» отвечает на вопрос «что сделать?» и обозначает завершённое действие. Остальные отвечают на вопрос «что делать?»."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Какое слово является антонимом к слову «альтруист»?",
+    "answers": [
+     "эгоист",
+     "оптимист",
+     "филантроп",
+     "пессимист"
+    ],
+    "explanation": "Альтруист бескорыстно заботится о других, а эгоист думает прежде всего о себе."
+   },
+   {
+    "topic": "grammar",
+    "question": "Какой частью речи является слово «благодаря» в предложении «Благодаря дождю трава зазеленела»?",
+    "answers": [
+     "предлог",
+     "деепричастие",
+     "наречие",
+     "союз"
+    ],
+    "explanation": "Здесь «благодаря» указывает на причину и употребляется с существительным в дательном падеже. Никто никого не благодарит, поэтому это предлог."
+   },
+   {
+    "topic": "punctuation",
+    "question": "Какое предложение с прямой речью оформлено верно?",
+    "answers": [
+     "Мама спросила: «Ты уже поел?»",
+     "Мама спросила, «Ты уже поел?»",
+     "Мама спросила: «ты уже поел?»",
+     "Мама спросила «Ты уже поел?»"
+    ],
+    "explanation": "Если слова автора стоят перед прямой речью, после них ставится двоеточие, а прямая речь начинается с большой буквы."
+   },
+   {
+    "topic": "vocabulary",
+    "question": "Что означает выражение «яблоко раздора»?",
+    "answers": [
+     "причина спора или вражды",
+     "заслуженная награда победителю",
+     "слабое, уязвимое место",
+     "заветная, но недоступная мечта"
+    ],
+    "explanation": "По греческому мифу, яблоко с надписью «Прекраснейшей» поссорило трёх богинь. С тех пор так называют причину раздора."
+   },
+   {
+    "topic": "spelling",
+    "question": "В каком слове на месте пропуска пишется буква «и»?",
+    "answers": [
+     "соб..рать",
+     "заб..ру",
+     "зам..реть",
+     "бл..стеть"
+    ],
+    "explanation": "В корнях с чередованием бер/бир буква «и» пишется, если дальше есть суффикс -а-: собирать."
+   }
+  ]
+ },
+ "zh": {
+  "3": [
+   {
+    "topic": "grammar",
+    "question": "小河里有一___鱼。",
+    "answers": [
+     "条",
+     "本",
+     "件",
+     "辆"
+    ],
+    "explanation": "细细长长的小鱼，我们常说“一条鱼”。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“高”的反义词是什么？",
+    "answers": [
+     "矮",
+     "大",
+     "长",
+     "远"
+    ],
+    "explanation": "反义词就是意思相反的词，“高”和“矮”正好相反。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "给这句话选一个标点：你叫什么名字___",
+    "answers": [
+     "？",
+     "。",
+     "，",
+     "、"
+    ],
+    "explanation": "这句话是在问别人问题，所以句子最后要用问号。"
+   },
+   {
+    "topic": "grammar",
+    "question": "哪一句话的顺序是对的？",
+    "answers": [
+     "小猫在树下睡觉。",
+     "睡觉小猫树下在。",
+     "树下睡觉在小猫。",
+     "在睡觉树下小猫。"
+    ],
+    "explanation": "先说谁，再说在哪里，最后说做什么，句子就通顺啦。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "下面哪一个是水果？",
+    "answers": [
+     "葡萄",
+     "白菜",
+     "米饭",
+     "面包"
+    ],
+    "explanation": "葡萄是一种水果，一串一串的，咬一口有很多果汁。"
+   },
+   {
+    "topic": "grammar",
+    "question": "因为下雨了，___我们带上了雨伞。",
+    "answers": [
+     "所以",
+     "但是",
+     "虽然",
+     "如果"
+    ],
+    "explanation": "“因为……所以……”是好朋友，前面说原因，后面说结果。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "水果店里有苹果___香蕉和西瓜。",
+    "answers": [
+     "、",
+     "。",
+     "？",
+     "！"
+    ],
+    "explanation": "几样东西并排说的时候，中间可以用顿号“、”隔开。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "天气很热，吃什么会让你觉得凉快？",
+    "answers": [
+     "冰淇淋",
+     "热汤",
+     "火锅",
+     "热包子"
+    ],
+    "explanation": "冰淇淋冰冰凉凉的，热天吃一点会觉得凉快。"
+   },
+   {
+    "topic": "spelling",
+    "question": "下面哪个词语没有错别字？",
+    "answers": [
+     "青草",
+     "睛天",
+     "清蛙",
+     "请水"
+    ],
+    "explanation": "“青草”写对了。另外几个应该写成“晴天”“青蛙”和“清水”。"
+   }
+  ],
+  "4": [
+   {
+    "topic": "grammar",
+    "question": "下面哪一个量词用对了？",
+    "answers": [
+     "一匹马",
+     "一匹鱼",
+     "一匹书",
+     "一匹桌子"
+    ],
+    "explanation": "马可以说“一匹”。鱼常说“一条”，书说“一本”，桌子说“一张”。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“勤劳”的反义词是哪一个？",
+    "answers": [
+     "懒惰",
+     "勤奋",
+     "辛苦",
+     "认真"
+    ],
+    "explanation": "“勤劳”是爱劳动、不怕辛苦，“懒惰”是不爱劳动，它们的意思相反。"
+   },
+   {
+    "topic": "spelling",
+    "question": "小明口渴了，想___水。",
+    "answers": [
+     "喝",
+     "渴",
+     "揭",
+     "歇"
+    ],
+    "explanation": "喝水要用嘴，所以“喝”是口字旁。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "句子末尾应该用什么标点：你喜欢什么颜色___",
+    "answers": [
+     "？",
+     "。",
+     "，",
+     "、"
+    ],
+    "explanation": "这句话在向别人提问，问句的末尾要用问号。"
+   },
+   {
+    "topic": "grammar",
+    "question": "选出合适的关联词：___天下雨了，___我们没有去公园。",
+    "answers": [
+     "因为……所以",
+     "不但……而且",
+     "要么……要么",
+     "是……还是"
+    ],
+    "explanation": "下雨是原因，没去公园是结果，所以用“因为……所以”。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "哪个成语可以形容人非常多？",
+    "answers": [
+     "人山人海",
+     "鸟语花香",
+     "一心一意",
+     "冰天雪地"
+    ],
+    "explanation": "“人山人海”是说人多得像高山和大海一样。"
+   },
+   {
+    "topic": "spelling",
+    "question": "下面哪个词语没有错别字？",
+    "answers": [
+     "已经",
+     "在见",
+     "天汽",
+     "玩俱"
+    ],
+    "explanation": "“已经”写对了。另外三个词应该写成“再见”“天气”和“玩具”。"
+   },
+   {
+    "topic": "grammar",
+    "question": "下面哪个句子没有语病？",
+    "answers": [
+     "妈妈买了苹果和香蕉。",
+     "我把作业做。",
+     "小明高兴地笑脸。",
+     "他穿着帽子和鞋子。"
+    ],
+    "explanation": "这句话意思清楚，词语搭配也正确，读起来很通顺。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "句子中的横线上应该用什么标点：书包里有铅笔___橡皮和尺子。",
+    "answers": [
+     "、",
+     "。",
+     "？",
+     "："
+    ],
+    "explanation": "“铅笔”和“橡皮”是并列的词语，它们中间用顿号。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "哪个词语和“美丽”的意思最相近？",
+    "answers": [
+     "漂亮",
+     "丑陋",
+     "安静",
+     "高大"
+    ],
+    "explanation": "“美丽”和“漂亮”都是说好看。"
+   },
+   {
+    "topic": "spelling",
+    "question": "拼音“zhī dào”写成汉字是哪个词语？",
+    "answers": [
+     "知道",
+     "迟到",
+     "指导",
+     "制造"
+    ],
+    "explanation": "“知道”读作“zhī dào”。读一读声母和声调，就能分清这几个词啦。"
+   }
+  ],
+  "6": [
+   {
+    "topic": "grammar",
+    "question": "远处传来一___悠扬的笛声。横线上应填哪个量词？",
+    "answers": [
+     "阵",
+     "座",
+     "匹",
+     "顿"
+    ],
+    "explanation": "声音响起并持续一会儿，可以用“阵”，比如“一阵笛声”“一阵掌声”。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "形容做事非常专心努力，连吃饭和睡觉都忘了，可以用哪个成语？",
+    "answers": [
+     "废寝忘食",
+     "半途而废",
+     "三心二意",
+     "走马观花"
+    ],
+    "explanation": "“寝”是睡觉，“食”是吃饭，“废寝忘食”就是专心得顾不上睡觉和吃饭。"
+   },
+   {
+    "topic": "spelling",
+    "question": "下面哪个词语没有错别字？",
+    "answers": [
+     "迫不及待",
+     "再接再励",
+     "一愁莫展",
+     "穿流不息"
+    ],
+    "explanation": "“迫不及待”书写正确；另外几个词应写作“再接再厉”“一筹莫展”“川流不息”。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "下面哪个句子的标点使用正确？",
+    "answers": [
+     "书包里有课本、铅笔和橡皮。",
+     "书包里有课本。铅笔和橡皮。",
+     "书包里有课本、铅笔、和橡皮。",
+     "书包里有课本：铅笔和橡皮。"
+    ],
+    "explanation": "并列的词语之间用顿号，而最后两项已经用“和”连接，就不用再加顿号了。"
+   },
+   {
+    "topic": "grammar",
+    "question": "只有坚持练习，___能写出一手好字。横线上应填什么？",
+    "answers": [
+     "才",
+     "就",
+     "也",
+     "却"
+    ],
+    "explanation": "“只有……才……”是固定搭配，表示必须具备某个条件。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "“谦虚”的反义词是哪一个？",
+    "answers": [
+     "骄傲",
+     "虚心",
+     "客气",
+     "朴素"
+    ],
+    "explanation": "“谦虚”是不自满，和它意思相反的是自以为了不起的“骄傲”。"
+   },
+   {
+    "topic": "grammar",
+    "question": "下面哪个句子有语病？",
+    "answers": [
+     "通过这次活动，使我明白了合作的重要。",
+     "这次活动使我明白了合作的重要。",
+     "通过这次活动，我明白了合作的重要。",
+     "参加这次活动后，我明白了合作的重要。"
+    ],
+    "explanation": "“通过……使……”连在一起用，会让句子没有主语，去掉“通过”或“使”就通顺了。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "在“老师笑着说（　）‘大家做得很好！’”中，括号里应填什么标点？",
+    "answers": [
+     "：",
+     "、",
+     "；",
+     "《"
+    ],
+    "explanation": "“某某说”后面直接引出说的话时，要用冒号。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "成语“画蛇添足”比喻什么？",
+    "answers": [
+     "做了多余的事，反而坏了事",
+     "画画的本领非常高超",
+     "做事认真，考虑周到",
+     "在关键处添一笔，使内容更生动"
+    ],
+    "explanation": "蛇本来没有脚，给它添上脚就是多此一举，反而弄错了。"
+   },
+   {
+    "topic": "spelling",
+    "question": "我们过马路时要___守交通规则。横线上应填哪个字？",
+    "answers": [
+     "遵",
+     "尊",
+     "樽",
+     "蹲"
+    ],
+    "explanation": "“遵守”表示按照规定去做；“尊”常用在“尊敬”“尊重”里。"
+   }
+  ],
+  "7": [
+   {
+    "topic": "grammar",
+    "question": "下面哪一句话没有语病？",
+    "answers": [
+     "通过这次社会实践，我们增长了见识。",
+     "通过这次社会实践，使我们增长了见识。",
+     "经过一年的练习，他的写作水平明显改进了。",
+     "我们必须防止类似的事故不再发生。"
+    ],
+    "explanation": "这句话主语是“我们”，结构完整，搭配也恰当。“通过……使……”连用会让句子缺少主语，要特别留意哦。"
+   },
+   {
+    "topic": "spelling",
+    "question": "下面哪个词语没有错别字？",
+    "answers": [
+     "迫不及待",
+     "一愁莫展",
+     "再接再励",
+     "谈笑风声"
+    ],
+    "explanation": "“迫不及待”书写正确。另外三个词应写作“一筹莫展”“再接再厉”“谈笑风生”。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "下面哪一句的标点使用正确？",
+    "answers": [
+     "我不知道他今天为什么没来。",
+     "我不知道他今天为什么没来？",
+     "他今天到底为什么没来。",
+     "他今天为什么没来，我一点儿也不清楚？"
+    ],
+    "explanation": "这句话虽然含有“为什么”，但整句是在陈述“我不知道”，所以用句号。"
+   },
+   {
+    "topic": "grammar",
+    "question": "“___天气多么恶劣，他都坚持晨跑。”横线处应填什么？",
+    "answers": [
+     "无论",
+     "尽管",
+     "即使",
+     "虽然"
+    ],
+    "explanation": "句中有表示任指的“多么”，后面又有“都”，应该用“无论”来搭配。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "成语“差强人意”是什么意思？",
+    "answers": [
+     "大体上还能让人满意",
+     "让人感到非常失望",
+     "勉强别人做不愿做的事",
+     "和别人的想法相差很远"
+    ],
+    "explanation": "这里的“差”是“稍微”的意思，“强”是“振奋”的意思，整个成语指大体上还能让人满意。"
+   },
+   {
+    "topic": "spelling",
+    "question": "“这个舞台设计真是别出心___。”横线处应填哪个字？",
+    "answers": [
+     "裁",
+     "材",
+     "才",
+     "栽"
+    ],
+    "explanation": "“别出心裁”中的“裁”指构思、判断和取舍，意思是想出与众不同的新主意。"
+   },
+   {
+    "topic": "punctuation",
+    "question": "下面哪一句的引号和其他标点使用正确？",
+    "answers": [
+     "“我之所以迟到，”他解释道，“是因为堵车。”",
+     "“我之所以迟到，”他解释道：“是因为堵车。”",
+     "“我之所以迟到”，他解释道。“是因为堵车”。",
+     "“我之所以迟到：”他解释道，“是因为堵车。”"
+    ],
+    "explanation": "一句完整的话被“他解释道”从中间隔开时，“解释道”后面要用逗号，表示话还没说完。"
+   },
+   {
+    "topic": "vocabulary",
+    "question": "下面哪个成语和“未雨绸缪”意思相反？",
+    "answers": [
+     "临渴掘井",
+     "防患未然",
+     "有备无患",
+     "居安思危"
+    ],
+    "explanation": "“未雨绸缪”是提前做好准备，“临渴掘井”是事到临头才想办法，两者意思正好相反。"
+   }
+  ]
+ }
+}
