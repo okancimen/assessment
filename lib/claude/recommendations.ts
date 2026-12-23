@@ -1,9 +1,7 @@
-import Anthropic from '@anthropic-ai/sdk'
+import { anthropic } from './client'
 import { SUBJECT_LABELS, Subject } from '@/types'
 import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { LANGUAGE_NAMES, isTranslated } from './language'
-
-const client = new Anthropic()
 
 export interface Recommendation {
   subject: string
@@ -35,7 +33,7 @@ Write exactly 4 concise, actionable improvement tips. Prioritise the weakest are
 Each tip must be practical, positive, and 1-2 sentences — something a parent can act on this week.
 ${translated ? `Write every tip in ${language}, in natural wording for a parent. Keep the "subject" values as the English keys given above.\n` : ''}`
 
-  const message = await client.messages.create({
+  const message = await anthropic.messages.create({
     model: 'claude-haiku-4-5-20251001',
     max_tokens: translated ? 1500 : 600,
     messages: [{ role: 'user', content: prompt }],

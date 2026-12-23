@@ -11,9 +11,7 @@ import { getAdminEmails, isAdminEmail } from '@/lib/admin'
 import { getAssessmentStrings } from '@/lib/assessment-i18n'
 import { bandIndex } from '@/lib/assessment-i18n/format'
 import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
-import Anthropic from '@anthropic-ai/sdk'
-
-const ai = new Anthropic()
+import { anthropic } from '@/lib/claude/client'
 
 function thetaToInternship(theta: number): number {
   return Math.max(0, Math.min(100, Math.round(50 + theta * 12.5)))
@@ -66,7 +64,7 @@ export async function POST(
 
     if (isGuest) {
       const guestChild = { name: assessment.guest_name ?? 'Child', date_of_birth: '', parent_id: '', student_user_id: null }
-      return handleAcademicComplete(id, db, assessment, guestChild, session, null, true)
+      return await handleAcademicComplete(id, db, assessment, guestChild, session, null, true)
     }
 
     const child = assessment.children as {
@@ -74,11 +72,11 @@ export async function POST(
     }
 
     if (isInternship) {
-      return handleInternshipComplete(id, db, assessment, child, session, isUniversity)
+      return await handleInternshipComplete(id, db, assessment, child, session, isUniversity)
     }
     // An admin who force-completes must not receive the parent's results email.
     const emailTo = child.parent_id === user!.id ? user : null
-    return handleAcademicComplete(id, db, assessment, child, session, emailTo, false)
+    return await handleAcademicComplete(id, db, assessment, child, session, emailTo, false)
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err)
     console.error('[assessment/complete]', message)
@@ -171,7 +169,7 @@ Write a warm, encouraging, and professional 2-3 sentence summary appropriate for
   let aiSummary = ''
   try {
     const msg = await withOverloadRetry(() =>
-      ai.messages.create({ model: 'claude-sonnet-4-6', max_tokens: 300, messages: [{ role: 'user', content: summaryPrompt }] })
+      anthropic.messages.create({ model: 'claude-sonnet-4-6', max_tokens: 300, messages: [{ role: 'user', content: summaryPrompt }] })
     )
     aiSummary = msg.content[0].type === 'text' ? msg.content[0].text.trim() : ''
   } catch {

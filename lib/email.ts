@@ -297,3 +297,33 @@ export async function sendResultsEmail(opts: ResultsEmailOptions): Promise<void>
     LINK(opts.resultsUrl, e.results.view),
   ], e.results.footer))
 }
+
+// ── AI credit alert (admins) ─────────────────────────────────────────────────
+
+/** Returns how many of the addresses were sent to. */
+export async function sendAiCreditAlertEmail(opts: { to: string[]; problem: 'credit' | 'limit' }): Promise<number> {
+  if (!process.env.RESEND_API_KEY) return 0
+  const { subject, text, url, button } =
+    opts.problem === 'credit'
+      ? {
+          subject: 'Eduentry: AI credit has run out',
+          text: 'The Claude API refused a request because the account is out of credit or has a billing problem. Assessments cannot create new questions until this is fixed.',
+          url: 'https://platform.claude.com/settings/billing',
+          button: 'Open billing →',
+        }
+      : {
+          subject: 'Eduentry: AI spending limit reached',
+          text: 'The Claude API refused a request because the monthly spending limit has been reached. Assessments cannot create new questions until the limit is raised or the month restarts.',
+          url: 'https://platform.claude.com/spending/spend-limits',
+          button: 'Open spend limits →',
+        }
+  const html = `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
+      <h1 style="font-size:20px;font-weight:700;margin:0 0 16px">${subject.replace('Eduentry: ', '')}</h1>
+      <p style="color:#374151;font-size:14px;line-height:1.6;margin:0 0 24px">${text}</p>
+      ${BTN(url, button)}
+      <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry Admin · Sent at most once every 24 hours</p>
+    </div>`
+  const results = await Promise.allSettled(opts.to.map((email) => sendEmail(email, subject, html)))
+  for (const r of results) if (r.status === 'rejected') console.error('[ai-credit-alert]', String(r.reason))
+  return results.filter((r) => r.status === 'fulfilled').length
+}

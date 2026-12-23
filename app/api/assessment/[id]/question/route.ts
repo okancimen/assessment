@@ -69,9 +69,9 @@ export async function GET(
       : assessment.children as { parent_id: string; student_user_id: string | null; date_of_birth: string }
 
     if (isInternship) {
-      return handleInternshipQuestion(id, db, assessment, child, session, user?.id ?? '')
+      return await handleInternshipQuestion(id, db, assessment, child, session, user?.id ?? '')
     }
-    return handleAcademicQuestion(id, db, assessment, child, session)
+    return await handleAcademicQuestion(id, db, assessment, child, session)
   } catch (err) {
     const { kind, status, message } = classifyAiError(err)
     // Log the raw cause for ops; return only the user-safe message + code.

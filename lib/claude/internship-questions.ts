@@ -1,4 +1,4 @@
-import Anthropic from '@anthropic-ai/sdk'
+import { anthropic } from './client'
 import { jsonrepair } from 'jsonrepair'
 import { withOverloadRetry } from './questions'
 import {
@@ -7,8 +7,6 @@ import {
   INTERNSHIP_TRACKS,
   QuestionOption,
 } from '@/types'
-
-const client = new Anthropic()
 
 const APTITUDE_VERBAL_PROMPT = `You are an expert question writer for standardised aptitude assessments.
 Your task is to generate Verbal Reasoning questions for a 16-year-old internship applicant.
@@ -199,7 +197,7 @@ Respond with ONLY valid JSON, no markdown fences:
 }`
 
   const message = await withOverloadRetry(() =>
-    client.messages.create({
+    anthropic.messages.create({
       model: 'claude-haiku-4-5-20251001',
       max_tokens: 800,
       system: isUniversity ? INTEREST_PROFILE_UNIVERSITY_PROMPT : INTEREST_PROFILE_PROMPT,
@@ -322,7 +320,7 @@ Respond with ONLY valid JSON, no markdown fences, no extra text:
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       message = await withOverloadRetry(() =>
-        client.messages.create({
+        anthropic.messages.create({
           model: 'claude-haiku-4-5-20251001',
           max_tokens: 1024,
           system: systemPrompt,
