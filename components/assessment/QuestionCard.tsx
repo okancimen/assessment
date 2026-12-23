@@ -3,17 +3,21 @@
 import { useState, useEffect, useRef } from 'react'
 import { Question, Subject } from '@/types'
 import { cn } from '@/lib/utils'
+import { fmt, topicName } from '@/lib/assessment-i18n/format'
+import { CARD_EN, TOPICS_EN } from '@/lib/assessment-i18n/card-en'
+import type { AssessmentStrings } from '@/lib/assessment-i18n/types'
+import { TestText } from './TestText'
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
-function renderInline(text: string): React.ReactNode[] {
+function renderInline(text: string, rtl?: boolean): React.ReactNode[] {
   const parts = text.split(/\*\*(.+?)\*\*/g)
   return parts.map((p, i) =>
-    i % 2 === 1 ? <strong key={i}>{p}</strong> : p
+    i % 2 === 1 ? <strong key={i}><TestText text={p} rtl={rtl} /></strong> : <TestText key={i} text={p} rtl={rtl} />
   )
 }
 
-function QuestionText({ text }: { text: string }) {
+function QuestionText({ text, rtl }: { text: string; rtl?: boolean }) {
   const lines = text.split('\n')
   const result: React.ReactNode[] = []
   let i = 0
@@ -35,8 +39,8 @@ function QuestionText({ text }: { text: string }) {
             <thead>
               <tr>
                 {header.map((cell, ci) => (
-                  <th key={ci} className="border border-[#d2d2d7] bg-[#f5f5f7] px-3 py-1.5 text-left font-semibold text-[#1d1d1f]">
-                    {renderInline(cell)}
+                  <th key={ci} className="border border-[#d2d2d7] bg-[#f5f5f7] px-3 py-1.5 text-start font-semibold text-[#1d1d1f]">
+                    {renderInline(cell, rtl)}
                   </th>
                 ))}
               </tr>
@@ -46,7 +50,7 @@ function QuestionText({ text }: { text: string }) {
                 <tr key={ri} className={ri % 2 === 0 ? '' : 'bg-[#fafafa]'}>
                   {row.map((cell, ci) => (
                     <td key={ci} className="border border-[#d2d2d7] px-3 py-1.5 text-[#1d1d1f]">
-                      {renderInline(cell)}
+                      {renderInline(cell, rtl)}
                     </td>
                   ))}
                 </tr>
@@ -59,7 +63,7 @@ function QuestionText({ text }: { text: string }) {
       if (line.trim()) {
         result.push(
           <p key={`p-${i}`} className="text-base sm:text-lg font-medium text-[#1d1d1f] leading-relaxed">
-            {renderInline(line)}
+            {renderInline(line, rtl)}
           </p>
         )
       }
@@ -67,17 +71,6 @@ function QuestionText({ text }: { text: string }) {
     }
   }
   return <>{result}</>
-}
-
-// ── Topic labels ──────────────────────────────────────────────────────────────
-
-const TOPIC_DISPLAY: Record<string, string> = {
-  number_operations: 'Numbers',
-  data_handling: 'Data',
-}
-
-function topicLabel(topic: string): string {
-  return TOPIC_DISPLAY[topic] ?? topic.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
 }
 
 // ── Subject colour palette ────────────────────────────────────────────────────
@@ -119,13 +112,6 @@ const SUBJECT_COLORS: Record<Subject, {
   },
 }
 
-// ── Milestone messages ────────────────────────────────────────────────────────
-
-const MILESTONE_MESSAGES: Record<number, string> = {
-  5:  "A third of the way through — solid focus!",
-  10: "10 down, 5 to go — you're on a great run!",
-}
-
 // ── Types ─────────────────────────────────────────────────────────────────────
 
 interface FeedbackData {
@@ -142,11 +128,16 @@ interface QuestionCardProps {
   onBack?: () => void
   questionNumber: number
   totalQuestions: number
+  /** Omitted by the internship test, which is in English. */
+  t?: AssessmentStrings
 }
 
 // ── Component ─────────────────────────────────────────────────────────────────
 
-export default function QuestionCard({ question, onAnswer, onNext, onBack, questionNumber, totalQuestions }: QuestionCardProps) {
+export default function QuestionCard({ question, onAnswer, onNext, onBack, questionNumber, totalQuestions, t }: QuestionCardProps) {
+  const card = t?.card ?? CARD_EN
+  const counter = t?.progress.question ?? CARD_EN.question
+  const rtl = t?.dir === 'rtl'
   const [selected, setSelected]   = useState<string | null>(null)
   const [submitting, setSubmitting] = useState(false)
   const [feedback, setFeedback]   = useState<FeedbackData | null>(null)
@@ -173,7 +164,7 @@ export default function QuestionCard({ question, onAnswer, onNext, onBack, quest
   }
 
   const colors  = SUBJECT_COLORS[question.subject] ?? SUBJECT_COLORS.english
-  const milestone = !feedback ? MILESTONE_MESSAGES[questionNumber] : null
+  const milestone = feedback ? null : questionNumber === 5 ? card.milestone5 : questionNumber === 10 ? card.milestone10 : null
 
   function optionBtnClass(optionId: string): string {
     if (feedback) {
@@ -222,21 +213,21 @@ export default function QuestionCard({ question, onAnswer, onNext, onBack, quest
               disabled={submitting}
               className="flex items-center gap-1 text-xs font-medium text-[#6e6e73] hover:text-[#1d1d1f] transition-colors disabled:opacity-40"
             >
-              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+              <svg className="w-3.5 h-3.5 rtl:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
               </svg>
-              Back
+              {card.back}
             </button>
           )}
-          <span className="text-sm text-[#6e6e73]">Question {questionNumber} of {totalQuestions}</span>
+          <span className="text-sm text-[#6e6e73]">{fmt(counter, { n: questionNumber, total: totalQuestions })}</span>
         </div>
         <span className={cn('inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full', colors.badge)}>
           <span className={cn('w-1.5 h-1.5 rounded-full flex-shrink-0', colors.dot)} />
-          {topicLabel(question.topic)}
+          {topicName(t ?? { topics: TOPICS_EN }, question.topic)}
         </span>
       </div>
 
-      <QuestionText text={question.question_text} />
+      <QuestionText text={question.question_text} rtl={rtl} />
 
       {/* Answer options */}
       <div className="space-y-2.5">
@@ -246,7 +237,7 @@ export default function QuestionCard({ question, onAnswer, onNext, onBack, quest
             onClick={() => handleOptionClick(option.id)}
             disabled={submitting}
             className={cn(
-              'w-full text-left px-4 py-3.5 sm:px-5 sm:py-4 rounded-xl border-2 transition-all duration-150 font-medium text-sm sm:text-base',
+              'w-full text-start px-4 py-3.5 sm:px-5 sm:py-4 rounded-xl border-2 transition-all duration-150 font-medium text-sm sm:text-base',
               optionBtnClass(option.id),
             )}
           >
@@ -257,7 +248,7 @@ export default function QuestionCard({ question, onAnswer, onNext, onBack, quest
               )}>
                 {circleLabel(option.id)}
               </span>
-              {option.text}
+              <span><TestText text={option.text} rtl={rtl} /></span>
             </span>
           </button>
         ))}
@@ -272,7 +263,7 @@ export default function QuestionCard({ question, onAnswer, onNext, onBack, quest
             : 'bg-red-50 border-red-200 text-red-800',
         )}>
           <p className="font-semibold">
-            {feedback.isCorrect ? '✓ Correct!' : '✗ Not quite'}
+            {feedback.isCorrect ? `✓ ${card.correct}` : `✗ ${card.incorrect}`}
           </p>
         </div>
       )}

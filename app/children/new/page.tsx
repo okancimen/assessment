@@ -320,8 +320,7 @@ export default function AddChildPage() {
       }
 
       trackEvent('add_child')
-      const localePfx = locale === 'en' ? '' : `/${locale}`
-      router.push(`${localePfx}/children/${data.id}?just_added=1`)
+      router.push(`/children/${data.id}?just_added=1${locale === 'en' ? '' : `&locale=${locale}`}`)
     } catch {
       setError('Network error. Please check your connection and try again.')
       setLoading(false)

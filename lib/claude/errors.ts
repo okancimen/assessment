@@ -30,7 +30,7 @@ export function classifyAiError(err: unknown): ClassifiedAiError {
       kind: 'unavailable',
       status: 503,
       message:
-        'Assessments are temporarily unavailable. Our team has been notified — please try again a little later.',
+        'Assessments are temporarily unavailable. Please try again a little later.',
     }
   }
 

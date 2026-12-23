@@ -177,7 +177,7 @@ export default function FangfalunPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">评估科目</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
-              { name: '英语', icon: '📚', detail: '阅读理解、语法、词汇、拼写及书面语言规范。' },
+              { name: '语文', icon: '📚', detail: '阅读理解、语法、词汇、拼写及书面语言规范。' },
               { name: '数学', icon: '🔢', detail: '算术、代数、几何、统计及数学解题。' },
               { name: '语言推理', icon: '💬', detail: '词语类比、分类、逻辑系列及基于语言的问题解决。' },
               { name: '非语言推理', icon: '🔷', detail: '图形规律识别、空间推理、矩阵填充及视觉逻辑。' },

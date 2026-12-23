@@ -313,7 +313,7 @@ export default function PotentielDeVotreEnfantPage() {
               <div className="p-6">
                 <div className="grid grid-cols-2 gap-3 mb-5">
                   {[
-                    { label: 'Anglais & Littératie', score: '87', pct: '82e Percentile' },
+                    { label: 'Français & Littératie', score: '87', pct: '82e Percentile' },
                     { label: 'Mathématiques & Numérique', score: '94', pct: '91e Percentile' },
                     { label: 'Raisonnement Verbal', score: '79', pct: '74e Percentile' },
                     { label: 'Raisonnement Spatial', score: '112', pct: '97e Percentile' },

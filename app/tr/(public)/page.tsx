@@ -56,7 +56,7 @@ export const metadata: Metadata = {
 }
 
 const SUBJECT_LABELS_TR: Record<string, string> = {
-  english:             'İngilizce',
+  english:             'Türkçe',
   mathematics:         'Matematik',
   verbal_reasoning:    'Sözel Akıl Yürütme',
   nonverbal_reasoning: 'Sözel Olmayan Akıl Yürütme',
@@ -78,7 +78,7 @@ const subjectColors: Record<string, { border: string; accent: string; bg: string
 
 
 const BELL_SUBJECTS_TR = [
-  { score: 103, label: 'İngilizce', color: '#4F46E5', dotColor: '#4F46E5' },
+  { score: 103, label: 'Türkçe', color: '#4F46E5', dotColor: '#4F46E5' },
   { score: 119, label: 'Matematik', color: '#0D9488', dotColor: '#0D9488' },
   { score: 113, label: 'Sözel',     color: '#7C3AED', dotColor: '#7C3AED' },
   { score:  91, label: 'S.Olmayan', color: '#DB2777', dotColor: '#DB2777' },
@@ -86,10 +86,10 @@ const BELL_SUBJECTS_TR = [
 
 const FAQ_TR = [
   { q: 'Eduentry ücretsiz mi?', a: 'Evet, tamamen ücretsiz. Abonelik, gizli ücret veya premium seviye yok. Ücretsiz bir hesap oluşturun, çocuğunuzun profilini ekleyin ve değerlendirmeye ücretsiz başlayın.' },
-  { q: 'Akademik değerlendirme hangi dersleri kapsıyor?', a: 'İngilizce (okuduğunu anlama, dilbilgisi, kelime bilgisi), Matematik (aritmetik, cebir, geometri, problem çözme), Sözel Akıl Yürütme (analoglar, sınıflandırmalar, diziler) ve Sözel Olmayan Akıl Yürütme (örüntüler, uzamsal akıl yürütme, matrisler). Her derste 15 uyarlanabilir soru bulunur.' },
+  { q: 'Akademik değerlendirme hangi dersleri kapsıyor?', a: 'Türkçe (okuduğunu anlama, dilbilgisi, kelime bilgisi), Matematik (aritmetik, cebir, geometri, problem çözme), Sözel Akıl Yürütme (analoglar, sınıflandırmalar, diziler) ve Sözel Olmayan Akıl Yürütme (örüntüler, uzamsal akıl yürütme, matrisler). Her derste 15 uyarlanabilir soru bulunur.' },
   { q: 'Yüzdelik dilim sıralaması nedir?', a: 'Yüzdelik dilim sıralaması, çocuğunuzun aynı yaştaki tüm çocuklarla nasıl karşılaştırıldığını gösterir. 80. yüzdelik dilim puanı, çocuğunuzun o yaş grubundaki çocukların %80\'inden daha iyi performans sergilediği anlamına gelir. Eduentry, ortalama 100 ve standart sapma 15 olan standartlaştırılmış bir ölçek kullanır — CAT4 gibi birçok profesyonel değerlendirmenin kullandığı ölçeğin aynısı.' },
   { q: 'Staj değerlendirmesi nedir?', a: '14 yaş üstü lise öğrencileri için 34 soruluk ayrı bir uyarlanabilir değerlendirme. Dört alanda genel yetenek, alan bilgisi, iş yeri becerileri ve ilgi profilini ölçer: Teknoloji, İş Dünyası, Veri Analitiği ve Dijital Pazarlama. Sonuçlar kişiselleştirilmiş hazırlık raporu ve yapay zeka tarafından oluşturulan kariyer içgörüleri içerir.' },
-  { q: 'Eduentry\'yi 11+ hazırlığı için kullanabilir miyim?', a: 'Evet. Dört ders — İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme — İngiltere\'deki gramer okullarının kullandığı 11+ sınav yapısını doğrudan yansıtır. Eduentry size standartlaştırılmış bir puan ve yüzdelik dilim sıralaması verir; böylece gerçek sınav öncesinde çocuğunuzun tam olarak nerede durduğunu bilirsiniz.' },
+  { q: 'Eduentry\'yi 11+ hazırlığı için kullanabilir miyim?', a: 'Evet, bunun için testin İngilizce sürümünü çözün. Dört ders — İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme — İngiltere\'deki gramer okullarının kullandığı 11+ sınav yapısını doğrudan yansıtır. Eduentry size standartlaştırılmış bir puan ve yüzdelik dilim sıralaması verir; böylece gerçek sınav öncesinde çocuğunuzun tam olarak nerede durduğunu bilirsiniz.' },
   { q: 'Hangi puan iyi sayılır?', a: '100 tam ortalamasıdır. 95–109 ortalama aralığıdır, 110–119 ortalamanın üstündedir ve 120+ olağanüstüdür. 11+ aracılığıyla gramer okuluna erişim için rekabetçi puanlar genellikle 115 veya daha yüksektir — ancak Londra gibi bölgelerdeki daha seçici okullar 127+ gerektirebilir.' },
   { q: 'Her değerlendirme ne kadar sürer?', a: 'Akademik değerlendirmede 4 derste 60 soru bulunur — çocukların çoğu bir saat içinde tamamlar. Staj değerlendirmesinde 34 soru bulunur — öğrencilerin çoğu yaklaşık 20 dakikada bitirir. İlerleme otomatik olarak kaydedilir, bu nedenle her ikisi de istenildiğinde duraklatılıp devam ettirilebilir.' },
   { q: 'Uyarlanabilir teknoloji nasıl çalışır?', a: 'Eduentry, 2 Parametreli Lojistik MYT (2PL) ile MAP tahmini kullanır — PISA, GCSE ve SAT\'ta kullanılan modelin aynısı. Her yanıtın ardından sistem, öğrencinin yetenek tahmini günceller ve ölçüm hassasiyetini en üst düzeye çıkarmak için bir sonraki soruyu seçer.' },
@@ -150,7 +150,7 @@ const ACADEMIC_PROGRAM_SCHEMA_TR = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: 'Uyarlanabilir Akademik Değerlendirme — 6–17 Yaş',
-  description: 'İngilizce, Matematik, Sözel ve Sözel Olmayan Akıl Yürütme alanlarında UK, ABD, PISA ve IB standartlarıyla karşılaştırmalı ücretsiz uyarlanabilir değerlendirme.',
+  description: 'Türkçe, Matematik, Sözel ve Sözel Olmayan Akıl Yürütme alanlarında UK, ABD, PISA ve IB standartlarıyla karşılaştırmalı ücretsiz uyarlanabilir değerlendirme.',
   url: 'https://eduentry.com/tr',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: { '@type': 'EducationalOccupationalCredential', name: 'Akademik Değerlendirme Raporu', credentialCategory: 'certificate' },
@@ -159,7 +159,7 @@ const ACADEMIC_PROGRAM_SCHEMA_TR = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY', availability: 'https://schema.org/InStock' },
   programPrerequisites: 'Ön koşul gerekmez',
   hasCourse: [
-    { '@type': 'Course', name: 'İngilizce', description: 'Okuduğunu anlama, dilbilgisi, kelime bilgisi — 15 uyarlanabilir soru' },
+    { '@type': 'Course', name: 'Türkçe', description: 'Okuduğunu anlama, dilbilgisi, kelime bilgisi — 15 uyarlanabilir soru' },
     { '@type': 'Course', name: 'Matematik', description: 'Aritmetik, cebir, geometri, problem çözme — 15 uyarlanabilir soru' },
     { '@type': 'Course', name: 'Sözel Akıl Yürütme', description: 'Analoglar, sınıflandırmalar, diziler — 15 uyarlanabilir soru' },
     { '@type': 'Course', name: 'Sözel Olmayan Akıl Yürütme', description: 'Örüntüler, uzamsal akıl yürütme, matrisler — 15 uyarlanabilir soru' },
@@ -257,7 +257,7 @@ export default function TurkishHomePage() {
                 Çocuğunuz dünya genelinde nerede duruyor?
               </h2>
               <p className="text-[#a1a1a7] text-sm leading-relaxed mb-8 flex-1">
-                İngiltere, ABD, PISA ve IB standartlarıyla karşılaştırmalı — İngilizce, Matematik,
+                İngiltere, ABD, PISA ve IB standartlarıyla karşılaştırmalı — Türkçe, Matematik,
                 Sözel ve Sözel Olmayan Akıl Yürütme alanlarında standartlaştırılmış puanlar ve yüzdelik dilim sıralamaları.
               </p>
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#a1a1a7] mb-8">
@@ -385,7 +385,7 @@ export default function TurkishHomePage() {
                 Çocuğunuzun uluslararası<br />konumunu keşfedin.
               </h2>
               <p className="text-[#636366] text-lg leading-relaxed mb-8 max-w-lg">
-                İngiltere, ABD, PISA ve IB standartlarıyla karşılaştırmalı İngilizce, Matematik, Sözel ve Sözel Olmayan
+                İngiltere, ABD, PISA ve IB standartlarıyla karşılaştırmalı Türkçe, Matematik, Sözel ve Sözel Olmayan
                 Akıl Yürütme alanlarını ölçen ücretsiz uyarlanabilir değerlendirme. Sonuçlar standartlaştırılmış puan,
                 yüzdelik dilim sıralaması ve yapay zeka önerilerini içerir.
               </p>
@@ -421,7 +421,7 @@ export default function TurkishHomePage() {
                 </div>
                 <div className="space-y-3">
                   {[
-                    { label: 'İngilizce',   score: 103, color: '#4F46E5', pct: 58 },
+                    { label: 'Türkçe',   score: 103, color: '#4F46E5', pct: 58 },
                     { label: 'Matematik',    score: 119, color: '#0D9488', pct: 90 },
                     { label: 'Sözel',        score: 113, color: '#7C3AED', pct: 79 },
                     { label: 'S.Olmayan',    score:  91, color: '#DB2777', pct: 27 },

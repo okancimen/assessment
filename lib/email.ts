@@ -1,3 +1,7 @@
+import { EMAIL_STRINGS } from '@/lib/assessment-email-i18n'
+import { fmt } from '@/lib/assessment-i18n/format'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
+
 async function sendEmail(to: string, subject: string, html: string): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY
   if (!apiKey) return
@@ -129,58 +133,43 @@ export async function sendNoAssessmentReminderEmail(opts: {
 
 // ── Academic reminder emails ──────────────────────────────────────────────────
 
+/** One layout for the emails about a test. All text is escaped here, including the names people type. */
+function testEmail(locale: AssessmentLocale, blocks: string[], footer: string): string {
+  const dir = locale === 'ar' ? 'rtl' : 'ltr'
+  return `<div lang="${locale}" dir="${dir}" style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
+    ${blocks.join('\n    ')}
+    <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">${esc(footer)}</p>
+  </div>`
+}
+const H1 = (text: string) => `<h1 style="font-size:20px;font-weight:700;margin:0 0 12px">${esc(text)}</h1>`
+const P = (text: string) => `<p style="color:#6b7280;font-size:14px;margin:0 0 20px">${esc(text)}</p>`
+const LINK = (href: string, label: string) => BTN(esc(href), esc(label))
+const SCORE = (score: number, label: string, caption: string) =>
+  `<div style="background:#f5f3ff;border-radius:14px;padding:24px;text-align:center;margin-bottom:24px">
+      <div style="font-size:52px;font-weight:800;color:#4f46e5;line-height:1">${score}</div>
+      <div style="color:#7c3aed;font-weight:600;margin-top:6px">${esc(label)}</div>
+      <div style="color:#9ca3af;font-size:12px;margin-top:4px">${esc(caption)}</div>
+    </div>`
+
 export async function sendAcademicReminderEmail(opts: {
   to: string
   parentName: string
   childName: string
   assessmentId: string
   reminderNumber: 1 | 2 | 3
+  locale: AssessmentLocale
 }): Promise<void> {
-  const continueUrl = `${SITE}/assessment/${opts.assessmentId}/question`
-  const sampleUrl   = 'https://eduentry.com/sample-report'
-  const p  = opts.parentName
-  const c  = opts.childName
-
-  const variants: Record<1 | 2 | 3, { subject: string; html: string }> = {
-    1: {
-      subject: `${c} hasn't finished their assessment yet`,
-      html: `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-        <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Just a quick nudge</h1>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${p}, ${c} started their Eduentry assessment yesterday but didn't quite finish. It takes under an hour and they can pick up right where they left off.</p>
-        ${BTN(continueUrl, 'Continue assessment →')}
-        <p style="color:#6b7280;font-size:14px;margin:0 0 12px">Once complete, you'll receive a detailed report showing exactly where ${c} stands — their strengths across verbal reasoning, numeracy, and problem-solving, and the areas where a little extra focus would make the biggest difference, benchmarked against children internationally.</p>
-        ${BTN(sampleUrl, 'See a sample report →')}
-        <p style="color:#6b7280;font-size:13px;margin:0 0 28px">No preparation needed — the assessment adjusts to their level automatically.</p>
-        ${FOOTER}
-      </div>`,
-    },
-    2: {
-      subject: `Still time to complete ${c}'s assessment`,
-      html: `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-        <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Still waiting</h1>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${p}, ${c}'s assessment is still waiting. It's been a week since they started — their progress is saved and they can continue any time from where they left off.</p>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">When they finish, you'll get a full report breaking down their performance across every area — not just a score, but a clear picture of where they're strong and where targeted support would help most.</p>
-        ${BTN(sampleUrl, 'See what the report looks like →')}
-        ${BTN(continueUrl, 'Continue assessment →')}
-        ${FOOTER}
-      </div>`,
-    },
-    3: {
-      subject: `Last reminder: ${c}'s assessment expires soon`,
-      html: `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-        <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Last reminder</h1>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${p}, this is our last reminder. ${c}'s in-progress assessment will be cleared after 30 days of inactivity — after that they'd need to start fresh.</p>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Parents who complete the assessment get a detailed breakdown like this — strengths, improvement areas, and a global percentile rank so you know exactly where ${c} stands, not just relative to their class but against children worldwide.</p>
-        ${BTN(sampleUrl, 'See a sample report →')}
-        ${BTN(continueUrl, 'Complete the assessment →')}
-        <p style="color:#6b7280;font-size:13px;margin:0 0 28px">After this we won't send any further reminders.</p>
-        ${FOOTER}
-      </div>`,
-    },
-  }
-
-  const { subject, html } = variants[opts.reminderNumber]
-  await sendEmail(opts.to, subject, html)
+  const e = EMAIL_STRINGS[opts.locale]
+  const r = e.reminders[opts.reminderNumber - 1]
+  const v = { name: opts.childName, parent: opts.parentName }
+  await sendEmail(opts.to, fmt(r.subject, v), testEmail(opts.locale, [
+    H1(r.heading),
+    P(`${fmt(e.hi, v)} ${fmt(r.intro, v)}`),
+    LINK(`${SITE}/assessment/${opts.assessmentId}/question`, e.continueBtn),
+    P(fmt(r.report, v)),
+    LINK(`${SITE}${e.samplePath}`, e.sampleBtn),
+    ...(r.note ? [P(r.note)] : []),
+  ], e.footer))
 }
 
 // ── Internship reminder emails ────────────────────────────────────────────────
@@ -237,22 +226,18 @@ export async function sendGuestResumeReminderEmail(opts: {
   guestName: string
   resumeUrl: string
   claimUrl: string
+  locale: AssessmentLocale
 }): Promise<void> {
-  const { to, guestName, resumeUrl, claimUrl } = opts
-  const firstName = guestName.split(' ')[0]
-  await sendEmail(
-    to,
-    `Resume ${guestName}'s assessment — progress saved`,
-    `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-      <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Progress saved — pick up where you left off</h1>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi${firstName ? ' ' + firstName : ''}, you asked us to send this reminder. ${guestName}'s assessment is paused and their answers are saved.</p>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 8px">Click below to continue right where they left off:</p>
-      ${BTN(resumeUrl, 'Continue assessment →')}
-      <p style="color:#6b7280;font-size:14px;margin:0 0 8px">Want to save results and track progress over time? Create a free account — we'll transfer the assessment automatically:</p>
-      ${BTN(claimUrl, 'Create free account →')}
-      <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry · This is a one-time reminder. Your progress is saved for 30 days.</p>
-    </div>`
-  )
+  const e = EMAIL_STRINGS[opts.locale]
+  const v = { name: opts.guestName }
+  await sendEmail(opts.to, fmt(e.resume.subject, v), testEmail(opts.locale, [
+    H1(e.resume.heading),
+    P(fmt(e.resume.intro, v)),
+    P(e.resume.continueText),
+    LINK(opts.resumeUrl, e.continueBtn),
+    P(e.resume.accountText),
+    LINK(opts.claimUrl, e.accountBtn),
+  ], e.resume.footer))
 }
 
 export async function sendParentLinkNotificationEmail(opts: {
@@ -279,6 +264,7 @@ interface ResultsEmailOptions {
   overallScore: number
   scoreLabel: string
   resultsUrl: string
+  locale: AssessmentLocale
 }
 
 export async function sendGuestResultsEmail(opts: {
@@ -288,65 +274,26 @@ export async function sendGuestResultsEmail(opts: {
   scoreLabel: string
   resultsUrl: string
   registerUrl: string
+  locale: AssessmentLocale
 }): Promise<void> {
-  const { to, guestName, overallScore, scoreLabel, resultsUrl, registerUrl } = opts
-  const firstName = guestName.split(' ')[0]
-  await sendEmail(
-    to,
-    `${guestName}'s assessment results — save your report`,
-    `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-      <h1 style="font-size:20px;font-weight:700;margin:0 0 8px">Hi${firstName ? ' ' + firstName : ''} — here are ${guestName}'s results</h1>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 24px">The adaptive academic assessment is complete. The full topic-by-topic breakdown and AI action plan are waiting for you.</p>
-      <div style="background:#f5f3ff;border-radius:14px;padding:24px;text-align:center;margin-bottom:24px">
-        <div style="font-size:52px;font-weight:800;color:#4f46e5;line-height:1">${overallScore}</div>
-        <div style="color:#7c3aed;font-weight:600;margin-top:6px">${scoreLabel}</div>
-        <div style="color:#9ca3af;font-size:12px;margin-top:4px">Overall standardised score</div>
-      </div>
-      <a href="${resultsUrl}" style="display:block;background:#4f46e5;color:#fff;text-decoration:none;text-align:center;padding:14px;border-radius:10px;font-weight:600;font-size:14px;margin-bottom:12px">View full results →</a>
-      <a href="${registerUrl}" style="display:block;background:#fff;color:#4f46e5;text-decoration:none;text-align:center;padding:14px;border-radius:10px;font-weight:600;font-size:14px;border:1.5px solid #4f46e5;margin-bottom:24px">Save report &amp; create free account →</a>
-      <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Guest results are stored for 30 days. Create a free account to keep them permanently and track progress over time.</p>
-    </div>`
-  )
+  const e = EMAIL_STRINGS[opts.locale]
+  const v = { name: opts.guestName }
+  await sendEmail(opts.to, fmt(e.guestResults.subject, v), testEmail(opts.locale, [
+    H1(fmt(e.guestResults.heading, v)),
+    P(e.guestResults.intro),
+    SCORE(opts.overallScore, opts.scoreLabel, e.scoreCaption),
+    LINK(opts.resultsUrl, e.guestResults.view),
+    LINK(opts.registerUrl, e.guestResults.save),
+  ], e.guestResults.footer))
 }
 
 export async function sendResultsEmail(opts: ResultsEmailOptions): Promise<void> {
-  const apiKey = process.env.RESEND_API_KEY
-  if (!apiKey) return
-
-  const from = process.env.EMAIL_FROM ?? 'Eduentry <noreply@eduentry.com>'
-
-  await fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${apiKey}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      from,
-      to: opts.to,
-      subject: `${opts.childName}'s assessment results are ready`,
-      html: `
-        <div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-          <h1 style="font-size:22px;font-weight:700;margin:0 0 6px">${opts.childName}&rsquo;s Assessment Results</h1>
-          <p style="color:#6b7280;margin:0 0 28px;font-size:14px">The adaptive assessment has been completed.</p>
-
-          <div style="background:#f5f3ff;border-radius:14px;padding:24px;text-align:center;margin-bottom:28px">
-            <div style="font-size:48px;font-weight:800;color:#4f46e5;line-height:1">${opts.overallScore}</div>
-            <div style="color:#7c3aed;font-weight:600;margin-top:6px">${opts.scoreLabel}</div>
-            <div style="color:#9ca3af;font-size:12px;margin-top:4px">Overall standardised score</div>
-          </div>
-
-          <a href="${opts.resultsUrl}"
-             style="display:block;background:#4f46e5;color:#fff;text-decoration:none;text-align:center;
-                    padding:15px;border-radius:10px;font-weight:600;font-size:15px;margin-bottom:28px">
-            View Full Results &amp; Recommendations →
-          </a>
-
-          <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">
-            Eduentry &middot; AI-powered adaptive academic assessment
-          </p>
-        </div>
-      `,
-    }),
-  })
+  const e = EMAIL_STRINGS[opts.locale]
+  const v = { name: opts.childName }
+  await sendEmail(opts.to, fmt(e.results.subject, v), testEmail(opts.locale, [
+    H1(fmt(e.results.heading, v)),
+    P(e.results.intro),
+    SCORE(opts.overallScore, opts.scoreLabel, e.scoreCaption),
+    LINK(opts.resultsUrl, e.results.view),
+  ], e.results.footer))
 }

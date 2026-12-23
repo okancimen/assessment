@@ -384,7 +384,7 @@ export default function PublicNavClient({
         </div>
 
         {/* Right side */}
-        <div className="flex items-center gap-3 sm:gap-4 shrink-0 whitespace-nowrap">
+        <div className="flex items-center gap-1.5 sm:gap-4 shrink-0 whitespace-nowrap">
           {authed ? (
             <Link
               href={cfg.dashboardHref}
@@ -409,7 +409,7 @@ export default function PublicNavClient({
               </Link>
             </>
           )}
-          <LanguagePickerMain />
+          <LanguagePickerMain locale={locale} />
           <button
             onClick={() => setMenuOpen((o) => !o)}
             className="lg:hidden p-1.5 rounded-lg hover:bg-black/[0.06] transition-colors text-[#1d1d1f]"
@@ -513,7 +513,7 @@ export default function PublicNavClient({
                 </>
               )}
             </div>
-            <LanguagePickerMain />
+            <LanguagePickerMain locale={locale} />
           </div>
         </div>
       )}

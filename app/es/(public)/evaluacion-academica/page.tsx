@@ -7,12 +7,12 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: 'Evaluación Académica Gratuita para Niños | Eduentry' },
   description:
-    'Mide las habilidades académicas de tu hijo en inglés, matemáticas, razonamiento verbal y no verbal. 6–20 años. Sin registro. Resultados instantáneos.',
+    'Mide las habilidades académicas de tu hijo en lengua, matemáticas, razonamiento verbal y no verbal. 6–20 años. Sin registro. Resultados instantáneos.',
   keywords: [
     'evaluación académica niños',
     'test académico gratuito niños',
     'test adaptativo IA niño',
-    'evaluación matemáticas inglés niño',
+    'evaluación matemáticas lengua niño',
     'test razonamiento verbal niños',
     'test razonamiento no verbal niños',
     'evaluación escolar primaria',
@@ -53,8 +53,12 @@ export const metadata: Metadata = {
 
 const FAQS = [
   {
+    q: '¿Las preguntas están en español?',
+    a: 'Sí. Las preguntas, las pantallas y el informe están en español. Si tu hijo estudia en inglés, también puede hacer la versión en inglés de la prueba.',
+  },
+  {
     q: '¿Qué materias cubre la evaluación?',
-    a: 'La evaluación cubre cuatro materias principales: inglés (comprensión, gramática, ortografía), matemáticas (operaciones, álgebra, geometría), razonamiento verbal y razonamiento no verbal.',
+    a: 'La evaluación cubre cuatro materias principales: lengua española (comprensión, gramática, ortografía), matemáticas (operaciones, álgebra, geometría), razonamiento verbal y razonamiento no verbal.',
   },
   {
     q: '¿Cómo funciona la dificultad adaptativa?',
@@ -83,7 +87,7 @@ export default function EsEvaluacionAcademicaPage() {
             <span className="text-[#4F46E5]">Real de Tu Hijo</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            Una evaluación adaptativa que cubre inglés, matemáticas, razonamiento verbal y no verbal — puntuada en la misma escala estandarizada que los colegios selectivos del Reino Unido. Sin cuenta, y tu progreso se guarda automáticamente.
+            Una evaluación adaptativa que cubre lengua, matemáticas, razonamiento verbal y no verbal — puntuada en la misma escala estandarizada que los colegios selectivos del Reino Unido. Sin cuenta, y tu progreso se guarda automáticamente.
           </p>
           <GuestAcademicStartForm locale="es" />
           <p className="mt-3 text-sm text-[#6e6e73]">

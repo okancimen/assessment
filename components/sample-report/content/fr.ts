@@ -27,7 +27,7 @@ const content: SampleReportContent = {
   topPercent: 'Top {pct} % pour {age} ans',
 
   subjects: {
-    english:             { label: 'Anglais',                  shortLabel: 'Anglais',    topics: ['Compréhension', 'Grammaire et ponctuation', 'Vocabulaire'] },
+    english:             { label: 'Français',                  shortLabel: 'Français',    topics: ['Compréhension', 'Grammaire et ponctuation', 'Vocabulaire'] },
     mathematics:         { label: 'Mathématiques',            shortLabel: 'Maths',      topics: ['Calcul et nombres', 'Fractions et décimaux', 'Problèmes'] },
     verbal_reasoning:    { label: 'Raisonnement Verbal',      shortLabel: 'Verbal',     topics: ['Analogies de mots', 'Suites de lettres', 'Relations entre mots'] },
     nonverbal_reasoning: { label: 'Raisonnement Non Verbal',  shortLabel: 'Non verbal', topics: ['Matrices de figures', 'Séries et suites', 'Analogies de figures'] },
@@ -66,7 +66,7 @@ const content: SampleReportContent = {
       priority: 'Axe prioritaire',
       scorePotential: '+5–7 SAS',
       headline: 'Enrichir le vocabulaire par la lecture variée',
-      rationale: 'Le vocabulaire est le thème le plus faible à 60 % — il maintient le score d\'Anglais sous son potentiel. Compréhension et grammaire sont solides ; il s\'agit d\'une lacune ciblée.',
+      rationale: 'Le vocabulaire est le thème le plus faible à 60 % — il maintient le score de Français sous son potentiel. Compréhension et grammaire sont solides ; il s\'agit d\'une lacune ciblée.',
       actions: [
         'Lire chaque jour un article documentaire (presse jeunesse, magazines scientifiques) — les mots découverts en contexte se retiennent mieux que les listes',
         'Tenir un carnet de vocabulaire : 5 nouveaux mots par semaine, avec définition et une phrase d\'exemple',
@@ -113,7 +113,7 @@ const content: SampleReportContent = {
   faq: [
     {
       q: 'Que montre le rapport d\'évaluation Eduentry ?',
-      a: 'Le rapport présente le score standardisé de votre enfant (moyenne 100, écart-type 15), son rang percentile par rapport à des pairs du monde entier, ses scores en Anglais, Mathématiques, Raisonnement Verbal et Raisonnement Non Verbal, le détail par thème et des recommandations personnalisées générées par IA.',
+      a: 'Le rapport présente le score standardisé de votre enfant (moyenne 100, écart-type 15), son rang percentile par rapport à des pairs du monde entier, ses scores en Français, Mathématiques, Raisonnement Verbal et Raisonnement Non Verbal, le détail par thème et des recommandations personnalisées générées par IA.',
     },
     {
       q: 'Qu\'est-ce qu\'un score standardisé ?',

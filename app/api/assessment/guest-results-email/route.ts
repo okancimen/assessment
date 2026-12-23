@@ -1,14 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { sendGuestResultsEmail } from '@/lib/email'
-
-function scoreLabel(score: number): string {
-  if (score >= 120) return 'Well Above Average'
-  if (score >= 110) return 'Above Average'
-  if (score >= 90)  return 'Average'
-  if (score >= 80)  return 'Below Average'
-  return 'Needs Support'
-}
+import { getAssessmentStrings } from '@/lib/assessment-i18n'
+import { guestBandLabel } from '@/lib/assessment-i18n/format'
+import { assessmentPaths, claimHref, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 export async function POST(req: NextRequest) {
   const { email, assessmentId, guestToken } = await req.json()
@@ -20,7 +15,7 @@ export async function POST(req: NextRequest) {
   const supabase = createAdminClient()
   const { data: assessment } = await supabase
     .from('assessments')
-    .select('id, guest_name, guest_token, status')
+    .select('*')
     .eq('id', assessmentId)
     .eq('guest_token', guestToken)
     .single()
@@ -39,17 +34,20 @@ export async function POST(req: NextRequest) {
     .single()
 
   const overallScore = result?.standardized_score ?? 100
+  const locale = toAssessmentLocale(assessment.locale)
+  const t = getAssessmentStrings(locale)
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://eduentry.com'
   const resultsUrl  = `${siteUrl}/academic-assessment/results/${assessmentId}?token=${encodeURIComponent(guestToken)}`
-  const registerUrl = `${siteUrl}/auth/register?redirect=${encodeURIComponent(`/api/assessment/claim?assessmentId=${assessmentId}&token=${guestToken}`)}`
+  const registerUrl = `${siteUrl}${claimHref(assessmentPaths(locale).register, assessmentId, guestToken)}`
 
   await sendGuestResultsEmail({
     to: email,
-    guestName: assessment.guest_name ?? 'Your child',
+    guestName: assessment.guest_name ?? t.yourChild,
     overallScore,
-    scoreLabel: scoreLabel(overallScore),
+    scoreLabel: guestBandLabel(t, overallScore),
     resultsUrl,
     registerUrl,
+    locale,
   })
 
   await supabase

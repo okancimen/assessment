@@ -44,7 +44,9 @@ function ESRegisterForm() {
 
     trackEvent('sign_up', { method: 'email' })
     void fetch('/api/user/update-location', { method: 'POST' })
-    router.push(redirectTo)
+    // API routes redirect and need cookies, so they need a full page load.
+    if (redirectTo.startsWith('/api/')) window.location.href = redirectTo
+    else router.push(redirectTo)
   }
 
   return (

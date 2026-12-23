@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 }
 
 const SUBJECT_LABELS_ES: Record<string, string> = {
-  english:             'Inglés',
+  english:             'Lengua',
   mathematics:         'Matemáticas',
   verbal_reasoning:    'Razonamiento Verbal',
   nonverbal_reasoning: 'Razonamiento No Verbal',
@@ -74,7 +74,7 @@ const subjectColors: Record<string, { border: string; accent: string; bg: string
 
 
 const BELL_SUBJECTS_ES = [
-  { score: 103, label: 'Inglés',     color: '#4F46E5', dotColor: '#4F46E5' },
+  { score: 103, label: 'Lengua',     color: '#4F46E5', dotColor: '#4F46E5' },
   { score: 119, label: 'Mates',      color: '#0D9488', dotColor: '#0D9488' },
   { score: 113, label: 'Verbal',     color: '#7C3AED', dotColor: '#7C3AED' },
   { score:  91, label: 'No-Verb.',   color: '#DB2777', dotColor: '#DB2777' },
@@ -82,10 +82,10 @@ const BELL_SUBJECTS_ES = [
 
 const FAQ_ES = [
   { q: '¿Es gratuito Eduentry?', a: 'Sí, completamente gratuito. Sin suscripciones, cargos ocultos ni niveles premium. Crea una cuenta gratuita, añade el perfil de tu hijo y empieza la evaluación sin coste alguno.' },
-  { q: '¿Qué materias cubre la evaluación académica?', a: 'Inglés (comprensión lectora, gramática, vocabulario), Matemáticas (aritmética, álgebra, geometría, resolución de problemas), Razonamiento Verbal (analogías, clasificaciones, secuencias) y Razonamiento No Verbal (patrones, razonamiento espacial, matrices). Cada materia tiene 15 preguntas adaptativas.' },
+  { q: '¿Qué materias cubre la evaluación académica?', a: 'Lengua (comprensión lectora, gramática, vocabulario), Matemáticas (aritmética, álgebra, geometría, resolución de problemas), Razonamiento Verbal (analogías, clasificaciones, secuencias) y Razonamiento No Verbal (patrones, razonamiento espacial, matrices). Cada materia tiene 15 preguntas adaptativas.' },
   { q: '¿Qué es una clasificación percentil?', a: 'Una clasificación percentil muestra cómo se compara tu hijo con todos los niños de su misma edad. Una puntuación en el percentil 80 significa que tu hijo rindió mejor que el 80% de los niños de esa edad. Eduentry usa una escala estandarizada con media 100 y desviación típica 15 — la misma escala que usan CAT4 y muchas evaluaciones profesionales.' },
   { q: '¿Qué es la evaluación de prácticas?', a: 'Una evaluación adaptativa separada de 34 preguntas para estudiantes de instituto mayores de 14 años. Evalúa aptitud general, conocimientos del sector, habilidades profesionales y perfil de intereses en cuatro áreas: Tecnología, Empresa, Análisis de datos y Marketing digital. Los resultados incluyen un informe de preparación personalizado e información sobre la orientación profesional generada por IA.' },
-  { q: '¿Puedo usar Eduentry para preparar el 11+?', a: 'Sí. Las cuatro materias — Inglés, Matemáticas, Razonamiento Verbal y Razonamiento No Verbal — reflejan directamente la estructura del examen 11+ utilizado por las escuelas de gramática en Inglaterra. Eduentry te da una puntuación estandarizada y una clasificación percentil para que sepas exactamente dónde está tu hijo antes del examen real.' },
+  { q: '¿Puedo usar Eduentry para preparar el 11+?', a: 'Sí, con la versión en inglés de la prueba. Sus cuatro materias — Inglés, Matemáticas, Razonamiento Verbal y Razonamiento No Verbal — reflejan directamente la estructura del examen 11+ utilizado por las escuelas de gramática en Inglaterra. Eduentry te da una puntuación estandarizada y una clasificación percentil para que sepas exactamente dónde está tu hijo antes del examen real.' },
   { q: '¿Qué puntuación se considera buena?', a: 'Una puntuación de 100 es exactamente la media. 95–109 es el rango medio, 110–119 es Por encima de la media, y 120+ es Excepcional. Para el acceso a escuelas de gramática mediante el 11+, las puntuaciones competitivas son típicamente 115 o más — aunque las escuelas más selectivas en zonas como Londres exigen 127+.' },
   { q: '¿Cuánto tiempo lleva cada evaluación?', a: 'La evaluación académica tiene 60 preguntas en 4 materias — la mayoría de los niños la completan en menos de una hora. La evaluación de prácticas tiene 34 preguntas — la mayoría de los estudiantes la terminan en unos 20 minutos. El progreso se guarda automáticamente, así que ambas se pueden pausar y reanudar en cualquier momento.' },
   { q: '¿Cómo funciona la tecnología adaptativa?', a: 'Eduentry usa la Teoría de Respuesta al Ítem Logística de 2 Parámetros (2PL) con estimación MAP — el mismo modelo usado en PISA, GCSE y SAT. Después de cada respuesta, el sistema actualiza su estimación de la habilidad del estudiante y selecciona la siguiente pregunta para maximizar la precisión de medición.' },
@@ -129,7 +129,7 @@ const ACADEMIC_PROGRAM_SCHEMA_ES = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: 'Evaluación Académica Adaptativa — 6 a 17 años',
-  description: 'Evaluación adaptativa gratuita en Inglés, Matemáticas, Razonamiento Verbal y No Verbal comparada con estándares del Reino Unido, EE.UU., PISA e IB.',
+  description: 'Evaluación adaptativa gratuita en Lengua, Matemáticas, Razonamiento Verbal y No Verbal comparada con estándares del Reino Unido, EE.UU., PISA e IB.',
   url: 'https://eduentry.com/es',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: { '@type': 'EducationalOccupationalCredential', name: 'Informe de Evaluación Académica', credentialCategory: 'certificate' },
@@ -138,7 +138,7 @@ const ACADEMIC_PROGRAM_SCHEMA_ES = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', availability: 'https://schema.org/InStock' },
   programPrerequisites: 'Sin requisitos previos',
   hasCourse: [
-    { '@type': 'Course', name: 'Inglés', description: 'Comprensión lectora, gramática, vocabulario — 15 preguntas adaptativas' },
+    { '@type': 'Course', name: 'Lengua', description: 'Comprensión lectora, gramática, vocabulario — 15 preguntas adaptativas' },
     { '@type': 'Course', name: 'Matemáticas', description: 'Aritmética, álgebra, geometría, resolución de problemas — 15 preguntas adaptativas' },
     { '@type': 'Course', name: 'Razonamiento Verbal', description: 'Analogías, clasificaciones, secuencias — 15 preguntas adaptativas' },
     { '@type': 'Course', name: 'Razonamiento No Verbal', description: 'Patrones, razonamiento espacial, matrices — 15 preguntas adaptativas' },
@@ -236,7 +236,7 @@ export default function SpanishHomePage() {
               </h2>
               <p className="text-[#a1a1a7] text-sm leading-relaxed mb-8 flex-1">
                 Comparado con los estándares del Reino Unido, EE.UU., PISA e IB — puntuaciones estandarizadas
-                y clasificaciones percentiles en Inglés, Matemáticas, Razonamiento Verbal y No Verbal.
+                y clasificaciones percentiles en Lengua, Matemáticas, Razonamiento Verbal y No Verbal.
               </p>
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#a1a1a7] mb-8">
                 <span>4 materias</span>
@@ -363,7 +363,7 @@ export default function SpanishHomePage() {
                 Descubre dónde está tu hijo<br />a nivel internacional.
               </h2>
               <p className="text-[#636366] text-lg leading-relaxed mb-8 max-w-lg">
-                Una evaluación adaptativa gratuita que mide Inglés, Matemáticas, Razonamiento Verbal y No Verbal
+                Una evaluación adaptativa gratuita que mide Lengua, Matemáticas, Razonamiento Verbal y No Verbal
                 comparado con los estándares del Reino Unido, EE.UU., PISA e IB. Los resultados incluyen una puntuación
                 estandarizada, clasificación percentil y recomendaciones generadas por IA.
               </p>
@@ -399,7 +399,7 @@ export default function SpanishHomePage() {
                 </div>
                 <div className="space-y-3">
                   {[
-                    { label: 'Inglés',                  score: 103, color: '#4F46E5', pct: 58 },
+                    { label: 'Lengua',                  score: 103, color: '#4F46E5', pct: 58 },
                     { label: 'Matemáticas',              score: 119, color: '#0D9488', pct: 90 },
                     { label: 'Raz. Verbal',              score: 113, color: '#7C3AED', pct: 79 },
                     { label: 'Raz. No Verbal',           score:  91, color: '#DB2777', pct: 27 },

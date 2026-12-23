@@ -242,7 +242,7 @@ export default function MetodologiaPage() {
             {[
               { title: 'Puntuación estandarizada y categoría de rendimiento', desc: 'Una puntuación en la escala media-100, DT-15, clasificada en una de cinco bandas: Necesita apoyo (70–84), Por debajo de la media (85–94), Media (95–109), Por encima de la media (110–119) o Excepcional (120+).' },
               { title: 'Clasificación percentil global', desc: 'Cómo rinde el alumno en comparación con sus compañeros de la misma edad en todo el mundo, expresado como percentil (p.ej. top 10%, top 25%).' },
-              { title: 'Desglose detallado por materia', desc: 'Puntuaciones individuales y bandas de rendimiento para Inglés, Matemáticas, Razonamiento Verbal y Razonamiento No Verbal.' },
+              { title: 'Desglose detallado por materia', desc: 'Puntuaciones individuales y bandas de rendimiento para Lengua, Matemáticas, Razonamiento Verbal y Razonamiento No Verbal.' },
               { title: 'Comparación internacional', desc: 'La puntuación mapeada a los niveles del Currículo Nacional del Reino Unido, equivalentes de grado de EE.UU., niveles de competencia PISA y preparación para el programa IB.' },
               { title: 'Recomendaciones personalizadas generadas por IA', desc: 'Recomendaciones de estudio específicas basadas en el perfil de rendimiento del alumno, destacando las áreas con mayor probabilidad de mejorar la puntuación global.' },
             ].map(({ title, desc }) => (
@@ -267,7 +267,7 @@ export default function MetodologiaPage() {
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Materias evaluadas</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
-              { name: 'Inglés', icon: '📚', detail: 'Comprensión lectora, gramática, vocabulario, ortografía y convenciones del lenguaje escrito.' },
+              { name: 'Lengua', icon: '📚', detail: 'Comprensión lectora, gramática, vocabulario, ortografía y convenciones del lenguaje escrito.' },
               { name: 'Matemáticas', icon: '🔢', detail: 'Aritmética, álgebra, geometría, estadística y resolución de problemas matemáticos.' },
               { name: 'Razonamiento Verbal', icon: '💬', detail: 'Analogías de palabras, clasificación, series lógicas y resolución de problemas basados en lenguaje.' },
               { name: 'Razonamiento No Verbal', icon: '🔷', detail: 'Reconocimiento de patrones, razonamiento espacial, completar matrices y lógica visual.' },

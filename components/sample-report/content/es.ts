@@ -27,7 +27,7 @@ const content: SampleReportContent = {
   topPercent: 'Top {pct}% para {age} años',
 
   subjects: {
-    english:             { label: 'Inglés',                   shortLabel: 'Inglés',       topics: ['Comprensión lectora', 'Gramática y puntuación', 'Vocabulario'] },
+    english:             { label: 'Lengua',                   shortLabel: 'Lengua',       topics: ['Comprensión lectora', 'Gramática y puntuación', 'Vocabulario'] },
     mathematics:         { label: 'Matemáticas',              shortLabel: 'Matemáticas',  topics: ['Aritmética y números', 'Fracciones y decimales', 'Problemas verbales'] },
     verbal_reasoning:    { label: 'Razonamiento Verbal',      shortLabel: 'Verbal',       topics: ['Analogías de palabras', 'Secuencias de letras', 'Relaciones entre palabras'] },
     nonverbal_reasoning: { label: 'Razonamiento No Verbal',   shortLabel: 'No verbal',    topics: ['Matrices de figuras', 'Series y secuencias', 'Analogías de figuras'] },
@@ -66,7 +66,7 @@ const content: SampleReportContent = {
       priority: 'Área de enfoque',
       scorePotential: '+5–7 SAS',
       headline: 'Ampliar el vocabulario con lectura variada',
-      rationale: 'El vocabulario es el tema más débil, con un 60%, y está frenando la puntuación de Inglés. La comprensión y la gramática son sólidas: se trata de una carencia concreta.',
+      rationale: 'El vocabulario es el tema más débil, con un 60%, y está frenando la puntuación de Lengua. La comprensión y la gramática son sólidas: se trata de una carencia concreta.',
       actions: [
         'Leer a diario un artículo de no ficción (noticias para jóvenes, revistas de divulgación): las palabras nuevas en contexto se retienen mejor que en listas',
         'Llevar un cuaderno de vocabulario: 5 palabras nuevas por semana, con su definición y una frase de ejemplo',
@@ -113,7 +113,7 @@ const content: SampleReportContent = {
   faq: [
     {
       q: '¿Qué muestra el informe de evaluación de Eduentry?',
-      a: 'El informe muestra la puntuación estandarizada de tu hijo (media 100, DT 15), su percentil frente a compañeros de todo el mundo, las puntuaciones por materia en Inglés, Matemáticas, Razonamiento Verbal y Razonamiento No Verbal, el desglose por temas y recomendaciones de mejora personalizadas generadas con IA.',
+      a: 'El informe muestra la puntuación estandarizada de tu hijo (media 100, DT 15), su percentil frente a compañeros de todo el mundo, las puntuaciones por materia en Lengua, Matemáticas, Razonamiento Verbal y Razonamiento No Verbal, el desglose por temas y recomendaciones de mejora personalizadas generadas con IA.',
     },
     {
       q: '¿Qué es una puntuación estandarizada?',

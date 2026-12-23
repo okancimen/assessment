@@ -32,6 +32,11 @@ function LoginForm() {
 
     trackEvent('login', { method: 'email' })
     const redirectTo = searchParams.get('redirect') ?? '/es/dashboard'
+    // API routes redirect and need cookies, so they need a full page load.
+    if (redirectTo.startsWith('/api/')) {
+      window.location.href = redirectTo
+      return
+    }
     router.push(redirectTo)
     router.refresh()
   }

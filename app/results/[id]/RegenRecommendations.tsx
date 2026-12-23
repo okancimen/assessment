@@ -1,16 +1,18 @@
 'use client'
 
 import { useState } from 'react'
-import { SUBJECT_LABELS, Subject } from '@/types'
+import type { Subject } from '@/types'
+import type { AssessmentStrings } from '@/lib/assessment-i18n/types'
 import type { Recommendation } from '@/lib/claude/recommendations'
 import { trackEvent } from '@/lib/analytics'
 
 interface Props {
   assessmentId: string
   initialRecs?: Recommendation[] | null
+  t: AssessmentStrings
 }
 
-export default function RegenRecommendations({ assessmentId, initialRecs }: Props) {
+export default function RegenRecommendations({ assessmentId, initialRecs, t }: Props) {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [recs, setRecs] = useState<Recommendation[] | null>(null)
@@ -26,7 +28,7 @@ export default function RegenRecommendations({ assessmentId, initialRecs }: Prop
     const res = await fetch(`/api/assessments/${assessmentId}/recommendations`, { method: 'POST' })
     const data = await res.json()
     if (!res.ok) {
-      setError(data.error ?? 'Failed to generate')
+      setError(t.report.recsError)
       setLoading(false)
       return
     }
@@ -45,7 +47,7 @@ export default function RegenRecommendations({ assessmentId, initialRecs }: Prop
                 {i + 1}
               </span>
               <span className="text-xs font-semibold text-indigo-600 uppercase tracking-wide">
-                {SUBJECT_LABELS[rec.subject as Subject] ?? rec.subject}
+                {t.subjects[rec.subject as Subject] ?? rec.subject}
               </span>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">{rec.tip}</p>
@@ -59,10 +61,10 @@ export default function RegenRecommendations({ assessmentId, initialRecs }: Prop
     <div className="bg-white border border-gray-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div>
         <p className="text-sm font-medium text-gray-800">
-          AI-powered personalised study recommendations
+          {t.report.recsIntro}
         </p>
         <p className="text-xs text-gray-400 mt-0.5">
-          Based on your child&apos;s scores across all four subjects
+          {t.report.recsBasis}
         </p>
         {error && <p className="text-xs text-red-500 mt-1">{error}</p>}
       </div>
@@ -83,7 +85,7 @@ export default function RegenRecommendations({ assessmentId, initialRecs }: Prop
               <path d="M12 2a10 10 0 1 0 10 10" />
               <path d="M12 6v6l4 2" />
             </svg>
-            Generate recommendations
+            {t.report.recsButton}
           </>
         )}
       </button>

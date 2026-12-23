@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 const DOMAINS = [
   {
     icon: '📖',
-    title: 'İngilizce & Okuryazarlık',
+    title: 'Türkçe & Okuryazarlık',
     desc: 'Okuma kavrayışı, dilbilgisi ve kelime dağarcığı. Metinleri analiz etme ve çıkarımda bulunma becerisi.',
   },
   {
@@ -321,7 +321,7 @@ export default function CocugunuzunPotansiyeliPage() {
               <div className="p-6">
                 <div className="grid grid-cols-2 gap-3 mb-5">
                   {[
-                    { label: 'İngilizce & Okuryazarlık', score: '87', pct: '82. Yüzdelik' },
+                    { label: 'Türkçe & Okuryazarlık', score: '87', pct: '82. Yüzdelik' },
                     { label: 'Matematik & Sayısal', score: '94', pct: '91. Yüzdelik' },
                     { label: 'Sözel Akıl Yürütme', score: '79', pct: '74. Yüzdelik' },
                     { label: 'Uzamsal Mantık', score: '112', pct: '97. Yüzdelik' },

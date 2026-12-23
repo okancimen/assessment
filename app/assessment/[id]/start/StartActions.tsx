@@ -5,7 +5,12 @@ import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { trackEvent } from '@/lib/analytics'
 
-export default function StartActions({ assessmentId }: { assessmentId: string }) {
+export default function StartActions({ assessmentId, dashboardPath, backLabel, startLabel }: {
+  assessmentId: string
+  dashboardPath: string
+  backLabel: string
+  startLabel: string
+}) {
   const router = useRouter()
 
   // Kick off first-question prefetch as soon as user lands on the start page.
@@ -19,17 +24,17 @@ export default function StartActions({ assessmentId }: { assessmentId: string })
   return (
     <div className="flex flex-col sm:flex-row gap-3">
       <Link
-        href="/dashboard"
+        href={dashboardPath}
         className="flex-1 text-center px-6 py-3 rounded-full border border-[#d2d2d7] text-sm font-medium text-[#6e6e73] hover:bg-[#f5f5f7] hover:text-[#1d1d1f] transition-colors"
       >
-        Back to dashboard
+        {backLabel}
       </Link>
       <Link
         href={`/assessment/${assessmentId}/question`}
         className="flex-1 text-center bg-[#4F46E5] text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-[#4338CA] transition-colors"
         onClick={() => trackEvent('assessment_begin', { assessment_id: assessmentId })}
       >
-        Start — first question →
+        {startLabel}
       </Link>
     </div>
   )

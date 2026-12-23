@@ -558,6 +558,8 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 
 Eduentry.com measures academic performance of children aged 6–17 against UK, US, PISA, and IB standards. Scores are reported on a standardised scale (mean 100, SD 15) with international percentile rankings. Subjects: English, Mathematics, Verbal Reasoning, Non-Verbal Reasoning.
 
+The test, its questions and its report are available in English, Turkish, French, Spanish, Arabic, Russian and Chinese. In the other languages the English section is replaced by the child's own language (for example Turkish or French). Scores use one scale and are not normed separately for each language.
+
 Uses 2-Parameter Logistic Item Response Theory (2PL IRT) with Maximum A Posteriori (MAP) estimation — the same psychometric method used by PISA, GCSE, and professional cognitive assessments.
 
 ### Core pages

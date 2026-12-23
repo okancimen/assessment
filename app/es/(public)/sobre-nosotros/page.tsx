@@ -116,7 +116,7 @@ export default function SobreNosotrosPage() {
         <h2 className="text-2xl font-bold text-[#1d1d1f] mb-8">Cuatro materias, una imagen completa</h2>
         <div className="grid sm:grid-cols-2 gap-6">
           {[
-            { label: 'Inglés', desc: 'Comprensión, gramática, ortografía, puntuación y vocabulario — alineado con KS1–KS4 del Reino Unido y Cambridge IGCSE.' },
+            { label: 'Lengua', desc: 'Comprensión, gramática, ortografía, puntuación y vocabulario. Se evalúa en el idioma de la prueba; la versión en inglés está alineada con KS1–KS4 y Cambridge IGCSE.' },
             { label: 'Matemáticas', desc: 'Operaciones numéricas, álgebra, geometría, fracciones y manejo de datos — comparado con la numeración PISA.' },
             { label: 'Razonamiento verbal', desc: 'Analogías, relaciones de palabras, secuencias y lógica — evaluados en el 11+, gramática y exámenes de acceso a colegios privados.' },
             { label: 'Razonamiento no verbal', desc: 'Reconocimiento de patrones, matrices, secuencias y razonamiento espacial — evalúa la resolución de problemas independiente del lenguaje.' },

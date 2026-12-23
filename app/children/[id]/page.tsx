@@ -1,3 +1,4 @@
+import { assessmentPaths, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { createClient } from '@/lib/supabase/server'
 import { redirect, notFound } from 'next/navigation'
 import Link from 'next/link'
@@ -67,10 +68,11 @@ function ScoreRing({ score, size = 56 }: { score: number; size?: number }) {
   )
 }
 
-export default async function ChildPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams?: Promise<{ just_added?: string }> }) {
+export default async function ChildPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams?: Promise<{ just_added?: string; locale?: string }> }) {
   const { id } = await params
   const sp = await searchParams
   const justAdded = sp?.just_added === '1'
+  const locale = toAssessmentLocale(sp?.locale)
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) redirect('/auth/login')
@@ -129,10 +131,10 @@ export default async function ChildPage({ params, searchParams }: { params: Prom
 
   return (
     <div className="min-h-screen bg-[#f5f5f7] flex flex-col">
-      <Navbar />
+      <Navbar locale={sp?.locale} />
       <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10 space-y-6">
         <div>
-          <Link href="/dashboard" className="text-xs font-medium text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">
+          <Link href={assessmentPaths(locale).dashboard} className="text-xs font-medium text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">
             ← Back to dashboard
           </Link>
         </div>
@@ -182,7 +184,7 @@ export default async function ChildPage({ params, searchParams }: { params: Prom
                 Continue assessment
               </Link>
             ) : (
-              <StartAssessmentButton childId={child.id} />
+              <StartAssessmentButton childId={child.id} locale={locale} />
             )}
           </div>
         </div>

@@ -7,12 +7,12 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: 'Évaluation Académique Gratuite pour Enfants | Eduentry' },
   description:
-    'Mesurez le niveau de votre enfant en anglais, maths, raisonnement verbal et non verbal. Test adaptatif gratuit, sans inscription, résultats immédiats.',
+    'Mesurez le niveau de votre enfant en français, maths, raisonnement verbal et non verbal. Test adaptatif gratuit, sans inscription, résultats immédiats.',
   keywords: [
     'évaluation académique enfant',
     'test académique gratuit enfants',
     'test adaptatif IA enfant',
-    'évaluation mathématiques anglais enfant',
+    'évaluation mathématiques français enfant',
     'test raisonnement verbal enfant',
     'test raisonnement non-verbal',
     'évaluation école primaire',
@@ -53,8 +53,12 @@ export const metadata: Metadata = {
 
 const FAQS = [
   {
+    q: 'Les questions sont-elles en français ?',
+    a: 'Oui. Les questions, les écrans et le rapport sont en français. Si votre enfant est scolarisé en anglais, vous pouvez aussi passer la version anglaise du test.',
+  },
+  {
     q: "Quelles matières l'évaluation couvre-t-elle ?",
-    a: "L'évaluation couvre quatre matières principales : l'anglais (compréhension, grammaire, orthographe), les mathématiques (opérations, algèbre, géométrie), le raisonnement verbal et le raisonnement non-verbal.",
+    a: "L'évaluation couvre quatre matières principales : le français (compréhension, grammaire, orthographe), les mathématiques (opérations, algèbre, géométrie), le raisonnement verbal et le raisonnement non-verbal.",
   },
   {
     q: "Comment fonctionne la difficulté adaptative ?",
@@ -83,7 +87,7 @@ export default function FrEvaluationAcademiquePage() {
             <span className="text-[#4F46E5]">Académique de Votre Enfant</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            Une évaluation adaptative couvrant l&apos;anglais, les mathématiques, le raisonnement verbal et non-verbal — évaluée sur la même échelle standardisée que les écoles sélectives britanniques. Aucun compte requis, et votre progression est enregistrée automatiquement.
+            Une évaluation adaptative couvrant le français, les mathématiques, le raisonnement verbal et non-verbal — évaluée sur la même échelle standardisée que les écoles sélectives britanniques. Aucun compte requis, et votre progression est enregistrée automatiquement.
           </p>
           <GuestAcademicStartForm locale="fr" />
           <p className="mt-3 text-sm text-[#6e6e73]">

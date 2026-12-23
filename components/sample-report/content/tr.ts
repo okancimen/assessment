@@ -27,7 +27,7 @@ const content: SampleReportContent = {
   topPercent: '{age} yaş grubunda ilk %{pct}',
 
   subjects: {
-    english:             { label: 'İngilizce',                  shortLabel: 'İngilizce',     topics: ['Okuduğunu anlama', 'Dilbilgisi ve noktalama', 'Kelime bilgisi'] },
+    english:             { label: 'Türkçe',                  shortLabel: 'Türkçe',     topics: ['Okuduğunu anlama', 'Dilbilgisi ve noktalama', 'Kelime bilgisi'] },
     mathematics:         { label: 'Matematik',                  shortLabel: 'Matematik',     topics: ['Aritmetik ve sayılar', 'Kesirler ve ondalıklar', 'Sözel problemler'] },
     verbal_reasoning:    { label: 'Sözel Akıl Yürütme',         shortLabel: 'Sözel',         topics: ['Kelime analojileri', 'Harf dizileri', 'Kelime ilişkileri'] },
     nonverbal_reasoning: { label: 'Sözel Olmayan Akıl Yürütme', shortLabel: 'Sözel Olmayan', topics: ['Şekil matrisleri', 'Seriler ve diziler', 'Şekil analojileri'] },
@@ -66,7 +66,7 @@ const content: SampleReportContent = {
       priority: 'Odak Alanı',
       scorePotential: '+5–7 SAS',
       headline: 'Geniş okuma ile kelime dağarcığını geliştirin',
-      rationale: 'Kelime bilgisi %60 ile en zayıf konu — İngilizce puanını potansiyelinin altında tutuyor. Okuduğunu anlama ve dilbilgisi sağlam; bu hedefli bir eksik.',
+      rationale: 'Kelime bilgisi %60 ile en zayıf konu — Türkçe puanını potansiyelinin altında tutuyor. Okuduğunu anlama ve dilbilgisi sağlam; bu hedefli bir eksik.',
       actions: [
         'Her gün bir kurgu dışı makale okuyun (çocuklara yönelik haber siteleri, bilim dergileri) — bağlam içinde öğrenilen kelimeler listelerden daha kalıcıdır',
         'Bir kelime defteri tutun: haftada 5 yeni kelime, tanımı ve her biri için bir örnek cümle',
@@ -113,7 +113,7 @@ const content: SampleReportContent = {
   faq: [
     {
       q: 'Eduentry değerlendirme raporu neleri gösteriyor?',
-      a: 'Rapor; çocuğunuzun standart puanını (ortalama 100, standart sapma 15), uluslararası akranlara göre yüzdelik dilimini, İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme ders puanlarını, konu bazında dökümleri ve yapay zekâ ile oluşturulan kişiselleştirilmiş gelişim önerilerini gösterir.',
+      a: 'Rapor; çocuğunuzun standart puanını (ortalama 100, standart sapma 15), uluslararası akranlara göre yüzdelik dilimini, Türkçe, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme ders puanlarını, konu bazında dökümleri ve yapay zekâ ile oluşturulan kişiselleştirilmiş gelişim önerilerini gösterir.',
     },
     {
       q: 'Standart puan nedir?',

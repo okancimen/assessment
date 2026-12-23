@@ -5,7 +5,10 @@ import { redirect, notFound } from 'next/navigation'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
-import { SUBJECT_LABELS, SUBJECT_DESCRIPTIONS } from '@/types'
+import { getAssessmentStrings } from '@/lib/assessment-i18n'
+import type { AssessmentStrings } from '@/lib/assessment-i18n/types'
+import { fmt, guestBandLabel } from '@/lib/assessment-i18n/format'
+import { assessmentPaths, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import GuestResultsGate from './GuestResultsGate'
 
 type SubjectResult = {
@@ -15,15 +18,16 @@ type SubjectResult = {
   topics: Record<string, { correct: number; total: number }>
 }
 
-function ScoreBand({ score }: { score: number }) {
-  if (score >= 120) return <span className="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">Well Above Average</span>
-  if (score >= 110) return <span className="text-xs font-bold text-blue-700 bg-blue-100 px-2 py-0.5 rounded-full">Above Average</span>
-  if (score >= 90)  return <span className="text-xs font-bold text-gray-700 bg-gray-100 px-2 py-0.5 rounded-full">Average</span>
-  if (score >= 80)  return <span className="text-xs font-bold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">Below Average</span>
-  return <span className="text-xs font-bold text-red-700 bg-red-100 px-2 py-0.5 rounded-full">Needs Support</span>
+function ScoreBand({ t, score }: { t: AssessmentStrings; score: number }) {
+  const label = guestBandLabel(t, score)
+  if (score >= 120) return <span className="text-xs font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">{label}</span>
+  if (score >= 110) return <span className="text-xs font-bold text-blue-700 bg-blue-100 px-2 py-0.5 rounded-full">{label}</span>
+  if (score >= 90)  return <span className="text-xs font-bold text-gray-700 bg-gray-100 px-2 py-0.5 rounded-full">{label}</span>
+  if (score >= 80)  return <span className="text-xs font-bold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">{label}</span>
+  return <span className="text-xs font-bold text-red-700 bg-red-100 px-2 py-0.5 rounded-full">{label}</span>
 }
 
-function ScoreRing({ score }: { score: number }) {
+function ScoreRing({ score, scale }: { score: number; scale: string }) {
   const pct = Math.min(100, Math.max(0, ((score - 70) / 60) * 100))
   const r = 44
   const circ = 2 * Math.PI * r
@@ -41,7 +45,7 @@ function ScoreRing({ score }: { score: number }) {
         transform="rotate(-90 60 60)"
       />
       <text x="60" y="56" textAnchor="middle" fontSize="22" fontWeight="700" fill="#1d1d1f">{score}</text>
-      <text x="60" y="72" textAnchor="middle" fontSize="10" fill="#6e6e73">out of 141</text>
+      <text x="60" y="72" textAnchor="middle" fontSize="10" fill="#6e6e73" direction="ltr">{scale}</text>
     </svg>
   )
 }
@@ -106,12 +110,15 @@ export default async function GuestAcademicResultsPage({
 
   const { data: assessment } = await admin
     .from('assessments')
-    .select('id, status, guest_name, guest_token')
+    .select('*')
     .eq('id', id)
     .eq('guest_token', guestToken)
     .single()
 
   if (!assessment) redirect('/academic-assessment')
+  const locale = toAssessmentLocale(assessment.locale)
+  const t = getAssessmentStrings(locale)
+  const paths = assessmentPaths(locale)
   if (assessment.status !== 'completed') {
     redirect(`/assessment/${id}/question`)
   }
@@ -124,35 +131,34 @@ export default async function GuestAcademicResultsPage({
 
   if (!result) notFound()
 
-  const childName = assessment.guest_name ?? 'Your child'
+  const childName = assessment.guest_name ?? t.yourChild
   const stdScore = result.standardized_score ?? 100
   const subjectScores = result.subject_scores as Record<string, SubjectResult>
   const subjects = ['english', 'mathematics', 'verbal_reasoning', 'nonverbal_reasoning'] as const
-  const claimUrl = `/api/assessment/claim?assessmentId=${id}&token=${guestToken}`
 
   return (
-    <div className="min-h-screen bg-[#f5f5f7] flex flex-col">
-      <PublicNav />
+    <div lang={t.lang} dir={t.dir} className="min-h-screen bg-[#f5f5f7] flex flex-col">
+      <PublicNav locale={locale} />
       <main className="flex-1 max-w-2xl mx-auto w-full px-4 py-10 space-y-6">
 
         <div>
-          <h1 className="text-2xl font-bold text-[#1d1d1f]">{childName}&apos;s Academic Results</h1>
-          <p className="text-sm text-[#6e6e73] mt-1">Adaptive assessment · 4 subjects · 60 questions</p>
+          <h1 className="text-2xl font-bold text-[#1d1d1f]">{fmt(t.guest.title, { name: childName })}</h1>
+          <p className="text-sm text-[#6e6e73] mt-1">{t.guest.subtitle}</p>
         </div>
 
         {/* Overall score card */}
         <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 text-center space-y-3">
-          <p className="text-sm font-semibold text-[#6e6e73]">Overall Standardised Score</p>
-          <ScoreRing score={stdScore} />
-          <ScoreBand score={stdScore} />
+          <p className="text-sm font-semibold text-[#6e6e73]">{t.guest.overall}</p>
+          <ScoreRing score={stdScore} scale={t.guest.scale} />
+          <ScoreBand t={t} score={stdScore} />
           <p className="text-xs text-[#6e6e73] max-w-xs mx-auto">
-            Standardised score (mean 100, SD 15) relative to age-expected norms.
+            {t.guest.scaleNote}
           </p>
         </div>
 
         {/* Subject scores — free */}
         <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-4">
-          <h2 className="text-sm font-semibold text-[#1d1d1f]">Subject Scores</h2>
+          <h2 className="text-sm font-semibold text-[#1d1d1f]">{t.guest.subjectScores}</h2>
           <div className="grid gap-3">
             {subjects.map((subject) => {
               const s = subjectScores?.[subject]
@@ -160,12 +166,12 @@ export default async function GuestAcademicResultsPage({
               return (
                 <div key={subject} className="rounded-2xl bg-[#f5f5f7] border border-[#d2d2d7] p-4 flex items-center justify-between gap-3">
                   <div className="min-w-0">
-                    <p className="font-semibold text-sm text-[#1d1d1f]">{SUBJECT_LABELS[subject]}</p>
-                    <p className="text-xs text-[#6e6e73] mt-0.5">{SUBJECT_DESCRIPTIONS[subject]}</p>
+                    <p className="font-semibold text-sm text-[#1d1d1f]">{t.subjects[subject]}</p>
+                    <p className="text-xs text-[#6e6e73] mt-0.5">{t.subjectDescriptions[subject]}</p>
                   </div>
-                  <div className="text-right shrink-0">
+                  <div className="text-end shrink-0">
                     <p className="text-xl font-bold text-[#4F46E5]">{score}</p>
-                    <ScoreBand score={score} />
+                    <ScoreBand t={t} score={score} />
                   </div>
                 </div>
               )
@@ -178,42 +184,43 @@ export default async function GuestAcademicResultsPage({
           assessmentId={id}
           guestToken={guestToken!}
           childName={childName}
-          claimUrl={claimUrl}
+          registerPath={paths.register}
+          loginPath={paths.login}
+          t={t}
           subjectScores={subjectScores}
         />
 
         {/* Dubai consulting nudge */}
         <div className="bg-amber-50 rounded-3xl border border-amber-200 p-6 flex flex-col sm:flex-row sm:items-center gap-4">
           <div className="flex-1">
-            <p className="text-xs font-semibold text-amber-700 uppercase tracking-wider mb-1">Planning an international school application?</p>
-            <h3 className="text-base font-bold text-[#1d1d1f] mb-1">Use these scores for Dubai school placement</h3>
+            <p className="text-xs font-semibold text-amber-700 uppercase tracking-wider mb-1">{t.guest.dubaiKicker}</p>
+            <h3 className="text-base font-bold text-[#1d1d1f] mb-1">{t.guest.dubaiTitle}</h3>
             <p className="text-sm text-[#6e6e73] leading-relaxed">
-              Edualist helps families relocating to Dubai match their child&apos;s academic profile to the right school — including CAT4 preparation and application management.
+              {t.guest.dubaiText}
             </p>
           </div>
           <a href="https://www.edualist.com/dubai/" target="_blank" rel="noopener noreferrer" className="shrink-0 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors whitespace-nowrap text-center">
-            Free consultation →
+            {t.guest.dubaiCta}
           </a>
         </div>
 
         {/* Personality nudge */}
         <div className="bg-[#fffbeb] rounded-3xl border border-[#fde68a] p-6 text-center space-y-3">
-          <p className="text-xs font-semibold text-amber-600 uppercase tracking-wider">One more thing</p>
-          <h3 className="text-base font-bold text-[#1d1d1f]">Which character strengths will drive {childName}&apos;s success?</h3>
+          <p className="text-xs font-semibold text-amber-600 uppercase tracking-wider">{t.guest.strengthsKicker}</p>
+          <h3 className="text-base font-bold text-[#1d1d1f]">{fmt(t.guest.strengthsTitle, { name: childName })}</h3>
           <p className="text-sm text-[#92400e] leading-relaxed max-w-sm mx-auto">
-            Academic scores show what your child knows. Character strengths predict what they&apos;ll do with it.
-            Free 5-minute VIA-backed survey — no account needed.
+            {t.guest.strengthsText}
           </p>
           <Link
-            href="/personality-assessment"
+            href={paths.personality}
             className="inline-block bg-[#D97706] text-white font-semibold text-sm px-6 py-3 rounded-xl hover:bg-[#B45309] transition-colors shadow-sm"
           >
-            Discover character strengths →
+            {t.guest.strengthsCta}
           </Link>
         </div>
 
       </main>
-      <PublicFooter />
+      <PublicFooter locale={locale} />
     </div>
   )
 }

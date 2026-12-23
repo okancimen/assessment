@@ -5,9 +5,12 @@ import { redirect, notFound } from 'next/navigation'
 import Link from 'next/link'
 import Navbar from '@/components/dashboard/Navbar'
 import PrintButton from './PrintButton'
-import { SUBJECT_LABELS, SUBJECTS } from '@/types'
-import { getScoreLabel, getScoreColor, getScoreBgColor } from '@/lib/assessment/adaptive'
-import { formatDate } from '@/lib/utils'
+import { SUBJECTS, type Subject } from '@/types'
+import { getScoreColor, getScoreBgColor } from '@/lib/assessment/adaptive'
+import { getAssessmentStrings } from '@/lib/assessment-i18n'
+import { bandIndex, fmt, topicName } from '@/lib/assessment-i18n/format'
+import { assessmentPaths, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { RichText } from '@/components/assessment/TestText'
 import RegenRecommendations from './RegenRecommendations'
 import Confetti from './Confetti'
 import BellCurve, { type BellCurveSubject } from '@/components/landing/BellCurve'
@@ -44,6 +47,7 @@ export default async function ResultsPage({
   const assessment = result.assessments as {
     children: { name: string; parent_id: string; date_of_birth: string } | null
     completed_at: string
+    locale?: string
     guest_name: string | null
   }
 
@@ -52,6 +56,15 @@ export default async function ResultsPage({
   if (!assessment.children && !adminMode) redirect(`/academic-assessment/results/${id}`)
 
   if (assessment.children && !adminMode && assessment.children.parent_id !== user.id) redirect('/dashboard')
+
+  const locale = toAssessmentLocale(assessment.locale)
+  const t = getAssessmentStrings(locale)
+  const r = t.report
+  const paths = assessmentPaths(locale)
+  // Same date style as before for English; Western digits everywhere, like the scores.
+  const completedOn = assessment.completed_at
+    ? new Intl.DateTimeFormat(`${locale === 'en' ? 'en-GB' : locale}-u-nu-latn`, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(assessment.completed_at))
+    : ''
 
   const child = assessment.children ?? {
     name: assessment.guest_name ?? 'Guest',
@@ -70,72 +83,27 @@ export default async function ResultsPage({
     total: number
   }>
 
-  const overallLabel = getScoreLabel(result.standardized_score)
-
   const recommendations = result.recommendations as { subject: string; tip: string }[] | null
+  const band = bandIndex(result.standardized_score)
 
-  function getBand(score: number) {
-    if (score < 85) return 0
-    if (score < 95) return 1
-    if (score < 110) return 2
-    if (score < 120) return 3
-    return 4
-  }
-
-  const INTL_CONTEXT = [
-    {
-      uk: 'Below the expected standard for the year group. Additional learning support is recommended.',
-      us: 'Below grade level. May benefit from targeted intervention or support programmes.',
-      pisa: 'Below PISA Level 2 — foundational skills not yet fully consolidated.',
-      ib: 'Foundation coursework is recommended before pursuing IB Standard Level subjects.',
-    },
-    {
-      uk: 'Approaching the expected standard, working just below the national average for their age.',
-      us: 'Approaching grade level — in the lower quartile nationally.',
-      pisa: 'Around PISA Level 2 — meets basic proficiency, comparable to the OECD average in many countries.',
-      ib: 'Suitable for IB Middle Years Programme; IB Standard Level achievable with focused support.',
-    },
-    {
-      uk: 'Meeting national curriculum expectations, in line with the national average.',
-      us: 'At grade level, consistent with average performance across US school districts.',
-      pisa: 'PISA Level 3–4 — performing at or above the OECD international average.',
-      ib: 'Well-suited for IB Middle Years Programme; IB Standard Level courses achievable.',
-    },
-    {
-      uk: 'Working above the expected standard. Likely competitive for grammar school or selective independent school entry.',
-      us: 'Above grade level by approximately one year; top 15–20% nationally.',
-      pisa: 'PISA Level 4–5 — strong performer, above the OECD average.',
-      ib: 'Good candidate for the IB Diploma Programme including Higher Level subjects.',
-    },
-    {
-      uk: 'Highly able. At the level typically associated with grammar school and top independent school entry.',
-      us: 'Significantly above grade level (1–2+ years ahead); top 5–10% nationally.',
-      pisa: 'PISA Level 5–6 — top performer internationally.',
-      ib: 'Strong IB Diploma candidate; well-suited for Higher Level subjects across multiple disciplines.',
-    },
-  ]
-
-  const intlBand = getBand(result.standardized_score)
-  const intl = INTL_CONTEXT[intlBand]
-
-  const SUBJECT_CURVE_COLORS: Record<string, { color: string; dotColor: string; displayLabel: string }> = {
-    english:             { color: '#4F46E5', dotColor: '#4F46E5', displayLabel: 'English'    },
-    mathematics:         { color: '#0D9488', dotColor: '#0D9488', displayLabel: 'Maths'      },
-    verbal_reasoning:    { color: '#7C3AED', dotColor: '#7C3AED', displayLabel: 'Verbal'     },
-    nonverbal_reasoning: { color: '#DB2777', dotColor: '#DB2777', displayLabel: 'Non-Verbal' },
+  const SUBJECT_CURVE_COLORS: Record<Subject, string> = {
+    english: '#4F46E5',
+    mathematics: '#0D9488',
+    verbal_reasoning: '#7C3AED',
+    nonverbal_reasoning: '#DB2777',
   }
 
   const bellCurveSubjects: BellCurveSubject[] = SUBJECTS
     .filter((s) => subjectScores[s]?.standardized_score)
     .map((s) => ({
       score:    subjectScores[s].standardized_score,
-      label:    SUBJECT_CURVE_COLORS[s]?.displayLabel ?? SUBJECT_LABELS[s],
-      color:    SUBJECT_CURVE_COLORS[s]?.color    ?? '#6366f1',
-      dotColor: SUBJECT_CURVE_COLORS[s]?.dotColor ?? '#4f46e5',
+      label:    t.subjectsShort[s],
+      color:    SUBJECT_CURVE_COLORS[s],
+      dotColor: SUBJECT_CURVE_COLORS[s],
     }))
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div lang={t.lang} dir={t.dir} className="min-h-screen bg-gray-50">
       <TrackResultsView assessmentId={id} standardizedScore={result.standardized_score} />
       <style dangerouslySetInnerHTML={{ __html: `
         @media print {
@@ -149,30 +117,30 @@ export default async function ResultsPage({
         }
       `}} />
       <Confetti />
-      <Navbar />
+      <Navbar locale={locale === 'en' ? undefined : locale} />
       <main className="max-w-4xl mx-auto px-6 py-10 space-y-8">
         {/* Header */}
         <div>
-          <Link href={`/dashboard`} className="text-sm text-gray-500 hover:text-gray-700">
-            ← Back to dashboard
+          <Link href={paths.dashboard} className="text-sm text-gray-500 hover:text-gray-700">
+            {t.dir === 'rtl' ? '→' : '←'} {t.backToDashboard}
           </Link>
         </div>
 
         <div className="bg-white rounded-2xl border border-gray-100 p-6">
           <div className="flex items-start justify-between flex-wrap gap-4">
             <div>
-              <h1 className="text-2xl font-bold text-gray-900">{child.name}&apos;s Results</h1>
+              <h1 className="text-2xl font-bold text-gray-900">{fmt(r.title, { name: child.name })}</h1>
               <p className="text-gray-500 text-sm mt-1">
-                Completed {assessment.completed_at ? formatDate(assessment.completed_at) : ''}
+                {fmt(r.completed, { date: completedOn })}
               </p>
             </div>
             <div className={`rounded-2xl border px-6 py-4 text-center ${getScoreBgColor(result.standardized_score)}`}>
               <div className={`text-3xl font-bold ${getScoreColor(result.standardized_score)}`}>
                 {result.standardized_score}
               </div>
-              <div className="text-xs font-medium text-gray-500 mt-0.5">Overall score</div>
+              <div className="text-xs font-medium text-gray-500 mt-0.5">{r.overall}</div>
               <div className={`text-sm font-semibold mt-1 ${getScoreColor(result.standardized_score)}`}>
-                {overallLabel}
+                {t.bands[band]}
               </div>
             </div>
           </div>
@@ -181,18 +149,18 @@ export default async function ResultsPage({
 
         {/* Percentile bell curve */}
         {bellCurveSubjects.length > 0 && (
-          <BellCurve subjects={bellCurveSubjects} title="Score distribution · Percentile ranking" hideScores />
+          <BellCurve subjects={bellCurveSubjects} title={r.curveTitle} zoneLabels={r.curveBands} percentileFormat={r.percentile} hideScores />
         )}
 
         {/* International context */}
         <section>
-          <h2 className="text-lg font-semibold text-gray-900 mb-4">International context</h2>
+          <h2 className="text-lg font-semibold text-gray-900 mb-4">{r.intlTitle}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
-              { flag: '🇬🇧', system: 'UK National Curriculum', text: intl.uk, color: 'border-blue-100 bg-blue-50' },
-              { flag: '🇺🇸', system: 'US Grade Level',         text: intl.us, color: 'border-violet-100 bg-violet-50' },
-              { flag: '🌍', system: 'PISA (OECD)',             text: intl.pisa, color: 'border-emerald-100 bg-emerald-50' },
-              { flag: '🎓', system: 'IB Programme',            text: intl.ib, color: 'border-amber-100 bg-amber-50' },
+              { flag: '🇬🇧', system: r.systems.uk,   text: r.intl.uk[band], color: 'border-blue-100 bg-blue-50' },
+              { flag: '🇺🇸', system: r.systems.us,   text: r.intl.us[band], color: 'border-violet-100 bg-violet-50' },
+              { flag: '🌍', system: r.systems.pisa, text: r.intl.pisa[band], color: 'border-emerald-100 bg-emerald-50' },
+              { flag: '🎓', system: r.systems.ib,   text: r.intl.ib[band], color: 'border-amber-100 bg-amber-50' },
             ].map(({ flag, system, text, color }) => (
               <div key={system} className={`rounded-2xl border p-5 ${color}`}>
                 <div className="flex items-center gap-2 mb-2">
@@ -204,13 +172,13 @@ export default async function ResultsPage({
             ))}
           </div>
           <p className="text-xs text-gray-400 mt-3 text-center">
-            Based on overall standardised score of {result.standardized_score} · indicative, not diagnostic
+            {fmt(r.footnote, { score: result.standardized_score })}
           </p>
         </section>
 
         {/* Subject scores */}
         <section>
-          <h2 className="text-lg font-semibold text-gray-900 mb-4">Subject scores</h2>
+          <h2 className="text-lg font-semibold text-gray-900 mb-4">{r.subjectScores}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {SUBJECTS.map((subject) => {
               const score = subjectScores[subject]
@@ -223,7 +191,7 @@ export default async function ResultsPage({
               return (
                 <div key={subject} className="bg-white rounded-2xl border border-gray-100 p-5">
                   <div className="flex items-center justify-between mb-3">
-                    <h3 className="font-semibold text-gray-900">{SUBJECT_LABELS[subject]}</h3>
+                    <h3 className="font-semibold text-gray-900">{t.subjects[subject]}</h3>
                     <span className={`text-xl font-bold ${getScoreColor(score.standardized_score)}`}>
                       {score.standardized_score}
                     </span>
@@ -232,7 +200,7 @@ export default async function ResultsPage({
                   {/* Progress bar */}
                   <div className="mb-4">
                     <div className="flex justify-between text-xs text-gray-500 mb-1">
-                      <span>{score.raw_score} correct of {totalQuestions || '—'}</span>
+                      <span>{fmt(r.correctOf, { n: score.raw_score, total: totalQuestions || '—' })}</span>
                       <span>{score.percentage}%</span>
                     </div>
                     <div className="h-2 bg-gray-100 rounded-full overflow-hidden">
@@ -251,13 +219,13 @@ export default async function ResultsPage({
                   {/* Topic breakdown */}
                   {Object.entries(score.topics).length > 0 && (
                     <div className="space-y-2">
-                      <p className="text-xs font-medium text-gray-400 uppercase tracking-wide">Topics</p>
+                      <p className="text-xs font-medium text-gray-400 uppercase tracking-wide">{r.topics}</p>
                       {Object.entries(score.topics).map(([topic, topicScore]) => (
                         <div key={topic} className="flex items-center gap-2">
                           <div className="flex-1 min-w-0">
                             <div className="flex justify-between text-xs text-gray-600 mb-0.5">
-                              <span className="truncate capitalize">{topic.replace(/_/g, ' ')}</span>
-                              <span className="flex-shrink-0 ml-2">{topicScore.correct}/{topicScore.total}</span>
+                              <span className="truncate">{topicName(t, topic)}</span>
+                              <span className="flex-shrink-0 ms-2">{topicScore.correct}/{topicScore.total}</span>
                             </div>
                             <div className="h-1.5 bg-gray-100 rounded-full overflow-hidden">
                               <div
@@ -278,11 +246,11 @@ export default async function ResultsPage({
 
                   <div className="mt-3 pt-3 border-t border-gray-50 flex items-center justify-between">
                     <span className={`text-sm font-medium ${getScoreColor(score.standardized_score)}`}>
-                      {getScoreLabel(score.standardized_score)}
+                      {t.bands[bandIndex(score.standardized_score)]}
                     </span>
                     {avgDifficulty && (
                       <span className="text-xs text-gray-400">
-                        avg difficulty {avgDifficulty}/10
+                        {fmt(r.avgDifficulty, { n: avgDifficulty })}
                       </span>
                     )}
                   </div>
@@ -294,20 +262,20 @@ export default async function ResultsPage({
 
         {/* AI Recommendations */}
         <section>
-          <h2 className="text-lg font-semibold text-gray-900 mb-4">Personalised recommendations</h2>
-          <RegenRecommendations assessmentId={id} initialRecs={recommendations} />
+          <h2 className="text-lg font-semibold text-gray-900 mb-4">{r.recsTitle}</h2>
+          <RegenRecommendations assessmentId={id} initialRecs={recommendations} t={t} />
         </section>
 
         {/* Score legend */}
         <div className="bg-white rounded-2xl border border-gray-100 p-5">
-          <h3 className="font-semibold text-gray-900 mb-4">Score guide</h3>
+          <h3 className="font-semibold text-gray-900 mb-4">{r.guide}</h3>
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
             {[
-              { range: '70–84', label: 'Needs Support', color: 'text-red-600', bg: 'bg-red-50' },
-              { range: '85–94', label: 'Below Average', color: 'text-amber-600', bg: 'bg-amber-50' },
-              { range: '95–109', label: 'Average', color: 'text-indigo-600', bg: 'bg-indigo-50' },
-              { range: '110–119', label: 'Above Average', color: 'text-blue-600', bg: 'bg-blue-50' },
-              { range: '120–130', label: 'Exceptional', color: 'text-emerald-600', bg: 'bg-emerald-50' },
+              { range: '70–84', label: t.bands[0], color: 'text-red-600', bg: 'bg-red-50' },
+              { range: '85–94', label: t.bands[1], color: 'text-amber-600', bg: 'bg-amber-50' },
+              { range: '95–109', label: t.bands[2], color: 'text-indigo-600', bg: 'bg-indigo-50' },
+              { range: '110–119', label: t.bands[3], color: 'text-blue-600', bg: 'bg-blue-50' },
+              { range: '120–130', label: t.bands[4], color: 'text-emerald-600', bg: 'bg-emerald-50' },
             ].map(({ range, label, color, bg }) => (
               <div key={range} className={`${bg} rounded-xl p-3 text-center`}>
                 <div className={`text-sm font-bold ${color}`}>{range}</div>
@@ -318,56 +286,18 @@ export default async function ResultsPage({
         </div>
 
         <div className="flex gap-3 flex-wrap no-print">
-          <Link href="/dashboard" className="px-5 py-2.5 rounded-xl border border-gray-200 text-sm font-medium text-gray-600 hover:bg-gray-50 transition-colors">
-            Back to dashboard
+          <Link href={paths.dashboard} className="px-5 py-2.5 rounded-xl border border-gray-200 text-sm font-medium text-gray-600 hover:bg-gray-50 transition-colors">
+            {t.backToDashboard}
           </Link>
-          <PrintButton />
+          <PrintButton label={r.print} />
         </div>
 
         {/* Methodology disclaimer */}
         <div className="border-t border-gray-100 pt-6 text-xs text-gray-400 space-y-1.5 leading-relaxed">
-          <p className="font-medium text-gray-500">About this assessment</p>
-          <p>
-            Scores are calculated using a{' '}
-            <a href="https://en.wikipedia.org/wiki/Item_response_theory" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">
-              2-Parameter Logistic (2PL) Item Response Theory
-            </a>{' '}
-            model with{' '}
-            <a href="https://en.wikipedia.org/wiki/Maximum_a_posteriori_estimation" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">
-              Maximum A Posteriori (MAP) estimation
-            </a>
-            . Each question is adaptively selected to maximise measurement precision at the child&apos;s
-            estimated ability level using the{' '}
-            <a href="https://en.wikipedia.org/wiki/Fisher_information" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">
-              Fisher information criterion
-            </a>
-            .
-          </p>
-          <p>
-            The standardised score scale has a mean of <strong className="text-gray-500">100</strong> and{' '}
-            <a href="https://en.wikipedia.org/wiki/Standard_deviation" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">
-              standard deviation
-            </a>{' '}
-            of <strong className="text-gray-500">15</strong>, consistent with established{' '}
-            <a href="https://en.wikipedia.org/wiki/Cognitive_test" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">
-              cognitive assessment norms
-            </a>
-            . Scores are clamped to the 70–130 range.
-            Questions are generated by{' '}
-            <a href="https://www.anthropic.com/claude" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">
-              Claude AI (Anthropic)
-            </a>{' '}
-            and the item parameters (difficulty, discrimination) are based on theoretical estimates rather
-            than empirical calibration data — results should be interpreted as indicative, not diagnostic.
-          </p>
-          <p>
-            This tool is designed to identify relative strengths and areas for development across four cognitive domains.
-            It does not constitute a clinical or{' '}
-            <a href="https://www.bps.org.uk/psychologist/what-educational-psychology" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">
-              educational psychology assessment
-            </a>
-            .
-          </p>
+          <p className="font-medium text-gray-500">{r.aboutTitle}</p>
+          {r.about.map((line) => (
+            <p key={line}><RichText text={line} linkClassName="underline hover:text-gray-600 transition-colors" /></p>
+          ))}
         </div>
       </main>
     </div>

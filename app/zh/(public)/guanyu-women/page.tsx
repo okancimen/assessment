@@ -85,7 +85,7 @@ export default function GuanyuWomenPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">我们的评估体系</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[
-              { title: '学术评估', desc: '面向6–17岁儿童的60题自适应评估，测量英语、数学、语言推理和非语言推理。提供标准化分数（均值100，标准差15）、百分位排名及AI学习建议。', color: '#4F46E5' },
+              { title: '学术评估', desc: '面向6–17岁儿童的60题自适应评估，测量语文、数学、语言推理和非语言推理。提供标准化分数（均值100，标准差15）、百分位排名及AI学习建议。', color: '#4F46E5' },
               { title: '实习评估', desc: '面向14岁以上高中生的34题自适应评估，测量通用能力、领域知识、工作技能和兴趣档案，覆盖技术、商业、数据分析和数字营销四个方向。', color: '#0D9488' },
             ].map(({ title, desc, color }) => (
               <div key={title} className="bg-[#f5f5f7] rounded-3xl p-7 border border-[#d2d2d7]">

@@ -2,7 +2,7 @@
 
 import { trackEvent } from '@/lib/analytics'
 
-export default function PrintButton() {
+export default function PrintButton({ label }: { label: string }) {
   function handlePrint() {
     trackEvent('print_results')
     window.print()
@@ -13,7 +13,7 @@ export default function PrintButton() {
       onClick={handlePrint}
       className="px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-sm font-medium hover:bg-indigo-700 transition-colors"
     >
-      Print / Save PDF
+      {label}
     </button>
   )
 }

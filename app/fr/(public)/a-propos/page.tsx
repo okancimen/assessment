@@ -116,7 +116,7 @@ export default function AProposPage() {
         <h2 className="text-2xl font-bold text-[#1d1d1f] mb-8">Quatre matières, une image complète</h2>
         <div className="grid sm:grid-cols-2 gap-6">
           {[
-            { label: 'Anglais', desc: 'Compréhension, grammaire, orthographe, ponctuation et vocabulaire — aligné avec KS1–KS4 britannique et Cambridge IGCSE.' },
+            { label: 'Français', desc: 'Compréhension, grammaire, orthographe, ponctuation et vocabulaire. Évalué dans la langue du test ; la version anglaise est alignée sur KS1–KS4 et Cambridge IGCSE.' },
             { label: 'Mathématiques', desc: 'Opérations numériques, algèbre, géométrie, fractions et traitement des données — comparé à la numératie PISA.' },
             { label: 'Raisonnement verbal', desc: 'Analogies, relations de mots, séquences et logique — évalués dans le 11+, grammaire et examens d\'accès aux écoles privées.' },
             { label: 'Raisonnement non verbal', desc: 'Reconnaissance de modèles, matrices, séquences et raisonnement spatial — évalue la résolution de problèmes indépendante du langage.' },

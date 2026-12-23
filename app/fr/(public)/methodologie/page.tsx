@@ -242,7 +242,7 @@ export default function MethodologiePage() {
             {[
               { title: 'Score standardisé et catégorie de performance', desc: 'Un score sur l\'échelle moyenne-100, ET-15, classé dans l\'une des cinq bandes : Nécessite un soutien (70–84), En dessous de la moyenne (85–94), Dans la moyenne (95–109), Au-dessus de la moyenne (110–119) ou Exceptionnel (120+).' },
               { title: 'Classement percentile mondial', desc: 'Comment l\'élève se comporte par rapport à ses pairs du même âge dans le monde entier, exprimé en percentile (ex. top 10%, top 25%).' },
-              { title: 'Détail par matière', desc: 'Scores individuels et bandes de performance pour l\'Anglais, les Mathématiques, le Raisonnement Verbal et le Raisonnement Non Verbal.' },
+              { title: 'Détail par matière', desc: 'Scores individuels et bandes de performance pour le Français, les Mathématiques, le Raisonnement Verbal et le Raisonnement Non Verbal.' },
               { title: 'Comparaison internationale', desc: 'Le score mappé aux niveaux du Programme National britannique, aux équivalents de classe américains, aux niveaux de compétence PISA et à la préparation au programme IB.' },
               { title: 'Recommandations personnalisées générées par IA', desc: 'Recommandations d\'étude spécifiques basées sur le profil de performance de l\'élève, mettant en évidence les domaines les plus susceptibles d\'améliorer le score global.' },
             ].map(({ title, desc }) => (
@@ -267,7 +267,7 @@ export default function MethodologiePage() {
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Matières évaluées</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
-              { name: 'Anglais', icon: '📚', detail: 'Compréhension écrite, grammaire, vocabulaire, orthographe et conventions du langage écrit.' },
+              { name: 'Français', icon: '📚', detail: 'Compréhension écrite, grammaire, vocabulaire, orthographe et conventions du langage écrit.' },
               { name: 'Mathématiques', icon: '🔢', detail: 'Arithmétique, algèbre, géométrie, statistiques et résolution de problèmes mathématiques.' },
               { name: 'Raisonnement verbal', icon: '💬', detail: 'Analogies de mots, classification, séries logiques et résolution de problèmes basés sur le langage.' },
               { name: 'Raisonnement non verbal', icon: '🔷', detail: 'Reconnaissance de motifs, raisonnement spatial, complétion de matrices et logique visuelle.' },
