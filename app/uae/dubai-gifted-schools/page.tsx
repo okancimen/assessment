@@ -6,9 +6,9 @@ import PublicFooter from '@/components/layout/PublicFooter'
 const URL = 'https://eduentry.com/uae/dubai-gifted-schools'
 
 export const metadata: Metadata = {
-  title: 'Dubai Gifted Schools 2026: Programmes, CAT4 Requirements and How to Apply',
+  title: { absolute: 'Dubai Gifted Schools 2026: CAT4 Scores & How to Apply' },
   description:
-    'Which Dubai schools have gifted and talented programmes, what CAT4 scores they require, and how to find the best fit for a high-ability child. Covers GEMS, Taaleem, JESS, Dubai College and more.',
+    'Gifted programmes at Dubai schools: how children are identified, the CAT4 scores schools look for, and how to apply.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

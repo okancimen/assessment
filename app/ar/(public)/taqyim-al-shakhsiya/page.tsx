@@ -6,7 +6,7 @@ import HeroRadarCard from '@/components/personality/HeroRadarCard'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'اختبار نقاط قوة الشخصية المجاني للأطفال — 24 صفة VIA، أعمار 6–20 | Eduentry',
+  title: { absolute: 'اختبار نقاط قوة الشخصية المجاني للأطفال | Eduentry' },
   description:
     'اكتشف نقاط القوة الفريدة لشخصية طفلك من خلال تقييمنا العلمي المدعوم بالذكاء الاصطناعي. الأعمار 6–20. استبيان مجاني للوالدين. تقرير نمو شخصي فوري.',
   keywords: [

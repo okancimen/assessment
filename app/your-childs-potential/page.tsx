@@ -8,9 +8,9 @@ const BASE_URL = 'https://eduentry.com'
 const REGISTER_URL = '/academic-assessment'
 
 export const metadata: Metadata = {
-  title: "Your Child's True Cognitive Status: Free Assessment",
+  title: { absolute: "Your Child's Cognitive Level: Free Assessment | Eduentry" },
   description:
-    "Find your child's true cognitive status within an hour. Free adaptive assessment benchmarked against PISA, SAT and GCSE — see exactly how they compare to peers worldwide.",
+    "Find your child's cognitive level within an hour. A free adaptive assessment benchmarked against PISA, SAT and GCSE, with peer comparison.",
   keywords: [
     "what is my child's cognitive status",
     "child cognitive standing among peers",

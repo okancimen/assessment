@@ -1,4 +1,5 @@
 import type { BlogPostMeta } from './posts'
+import { mathRit } from '../../lib/nwea-rit-data'
 
 export const BLOG_POSTS_ZH: BlogPostMeta[] = [
   {
@@ -626,9 +627,9 @@ export const BLOG_POSTS_ZH: BlogPostMeta[] = [
     title: 'NWEA MAP成绩全解析：如何读懂孩子的测评报告',
     shortTitle: 'NWEA MAP成绩解析指南',
     description: 'NWEA MAP测试是什么？RIT分数、百分位排名和成长目标如何解读？帮助家长正确理解孩子的学术表现。',
-    tldr: 'NWEA MAP成长测试产生RIT分数——一个跨越K-12的等距量表，让不同年级之间的比较有意义。三年级秋季数学平均RIT约为188，五年级约为205。第75百分位及以上通常触发英才（Gifted）项目转介评估。成长速度（每年增长多少RIT点）与绝对分数同等重要。',
+    tldr: `NWEA MAP成长测试产生RIT分数——一个跨越K-12的等距量表，让不同年级之间的比较有意义。三年级秋季数学平均RIT为${mathRit(3, 50)}，五年级为${mathRit(5, 50)}。第90百分位及以上通常触发英才（Gifted）项目转介评估。成长速度（每年增长多少RIT点）与绝对分数同等重要。`,
     date: '2026-09-26',
-    dateModified: '2026-09-26',
+    dateModified: '2026-12-23',
     readTime: '7分钟阅读',
     tags: ['NWEA MAP', 'RIT分数', '美国', '学术评估', '英才教育'],
     faqs: [
@@ -638,7 +639,7 @@ export const BLOG_POSTS_ZH: BlogPostMeta[] = [
       },
       {
         q: '我的孩子的MAP分数算高吗？',
-        a: '需要对照同年级常模判断。NWEA 2020年数据显示，四年级秋季数学平均RIT约为197；第75百分位约为208。如果孩子的分数高于该年级的75百分位（约等于标准化分数110），表现优秀；高于90百分位（约等于标准化分数119）在许多学区可触发英才项目评估。',
+        a: `需要对照同年级常模判断。NWEA 2025年常模显示，四年级秋季数学平均RIT为${mathRit(4, 50)}；第75百分位为${mathRit(4, 75)}。如果孩子的分数高于该年级的75百分位（约等于标准化分数110），表现优秀；高于90百分位（约等于标准化分数119）在许多学区可触发英才项目评估。`,
       },
       {
         q: 'MAP分数高，学校会自动安排英才评估吗？',

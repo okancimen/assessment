@@ -9,9 +9,9 @@ import { BLOG_POSTS_ES } from '@/app/blog/posts-es'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'Plataforma de Evaluación Académica, de Personalidad y de Prácticas',
+  title: { absolute: 'Evaluación Académica y de Personalidad Gratis | Eduentry' },
   description:
-    'Evaluaciones gratuitas para niños de 6 a 17 años con comparación académica internacional, evaluación de fortalezas del carácter VIA (6–20 años) y evaluación de prácticas para mayores de 14 años. Informes con IA — gratis.',
+    'Evaluaciones gratuitas: comparación académica internacional (6–17 años), fortalezas de carácter VIA (6–20) y preparación para prácticas (desde 14).',
   keywords: [
     'evaluación académica gratuita niños',
     'referencia internacional niños Reino Unido',

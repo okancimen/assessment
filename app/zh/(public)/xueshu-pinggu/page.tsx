@@ -5,7 +5,7 @@ import GuestAcademicStartForm from '@/app/academic-assessment/GuestAcademicStart
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: '免费儿童学业测评 | AI自适应测试 — Eduentry',
+  title: { absolute: '免费儿童学业测评：AI自适应测试 | Eduentry' },
   description:
     '通过英语、数学、语言推理和非语言推理四大科目全面评估孩子的学业能力。适合6–20岁。无需注册。即时出结果。',
   keywords: [

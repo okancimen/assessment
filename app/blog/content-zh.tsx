@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { US_CONTENT } from './content-us'
+import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit } from '@/lib/nwea-rit-data'
 
 export const ZH_CONTENT: Record<string, React.ReactNode> = {
 
@@ -1255,17 +1256,17 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           MAP成长测试产生的分数称为RIT分数（Rasch Unit的缩写）。它既不是答题正确率，也不是年级等级换算值。它是一个等距量表上的位置，这个量表横跨整个K-12课程体系——从幼儿园到12年级使用同一套连续量表。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          幼儿园学生秋季学期的数学RIT分数通常在140-150左右。五年级结束时，平均学生约在210-215。十年级结束时，平均约在220-225。这个量表是连续且一致的：数学RIT分数210，无论属于四年级还是二年级学生，代表的都是完全相同的数学知识水平。
+          幼儿园学生秋季学期的数学RIT分数平均为{mathRit('K', 50)}。五年级结束时，平均为{mathRit(5, 50, 'spring')}。十年级结束时，平均为{mathRit(10, 50, 'spring')}。这个量表是连续且一致的：数学RIT分数210，无论属于四年级还是二年级学生，代表的都是完全相同的数学知识水平。
         </p>
         <Callout>
-          <strong className="text-indigo-900">RIT分数的核心价值：</strong>由于量表跨年级一致，您可以直接将孩子的RIT分数与年级常模进行比较——不仅能看出是否达到年级水平，还能看到超前或落后多少。一个数学RIT为220的三年级学生，其表现水平相当于典型的六年级学生。
+          <strong className="text-indigo-900">RIT分数的核心价值：</strong>由于量表跨年级一致，您可以直接将孩子的RIT分数与年级常模进行比较——不仅能看出是否达到年级水平，还能看到超前或落后多少。一个数学RIT为220的三年级学生，其表现水平介于七年级和八年级学生的平均水平之间。
         </Callout>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">各年级RIT分数基准</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          下表显示NWEA 2020年全国常模——美国学生各年级秋季学期开始时的平均RIT分数，以及代表优秀表现的大致第75百分位分数。如需查看特定分数，请使用我们的{' '}
+          下表显示NWEA 2025年全国常模——美国学生各年级秋季学期开始时的平均RIT分数，以及代表优秀表现的大致第75百分位分数。如需查看特定分数，请使用我们的{' '}
           <Link href="/tools/nwea-rit-calculator" className="text-indigo-600 hover:underline font-medium">NWEA RIT互动计算器</Link>。
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-4">
@@ -1281,15 +1282,15 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['幼儿园（秋季）', '144', '154', '139', '150'],
-                ['一年级（秋季）', '163', '173', '158', '170'],
-                ['二年级（秋季）', '178', '188', '169', '181'],
-                ['三年级（秋季）', '188', '199', '177', '191'],
-                ['四年级（秋季）', '197', '208', '185', '199'],
-                ['五年级（秋季）', '205', '216', '191', '206'],
-                ['六年级（秋季）', '211', '222', '197', '212'],
-                ['七年级（秋季）', '215', '226', '201', '217'],
-                ['八年级（秋季）', '218', '229', '204', '220'],
+                ['幼儿园（秋季）', ...fallAverageAnd75thCells('K')],
+                ['一年级（秋季）', ...fallAverageAnd75thCells('1')],
+                ['二年级（秋季）', ...fallAverageAnd75thCells('2')],
+                ['三年级（秋季）', ...fallAverageAnd75thCells('3')],
+                ['四年级（秋季）', ...fallAverageAnd75thCells('4')],
+                ['五年级（秋季）', ...fallAverageAnd75thCells('5')],
+                ['六年级（秋季）', ...fallAverageAnd75thCells('6')],
+                ['七年级（秋季）', ...fallAverageAnd75thCells('7')],
+                ['八年级（秋季）', ...fallAverageAnd75thCells('8')],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
@@ -1301,7 +1302,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500">来源：NWEA 2020年MAP成长测试学生与学校成就状态及成长常模。</p>
+        <p className="text-sm text-gray-500">来源：<a href={MAP_NORMS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="hover:underline">NWEA 2025年MAP Growth常模</a>。</p>
       </section>
 
       <section>
@@ -1326,10 +1327,10 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           MAP最有价值的功能之一是成长追踪。NWEA不仅发布当前水平常模，还发布成长速度常模。数学RIT的典型年度成长量：
         </p>
         <ul className="space-y-2 mb-4">
-          <Bullet><strong>幼儿园至二年级：</strong>每年约增长10-12个RIT点（早期识字和数学阶段的快速增长）</Bullet>
-          <Bullet><strong>三至五年级：</strong>每年约增长6-8个RIT点（随着内容复杂度提升，增速放缓）</Bullet>
-          <Bullet><strong>六至八年级：</strong>每年约增长3-5个RIT点（初中阶段增速明显减缓）</Bullet>
-          <Bullet><strong>九至十二年级：</strong>每年约增长1-3个RIT点（优秀学生接近量表上限）</Bullet>
+          <Bullet><strong>幼儿园至二年级：</strong>数学从秋季到春季约增长15-17个RIT点（早期识字和数学阶段的快速增长）</Bullet>
+          <Bullet><strong>三至五年级：</strong>约增长10-15个RIT点（随着内容复杂度提升，增速放缓）</Bullet>
+          <Bullet><strong>六至八年级：</strong>约增长7-10个RIT点（初中阶段增速明显减缓）</Bullet>
+          <Bullet><strong>九至十二年级：</strong>约增长3-5个RIT点（优秀学生接近量表上限）</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           当平均增长为7点时，一个孩子增长了12点，说明他/她在加速成长。当平均增长为7点时，孩子只增长了2点，则可能需要针对该科目的额外支持——即便绝对分数仍在年级平均水平之上。

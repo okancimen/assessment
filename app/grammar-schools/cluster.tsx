@@ -68,7 +68,7 @@ export function ElevenPlusClusterBox({ current }: { current: string }) {
 
 export const NWEA_GIFTED_SLUGS = [
   'nwea-map-scores-explained',
-  'what-is-a-good-nwea-map-score',
+  'nwea-map-percentile-chart-2026',
   'nwea-map-growth-norms',
   'gifted-program-testing-guide',
   'cogat-scores-explained',
@@ -88,7 +88,7 @@ export function NweaGiftedClusterBox({ current }: { current: string }) {
       <p className="text-sm text-gray-600 mb-5">
         Start at the <Link href="/us" className="text-indigo-600 underline">US gifted testing hub</Link>, use
         the <Link href="/us/cogat-score-lookup" className="text-indigo-600 underline">CogAT score lookup</Link>, see
-        the <Link href="/us/nwea-map-scores" className="text-indigo-600 underline">MAP scores by grade</Link>, or use
+        the <Link href="/tools/map-scores-by-grade-level-2026" className="text-indigo-600 underline">MAP scores by grade level</Link>, or use
         the <Link href="/tools/map-percentile-calculator" className="text-indigo-600 underline">MAP percentile calculator</Link>.
       </p>
       <div className="grid sm:grid-cols-2 gap-3">

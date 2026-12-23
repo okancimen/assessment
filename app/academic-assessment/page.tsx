@@ -7,9 +7,9 @@ import GuestAcademicStartForm from './GuestAcademicStartForm'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'Free Child Academic Assessment | AI-Powered — Eduentry',
+  title: { absolute: 'Free Academic Assessment for Children | Eduentry' },
   description:
-    'Measure your child\'s academic ability across English, Mathematics, Verbal & Non-Verbal Reasoning with our adaptive AI assessment. Ages 6–20. No registration required. Instant results.',
+    "Measure your child's level in English, Maths, Verbal and Non-Verbal Reasoning with a free adaptive assessment. No registration, instant results.",
   keywords: [
     'child academic assessment',
     'free 11 plus practice test',

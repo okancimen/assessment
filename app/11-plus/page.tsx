@@ -7,7 +7,7 @@ import CtaLink from '@/components/ui/CtaLink'
 import { AuthorByline } from '@/components/blog/Author'
 
 export const metadata: Metadata = {
-  title: 'Free 11+ Practice Test with Instant SAS Score & Percentile | Eduentry',
+  title: { absolute: 'Free 11+ Practice Test with Instant SAS Score | Eduentry' },
   description: 'Free adaptive 11+ practice tests in verbal and non-verbal reasoning, English and maths, with instant standardised scores on the GL Assessment scale.',
   keywords: '11 plus practice test free, 11+ verbal reasoning test, 11+ non-verbal reasoning free, free 11 plus test online, grammar school entrance test free, 11+ preparation UK, 11+ standardised score',
   alternates: { canonical: 'https://eduentry.com/11-plus', languages: { 'en-GB': 'https://eduentry.com/11-plus', 'x-default': 'https://eduentry.com/11-plus' } },

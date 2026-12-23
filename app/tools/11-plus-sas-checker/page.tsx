@@ -10,9 +10,9 @@ import { REVIEWER_SCHEMA, ReviewedByStamp, ReviewedByBox } from '@/components/bl
 const URL = 'https://eduentry.com/tools/11-plus-sas-checker'
 
 export const metadata: Metadata = {
-  title: '11+ SAS Score Checker: Percentile & Grammar School Cut-Off Tool 2026',
+  title: { absolute: '11+ SAS Score Checker: Percentile & Cut-Offs | Eduentry' },
   description:
-    'Enter your child\'s 11+ Standardised Age Score (SAS) to see the national percentile and whether it meets grammar school cut-off thresholds in Buckinghamshire, Sutton, Kent, Essex and more.',
+    'Enter an 11+ SAS score to see the national percentile and how it compares with grammar school cut-offs in Kent, Bucks, Sutton and other areas.',
   keywords: '11 plus SAS score checker, 11+ percentile calculator, grammar school cut off scores 2026, 11+ pass mark UK, GL Assessment SAS percentile',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },

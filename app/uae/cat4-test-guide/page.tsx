@@ -7,9 +7,9 @@ import { AUTHOR_SCHEMA, AuthorBox } from '@/components/blog/Author'
 const URL = 'https://eduentry.com/uae/cat4-test-guide'
 
 export const metadata: Metadata = {
-  title: 'CAT4 Test Guide UAE 2026: SAS Scores, Stanines & School Placement',
+  title: { absolute: 'CAT4 Test UAE 2026: SAS Scores, Stanines & Placement' },
   description:
-    'CAT4 UAE: what SAS scores and stanines mean for school placement and gifted programmes. Full SAS-to-stanine table, what Dubai and Abu Dhabi schools expect, and how to prepare your child.',
+    'What the CAT4 measures, how SAS scores and stanines work, what UAE schools look for and how to prepare your child for the test.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

@@ -11,7 +11,7 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: 'Akademik, Kişilik ve Staj Değerlendirme Platformu',
   description:
-    '6–17 yaş arası çocuklar için ücretsiz akademik kıyaslama, 6–20 yaş için VIA tabanlı kişilik ve karakter güçleri değerlendirmesi ve 14 yaş üstü lise öğrencileri için staj değerlendirmesi. Yapay zeka destekli raporlar — ücretsiz.',
+    'Ücretsiz değerlendirmeler: uluslararası akademik kıyaslama (6–17 yaş), VIA karakter güçleri (6–20 yaş) ve lise öğrencileri için staj değerlendirmesi.',
   keywords: [
     'ücretsiz akademik değerlendirme çocuklar',
     'uluslararası kıyaslama çocuklar İngiltere',

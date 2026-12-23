@@ -7,9 +7,9 @@ import { AUTHOR_SCHEMA, AuthorBox } from '@/components/blog/Author'
 const URL = 'https://eduentry.com/11-plus/verbal-reasoning'
 
 export const metadata: Metadata = {
-  title: '11+ Verbal Reasoning Guide 2026: Question Types, Preparation and What to Expect',
+  title: { absolute: '11+ Verbal Reasoning Guide 2026: Question Types & Prep' },
   description:
-    'Complete guide to 11+ verbal reasoning: analogies, word codes, sequences, odd word out and more. Covers GL Assessment and CEM question types, what a good score looks like, and how to prepare from Year 4.',
+    'A guide to 11+ verbal reasoning: analogies, word codes, sequences and odd one out, what a good GL or CEM score looks like, and how to prepare from Year 4.',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

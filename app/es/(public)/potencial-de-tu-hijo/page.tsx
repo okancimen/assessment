@@ -7,7 +7,7 @@ const REGISTER_URL = '/es/evaluacion-academica'
 export const metadata: Metadata = {
   title: 'Estatus cognitivo de tu hijo: evaluación gratuita',
   description:
-    'Descubre el verdadero estatus cognitivo de tu hijo en menos de una hora. Evaluación comparativa gratuita según PISA, SAT y GCSE — ve dónde se sitúa entre sus pares.',
+    'Descubre el nivel cognitivo de tu hijo en menos de una hora. Evaluación gratuita según PISA, SAT y GCSE: mira dónde se sitúa entre sus pares.',
   keywords: [
     'cuál es el estatus cognitivo de mi hijo',
     'posición académica de mi hijo entre sus pares',

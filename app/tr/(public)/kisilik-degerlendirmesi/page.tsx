@@ -7,9 +7,9 @@ import HeroRadarCard from '@/components/personality/HeroRadarCard'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Ücretsiz VIA Karakter Güçleri Testi — Türkçe, 6–20 Yaş | Eduentry' },
+  title: { absolute: 'Ücretsiz VIA Karakter Güçleri Testi (6–20 Yaş) | Eduentry' },
   description:
-    "Çocuğunuzun 24 VIA karakter özelliğini Türkçe ücretsiz test edin. Ebeveyn anketi (5–10 dk), yapay zeka destekli kişiselleştirilmiş gelişim raporu. Kayıt gerekmez, 6–20 yaş için kalibre edilmiş.",
+    'Çocuğunuzun 24 VIA karakter özelliğini ücretsiz ve Türkçe test edin. 5–10 dakikalık ebeveyn anketi, kişisel gelişim raporu, kayıt gerekmez.',
   keywords: [
     'çocuk kişilik değerlendirmesi',
     'VIA güçlü yönler testi',

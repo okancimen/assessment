@@ -4,9 +4,9 @@ import Link from 'next/link'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'Staj Rehberi 2026: Nasıl Bulunur, Başvuru, Defteri, Sigortası — Eduentry',
+  title: { absolute: 'Staj Rehberi 2026: Başvuru, Defter ve Sigorta | Eduentry' },
   description:
-    'Staj nasıl bulunur? Lise ve üniversite öğrencileri için 2026 kapsamlı rehber: CV yazımı, mülakat hazırlığı, staj defteri, staj sigortası, yurtdışı staj ve sektöre özel ipuçları.',
+    'Staj nasıl bulunur? Lise ve üniversite öğrencileri için 2026 rehberi: CV, mülakat, staj defteri, staj sigortası ve yurtdışı staj.',
   keywords: [
     'staj nasıl bulunur',
     'staj rehberi',

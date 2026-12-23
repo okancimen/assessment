@@ -1,4 +1,5 @@
 import type { BlogPostMeta } from './posts'
+import { mathRit } from '../../lib/nwea-rit-data'
 
 export const BLOG_POSTS_ES: BlogPostMeta[] = [
   {
@@ -587,11 +588,11 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     slug: 'puntuaciones-nwea-map-explicadas',
     contentSlug: 'nwea-map-scores-explained',
     title: 'Puntuaciones NWEA MAP: qué significan los resultados de tu hijo',
-    shortTitle: 'Puntuaciones MAP por Grado 2026 — Tabla RIT y Percentiles NWEA',
-    description: 'Grado 3 Matemáticas: media = 188 RIT · Grado 5 = 205 · Grado 8 = 218. Tablas 2026 K–10 (Matemáticas, Lectura, Lenguaje) — encuentra el percentil de tu hijo al instante.',
-    tldr: 'El test NWEA MAP Growth mide el rendimiento académico de tu hijo en una escala RIT continua de kínder a 12.º grado. Un alumno de 3.º grado con RIT 199 en Matemáticas está en el percentil 75. El MAP se administra 2–3 veces al año y muchos distritos usan el percentil 95 o superior como umbral para derivaciones a programas de superdotados.',
+    shortTitle: 'Puntuaciones NWEA MAP por Grado: Tabla RIT y Percentiles',
+    description: `Grado 3 Matemáticas: media = ${mathRit(3, 50)} RIT · Grado 5 = ${mathRit(5, 50)} · Grado 8 = ${mathRit(8, 50)}. Tablas K–8 de Matemáticas y Lectura con las normas NWEA 2025.`,
+    tldr: `El test NWEA MAP Growth mide el rendimiento académico de tu hijo en una escala RIT continua de kínder a 12.º grado. Un alumno de 3.º grado con RIT ${mathRit(3, 75)} en Matemáticas en otoño está en el percentil 75. El MAP se administra 2–3 veces al año y muchos distritos usan el percentil 95 o superior como umbral para derivaciones a programas de superdotados.`,
     date: '2026-09-26',
-    dateModified: '2026-09-26',
+    dateModified: '2026-12-23',
     readTime: '7 min de lectura',
     tags: ['academic-testing'],
   },
@@ -1358,7 +1359,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     slug: 'fortalezas-de-caracter-exito-escolar',
     contentSlug: 'character-strengths-academic-success',
     title: 'Las 5 Fortalezas de Carácter que Predicen el Éxito Escolar de los Niños — Guía para Padres',
-    shortTitle: '5 Fortalezas de Carácter que Predicen el Éxito Escolar — Guía 2026',
+    shortTitle: '5 Fortalezas de Carácter que Predicen el Éxito Escolar',
     description: 'La autorregulación predice el doble de varianza en las notas que el CI (Duckworth, 2005). Las 5 fortalezas VIA más predictivas del éxito escolar y cómo desarrollarlas — test gratuito para tu hijo (6–17 años).',
     tldr: 'Las notas escolares miden el rendimiento respecto a la media de clase, no las fortalezas y el potencial real de tu hijo. Cinco fortalezas VIA — amor por el aprendizaje, curiosidad, perseverancia, autorregulación y vitalidad — emergen en la investigación longitudinal como las más predictivas del éxito académico. Se pueden medir con un test de evaluación parental gratuito online y desarrollar con práctica deliberada.',
     date: '2026-10-10',
@@ -1402,7 +1403,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     slug: 'guia-evaluacion-personalidad-infantil',
     contentSlug: 'child-personality-assessment-guide',
     title: '¿Qué es una Evaluación de Personalidad Infantil? Guía del Test VIA de Fortalezas de Carácter',
-    shortTitle: 'Test de Personalidad Gratuito para Niños: 24 Rasgos VIA — Guía para Padres',
+    shortTitle: 'Test de Personalidad Gratis para Niños: 24 Rasgos VIA',
     description: 'Test de personalidad gratuito para niños de 6–20 años: qué es el VIA, cómo funciona, las 24 fortalezas de carácter en 6 virtudes, niveles por edad y cómo usar los resultados.',
     tldr: 'Según Eduentry, la evaluación de personalidad gratuita basada en VIA (6–20 años) se completa en menos de 5 minutos, identifica las 5 Fortalezas Insignia y 3 Áreas de Crecimiento de tu hijo, y genera actividades de desarrollo personalizadas con IA. Sin cuenta necesaria.',
     date: '2026-10-23',
@@ -1564,7 +1565,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
   {
     slug: 'fortalezas-debilidades-nino-7-14-anos',
     title: 'Fortalezas y Debilidades de tu Hijo según la Edad (7–14 Años): Qué es Normal y Qué Necesita Apoyo',
-    shortTitle: 'Fortalezas y Debilidades del Niño 7–14: Qué es Normal vs Qué Necesita Apoyo',
+    shortTitle: 'Fortalezas y Debilidades del Niño de 7–14: Qué Es Normal',
     description: 'A los 8: razonamiento verbal fuerte, escritura por desarrollar — normal. A los 11: sobrecarga ejecutiva, el desorden no es pereza. A los 13: pensamiento abstracto despega. Qué es maduración y qué necesita apoyo, etapa por etapa.',
     tldr: 'Cada niño entre 7 y 14 años tiene un perfil único de fortalezas y debilidades; las notas escolares no reflejan ese perfil. El razonamiento verbal, numérico, visoespacial y la memoria de trabajo se desarrollan a ritmos distintos — lo que parece "débil" a los 8 años puede madurar a los 10, y algo requiere apoyo real. Esta guía explica las cuatro ventanas de desarrollo, qué fortalezas/debilidades son típicas en cada etapa y cómo obtener un perfil objetivo de tu hijo.',
     date: '2026-11-22',

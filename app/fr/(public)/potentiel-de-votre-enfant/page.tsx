@@ -5,9 +5,9 @@ const BASE_URL = 'https://eduentry.com'
 const REGISTER_URL = '/fr/evaluation-academique'
 
 export const metadata: Metadata = {
-  title: 'Statut cognitif de votre enfant : évaluation gratuite',
+  title: { absolute: 'Niveau cognitif de votre enfant : test gratuit | Eduentry' },
   description:
-    "Découvrez le vrai statut cognitif de votre enfant en moins d'une heure. Évaluation comparative gratuite selon PISA, SAT et GCSE — voyez où il se situe parmi ses pairs.",
+    "Découvrez le niveau cognitif de votre enfant en moins d'une heure. Évaluation gratuite selon PISA, SAT et GCSE, avec comparaison à ses pairs.",
   keywords: [
     'quel est le statut cognitif de mon enfant',
     'positionnement académique de mon enfant parmi ses pairs',

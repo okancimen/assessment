@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { US_CONTENT } from './content-us'
+import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit, readingRit } from '@/lib/nwea-rit-data'
 import CtaLink from '@/components/ui/CtaLink'
 
 const EdualistCtaTR = (
@@ -5767,7 +5768,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           MAP Growth&apos;un ürettiği puana RIT puanı (Rasch Birimi&apos;nin kısaltması) denir. Bu bir yüzde değildir ve sınıf düzeyine eşdeğer değildir. Anaokulundan 12. sınıfa kadar tüm K–12 müfredatını kapsayan eşit aralıklı bir ölçekteki konumdur.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Tipik bir anaokulu öğrencisi yıla Matematik RIT puanı yaklaşık 140–150 ile başlar. 5. sınıfın sonunda ortalama öğrenci yaklaşık 210–215 civarındadır. 10. sınıfın sonunda ortalama yaklaşık 220–225&apos;tir. Ölçek sürekli ve tutarlıdır: Matematikte 210 RIT puanı, ister 4. sınıf öğrencisine ister 2. sınıf öğrencisine ait olsun, her zaman aynı matematik bilgisi düzeyini ifade eder.
+          Tipik bir anaokulu öğrencisi yıla Matematik RIT puanı ortalama {mathRit('K', 50)} ile başlar. 5. sınıfın sonunda ortalama {mathRit(5, 50, 'spring')}, 10. sınıfın sonunda {mathRit(10, 50, 'spring')} olur. Ölçek sürekli ve tutarlıdır: Matematikte 210 RIT puanı, ister 4. sınıf öğrencisine ister 2. sınıf öğrencisine ait olsun, her zaman aynı matematik bilgisi düzeyini ifade eder.
         </p>
         <Callout>
           <strong className="text-indigo-900">RIT puanlarındaki temel içgörü:</strong> Ölçek tüm sınıflarda tutarlı olduğundan, bir çocuğun RIT puanını sınıf düzeyi normlarıyla doğrudan karşılaştırabilirsiniz — yalnızca sınıf düzeyinde olup olmadığını değil, ne kadar ileri ya da geride olduklarını da görebilirsiniz.
@@ -5777,7 +5778,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Sınıfa Göre RIT Puan Kıyaslamaları</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Aşağıdaki tablo, her sınıf yılının başındaki ABD öğrencileri için NWEA&apos;nın 2020 ulusal normlarını göstermektedir — ortalama RIT puanları ve güçlü performansın (yaklaşık 75. yüzdelik) ne olduğunu içerir. Belirli bir puanı kontrol etmek için{' '}
+          Aşağıdaki tablo, her sınıf yılının başındaki ABD öğrencileri için NWEA&apos;nın 2025 ulusal normlarını göstermektedir — ortalama RIT puanları ve güçlü performansın (yaklaşık 75. yüzdelik) ne olduğunu içerir. Belirli bir puanı kontrol etmek için{' '}
           <Link href="/tools/nwea-rit-calculator" className="text-indigo-600 hover:underline font-medium">interaktif NWEA RIT hesaplayıcımızı</Link> kullanabilirsiniz.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-4">
@@ -5793,15 +5794,15 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Anasınıfı (sonbahar)', '144', '154', '139', '150'],
-                ['1. Sınıf (sonbahar)', '163', '173', '158', '170'],
-                ['2. Sınıf (sonbahar)', '178', '188', '169', '181'],
-                ['3. Sınıf (sonbahar)', '188', '199', '177', '191'],
-                ['4. Sınıf (sonbahar)', '197', '208', '185', '199'],
-                ['5. Sınıf (sonbahar)', '205', '216', '191', '206'],
-                ['6. Sınıf (sonbahar)', '211', '222', '197', '212'],
-                ['7. Sınıf (sonbahar)', '215', '226', '201', '217'],
-                ['8. Sınıf (sonbahar)', '218', '229', '204', '220'],
+                ['Anasınıfı (sonbahar)', ...fallAverageAnd75thCells('K')],
+                ['1. Sınıf (sonbahar)', ...fallAverageAnd75thCells('1')],
+                ['2. Sınıf (sonbahar)', ...fallAverageAnd75thCells('2')],
+                ['3. Sınıf (sonbahar)', ...fallAverageAnd75thCells('3')],
+                ['4. Sınıf (sonbahar)', ...fallAverageAnd75thCells('4')],
+                ['5. Sınıf (sonbahar)', ...fallAverageAnd75thCells('5')],
+                ['6. Sınıf (sonbahar)', ...fallAverageAnd75thCells('6')],
+                ['7. Sınıf (sonbahar)', ...fallAverageAnd75thCells('7')],
+                ['8. Sınıf (sonbahar)', ...fallAverageAnd75thCells('8')],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
@@ -5813,7 +5814,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500">Kaynak: NWEA 2020 MAP Growth Öğrenci ve Okul Başarı Durumu ve Büyümesi için Normlar.</p>
+        <p className="text-sm text-gray-500">Kaynak: <a href={MAP_NORMS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="hover:underline">NWEA 2025 MAP Growth normları</a>.</p>
       </section>
 
       <section>
@@ -5838,10 +5839,10 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           MAP&apos;ın en değerli özelliklerinden biri büyüme takibidir. NWEA yalnızca durum için değil, büyüme için de normlar yayımlar. Matematikte sonbahara karşı ilkbaharda tipik RIT büyümesi:
         </p>
         <ul className="space-y-2 mb-4">
-          <Bullet><strong>Anasınıfı–2. Sınıf:</strong> yılda yaklaşık 10–12 RIT puan (erken okuma yazma ve sayı bilgisinde hızlı büyüme)</Bullet>
-          <Bullet><strong>3–5. Sınıf:</strong> yılda yaklaşık 6–8 RIT puan (içerik daha karmaşık hale geldikçe büyüme yavaşlar)</Bullet>
-          <Bullet><strong>6–8. Sınıf:</strong> yılda yaklaşık 3–5 RIT puan (ortaokul yıllarında büyüme önemli ölçüde yavaşlar)</Bullet>
-          <Bullet><strong>9–12. Sınıf:</strong> yılda yaklaşık 1–3 RIT puan (ileri öğrenciler için ölçeğin tavanına yakın)</Bullet>
+          <Bullet><strong>Anasınıfı–2. Sınıf:</strong> Matematikte güzden ilkbahara yaklaşık 15–17 RIT puan (erken okuma yazma ve sayı bilgisinde hızlı büyüme)</Bullet>
+          <Bullet><strong>3–5. Sınıf:</strong> yaklaşık 10–15 RIT puan (içerik daha karmaşık hale geldikçe büyüme yavaşlar)</Bullet>
+          <Bullet><strong>6–8. Sınıf:</strong> yaklaşık 7–10 RIT puan (ortaokul yıllarında büyüme önemli ölçüde yavaşlar)</Bullet>
+          <Bullet><strong>9–12. Sınıf:</strong> yaklaşık 3–5 RIT puan (ileri öğrenciler için ölçeğin tavanına yakın)</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           Bu tipik normlardan daha fazla büyüyen bir çocuk — ortalama 7 iken Matematikte 12 RIT puan kazanan — hızlandırılmış büyüme göstermektedir. Normal 7 iken yılda yalnızca 2 RIT puan kazanan bir çocuk, mutlak puanı sınıf düzeyi ortalamasının üzerinde olsa bile o deste ek destek ihtiyacı içinde olabilir.
@@ -7597,7 +7598,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
   'map-testi-nedir': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        <strong>MAP testi (NWEA MAP Growth)</strong>, öğrencinin gerçek akademik düzeyini ölçen adaptif bir sınavdır: her soru bir önceki yanıta göre ayarlanır, sonuç 100–300 arası bir RIT puanıyla ifade edilir. Tipik değerler: 5. sınıf mat RIT 208, okuma 196; 10. sınıf mat 232, okuma 220. Çocuğunuzun okulu MAP yaptırıyor ve puanı anlamlandırmak istiyorsanız — ya da MAP, PISA ve CAT4 arasındaki farkı merak ediyorsanız — bu rehber her iki soruyu da yanıtlar.
+        <strong>MAP testi (NWEA MAP Growth)</strong>, öğrencinin gerçek akademik düzeyini ölçen adaptif bir sınavdır: her soru bir önceki yanıta göre ayarlanır, sonuç 100–300 arası bir RIT puanıyla ifade edilir. Güz dönemi ortalamaları: 5. sınıf mat RIT {mathRit(5, 50)}, okuma {readingRit(5, 50)}; 10. sınıf mat {mathRit(10, 50)}, okuma {readingRit(10, 50)}. Çocuğunuzun okulu MAP yaptırıyor ve puanı anlamlandırmak istiyorsanız — ya da MAP, PISA ve CAT4 arasındaki farkı merak ediyorsanız — bu rehber her iki soruyu da yanıtlar.
       </p>
 
       <section>
@@ -7628,11 +7629,11 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
               </tr>
             </thead>
             <tbody>
-              <tr><td className="border border-gray-200 px-4 py-2">1. Sınıf</td><td className="border border-gray-200 px-4 py-2">~163</td><td className="border border-gray-200 px-4 py-2">~152</td></tr>
-              <tr className="bg-gray-50"><td className="border border-gray-200 px-4 py-2">3. Sınıf</td><td className="border border-gray-200 px-4 py-2">~188</td><td className="border border-gray-200 px-4 py-2">~176</td></tr>
-              <tr><td className="border border-gray-200 px-4 py-2">5. Sınıf</td><td className="border border-gray-200 px-4 py-2">~208</td><td className="border border-gray-200 px-4 py-2">~196</td></tr>
-              <tr className="bg-gray-50"><td className="border border-gray-200 px-4 py-2">8. Sınıf</td><td className="border border-gray-200 px-4 py-2">~224</td><td className="border border-gray-200 px-4 py-2">~214</td></tr>
-              <tr><td className="border border-gray-200 px-4 py-2">10. Sınıf</td><td className="border border-gray-200 px-4 py-2">~232</td><td className="border border-gray-200 px-4 py-2">~220</td></tr>
+              <tr><td className="border border-gray-200 px-4 py-2">1. Sınıf</td><td className="border border-gray-200 px-4 py-2">{mathRit(1, 50)}</td><td className="border border-gray-200 px-4 py-2">{readingRit(1, 50)}</td></tr>
+              <tr className="bg-gray-50"><td className="border border-gray-200 px-4 py-2">3. Sınıf</td><td className="border border-gray-200 px-4 py-2">{mathRit(3, 50)}</td><td className="border border-gray-200 px-4 py-2">{readingRit(3, 50)}</td></tr>
+              <tr><td className="border border-gray-200 px-4 py-2">5. Sınıf</td><td className="border border-gray-200 px-4 py-2">{mathRit(5, 50)}</td><td className="border border-gray-200 px-4 py-2">{readingRit(5, 50)}</td></tr>
+              <tr className="bg-gray-50"><td className="border border-gray-200 px-4 py-2">8. Sınıf</td><td className="border border-gray-200 px-4 py-2">{mathRit(8, 50)}</td><td className="border border-gray-200 px-4 py-2">{readingRit(8, 50)}</td></tr>
+              <tr><td className="border border-gray-200 px-4 py-2">10. Sınıf</td><td className="border border-gray-200 px-4 py-2">{mathRit(10, 50)}</td><td className="border border-gray-200 px-4 py-2">{readingRit(10, 50)}</td></tr>
             </tbody>
           </table>
         </div>
@@ -7682,7 +7683,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <li>NWEA ile kurumsal anlaşması olan bazı büyük özel okullar</li>
         </ul>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Çocuğunuzun okulu MAP uygulaması yapıyorsa, sonuçları ebeveyn portalı üzerinden görüntüleyebilirsiniz. NWEA, her norm tablosunu yayımladığında (en son 2020 normları, 2024&apos;te güncellendi) puan karşılaştırmaları otomatik olarak yenilenir.
+          Çocuğunuzun okulu MAP uygulaması yapıyorsa, sonuçları ebeveyn portalı üzerinden görüntüleyebilirsiniz. NWEA, her norm tablosunu yayımladığında (en son 2025 normları) puan karşılaştırmaları otomatik olarak yenilenir.
         </p>
       </section>
 
@@ -8147,14 +8148,14 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['1. sınıf', 'RIT 163', 'RIT 173', 'RIT 182'],
-                ['2. sınıf', 'RIT 177', 'RIT 187', 'RIT 196'],
-                ['3. sınıf', 'RIT 188', 'RIT 199', 'RIT 208'],
-                ['4. sınıf', 'RIT 197', 'RIT 208', 'RIT 217'],
-                ['5. sınıf', 'RIT 205', 'RIT 216', 'RIT 225'],
-                ['6. sınıf', 'RIT 212', 'RIT 223', 'RIT 232'],
-                ['7. sınıf', 'RIT 217', 'RIT 228', 'RIT 237'],
-                ['8. sınıf', 'RIT 220', 'RIT 232', 'RIT 242'],
+                ['1. sınıf', `RIT ${mathRit(1, 50)}`, `RIT ${mathRit(1, 75)}`, `RIT ${mathRit(1, 90)}`],
+                ['2. sınıf', `RIT ${mathRit(2, 50)}`, `RIT ${mathRit(2, 75)}`, `RIT ${mathRit(2, 90)}`],
+                ['3. sınıf', `RIT ${mathRit(3, 50)}`, `RIT ${mathRit(3, 75)}`, `RIT ${mathRit(3, 90)}`],
+                ['4. sınıf', `RIT ${mathRit(4, 50)}`, `RIT ${mathRit(4, 75)}`, `RIT ${mathRit(4, 90)}`],
+                ['5. sınıf', `RIT ${mathRit(5, 50)}`, `RIT ${mathRit(5, 75)}`, `RIT ${mathRit(5, 90)}`],
+                ['6. sınıf', `RIT ${mathRit(6, 50)}`, `RIT ${mathRit(6, 75)}`, `RIT ${mathRit(6, 90)}`],
+                ['7. sınıf', `RIT ${mathRit(7, 50)}`, `RIT ${mathRit(7, 75)}`, `RIT ${mathRit(7, 90)}`],
+                ['8. sınıf', `RIT ${mathRit(8, 50)}`, `RIT ${mathRit(8, 75)}`, `RIT ${mathRit(8, 90)}`],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900 text-xs">{row[0]}</td>
@@ -8167,7 +8168,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-sm text-gray-500 mb-4">
-          Kaynak: NWEA 2020 Norm Çalışması. MAP ABD normlarına dayanır; uluslararası karşılaştırma
+          Kaynak: NWEA 2025 MAP Growth normları. MAP ABD normlarına dayanır; uluslararası karşılaştırma
           için{' '}
           <Link href="/tr/blog/map-puani-global-karsilastirma" className="text-indigo-600 hover:underline">
             MAP puanı küresel kıyaslama rehberimize
@@ -8190,12 +8191,12 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['3. sınıf', 'RIT 177', 'RIT 191', 'RIT 202'],
-                ['4. sınıf', 'RIT 185', 'RIT 199', 'RIT 210'],
-                ['5. sınıf', 'RIT 192', 'RIT 206', 'RIT 217'],
-                ['6. sınıf', 'RIT 198', 'RIT 213', 'RIT 223'],
-                ['7. sınıf', 'RIT 203', 'RIT 217', 'RIT 228'],
-                ['8. sınıf', 'RIT 207', 'RIT 222', 'RIT 232'],
+                ['3. sınıf', `RIT ${readingRit(3, 50)}`, `RIT ${readingRit(3, 75)}`, `RIT ${readingRit(3, 90)}`],
+                ['4. sınıf', `RIT ${readingRit(4, 50)}`, `RIT ${readingRit(4, 75)}`, `RIT ${readingRit(4, 90)}`],
+                ['5. sınıf', `RIT ${readingRit(5, 50)}`, `RIT ${readingRit(5, 75)}`, `RIT ${readingRit(5, 90)}`],
+                ['6. sınıf', `RIT ${readingRit(6, 50)}`, `RIT ${readingRit(6, 75)}`, `RIT ${readingRit(6, 90)}`],
+                ['7. sınıf', `RIT ${readingRit(7, 50)}`, `RIT ${readingRit(7, 75)}`, `RIT ${readingRit(7, 90)}`],
+                ['8. sınıf', `RIT ${readingRit(8, 50)}`, `RIT ${readingRit(8, 75)}`, `RIT ${readingRit(8, 90)}`],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900 text-xs">{row[0]}</td>
@@ -8287,7 +8288,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="space-y-4">
           {[
             ['Çocuğumun sınıf düzeyinde olup olmadığını nasıl öğrenirim?', 'En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir. Okulunuz NWEA MAP kullanıyorsa Aile Raporu\'nu isteyin. Bağımsız kontrol için Eduentry\'nin ücretsiz değerlendirmesi anlık uluslararası yüzdelik dilim sağlar.'],
-            ['MAP RIT puanı ve sınıf düzeyi nasıl ilişkilidir?', 'Sınıf düzeyi = ulusal 25.–75. yüzdelik dilim arasında puan. 3. sınıf için bu aralık Matematik\'te yaklaşık RIT 180–199\'dur. 25. yüzdelik dilimin altı genellikle müdahaleyi tetikler.'],
+            ['MAP RIT puanı ve sınıf düzeyi nasıl ilişkilidir?', `Sınıf düzeyi = ulusal 25.–75. yüzdelik dilim arasında puan. 3. sınıfta güz döneminde bu aralık Matematikte RIT ${mathRit(3, 25)}–${mathRit(3, 75)}. 25. yüzdelik dilimin altı genellikle müdahaleyi tetikler.`],
             ['Okul notları güvenilir bir kıyaslama mıdır?', 'Hayır. Okul notları okul içi standartları yansıtır, ulusal normları değil. Çocuğunuz A alırken ulusal 40. yüzdelik dilimde olabilir — veya tam tersi.'],
           ].map(([q, a]) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -8421,11 +8422,11 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['RIT 195', '25.', '~18.'],
-                ['RIT 205', '50.', '~43.'],
-                ['RIT 216', '75.', '~62.'],
-                ['RIT 225', '90.', '~75.'],
-                ['RIT 230+', '95.+', '~85.+'],
+                [`RIT ${mathRit(5, 25)}`, '25.', '~18.'],
+                [`RIT ${mathRit(5, 50)}`, '50.', '~43.'],
+                [`RIT ${mathRit(5, 75)}`, '75.', '~62.'],
+                [`RIT ${mathRit(5, 90)}`, '90.', '~75.'],
+                [`RIT ${mathRit(5, 95)}+`, '95.+', '~85.+'],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-mono text-gray-900 text-xs">{row[0]}</td>
@@ -8458,7 +8459,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           {[
             ['MAP ABD dışında kullanılıyor mu?', 'MAP bazı uluslararası okullarda kullanılır, ancak normları yalnızca ABD öğrencileridir. Yüzdelik dilim sıralaması küresel bir sıralama değil, ABD ulusal akranlarına göre bir sıralamalardır.'],
             ['Türkiye PISA 2022\'de Matematik\'te kaçıncı sıradadır?', 'Türkiye 453 puanla OECD ülkeleri arasında ortanın altında yer almaktadır. OECD ortalaması 472\'dir. Singapur 575 ile liderdir.'],
-            ['Çocuğum hangi MAP puanıyla uluslararası ölçekte rekabetçi sayılır?', '5. sınıf Matematik için ABD 95. yüzdelik dilimi (RIT ≈ 230+) küresel ölçekte gerçek anlamda rekabetçidir. 90. yüzdelik dilim (RIT ≈ 225) ise yaklaşık küresel 75. yüzdelik dilime karşılık gelir.'],
+            ['Çocuğum hangi MAP puanıyla uluslararası ölçekte rekabetçi sayılır?', `5. sınıf Matematik için ABD 95. yüzdelik dilimi (RIT ${mathRit(5, 95)}+) küresel ölçekte gerçek anlamda rekabetçidir. 90. yüzdelik dilim (RIT ${mathRit(5, 90)}) ise yaklaşık küresel 75. yüzdelik dilime karşılık gelir.`],
           ].map(([q, a]) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
               <p className="font-semibold text-gray-900 mb-2 text-sm">{q}</p>
@@ -8951,8 +8952,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       </p>
       <Callout>
         <strong>Hızlı kılavuz:</strong> 9 yaşı genellikle 3.–4. sınıf aralığına karşılık gelir.
-        MAP Matematik ulusal ortalaması 3. sınıfta RIT 188, 4. sınıfta RIT 197&apos;dir.
-        90. yüzdelik dilim (üstün zekâ sevk eşiği) 3. sınıfta RIT 208+, 4. sınıfta RIT 217+&apos;dır.
+        MAP Matematik ulusal ortalaması güz döneminde 3. sınıfta RIT {mathRit(3, 50)}, 4. sınıfta RIT {mathRit(4, 50)} düzeyindedir.
+        90. yüzdelik dilim (üstün zekâ sevk eşiği) 3. sınıfta RIT {mathRit(3, 90)}+, 4. sınıfta RIT {mathRit(4, 90)}+ düzeyindedir.
       </Callout>
 
       <section>
@@ -8970,9 +8971,9 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <tbody className="divide-y divide-gray-50">
               {[
                 ['25. yüzdelik dilim altı', 'RIT < 180', 'RIT < 189', 'Müdahale desteği değerlendirin'],
-                ['Ortalama (50. yüzdelik dilim)', 'RIT 188', 'RIT 197', 'Sınıf düzeyinde'],
-                ['Güçlü (75. yüzdelik dilim)', 'RIT 199', 'RIT 208', 'Sınıf düzeyinin üzerinde'],
-                ['Üstün zekâ aralığı (90. yüzdelik dilim)', 'RIT 208+', 'RIT 217+', 'Üstün zekâ sevkini değerlendirin'],
+                ['Ortalama (50. yüzdelik dilim)', `RIT ${mathRit(3, 50)}`, `RIT ${mathRit(4, 50)}`, 'Sınıf düzeyinde'],
+                ['Güçlü (75. yüzdelik dilim)', `RIT ${mathRit(3, 75)}`, `RIT ${mathRit(4, 75)}`, 'Sınıf düzeyinin üzerinde'],
+                ['Üstün zekâ aralığı (90. yüzdelik dilim)', `RIT ${mathRit(3, 90)}+`, `RIT ${mathRit(4, 90)}+`, 'Üstün zekâ sevkini değerlendirin'],
               ].map((row) => (
                 <tr key={row[0]} className={`hover:bg-gray-50/50 ${row[0].includes('90.') ? 'bg-indigo-50/40' : ''}`}>
                   <td className="p-4 font-semibold text-gray-900 text-xs">{row[0]}</td>
@@ -9000,10 +9001,10 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['25. yüzdelik dilim altı', 'RIT < 167', 'RIT < 175', '~400L altı'],
-                ['Ortalama (50. yüzdelik dilim)', 'RIT 177', 'RIT 185', '~650–800L'],
-                ['Güçlü (75. yüzdelik dilim)', 'RIT 191', 'RIT 199', '~900–1000L'],
-                ['Üstün zekâ aralığı (90. yüzdelik dilim)', 'RIT 202+', 'RIT 210+', '~1100L+'],
+                ['25. yüzdelik dilim altı', `RIT < ${readingRit(3, 25)}`, `RIT < ${readingRit(4, 25)}`, '~400L altı'],
+                ['Ortalama (50. yüzdelik dilim)', `RIT ${readingRit(3, 50)}`, `RIT ${readingRit(4, 50)}`, '~650–800L'],
+                ['Güçlü (75. yüzdelik dilim)', `RIT ${readingRit(3, 75)}`, `RIT ${readingRit(4, 75)}`, '~900–1000L'],
+                ['Üstün zekâ aralığı (90. yüzdelik dilim)', `RIT ${readingRit(3, 90)}+`, `RIT ${readingRit(4, 90)}+`, '~1100L+'],
               ].map((row) => (
                 <tr key={row[0]} className={`hover:bg-gray-50/50 ${row[0].includes('90.') ? 'bg-indigo-50/40' : ''}`}>
                   <td className="p-4 font-semibold text-gray-900 text-xs">{row[0]}</td>
@@ -9084,7 +9085,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Sık Sorulan Sorular</h2>
         <div className="space-y-4">
           {[
-            ['9 yaşında hangi MAP puanı iyi sayılır?', '3. sınıf için Matematik RIT 188 ortalama; 199 güçlü (75. yüzdelik dilim); 208+ üstün zekâ aralığı (90. yüzdelik dilim). Okuma için: 177 ortalama; 191 güçlü; 202+ üstün zekâ aralığı.'],
+            ['9 yaşında hangi MAP puanı iyi sayılır?', `3. sınıf (güz) için Matematik RIT ${mathRit(3, 50)} ortalama; ${mathRit(3, 75)} güçlü (75. yüzdelik dilim); ${mathRit(3, 90)}+ üstün zekâ aralığı (90. yüzdelik dilim). Okuma için: ${readingRit(3, 50)} ortalama; ${readingRit(3, 75)} güçlü; ${readingRit(3, 90)}+ üstün zekâ aralığı.`],
             ['9 yaşında hangi okuma düzeyi beklenir?', 'Sınıf düzeyindeki 9 yaşlı çocuklar yaklaşık Lexile 500–900L düzeyinde kitap okumalıdır. 90. yüzdelik dilimde olanlar 1100L+ okuyabilir — bu ortaokul üstü veya lise düzeyine karşılık gelir.'],
             ['9 yaşındaki çocuğum üstün zekâlı mı diye nasıl anlarım?', 'MAP puanlarının sürekli 90. yüzdelik dilimin üzerinde olması, öğretmen geri bildirimi ve erken gelişimsel belirtiler (erken okuma, ileri matematik) başvuruyu destekleyen göstergelerdir. Formal tanımlama okul veya özel değerlendirme gerektirir.'],
           ].map(([q, a]) => (

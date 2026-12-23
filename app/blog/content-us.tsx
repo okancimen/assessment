@@ -1,6 +1,12 @@
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
 import { Bullet, Callout, Check, Cross } from './blog-components'
+import { MapGrowthTable, MapNormsBySeason, MapNormsSource, MapScoreTable } from '@/components/tools/MapNormsTables'
+import { mathRit, ordinal, percentileOf, readingRit } from '@/lib/nwea-rit-data'
+
+const GRADES_1_TO_8 = ['1', '2', '3', '4', '5', '6', '7', '8']
+/** "174–195": the 25th to 75th percentile range in fall */
+const onLevel = (rit: typeof mathRit, grade: string) => `${rit(grade, 25)}–${rit(grade, 75)}`
 
 export const US_CONTENT: Record<string, React.ReactNode> = {
 
@@ -242,8 +248,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           12th grade.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A typical kindergartner begins the year with a Math RIT score around 140–150. By the start
-          of 5th grade, the national average is 205. By 10th grade, the average is around 221. The scale
+          The average kindergartner begins the year with a Math RIT score of {mathRit('K', 50)}. By the start
+          of 5th grade, the national average is {mathRit(5, 50)}. By 10th grade, it is {mathRit(10, 50)}. The scale
           is continuous and consistent: a RIT score of 210 in Math means exactly the same level of
           mathematical knowledge whether it belongs to a 4th grader or a 2nd grader.
         </p>
@@ -251,143 +257,35 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           <strong className="text-indigo-900">The key insight about RIT scores:</strong> Because the scale
           is consistent across all grades, you can directly compare a child&apos;s RIT score to grade-level
           norms — and see not just whether they are at grade level, but how far ahead or behind. A 3rd grader
-          with a Math RIT of 220 is performing at a level typical of 6th or 7th graders. A 6th grader with a
-          Math RIT of 188 is performing at a level more typical of 3rd graders.
+          with a Math RIT of 220 is performing at a level typical of 7th or 8th graders. A 6th grader with a
+          Math RIT of 188 is performing at a level more typical of 3rd or 4th graders.
         </Callout>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Math RIT Score Chart by Grade Level (2026)</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          The table below shows fall RIT score benchmarks for Math from the NWEA 2020 national norming study — the most recently published national norms, which remain the current reference for the 2025–26 school year. The columns show the 25th, 50th (national average), 75th, and 90th percentiles.
+          The tables below show Math RIT benchmarks for fall, winter and spring from the NWEA 2025 norms, the current national reference.
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade (fall)</th>
-                <th className="text-center p-3 font-semibold text-gray-500">25th %ile</th>
-                <th className="text-center p-3 font-semibold text-gray-700">50th %ile (avg)</th>
-                <th className="text-center p-3 font-semibold text-indigo-700">75th %ile</th>
-                <th className="text-center p-3 font-semibold text-purple-700">90th %ile</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '137', '144', '154', '162'],
-                ['Grade 1', '155', '163', '173', '181'],
-                ['Grade 2', '170', '178', '188', '196'],
-                ['Grade 3', '180', '188', '199', '208'],
-                ['Grade 4', '190', '197', '208', '217'],
-                ['Grade 5', '197', '205', '216', '225'],
-                ['Grade 6', '203', '211', '222', '231'],
-                ['Grade 7', '207', '215', '226', '235'],
-                ['Grade 8', '211', '218', '229', '238'],
-                ['Grade 9', '212', '220', '231', '240'],
-                ['Grade 10', '213', '221', '232', '241'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-500">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-700 font-medium">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
-                  <td className="p-3 text-center text-purple-600 font-medium">{row[4]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-sm text-gray-500 mb-2">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth (most recently published national norms).</p>
+        <MapNormsBySeason subject="math" />
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Reading RIT Score Chart by Grade Level (2026)</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Fall Reading RIT benchmarks using the same NWEA 2020 national norms. Reading growth is faster in the early grades and slows considerably after Grade 6.
+          Reading growth is fastest in the early grades and slows considerably after Grade 5.
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade (fall)</th>
-                <th className="text-center p-3 font-semibold text-gray-500">25th %ile</th>
-                <th className="text-center p-3 font-semibold text-gray-700">50th %ile (avg)</th>
-                <th className="text-center p-3 font-semibold text-indigo-700">75th %ile</th>
-                <th className="text-center p-3 font-semibold text-purple-700">90th %ile</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '131', '139', '150', '160'],
-                ['Grade 1', '149', '158', '170', '180'],
-                ['Grade 2', '160', '169', '181', '192'],
-                ['Grade 3', '167', '177', '191', '202'],
-                ['Grade 4', '175', '185', '199', '210'],
-                ['Grade 5', '181', '191', '206', '217'],
-                ['Grade 6', '186', '197', '212', '223'],
-                ['Grade 7', '190', '201', '217', '228'],
-                ['Grade 8', '193', '204', '220', '232'],
-                ['Grade 9', '195', '207', '222', '234'],
-                ['Grade 10', '196', '210', '225', '236'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-500">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-700 font-medium">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
-                  <td className="p-3 text-center text-purple-600 font-medium">{row[4]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-sm text-gray-500">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+        <MapNormsBySeason subject="reading" />
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Language Usage RIT Score Chart by Grade Level (2025–26)</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Language Usage RIT Score Chart by Grade Level (2026)</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Language Usage measures grammar, punctuation, sentence structure, and writing conventions — the mechanics of written English. These fall benchmarks are drawn from the NWEA 2020 national norms and apply to 2025–26.
+          Language Usage measures grammar, punctuation, sentence structure, and writing conventions: the mechanics of written English. NWEA publishes norms for Grades 2 to 11.
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade (fall)</th>
-                <th className="text-center p-3 font-semibold text-gray-500">25th %ile</th>
-                <th className="text-center p-3 font-semibold text-gray-700">50th %ile (avg)</th>
-                <th className="text-center p-3 font-semibold text-indigo-700">75th %ile</th>
-                <th className="text-center p-3 font-semibold text-purple-700">90th %ile</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '128', '139', '151', '161'],
-                ['Grade 1', '147', '157', '167', '176'],
-                ['Grade 2', '160', '169', '178', '187'],
-                ['Grade 3', '170', '179', '188', '196'],
-                ['Grade 4', '178', '187', '196', '204'],
-                ['Grade 5', '184', '193', '202', '210'],
-                ['Grade 6', '190', '198', '206', '213'],
-                ['Grade 7', '193', '201', '209', '216'],
-                ['Grade 8', '195', '204', '213', '221'],
-                ['Grade 9', '198', '207', '216', '224'],
-                ['Grade 10', '200', '209', '218', '226'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-500">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-700 font-medium">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
-                  <td className="p-3 text-center text-purple-600 font-medium">{row[4]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-sm text-gray-500 mb-3">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+        <MapNormsBySeason subject="language" />
         <p className="text-sm text-gray-600 leading-relaxed bg-amber-50 border border-amber-100 rounded-lg p-4">
-          <strong className="text-amber-900">Note:</strong> Language Usage scores tend to track 5–10 RIT points below Reading scores at most grades. If your child scores significantly below grade average in Language Usage but at or above average in Reading, targeted practice in grammar and punctuation conventions — rather than general reading — is the most efficient intervention.
+          <strong className="text-amber-900">Note:</strong> Average Language Usage scores sit within a few RIT points of Reading in every grade. If your child scores well below average in Language Usage but at or above average in Reading, targeted practice in grammar and punctuation is more efficient than general reading.
         </p>
       </section>
 
@@ -410,39 +308,39 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           {[
             {
               grade: 'Grade 3 (fall)',
-              math: { avg: 188, strong: 199, gifted: 208 },
-              reading: { avg: 177, strong: 191, gifted: 202 },
-              note: 'Grade 3 is the first year most districts use MAP for formal benchmarking. A Math score above 208 (≈90th percentile) is typically enough to trigger a gifted referral.',
+              math: { avg: mathRit(3, 50), strong: mathRit(3, 75), gifted: mathRit(3, 90) },
+              reading: { avg: readingRit(3, 50), strong: readingRit(3, 75), gifted: readingRit(3, 90) },
+              note: `Grade 3 is the first year most districts use MAP for formal benchmarking. A Math score of ${mathRit(3, 90)} (90th percentile) is typically enough to trigger a gifted referral.`,
             },
             {
               grade: 'Grade 4 (fall)',
-              math: { avg: 197, strong: 208, gifted: 217 },
-              reading: { avg: 185, strong: 199, gifted: 210 },
-              note: 'A Reading score above 210 (≈90th percentile) in Grade 4 is an early indicator of strong reading comprehension. Most gifted programs look for 90th–95th percentile.',
+              math: { avg: mathRit(4, 50), strong: mathRit(4, 75), gifted: mathRit(4, 90) },
+              reading: { avg: readingRit(4, 50), strong: readingRit(4, 75), gifted: readingRit(4, 90) },
+              note: `A Reading score of ${readingRit(4, 90)} (90th percentile) in Grade 4 is an early indicator of strong reading comprehension. Most gifted programs look for the 90th–95th percentile.`,
             },
             {
               grade: 'Grade 5 (fall)',
-              math: { avg: 205, strong: 216, gifted: 225 },
-              reading: { avg: 191, strong: 206, gifted: 217 },
-              note: 'By Grade 5, MAP scores begin to inform middle school course placements in many districts. A Math score of 225+ places a student at approximately the 90th percentile.',
+              math: { avg: mathRit(5, 50), strong: mathRit(5, 75), gifted: mathRit(5, 90) },
+              reading: { avg: readingRit(5, 50), strong: readingRit(5, 75), gifted: readingRit(5, 90) },
+              note: `By Grade 5, MAP scores begin to inform middle school course placements in many districts. A Math score of ${mathRit(5, 90)} is at the 90th percentile.`,
             },
             {
               grade: 'Grade 6 (fall)',
-              math: { avg: 211, strong: 222, gifted: 231 },
-              reading: { avg: 197, strong: 212, gifted: 223 },
-              note: 'Grade 6 is a pivotal year for Math acceleration. A score of 231+ (90th percentile) often qualifies students for pre-Algebra or Algebra 1 acceleration.',
+              math: { avg: mathRit(6, 50), strong: mathRit(6, 75), gifted: mathRit(6, 90) },
+              reading: { avg: readingRit(6, 50), strong: readingRit(6, 75), gifted: readingRit(6, 90) },
+              note: `Grade 6 is a pivotal year for Math acceleration. A score of ${mathRit(6, 90)}+ (90th percentile) often qualifies students for pre-Algebra or Algebra 1 acceleration.`,
             },
             {
               grade: 'Grade 7 (fall)',
-              math: { avg: 215, strong: 226, gifted: 235 },
-              reading: { avg: 201, strong: 217, gifted: 228 },
-              note: 'Growth slows in middle school — gaining 3–5 RIT points from fall to spring is typical. A student growing faster than this is pulling ahead of peers.',
+              math: { avg: mathRit(7, 50), strong: mathRit(7, 75), gifted: mathRit(7, 90) },
+              reading: { avg: readingRit(7, 50), strong: readingRit(7, 75), gifted: readingRit(7, 90) },
+              note: 'Growth slows in middle school. The average fall-to-spring gain is about 7 RIT points in Math and 2 in Reading. A student growing faster than this is pulling ahead of peers.',
             },
             {
               grade: 'Grade 8 (fall)',
-              math: { avg: 218, strong: 229, gifted: 238 },
-              reading: { avg: 204, strong: 220, gifted: 232 },
-              note: 'Grade 8 MAP scores correlate strongly with high school course readiness and SAT/ACT trajectory. A Math score of 238+ (90th percentile) indicates strong algebra readiness.',
+              math: { avg: mathRit(8, 50), strong: mathRit(8, 75), gifted: mathRit(8, 90) },
+              reading: { avg: readingRit(8, 50), strong: readingRit(8, 75), gifted: readingRit(8, 90) },
+              note: `Grade 8 MAP scores correlate strongly with high school course readiness and SAT/ACT trajectory. A Math score of ${mathRit(8, 90)}+ (90th percentile) indicates strong algebra readiness.`,
             },
           ].map(({ grade, math, reading, note }) => (
             <div key={grade} className="border border-gray-100 rounded-xl p-5">
@@ -486,8 +384,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <p className="text-gray-700 leading-relaxed mb-4">
           The <strong>percentile</strong> is a relative measure — it compares your child&apos;s
           RIT score to the national norm group for students in the same grade at the same point
-          in the school year. A child in 5th grade with a Math RIT of 220 is at approximately
-          the 84th percentile for 5th graders nationally.
+          in the school year. A child in 5th grade with a fall Math RIT of 220 is at
+          the {ordinal(percentileOf('math', 5, 220))} percentile for 5th graders nationally.
         </p>
         <p className="text-gray-700 leading-relaxed">
           Both are useful, but for different questions. Use the RIT to understand the level of
@@ -514,17 +412,16 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           Typical Math RIT growth from fall to spring:
         </p>
         <ul className="space-y-2 mb-4">
-          <Bullet><strong>Kindergarten:</strong> approximately 11–13 RIT points (the fastest growth period — foundational numeracy develops rapidly)</Bullet>
-          <Bullet><strong>Grades 1–2:</strong> approximately 9–11 RIT points per year (continued rapid growth in early literacy and number sense)</Bullet>
-          <Bullet><strong>Grades 3–5:</strong> approximately 5–8 RIT points per year (growth slows as content becomes more complex)</Bullet>
-          <Bullet><strong>Grades 6–8:</strong> approximately 2–4 RIT points per year (growth slows significantly in middle school)</Bullet>
-          <Bullet><strong>Grades 9–12:</strong> approximately 1–2 RIT points per year (near the upper range of the scale for many students)</Bullet>
+          <Bullet><strong>Kindergarten to Grade 3:</strong> about 15–17 RIT points (the fastest growth period)</Bullet>
+          <Bullet><strong>Grades 4–6:</strong> about 10–13 RIT points (growth slows as content becomes more complex)</Bullet>
+          <Bullet><strong>Grades 7–8:</strong> about 7 RIT points</Bullet>
+          <Bullet><strong>Grades 9–12:</strong> about 3–5 RIT points</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A child who grows more than these typical norms is accelerating relative to peers. A child who gains only 1–2 RIT points in a year when 6 is typical may need additional support in that subject, even if their absolute score is still above the grade-level average.
+          A child who grows more than these typical norms is accelerating relative to peers. A child who gains only 2 RIT points in Math in a year when 10 is typical may need additional support in that subject, even if their absolute score is still above the grade-level average.
         </p>
         <Callout color="amber">
-          <strong className="text-amber-800">Growth matters as much as status:</strong> A Grade 4 student at the 60th percentile who gains 12 RIT points in a year (well above typical) is on a stronger trajectory than a student at the 80th percentile who gains only 2 RIT points. The growth score predicts future performance as powerfully as the current score.
+          <strong className="text-amber-800">Growth matters as much as status:</strong> A Grade 4 student at the 60th percentile who gains 18 RIT points in Math in a year (well above the typical 13) is on a stronger trajectory than a student at the 80th percentile who gains only 2 RIT points. The growth score predicts future performance as powerfully as the current score.
         </Callout>
       </section>
 
@@ -615,11 +512,11 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'What MAP score is needed for gifted programs?',
-              a: 'Most districts that use MAP as part of gifted identification look for scores at or above the 90th percentile (or sometimes 95th percentile) for the student\'s grade. Using the tables above: in Grade 4, a Math RIT of 217 or higher (90th percentile) is typically enough to trigger a gifted referral. In Grade 5, Reading RIT 217 or higher meets the same threshold. Check your specific district\'s policy — thresholds vary significantly by state and district.',
+              a: `Most districts that use MAP as part of gifted identification look for scores at or above the 90th percentile (or sometimes 95th percentile) for the student\'s grade. Using the tables above: in fall of Grade 4, a Math RIT of ${mathRit(4, 90)} or higher (90th percentile) is typically enough to trigger a gifted referral. In Grade 5, a Reading RIT of ${readingRit(5, 90)} or higher meets the same threshold. Check your specific district\'s policy — thresholds vary significantly by state and district.`,
             },
             {
               q: 'What does a MAP RIT score of 220 mean?',
-              a: 'It depends on the grade. A Math RIT of 220 for a Grade 3 student is extraordinary — approximately the 99th percentile, equivalent to Grade 7–8 performance. For a Grade 7 student, RIT 220 is just above average (approximately the 55th percentile). For a Grade 9 student, it is below average. Always compare a RIT score to the grade-level norms in the tables above to determine what it means in context.',
+              a: 'It depends on the grade. A Math RIT of 220 for a Grade 3 student is extraordinary — approximately the 99th percentile, equivalent to Grade 7–8 performance. For a Grade 7 student, RIT 220 is just above average (approximately the 56th percentile). For a Grade 9 student, it is below average. Always compare a RIT score to the grade-level norms in the tables above to determine what it means in context.',
             },
             {
               q: 'How often is the NWEA MAP test given?',
@@ -627,7 +524,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'How do MAP scores relate to ACT and SAT scores?',
-              a: 'NWEA publishes linking studies that connect MAP Growth scores in Grades 3–8 to projected ACT and SAT performance. A Grade 8 Math RIT of 238 (90th percentile) is associated with a projected ACT Math score of approximately 24–25 (top third of test-takers). A Grade 5 Reading RIT of 217 (90th percentile) is associated with strong ACT English/Reading performance in high school. These are projections based on trajectory, not guarantees.',
+              a: 'NWEA publishes linking studies that connect MAP Growth scores in Grades 3–8 to projected ACT and SAT performance. Students at the 90th percentile in middle school are generally projected to meet college readiness benchmarks. These are projections based on trajectory, not guarantees.',
             },
             {
               q: 'What is the MAP for Primary Grades (MPG) vs MAP Growth?',
@@ -635,7 +532,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'What is a Lexile range and how does it relate to MAP Reading?',
-              a: 'MAP Reading RIT scores link directly to Lexile measures, which are used to match students to appropriately challenging books. A MAP Reading RIT of 177 (Grade 3 average) corresponds to roughly Lexile 500–650L. A Grade 5 student at the 75th percentile (RIT 206) corresponds to approximately Lexile 900–1050L. Parents can use their child\'s Lexile range from the MAP report to select books that challenge without frustrating.',
+              a: 'MAP Reading RIT scores link directly to Lexile measures, which are used to match students to appropriately challenging books. A MAP report shows the Lexile range for the exact score. Parents can use their child\'s Lexile range from the MAP report to select books that challenge without frustrating.',
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -672,15 +569,11 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           <Link href="/blog/nwea-map-test-prep" className="text-indigo-600 hover:underline">
             NWEA MAP test prep guide
           </Link>
-          . To quickly check whether a specific score is good for your child&apos;s grade, see{' '}
-          <Link href="/blog/what-is-a-good-nwea-map-score" className="text-indigo-600 hover:underline">
-            what is a good NWEA MAP score
-          </Link>
           . To understand whether your child&apos;s score is growing at the right rate, see the{' '}
           <Link href="/blog/nwea-map-growth-norms" className="text-indigo-600 hover:underline">
             MAP growth norms guide
           </Link>
-          . For a grade-by-grade printable percentile chart covering all grades K–10, see the{' '}
+          . For what counts as a good score in each grade, with fall, winter and spring charts, see the{' '}
           <Link href="/blog/nwea-map-percentile-chart-2026" className="text-indigo-600 hover:underline">
             NWEA MAP percentile chart 2026
           </Link>
@@ -1112,7 +1005,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             { href: '/blog/wisc-v-scores-explained', tag: 'Assessment Guide', title: 'WISC-V Scores Explained: Full Scale IQ, Index Scores, and Gifted Cut-Offs' },
             { href: '/blog/cogat-vs-nwea-map-gifted', tag: 'Comparison', title: 'CogAT vs. NWEA MAP for Gifted Identification: Which Test Matters More?' },
             { href: '/blog/cogat-scores-explained', tag: 'Assessment Guide', title: 'CogAT Scores Explained: SAS, Percentiles, and Gifted Programme Cut-Offs' },
-            { href: '/blog/nwea-map-scores-explained', tag: 'Assessment Guide', title: 'NWEA MAP Scores Explained: RIT Scores, Grade Benchmarks, and Gifted Cut-Offs' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Assessment Guide', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
@@ -1396,7 +1289,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             { href: '/blog/cogat-vs-achievement-test', tag: 'Comparison', title: "CogAT vs. Academic Achievement Test: What's the Difference?" },
             { href: '/blog/verbal-nonverbal-reasoning-test-children', tag: 'Reasoning', title: 'Verbal and Non-Verbal Reasoning Tests for Children: Free Online Options' },
             { href: '/blog/gifted-program-testing-guide', tag: 'Parent Guide', title: 'US Gifted Program Testing: A Complete Parent\'s Guide' },
-            { href: '/blog/nwea-map-scores-explained', tag: 'Assessment Guide', title: 'NWEA MAP Scores Explained: RIT Scores, Grade Benchmarks, and Gifted Cut-Offs' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Assessment Guide', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
@@ -1613,7 +1506,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           {[
             {
               q: 'How many points can my child realistically gain on MAP in one testing window?',
-              a: 'With consistent, targeted practice over 12–16 weeks, 3–6 RIT points is a realistic and meaningful gain. NWEA national norms show average organic growth of 4–6 points per year for Grade 3–5 students. Targeted preparation can accelerate this, but 8+ points in a single window is unusual. Focus on sustainable progress rather than a single-window score jump.',
+              a: 'With consistent, targeted practice over 12–16 weeks, 3–6 RIT points is a realistic and meaningful gain. In the NWEA 2025 norms, students in Grades 3–5 gain about 10–15 points in Math and 5–9 in Reading from fall to spring without special preparation, so compare any gain with the norm for the grade. Focus on sustainable progress rather than a single-window score jump.',
             },
             {
               q: 'Should I tell my child they are preparing for the MAP test?',
@@ -1621,7 +1514,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'What is the best free resource for MAP Math prep?',
-              a: 'Khan Academy is the closest free resource to NWEA\'s Learning Continuum. Use your child\'s RIT score to identify their current level (e.g., RIT 207 ≈ late Grade 5), then work through Khan\'s Grade 5–6 content rather than their school grade level. The adaptive exercises within Khan\'s Mastery Challenges are particularly good for building the procedural + conceptual balance MAP tests.',
+              a: 'Khan Academy is the closest free resource to NWEA\'s Learning Continuum. Use your child\'s RIT score to identify their current level (e.g., RIT 207 ≈ start of Grade 5), then work through Khan\'s Grade 5–6 content rather than their school grade level. The adaptive exercises within Khan\'s Mastery Challenges are particularly good for building the procedural + conceptual balance MAP tests.',
             },
             {
               q: 'Does MAP test vocabulary specifically?',
@@ -1629,7 +1522,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'How does the MAP test affect gifted program eligibility?',
-              a: 'Many US school districts use MAP Growth scores as part of their gifted identification process. Most trigger a formal evaluation referral at the 90th or 95th percentile for the child\'s grade. The exact RIT that corresponds to these percentiles changes by grade — an 85th-percentile score in Grade 3 Reading is approximately RIT 211, while in Grade 6 it\'s approximately RIT 224. Check your district\'s specific threshold and compare your child\'s score using NWEA\'s published national norms.',
+              a: `Many US school districts use MAP Growth scores as part of their gifted identification process. Most trigger a formal evaluation referral at the 90th or 95th percentile for the child\'s grade. The exact RIT that corresponds to these percentiles changes by grade — in fall, the 90th percentile in Reading is ${readingRit(3, 90)} in Grade 3 and ${readingRit(6, 90)} in Grade 6. Check your district\'s specific threshold and compare your child\'s score using NWEA\'s published national norms.`,
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -3448,178 +3341,6 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
-  'what-is-a-good-nwea-map-score': (
-    <>
-      <Callout>
-        &ldquo;Good&rdquo; is always grade-relative on MAP. A Math RIT score of 220 is at the 99th percentile for a Grade 3 student and below average for an 8th grader. Find your child&apos;s grade in the tables below before evaluating the score.
-      </Callout>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">The Four Bands That Matter</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Rather than memorising percentile tables, most parents find it easier to think in four bands: <strong>below average</strong> (below the 25th percentile), <strong>on track</strong> (25th–74th percentile, near the national average), <strong>strong</strong> (75th–89th percentile), and <strong>gifted range</strong> (90th percentile and above). The gifted-range band is the one most parents are asking about — it is the threshold at which most US districts automatically initiate a gifted programme referral.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          These bands are based on the NWEA 2020 national norming study — the most recently published norms, which remain the current reference for the 2025–26 school year. All scores are fall administration benchmarks.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Math: Good Scores by Grade (Fall 2025–26)</h2>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
-                <th className="text-center p-3 font-semibold text-red-600">Below Average<br/><span className="font-normal text-xs">(&lt;25th %ile)</span></th>
-                <th className="text-center p-3 font-semibold text-gray-700">On Track<br/><span className="font-normal text-xs">(50th %ile avg)</span></th>
-                <th className="text-center p-3 font-semibold text-indigo-700">Strong<br/><span className="font-normal text-xs">(75th %ile)</span></th>
-                <th className="text-center p-3 font-semibold text-purple-700">Gifted Range<br/><span className="font-normal text-xs">(90th %ile)</span></th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '<137', '144', '154', '162+'],
-                ['Grade 1', '<155', '163', '173', '181+'],
-                ['Grade 2', '<170', '178', '188', '196+'],
-                ['Grade 3', '<180', '188', '199', '208+'],
-                ['Grade 4', '<190', '197', '208', '217+'],
-                ['Grade 5', '<197', '205', '216', '225+'],
-                ['Grade 6', '<203', '211', '222', '231+'],
-                ['Grade 7', '<207', '215', '226', '235+'],
-                ['Grade 8', '<211', '218', '229', '238+'],
-                ['Grade 9', '<212', '220', '231', '240+'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-red-500 text-xs">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-700 font-medium">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
-                  <td className="p-3 text-center text-purple-600 font-bold">{row[4]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-gray-500 mb-6">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Reading: Good Scores by Grade (Fall 2025–26)</h2>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
-                <th className="text-center p-3 font-semibold text-red-600">Below Average<br/><span className="font-normal text-xs">(&lt;25th %ile)</span></th>
-                <th className="text-center p-3 font-semibold text-gray-700">On Track<br/><span className="font-normal text-xs">(50th %ile avg)</span></th>
-                <th className="text-center p-3 font-semibold text-indigo-700">Strong<br/><span className="font-normal text-xs">(75th %ile)</span></th>
-                <th className="text-center p-3 font-semibold text-purple-700">Gifted Range<br/><span className="font-normal text-xs">(90th %ile)</span></th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '<145', '155', '164', '172+'],
-                ['Grade 1', '<158', '167', '177', '185+'],
-                ['Grade 2', '<174', '182', '192', '201+'],
-                ['Grade 3', '<182', '191', '202', '211+'],
-                ['Grade 4', '<194', '203', '213', '222+'],
-                ['Grade 5', '<200', '211', '221', '229+'],
-                ['Grade 6', '<205', '214', '224', '231+'],
-                ['Grade 7', '<209', '219', '228', '235+'],
-                ['Grade 8', '<212', '221', '231', '237+'],
-                ['Grade 9', '<213', '222', '232', '238+'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-red-500 text-xs">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-700 font-medium">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
-                  <td className="p-3 text-center text-purple-600 font-bold">{row[4]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-gray-500 mb-6">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">What to Do With Each Band</h2>
-        <div className="space-y-4 mb-6">
-          {[
-            {
-              band: 'Gifted Range (90th+ percentile)',
-              color: 'bg-purple-50 border-purple-100',
-              textColor: 'text-purple-700',
-              action: 'Ask your school\'s gifted coordinator whether your child is automatically referred for evaluation — many districts require a parent to initiate it. Bring your MAP Family Report to the conversation. If your district uses CogAT alongside MAP, request that testing as well. See our guide to gifted programme testing.',
-            },
-            {
-              band: 'Strong (75th–89th percentile)',
-              color: 'bg-indigo-50 border-indigo-100',
-              textColor: 'text-indigo-700',
-              action: 'No urgent action needed. Consider enrichment in the strong subject — a subject-specific club, competition maths, or accelerated reading — to maintain momentum. Monitor the next test window to see whether the score moves toward gifted range. A student consistently at the 80th+ percentile who is not challenged may disengage.',
-            },
-            {
-              band: 'On Track (25th–74th percentile)',
-              color: 'bg-gray-50 border-gray-100',
-              textColor: 'text-gray-700',
-              action: 'Grade-level performance is appropriate. Focus on growth: is the gain between test windows matching the expected norm for the grade? A student at the 50th percentile showing below-expected growth may need support even though the absolute score looks average.',
-            },
-            {
-              band: 'Below Average (below 25th percentile)',
-              color: 'bg-red-50 border-red-100',
-              textColor: 'text-red-700',
-              action: 'Request a teacher conference and ask which specific skill gaps MAP identified. MAP reports include a Learning Continuum that maps each RIT range to exact skills — this is more useful than the score alone. Subject-specific support (targeted tutoring or online tools at the right Lexile/difficulty) is more effective than general preparation.',
-            },
-          ].map(({ band, color, textColor, action }) => (
-            <div key={band} className={`rounded-xl border p-5 ${color}`}>
-              <div className={`font-semibold mb-2 ${textColor}`}>{band}</div>
-              <p className="text-sm text-gray-700 leading-relaxed">{action}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Why RIT Scores Must Always Be Read by Grade</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The RIT scale is continuous from Kindergarten through Grade 12 — which makes it easy to misread. A parent who sees RIT 220 and looks at an adult benchmark may feel reassured, but without comparing to the grade-level norm, the number is meaningless. The tables above are the correct reference point.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          If your child&apos;s score falls exactly at the 50th percentile for their grade, it does not mean they are performing at exactly &ldquo;grade level&rdquo; in the way school grades imply. It means their MAP score matches the national average for students tested in the same grade at the same time of year. That is a different — and in some ways more useful — reference point. For a deeper explanation of how MAP scores work, see the <Link href="/blog/nwea-map-scores-explained" className="text-indigo-600 hover:underline">complete MAP scores guide</Link>.
-        </p>
-      </section>
-
-      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Convert any RIT score to a percentile instantly</p>
-          <p className="text-sm text-gray-600 leading-relaxed">Enter grade, subject, and RIT score into our free calculator — see the exact national percentile and the gifted cut-off for your district.</p>
-        </div>
-        <Link href="/tools/nwea-rit-calculator" className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap">
-          Open RIT Calculator →
-        </Link>
-      </div>
-
-      <section>
-        <h2 className="text-xl font-bold text-gray-900 mb-4">Related NWEA Guides</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
-          {[
-            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'NWEA MAP Scores by Grade Level: RIT Charts, Averages & Gifted Cut-offs' },
-            { href: '/blog/nwea-map-growth-norms', tag: 'Growth', title: 'NWEA MAP Growth Norms: How Much Should My Child\'s Score Increase?' },
-            { href: '/blog/how-to-improve-map-math-score', tag: 'Math', title: 'How to Improve Your Child\'s MAP Math Score' },
-            { href: '/blog/how-to-improve-map-reading-score', tag: 'Reading', title: 'How to Improve Your Child\'s MAP Reading Score' },
-          ].map((link) => (
-            <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
-              <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
-              <div className="font-semibold text-gray-900 text-sm leading-snug">{link.title}</div>
-            </Link>
-          ))}
-        </div>
-      </section>
-    </>
-  ),
-
   'nwea-map-growth-norms': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
@@ -3629,7 +3350,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Are MAP Growth Norms?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          MAP Growth norms are published by NWEA and show the expected change in RIT score between two testing windows for students at various starting points. The most recent comprehensive norms are from the 2020 NWEA norming study, which remains the current reference for the 2025–26 school year.
+          MAP Growth norms are published by NWEA and show the expected change in RIT score between two testing windows for students at various starting points. The current norms were published in 2025 and are based on tests taken by 13.8 million US students. They replace the 2020 norms.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Growth norms are separate from status norms (which show average scores at a point in time). A student who scores at the 70th percentile in fall and stays at the 70th percentile in spring has grown exactly as expected — their RIT score increased, but so did the cohort average. Staying at the same percentile over time means growing at the national average rate.
@@ -3644,79 +3365,17 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <p className="text-gray-700 leading-relaxed mb-5">
           Math growth is relatively consistent and predictable — each year builds on the previous year&apos;s curriculum, so well-taught students grow steadily. Growth decelerates as students move through middle school, not because learning slows, but because the RIT scale is calibrated to reflect that maths becomes denser and more difficult with each year.
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
-                <th className="text-center p-3 font-semibold text-gray-600">Fall Average RIT</th>
-                <th className="text-center p-3 font-semibold text-gray-600">Spring Average RIT</th>
-                <th className="text-center p-3 font-semibold text-indigo-700">Expected Gain</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '144', '≈156', '≈11.5'],
-                ['Grade 1', '163', '≈173', '≈9.9'],
-                ['Grade 2', '178', '≈186', '≈8.2'],
-                ['Grade 3', '188', '≈195', '≈7.4'],
-                ['Grade 4', '197', '≈204', '≈7.0'],
-                ['Grade 5', '205', '≈211', '≈6.4'],
-                ['Grade 6', '211', '≈217', '≈5.7'],
-                ['Grade 7', '215', '≈220', '≈4.5'],
-                ['Grade 8', '218', '≈221', '≈3.4'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-600">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-600">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-bold">{row[3]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-gray-500 mb-6">Source: NWEA 2020 MAP Growth Norms. Spring averages and expected gains are approximate national mean projections.</p>
+        <MapGrowthTable subject="math" />
+        <MapNormsSource />
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Reading Growth Norms by Grade (Fall to Spring)</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Reading growth follows a very different pattern from Math. Growth is rapid in Kindergarten through Grade 2 — the decoding and fluency phase — then decelerates sharply after Grade 3 as comprehension and vocabulary become the limiting factors. By Grade 7–8, a gain of even 2 RIT points over a full year is normal. This is not a sign of poor teaching or low effort; it reflects the nature of how reading comprehension develops.
+          Reading growth follows a very different pattern from Math. Growth is rapid in Kindergarten through Grade 2 — the decoding and fluency phase — then decelerates sharply after Grade 3 as comprehension and vocabulary become the limiting factors. By Grade 7–8, a gain of 2 RIT points over a school year is normal. This is not a sign of poor teaching or low effort; it reflects the nature of how reading comprehension develops.
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
-                <th className="text-center p-3 font-semibold text-gray-600">Fall Average RIT</th>
-                <th className="text-center p-3 font-semibold text-gray-600">Spring Average RIT</th>
-                <th className="text-center p-3 font-semibold text-indigo-700">Expected Gain</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '155', '≈166', '≈11.0'],
-                ['Grade 1', '167', '≈177', '≈10.0'],
-                ['Grade 2', '182', '≈190', '≈8.4'],
-                ['Grade 3', '191', '≈196', '≈5.1'],
-                ['Grade 4', '203', '≈207', '≈4.2'],
-                ['Grade 5', '211', '≈214', '≈3.0'],
-                ['Grade 6', '214', '≈216', '≈2.2'],
-                ['Grade 7', '219', '≈221', '≈1.9'],
-                ['Grade 8', '221', '≈222', '≈1.3'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-600">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-600">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-bold">{row[3]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-gray-500 mb-6">Source: NWEA 2020 MAP Growth Norms. Spring averages and expected gains are approximate national mean projections.</p>
+        <MapGrowthTable subject="reading" />
+        <MapNormsSource />
       </section>
 
       <section>
@@ -3742,7 +3401,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Why Does Reading Growth Slow After Grade 3?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The Reading deceleration after Grade 3 catches many parents off guard. A child who gained 8 RIT points in Grade 2 and gains only 3 in Grade 5 may seem to be regressing — but they are not. The explanation is structural.
+          The Reading deceleration after Grade 3 catches many parents off guard. A child who gained 12 RIT points in Grade 2 and gains only 5 in Grade 5 may seem to be regressing — but they are not. The explanation is structural.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           In Grades K–2, the primary skill being measured is decoding — turning letters into sounds and sounds into words. This skill develops rapidly with instruction and produces large RIT gains. After Grade 2–3, most students can decode fluently. Reading progress from this point onward depends on vocabulary, background knowledge, and the ability to infer meaning from complex text. These skills grow slowly because they require broad experience rather than focused instruction.
@@ -3766,8 +3425,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related NWEA Guides</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
-            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'NWEA MAP Scores by Grade Level: RIT Charts, Averages & Gifted Cut-offs' },
-            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Percentile Chart', title: 'NWEA MAP Percentile Chart 2026: Grade-by-Grade Math & Reading Tables' },
+            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'NWEA MAP Scores Explained: What a RIT Score Means' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Percentile Chart', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
             { href: '/blog/nwea-map-score-dropped', tag: 'Troubleshooting', title: 'Why Did My Child\'s MAP Score Drop?' },
             { href: '/blog/how-to-improve-map-reading-score', tag: 'Reading', title: 'How to Improve Your Child\'s MAP Reading Score' },
           ].map((link) => (
@@ -4035,7 +3694,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'is-my-child-on-grade-level': (
     <>
       <Callout>
-        &ldquo;Grade level&rdquo; is not a fixed point — it is a range. A child is considered &ldquo;on grade level&rdquo; if they score between the 25th and 75th national percentile on a standardised test. The national average MAP Math RIT score is approximately 188 in Grade 3, 197 in Grade 4, and 205 in Grade 5. School grades are a poor proxy — a child can receive A grades while performing below the 50th national percentile. The most direct way to check is a standardised adaptive assessment.
+        &ldquo;Grade level&rdquo; is not a fixed point — it is a range. A child is considered &ldquo;on grade level&rdquo; if they score between the 25th and 75th national percentile on a standardised test. The national average fall MAP Math RIT score is {mathRit(3, 50)} in Grade 3, {mathRit(4, 50)} in Grade 4, and {mathRit(5, 50)} in Grade 5. School grades are a poor proxy — a child can receive A grades while performing below the 50th national percentile. The most direct way to check is a standardised adaptive assessment.
       </Callout>
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What &ldquo;Grade Level&rdquo; Actually Means</h2>
@@ -4073,7 +3732,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Grade Level Benchmarks: Math and Reading by Grade</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          The table below shows MAP Growth national average RIT scores for Math and Reading by fall grade level (from the NWEA 2020 national norms). Scores between the 25th and 75th percentile indicate on-grade-level performance.
+          The table below shows MAP Growth national average RIT scores for Math and Reading by fall grade level (from the NWEA 2025 norms). Scores between the 25th and 75th percentile indicate on-grade-level performance.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
           <table className="w-full text-sm">
@@ -4087,16 +3746,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-50">
-              {[
-                ['Grade 1', '163', '155–173', '158', '149–170'],
-                ['Grade 2', '178', '170–188', '169', '160–181'],
-                ['Grade 3', '188', '180–199', '177', '167–191'],
-                ['Grade 4', '197', '190–208', '185', '175–199'],
-                ['Grade 5', '205', '197–216', '191', '181–206'],
-                ['Grade 6', '211', '203–222', '197', '186–212'],
-                ['Grade 7', '215', '207–226', '201', '190–217'],
-                ['Grade 8', '218', '211–229', '204', '193–220'],
-              ].map((row) => (
+              {GRADES_1_TO_8.map((g) => [`Grade ${g}`, mathRit(g, 50), onLevel(mathRit, g), readingRit(g, 50), onLevel(readingRit, g)]).map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
                   <td className="p-3 text-center text-gray-700 font-medium">{row[1]}</td>
@@ -4108,7 +3758,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500 mb-2">Source: NWEA 2020 MAP Growth Norms (fall administration). On-level range = 25th–75th percentile.</p>
+        <p className="text-sm text-gray-500">On-level range = 25th–75th percentile, fall administration.</p>
+        <MapNormsSource />
       </section>
 
       <section>
@@ -4199,7 +3850,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
-            { href: '/blog/nwea-map-scores-explained', tag: 'Assessment Guide', title: 'NWEA MAP Scores by Grade Level 2026: RIT Charts, Averages & Gifted Cut-offs' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Assessment Guide', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
             { href: '/blog/map-score-global-benchmark', tag: 'International', title: "What Does Your Child's MAP Score Mean Globally? US vs. International Benchmarks" },
             { href: '/blog/good-academic-score-9-year-old', tag: 'Benchmarks', title: 'What Is a Good Academic Score for a 9-Year-Old?' },
           ].map((link) => (
@@ -4216,7 +3867,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'map-score-global-benchmark': (
     <>
       <Callout>
-        MAP Growth scores are benchmarked against US students only. PISA 2022 data shows the US ranks 26th in Mathematics among OECD countries, scoring 465 — 7 points below the OECD average of 472. A US student at the 90th national percentile in Grade 5 Math (MAP RIT ≈ 225) would rank around the 75th international percentile. If your child is competing for university places internationally — or will work in a global economy — US-only norms tell only part of the story.
+        MAP Growth scores are benchmarked against US students only. PISA 2022 data shows the US ranks 26th in Mathematics among OECD countries, scoring 465 — 7 points below the OECD average of 472. A US student at the 90th national percentile in Grade 5 Math (MAP RIT {mathRit(5, 90)}) would rank around the 75th international percentile. If your child is competing for university places internationally — or will work in a global economy — US-only norms tell only part of the story.
       </Callout>
 
       <section>
@@ -4225,7 +3876,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           NWEA MAP Growth is an excellent tool for tracking your child&apos;s academic progress within the US education system. It measures how much your child has learned relative to other American students at the same grade level, using a continuous RIT scale that covers Kindergarten through Grade 12.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          But MAP Growth is normed exclusively against US students. The 2020 national norming study — the most recently published and the current reference for 2025–26 — surveyed approximately 5.5 million US students across 27,000+ schools. These are the peers your child is being compared against.
+          But MAP Growth is normed exclusively against US students. The current norms, published in 2025, draw on 13.8 million US students in about 30,000 schools. These are the peers your child is being compared against.
         </p>
         <p className="text-gray-700 leading-relaxed">
           This matters because the US is a middle-of-the-road academic performer by international standards. A child at the 50th US national percentile is not at the 50th global percentile. And a child at the 90th US percentile may be closer to the 70th–75th percentile in the highest-performing countries.
@@ -4289,11 +3940,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['197', '50th (avg)', '~43rd', 'Below OECD average — typical US student'],
-                ['205', '60th', '~50th', 'Near OECD median'],
-                ['216', '75th', '~63rd', 'Above OECD average'],
-                ['225', '90th', '~75th', 'Strong internationally'],
-                ['235+', '99th', '~90th+', 'Top international performers'],
+                [mathRit(5, 50), '50th (avg)', '~43rd', 'Below OECD average — typical US student'],
+                [mathRit(5, 75), '75th', '~63rd', 'Above OECD average'],
+                [mathRit(5, 90), '90th', '~75th', 'Strong internationally'],
+                [`${mathRit(5, 99)}+`, '99th', '~90th+', 'Top international performers'],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-3 font-mono font-medium text-gray-900">{row[0]}</td>
@@ -4326,7 +3976,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           But parents who want global context — either because they are educating with international universities in mind, because they are expats or internationally mobile, or simply because they want the most rigorous benchmark available — benefit from an international reference point.
         </p>
         <Callout>
-          <strong className="text-indigo-900">Key insight:</strong> A US Grade 5 student at the 90th national percentile (MAP Math RIT ≈ 225) is performing at approximately the 75th international percentile — still strong globally. But a student at the 50th US percentile (RIT ≈ 205) is performing at approximately the 43rd international percentile — slightly below the global median. The gap matters more at the average than at the top.
+          <strong className="text-indigo-900">Key insight:</strong> A US Grade 5 student at the 90th national percentile (MAP Math RIT {mathRit(5, 90)}) is performing at approximately the 75th international percentile — still strong globally. But a student at the 50th US percentile (RIT {mathRit(5, 50)}) is performing at approximately the 43rd international percentile — slightly below the global median. The gap matters more at the average than at the top.
         </Callout>
       </section>
 
@@ -4359,7 +4009,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
-            { href: '/blog/nwea-map-scores-explained', tag: 'Assessment Guide', title: 'NWEA MAP Scores by Grade Level 2026: RIT Charts, Averages & Gifted Cut-offs' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Assessment Guide', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
             { href: '/blog/is-my-child-on-grade-level', tag: 'Grade Level', title: 'Is My Child on Grade Level? How to Actually Know' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
@@ -4774,7 +4424,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
             { href: '/blog/cogat-scores-explained', tag: 'Assessment Guide', title: 'CogAT Score Guide 2026: SAS Chart, Gifted Cut-offs & What Your Results Mean' },
-            { href: '/blog/nwea-map-scores-explained', tag: 'Assessment Guide', title: 'NWEA MAP Scores by Grade Level 2026: RIT Charts, Averages & Gifted Cut-offs' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Assessment Guide', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
             { href: '/blog/verbal-nonverbal-reasoning-test-children', tag: 'Reasoning', title: 'Verbal and Non-Verbal Reasoning Tests for Children: Free Online Options' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
@@ -4790,7 +4440,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'good-academic-score-9-year-old': (
     <>
       <Callout>
-        A 9-year-old typically spans Grades 3–4. The national average MAP Math RIT for Grade 3 (fall) is 188; for Grade 4 it is 197. A score of 208+ in Grade 3 or 217+ in Grade 4 places a child at the 90th national percentile — the threshold for gifted referral in most US districts. For Reading: Grade 3 average is 177 (gifted range: 202+); Grade 4 average is 185 (gifted range: 210+). On a standardised reasoning assessment (mean 100, SD 15), a score of 119+ at age 9 corresponds to the 90th percentile.
+        A 9-year-old typically spans Grades 3–4. The national average MAP Math RIT for Grade 3 (fall) is {mathRit(3, 50)}; for Grade 4 it is {mathRit(4, 50)}. A score of {mathRit(3, 90)}+ in Grade 3 or {mathRit(4, 90)}+ in Grade 4 places a child at the 90th national percentile — the threshold for gifted referral in most US districts. For Reading: Grade 3 average is {readingRit(3, 50)} (gifted range: {readingRit(3, 90)}+); Grade 4 average is {readingRit(4, 50)} (gifted range: {readingRit(4, 90)}+). On a standardised reasoning assessment (mean 100, SD 15), a score of 119+ at age 9 corresponds to the 90th percentile.
       </Callout>
 
       <section>
@@ -4809,7 +4459,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Score Benchmarks for a 9-Year-Old (Grades 3–4)</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Fall RIT score benchmarks from the NWEA 2020 national norming study — the current benchmark for 2025–26.
+          Fall RIT score benchmarks from the NWEA 2025 norms.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
           <table className="w-full text-sm">
@@ -4824,8 +4474,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Math', '188', '197', 'Gr3: 199 / Gr4: 208', 'Gr3: 208 / Gr4: 217'],
-                ['Reading', '177', '185', 'Gr3: 191 / Gr4: 199', 'Gr3: 202 / Gr4: 210'],
+                ['Math', mathRit(3, 50), mathRit(4, 50), `Gr3: ${mathRit(3, 75)} / Gr4: ${mathRit(4, 75)}`, `Gr3: ${mathRit(3, 90)} / Gr4: ${mathRit(4, 90)}`],
+                ['Reading', readingRit(3, 50), readingRit(4, 50), `Gr3: ${readingRit(3, 75)} / Gr4: ${readingRit(4, 75)}`, `Gr3: ${readingRit(3, 90)} / Gr4: ${readingRit(4, 90)}`],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
@@ -4838,7 +4488,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500 mb-2">Source: NWEA 2020 MAP Growth Norms (fall administration).</p>
+        <MapNormsSource />
       </section>
 
       <section>
@@ -4857,10 +4507,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Below 167 (< 25th %ile)', '< 500L', 'Below grade level — targeted reading support recommended'],
-                ['167–191 (25th–75th %ile)', '500–900L', 'On grade level — age-appropriate chapter books'],
-                ['191–202 (75th–90th %ile)', '900–1100L', 'Above grade level — upper elementary / middle school texts'],
-                ['202+ (90th+ %ile)', '1100L+', 'Significantly advanced — high-school level texts accessible'],
+                [`Below ${readingRit(3, 25)} (< 25th %ile)`, '< 500L', 'Below grade level — targeted reading support recommended'],
+                [`${readingRit(3, 25)}–${readingRit(3, 75)} (25th–75th %ile)`, '500–900L', 'On grade level — age-appropriate chapter books'],
+                [`${readingRit(3, 75)}–${readingRit(3, 90)} (75th–90th %ile)`, '900–1100L', 'Above grade level — upper elementary / middle school texts'],
+                [`${readingRit(3, 90)}+ (90th+ %ile)`, '1100L+', 'Significantly advanced — high-school level texts accessible'],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-3 text-gray-700 text-xs">{row[0]}</td>
@@ -4932,7 +4582,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           {[
             {
               q: 'What MAP score is good for a 9-year-old?',
-              a: "It depends on the grade. For Grade 3: Math RIT 188 is average; 199 is strong (75th percentile); 208+ is gifted-range (90th percentile). For Grade 4: Math RIT 197 is average; 208 is strong; 217+ is gifted-range. For Reading: Grade 3 average is 177 (strong ≈ 191, gifted ≈ 202+); Grade 4 average is 185 (strong ≈ 199, gifted ≈ 210+).",
+              a: `It depends on the grade. For Grade 3 (fall): Math RIT ${mathRit(3, 50)} is average; ${mathRit(3, 75)} is strong (75th percentile); ${mathRit(3, 90)}+ is gifted-range (90th percentile). For Grade 4: Math RIT ${mathRit(4, 50)} is average; ${mathRit(4, 75)} is strong; ${mathRit(4, 90)}+ is gifted-range. For Reading: Grade 3 average is ${readingRit(3, 50)} (strong ${readingRit(3, 75)}, gifted ${readingRit(3, 90)}+); Grade 4 average is ${readingRit(4, 50)} (strong ${readingRit(4, 75)}, gifted ${readingRit(4, 90)}+).`,
             },
             {
               q: 'How do I know if my 9-year-old is gifted?',
@@ -4940,7 +4590,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'What reading level should a 9-year-old be at?',
-              a: "A 9-year-old on grade level in Reading should read chapter books at approximately Lexile 500–900L (Grade 3–4 level). A Grade 3 student at the 50th national percentile (MAP Reading RIT ≈ 177) corresponds to roughly Lexile 650–800L. At the 90th percentile (RIT ≈ 202), a Grade 3 student reads at approximately Lexile 1100L+ — equivalent to upper middle school or high school reading level.",
+              a: `A 9-year-old on grade level in Reading should read chapter books at approximately Lexile 500–900L (Grade 3–4 level). A Grade 3 student at the 50th national percentile (MAP Reading RIT ${readingRit(3, 50)}) corresponds to roughly Lexile 650–800L. At the 90th percentile (RIT ${readingRit(3, 90)}), a Grade 3 student reads at approximately Lexile 1100L+ — equivalent to upper middle school or high school reading level.`,
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -4956,7 +4606,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
             { href: '/blog/is-my-child-on-grade-level', tag: 'Grade Level', title: 'Is My Child on Grade Level? How to Actually Know' },
-            { href: '/blog/nwea-map-scores-explained', tag: 'Assessment Guide', title: 'NWEA MAP Scores by Grade Level 2026: RIT Charts, Averages & Gifted Cut-offs' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'Assessment Guide', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
             { href: '/blog/map-score-global-benchmark', tag: 'International', title: "What Does Your Child's MAP Score Mean Globally?" },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
@@ -5152,105 +4802,43 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'nwea-map-percentile-chart-2026': (
     <>
       <Callout>
-        This chart uses <strong>fall semester</strong> benchmarks from the NWEA 2020 national norming study — the current reference for the 2025–26 school year. Fall scores are taken at the start of the year (August–October). For spring scores or growth context, see{' '}
-        <Link href="/blog/nwea-map-scores-explained" className="text-indigo-600 hover:underline">
-          MAP scores by grade level explained
-        </Link>.
+        A good MAP score is relative to the grade. The <strong>50th percentile</strong> is average, the <strong>75th</strong> is strong and the <strong>90th</strong> is where most US districts begin gifted screening. In fall Math, that means {mathRit(3, 50)} / {mathRit(3, 75)} / {mathRit(3, 90)} in Grade 3, {mathRit(5, 50)} / {mathRit(5, 75)} / {mathRit(5, 90)} in Grade 5 and {mathRit(8, 50)} / {mathRit(8, 75)} / {mathRit(8, 90)} in Grade 8. All figures are from the NWEA 2025 norms, which replaced the 2020 norms.
       </Callout>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Use This Chart</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Find your child&apos;s grade in the left column, then read across to see which percentile band their RIT score falls in. The <strong>50th percentile</strong> (middle column) is the national average — half of all students score above this, half below. The <strong>90th percentile</strong> is the most commonly used threshold for gifted programme referrals in US school districts.
+          Choose the table for the season your child was tested in, find the grade in the left column, then read across to see which percentile band their RIT score falls in. The <strong>50th percentile</strong> is the national average — half of all students score above this, half below. The <strong>90th percentile</strong> is the most commonly used threshold for gifted programme referrals in US school districts.
         </p>
         <p className="text-sm text-gray-500 mb-2">
-          RIT scores sit on a vertical scale — the same RIT value means the same absolute level of knowledge regardless of grade. A Grade 5 student scoring 230 and a Grade 8 student scoring 230 have the same absolute knowledge level, even though 230 is extraordinary for Grade 5 and high-average for Grade 8. For a full explanation of what these percentile bands mean for your child, see our guide{' '}
-          <Link href="/blog/what-is-a-good-nwea-map-score" className="text-indigo-600 hover:underline">
-            what is a good MAP score by grade
+          RIT scores sit on a vertical scale — the same RIT value means the same absolute level of knowledge regardless of grade. A Grade 5 student scoring 230 and a Grade 8 student scoring 230 have the same absolute knowledge level, even though 230 is at the {ordinal(percentileOf('math', 5, 230))} percentile in Grade 5 Math and the {ordinal(percentileOf('math', 8, 230))} in Grade 8. To convert one score, use the{' '}
+          <Link href="/tools/map-percentile-calculator" className="text-indigo-600 hover:underline">
+            MAP percentile calculator
           </Link>.
         </p>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Math RIT Percentile Chart (Fall 2026)</h2>
-        <p className="text-sm text-gray-500 mb-4">Source: NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
-                <th className="text-center p-3 font-semibold text-gray-500">25th %ile</th>
-                <th className="text-center p-3 font-semibold text-gray-900">50th %ile<br /><span className="font-normal text-gray-500 text-xs">national avg</span></th>
-                <th className="text-center p-3 font-semibold text-indigo-700">75th %ile</th>
-                <th className="text-center p-3 font-semibold text-purple-700">90th %ile</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '137', '144', '154', '162'],
-                ['Grade 1', '155', '163', '173', '181'],
-                ['Grade 2', '170', '178', '188', '196'],
-                ['Grade 3', '180', '188', '199', '208'],
-                ['Grade 4', '190', '197', '208', '217'],
-                ['Grade 5', '197', '205', '216', '225'],
-                ['Grade 6', '203', '211', '222', '231'],
-                ['Grade 7', '207', '215', '226', '235'],
-                ['Grade 8', '211', '218', '229', '238'],
-                ['Grade 9', '212', '220', '231', '240'],
-                ['Grade 10', '213', '221', '232', '241'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-500">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-900 font-medium">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
-                  <td className="p-3 text-center text-purple-600 font-bold">{row[4]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Math percentile chart by grade</h2>
+        <MapNormsBySeason subject="math" />
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Reading RIT Percentile Chart (Fall 2026)</h2>
-        <p className="text-sm text-gray-500 mb-4">Source: <a href="https://www.nwea.org/research/publication/map-growth-norms-student-school-achievement-status-growth-2020/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth</a>.</p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-3 font-semibold text-gray-700">Grade</th>
-                <th className="text-center p-3 font-semibold text-gray-500">25th %ile</th>
-                <th className="text-center p-3 font-semibold text-gray-900">50th %ile<br /><span className="font-normal text-gray-500 text-xs">national avg</span></th>
-                <th className="text-center p-3 font-semibold text-indigo-700">75th %ile</th>
-                <th className="text-center p-3 font-semibold text-purple-700">90th %ile</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Kindergarten', '131', '139', '150', '160'],
-                ['Grade 1', '149', '158', '170', '180'],
-                ['Grade 2', '160', '169', '181', '192'],
-                ['Grade 3', '167', '177', '191', '202'],
-                ['Grade 4', '175', '185', '199', '210'],
-                ['Grade 5', '181', '191', '206', '217'],
-                ['Grade 6', '186', '197', '212', '223'],
-                ['Grade 7', '190', '201', '217', '228'],
-                ['Grade 8', '193', '204', '220', '232'],
-                ['Grade 9', '195', '207', '222', '234'],
-                ['Grade 10', '196', '210', '225', '236'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-3 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-3 text-center text-gray-500">{row[1]}</td>
-                  <td className="p-3 text-center text-gray-900 font-medium">{row[2]}</td>
-                  <td className="p-3 text-center text-indigo-600 font-medium">{row[3]}</td>
-                  <td className="p-3 text-center text-purple-600 font-bold">{row[4]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Reading percentile chart by grade</h2>
+        <MapNormsBySeason subject="reading" />
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Is one score good in every grade?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          No. A Math RIT of 220 is at the {ordinal(percentileOf('math', 3, 220))} percentile in Grade 3 and the {ordinal(percentileOf('math', 8, 220))} in Grade 8. This table shows the national percentile of common fall Math scores in each grade.
+        </p>
+        <MapScoreTable subject="math" scores={[190, 200, 210, 220, 230, 240, 250]} grades={['2', '3', '4', '5', '6', '7', '8']} />
+        <p className="text-sm text-gray-600 mb-6">
+          Looking for another score? The{' '}
+          <Link href="/tools/map-percentile-calculator" className="text-indigo-600 hover:underline">MAP percentile calculator</Link>{' '}
+          shows any score in every grade.
+        </p>
       </section>
 
       <section>
@@ -5286,9 +4874,42 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       </section>
 
       <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">What to Do With Your Child&apos;s Score</h2>
+        <div className="space-y-4 mb-6">
+          {[
+            {
+              band: 'Gifted range (90th percentile and above)',
+              style: 'bg-purple-50 border-purple-100',
+              action: "Ask the school's gifted coordinator whether your child is referred for evaluation automatically. Many districts require a parent to start the process. Bring the MAP Family Report, and if your district uses CogAT alongside MAP, request that testing as well.",
+            },
+            {
+              band: 'Strong (75th to 89th percentile)',
+              style: 'bg-indigo-50 border-indigo-100',
+              action: 'No urgent action needed. Consider enrichment in the strong subject, such as a club, competition maths or harder reading, and watch whether the next score moves towards the 90th percentile.',
+            },
+            {
+              band: 'On track (25th to 74th percentile)',
+              style: 'bg-gray-50 border-gray-100',
+              action: 'Performance is typical for the grade. Focus on growth: is the gain between tests keeping up with the norm? A student at the 50th percentile with below-expected growth may need support even though the score looks average.',
+            },
+            {
+              band: 'Below average (below the 25th percentile)',
+              style: 'bg-red-50 border-red-100',
+              action: 'Ask the teacher which skill gaps MAP identified. The Learning Continuum report links each RIT range to specific skills, which is more useful than the score alone. Targeted support in those skills works better than general preparation.',
+            },
+          ].map(({ band, style, action }) => (
+            <div key={band} className={`rounded-xl border p-5 ${style}`}>
+              <h3 className="font-semibold text-gray-900 mb-2">{band}</h3>
+              <p className="text-sm text-gray-700 leading-relaxed">{action}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Gifted Identification and the 90th Percentile</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Most US school districts that use MAP as a gifted screening tool trigger a referral at the <strong>90th percentile</strong> for the child&apos;s grade. The exact RIT value at the 90th percentile changes by grade (Grade 3 Math: 208; Grade 8 Math: 238), so a fixed number is never the right threshold — always compare to the grade-specific table above.
+          Most US school districts that use MAP as a gifted screening tool trigger a referral at the <strong>90th percentile</strong> for the child&apos;s grade. The exact RIT value at the 90th percentile changes by grade (fall Grade 3 Math: {mathRit(3, 90)}; Grade 8 Math: {mathRit(8, 90)}), so a fixed number is never the right threshold — always compare to the grade-specific table above.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           A MAP referral typically initiates a more comprehensive evaluation (usually the CogAT group reasoning test, and in some cases an individual WISC-V). MAP alone is not sufficient for formal gifted placement in most districts. For the full pathway, see our{' '}
@@ -5297,14 +4918,14 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </Link>.
         </p>
         <Callout>
-          <strong>Important:</strong> These tables show <em>fall</em> norms. If your child&apos;s MAP score is from spring testing, the benchmark for the same grade is typically 5–8 RIT points higher in Math and 4–6 points higher in Reading. Using a spring score against fall norms makes the percentile appear artificially low.
+          <strong>Important:</strong> Match the table to the test season. The average Grade 3 Math score is {mathRit(3, 50)} in fall and {mathRit(3, 50, 'spring')} in spring, so comparing a spring score with fall norms makes the percentile look higher than it is.
         </Callout>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Typical Annual Growth in RIT Points</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          RIT growth decelerates with age. A kindergartner grows about 11–12 points per year in Math; a Grade 8 student grows only 3–4 points. This is not because learning slows — the RIT scale is calibrated so that harder content corresponds to fewer points of gain. What matters is whether growth is at, above, or below the typical rate for the grade. For detailed growth norms, see the{' '}
+          RIT growth decelerates with age. From fall to spring, the average kindergartner gains about 17 points in Math; the average Grade 8 student gains about 7. This is not because learning slows — the RIT scale is calibrated so that harder content corresponds to fewer points of gain. What matters is whether growth is at, above, or below the typical rate for the grade. For detailed growth norms, see the{' '}
           <Link href="/blog/nwea-map-growth-norms" className="text-indigo-600 hover:underline">
             NWEA MAP growth norms guide
           </Link>.
@@ -5319,10 +4940,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </p>
         </div>
         <Link
-          href="/tools/nwea-rit-calculator"
+          href="/tools/map-percentile-calculator"
           className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap"
         >
-          Open RIT Calculator →
+          Open percentile calculator →
         </Link>
       </div>
 
@@ -5330,8 +4951,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related NWEA Guides</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
-            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'NWEA MAP Scores by Grade Level 2026: RIT Averages + Percentile Chart (K–10)' },
-            { href: '/blog/what-is-a-good-nwea-map-score', tag: 'Benchmarks', title: 'What Is a Good MAP Score by Grade? 2026 RIT Benchmarks (K–10)' },
+            { href: '/blog/nwea-map-scores-explained', tag: 'Full Guide', title: 'NWEA MAP Scores Explained: What a RIT Score Means' },
+            { href: '/tools/map-scores-by-grade-level-2026', tag: 'Full Table', title: 'MAP Scores by Grade Level 2026: Every Season, K–12' },
             { href: '/blog/nwea-map-score-dropped', tag: 'Troubleshooting', title: 'Why Did My Child\'s MAP Score Drop? Normal Drop vs. Real Setback' },
             { href: '/blog/gifted-program-testing-guide', tag: 'Gifted', title: 'US Gifted Program Testing 2026: Exact Thresholds and How to Prepare' },
           ].map((link) => (
@@ -5526,7 +5147,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             { href: '/blog/uae-cat4-test-guide', tag: 'UAE Guide', title: 'UAE CAT4 Test Guide 2026: SAS Bands, School Use, and How to Prepare' },
             { href: '/blog/cogat-scores-explained', tag: 'CogAT', title: 'CogAT Scores Explained 2026: What SAS 121 Means + Full SAS-to-Percentile Chart' },
             { href: '/blog/what-is-a-standardised-score', tag: 'Scores', title: 'What Is a Standardised Score? Mean 100, SD 15 Explained for Parents' },
-            { href: '/blog/nwea-map-scores-explained', tag: 'NWEA MAP', title: 'NWEA MAP Scores by Grade Level 2026: RIT Averages + Percentile Chart (K–10)' },
+            { href: '/blog/nwea-map-percentile-chart-2026', tag: 'NWEA MAP', title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>

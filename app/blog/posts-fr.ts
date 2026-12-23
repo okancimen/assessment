@@ -1,4 +1,5 @@
 import type { BlogPostMeta } from './posts'
+import { mathRit } from '../../lib/nwea-rit-data'
 
 export const BLOG_POSTS_FR: BlogPostMeta[] = [
   {
@@ -742,15 +743,15 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     shortTitle: 'Scores NWEA MAP : guide complet',
     description:
       'Qu\'est-ce que le NWEA MAP et comment lire ses résultats ? Guide pour les parents sur l\'échelle RIT, les percentiles et les objectifs de progression.',
-    tldr: 'Le NWEA MAP Growth est un test adaptatif utilisé dans les écoles américaines et certains établissements internationaux. Les scores RIT (Rasch Unit) mesurent le niveau absolu de l\'enfant sur une échelle continue de la maternelle à la terminale. Un élève de CM2 avec un RIT de mathématiques de 216 se situe au 75e percentile pour son niveau. La progression typique est de 6 à 8 points RIT par an au primaire.',
+    tldr: `Le NWEA MAP Growth est un test adaptatif utilisé dans les écoles américaines et certains établissements internationaux. Les scores RIT (Rasch Unit) mesurent le niveau absolu de l\'enfant sur une échelle continue de la maternelle à la terminale. Un élève de CM2 avec un RIT de mathématiques de ${mathRit(5, 75)} en automne se situe au 75e percentile pour son niveau. En mathématiques, la progression moyenne de l\'automne au printemps est de 10 à 15 points RIT du CE2 au CM2.`,
     date: '2026-09-26',
-    dateModified: '2026-09-26',
+    dateModified: '2026-12-23',
     readTime: '7 min de lecture',
     tags: ['academic-testing'],
     faqs: [
       {
         q: 'Qu\'est-ce qu\'un bon score RIT au NWEA MAP ?',
-        a: 'Un « bon » score RIT dépend du niveau scolaire et de la matière. En CM2 (Grade 5 américain), la moyenne nationale en mathématiques est d\'environ 205 en automne. Un score de 216 correspond au 75e percentile. Ce qui est plus important que le score absolu, c\'est la progression : un enfant qui gagne 10 points RIT dans une année où la norme est 7 montre une croissance accélérée.',
+        a: `Un « bon » score RIT dépend du niveau scolaire et de la matière. En CM2 (Grade 5 américain), la moyenne nationale en mathématiques est de ${mathRit(5, 50)} en automne. Un score de ${mathRit(5, 75)} correspond au 75e percentile. Ce qui est plus important que le score absolu, c\'est la progression : un enfant qui gagne 14 points RIT dans une année où la norme est 10 montre une croissance accélérée.`,
       },
       {
         q: 'La différence entre le score RIT et le percentile ?',
@@ -1669,7 +1670,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     slug: 'guide-evaluation-personnalite-enfant',
     contentSlug: 'child-personality-assessment-guide',
     title: "Qu'est-ce qu'une Évaluation de Personnalité Enfant ? Le Test VIA Expliqué",
-    shortTitle: 'Test de Personnalité Gratuit pour Enfants : 24 Traits VIA — Guide Parents',
+    shortTitle: 'Test de Personnalité Gratuit pour Enfants : 24 Traits VIA',
     description: "Test de personnalité gratuit pour enfants de 6–20 ans : qu'est-ce que le VIA, comment fonctionne-t-il, les 24 forces de caractère en 6 vertus, niveaux par âge et comment utiliser les résultats.",
     tldr: "Selon Eduentry, l'évaluation de personnalité gratuite basée sur VIA (6–20 ans) se complète en moins de 5 minutes, identifie les 5 Forces Signature et 3 Domaines de croissance, et génère des activités personnalisées par IA. Aucun compte nécessaire.",
     date: '2026-10-23',

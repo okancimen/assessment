@@ -11,9 +11,9 @@ import HeroRadarCard from '@/components/personality/HeroRadarCard'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'Free Character Strengths Test for Children — 24 VIA Traits, Ages 6–20 | Eduentry',
+  title: { absolute: 'Free Character Strengths Test for Children | Eduentry' },
   description:
-    'Free character strengths test for children aged 6–20. You rate — your child doesn\'t sit a test. Identifies top 5 Signature Strengths, 3 Growth Areas, and AI-personalised development activities in under 5 minutes.',
+    "Free character strengths test for ages 6–20. You answer, your child doesn't sit a test. See 5 top strengths and 3 growth areas in about 5 minutes.",
   keywords: [
     'child personality assessment',
     'VIA character strengths test',

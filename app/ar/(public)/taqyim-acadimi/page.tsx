@@ -5,7 +5,7 @@ import GuestAcademicStartForm from '@/app/academic-assessment/GuestAcademicStart
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'تقييم أكاديمي مجاني للأطفال | ذكاء اصطناعي — Eduentry',
+  title: { absolute: 'تقييم أكاديمي مجاني للأطفال | Eduentry' },
   description:
     'قيّم مستوى طفلك الأكاديمي في اللغة الإنجليزية والرياضيات والاستدلال اللفظي وغير اللفظي. أعمار 6–20. بدون تسجيل. نتائج فورية.',
   keywords: [

@@ -6,7 +6,7 @@ const content: SampleReportContent = {
   inLanguage: 'es',
   ogLocale: 'es_ES',
   meta: {
-    title: 'Informe de Evaluación de Ejemplo: Mira lo que Recibirás',
+    title: 'Informe de Evaluación Académica de Ejemplo',
     description: 'Mira un informe de evaluación real de Eduentry: puntuación estandarizada, percentil, desglose por materia, análisis por temas y recomendaciones personalizadas.',
     keywords: ['informe de evaluación de ejemplo', 'ejemplo de informe eduentry', 'ejemplo de informe de evaluación infantil', 'informe de puntuación estandarizada', 'informe de percentil', 'resultados de test gratuito para niños'],
     ogTitle: 'Informe de Evaluación de Ejemplo — Eduentry',

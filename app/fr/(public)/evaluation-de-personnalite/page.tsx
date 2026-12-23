@@ -6,9 +6,9 @@ import HeroRadarCard from '@/components/personality/HeroRadarCard'
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: "Test de Forces de Caractère Gratuit pour Enfants — 24 Traits VIA, 6–20 Ans | Eduentry",
+  title: { absolute: 'Test de Forces de Caractère pour Enfants | Eduentry' },
   description:
-    "Découvrez les forces de caractère uniques de votre enfant grâce à notre évaluation de personnalité scientifique et IA. Âges 6–20. Questionnaire gratuit pour les parents. Rapport personnalisé instantané.",
+    'Découvrez les forces de caractère de votre enfant : questionnaire gratuit pour parents, 24 traits VIA, de 6 à 20 ans, rapport personnalisé immédiat.',
   keywords: [
     "évaluation de personnalité enfant",
     "test forces de caractère VIA",

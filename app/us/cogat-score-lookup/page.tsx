@@ -7,9 +7,9 @@ import CogAtScoreLookup from '@/components/tools/CogAtScoreLookup'
 const URL = 'https://eduentry.com/us/cogat-score-lookup'
 
 export const metadata: Metadata = {
-  title: "CogAT Score Percentile Lookup 2026 — What Does My Child's SAS Mean?",
+  title: { absolute: "CogAT Score Lookup: What Does My Child's SAS Mean?" },
   description:
-    "Free CogAT score lookup: enter your child's Composite SAS to instantly see the national percentile band and whether it meets gifted-programme thresholds. Based on CogAT standard age norms (mean 100, SD 16).",
+    "Enter your child's CogAT composite SAS to see the national percentile and whether it meets common gifted program thresholds. Free, no sign-up.",
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {

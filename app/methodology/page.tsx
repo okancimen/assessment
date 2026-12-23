@@ -7,8 +7,8 @@ import { AUTHOR_SCHEMA } from '@/components/blog/Author'
 import { REVIEWER_SCHEMA, ReviewedByStamp, ReviewedByBox } from '@/components/blog/ReviewedBy'
 
 export const metadata: Metadata = {
-  title: 'Standardised Score Guide (Mean 100, SD 15) & IRT | Eduentry',
-  description: 'How Eduentry uses 2PL Item Response Theory and MAP estimation to produce standardised academic scores (mean 100, SD 15) for children aged 6–17, benchmarked internationally.',
+  title: { absolute: 'Standardised Score Guide (Mean 100, SD 15) | Eduentry' },
+  description: 'How Eduentry uses Item Response Theory to produce standardised academic scores (mean 100, SD 15) for ages 6–17, benchmarked internationally.',
   keywords: 'Item Response Theory children, IRT adaptive assessment, standardised score children, MAP estimation, educational benchmarking methodology, adaptive testing UK',
   alternates: { canonical: 'https://eduentry.com/methodology', languages: { 'en-GB': 'https://eduentry.com/methodology', es: 'https://eduentry.com/es/metodologia', tr: 'https://eduentry.com/tr/metodoloji', fr: 'https://eduentry.com/fr/methodologie', ar: 'https://eduentry.com/ar/manhajiyya', ru: 'https://eduentry.com/ru/metodologiya', zh: 'https://eduentry.com/zh/fangfalun', 'x-default': 'https://eduentry.com/methodology' } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },

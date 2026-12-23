@@ -2,6 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { US_CONTENT } from './content-us'
+import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit } from '@/lib/nwea-rit-data'
 
 export const FR_CONTENT: Record<string, React.ReactNode> = {
 
@@ -1463,17 +1464,17 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Le score produit par MAP Growth s'appelle un score RIT (abréviation de Rasch Unit). Ce n'est pas un pourcentage et ce n'est pas un équivalent de niveau scolaire. C'est une position sur une échelle à intervalles égaux qui couvre l'ensemble du cursus de la maternelle à la terminale — la même échelle continue de la petite enfance jusqu'au lycée.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Un enfant typique en début de maternelle commence avec un score RIT en mathématiques d'environ 140–150. À la fin du CM2 (Grade 5 américain), la moyenne se situe autour de 210–215. En fin de 4e (Grade 8), la moyenne est d'environ 218–222. L'échelle est continue et cohérente : un score RIT de 210 en mathématiques représente exactement le même niveau de connaissances qu'il appartienne à un élève de CM1 ou de 6e.
+          Un enfant typique en début de maternelle commence avec un score RIT en mathématiques de {mathRit('K', 50)} en moyenne. À la fin du CM2 (Grade 5 américain), la moyenne est de {mathRit(5, 50, 'spring')}. En fin de 4e (Grade 8), elle est de {mathRit(8, 50, 'spring')}. L'échelle est continue et cohérente : un score RIT de 210 en mathématiques représente exactement le même niveau de connaissances qu'il appartienne à un élève de CM1 ou de 6e.
         </p>
         <Callout>
-          <strong className="text-indigo-900">L'atout clé du score RIT :</strong> Comme l'échelle est cohérente entre tous les niveaux, vous pouvez directement comparer le score RIT d'un enfant aux normes de son niveau — et voir non seulement s'il est au niveau, mais de combien il est en avance ou en retard. Un élève de CE2 avec un RIT de mathématiques de 220 performe au niveau d'un élève de 5e.
+          <strong className="text-indigo-900">L'atout clé du score RIT :</strong> Comme l'échelle est cohérente entre tous les niveaux, vous pouvez directement comparer le score RIT d'un enfant aux normes de son niveau — et voir non seulement s'il est au niveau, mais de combien il est en avance ou en retard. Un élève de CE2 avec un RIT de mathématiques de 220 performe entre le niveau moyen de 5e et celui de 4e.
         </Callout>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Repères de scores RIT par niveau scolaire</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Le tableau suivant présente les normes nationales NWEA 2020 — les scores RIT moyens pour les élèves américains en début d&apos;année, ainsi que ce qui représente une performance solide (environ le 75e percentile). Les équivalences françaises sont approximatives. Pour vérifier un score précis, utilisez notre{' '}
+          Le tableau suivant présente les normes nationales NWEA 2025 — les scores RIT moyens pour les élèves américains en début d&apos;année, ainsi que ce qui représente une performance solide (environ le 75e percentile). Les équivalences françaises sont approximatives. Pour vérifier un score précis, utilisez notre{' '}
           <Link href="/tools/nwea-rit-calculator" className="text-indigo-600 hover:underline font-medium">calculateur interactif de scores RIT NWEA</Link>.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-4">
@@ -1489,15 +1490,15 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Maternelle', '144', '154', '139', '150'],
-                ['CP', '163', '173', '158', '170'],
-                ['CE1', '178', '188', '169', '181'],
-                ['CE2', '188', '199', '177', '191'],
-                ['CM1', '197', '208', '185', '199'],
-                ['CM2', '205', '216', '191', '206'],
-                ['6e', '211', '222', '197', '212'],
-                ['5e', '215', '226', '201', '217'],
-                ['4e', '218', '229', '204', '220'],
+                ['Maternelle', ...fallAverageAnd75thCells('K')],
+                ['CP', ...fallAverageAnd75thCells('1')],
+                ['CE1', ...fallAverageAnd75thCells('2')],
+                ['CE2', ...fallAverageAnd75thCells('3')],
+                ['CM1', ...fallAverageAnd75thCells('4')],
+                ['CM2', ...fallAverageAnd75thCells('5')],
+                ['6e', ...fallAverageAnd75thCells('6')],
+                ['5e', ...fallAverageAnd75thCells('7')],
+                ['4e', ...fallAverageAnd75thCells('8')],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
@@ -1509,7 +1510,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-gray-500">Source : NWEA 2020 MAP Growth Norms for Student and School Achievement Status and Growth.</p>
+        <p className="text-sm text-gray-500">Source : <a href={MAP_NORMS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="hover:underline">NWEA 2025 MAP Growth norms</a>.</p>
       </section>
 
       <section>
@@ -1531,10 +1532,10 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           L'une des fonctionnalités les plus précieuses du MAP est le suivi de la progression dans le temps. La progression typique du score RIT de mathématiques entre l'automne et le printemps :
         </p>
         <ul className="space-y-2 mb-4">
-          <Bullet><strong>Maternelle–CE1 :</strong> environ 10–12 points RIT par an (croissance rapide en début de littératie et numératie)</Bullet>
-          <Bullet><strong>CE2–CM2 :</strong> environ 6–8 points RIT par an (la progression ralentit à mesure que le contenu devient plus complexe)</Bullet>
-          <Bullet><strong>6e–4e :</strong> environ 3–5 points RIT par an (la progression ralentit significativement au collège)</Bullet>
-          <Bullet><strong>Lycée :</strong> environ 1–3 points RIT par an (proche du plafond de l'échelle pour les élèves avancés)</Bullet>
+          <Bullet><strong>Maternelle–CE1 :</strong> environ 15–17 points RIT en mathématiques, de l'automne au printemps (croissance rapide en début de littératie et numératie)</Bullet>
+          <Bullet><strong>CE2–CM2 :</strong> environ 10–15 points RIT (la progression ralentit à mesure que le contenu devient plus complexe)</Bullet>
+          <Bullet><strong>6e–4e :</strong> environ 7–10 points RIT (la progression ralentit significativement au collège)</Bullet>
+          <Bullet><strong>Lycée :</strong> environ 3–5 points RIT (proche du plafond de l'échelle pour les élèves avancés)</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           Un enfant qui progresse davantage que ces normes affiche une croissance accélérée. Un enfant qui ne gagne que 2 points RIT dans une année où 7 est la norme peut avoir besoin d'un soutien supplémentaire, même si son score absolu est encore au-dessus de la moyenne de son niveau.

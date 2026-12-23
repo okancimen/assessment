@@ -5,7 +5,7 @@ import GuestAcademicStartForm from '@/app/academic-assessment/GuestAcademicStart
 const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
-  title: 'Evaluación Académica Gratuita para Niños — Eduentry',
+  title: { absolute: 'Evaluación Académica Gratuita para Niños | Eduentry' },
   description:
     'Mide las habilidades académicas de tu hijo en inglés, matemáticas, razonamiento verbal y no verbal. 6–20 años. Sin registro. Resultados instantáneos.',
   keywords: [

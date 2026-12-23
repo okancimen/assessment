@@ -1,3 +1,10 @@
+import { growthOf, languageRit, mathRit, ordinal, percentileOf, readingRit } from '../../lib/nwea-rit-data'
+
+const GRADES_K_TO_8 = ['K', '1', '2', '3', '4', '5', '6', '7', '8']
+const perGrade = (grades: string[], value: (grade: string) => number | string) =>
+  grades.map((g) => `${g === 'K' ? 'Kindergarten' : `Grade ${g}`} ${value(g)}`).join(', ')
+const GRADES_3_TO_8 = GRADES_K_TO_8.slice(3)
+
 export interface Faq {
   q: string
   a: string
@@ -185,7 +192,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'how-to-get-tech-internship-before-university',
     title: 'Tech Work Experience for Year 12 Students: How to Get a Placement at Google, Microsoft or a Start-up',
-    shortTitle: 'Tech Work Experience Year 12: Google, Microsoft and Start-ups',
+    shortTitle: 'Tech Work Experience Year 12: Google, Microsoft, Start-ups',
     description:
       'How UK students in Year 12 (and earlier) can get tech work experience — formal schemes at Google, Microsoft, BT and IBM, plus how to approach local start-ups with no portfolio.',
     tldr: 'UK students aged 14–18 can access technology work experience through formal programmes at Google, Microsoft, Amazon, IBM, BT, Sky, and BBC Technology, and via KPMG, Deloitte, PwC, and EY tech schemes. Smaller tech firms typically offer more hands-on responsibility and broader exposure than large corporates.',
@@ -450,7 +457,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'what-is-a-standardised-score',
     title: 'What Is a Standardised Score? A Clear Guide for Parents',
-    shortTitle: 'What Is a Standardised Score? Plain-English Guide for Parents',
+    shortTitle: 'What Is a Standardised Score? A Parent\'s Guide',
     description:
       'Score of 100 = average. 115 = 84th percentile. 130 = 98th percentile (grammar school range). Understand your child\'s standardised score exactly — what it means, what\'s strong, and how the 11+, CAT4 and NWEA MAP all use the same scale.',
     tldr: 'A standardised score of 100 is exactly average for age; 115 is the 84th percentile; 130 is the 98th percentile. For 11+ grammar school entry, most areas outside London require a Standardised Age Score (SAS) of 111–118; Barnet and Sutton selective schools require 121–132.',
@@ -642,7 +649,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'gifted-program-testing-guide',
     title: 'Gifted Program Testing Guide: How US Gifted Identification Works and How to Prepare',
-    shortTitle: 'US Gifted Program Testing 2026: Exact Thresholds and How to Prepare',
+    shortTitle: 'US Gifted Program Testing 2026: Thresholds and Prep Guide',
     description:
       'CogAT SAS 121+ (90th percentile) qualifies for most enrichment programs. WISC-V IQ 130+ (98th percentile) for formal gifted ID. NYC G&T cut-offs, what each test actually measures, and what parents can do before testing day.',
     tldr: 'According to the National Association for Gifted Children (NAGC), most US gifted programs require an IQ of 130 or above (98th+ percentile) for formal identification. New York City\'s Gifted & Talented programme has historically required the 99th percentile. Pull-out enrichment programmes typically accept the 90th–95th percentile. The most widely used group screening test is the CogAT; the standard individual IQ test is the WISC-V.',
@@ -701,40 +708,40 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'nwea-map-scores-explained',
-    title: 'NWEA MAP Scores by Grade Level 2026: RIT Averages + Percentile Chart (K–10)',
-    shortTitle: 'NWEA MAP Scores by Grade Level 2026: What\'s Average vs Gifted',
+    title: 'NWEA MAP Scores Explained 2026: What a RIT Score Means',
+    shortTitle: 'NWEA MAP Scores Explained: What a RIT Score Means',
     description:
-      "Grade 3 avg = 188 · Grade 5 = 205 · Grade 8 = 218. See if your child is average (50th), above average (75th), or gifted range (90th) in Math and Reading with the full 2026 K–10 chart.",
-    tldr: 'According to NWEA\'s 2020 national norming study — the current benchmark for 2025–26 — the national average MAP Math RIT score is 188 in Grade 3, 205 in Grade 5, and 218 in Grade 8. Reading averages: Grade 3 = 177, Grade 5 = 191, Grade 8 = 204. The 90th percentile (gifted referral threshold) for Grade 5 Math is RIT 225; Grade 8 Math is 238. Gifted identification programmes typically require the 90th–95th percentile depending on district.',
+      'What a MAP RIT score and percentile mean, average scores for Grades 3 to 8, the scores that lead to gifted referral, and how much growth to expect.',
+    tldr: `A RIT score shows what a student is ready to learn, on one scale from Kindergarten to Grade 12. The percentile compares it with students in the same grade and season. In the NWEA 2025 norms, the fall Math average is ${mathRit(3, 50)} in Grade 3, ${mathRit(5, 50)} in Grade 5 and ${mathRit(8, 50)} in Grade 8. The Reading averages are ${readingRit(3, 50)}, ${readingRit(5, 50)} and ${readingRit(8, 50)}. The 90th percentile, a common gifted referral threshold, is ${mathRit(5, 90)} in Grade 5 Math and ${mathRit(8, 90)} in Grade 8 Math.`,
 
     date: '2026-06-17',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-23',
     readTime: '10 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'US Education', 'Gifted Programs', 'Assessment'],
     faqs: [
       {
         q: 'What are NWEA MAP RIT scores by grade level for 2026?',
-        a: 'Average fall 2026 MAP RIT scores by grade (NWEA 2020 national norms): Math — Grade 3 ≈ 188, Grade 4 ≈ 197, Grade 5 ≈ 205, Grade 6 ≈ 211, Grade 7 ≈ 215, Grade 8 ≈ 219. Reading — Grade 3 ≈ 177, Grade 4 ≈ 185, Grade 5 ≈ 191, Grade 6 ≈ 197, Grade 7 ≈ 201, Grade 8 ≈ 204. Language Usage — Grade 3 ≈ 179, Grade 4 ≈ 187, Grade 5 ≈ 193, Grade 6 ≈ 198, Grade 8 ≈ 204. A score 10+ points above the grade average is approximately the 75th percentile; 15+ points above is around the 90th percentile.',
+        a: `Average fall MAP scores in the NWEA 2025 norms: Math — ${perGrade(GRADES_3_TO_8, (g) => mathRit(g, 50))}. Reading — ${perGrade(GRADES_3_TO_8, (g) => readingRit(g, 50))}. Language Usage — ${perGrade(GRADES_3_TO_8, (g) => languageRit(g, 50))}. About 11 points above the average is the 75th percentile, and about 21 points above is the 90th.`,
       },
       {
         q: 'What is a good MAP ELA/Reading score for fall 2026?',
-        a: 'For fall 2026 (which uses the same 2020 NWEA norms), a strong MAP Reading RIT score varies by grade: Grade 3 above 202 (≈90th percentile), Grade 4 above 210 (≈90th percentile), Grade 5 above 217 (≈90th percentile), Grade 6 above 223 (≈90th percentile), Grade 7 above 228 (≈90th percentile). A score of 217 in Grade 5 Reading places a student roughly at the 90th percentile nationally — well into the range that triggers gifted evaluation in most districts. NWEA does not publish separate "fall 2026" norms; the 2020 national norms apply.',
+        a: `In fall, the 90th percentile in MAP Reading is: ${perGrade(GRADES_3_TO_8, (g) => readingRit(g, 90))}. Many districts use that level to start a gifted evaluation. The 75th percentile, a strong score, is ${readingRit(3, 75)} in Grade 3 and ${readingRit(5, 75)} in Grade 5.`,
       },
       {
         q: 'What are MAP Language Usage scores by grade level for 2026?',
-        a: 'Average fall 2026 MAP Language Usage RIT scores by grade (from the 2020 NWEA national norms): Grade 3 ≈ 179, Grade 4 ≈ 187, Grade 5 ≈ 193, Grade 6 ≈ 198, Grade 7 ≈ 201, Grade 8 ≈ 204. The 90th percentile cut-offs are: Grade 3 ≈ 196, Grade 5 ≈ 210, Grade 8 ≈ 221. Language Usage scores typically run 5–10 RIT points below Reading scores at the same grade level and measure grammar, punctuation, sentence structure, and writing conventions.',
+        a: `Average fall Language Usage scores in the NWEA 2025 norms: ${perGrade(GRADES_3_TO_8, (g) => languageRit(g, 50))}. The 90th percentile is ${languageRit(3, 90)} in Grade 3, ${languageRit(5, 90)} in Grade 5 and ${languageRit(8, 90)} in Grade 8. Averages are within a few points of Reading. The test measures grammar, punctuation, sentence structure and writing conventions, and norms start in Grade 2.`,
       },
       {
         q: 'What is a RIT score on the NWEA MAP test?',
-        a: 'A RIT (Rasch Unit) score is a position on a continuous equal-interval scale that spans the entire K–12 curriculum. Unlike a percentage, the same RIT score means the same level of knowledge regardless of grade. A typical kindergartner starts around RIT 140–150 in Math; the average Grade 5 student is around 205–210. RIT scores grow year over year as students learn.',
+        a: `A RIT (Rasch Unit) score is a position on a continuous equal-interval scale that spans the entire K–12 curriculum. Unlike a percentage, the same RIT score means the same level of knowledge regardless of grade. In fall Math, the average is ${mathRit('K', 50)} in Kindergarten and ${mathRit(5, 50)} in Grade 5. RIT scores grow year over year as students learn.`,
       },
       {
         q: 'What is a good MAP score for my child\'s grade?',
-        a: 'Average fall MAP Math RIT scores by grade: Grade 3 ≈ 188, Grade 4 ≈ 197, Grade 5 ≈ 205, Grade 6 ≈ 211, Grade 7 ≈ 215. A score 10+ points above the grade average (roughly the 75th percentile) is strong. A score 15+ points above average (around the 90th percentile) is often enough to trigger a gifted evaluation referral in many districts.',
+        a: `A good score is relative to the grade. The 50th percentile is average and the 75th is strong. In fall Math, the 75th percentile is: ${perGrade(GRADES_3_TO_8, (g) => mathRit(g, 75))}. Scores at the 90th percentile are often enough to start a gifted evaluation.`,
       },
       {
         q: 'What MAP score qualifies a child for gifted programs?',
-        a: 'Most districts that use MAP for gifted referrals trigger evaluation at the 90th or 95th percentile for the child\'s grade. The exact RIT that corresponds to these percentiles changes by grade. For example, a Grade 4 student scoring Math RIT 215 is approximately at the 90th percentile. Check your district\'s specific policy — thresholds vary significantly.',
+        a: `Most districts that use MAP for gifted referrals start an evaluation at the 90th or 95th percentile for the child's grade. For example, in fall of Grade 4 the 90th percentile in Math is ${mathRit(4, 90)} and the 95th is ${mathRit(4, 95)}. Check your district's policy, because thresholds vary.`,
       },
       {
         q: 'How often is the NWEA MAP test given?',
@@ -742,7 +749,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What is a typical RIT score growth per year?',
-        a: 'According to NWEA national norms, students typically grow about 6–8 RIT points per year in the earlier grades (K–3) and this growth decelerates as they get older — around 3–5 points per year by Grade 6–7. A student who grows faster than projected is accelerating relative to peers; a student who grows slower than projected is falling behind in relative terms even if their absolute score is increasing.',
+        a: 'In the NWEA 2025 norms, average fall-to-spring growth in Math is about 15 to 17 RIT points from Kindergarten to Grade 3, 10 to 13 in Grades 4 to 6 and 7 in Grades 7 and 8. Reading slows sooner: about 9 points in Grade 3, 5 in Grade 5 and 2 in Grade 8. A student who gains less than the norm loses ground in percentile terms even if the score rises.',
       },
       {
         q: 'Do MAP scores predict high school success?',
@@ -762,7 +769,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What is the Lexile level and how does it relate to MAP Reading scores?',
-        a: 'NWEA MAP Reading scores link directly to Lexile measures, which are used to match students to appropriately challenging books. A student with a MAP Reading RIT of 200 (approximately Grade 3 average) corresponds to roughly Lexile 500–600L. As MAP Reading scores increase, so does the Lexile range of books that are appropriate. Parents can use their child\'s Lexile range to select books that challenge without frustrating.',
+        a: 'NWEA MAP Reading scores link directly to Lexile measures, which are used to match students to appropriately challenging books. A student with a MAP Reading RIT of 200 (between the Grade 4 and Grade 5 fall averages) corresponds to roughly Lexile 500–600L. As MAP Reading scores increase, so does the Lexile range of books that are appropriate. Parents can use their child\'s Lexile range to select books that challenge without frustrating.',
       },
     ],
     cta: {
@@ -781,7 +788,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Targeted MAP prep raises RIT scores 3–6 points per season. What works: skill targeting at the right RIT band, vocabulary depth for Reading, fractions for Grades 4–7 Math — plus the 3 mistakes that waste prep time.',
     tldr: 'MAP Growth is an adaptive achievement test — test-taking tricks don\'t work. What raises RIT scores is genuine content mastery in the skills just above your child\'s current level. For Reading: vocabulary depth (morphology study) + daily reading at 100–200 Lexile above current level. For Math: fractions are the #1 barrier at Grades 4–7; use the NWEA Learning Continuum to target content at the next RIT band, not current grade level. Realistic improvement in one 12-16 week window: 3–6 RIT points.',
     date: '2026-10-20',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '10 min read',
     tags: ['NWEA MAP', 'Test Prep', 'US Education', 'RIT Scores', 'Assessment'],
     faqs: [
@@ -816,7 +823,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'singapore-gep-test-guide',
     title: 'Singapore GEP Selection: What It Tests, Who Gets In, and How to Prepare',
-    shortTitle: 'Singapore GEP Selection 2026: Stage 1, Stage 2 (GAT) and How to Prepare',
+    shortTitle: 'Singapore GEP Selection 2026: Stage 1, Stage 2 and Prep',
     description:
       'Singapore GEP selects the top 1% of Primary 3 students. Stage 1 August (English + Maths), Stage 2 October (GAT — reasoning, not curriculum). Nine GEP centres, results November. What preparation actually helps.',
     tldr: 'GEP selects approximately 1% of the Primary 3 cohort (~1,000 students). Stage 1 (August, all P3 students): English Language and Mathematics. Stage 2 (October, top ~5%): EL and Maths at a higher level, plus the General Ability Test (GAT) — a curriculum-independent test of verbal, quantitative, and spatial reasoning. Results in November. The GAT is the key differentiator and cannot be prepared for through syllabus study alone; the best long-term preparation is broad intellectual enrichment.',
@@ -852,7 +859,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'nwea-map-score-dropped',
     title: 'My Child\'s MAP Score Went Down: What It Means and What to Do Next',
-    shortTitle: 'Child\'s MAP Score Dropped? Normal Drop vs. Real Setback — What to Do',
+    shortTitle: 'MAP Score Dropped? Normal Drop vs Real Setback',
     description:
       'A drop of 1–3 RIT points is within normal error. A drop of 4+ RIT points in a Fall-to-Spring window warrants action. This guide explains exactly what a lower MAP score means, what\'s normal by grade, and the steps to take.',
     tldr: 'A drop of 1–3 RIT points between consecutive testing windows is within normal measurement error for MAP Growth and does not indicate a genuine learning regression. A drop of 4+ RIT points — particularly in a Fall-to-Spring window — warrants investigation. According to NWEA research, summer learning loss in Math averages 2–3 RIT points for elementary students, making Fall scores routinely lower than the previous Spring.',
@@ -1094,9 +1101,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'cogat-scores-explained',
     title: 'CogAT Scores Explained 2026: What SAS 121 Means + Full SAS-to-Percentile Chart',
-    shortTitle: 'CogAT Scores 2026: Is SAS 121 Gifted? Full Chart + What to Do Next',
+    shortTitle: 'CogAT Score Chart 2026: What Is a Good or Gifted Score?',
     description:
-      'CogAT SAS 121 = 90th percentile (gifted range). SAS 132 = 98th. This chart maps every score from 70–145 to its exact percentile and stanine — find where your child\'s results land and what it means for school placement.',
+      'CogAT percentiles by SAS: 100 is average, 121 is the 90th percentile and 132 is the 98th. See the full chart and the cut-offs gifted programs use.',
     tldr: 'The CogAT (Cognitive Abilities Test) reports a Standard Age Score (SAS) with a mean of 100 and a standard deviation of 16. A SAS of 116 places a child at approximately the 84th percentile; 132 is the 98th percentile. Most gifted programs require the 90th percentile or above, which corresponds to a CogAT SAS of approximately 121. The test has three batteries — Verbal, Quantitative, and Nonverbal — and a child\'s composite profile matters as much as the overall score.',
     date: '2026-10-17',
     dateModified: '2026-11-14',
@@ -1150,10 +1157,10 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'Is My Child on Grade Level? How to Actually Know (2026 Guide)',
     shortTitle: 'Is My Child on Grade Level? How to Actually Know',
     description:
-      'What does "on grade level" mean? MAP Math averages: Grade 3 = 188, Grade 4 = 197, Grade 5 = 205. Grade-by-grade benchmarks for Math and Reading, signs your child is ahead or behind, and what to do about it.',
-    tldr: '"Grade level" is not a fixed point — it is a range. A child is "on grade level" if they score between the 25th and 75th national percentile on a standardised test. The national average MAP Math RIT score is approximately 188 in Grade 3, 197 in Grade 4, and 205 in Grade 5. School grades are a poor proxy — a child can receive As while performing below the 50th national percentile. The most direct way to check is a standardised adaptive assessment.',
+      `MAP Math averages: Grade 3 = ${mathRit(3, 50)}, Grade 4 = ${mathRit(4, 50)}, Grade 5 = ${mathRit(5, 50)}. Benchmarks by grade, signs your child is ahead or behind, and what to do next.`,
+    tldr: `"Grade level" is not a fixed point — it is a range. A child is "on grade level" if they score between the 25th and 75th national percentile on a standardised test. The national average fall MAP Math RIT score is ${mathRit(3, 50)} in Grade 3, ${mathRit(4, 50)} in Grade 4, and ${mathRit(5, 50)} in Grade 5. School grades are a poor proxy — a child can receive As while performing below the 50th national percentile. The most direct way to check is a standardised adaptive assessment.`,
     date: '2026-11-09',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-23',
     readTime: '8 min read',
     tags: ['Grade Level', 'NWEA MAP', 'US Education', 'Academic Assessment', 'Child Development'],
     faqs: [
@@ -1163,7 +1170,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What MAP RIT score is considered on grade level?',
-        a: 'On grade level = scoring between the 25th and 75th national percentile on MAP. For Math (fall administration): Grade 1 on-level range is approximately RIT 155–173; Grade 3 is 180–199; Grade 5 is 197–216; Grade 7 is 207–226. For Reading: Grade 3 on-level range is approximately 167–191; Grade 5 is 181–206; Grade 7 is 190–217. A score below the 25th percentile typically triggers intervention support in most districts.',
+        a: `On grade level means scoring between the 25th and 75th national percentile. In fall Math that is ${mathRit(1, 25)}–${mathRit(1, 75)} in Grade 1, ${mathRit(3, 25)}–${mathRit(3, 75)} in Grade 3, ${mathRit(5, 25)}–${mathRit(5, 75)} in Grade 5 and ${mathRit(7, 25)}–${mathRit(7, 75)} in Grade 7. In fall Reading it is ${readingRit(3, 25)}–${readingRit(3, 75)} in Grade 3, ${readingRit(5, 25)}–${readingRit(5, 75)} in Grade 5 and ${readingRit(7, 25)}–${readingRit(7, 75)} in Grade 7. A score below the 25th percentile typically triggers support in most districts.`,
       },
       {
         q: 'Can a child be on grade level in one subject but not another?',
@@ -1186,10 +1193,10 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'What Does Your Child\'s MAP Score Mean Globally? US vs. International Benchmarks',
     shortTitle: 'MAP Score Global Context: US vs. International Benchmarks',
     description:
-      'MAP scores are US-normed only. PISA 2022: the US scores 7 points below the OECD math average. A US student at the 90th national percentile (MAP RIT ≈ 225) is roughly the 75th international percentile. See where your child stands globally.',
-    tldr: 'MAP Growth benchmarks your child against US students only — not global peers. PISA 2022 data shows the US ranks 26th in Mathematics among OECD countries, scoring 7 points below the OECD average. A US student at the 90th national percentile (Grade 5 Math RIT ≈ 225) would rank around the 75th international percentile. If your child is competing for university places internationally or aims for a global career, US-only norms tell only part of the story.',
+      `MAP compares your child with US students only. A 90th-percentile Grade 5 Math score (RIT ${mathRit(5, 90)}) is roughly the 75th percentile internationally.`,
+    tldr: `MAP Growth benchmarks your child against US students only — not global peers. PISA 2022 data shows the US ranks 26th in Mathematics among OECD countries, scoring 7 points below the OECD average. A US student at the 90th national percentile (Grade 5 Math RIT ${mathRit(5, 90)}) would rank around the 75th international percentile. If your child is competing for university places internationally or aims for a global career, US-only norms tell only part of the story.`,
     date: '2026-11-09',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-23',
     readTime: '8 min read',
     tags: ['NWEA MAP', 'PISA', 'International Education', 'Academic Assessment', 'US Education'],
     faqs: [
@@ -1203,7 +1210,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What MAP RIT score is internationally competitive?',
-        a: 'There is no perfect MAP-to-PISA conversion, but as a rough guide for Grade 5 Math: a US 50th-percentile student (RIT ≈ 205) performs at approximately the 43rd international percentile. A 90th-percentile student (RIT ≈ 225) performs at approximately the 75th international percentile. Students above the 95th US percentile (RIT ≈ 230+) are genuinely competitive internationally. These are approximations based on PISA–NAEP linking studies, not official NWEA figures.',
+        a: `There is no perfect MAP-to-PISA conversion, but as a rough guide for Grade 5 Math: a US 50th-percentile student (RIT ${mathRit(5, 50)}) performs at approximately the 43rd international percentile. A 90th-percentile student (RIT ${mathRit(5, 90)}) performs at approximately the 75th international percentile. Students above the 95th US percentile (RIT ${mathRit(5, 95)}+) are genuinely competitive internationally. These are approximations based on PISA–NAEP linking studies, not official NWEA figures.`,
       },
     ],
     cta: {
@@ -1216,7 +1223,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'free-online-academic-assessment-children',
     title: 'Free Online Academic Assessment for Children: What to Look For (2026)',
-    shortTitle: 'Free Online Academic Assessment for Children: What to Look For',
+    shortTitle: 'Free Online Academic Assessment for Children: A Guide',
     description:
       'Most free online assessments test only maths and reading — missing verbal and non-verbal reasoning. What a genuine academic assessment covers, red flags to avoid, and how IRT adaptive testing works.',
     tldr: 'Most "free" online academic assessments fail on at least one of three criteria: they test only maths and reading (missing reasoning), they report a percentile against their own users rather than a normed reference population, or they use fixed rather than adaptive testing. A meaningful free assessment uses IRT adaptive technology, covers verbal and non-verbal reasoning alongside curriculum subjects, and reports against a national or international norm group.',
@@ -1252,7 +1259,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'verbal-nonverbal-reasoning-test-children',
     title: 'Verbal and Non-Verbal Reasoning Tests for Children: Free Online Options',
-    shortTitle: 'Verbal & Non-Verbal Reasoning Tests for Children: Free Options',
+    shortTitle: 'Free Verbal & Non-Verbal Reasoning Tests for Children',
     description:
       'Verbal reasoning tests language-based thinking; non-verbal reasoning tests abstract pattern recognition without reading. How they\'re used in CogAT and UK 11+, what scores mean by age, and free online options.',
     tldr: 'Verbal reasoning tests language-based logical thinking (analogies, word relationships, sequences). Non-verbal reasoning tests abstract pattern recognition using shapes only — no reading required, making it the most culture-fair domain. Both are tested in CogAT, UK 11+, and ISEE. A child\'s verbal reasoning reflects language exposure and logical thinking; non-verbal reasoning reflects abstract thinking and spatial capacity. The gap between the two is often as informative as either score alone.',
@@ -1327,16 +1334,16 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'What Is a Good Academic Score for a 9-Year-Old? Benchmarks for Math, Reading and Reasoning',
     shortTitle: 'Good Academic Score for a 9-Year-Old: Grade 3–4 Benchmarks',
     description:
-      'A 9-year-old typically spans Grades 3–4. MAP Math averages: Grade 3 = 188, Grade 4 = 197. Gifted range (90th %ile): Grade 3 = 208, Grade 4 = 217. Reading and reasoning benchmarks, plus when to consider additional testing.',
-    tldr: 'A 9-year-old typically spans Grades 3–4. The national average MAP Math RIT for Grade 3 (fall) is 188; for Grade 4 it is 197. A score of 208+ in Grade 3 or 217+ in Grade 4 places a child at the 90th national percentile — the threshold for gifted referral in most US districts. For Reading: Grade 3 average is 177 (gifted range: 202+); Grade 4 average is 185 (gifted range: 210+). On a standardised reasoning assessment (mean 100, SD 15), a score of 119+ at age 9 is at the 90th percentile.',
+      `Average MAP Math at age 9: ${mathRit(3, 50)} in Grade 3, ${mathRit(4, 50)} in Grade 4. Gifted range starts at ${mathRit(3, 90)} and ${mathRit(4, 90)}. Reading and reasoning benchmarks too.`,
+    tldr: `A 9-year-old typically spans Grades 3–4. The national average fall MAP Math RIT is ${mathRit(3, 50)} in Grade 3 and ${mathRit(4, 50)} in Grade 4. A score of ${mathRit(3, 90)} in Grade 3 or ${mathRit(4, 90)} in Grade 4 is at the 90th national percentile, the threshold for gifted referral in most US districts. For Reading, the Grade 3 average is ${readingRit(3, 50)} (gifted range: ${readingRit(3, 90)}+) and the Grade 4 average is ${readingRit(4, 50)} (gifted range: ${readingRit(4, 90)}+). On a standardised reasoning assessment (mean 100, SD 15), a score of 119+ at age 9 is at the 90th percentile.`,
     date: '2026-11-09',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-23',
     readTime: '8 min read',
     tags: ['Grade Level', 'NWEA MAP', 'Age 9', 'Gifted Programs', 'Academic Assessment'],
     faqs: [
       {
         q: 'What MAP score is good for a 9-year-old?',
-        a: 'It depends on the grade. For Grade 3 (most 8–9 year olds): Math RIT 188 is average; 199 is strong (75th percentile); 208+ is gifted-range (90th percentile). For Grade 4: Math RIT 197 is average; 208 is strong; 217+ is gifted-range. For Reading: Grade 3 average is 177 (strong ≈ 191, gifted ≈ 202+); Grade 4 average is 185 (strong ≈ 199, gifted ≈ 210+).',
+        a: `It depends on the grade. For Grade 3 (most 8–9 year olds), a fall Math RIT of ${mathRit(3, 50)} is average, ${mathRit(3, 75)} is strong (75th percentile) and ${mathRit(3, 90)}+ is gifted-range (90th percentile). For Grade 4: ${mathRit(4, 50)}, ${mathRit(4, 75)} and ${mathRit(4, 90)}+. For Reading: Grade 3 average is ${readingRit(3, 50)} (strong ${readingRit(3, 75)}, gifted ${readingRit(3, 90)}+); Grade 4 average is ${readingRit(4, 50)} (strong ${readingRit(4, 75)}, gifted ${readingRit(4, 90)}+).`,
       },
       {
         q: 'At age 9, is MAP or the CogAT a better measure of my child\'s ability?',
@@ -1348,7 +1355,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What reading level should a 9-year-old be at?',
-        a: 'A 9-year-old on grade level in Reading should read chapter books at approximately Lexile 500–900L (Grade 3–4 level). A Grade 3 student at the 50th national percentile (MAP Reading RIT ≈ 177) corresponds to roughly Lexile 650–800L. At the 90th percentile (RIT ≈ 202), a Grade 3 student reads at approximately Lexile 1100L+ — equivalent to upper middle school or high school reading level.',
+        a: `A 9-year-old on grade level in Reading should read chapter books at approximately Lexile 500–900L (Grade 3–4 level). A Grade 3 student at the 50th national percentile (MAP Reading RIT ${readingRit(3, 50)}) corresponds to roughly Lexile 650–800L. At the 90th percentile (RIT ${readingRit(3, 90)}), a Grade 3 student reads at approximately Lexile 1100L+ — equivalent to upper middle school or high school reading level.`,
       },
     ],
     cta: {
@@ -1515,7 +1522,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'uae-cat4-test-guide',
     title: 'UAE CAT4 Test Guide 2026: SAS Scores, Stanines & School Placement',
-    shortTitle: 'UAE CAT4 Test 2026: SAS Scores, Gifted Cut-offs & How Schools Use Results',
+    shortTitle: 'UAE CAT4 Test 2026: SAS Scores and Gifted Cut-offs',
     description:
       'CAT4 SAS 112 = KHDA gifted consideration · SAS 115+ = Dubai College threshold. Free 2026 SAS/stanine/percentile table for UAE British-curriculum schools — Dubai, Abu Dhabi, ADEK.',
     tldr: 'CAT4 (Cognitive Abilities Test 4) produces a Standardised Age Score (SAS) with mean 100 and SD 15. A score of 100 is average for age; 115 is the 84th percentile; 127 is the 96th percentile. UAE schools use CAT4 scores for setting, gifted identification, and in some cases admissions — a score of 110+ typically qualifies a student for advanced teaching sets.',
@@ -1615,7 +1622,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'uae-british-curriculum-school-admissions',
     title: 'British Curriculum School Admissions in Dubai and Abu Dhabi 2026: A Complete Guide',
-    shortTitle: 'UAE British School Admissions 2026: GEMS, JESS, Dubai College',
+    shortTitle: 'UAE British School Admissions 2026: GEMS, JESS and More',
     description:
       'How admissions work at top British-curriculum schools in the UAE — GEMS Wellington, JESS, Dubai College, BSAK: waiting lists, CAT4 tests and KHDA ratings.',
     tldr: 'British-curriculum schools in Dubai and Abu Dhabi — GEMS Wellington, JESS, Dubai College, BSAK — are rated Outstanding or Very Good by KHDA. Waiting lists at the most popular schools extend 12–24 months or longer. CAT4 is used for admissions screening at most schools alongside previous school reports; Dubai College uses its own selective test.',
@@ -1796,7 +1803,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'canada-ontario-gifted-testing-guide',
     title: 'Ontario Gifted Testing Guide: IPRC, WISC-V and How the Identification Process Works',
-    shortTitle: 'Ontario Gifted Testing 2026: WISC-V, IPRC & How Gifted Placement Works',
+    shortTitle: 'Ontario Gifted Testing 2026: WISC-V, IPRC and Placement',
     description:
       'Ontario gifted placement requires WISC-V IQ 130+ and an IPRC committee decision. Full guide: CCAT screening, what the IPRC reviews, your rights under the Education Act, and how to prepare for the process.',
     tldr: 'Under Ontario\'s Education Act, gifted identification uses the WISC-V (individual IQ test) or CCAT (group screening) and requires a Full Scale IQ of 130 or above (98th percentile). The IPRC (Identification, Placement, and Review Committee) formally designates students as Exceptional — Gifted, unlocking placement in a self-contained Gifted class.',
@@ -1915,7 +1922,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'australia-acer-scholarship-exam',
     title: 'ACER Scholarship Exam Guide: How It Works, Scores and How to Prepare',
-    shortTitle: 'ACER Scholarship Exam 2026: Score Requirements & How to Prepare',
+    shortTitle: 'ACER Scholarship Exam 2026: Scores and How to Prepare',
     description:
       'ACER Scholarship 2026: written expression, humanities and maths for Year 8–10 entry to Australian independent schools. Typical pass marks, school-specific score requirements, and what actually prepares students.',
     tldr: 'The ACER Scholarship Exam is used by most Australian independent schools to award merit scholarships and assess academic admissions. It tests written expression, humanities, and mathematics for Years 8–10 entry. Scores are school-specific rather than nationally standardised — each school sets its own scholarship threshold independently.',
@@ -1996,7 +2003,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'australia-gate-gifted-program',
     title: 'GATE Western Australia 2026: Entry Requirements, Tests & School Guide',
-    shortTitle: 'WA GATE Program 2026: Entry, Stage 1 & 2 Tests, Perth Modern Cutoffs',
+    shortTitle: 'WA GATE Program 2026: Tests, Entry and Perth Modern Cutoffs',
     description:
       'WA GATE 2026: Stage 1 group reasoning test (Term 4, Year 4) → Stage 2 individual assessment (Term 1, Year 5). Threshold ~98th percentile. Perth Modern and all GATE schools — entry requirements and how to prepare.',
     tldr: 'Western Australia GATE (Gifted and Talented Education) uses a two-stage selection process: school nomination followed by an ACER-administered test. Perth Modern School — the flagship full-time GATE school — is one of Australia most selective state schools, with entry typically requiring a GATE test score in the top 3–5%.',
@@ -2233,7 +2240,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'pisa-2025-global-education-crisis-what-parents-need-to-know',
     title: 'PISA 2025 Results: Global Education Is in Crisis — What Every Parent Needs to Know',
-    shortTitle: 'PISA 2025: Lowest Global Scores Since 2000 — What Parents Need to Act On',
+    shortTitle: 'PISA 2025: Lowest Scores Since 2000 and What Parents Can Do',
     description: 'OECD maths fell to 470 — lowest since PISA began. UK dropped to 27th. 32 countries declined. Where your country ranks in 2025 and how to benchmark your child against global standards — with a free assessment.',
     tldr: 'PISA 2025 recorded the lowest average OECD maths score since the programme began — 470 in maths, 474 in reading and 475 in science. The UK fell to 27th in maths and 13th in reading. Singapore, Japan and South Korea led all three domains. Post-pandemic recovery has stalled across most OECD countries.',
     date: '2026-09-10',
@@ -2524,7 +2531,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: 'understanding-child-strengths-weaknesses-high-school',
     contentSlug: 'understanding-child-strengths-weaknesses-high-school',
     title: 'Understanding Your Child\'s Cognitive Strengths and Weaknesses Before Secondary School',
-    shortTitle: 'Child Cognitive Strengths: Secondary School Preparation Guide',
+    shortTitle: 'Child Cognitive Strengths: Preparing for Secondary School',
     description:
       'Map your child\'s cognitive profile before Year 7: verbal reasoning, numerical aptitude, working memory and spatial ability — so you can guide GCSE subject choices before they\'re locked in, not after.',
     tldr: 'School grades measure performance relative to classmates — they don\'t reveal a child\'s underlying cognitive profile. Identifying strengths and weaknesses across verbal reasoning, numerical aptitude, working memory, and spatial ability before high school gives parents and teachers a targeted roadmap, not a vague report card.',
@@ -3232,7 +3239,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'via-character-strengths-children',
     title: 'VIA Character Strengths for Children: All 24 Strengths Explained (Ages 6–20)',
-    shortTitle: 'Character Strengths in Children: 24 VIA Strengths & Which 5 Predict Academic Success',
+    shortTitle: 'Character Strengths in Children: The 24 VIA Strengths',
     description:
       'What are character strengths in kids — and why do they matter? The 24 VIA strengths explained for ages 6–20: which 5 predict academic success (curiosity, perseverance, love of learning, self-regulation, zest), what each looks like in a child, and how to build them at home.',
     tldr: 'The VIA Classification of Character Strengths identifies 24 universally valued human strengths grouped into six virtues: Wisdom, Courage, Humanity, Justice, Temperance, and Transcendence. Every person has all 24 strengths in varying degrees — the top five are called Signature Strengths. For children, love of learning, curiosity, perseverance, self-regulation, and zest are most predictive of academic success. Identifying a child\'s Signature Strengths is the first step to building on them.',
@@ -3325,7 +3332,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'child-personality-assessment-guide',
     title: "What Is a Child Personality Assessment? The VIA Character Strengths Test Explained",
-    shortTitle: "Child Personality Assessment: VIA Character Strengths Explained",
+    shortTitle: 'Child Personality Assessment: VIA Strengths Explained',
     description: "What is a VIA character strengths assessment for children? How it works, what it measures, the 24 traits across 6 virtues, age tiers, and how to use the results.",
     tldr: "According to Eduentry, the free VIA-backed personality assessment (ages 6–20) takes under 5 minutes, identifies your child's top 5 Signature Strengths and 3 Growth Areas, and generates AI-personalised development activities. No account needed to start.",
     date: '2026-10-23',
@@ -3418,7 +3425,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'wisc-v-scores-explained',
     title: 'WISC-V Scores Explained: Full Scale IQ, Index Scores, and Gifted Cut-Offs',
-    shortTitle: 'WISC-V IQ Scores Explained: What FSIQ 130 Means & Gifted Cut-Offs [2026]',
+    shortTitle: 'WISC-V Scores Explained: What an IQ of 130 Means',
     description:
       'FSIQ 130 = 98th percentile = standard gifted threshold in most US programs. Plain-language guide to your child\'s WISC-V Full Scale IQ, five index scores (VCI, VSI, FRI, WMI, PSI), and what the report means for school placement.',
     tldr: 'A WISC-V Full Scale IQ (FSIQ) of 130 or above places a child at the 98th percentile and is the standard threshold for gifted identification in most US districts. An FSIQ of 120–129 is Superior range (91st–97th percentile). The test has five index scores: Verbal Comprehension (VCI), Visual Spatial (VSI), Fluid Reasoning (FRI), Working Memory (WMI), and Processing Speed (PSI). Most programmes use the FSIQ as the primary criterion — a child does not need to score in the gifted range on every index.',
@@ -3531,61 +3538,20 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     },
   },
   {
-    slug: 'what-is-a-good-nwea-map-score',
-    title: 'What Is a Good NWEA MAP Score by Grade? 2026 RIT Benchmarks (K–10)',
-    shortTitle: 'Good NWEA MAP Score by Grade 2026: RIT Benchmarks for Math & Reading',
-    description:
-      'Grade 3 avg = 188; strong (75th) = 199; gifted range (90th) = 208. Grade 5: avg = 205, gifted = 225. Grade 8: avg = 218, gifted = 238. Why the same RIT can mean "gifted" in one grade and "average" in another — full K–10 tables.',
-    tldr: 'A "good" MAP RIT score is grade-relative: RIT 220 in Math is extraordinary for a 3rd grader (≈99th percentile) but below average for an 8th grader. For Math, a strong score (75th percentile) is approximately RIT 199 at Grade 3 and RIT 226 at Grade 7. The 90th percentile in any subject for any grade typically triggers gifted programme screening in most US districts.',
-    date: '2026-10-28',
-    dateModified: '2026-11-20',
-    readTime: '8 min read',
-    tags: ['NWEA MAP', 'RIT Scores', 'US Education', 'Gifted Programs', 'Assessment', 'Parent Guide'],
-    faqs: [
-      {
-        q: 'What is a good MAP score for 3rd grade?',
-        a: 'For Grade 3 Math (fall): national average is RIT 188. A strong score (75th percentile) is approximately RIT 199. A gifted-range score (90th percentile) is approximately RIT 208. For Grade 3 Reading: average is RIT 191, strong is RIT 202, gifted range is RIT 211.',
-      },
-      {
-        q: 'What is a good MAP score for 5th grade?',
-        a: 'For Grade 5 Math (fall): national average is RIT 205. A strong score (75th percentile) is approximately RIT 216. Gifted range (90th percentile) is approximately RIT 225. For Grade 5 Reading: average is RIT 211, strong is RIT 221, gifted range is RIT 229.',
-      },
-      {
-        q: 'What is a good MAP score for 7th grade?',
-        a: 'For Grade 7 Math (fall): national average is RIT 215. A strong score (75th percentile) is approximately RIT 226. Gifted range (90th percentile) is approximately RIT 235. For Grade 7 Reading: average is RIT 219, strong is RIT 228, gifted range is RIT 235.',
-      },
-      {
-        q: 'What MAP score triggers gifted screening?',
-        a: 'Most US districts trigger a gifted evaluation referral when a student scores at or above the 90th percentile in Math or Reading. Check your district\'s specific policy — some use the 85th percentile, and some require high scores in both subjects simultaneously.',
-      },
-      {
-        q: 'Is RIT 220 a good MAP score?',
-        a: 'It depends on the grade. Math RIT 220: Grade 3 ≈ 99th percentile (exceptional), Grade 5 ≈ 93rd percentile (gifted range), Grade 7 ≈ 65th percentile (strong), Grade 9 ≈ 50th percentile (average). Always compare to the grade-level norm, not to an absolute value.',
-      },
-    ],
-    cta: {
-      heading: 'Convert any RIT score to a percentile instantly',
-      body: 'Enter your child\'s RIT score and grade into our free calculator to see the exact national percentile and whether it meets your district\'s gifted cut-off.',
-      label: 'Open RIT Calculator',
-      href: '/tools/nwea-rit-calculator',
-    },
-    definedTerm: 'Good NWEA MAP Score',
-  },
-  {
     slug: 'nwea-map-growth-norms',
-    title: 'NWEA MAP Growth Norms 2025–26: How Much Should My Child\'s Score Increase?',
-    shortTitle: 'NWEA MAP Growth Norms 2026: Expected RIT Gains by Grade',
+    title: 'NWEA MAP Growth Norms 2025: How Much Should My Child\'s Score Increase?',
+    shortTitle: 'NWEA MAP Growth Norms: Expected RIT Gains by Grade',
     description:
-      'Grade 5 Math: expected fall-to-spring growth is +3.8 RIT points. Grade 3 Reading: +5.3 points. Full 2026 norms for K–10 Math and Reading — see exactly whether your child\'s MAP score gains are on track, ahead, or behind.',
-    tldr: 'Expected MAP Math growth from fall to spring: roughly 11.5 RIT points in Kindergarten, slowing to 3–4 points by Grade 8. Reading growth decelerates faster: 11 points in Kindergarten, 5 points in Grade 3, and just 1–2 points by Grades 7–8. Growth rates also vary by starting percentile — students below average typically show higher absolute gains when they receive targeted support.',
+      'Expected fall-to-spring MAP growth: Grade 3 Math +15 points, Grade 5 Math +10, Grade 3 Reading +9. Every grade K–12, from the NWEA 2025 norms.',
+    tldr: 'In the NWEA 2025 norms, average fall-to-spring growth in Math is about 17 RIT points in Kindergarten, 15 in Grade 3, 10 in Grade 5 and 7 in Grade 8. Reading growth slows sooner: 14 points in Kindergarten, 9 in Grade 3, 5 in Grade 5 and 2 in Grade 8. Individual gains vary widely around these averages.',
     date: '2026-10-28',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-23',
     readTime: '9 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'MAP Growth', 'US Education', 'Assessment', 'Parent Guide'],
     faqs: [
       {
         q: 'How many RIT points should my child gain in one school year?',
-        a: 'Expected annual Math growth (fall to spring, NWEA 2020 norms): Kindergarten ≈11.5, Grade 1 ≈9.9, Grade 2 ≈8.2, Grade 3 ≈7.4, Grade 4 ≈7.0, Grade 5 ≈6.4, Grade 6 ≈5.7, Grade 7 ≈4.5, Grade 8 ≈3.4. Reading: Kindergarten ≈11.0, Grade 1 ≈10.0, Grade 2 ≈8.4, Grade 3 ≈5.1, Grade 4 ≈4.2, Grade 5 ≈3.0, Grade 6 ≈2.2, Grade 7 ≈1.9, Grade 8 ≈1.3.',
+        a: `Average fall-to-spring growth in the NWEA 2025 norms, in RIT points. Math: ${perGrade(GRADES_K_TO_8, (g) => growthOf('math', g).fallToSpring.toFixed(1))}. Reading: ${perGrade(GRADES_K_TO_8, (g) => growthOf('reading', g).fallToSpring.toFixed(1))}.`,
       },
       {
         q: 'Is my child\'s MAP growth normal?',
@@ -3665,7 +3631,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'personality-vs-aptitude-test',
     title: 'Personality Test vs Aptitude Test: What\'s the Difference and Why Your Child Needs Both',
-    shortTitle: 'Personality Test vs Aptitude Test: What Every Parent Needs to Know',
+    shortTitle: 'Personality Test vs Aptitude Test: A Guide for Parents',
     description: 'A personality test reveals who your child is — values, motivations, character traits. An aptitude test measures what they can do — reasoning, working memory, cognitive ability. Here\'s what each predicts, how they interact, and why neither alone is enough.',
     tldr: 'A personality test (like VIA character strengths) identifies your child\'s motivations, values, and behavioural tendencies — it does not measure intelligence. An aptitude test measures cognitive ability: verbal reasoning, numerical reasoning, and abstract thinking. Research consistently shows that high aptitude with low self-regulation underperforms moderate aptitude with high perseverance. Knowing both tells you whether a performance gap is a capability issue or an engagement issue — two problems that need entirely different solutions. Eduentry\'s free assessment covers both: cognitive reasoning + 24 VIA character strengths, ages 6–22, in one sitting.',
     date: '2026-11-02',
@@ -3710,7 +3676,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'child-strengths-weaknesses-age-guide-7-14',
     title: 'Child\'s Strengths and Weaknesses Ages 7–14: What\'s Normal vs What Needs Support',
-    shortTitle: 'Child Strengths & Weaknesses Ages 7–14: Normal vs Needs Support',
+    shortTitle: 'Child Strengths & Weaknesses, Ages 7–14: What\'s Normal?',
     description: 'Age 7–8: verbal strengths emerge, writing lags — normal. Age 11–12: executive load peaks, disorganisation is not laziness. Age 13–14: reasoning catches up. Which "weaknesses" are milestones and which need support, by age group.',
     tldr: 'Every child between 7 and 14 has a unique strengths and weaknesses profile; school grades don\'t reflect it. Verbal reasoning, numerical thinking, visual-spatial skills, and working memory develop at different rates — what looks "weak" at age 8 may mature by 10, and some gaps need real support. This guide covers four developmental windows (7–8, 9–10, 11–12, 13–14), what\'s typical at each stage, how to tell normal from concerning, and four methods to build an objective profile of your child.',
     date: '2026-11-22',
@@ -3733,35 +3699,47 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'nwea-map-percentile-chart-2026',
-    title: 'NWEA MAP Percentile Chart 2026: Grade-by-Grade Math & Reading Tables',
-    shortTitle: 'NWEA MAP Percentile Chart 2026: Math & Reading by Grade',
+    title: 'NWEA MAP Percentile Chart 2026: What Is a Good Score in Each Grade?',
+    shortTitle: 'NWEA MAP Percentile Chart 2026 by Grade',
     description:
-      'Fall 2026 MAP RIT benchmarks for every grade K–10, Math and Reading. Printable percentile chart: 25th, 50th (national average), 75th, and 90th percentile cut-offs from NWEA 2020 national norms.',
-    tldr: 'Fall 2026 MAP national average RIT scores: Grade 3 Math = 188, Grade 5 Math = 205, Grade 8 Math = 218. Grade 3 Reading = 177, Grade 5 = 191, Grade 8 = 204. The 90th percentile cut-off — the most common gifted referral threshold — is Grade 3 Math: 208; Grade 5 Math: 225; Grade 8 Math: 238. Source: NWEA 2020 national norming study, the current benchmark for 2025–26.',
+      `Is your child's MAP score good? Grade 3 Math: ${mathRit(3, 50)} is average, ${mathRit(3, 90)} is the 90th percentile. K–12 charts for fall, winter and spring, NWEA 2025 norms.`,
+    tldr: `A good MAP score depends on the grade. In the NWEA 2025 norms, the fall Math average is ${mathRit(3, 50)} in Grade 3, ${mathRit(5, 50)} in Grade 5 and ${mathRit(8, 50)} in Grade 8. The fall Reading averages are ${readingRit(3, 50)}, ${readingRit(5, 50)} and ${readingRit(8, 50)}. The 90th percentile, a common gifted referral threshold, is ${mathRit(3, 90)} in Grade 3 Math, ${mathRit(5, 90)} in Grade 5 and ${mathRit(8, 90)} in Grade 8. Averages rise in winter and spring, so use the chart for the season of the test.`,
     date: '2026-12-07',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-23',
     readTime: '5 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'US Education', 'Gifted Programs', 'Assessment', 'Percentile Chart'],
     faqs: [
       {
         q: 'What is the average MAP score by grade level for fall 2026?',
-        a: 'Average fall 2026 MAP RIT scores from NWEA 2020 national norms: Math — Kindergarten 144, Grade 1 163, Grade 2 178, Grade 3 188, Grade 4 197, Grade 5 205, Grade 6 211, Grade 7 215, Grade 8 218. Reading — Kindergarten 139, Grade 1 158, Grade 2 169, Grade 3 177, Grade 4 185, Grade 5 191, Grade 6 197, Grade 7 201, Grade 8 204. These are national averages (50th percentile); half of students score above these levels.',
+        a: `Average fall MAP scores in the NWEA 2025 norms: Math — ${perGrade(GRADES_K_TO_8, (g) => mathRit(g, 50))}. Reading — ${perGrade(GRADES_K_TO_8, (g) => readingRit(g, 50))}. Half of students score above these levels.`,
       },
       {
         q: 'What MAP score is the 90th percentile for each grade?',
-        a: 'Fall 2026 MAP 90th percentile RIT scores by grade (from NWEA 2020 national norms): Math — Grade 3: 208, Grade 4: 217, Grade 5: 225, Grade 6: 231, Grade 7: 235, Grade 8: 238. Reading — Grade 3: 202, Grade 4: 210, Grade 5: 217, Grade 6: 223, Grade 7: 228, Grade 8: 232. The 90th percentile is the most commonly used trigger for gifted programme referral in US school districts.',
+        a: `In fall, the 90th percentile in the NWEA 2025 norms is: Math — ${perGrade(GRADES_3_TO_8, (g) => mathRit(g, 90))}. Reading — ${perGrade(GRADES_3_TO_8, (g) => readingRit(g, 90))}. This is the most common level for gifted referral in US districts.`,
       },
       {
-        q: 'Are the NWEA MAP norms changing for 2026?',
-        a: 'No. NWEA published new national norms in 2020, and those norms remain the current reference for the 2025–26 school year. NWEA does not publish annual norm updates — the 2020 norms replaced the previous 2011 norms and will remain current until a future renorming study is published. Parents searching for "2026 MAP norms" or "NWEA norms 2026" should use the 2020 published values.',
+        q: 'Which NWEA MAP norms apply in 2026?',
+        a: 'Yes. NWEA published new national norms in 2025, based on tests taken by 13.8 million students, and they replace the 2020 norms. The same score can have a different percentile than it did under the 2020 norms. The charts on this page use the 2025 norms.',
       },
       {
         q: 'Should I use fall or spring norms for my child\'s MAP score?',
-        a: 'Always match the testing season to the norm table. Fall norms apply to scores taken in August–October; spring norms apply to scores taken in March–May. Comparing a spring score to a fall norm will make your child appear to score lower than they actually rank, because spring norms are higher (students have had more instructional time). The tables on this page are fall norms only.',
+        a: `Match the chart to the season of the test. The average rises during the year: in Grade 3 Math it is ${mathRit(3, 50)} in fall, ${mathRit(3, 50, 'winter')} in winter and ${mathRit(3, 50, 'spring')} in spring. Comparing a spring score with fall norms makes the percentile look higher than it is.`,
       },
       {
         q: 'What is a good MAP score for grade 3?',
-        a: 'For fall Grade 3: a Math score above 188 is at or above the national average (50th percentile); above 199 is in the top quarter (75th percentile); above 208 meets the typical gifted referral threshold (90th percentile). For Reading: above 177 is average; above 191 is above average (75th); above 202 is the 90th percentile. What counts as "good" depends on the context — for gifted programme referral, 90th percentile is the most common bar.',
+        a: `In fall of Grade 3 Math, ${mathRit(3, 50)} is average, ${mathRit(3, 75)} is strong (75th percentile) and ${mathRit(3, 90)} is the 90th percentile, a common gifted referral level. In Reading the same levels are ${readingRit(3, 50)}, ${readingRit(3, 75)} and ${readingRit(3, 90)}.`,
+      },
+      {
+        q: 'What is a good MAP score for 5th grade?',
+        a: `In fall of Grade 5 Math, ${mathRit(5, 50)} is average, ${mathRit(5, 75)} is strong (75th percentile) and ${mathRit(5, 90)} is the 90th percentile. In Reading the same levels are ${readingRit(5, 50)}, ${readingRit(5, 75)} and ${readingRit(5, 90)}.`,
+      },
+      {
+        q: 'What is a good MAP score for 7th grade?',
+        a: `In fall of Grade 7 Math, ${mathRit(7, 50)} is average, ${mathRit(7, 75)} is strong (75th percentile) and ${mathRit(7, 90)} is the 90th percentile. In Reading the same levels are ${readingRit(7, 50)}, ${readingRit(7, 75)} and ${readingRit(7, 90)}.`,
+      },
+      {
+        q: 'Is 220 a good MAP score?',
+        a: `It depends on the grade. On a fall Math test, 220 is at the ${ordinal(percentileOf('math', 3, 220))} percentile in Grade 3, the ${ordinal(percentileOf('math', 5, 220))} in Grade 5, the ${ordinal(percentileOf('math', 7, 220))} in Grade 7 and the ${ordinal(percentileOf('math', 9, 220))} in Grade 9.`,
       },
     ],
     cta: {
