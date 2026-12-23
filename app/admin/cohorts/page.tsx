@@ -1,8 +1,9 @@
 'use client'
 
-import { useState, useEffect } from 'react'
-import Link from 'next/link'
-import Navbar from '@/components/dashboard/Navbar'
+import { useCallback, useEffect, useState } from 'react'
+import { AdminMain, BUTTON, BUTTON_PLAIN, Card, FIELD, PageHeader, TD, TH } from '@/components/admin/AdminUi'
+import { adminFetch, errorText } from '@/lib/admin-client'
+import { formatDate } from '@/lib/admin-format'
 
 interface Cohort {
   id: string
@@ -12,128 +13,147 @@ interface Cohort {
   candidate_count: number
 }
 
-export default function AdminCohortsPage() {
-  const [cohorts, setCohorts] = useState<Cohort[]>([])
-  const [loading, setLoading] = useState(true)
-  const [name, setName] = useState('')
-  const [startDate, setStartDate] = useState('')
-  const [description, setDescription] = useState('')
-  const [creating, setCreating] = useState(false)
+const EMPTY = { name: '', start_date: '', description: '' }
+
+function CohortForm({ initial = EMPTY, submitLabel, onSubmit, onCancel }: {
+  initial?: typeof EMPTY
+  submitLabel: string
+  onSubmit: (values: typeof EMPTY) => Promise<void>
+  onCancel?: () => void
+}) {
+  const [values, setValues] = useState(initial)
+  const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const set = (key: keyof typeof EMPTY) => (e: React.ChangeEvent<HTMLInputElement>) => setValues({ ...values, [key]: e.target.value })
 
-  async function load() {
-    const res = await fetch('/api/admin/cohorts')
-    const data = await res.json()
-    setCohorts(data.cohorts ?? [])
-    setLoading(false)
-  }
-
-  useEffect(() => { load() }, [])
-
-  async function handleCreate(e: React.FormEvent) {
+  async function submit(e: React.FormEvent) {
     e.preventDefault()
+    setBusy(true)
     setError('')
-    setCreating(true)
     try {
-      const res = await fetch('/api/admin/cohorts', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, start_date: startDate, description: description || null }),
-      })
-      const data = await res.json()
-      if (!res.ok) throw new Error(data.error)
-      setName(''); setStartDate(''); setDescription('')
-      await load()
+      await onSubmit(values)
+      setValues(initial)
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Failed to create cohort')
+      setError(errorText(err))
     } finally {
-      setCreating(false)
+      setBusy(false)
     }
   }
 
   return (
-    <div className="min-h-screen bg-[#f5f5f7] flex flex-col">
-      <Navbar isAdmin />
-      <main className="flex-1 max-w-4xl mx-auto w-full px-4 sm:px-6 py-10 space-y-8">
-        <div className="flex items-center gap-3">
-          <Link href="/admin/internship" className="text-sm text-[#4F46E5] hover:underline">← All candidates</Link>
-          <span className="text-[#d2d2d7]">/</span>
-          <h1 className="text-2xl font-bold text-[#1d1d1f] tracking-tight">Cohorts</h1>
-        </div>
+    <form onSubmit={submit} className="space-y-3">
+      <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_1.5fr] gap-3">
+        <label className="text-xs font-medium text-[#475569]">Name
+          <input required value={values.name} onChange={set('name')} placeholder="Summer 2027" className={`${FIELD} block w-full mt-1`} />
+        </label>
+        <label className="text-xs font-medium text-[#475569]">Start date
+          <input required type="date" value={values.start_date} onChange={set('start_date')} className={`${FIELD} block w-full mt-1`} />
+        </label>
+        <label className="text-xs font-medium text-[#475569]">Description (optional)
+          <input value={values.description} onChange={set('description')} placeholder="6-week summer placement, tech track only" className={`${FIELD} block w-full mt-1`} />
+        </label>
+      </div>
+      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+      <div className="flex gap-2">
+        <button disabled={busy} className={BUTTON}>{busy ? 'Saving…' : submitLabel}</button>
+        {onCancel && <button type="button" onClick={onCancel} className={BUTTON_PLAIN}>Cancel</button>}
+      </div>
+    </form>
+  )
+}
 
-        {/* Create form */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-4">
-          <h2 className="text-base font-semibold text-[#1d1d1f]">New cohort</h2>
-          <form onSubmit={handleCreate} className="space-y-4">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label className="block text-sm font-medium text-[#1d1d1f] mb-1.5">Cohort name</label>
-                <input
-                  required value={name} onChange={(e) => setName(e.target.value)}
-                  className="w-full border border-[#d2d2d7] rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#4F46E5] focus:border-transparent"
-                  placeholder="Summer 2026"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-[#1d1d1f] mb-1.5">Start date</label>
-                <input
-                  type="date" required value={startDate} onChange={(e) => setStartDate(e.target.value)}
-                  className="w-full border border-[#d2d2d7] rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#4F46E5] focus:border-transparent"
-                />
-              </div>
-            </div>
-            <div>
-              <label className="block text-sm font-medium text-[#1d1d1f] mb-1.5">
-                Description <span className="text-[#6e6e73] font-normal">(optional)</span>
-              </label>
-              <input
-                value={description} onChange={(e) => setDescription(e.target.value)}
-                className="w-full border border-[#d2d2d7] rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#4F46E5] focus:border-transparent"
-                placeholder="e.g. 6-week summer placement, tech track only"
-              />
-            </div>
-            {error && <p className="text-sm text-red-600">{error}</p>}
-            <button
-              type="submit" disabled={creating}
-              className="px-5 py-2.5 bg-[#4F46E5] text-white rounded-xl text-sm font-semibold hover:bg-[#4338CA] disabled:opacity-60 transition-colors"
-            >
-              {creating ? 'Creating…' : 'Create cohort'}
-            </button>
-          </form>
-        </div>
+export default function AdminCohortsPage() {
+  const [cohorts, setCohorts] = useState<Cohort[] | null>(null)
+  const [error, setError] = useState('')
+  const [editing, setEditing] = useState<string | null>(null)
+  const [confirming, setConfirming] = useState<string | null>(null)
 
-        {/* Cohort list */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] overflow-hidden">
-          {loading ? (
-            <div className="p-10 text-center"><div className="w-6 h-6 border-4 border-[#4F46E5] border-t-transparent rounded-full animate-spin mx-auto" /></div>
-          ) : cohorts.length === 0 ? (
-            <div className="p-14 text-center text-[#6e6e73] text-sm">No cohorts yet. Create the first one above.</div>
-          ) : (
+  const load = useCallback(() => adminFetch<{ cohorts: Cohort[] }>('/api/admin/cohorts')
+    .then((d) => { setCohorts(d.cohorts); setError('') })
+    .catch((err) => setError(errorText(err))), [])
+
+  useEffect(() => { void load() }, [load])
+
+  async function remove(id: string) {
+    try {
+      await adminFetch(`/api/admin/cohorts/${id}`, 'DELETE')
+      await load()
+    } catch (err) {
+      setError(errorText(err))
+    } finally {
+      setConfirming(null)
+    }
+  }
+
+  return (
+    <AdminMain>
+      <PageHeader title="Cohorts" subtitle="Groups that internship candidates can be placed in" />
+
+      <Card title="New cohort">
+        <CohortForm submitLabel="Create cohort" onSubmit={async (v) => { await adminFetch('/api/admin/cohorts', 'POST', v); await load() }} />
+      </Card>
+
+      {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
+
+      <Card title="All cohorts" padded={false}>
+        {cohorts === null ? (
+          <p className="p-8 text-center text-sm text-[#64748B]">{error ? 'Cohorts could not be loaded.' : 'Loading…'}</p>
+        ) : cohorts.length === 0 ? (
+          <p className="p-8 text-center text-sm text-[#64748B]">No cohorts yet. Create the first one above.</p>
+        ) : (
+          <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-[#f5f5f7]">
-                  <th className="text-left px-5 py-3 text-xs font-semibold text-[#6e6e73] uppercase tracking-wide">Name</th>
-                  <th className="text-left px-5 py-3 text-xs font-semibold text-[#6e6e73] uppercase tracking-wide hidden sm:table-cell">Start date</th>
-                  <th className="text-left px-5 py-3 text-xs font-semibold text-[#6e6e73] uppercase tracking-wide hidden md:table-cell">Description</th>
-                  <th className="text-right px-5 py-3 text-xs font-semibold text-[#6e6e73] uppercase tracking-wide">Candidates</th>
+                <tr className="border-b border-[#E2E6EF]">
+                  {['Name', 'Start date', 'Description', 'Candidates'].map((h) => <th key={h} className={TH}>{h}</th>)}
+                  <th className={TH}><span className="sr-only">Actions</span></th>
                 </tr>
               </thead>
               <tbody>
-                {cohorts.map((c) => (
-                  <tr key={c.id} className="border-b border-[#f5f5f7] last:border-0">
-                    <td className="px-5 py-3 font-medium text-[#1d1d1f]">{c.name}</td>
-                    <td className="px-5 py-3 text-[#6e6e73] hidden sm:table-cell">
-                      {new Date(c.start_date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+                {cohorts.map((c) => editing === c.id ? (
+                  <tr key={c.id} className="border-b border-[#E2E6EF] last:border-0 bg-[#F8FAFC]">
+                    <td colSpan={5} className="p-4 sm:p-5">
+                      <CohortForm
+                        initial={{ name: c.name, start_date: c.start_date, description: c.description ?? '' }}
+                        submitLabel="Save changes"
+                        onCancel={() => setEditing(null)}
+                        onSubmit={async (v) => { await adminFetch(`/api/admin/cohorts/${c.id}`, 'PATCH', v); await load(); setEditing(null) }}
+                      />
                     </td>
-                    <td className="px-5 py-3 text-[#6e6e73] hidden md:table-cell text-xs">{c.description ?? '—'}</td>
-                    <td className="px-5 py-3 text-right font-medium text-[#1d1d1f]">{c.candidate_count}</td>
+                  </tr>
+                ) : (
+                  <tr key={c.id} className="border-b border-[#E2E6EF] last:border-0">
+                    <td className={`${TD} font-medium !text-[#0F172A]`}>{c.name}</td>
+                    <td className={`${TD} whitespace-nowrap`}>{formatDate(c.start_date)}</td>
+                    <td className={TD}>{c.description ?? '—'}</td>
+                    <td className={`${TD} tabular-nums`}>{c.candidate_count}</td>
+                    <td className={`${TD} whitespace-nowrap text-right space-x-3 font-semibold`}>
+                      {confirming === c.id ? (
+                        <>
+                          <button onClick={() => remove(c.id)} className="text-red-600 hover:underline">Delete {c.name}</button>
+                          <button onClick={() => setConfirming(null)} className="hover:underline">Cancel</button>
+                        </>
+                      ) : (
+                        <>
+                          <button onClick={() => setEditing(c.id)} className="text-[#4F46E5] hover:underline">Edit</button>
+                          <button
+                            onClick={() => setConfirming(c.id)}
+                            disabled={c.candidate_count > 0}
+                            title={c.candidate_count > 0 ? 'Move its candidates to another cohort first' : undefined}
+                            className="text-red-600 hover:underline disabled:text-[#94A3B8] disabled:no-underline"
+                          >
+                            Delete
+                          </button>
+                        </>
+                      )}
+                    </td>
                   </tr>
                 ))}
               </tbody>
             </table>
-          )}
-        </div>
-      </main>
-    </div>
+          </div>
+        )}
+      </Card>
+    </AdminMain>
   )
 }

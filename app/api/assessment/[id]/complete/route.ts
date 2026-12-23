@@ -7,7 +7,7 @@ import { withOverloadRetry } from '@/lib/claude/questions'
 import { sendResultsEmail, sendInternshipAdminAlertEmail } from '@/lib/email'
 import { getReadinessTier, InternshipTrack } from '@/types'
 import { createAdminClient } from '@/lib/supabase/admin'
-import { isAdminEmail } from '@/lib/admin'
+import { getAdminEmails, isAdminEmail } from '@/lib/admin'
 import Anthropic from '@anthropic-ai/sdk'
 
 const ai = new Anthropic()
@@ -41,7 +41,8 @@ export async function POST(
     if (!assessment) return NextResponse.json({ error: 'Not found' }, { status: 404 })
 
     const isGuest = !assessment.child_id && !!assessment.guest_token
-    const isInternship = assessment.assessment_type === 'internship'
+    const isUniversity = assessment.assessment_type === 'internship_university'
+    const isInternship = assessment.assessment_type === 'internship' || isUniversity
 
     if (isGuest) {
       if (!guestToken || assessment.guest_token !== guestToken) {
@@ -70,9 +71,11 @@ export async function POST(
     }
 
     if (isInternship) {
-      return handleInternshipComplete(id, db, assessment, child, session, user!)
+      return handleInternshipComplete(id, db, assessment, child, session, isUniversity)
     }
-    return handleAcademicComplete(id, db, assessment, child, session, user!, false)
+    // An admin who force-completes must not receive the parent's results email.
+    const emailTo = child.parent_id === user!.id ? user : null
+    return handleAcademicComplete(id, db, assessment, child, session, emailTo, false)
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err)
     console.error('[assessment/complete]', message)
@@ -111,11 +114,16 @@ async function handleAcademicComplete(id: string, supabase: any, assessment: any
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-async function handleInternshipComplete(id: string, supabase: any, assessment: any, child: any, session: any, _user: any) {
-  const { data: profile } = await supabase
-    .from('internship_profiles')
-    .select('personal_statement, track_preferences, admin_assigned_track, school_name, year_group')
+async function handleInternshipComplete(id: string, supabase: any, assessment: any, child: any, session: any, isUniversity: boolean) {
+  const { data: row } = await supabase
+    .from(isUniversity ? 'university_profiles' : 'internship_profiles')
+    .select(isUniversity
+      ? 'personal_statement, track_preference, university_name, year_group'
+      : 'personal_statement, track_preferences, admin_assigned_track, school_name, year_group')
     .eq('assessment_id', id).single()
+  const profile = row && (isUniversity
+    ? { ...row, school_name: row.university_name, track_preferences: [row.track_preference] }
+    : row)
 
   const subjectScores = session.subject_scores ?? {}
 
@@ -143,18 +151,18 @@ async function handleInternshipComplete(id: string, supabase: any, assessment: a
   const trackLabel = track.replace('_', ' ')
   const statementContext = profile?.personal_statement ? `\n\nStudent's personal statement:\n"${profile.personal_statement}"` : ''
 
-  const summaryPrompt = `You are writing a personalised assessment summary for a high school student's internship application report.
+  const summaryPrompt = `You are writing a personalised assessment summary for a ${isUniversity ? 'university' : 'high school'} student's internship application report.
 
 Student: ${child.name}
 Track: ${trackLabel}
-School: ${profile?.school_name ?? 'Unknown'}, ${profile?.year_group ?? ''}
+${isUniversity ? 'University' : 'School'}: ${profile?.school_name ?? 'Unknown'}, ${profile?.year_group ?? ''}
 Readiness tier: ${tier}
 Aptitude score: ${aptitudeScore}/100
 Domain knowledge score: ${domainScore}/100
 Workplace skills score: ${softSkillsScore}/100
 Overall score: ${overall}/100${statementContext}
 
-Write a warm, encouraging, and professional 2-3 sentence summary appropriate for both the student and their parent to read. Focus on strengths and potential. Do not mention specific numeric scores — only describe qualities and readiness level. End with one forward-looking sentence about the student's potential.`
+Write a warm, encouraging, and professional 2-3 sentence summary appropriate for ${isUniversity ? 'the student' : 'both the student and their parent'} to read. Focus on strengths and potential. Do not mention specific numeric scores — only describe qualities and readiness level. End with one forward-looking sentence about the student's potential.`
 
   let aiSummary = ''
   try {
@@ -179,15 +187,9 @@ Write a warm, encouraging, and professional 2-3 sentence summary appropriate for
   await supabase.from('assessments')
     .update({ status: 'completed', completed_at: new Date().toISOString() }).eq('id', id)
 
-  const adminClient = createAdminClient()
-  void supabase.from('profiles').select('id').eq('is_admin', true).then(async ({ data: admins }: { data: { id: string }[] | null }) => {
-    if (!admins?.length) return
-    const { data: adminUsers } = await adminClient.auth.admin.listUsers()
-    const adminEmails = (adminUsers?.users ?? [])
-      .filter((u) => admins.some((a) => a.id === u.id) && u.email)
-      .map((u) => u.email!)
-    if (!adminEmails.length) return
-    void sendInternshipAdminAlertEmail({ adminEmails, applicantName: child.name, track: trackLabel, school: profile?.school_name ?? 'Unknown', assessmentId: id })
+  void sendInternshipAdminAlertEmail({
+    adminEmails: getAdminEmails(), applicantName: child.name, track: trackLabel,
+    school: profile?.school_name ?? 'Unknown', assessmentId: id,
   })
 
   return NextResponse.json({ result_id: result.id, tier, overall })

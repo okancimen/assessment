@@ -1,92 +1,62 @@
 'use client'
 
-import { useRouter, useSearchParams } from 'next/navigation'
 import { useState } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation'
+import { daysAgo, lastDays } from '@/lib/admin-format'
 
-const PRESETS = [
-  { label: 'Yesterday', days: 1 },
-  { label: '7 days',    days: 7 },
-  { label: '30 days',   days: 30 },
-  { label: '90 days',   days: 90 },
-] as const
+const INPUT = 'text-xs border border-[#CBD5E1] rounded-full px-3 py-1.5 text-[#0F172A] bg-white focus:outline-none focus:ring-2 focus:ring-[#4F46E5]'
 
-function toDateStr(d: Date) {
-  return d.toISOString().slice(0, 10)
-}
-
-export default function DateRangePicker({ from, to }: { from: string; to: string }) {
+/** Sets ?from&to in the address. Days are UTC. With `allowAll`, the period can be cleared. */
+export default function DateRangePicker({ from, to, allowAll = false }: { from: string; to: string; allowAll?: boolean }) {
   const router = useRouter()
   const searchParams = useSearchParams()
   const [customFrom, setCustomFrom] = useState(from)
   const [customTo, setCustomTo] = useState(to)
 
-  function applyRange(f: string, t: string) {
-    const params = new URLSearchParams(searchParams.toString())
-    params.set('from', f)
-    params.set('to', t)
-    router.push(`?${params.toString()}`)
-  }
+  const presets = [
+    ...(allowAll ? [{ label: 'All time', from: '', to: '' }] : []),
+    { label: 'Today', ...lastDays(1) },
+    { label: 'Yesterday', from: daysAgo(1), to: daysAgo(1) },
+    { label: '7 days', ...lastDays(7) },
+    { label: '30 days', ...lastDays(30) },
+    { label: '90 days', ...lastDays(90) },
+  ]
 
-  function applyPreset(days: number) {
-    const now = new Date()
-    const t = toDateStr(now)
-    const f = toDateStr(new Date(now.getTime() - days * 24 * 60 * 60 * 1000))
+  function apply(f: string, t: string) {
+    const params = new URLSearchParams(searchParams.toString())
+    params.delete('page')
+    if (f && t) { params.set('from', f); params.set('to', t) } else { params.delete('from'); params.delete('to') }
     setCustomFrom(f)
     setCustomTo(t)
-    applyRange(f, t)
-  }
-
-  function applyCustom() {
-    if (customFrom && customTo && customFrom <= customTo) {
-      applyRange(customFrom, customTo)
-    }
+    router.push(`?${params.toString()}`)
   }
 
   return (
     <div className="flex flex-wrap items-center gap-2">
-      {PRESETS.map(({ label, days }) => {
-        const now = new Date()
-        const presetTo = toDateStr(now)
-        const presetFrom = toDateStr(new Date(now.getTime() - days * 24 * 60 * 60 * 1000))
-        const active = from === presetFrom && to === presetTo
+      {presets.map((p) => {
+        const active = from === p.from && to === p.to
         return (
           <button
-            key={label}
-            onClick={() => applyPreset(days)}
-            className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-colors ${
-              active
-                ? 'bg-[#1d1d1f] text-white'
-                : 'bg-white border border-[#d2d2d7] text-[#1d1d1f] hover:border-[#1d1d1f]'
+            key={p.label}
+            onClick={() => apply(p.from, p.to)}
+            aria-pressed={active}
+            className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+              active ? 'bg-[#0F172A] border-[#0F172A] text-white' : 'bg-white border-[#CBD5E1] text-[#0F172A] hover:border-[#0F172A]'
             }`}
           >
-            {label}
+            {p.label}
           </button>
         )
       })}
-      <div className="flex items-center gap-1.5 ml-1">
-        <input
-          type="date"
-          value={customFrom}
-          max={customTo}
-          onChange={(e) => setCustomFrom(e.target.value)}
-          className="text-xs border border-[#d2d2d7] rounded-full px-3 py-1.5 text-[#1d1d1f] bg-white focus:outline-none focus:border-[#1d1d1f]"
-        />
-        <span className="text-xs text-[#6e6e73]">–</span>
-        <input
-          type="date"
-          value={customTo}
-          min={customFrom}
-          max={toDateStr(new Date())}
-          onChange={(e) => setCustomTo(e.target.value)}
-          className="text-xs border border-[#d2d2d7] rounded-full px-3 py-1.5 text-[#1d1d1f] bg-white focus:outline-none focus:border-[#1d1d1f]"
-        />
-        <button
-          onClick={applyCustom}
-          className="px-3 py-1.5 rounded-full text-xs font-semibold bg-[#4F46E5] text-white hover:bg-[#4338CA] transition-colors"
-        >
-          Apply
-        </button>
-      </div>
+      <form
+        className="flex flex-wrap items-center gap-1.5"
+        onSubmit={(e) => { e.preventDefault(); apply(customFrom, customTo) }}
+      >
+        <input type="date" aria-label="From" required value={customFrom} max={customTo || daysAgo(0)} onChange={(e) => setCustomFrom(e.target.value)} className={INPUT} />
+        <span className="text-xs text-[#64748B]">–</span>
+        <input type="date" aria-label="To" required value={customTo} min={customFrom} max={daysAgo(0)} onChange={(e) => setCustomTo(e.target.value)} className={INPUT} />
+        <button className="px-3 py-1.5 rounded-full text-xs font-semibold bg-[#4F46E5] text-white hover:bg-[#4338CA] transition-colors">Apply</button>
+      </form>
     </div>
   )
 }

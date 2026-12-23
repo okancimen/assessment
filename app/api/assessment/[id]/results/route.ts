@@ -51,7 +51,7 @@ export async function GET(
 
     if (!result) return NextResponse.json({ error: 'Results not found' }, { status: 404 })
 
-    const isInternship = assessment.assessment_type === 'internship'
+    const isInternship = assessment.assessment_type === 'internship' || assessment.assessment_type === 'internship_university'
 
     if (isInternship) {
       const scores = result.subject_scores as {

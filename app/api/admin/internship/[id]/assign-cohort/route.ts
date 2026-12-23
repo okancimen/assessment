@@ -1,31 +1,19 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { createClient } from '@/lib/supabase/server'
+import { apiError, isUuid, withAdmin } from '@/lib/admin-api'
+import { logAdminAction } from '@/lib/admin-auth'
+import { CANDIDATE_TABLE, findCandidate } from '@/lib/admin-candidates'
 
-export async function POST(
-  request: NextRequest,
-  { params }: { params: Promise<{ id: string }> }
-) {
-  try {
-    const { id } = await params
-    const supabase = await createClient()
-    const { data: { user } } = await supabase.auth.getUser()
-    if (!user) return NextResponse.json({ error: 'Forbidden' }, { status: 403 })
-
-    const { isAdminEmail } = await import('@/lib/admin')
-    if (!isAdminEmail(user.email)) return NextResponse.json({ error: 'Forbidden' }, { status: 403 })
-
+export async function POST(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  return withAdmin(async ({ admin, db }) => {
     const { cohort_id } = await request.json()
+    if (cohort_id !== null && !isUuid(cohort_id)) return apiError('Invalid cohort', 400)
+    const candidate = isUuid(id) ? await findCandidate(db, id) : null
+    if (!candidate) return apiError('Candidate not found', 404)
 
-    const { createAdminClient } = await import('@/lib/supabase/admin')
-    const { error } = await createAdminClient()
-      .from('internship_profiles')
-      .update({ cohort_id: cohort_id ?? null })
-      .eq('assessment_id', id)
-
-    if (error) return NextResponse.json({ error: error.message }, { status: 500 })
+    const { error } = await db.from(CANDIDATE_TABLE[candidate.kind]).update({ cohort_id }).eq('assessment_id', id)
+    if (error) return apiError(error.message, 500)
+    await logAdminAction(db, admin, 'assign_cohort', 'candidate', id, { cohort_id })
     return NextResponse.json({ ok: true })
-  } catch (err) {
-    const message = err instanceof Error ? err.message : String(err)
-    return NextResponse.json({ error: message }, { status: 500 })
-  }
+  })
 }

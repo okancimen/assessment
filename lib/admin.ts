@@ -1,5 +1,9 @@
+/** Admin addresses from ADMIN_EMAIL (comma separated). */
+export function getAdminEmails(): string[] {
+  return (process.env.ADMIN_EMAIL ?? '').split(',').map((e) => e.trim().toLowerCase()).filter(Boolean)
+}
+
 export function isAdminEmail(email: string | undefined | null): boolean {
   if (!email) return false
-  const allowed = (process.env.ADMIN_EMAIL ?? '').split(',').map((e) => e.trim().toLowerCase())
-  return allowed.includes(email.toLowerCase())
+  return getAdminEmails().includes(email.toLowerCase())
 }

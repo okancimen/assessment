@@ -1,59 +1,33 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { createClient } from '@/lib/supabase/server'
-import { createAdminClient } from '@/lib/supabase/admin'
-import { isAdminEmail } from '@/lib/admin'
+import { apiError, withAdmin } from '@/lib/admin-api'
+import { logAdminAction } from '@/lib/admin-auth'
+import { parseCohort } from '@/lib/admin-cohorts'
 
-async function requireAdmin(supabase: Awaited<ReturnType<typeof createClient>>) {
-  const { data: { user } } = await supabase.auth.getUser()
-  if (!user || !isAdminEmail(user.email)) return null
-  return user
-}
-
-export async function GET(_request: NextRequest) {
-  try {
-    const supabase = await createClient()
-    const admin = await requireAdmin(supabase)
-    if (!admin) return NextResponse.json({ error: 'Forbidden' }, { status: 403 })
-
-    const { data, error } = await createAdminClient()
+export async function GET() {
+  return withAdmin(async ({ db }) => {
+    const { data, error } = await db
       .from('cohorts')
-      .select('*, internship_profiles(id)')
+      .select('id, name, start_date, description, internship_profiles(count), university_profiles(count)')
       .order('start_date', { ascending: false })
+    if (error) return apiError(error.message, 500)
 
-    if (error) return NextResponse.json({ error: error.message }, { status: 500 })
-
-    const cohorts = (data ?? []).map((c) => ({
-      ...c,
-      candidate_count: Array.isArray(c.internship_profiles) ? c.internship_profiles.length : 0,
-      internship_profiles: undefined,
-    }))
-
-    return NextResponse.json({ cohorts })
-  } catch (err) {
-    const message = err instanceof Error ? err.message : String(err)
-    return NextResponse.json({ error: message }, { status: 500 })
-  }
+    const count = (v: unknown) => (v as { count: number }[] | null)?.[0]?.count ?? 0
+    return NextResponse.json({
+      cohorts: (data ?? []).map(({ internship_profiles, university_profiles, ...c }) => ({
+        ...c, candidate_count: count(internship_profiles) + count(university_profiles),
+      })),
+    })
+  })
 }
 
 export async function POST(request: NextRequest) {
-  try {
-    const supabase = await createClient()
-    const admin = await requireAdmin(supabase)
-    if (!admin) return NextResponse.json({ error: 'Forbidden' }, { status: 403 })
+  return withAdmin(async ({ admin, db }) => {
+    const parsed = parseCohort(await request.json())
+    if ('error' in parsed) return apiError(parsed.error, 400)
 
-    const { name, start_date, description } = await request.json()
-    if (!name || !start_date) return NextResponse.json({ error: 'name and start_date are required' }, { status: 400 })
-
-    const { data, error } = await createAdminClient()
-      .from('cohorts')
-      .insert({ name, start_date, description: description ?? null, created_by: admin.id })
-      .select()
-      .single()
-
-    if (error) return NextResponse.json({ error: error.message }, { status: 500 })
+    const { data, error } = await db.from('cohorts').insert({ ...parsed.values, created_by: admin.id }).select().single()
+    if (error) return apiError(error.message, 500)
+    await logAdminAction(db, admin, 'create', 'cohort', data.id, parsed.values)
     return NextResponse.json({ cohort: data })
-  } catch (err) {
-    const message = err instanceof Error ? err.message : String(err)
-    return NextResponse.json({ error: message }, { status: 500 })
-  }
+  })
 }

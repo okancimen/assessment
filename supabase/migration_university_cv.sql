@@ -1,3 +1,4 @@
+-- SUPERSEDED by migration_admin_security.sql. Do not run this file: it made CVs public.
 -- Add CV upload support to university_profiles
 -- Run after migration_university_schema.sql
 
