@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { METHODOLOGY_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 
 const BASE_URL = 'https://eduentry.com'
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   keywords: 'теория ответов на задания дети, адаптивный тест IRT, стандартизированный балл дети, оценивание MAP, методология образовательной оценки, адаптивный тест',
   alternates: {
     canonical: `${BASE_URL}/ru/metodologiya`,
-    languages: { ru: `${BASE_URL}/ru/metodologiya`, tr: `${BASE_URL}/tr/metodoloji`, es: `${BASE_URL}/es/metodologia`, 'en-GB': `${BASE_URL}/methodology`, fr: `${BASE_URL}/fr/methodologie`, 'x-default': `${BASE_URL}/methodology` },
+    languages: METHODOLOGY_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {

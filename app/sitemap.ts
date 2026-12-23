@@ -6,6 +6,8 @@ import { BLOG_POSTS_FR } from './blog/posts-fr'
 import { BLOG_POSTS_AR } from './blog/posts-ar'
 import { BLOG_POSTS_RU } from './blog/posts-ru'
 import { BLOG_POSTS_ZH } from './blog/posts-zh'
+import { REDIRECTED_EN_SLUGS, englishPostLanguages, localePostLanguages } from '@/lib/blog-alternates'
+import { ABOUT_LANGUAGES, METHODOLOGY_LANGUAGES, POTENTIAL_LANGUAGES } from '@/lib/page-alternates'
 import { SAMPLE_REPORT_PATHS } from '@/components/sample-report/paths'
 
 const BASE = 'https://eduentry.com'
@@ -64,16 +66,6 @@ const PERSONALITY_SAMPLE_ALTERNATES = {
 
 const SUBJECTS = ['english', 'maths', 'verbal-reasoning', 'non-verbal-reasoning']
 
-// contentSlug → slug maps for cross-language hreflang
-const trByContentSlug = new Map(BLOG_POSTS_TR.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const esByContentSlug = new Map(BLOG_POSTS_ES.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const frByContentSlug = new Map(BLOG_POSTS_FR.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const arByContentSlug = new Map(BLOG_POSTS_AR.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const ruByContentSlug = new Map(BLOG_POSTS_RU.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const zhByContentSlug = new Map(BLOG_POSTS_ZH.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-// EN slug → slug maps (for translating from non-EN post's contentSlug back to other locales)
-const enByContentSlug = new Map(BLOG_POSTS.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-
 function maxDate(...dates: (string | undefined)[]): string {
   return dates.filter(Boolean).sort().at(-1) as string
 }
@@ -130,14 +122,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-04',
       changeFrequency: 'monthly',
       priority: 0.7,
-      alternates: { languages: { 'en-GB': `${BASE}/about`, es: `${BASE}/es/sobre-nosotros`, tr: `${BASE}/tr/hakkimizda`, fr: `${BASE}/fr/a-propos`, ar: `${BASE}/ar/hawlana`, ru: `${BASE}/ru/o-nas`, zh: `${BASE}/zh/guanyu-women`, 'x-default': `${BASE}/about` } },
+      alternates: { languages: ABOUT_LANGUAGES },
     },
     {
       url: `${BASE}/methodology`,
       lastModified: '2026-10-04',
       changeFrequency: 'monthly',
       priority: 0.8,
-      alternates: { languages: { 'en-GB': `${BASE}/methodology`, es: `${BASE}/es/metodologia`, tr: `${BASE}/tr/metodoloji`, fr: `${BASE}/fr/methodologie`, ar: `${BASE}/ar/manhajiyya`, ru: `${BASE}/ru/metodologiya`, zh: `${BASE}/zh/fangfalun`, 'x-default': `${BASE}/methodology` } },
+      alternates: { languages: METHODOLOGY_LANGUAGES },
     },
     { url: `${BASE}/demo`,            lastModified: '2026-06-29', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/tools/nwea-rit-calculator`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
@@ -162,7 +154,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-02',
       changeFrequency: 'monthly',
       priority: 0.9,
-      alternates: { languages: { 'en-GB': `${BASE}/your-childs-potential`, es: `${BASE}/es/potencial-de-tu-hijo`, tr: `${BASE}/tr/cocugunuzun-potansiyeli`, fr: `${BASE}/fr/potentiel-de-votre-enfant`, ar: `${BASE}/ar/imkaniyat-tiflik`, ru: `${BASE}/ru/potentsial-vashego-rebyonka`, zh: `${BASE}/zh/haizi-de-qianli`, 'x-default': `${BASE}/your-childs-potential` } },
+      alternates: { languages: POTENTIAL_LANGUAGES },
     },
     {
       url: `${BASE}/personality-assessment`,
@@ -177,13 +169,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
       alternates: ACADEMIC_ALTERNATES,
-    },
-    {
-      url: `${BASE}/internship`,
-      lastModified: '2026-12-17',
-      changeFrequency: 'monthly',
-      priority: 0.9,
-      alternates: { languages: { 'en-GB': `${BASE}/internship`, tr: `${BASE}/tr/staj`, 'x-default': `${BASE}/internship` } },
     },
   ]
 
@@ -218,30 +203,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'pisa-2025-turkiye-sonuclari-kacinci-sirada',
   ])
 
-  // Posts that next.config.ts redirects elsewhere don't belong in the sitemap
-  const REDIRECTED = new Set([
-    'australia-oc-test-guide',
-    'business-work-experience-high-school-uk',
-    'business-work-experience-year-12',
-    'early-internship-child-development-career',
-    'oecd-teenage-part-time-work-benefits',
-    'oecd-teenage-work-experience-career-outcomes',
-  ])
-  const blogPages: MetadataRoute.Sitemap = BLOG_POSTS.filter((post) => !REDIRECTED.has(post.slug)).map((post) => {
+  const blogPages: MetadataRoute.Sitemap = BLOG_POSTS.filter((post) => !REDIRECTED_EN_SLUGS.has(post.slug)).map((post) => {
     const s = post.slug
-    const langs: Record<string, string> = { 'en-GB': `${BASE}/blog/${s}`, 'x-default': `${BASE}/blog/${s}` }
-    if (trByContentSlug.has(s)) langs.tr = `${BASE}/tr/blog/${trByContentSlug.get(s)}`
-    if (esByContentSlug.has(s)) langs.es = `${BASE}/es/blog/${esByContentSlug.get(s)}`
-    if (frByContentSlug.has(s)) langs.fr = `${BASE}/fr/blog/${frByContentSlug.get(s)}`
-    if (arByContentSlug.has(s)) langs.ar = `${BASE}/ar/blog/${arByContentSlug.get(s)}`
-    if (ruByContentSlug.has(s)) langs.ru = `${BASE}/ru/blog/${ruByContentSlug.get(s)}`
-    if (zhByContentSlug.has(s)) langs.zh = `${BASE}/zh/blog/${zhByContentSlug.get(s)}`
     return {
       url: `${BASE}/blog/${s}`,
       lastModified: post.dateModified ?? post.date,
       changeFrequency: 'monthly' as const,
       priority: HIGH_PRIORITY_BLOG_SLUGS.has(s) ? 0.8 : 0.7,
-      alternates: { languages: langs },
+      alternates: { languages: englishPostLanguages(s) },
     }
   })
 
@@ -265,21 +234,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { es: `${BASE}/es/sobre-nosotros`, 'en-GB': `${BASE}/about`, tr: `${BASE}/tr/hakkimizda`, fr: `${BASE}/fr/a-propos`, ar: `${BASE}/ar/hawlana`, ru: `${BASE}/ru/o-nas`, zh: `${BASE}/zh/guanyu-women`, 'x-default': `${BASE}/about` } },
+      alternates: { languages: ABOUT_LANGUAGES },
     },
     {
       url: `${BASE}/es/metodologia`,
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { es: `${BASE}/es/metodologia`, 'en-GB': `${BASE}/methodology`, tr: `${BASE}/tr/metodoloji`, fr: `${BASE}/fr/methodologie`, ar: `${BASE}/ar/manhajiyya`, ru: `${BASE}/ru/metodologiya`, zh: `${BASE}/zh/fangfalun`, 'x-default': `${BASE}/methodology` } },
+      alternates: { languages: METHODOLOGY_LANGUAGES },
     },
     {
       url: `${BASE}/es/potencial-de-tu-hijo`,
       lastModified: '2026-10-02',
       changeFrequency: 'monthly' as const,
       priority: 0.9,
-      alternates: { languages: { es: `${BASE}/es/potencial-de-tu-hijo`, 'en-GB': `${BASE}/your-childs-potential`, tr: `${BASE}/tr/cocugunuzun-potansiyeli`, fr: `${BASE}/fr/potentiel-de-votre-enfant`, ar: `${BASE}/ar/imkaniyat-tiflik`, ru: `${BASE}/ru/potentsial-vashego-rebyonka`, zh: `${BASE}/zh/haizi-de-qianli`, 'x-default': `${BASE}/your-childs-potential` } },
+      alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/es/evaluacion-de-personalidad`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
     { url: `${BASE}/es/evaluacion-academica`, lastModified: '2026-10-11', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
@@ -291,20 +260,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
     },
-    ...BLOG_POSTS_ES.map((post) => {
-      const cs = post.contentSlug
-      const langs: Record<string, string> = { es: `${BASE}/es/blog/${post.slug}` }
-      if (cs) {
-        langs['en-GB'] = `${BASE}/blog/${cs}`
-        langs['x-default'] = `${BASE}/blog/${cs}`
-        if (trByContentSlug.has(cs)) langs.tr = `${BASE}/tr/blog/${trByContentSlug.get(cs)}`
-        if (frByContentSlug.has(cs)) langs.fr = `${BASE}/fr/blog/${frByContentSlug.get(cs)}`
-        if (arByContentSlug.has(cs)) langs.ar = `${BASE}/ar/blog/${arByContentSlug.get(cs)}`
-        if (ruByContentSlug.has(cs)) langs.ru = `${BASE}/ru/blog/${ruByContentSlug.get(cs)}`
-        if (zhByContentSlug.has(cs)) langs.zh = `${BASE}/zh/blog/${zhByContentSlug.get(cs)}`
-      }
-      return { url: `${BASE}/es/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: langs } }
-    }),
+    ...BLOG_POSTS_ES.map((post) => ({ url: `${BASE}/es/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: localePostLanguages('es', post) } })),
   ]
 
   const trPages: MetadataRoute.Sitemap = [
@@ -327,21 +283,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { tr: `${BASE}/tr/hakkimizda`, 'en-GB': `${BASE}/about`, es: `${BASE}/es/sobre-nosotros`, fr: `${BASE}/fr/a-propos`, ar: `${BASE}/ar/hawlana`, ru: `${BASE}/ru/o-nas`, zh: `${BASE}/zh/guanyu-women`, 'x-default': `${BASE}/about` } },
+      alternates: { languages: ABOUT_LANGUAGES },
     },
     {
       url: `${BASE}/tr/metodoloji`,
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { tr: `${BASE}/tr/metodoloji`, 'en-GB': `${BASE}/methodology`, es: `${BASE}/es/metodologia`, fr: `${BASE}/fr/methodologie`, ar: `${BASE}/ar/manhajiyya`, ru: `${BASE}/ru/metodologiya`, zh: `${BASE}/zh/fangfalun`, 'x-default': `${BASE}/methodology` } },
+      alternates: { languages: METHODOLOGY_LANGUAGES },
     },
     {
       url: `${BASE}/tr/cocugunuzun-potansiyeli`,
       lastModified: '2026-10-02',
       changeFrequency: 'monthly' as const,
       priority: 0.9,
-      alternates: { languages: { tr: `${BASE}/tr/cocugunuzun-potansiyeli`, 'en-GB': `${BASE}/your-childs-potential`, es: `${BASE}/es/potencial-de-tu-hijo`, fr: `${BASE}/fr/potentiel-de-votre-enfant`, ar: `${BASE}/ar/imkaniyat-tiflik`, ru: `${BASE}/ru/potentsial-vashego-rebyonka`, zh: `${BASE}/zh/haizi-de-qianli`, 'x-default': `${BASE}/your-childs-potential` } },
+      alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/tr/kisilik-degerlendirmesi`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
     { url: `${BASE}/tr/akademik-degerlendirme`, lastModified: '2026-10-11', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
@@ -354,20 +310,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
     },
-    ...BLOG_POSTS_TR.map((post) => {
-      const cs = post.contentSlug
-      const langs: Record<string, string> = { tr: `${BASE}/tr/blog/${post.slug}` }
-      if (cs) {
-        langs['en-GB'] = `${BASE}/blog/${cs}`
-        langs['x-default'] = `${BASE}/blog/${cs}`
-        if (esByContentSlug.has(cs)) langs.es = `${BASE}/es/blog/${esByContentSlug.get(cs)}`
-        if (frByContentSlug.has(cs)) langs.fr = `${BASE}/fr/blog/${frByContentSlug.get(cs)}`
-        if (arByContentSlug.has(cs)) langs.ar = `${BASE}/ar/blog/${arByContentSlug.get(cs)}`
-        if (ruByContentSlug.has(cs)) langs.ru = `${BASE}/ru/blog/${ruByContentSlug.get(cs)}`
-        if (zhByContentSlug.has(cs)) langs.zh = `${BASE}/zh/blog/${zhByContentSlug.get(cs)}`
-      }
-      return { url: `${BASE}/tr/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: langs } }
-    }),
+    ...BLOG_POSTS_TR.map((post) => ({ url: `${BASE}/tr/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: localePostLanguages('tr', post) } })),
   ]
 
   const frPages: MetadataRoute.Sitemap = [
@@ -390,21 +333,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { fr: `${BASE}/fr/a-propos`, 'en-GB': `${BASE}/about`, es: `${BASE}/es/sobre-nosotros`, tr: `${BASE}/tr/hakkimizda`, ar: `${BASE}/ar/hawlana`, ru: `${BASE}/ru/o-nas`, zh: `${BASE}/zh/guanyu-women`, 'x-default': `${BASE}/about` } },
+      alternates: { languages: ABOUT_LANGUAGES },
     },
     {
       url: `${BASE}/fr/methodologie`,
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { fr: `${BASE}/fr/methodologie`, 'en-GB': `${BASE}/methodology`, es: `${BASE}/es/metodologia`, tr: `${BASE}/tr/metodoloji`, ar: `${BASE}/ar/manhajiyya`, ru: `${BASE}/ru/metodologiya`, zh: `${BASE}/zh/fangfalun`, 'x-default': `${BASE}/methodology` } },
+      alternates: { languages: METHODOLOGY_LANGUAGES },
     },
     {
       url: `${BASE}/fr/potentiel-de-votre-enfant`,
       lastModified: '2026-10-02',
       changeFrequency: 'monthly' as const,
       priority: 0.9,
-      alternates: { languages: { fr: `${BASE}/fr/potentiel-de-votre-enfant`, 'en-GB': `${BASE}/your-childs-potential`, es: `${BASE}/es/potencial-de-tu-hijo`, tr: `${BASE}/tr/cocugunuzun-potansiyeli`, ar: `${BASE}/ar/imkaniyat-tiflik`, ru: `${BASE}/ru/potentsial-vashego-rebyonka`, zh: `${BASE}/zh/haizi-de-qianli`, 'x-default': `${BASE}/your-childs-potential` } },
+      alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/fr/evaluation-de-personnalite`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
     { url: `${BASE}/fr/evaluation-academique`, lastModified: '2026-10-11', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
@@ -416,20 +359,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
     },
-    ...BLOG_POSTS_FR.map((post) => {
-      const cs = post.contentSlug
-      const langs: Record<string, string> = { fr: `${BASE}/fr/blog/${post.slug}` }
-      if (cs) {
-        langs['en-GB'] = `${BASE}/blog/${cs}`
-        langs['x-default'] = `${BASE}/blog/${cs}`
-        if (trByContentSlug.has(cs)) langs.tr = `${BASE}/tr/blog/${trByContentSlug.get(cs)}`
-        if (esByContentSlug.has(cs)) langs.es = `${BASE}/es/blog/${esByContentSlug.get(cs)}`
-        if (arByContentSlug.has(cs)) langs.ar = `${BASE}/ar/blog/${arByContentSlug.get(cs)}`
-        if (ruByContentSlug.has(cs)) langs.ru = `${BASE}/ru/blog/${ruByContentSlug.get(cs)}`
-        if (zhByContentSlug.has(cs)) langs.zh = `${BASE}/zh/blog/${zhByContentSlug.get(cs)}`
-      }
-      return { url: `${BASE}/fr/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: langs } }
-    }),
+    ...BLOG_POSTS_FR.map((post) => ({ url: `${BASE}/fr/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: localePostLanguages('fr', post) } })),
   ]
 
   const arPages: MetadataRoute.Sitemap = [
@@ -452,21 +382,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { ar: `${BASE}/ar/hawlana`, 'en-GB': `${BASE}/about`, es: `${BASE}/es/sobre-nosotros`, tr: `${BASE}/tr/hakkimizda`, fr: `${BASE}/fr/a-propos`, ru: `${BASE}/ru/o-nas`, zh: `${BASE}/zh/guanyu-women`, 'x-default': `${BASE}/about` } },
+      alternates: { languages: ABOUT_LANGUAGES },
     },
     {
       url: `${BASE}/ar/manhajiyya`,
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { ar: `${BASE}/ar/manhajiyya`, 'en-GB': `${BASE}/methodology`, es: `${BASE}/es/metodologia`, tr: `${BASE}/tr/metodoloji`, fr: `${BASE}/fr/methodologie`, ru: `${BASE}/ru/metodologiya`, zh: `${BASE}/zh/fangfalun`, 'x-default': `${BASE}/methodology` } },
+      alternates: { languages: METHODOLOGY_LANGUAGES },
     },
     {
       url: `${BASE}/ar/imkaniyat-tiflik`,
       lastModified: '2026-10-02',
       changeFrequency: 'monthly' as const,
       priority: 0.9,
-      alternates: { languages: { ar: `${BASE}/ar/imkaniyat-tiflik`, 'en-GB': `${BASE}/your-childs-potential`, es: `${BASE}/es/potencial-de-tu-hijo`, tr: `${BASE}/tr/cocugunuzun-potansiyeli`, fr: `${BASE}/fr/potentiel-de-votre-enfant`, ru: `${BASE}/ru/potentsial-vashego-rebyonka`, zh: `${BASE}/zh/haizi-de-qianli`, 'x-default': `${BASE}/your-childs-potential` } },
+      alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/ar/taqyim-al-shakhsiya`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
     { url: `${BASE}/ar/taqyim-acadimi`, lastModified: '2026-10-11', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
@@ -478,20 +408,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
     },
-    ...BLOG_POSTS_AR.map((post) => {
-      const cs = post.contentSlug
-      const langs: Record<string, string> = { ar: `${BASE}/ar/blog/${post.slug}` }
-      if (cs) {
-        langs['en-GB'] = `${BASE}/blog/${cs}`
-        langs['x-default'] = `${BASE}/blog/${cs}`
-        if (trByContentSlug.has(cs)) langs.tr = `${BASE}/tr/blog/${trByContentSlug.get(cs)}`
-        if (esByContentSlug.has(cs)) langs.es = `${BASE}/es/blog/${esByContentSlug.get(cs)}`
-        if (frByContentSlug.has(cs)) langs.fr = `${BASE}/fr/blog/${frByContentSlug.get(cs)}`
-        if (ruByContentSlug.has(cs)) langs.ru = `${BASE}/ru/blog/${ruByContentSlug.get(cs)}`
-        if (zhByContentSlug.has(cs)) langs.zh = `${BASE}/zh/blog/${zhByContentSlug.get(cs)}`
-      }
-      return { url: `${BASE}/ar/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: langs } }
-    }),
+    ...BLOG_POSTS_AR.map((post) => ({ url: `${BASE}/ar/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: localePostLanguages('ar', post) } })),
   ]
 
   const ruPages: MetadataRoute.Sitemap = [
@@ -514,21 +431,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { ru: `${BASE}/ru/o-nas`, 'en-GB': `${BASE}/about`, es: `${BASE}/es/sobre-nosotros`, tr: `${BASE}/tr/hakkimizda`, fr: `${BASE}/fr/a-propos`, ar: `${BASE}/ar/hawlana`, zh: `${BASE}/zh/guanyu-women`, 'x-default': `${BASE}/about` } },
+      alternates: { languages: ABOUT_LANGUAGES },
     },
     {
       url: `${BASE}/ru/metodologiya`,
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { ru: `${BASE}/ru/metodologiya`, 'en-GB': `${BASE}/methodology`, es: `${BASE}/es/metodologia`, tr: `${BASE}/tr/metodoloji`, fr: `${BASE}/fr/methodologie`, ar: `${BASE}/ar/manhajiyya`, zh: `${BASE}/zh/fangfalun`, 'x-default': `${BASE}/methodology` } },
+      alternates: { languages: METHODOLOGY_LANGUAGES },
     },
     {
       url: `${BASE}/ru/potentsial-vashego-rebyonka`,
       lastModified: '2026-10-02',
       changeFrequency: 'monthly' as const,
       priority: 0.9,
-      alternates: { languages: { ru: `${BASE}/ru/potentsial-vashego-rebyonka`, 'en-GB': `${BASE}/your-childs-potential`, es: `${BASE}/es/potencial-de-tu-hijo`, tr: `${BASE}/tr/cocugunuzun-potansiyeli`, fr: `${BASE}/fr/potentiel-de-votre-enfant`, ar: `${BASE}/ar/imkaniyat-tiflik`, zh: `${BASE}/zh/haizi-de-qianli`, 'x-default': `${BASE}/your-childs-potential` } },
+      alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/ru/otsenka-lichnosti`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
     { url: `${BASE}/ru/akademicheskaya-otsenka`, lastModified: '2026-10-11', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
@@ -540,20 +457,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
     },
-    ...BLOG_POSTS_RU.map((post) => {
-      const cs = post.contentSlug
-      const langs: Record<string, string> = { ru: `${BASE}/ru/blog/${post.slug}` }
-      if (cs) {
-        langs['en-GB'] = `${BASE}/blog/${cs}`
-        langs['x-default'] = `${BASE}/blog/${cs}`
-        if (trByContentSlug.has(cs)) langs.tr = `${BASE}/tr/blog/${trByContentSlug.get(cs)}`
-        if (esByContentSlug.has(cs)) langs.es = `${BASE}/es/blog/${esByContentSlug.get(cs)}`
-        if (frByContentSlug.has(cs)) langs.fr = `${BASE}/fr/blog/${frByContentSlug.get(cs)}`
-        if (arByContentSlug.has(cs)) langs.ar = `${BASE}/ar/blog/${arByContentSlug.get(cs)}`
-        if (zhByContentSlug.has(cs)) langs.zh = `${BASE}/zh/blog/${zhByContentSlug.get(cs)}`
-      }
-      return { url: `${BASE}/ru/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: langs } }
-    }),
+    ...BLOG_POSTS_RU.map((post) => ({ url: `${BASE}/ru/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: localePostLanguages('ru', post) } })),
   ]
 
   const zhPages: MetadataRoute.Sitemap = [
@@ -576,21 +480,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { zh: `${BASE}/zh/guanyu-women`, 'en-GB': `${BASE}/about`, es: `${BASE}/es/sobre-nosotros`, tr: `${BASE}/tr/hakkimizda`, fr: `${BASE}/fr/a-propos`, ar: `${BASE}/ar/hawlana`, ru: `${BASE}/ru/o-nas`, 'x-default': `${BASE}/about` } },
+      alternates: { languages: ABOUT_LANGUAGES },
     },
     {
       url: `${BASE}/zh/fangfalun`,
       lastModified: '2026-10-04',
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-      alternates: { languages: { zh: `${BASE}/zh/fangfalun`, 'en-GB': `${BASE}/methodology`, es: `${BASE}/es/metodologia`, tr: `${BASE}/tr/metodoloji`, fr: `${BASE}/fr/methodologie`, ar: `${BASE}/ar/manhajiyya`, ru: `${BASE}/ru/metodologiya`, 'x-default': `${BASE}/methodology` } },
+      alternates: { languages: METHODOLOGY_LANGUAGES },
     },
     {
       url: `${BASE}/zh/haizi-de-qianli`,
       lastModified: '2026-10-02',
       changeFrequency: 'monthly' as const,
       priority: 0.9,
-      alternates: { languages: { zh: `${BASE}/zh/haizi-de-qianli`, 'en-GB': `${BASE}/your-childs-potential`, es: `${BASE}/es/potencial-de-tu-hijo`, tr: `${BASE}/tr/cocugunuzun-potansiyeli`, fr: `${BASE}/fr/potentiel-de-votre-enfant`, ar: `${BASE}/ar/imkaniyat-tiflik`, ru: `${BASE}/ru/potentsial-vashego-rebyonka`, 'x-default': `${BASE}/your-childs-potential` } },
+      alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/zh/xingge-pinggu`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
     { url: `${BASE}/zh/xueshu-pinggu`, lastModified: '2026-10-11', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
@@ -602,20 +506,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
     },
-    ...BLOG_POSTS_ZH.map((post) => {
-      const cs = post.contentSlug
-      const langs: Record<string, string> = { zh: `${BASE}/zh/blog/${post.slug}` }
-      if (cs) {
-        langs['en-GB'] = `${BASE}/blog/${cs}`
-        langs['x-default'] = `${BASE}/blog/${cs}`
-        if (trByContentSlug.has(cs)) langs.tr = `${BASE}/tr/blog/${trByContentSlug.get(cs)}`
-        if (esByContentSlug.has(cs)) langs.es = `${BASE}/es/blog/${esByContentSlug.get(cs)}`
-        if (frByContentSlug.has(cs)) langs.fr = `${BASE}/fr/blog/${frByContentSlug.get(cs)}`
-        if (arByContentSlug.has(cs)) langs.ar = `${BASE}/ar/blog/${arByContentSlug.get(cs)}`
-        if (ruByContentSlug.has(cs)) langs.ru = `${BASE}/ru/blog/${ruByContentSlug.get(cs)}`
-      }
-      return { url: `${BASE}/zh/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: langs } }
-    }),
+    ...BLOG_POSTS_ZH.map((post) => ({ url: `${BASE}/zh/blog/${post.slug}`, lastModified: post.dateModified ?? post.date, changeFrequency: 'monthly' as const, priority: 0.6, alternates: { languages: localePostLanguages('zh', post) } })),
   ]
 
   // Tag pages are excluded from the sitemap: all have robots noindex and many

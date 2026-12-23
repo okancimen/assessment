@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { POTENTIAL_LANGUAGES } from '@/lib/page-alternates'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
@@ -29,16 +30,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: `${BASE_URL}/your-childs-potential`,
-    languages: {
-      'en-GB': `${BASE_URL}/your-childs-potential`,
-      es: `${BASE_URL}/es/potencial-de-tu-hijo`,
-      fr: `${BASE_URL}/fr/potentiel-de-votre-enfant`,
-      tr: `${BASE_URL}/tr/cocugunuzun-potansiyeli`,
-      ar: `${BASE_URL}/ar/imkaniyat-tiflik`,
-      ru: `${BASE_URL}/ru/potentsial-vashego-rebyonka`,
-      zh: `${BASE_URL}/zh/haizi-de-qianli`,
-      'x-default': `${BASE_URL}/your-childs-potential`,
-    },
+    languages: POTENTIAL_LANGUAGES,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { localePostLanguages } from '@/lib/blog-alternates'
 import { brandedTitle, metaDescription } from '@/lib/seo'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
@@ -10,17 +11,6 @@ import { getRelatedFromPosts } from '@/lib/related-posts'
 import { notFound } from 'next/navigation'
 import { BLOG_POSTS_FR, getFrenchPostBySlug } from '@/app/blog/posts-fr'
 import { getFrenchBlogContent } from '@/app/blog/content-fr'
-import { BLOG_POSTS_ES } from '@/app/blog/posts-es'
-import { BLOG_POSTS_TR } from '@/app/blog/posts-tr'
-import { BLOG_POSTS_AR } from '@/app/blog/posts-ar'
-import { BLOG_POSTS_RU } from '@/app/blog/posts-ru'
-import { BLOG_POSTS_ZH } from '@/app/blog/posts-zh'
-
-const esByContentSlug = new Map(BLOG_POSTS_ES.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const trByContentSlug = new Map(BLOG_POSTS_TR.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const arByContentSlug = new Map(BLOG_POSTS_AR.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const ruByContentSlug = new Map(BLOG_POSTS_RU.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
-const zhByContentSlug = new Map(BLOG_POSTS_ZH.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug]))
 
 const BASE_URL = 'https://eduentry.com'
 
@@ -33,23 +23,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getFrenchPostBySlug(slug)
   if (!post) return {}
   const url = `${BASE_URL}/fr/blog/${slug}`
-  const enSlug = post.contentSlug
   return {
     title: brandedTitle(post.shortTitle),
     description: metaDescription(post.description),
     keywords: post.tags,
     alternates: {
       canonical: url,
-      languages: {
-        fr: url,
-        ...(enSlug ? { 'en-GB': `${BASE_URL}/blog/${enSlug}` } : {}),
-        ...(enSlug && esByContentSlug.has(enSlug) ? { es: `${BASE_URL}/es/blog/${esByContentSlug.get(enSlug)}` } : {}),
-        ...(enSlug && trByContentSlug.has(enSlug) ? { tr: `${BASE_URL}/tr/blog/${trByContentSlug.get(enSlug)}` } : {}),
-        ...(enSlug && arByContentSlug.has(enSlug) ? { ar: `${BASE_URL}/ar/blog/${arByContentSlug.get(enSlug)}` } : {}),
-        ...(enSlug && ruByContentSlug.has(enSlug) ? { ru: `${BASE_URL}/ru/blog/${ruByContentSlug.get(enSlug)}` } : {}),
-        ...(enSlug && zhByContentSlug.has(enSlug) ? { zh: `${BASE_URL}/zh/blog/${zhByContentSlug.get(enSlug)}` } : {}),
-        'x-default': enSlug ? `${BASE_URL}/blog/${enSlug}` : url,
-      },
+      languages: localePostLanguages('fr', post),
     },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
     openGraph: {
