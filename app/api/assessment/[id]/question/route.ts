@@ -20,21 +20,25 @@ export async function GET(
   try {
     const { id } = await params
     const supabase = await createClient()
-    const { data: { user } } = await supabase.auth.getUser()
     const cookieStore = await cookies()
     const guestToken = cookieStore.get('ac_tok')?.value ?? request.headers.get('x-guest-token') ?? undefined
-
-    if (!user && !guestToken) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
 
     // Use admin client so guest (no RLS session) can read their own assessment
     const db = createAdminClient()
 
-    const { data: assessment } = await db
-      .from('assessments')
-      .select('*, children(parent_id, student_user_id, date_of_birth)')
-      .eq('id', id)
-      .single()
+    // Each database call takes a noticeable fraction of a second on the live
+    // site, so anything that doesn't depend on another result runs together.
+    // Nothing read here is returned before the ownership checks below.
+    const [{ data: { user } }, { data: assessment }, { data: session }] = await Promise.all([
+      supabase.auth.getUser(),
+      db.from('assessments')
+        .select('*, children(parent_id, student_user_id, date_of_birth)')
+        .eq('id', id)
+        .single(),
+      db.from('assessment_sessions').select('*').eq('assessment_id', id).single(),
+    ])
 
+    if (!user && !guestToken) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     if (!assessment) return NextResponse.json({ error: 'Not found' }, { status: 404 })
 
     const isGuest = !assessment.child_id && !!assessment.guest_token
@@ -55,12 +59,6 @@ export async function GET(
 
     if (assessment.status === 'completed') return NextResponse.json({ completed: true })
 
-    const { data: session } = await db
-      .from('assessment_sessions')
-      .select('*')
-      .eq('assessment_id', id)
-      .single()
-
     if (!session) return NextResponse.json({ error: 'Session not found' }, { status: 404 })
 
     // For guests child object is null; build a stub using guest_age
@@ -78,6 +76,22 @@ export async function GET(
     console.error('[assessment/question]', kind, err instanceof Error ? err.message : String(err))
     return NextResponse.json({ error: message, code: kind }, { status })
   }
+}
+
+/** Puts the question in the current slot and marks a new test as started. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+async function recordQuestion(supabase: any, assessment: any, session: any, questionId: string, usedPrefetch: boolean) {
+  await Promise.all([
+    supabase.from('assessment_questions').insert({
+      assessment_id: assessment.id, question_id: questionId,
+      subject: session.current_subject, question_order: session.question_index,
+    }),
+    usedPrefetch && supabase.from('assessment_sessions')
+      .update({ prefetched_question: null, updated_at: new Date().toISOString() })
+      .eq('assessment_id', assessment.id),
+    assessment.status === 'pending' && supabase.from('assessments')
+      .update({ status: 'in_progress', started_at: new Date().toISOString() }).eq('id', assessment.id),
+  ])
 }
 
 function guestAgeToDob(age: number): string {
@@ -122,18 +136,28 @@ async function handleAcademicQuestion(id: string, supabase: any, assessment: any
     })
   }
 
+  const prefetch = session.prefetched_question
+  const hasPrefetch = prefetch?.subject === session.current_subject && prefetch?.difficulty === session.difficulty_level
+  const isFirst = session.subject_index === 0 && session.question_index === 0
+
   // If this question slot was already generated (e.g. user refreshed while on
   // the interstitial), return the existing unanswered question. The UNIQUE
   // constraint on (assessment_id, subject, question_order) guarantees at most
   // one row per slot — no ordering needed.
-  const { data: existingEntry } = await supabase
-    .from('assessment_questions')
-    .select('question_id, questions(*)')
-    .eq('assessment_id', id)
-    .eq('question_order', session.question_index)
-    .eq('subject', session.current_subject)
-    .is('selected_answer', null)
-    .maybeSingle()
+  const [{ data: existingEntry }, { data: usedQuestions }] = await Promise.all([
+    supabase
+      .from('assessment_questions')
+      .select('question_id, questions(*)')
+      .eq('assessment_id', id)
+      .eq('question_order', session.question_index)
+      .eq('subject', session.current_subject)
+      .is('selected_answer', null)
+      .maybeSingle(),
+    // Only needed when a question has to be written: the AI is told what to avoid.
+    hasPrefetch || isFirst
+      ? { data: null }
+      : supabase.from('assessment_questions').select('subject, questions(topic, question_text)').eq('assessment_id', id),
+  ])
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const existingQuestion = (existingEntry as any)?.questions
@@ -156,19 +180,8 @@ async function handleAcademicQuestion(id: string, supabase: any, assessment: any
     })
   }
 
-  const prefetch = session.prefetched_question
-  if (prefetch?.subject === session.current_subject && prefetch?.difficulty === session.difficulty_level) {
-    await supabase.from('assessment_sessions')
-      .update({ prefetched_question: null, updated_at: new Date().toISOString() })
-      .eq('assessment_id', id)
-    await supabase.from('assessment_questions').insert({
-      assessment_id: id, question_id: prefetch.question.id,
-      subject: session.current_subject, question_order: session.question_index,
-    })
-    if (assessment.status === 'pending') {
-      await supabase.from('assessments')
-        .update({ status: 'in_progress', started_at: new Date().toISOString() }).eq('id', id)
-    }
+  if (hasPrefetch) {
+    await recordQuestion(supabase, assessment, session, prefetch.question.id, true)
     const age = Math.floor((Date.now() - new Date(child.date_of_birth).getTime()) / (365.25 * 24 * 60 * 60 * 1000))
     return NextResponse.json({
       question: prefetch.question,
@@ -181,33 +194,20 @@ async function handleAcademicQuestion(id: string, supabase: any, assessment: any
     })
   }
 
-  const { data: subjectQuestions } = await supabase
-    .from('assessment_questions').select('questions(topic)').eq('assessment_id', id).eq('subject', session.current_subject)
-  const { data: allQuestions } = await supabase
-    .from('assessment_questions').select('questions(question_text)').eq('assessment_id', id)
-
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const usedTopics = subjectQuestions?.map((q: any) => q.questions?.topic).filter(Boolean) as string[] ?? []
+  const usedTopics = usedQuestions?.filter((q: any) => q.subject === session.current_subject).map((q: any) => q.questions?.topic).filter(Boolean) as string[] ?? []
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const usedTexts = allQuestions?.map((q: any) => q.questions?.question_text).filter(Boolean) as string[] ?? []
+  const usedTexts = usedQuestions?.map((q: any) => q.questions?.question_text).filter(Boolean) as string[] ?? []
 
   const age = Math.floor((Date.now() - new Date(child.date_of_birth).getTime()) / (365.25 * 24 * 60 * 60 * 1000))
   const locale = toAssessmentLocale(assessment.locale)
-  const isFirst = session.subject_index === 0 && session.question_index === 0
   const questionData = (isFirst ? pickFirstQuestion(locale, session.difficulty_level, age) : null)
     ?? await generateQuestion(session.current_subject as Subject, age, session.difficulty_level, usedTopics, usedTexts, locale)
 
   const { data: question, error: qError } = await supabase.from('questions').insert(questionData).select().single()
   if (qError) return NextResponse.json({ error: qError.message }, { status: 500 })
 
-  await supabase.from('assessment_questions').insert({
-    assessment_id: id, question_id: question.id,
-    subject: session.current_subject, question_order: session.question_index,
-  })
-  if (assessment.status === 'pending') {
-    await supabase.from('assessments')
-      .update({ status: 'in_progress', started_at: new Date().toISOString() }).eq('id', id)
-  }
+  await recordQuestion(supabase, assessment, session, question.id, false)
 
   const { correct_answer, ...safeQuestion } = question
   void correct_answer
@@ -260,16 +260,7 @@ async function handleInternshipQuestion(id: string, supabase: any, assessment: a
 
   const prefetch = session.prefetched_question
   if (prefetch?.subject === currentSubject && prefetch?.difficulty === session.difficulty_level) {
-    await supabase.from('assessment_sessions')
-      .update({ prefetched_question: null, updated_at: new Date().toISOString() }).eq('assessment_id', id)
-    await supabase.from('assessment_questions').insert({
-      assessment_id: id, question_id: prefetch.question.id,
-      subject: currentSubject, question_order: session.question_index,
-    })
-    if (assessment.status === 'pending') {
-      await supabase.from('assessments')
-        .update({ status: 'in_progress', started_at: new Date().toISOString() }).eq('id', id)
-    }
+    await recordQuestion(supabase, assessment, session, prefetch.question.id, true)
     return NextResponse.json({
       question: prefetch.question,
       session: {
@@ -306,14 +297,7 @@ async function handleInternshipQuestion(id: string, supabase: any, assessment: a
 
   if (qError) return NextResponse.json({ error: qError.message }, { status: 500 })
 
-  await supabase.from('assessment_questions').insert({
-    assessment_id: id, question_id: question.id,
-    subject: currentSubject, question_order: session.question_index,
-  })
-  if (assessment.status === 'pending') {
-    await supabase.from('assessments')
-      .update({ status: 'in_progress', started_at: new Date().toISOString() }).eq('id', id)
-  }
+  await recordQuestion(supabase, assessment, session, question.id, false)
 
   const { correct_answer, ...safeQuestion } = question
   void correct_answer
