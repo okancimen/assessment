@@ -7,7 +7,7 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: 'Ücretsiz Çocuk Akademik Değerlendirmesi | Eduentry' },
   description:
-    'Çocuğunuzun İngilizce, Matematik, Sözel ve Sözel Olmayan Muhakeme alanlarındaki akademik düzeyini ölçün. 6–20 yaş. Kayıt gerekmez. Anında sonuçlar.',
+    'Matematik, İngilizce ve muhakeme düzeyini ücretsiz ölçün. Sorular İngilizcedir; iki dilli, IB ve uluslararası okul öğrencileri için. 6–20 yaş.',
   keywords: [
     'çocuk akademik değerlendirmesi',
     'ücretsiz akademik test çocuklar',
@@ -53,6 +53,10 @@ export const metadata: Metadata = {
 
 const FAQS = [
   {
+    q: 'Test soruları Türkçe mi?',
+    a: 'Hayır, akademik değerlendirmenin soruları İngilizcedir. İki dilli çocuklar ile IB, Cambridge veya uluslararası okul öğrencileri için uygundur. Soruları Türkçe olan kişilik değerlendirmesini ise ebeveyn yanıtlar; İngilizce bilgisi gerekmez.',
+  },
+  {
     q: 'Değerlendirme hangi konuları kapsar?',
     a: 'Test dört temel alanı kapsar: İngilizce (anlama, dil bilgisi, yazım), Matematik (sayı işlemleri, cebir, geometri), Sözel Muhakeme ve Sözel Olmayan Muhakeme.',
   },
@@ -92,6 +96,13 @@ export default function TrAkademikDegerlendirmePage() {
                 {t}
               </span>
             ))}
+          </div>
+          <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 mb-6 text-left">
+            <p className="text-sm font-bold text-amber-900 mb-1">Test soruları İngilizcedir</p>
+            <p className="text-sm text-amber-900 leading-relaxed">
+              Bu değerlendirme iki dilli çocuklar ile IB, Cambridge veya uluslararası okul öğrencileri için uygundur. Çocuğunuz İngilizce eğitim almıyorsa sonuç, gerçek düzeyini değil İngilizcesini yansıtabilir. Bu durumda soruları Türkçe olan ve ebeveynin yanıtladığı{' '}
+              <Link href="/tr/kisilik-degerlendirmesi" className="font-semibold underline">kişilik değerlendirmesini</Link> öneririz.
+            </p>
           </div>
           <GuestAcademicStartForm locale="tr" />
           <p className="mt-1 text-sm text-[#6e6e73]">

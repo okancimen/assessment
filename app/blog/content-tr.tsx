@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { US_CONTENT } from './content-us'
 import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit, readingRit } from '@/lib/nwea-rit-data'
+import { PISA_2025_OECD_AVERAGE, pisaRank, pisaSortedBy } from '@/lib/pisa-2025-data'
 import CtaLink from '@/components/ui/CtaLink'
 
 const EdualistCtaTR = (
@@ -21,155 +22,495 @@ const EdualistCtaTR = (
 
 export const TR_CONTENT: Record<string, React.ReactNode> = {
 
-  'pisa-2025-global-education-crisis-what-parents-need-to-know': (
+  'wisc-v-scores-explained': (
     <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        Eylül 2026&apos;da OECD, PISA 2025 — Uluslararası Öğrenci Değerlendirme Programı — sonuçlarını açıkladı ve bu sonuçlar eğitim bakanlarını, okul yöneticilerini ve ebeveynleri derinden sarstı. Programın tarihinde ilk kez, OECD ülkeleri matematikten okuryazarlığa, fenden bilgi işlemsel problem çözmeye kadar tüm temel alanlarda aynı anda en düşük ortalama performanslarını kayıt altına aldı. 91 ülke ve ekonomiden 760.000&apos;den fazla öğrenci katıldı; bu rakam dünya genelinde 33 milyon 15 yaşındaki genci temsil ediyor.
-      </p>
-      <p className="text-gray-700 leading-relaxed">
-        Bu geçici bir düşüş değil. On yıldır birikmekte olan ve pandemi sonrasıyla gençlerin teknolojiyle ilişkisindeki yapısal değişimlerle derinleşen eğilimin ivmesini gösteriyor. OECD araştırmacıları sonuçları, yüzeysel ilgi ve eleştirисиz yapay zeka kullanımının temel becerileri aşındırmasına izin veren eğitim sistemleri için bir &ldquo;uyarı çağrısı&rdquo; olarak nitelendiriyor.
-      </p>
+      <Callout>
+        WISC-V&apos;te Tam Ölçek IQ (FSIQ) ve beş endeks puanının ortalaması 100, standart sapması 15&apos;tir. 130 ve üzeri puan 98. yüzdeliğe karşılık gelir ve ABD&apos;deki birçok üstün yetenekli programında eşik olarak kullanılır. Endeksler arasında büyük fark varsa tek bir IQ puanı çocuğu iyi özetlemez; raporu uygulayan psikologla birlikte yorumlayın.
+      </Callout>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Nedir ve Neden Önemlidir?</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">WISC-V nedir?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA, OECD&apos;nin 2000 yılından bu yana her üç yılda bir uyguladığı Uluslararası Öğrenci Değerlendirme Programı&apos;dır. 15 yaşındaki öğrencileri — zorunlu eğitimin sonuna yaklaşan yaş grubu — matematik, okuma okuryazarlığı ve fen alanlarında test eder. 2025&apos;te 91 ülkeden 33 milyon öğrenciyi temsil eden veriler toplandı. Hiçbir başka eğitim çalışması bu ölçeğe ya da metodolojik titizliğe yaklaşamaz.
+          WISC-V (Wechsler Çocuklar İçin Zekâ Ölçeği, Beşinci Sürüm), 6 yaş 0 ay ile 16 yaş 11 ay arasındaki çocuklara bir psikolog tarafından bire bir uygulanan zekâ testidir. 2014&apos;te ABD&apos;de yayımlandı. Çocuğun puanı kendi yaşıtlarıyla karşılaştırılarak hesaplanır.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA önemlidir çünkü tek gerçek küresel ölçüttür. Ulusal sınavlar, bir çocuğun kendi ülkesinin sistemi içinde nasıl konumlandığını gösterir — yararlı, ancak sınırlı. PISA ise her öğrenciye aynı soruları aynı koşullarda sorar ve her skoru aynı uluslararası ölçeğe yerleştirir. Singapur 575 alırken Türkiye&apos;nin matematik ortalaması 463 olduğunda bu fark ölçülebilir ve gerçektir.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Matematik Krizi: On Yılda 22 Puan Kaybı</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          OECD ortalama matematik puanları 2015 ile 2025 arasında 22 puan düştü. Araştırmacılar her 20 PISA puanının yaklaşık bir yıllık okul öğrenimine karşılık geldiğini hesaplıyor. Başka bir deyişle, ortalama 15 yaşındaki on yıl önceki yaşıtının gerisine düşmüş durumda — aynı yıl sayısını okulda geçirmesine karşın. Bu sistemik, ülkeler arası bir çöküştür.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Üst sıraları Doğu Asya egemenliğini koruyarak Singapur (575), Japonya (536) ve Güney Kore (524) oluşturuyor. Türkiye ise 463 puan alarak OECD ortalamasının (472) hafif altında kaldı. Bu, 2022&apos;ye kıyasla anlamlı bir değişim sayılmaz; ancak Singapur ile aradaki yaklaşık 112 puanlık fark beş yıldan fazla öğrenme avantajına karşılık geliyor.
+          CogAT veya NWEA MAP gibi sınıfça uygulanan testlerden farklı olarak WISC-V klinik bir araçtır. Üstün yetenek tanılamasında, öğrenme güçlüğü değerlendirmesinde ve eğitim planlamasında kullanılır.
         </p>
         <Callout color="amber">
-          <strong>Yıllık öğrenim ölçütü:</strong> Her 20 PISA puanı yaklaşık bir yıllık okul öğrenimine denk gelir. OECD&apos;nin 2015&apos;ten bu yana matematikteki 22 puanlık düşüşü, bugünün ortalama çocuğunun 2015&apos;teki yaşıtından bir yılı aşkın matematik becerisinin gerisinde yetişkinliğe adım attığı anlamına gelir.
+          <strong>Türkiye&apos;de hangi sürüm kullanılıyor?</strong> Türkiye&apos;de norm çalışması yapılmış ve Türk Psikologlar Derneği&apos;nin eğitimini verdiği sürüm WISC-IV&apos;tür. Yazıyı hazırlarken WISC-V için yayımlanmış bir Türkiye norm çalışmasına rastlamadık. Bu rehber daha çok yurt dışında yaşayan veya çocuğu uluslararası okula giden aileler içindir. Test yaptırmadan önce psikoloğa hangi sürümü ve hangi ülkenin normlarını kullandığını sorun.
         </Callout>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Okuma Krizi: 28 Puan ve Yeni Bir Okuma Problemi</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Tam Ölçek IQ (FSIQ) puan aralıkları</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Okuma düşüşü matematikten daha derin: OECD ortalaması 2015&apos;ten 2025&apos;e 28 puan geriledi; bu yaklaşık bir buçuk yıllık okul öğrenimine karşılık geliyor. Türkiye&apos;nin okuma puanı ise 479 olarak OECD ortalamasını (476) hafifçe geçti — nadir görülen olumlu bir işaret.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Ancak ham rakam sorunun tamamını anlatmıyor. PISA 2025, gençlerin nasıl okuduğunda nitel bir dönüşüm de tespit etti. Hızlı ama hatalı okuyan — anlamaya değil hıza öncelik veren — öğrencilerin oranı 2018&apos;den 2025&apos;e neredeyse iki katına çıkarak OECD öğrencilerinin %9&apos;una ulaştı. Bunlar teknik okuma becerisini kazanmış ama anlamlı hiçbir şey okumayan çocuklar.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA öğrencilere karşılaştıkları bilgiyi nasıl değerlendirdiklerini sorduğunda yalnızca %46&apos;sı hem kaynak güvenilirliğini kontrol ettiğini hem de iddiaları değerlendirirken bilimsel kanıtı tercih ettiğini bildirdi. Yapay zekanın ürettiği içeriklerle dolu bir bilgi ortamında bu, temel bir beceri açığıdır.
-        </p>
-        <Callout color="rose">
-          <strong>OECD öğrencilerinin yalnızca %46&apos;sı</strong> kaynak güvenilirliğini kontrol ederek bilimsel kanıtı tercih ediyor. Yapay zekanın saniyeler içinde ikna edici ama tamamen asılsız metinler üretebildiği bir çağda bu, en yüksek riskli temel beceri açığıdır.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Türkiye&apos;nin PISA 2025 Sonuçları</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye için tablo karmaşık ama dikkat çekici noktalara sahip. Matematik puanı 463 ile OECD ortalamasının (472) altında. Okuma puanı 479 ile OECD ortalamasını (476) geçiyor. Fen alanında ise Türkiye, 2022 döngüsüne kıyasla iyileşme kaydeden dört ülkeden biri olarak öne çıkıyor — İngiltere, Slovakya ve Kosta Rika ile birlikte.
+          FSIQ, 10 temel alt testten 7&apos;sine dayanır ve genel bilişsel yeteneğin tek puanlık özetidir. Her 15 puan bir standart sapmadır: 115 puan 84., 130 puan 98. yüzdeliktir.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
-          <table className="w-full text-sm">
+          <table className="min-w-full text-sm">
             <thead className="bg-gray-50">
               <tr>
-                <th className="text-left p-4 font-semibold text-gray-700">Ülke</th>
-                <th className="text-left p-4 font-semibold text-gray-700">Matematik</th>
-                <th className="text-left p-4 font-semibold text-gray-700">Okuma</th>
+                {['FSIQ aralığı', 'Sınıflandırma', 'Yüzdelik', 'Ne anlama gelir?'].map((h) => (
+                  <th key={h} className="px-4 py-3 text-left font-semibold text-gray-700">{h}</th>
+                ))}
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-50">
+            <tbody className="divide-y divide-gray-100">
               {[
-                ['Singapur', '575', '543'],
-                ['Japonya', '536', '516'],
-                ['Güney Kore', '524', '–'],
-                ['İngiltere', '495', '–'],
-                ['OECD Ortalaması', '472', '476'],
-                ['Fransa', '475', '479'],
-                ['İspanya', '472', '488'],
-                ['Türkiye', '463', '479'],
+                ['130 ve üzeri', 'Son derece yüksek', '98 ve üzeri', 'ABD’de birçok üstün yetenekli programının eşiği; 145 ve üzeri 99,9. yüzdeliktir'],
+                ['120–129', 'Çok yüksek', '91–97', 'Bazı programlar bu aralığı ek kanıtla değerlendirir'],
+                ['110–119', 'Yüksek ortalama', '75–90', 'Yaşıtlarının üzerinde'],
+                ['90–109', 'Ortalama', '25–73', 'Çocukların yaklaşık yarısı bu aralıktadır'],
+                ['80–89', 'Düşük ortalama', '9–23', 'Yaşıtlarının biraz altında'],
+                ['70–79', 'Çok düşük', '2–8', 'Ayrıntılı değerlendirme ve destek gerekebilir'],
+                ['69 ve altı', 'Son derece düşük', '2 ve altı', 'Kapsamlı klinik değerlendirme gerekir'],
               ].map((row) => (
-                <tr key={row[0]} className={`hover:bg-gray-50/50 ${row[0] === 'Türkiye' ? 'font-semibold bg-indigo-50/40' : ''}`}>
-                  <td className="p-4 text-gray-900">{row[0]}</td>
-                  <td className="p-4 text-gray-600">{row[1]}</td>
-                  <td className="p-4 text-gray-600">{row[2]}</td>
+                <tr key={row[0]} className="hover:bg-gray-50">
+                  <td className="px-4 py-3 font-mono text-gray-800">{row[0]}</td>
+                  <td className="px-4 py-3 text-gray-800">{row[1]}</td>
+                  <td className="px-4 py-3 text-gray-600">{row[2]}</td>
+                  <td className="px-4 py-3 text-gray-600 text-xs">{row[3]}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          UAE&apos;deki Türk aileler için bu veriler özellikle anlamlıdır: çocuklar Türkiye&apos;nin ulusal müfredatından farklı, uluslararası standartlara göre değerlendirilen bir sistemde büyüyorlar. Ulusal ortalama, bireysel konumu anlatmaz.
+          Puanlar kesin bir nokta değil, tahmindir. Raporda her puanın yanında bir güven aralığı bulunur; 128 ile 131 arasındaki fark çoğu zaman anlamlı değildir.
         </p>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sınıfta Yapay Zeka: İki Yönlü Keskin Bir Kılıç</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">WISC-V&apos;in beş endeks puanı</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025, öğrenciler arasındaki yapay zeka kullanımını sistematik biçimde inceleyen ilk döngü oldu. OECD öğrencilerinin %46&apos;sı YZ sohbet robotlarını haftada bir ya da daha sık kullandığını bildiriyor. Veriler ise daha karmaşık bir tablo ortaya koyuyor.
+          Endeksler çocuğun nerede güçlü olduğunu, nerede zorlandığını gösterir. Aynı FSIQ&apos;ya sahip iki çocuğun profili çok farklı olabilir.
         </p>
-        <ul className="space-y-3 mb-6">
-          <Bullet><strong>Ödev için YZ kullanımı:</strong> Özetleme, taslak yazma veya araştırma gibi belirli okul görevleri için YZ kullanan öğrenciler, bu görevleri kendi başına yapan akranlarına kıyasla fen puanında yaklaşık 20 puan — yaklaşık bir yıllık okul öğrenimine denk — geride kalıyor.</Bullet>
-          <Bullet><strong>Genel YZ kullanımı:</strong> Keşif ve açıklama amacıyla YZ kullanan öğrencilerde anlamlı bir negatif etki görülmüyor. Zarar bilişsel emeği devre dışı bırakan ikamede, kullanımın kendisinde değil.</Bullet>
-          <Bullet><strong>YZ okuryazarlığı eğitimi:</strong> Okulda YZ okuryazarlığı eğitimi alan öğrenciler, benzer akranlarından biraz daha iyi performans gösteriyor — ancak bu eğitim orantısız biçimde üst sosyoekonomik kesime ulaşıyor.</Bullet>
-          <Bullet><strong>Sınıf içi dikkat dağınıklığı:</strong> Öğrencilerin %28&apos;i, fen derslerinin büyük bölümünde ya da tamamında sınıf arkadaşlarının dijital cihazlarla dersi bölüp parçaladığını söylüyor.</Bullet>
-        </ul>
-        <Callout color="amber">
-          <strong>YZ ödev tuzağı:</strong> PISA 2025, özetleme ve taslak yazma gibi belirli okul görevleri için YZ kullanmanın, aynı görevleri kendi başına yapan akranlara kıyasla tam bir yıllık öğrenim gerisinde kalmakla ilişkili olduğunu buldu. Kısayol verimli hissettiriyor; bilişsel bedeli ise test sonuçlarına yansıyana kadar görünmüyor.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuğunuz Bu Dağılımda Nerede Duruyor?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA ulusal ortalamaları gösterir; bireysel çocukları değil. Ebeveyn olarak sizi ilgilendiren soru şu: çocuğunuz bu dağılımın neresinde? Ulusal ortalama bu konuda neredeyse hiçbir şey söylemez. Tipik bir OECD ülkesinde, en iyi ile en düşük performanslı öğrenciler arasındaki fark 200 PISA puanını aşıyor — tek bir yaş grubunda on yıldan fazla okul öğrenimine eşdeğer.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bu fark, her kritik eğitim kararını etkiliyor: özel ders gerekli mi, hangi derste, ne yoğunlukta? Okul seçimi çocuğun gerçek düzeyine hitap ediyor mu? Üniversite hedefleri gerçekçi bir konumlandırmaya mı dayanıyor? Bireysel kıyaslama olmadan bu kararların tümü en önemli bilgi eksik alınıyor.
-        </p>
-        <Callout color="indigo">
-          PISA ortalaması sistemleri anlatır. Eduentry çocuğunuzu anlatır.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Ücretsiz Uluslararası Kıyaslama: Eduentry</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry, PISA&apos;nın veremediği bireysel düzey bilgiyi ebeveynlere sunmak için tasarlanmış uyarlamalı bir değerlendirme platformudur. PISA ve büyük uluslararası sınavların temelinde yatan psikometrik yöntem olan Madde Tepki Teorisi&apos;ni (IRT) kullanarak her çocuğu aynı uluslararası ölçeğe yerleştirir. Test gerçek zamanlı adapte olur, yanıtlara göre daha zor ya da daha kolay sorular sorar; böylece 6&apos;dan 20&apos;ye kadar tüm yetenek aralığında doğru kalibrasyon sağlar.
-        </p>
-        <ul className="space-y-3 mb-6">
-          <Check><strong>Matematik</strong> — PISA matematik çerçevesiyle örtüşen sayısal muhakeme ve problem çözme</Check>
-          <Check><strong>İngilizce okuryazarlığı</strong> — PISA okuma çerçevesiyle aynı değerlendirme yaklaşımı</Check>
-          <Check><strong>Sözel muhakeme</strong> — dile uygulanan mantıksal düşünme, tüm dersler için güçlü akademik potansiyel göstergesi</Check>
-          <Check><strong>Sözel olmayan muhakeme</strong> — dilden bağımsız soyut ve uzamsal muhakeme</Check>
-          <Check><strong>Küresel yüzdelik sıralama</strong> — çocuğunuzu PISA&apos;yla aynı uluslararası ölçeğe yerleştirir</Check>
-          <Check><strong>Ücretsiz · kayıt gerekmez</strong> — tam kıyaslama değerlendirmesi bir saatten kısa sürer</Check>
-        </ul>
-        <div className="mt-6 mb-2">
-          <Link href="/tr/akademik-degerlendirme" className="inline-flex items-center gap-2 bg-[#4F46E5] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#4338CA] transition-colors">
-            Ücretsiz Değerlendirmeyi Başlat
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
-          </Link>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="min-w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Endeks', 'Kısaltma', 'Neyi ölçer?', 'Temel alt testler'].map((h) => (
+                  <th key={h} className="px-4 py-3 text-left font-semibold text-gray-700">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100">
+              {[
+                ['Sözel Kavrama', 'VCI', 'Kelime bilgisi, kavramlar arasında ilişki kurma, düşünceyi sözle anlatma', 'Benzerlikler, Sözcük Dağarcığı'],
+                ['Görsel Uzamsal', 'VSI', 'Görsel ayrıntıları çözümleme, parça-bütün ve uzamsal ilişkileri kavrama', 'Küplerle Desen, Görsel Bulmacalar'],
+                ['Akışkan Akıl Yürütme', 'FRI', 'Önceden bilgi gerektirmeyen yeni problemlerde kural bulma', 'Matris Akıl Yürütme, Şekil Ağırlıkları'],
+                ['Çalışma Belleği', 'WMI', 'Bilgiyi kısa süre akılda tutma ve üzerinde işlem yapma', 'Sayı Dizisi, Resim Dizisi'],
+                ['İşlem Hızı', 'PSI', 'Basit görsel görevleri süre baskısı altında hızlı ve doğru yapma', 'Şifre, Simge Arama'],
+              ].map((row) => (
+                <tr key={row[1]} className="hover:bg-gray-50">
+                  <td className="px-4 py-3 font-semibold text-gray-800">{row[0]}</td>
+                  <td className="px-4 py-3 font-mono text-indigo-700 font-bold">{row[1]}</td>
+                  <td className="px-4 py-3 text-gray-700 text-xs">{row[2]}</td>
+                  <td className="px-4 py-3 text-gray-500 text-xs">{row[3]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sonuç: Uyarı Çağrısı, Umutsuzluk Değil</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Üstün yetenekli programları kaç puan ister?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025 sonuçları düşündürücü. Üç temel alanda eş zamanlı gerileme, &ldquo;acele okuma&rdquo;nın neredeyse iki katına çıkması, YZ performans açığı, gençlerin yanlış bilgiye karşı kırılganlığı — bu bulgular bir arada, temel becerileri gerçek baskı altındaki bir neslin tablosunu çiziyor.
+          ABD&apos;de ulusal bir eşik yoktur; her eyalet ve bölge kendi ölçütünü belirler. Aşağıdaki aralıklar yaygın uygulamayı gösterir, kesin kural değildir.
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="min-w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Program türü', 'Tipik FSIQ', 'Yaklaşık yüzdelik'].map((h) => (
+                  <th key={h} className="px-4 py-3 text-left font-semibold text-gray-700">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100">
+              {[
+                ['Okul içi zenginleştirme programı', '125–130+', '95–98'],
+                ['Tam zamanlı üstün yetenekli sınıfı', '128–132+', '97–98'],
+                ['Seçici devlet okulu (gifted magnet)', '130–135+', '98–99'],
+                ['Üstün yetenekliler için özel okul', '130–140+', '98–99,6'],
+              ].map(([prog, fsiq, pct]) => (
+                <tr key={prog} className="hover:bg-gray-50">
+                  <td className="px-4 py-3 text-gray-800">{prog}</td>
+                  <td className="px-4 py-3 font-mono text-gray-800">{fsiq}</td>
+                  <td className="px-4 py-3 text-gray-600">{pct}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-700 leading-relaxed">
+          FSIQ çoğu zaman tek ölçüt değildir; MAP veya CogAT puanı, öğretmen görüşü ve çalışma dosyası da istenebilir. Türkiye&apos;de BİLSEM süreci ayrıdır: öğrenciler MEB&apos;in takvimine ve kendi değerlendirme aşamalarına göre alınır, dışarıda yaptırılan bir WISC raporu bu sürecin yerine geçmez.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">WISC-V, CogAT ve NWEA MAP arasındaki fark</h2>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="min-w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Test', 'Ne ölçer?', 'Nasıl uygulanır?', 'Başlıca kullanım'].map((h) => (
+                  <th key={h} className="px-4 py-3 text-left font-semibold text-gray-700">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100">
+              {[
+                ['WISC-V', 'Bilişsel yetenek (IQ)', 'Bire bir, psikolog', 'Resmî tanılama, öğrenme güçlüğü değerlendirmesi'],
+                ['CogAT', 'Akıl yürütme', 'Grup, okulda', 'Üstün yetenek taraması, program yerleştirme'],
+                ['NWEA MAP', 'Akademik başarı', 'Grup, okulda', 'Gelişim takibi, programa yönlendirme'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50">
+                  <td className="px-4 py-3 font-semibold text-gray-800">{row[0]}</td>
+                  <td className="px-4 py-3 text-gray-700">{row[1]}</td>
+                  <td className="px-4 py-3 text-gray-700">{row[2]}</td>
+                  <td className="px-4 py-3 text-gray-600 text-xs">{row[3]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-700 leading-relaxed">
+          Sık görülen yol şudur: yüksek MAP puanı CogAT&apos;a, güçlü CogAT puanı bireysel WISC-V değerlendirmesine yönlendirir. Ayrıntılar için{' '}
+          <Link href="/tr/blog/cogat-nwea-map-ustun-yetenekli" className="text-indigo-600 hover:underline">CogAT ve NWEA MAP karşılaştırmamıza</Link> bakın.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Test günü ne olur?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Çocuk sessiz bir odada psikologla çalışır. 10 temel alt test genellikle 65–80 dakika sürer ve gerektiğinde ara verilir. Çocuğunuzun karşılaşacağı görevlerden bazıları:
+        </p>
+        <ul className="space-y-4 mb-6">
+          <Bullet><strong>Küplerle Desen:</strong> Kırmızı-beyaz küplerle gösterilen deseni süre içinde oluşturmak.</Bullet>
+          <Bullet><strong>Benzerlikler:</strong> İki kavramın ortak yönünü açıklamak (“Köpek ile kedi nasıl benzer?”).</Bullet>
+          <Bullet><strong>Matris Akıl Yürütme:</strong> Görsel örüntüdeki eksik parçayı bulmak.</Bullet>
+          <Bullet><strong>Şekil Ağırlıkları:</strong> Teraziyi dengeleyecek şekli seçmek.</Bullet>
+          <Bullet><strong>Sayı Dizisi:</strong> Sayıları aynı sırayla, tersten ve küçükten büyüğe tekrarlamak.</Bullet>
+          <Bullet><strong>Şifre:</strong> Anahtara bakarak simgeleri hızla eşleştirmek.</Bullet>
+        </ul>
+        <p className="text-gray-700 leading-relaxed">
+          Testin sorularını önceden çalıştırmayın; bu, sonucu geçersiz kılabilir. Çocuğunuzun iyi uyuması, kahvaltı etmesi ve “bazı sorular zor gelecek, bu normal” demeniz yeterlidir.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Endeksler arasında büyük fark varsa</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Uygulamada 23 puan ve üzeri (yaklaşık 1,5 standart sapma) farklar dikkatle incelenir. Aşağıdaki örüntüler ipucu verir, tek başına tanı koydurmaz:
+        </p>
+        <ul className="space-y-4 mb-6">
+          <Bullet><strong>Sözel kavrama yüksek, işlem hızı düşük:</strong> Güçlü düşünme, yavaş yazılı üretim. Öğrenme güçlüğü veya dikkat sorunu olan üstün yetenekli çocuklarda görülebilir.</Bullet>
+          <Bullet><strong>Akışkan akıl yürütme yüksek, çalışma belleği düşük:</strong> Yeni problemlerde başarılı, çok adımlı işlemlerde ve ezberde zorlanan profil.</Bullet>
+          <Bullet><strong>Sözel kavrama yüksek, akışkan akıl yürütme düşük:</strong> Zengin kelime bilgisi, soyut örüntülerde görece zorlanma.</Bullet>
+          <Bullet><strong>Görsel/akışkan yüksek, sözel kavrama düşük:</strong> Test dilini sonradan öğrenen iki dilli çocuklarda sık görülür. Yeteneğin değil dilin etkisini yansıtıyor olabilir.</Bullet>
+        </ul>
+        <Callout color="amber">
+          <strong>Yurt dışında yaşayan aileler için:</strong> Çocuğunuz testi ana dili olmayan bir dilde alıyorsa psikoloğa bunu mutlaka söyleyin ve sözel olmayan endeksi (NVI) sorun. Çalışma belleği veya işlem hızı puanı düşürüyorsa, bu iki alanı dışarıda bırakan Genel Yetenek Endeksi (GAI) de istenebilir.
+        </Callout>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sonuçları aldıktan sonra ne yapmalı?</h2>
+        <ul className="space-y-4">
+          <Check><strong>Raporun tamamını paylaşın.</strong> Okula yalnızca özet sayfayı değil, endeks puanlarını ve önerileri de verin.</Check>
+          <Check><strong>Psikologla görüşme isteyin.</strong> Puanların günlük hayatta ve derslerde nasıl göründüğünü sorun.</Check>
+          <Check><strong>Öğretmene somut öneri götürün.</strong> İşlem hızı düşük bir çocuk için ek süre veya sözlü yanıt imkânı istenebilir.</Check>
+          <Check><strong>Tarihi not edin.</strong> Birçok okul son 2–3 yıl içinde yapılmış değerlendirme ister.</Check>
+        </ul>
+      </section>
+    </>
+  ),
+
+  'child-personality-assessment-guide': (
+    <>
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuk kişilik değerlendirmesi nedir?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Çocuk kişilik değerlendirmesi, çocuğunuzun dünyayla nasıl ilişki kurduğunu belirleyen karakter özelliklerini ölçer: değerlerini, onu neyin harekete geçirdiğini ve davranış eğilimlerini. Zekâ testi, klinik tanı veya Myers-Briggs tarzı bir kişilik tipi değildir. Bu alanda en çok araştırılan çerçevelerden biri, psikolog Christopher Peterson ve Martin Seligman&apos;ın çalışmasına dayanan <strong>VIA Karakter Güçleri</strong> modelidir.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Ancak aynı veriler neyin işe yaradığını da gösteriyor. PISA 2025&apos;te en iyi performansı sergileyen ülkeler öğretmen-öğrenci ilişkisine, yüksek akademik beklentiye, evde ve okulda derin okumanın değer gördüğü bir kültüre ve becerileri atlayıp geçmek yerine geliştiren bir teknoloji yaklaşımına sahip eğitim sistemleriyle öne çıkıyor.
+          Akademik testler çocuğun <em>ne yapabildiğini</em> gösterir. Karakter güçleri değerlendirmesi ise <em>nasıl biri olduğunu</em> anlatır: hangi özellikleri doğal olarak sergilediğini ve hangilerinin desteklenmeye ihtiyaç duyduğunu.
+        </p>
+        <Callout>
+          <strong>Sorular Türkçedir ve ebeveyn yanıtlar.</strong> Eduentry&apos;nin ücretsiz kişilik değerlendirmesinde çocuğunuz adına, gözlemlediğiniz davranışlara göre siz yanıt verirsiniz. Bu yüzden 6 yaşındaki bir çocuk için de kullanılabilir ve İngilizce bilgisi gerektirmez.
+        </Callout>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">6 erdem altında 24 VIA karakter gücü</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          VIA modeli 24 karakter gücünü 6 erdem altında toplar. Her çocukta hepsi farklı düzeylerde bulunur; değerlendirme hangilerinin öne çıktığını gösterir.
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-amber-50">
+                <th className="border border-gray-200 px-4 py-2 text-left font-semibold">Erdem</th>
+                <th className="border border-gray-200 px-4 py-2 text-left font-semibold">Karakter güçleri</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ['Bilgelik', 'Yaratıcılık, merak, muhakeme, öğrenme sevgisi, bakış açısı'],
+                ['Cesaret', 'Cesaret, azim, dürüstlük, yaşam coşkusu'],
+                ['İnsanlık', 'Sevgi, nezaket, sosyal zekâ'],
+                ['Adalet', 'Takım çalışması, adil olma, liderlik'],
+                ['Ölçülülük', 'Affedicilik, alçakgönüllülük, sağduyu, öz düzenleme'],
+                ['Aşkınlık', 'Güzelliği takdir etme, şükran, umut, mizah, maneviyat'],
+              ].map(([virtue, strengths]) => (
+                <tr key={virtue} className="even:bg-gray-50">
+                  <td className="border border-gray-200 px-4 py-2 font-medium">{virtue}</td>
+                  <td className="border border-gray-200 px-4 py-2 text-gray-600">{strengths}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Karakter güçleri çocuklar için neden önemli?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Okul başarısı yalnızca bilişsel yeteneğe bağlı değildir. Zor bir ödevi bırakmamak, dikkatini toparlamak ve merak ettiği konunun peşine düşmek de sonucu etkiler. Derslerle en doğrudan ilişkili güçler şunlardır:
+        </p>
+        <ul className="space-y-4 mb-6">
+          <Bullet><strong>Merak ve öğrenme sevgisi:</strong> Konuya ne kadar derin ilgi gösterdiği.</Bullet>
+          <Bullet><strong>Azim:</strong> Zorlandığında devam edip etmediği.</Bullet>
+          <Bullet><strong>Öz düzenleme:</strong> Çalışma alışkanlığı ve dikkat kontrolü.</Bullet>
+          <Bullet><strong>Yaşam coşkusu:</strong> Okula ve etkinliklere katılma isteği.</Bullet>
+        </ul>
+        <p className="text-gray-700 leading-relaxed">
+          Diğer güçler de önemlidir: sosyal zekâ arkadaşlıkları, adil olma sınıf içi davranışı, umut ise başarısızlık sonrası toparlanmayı destekler. Ayrıntılar için{' '}
+          <Link href="/tr/blog/cocugumun-guclu-yonleri-ve-akademik-basari" className="text-indigo-600 hover:underline">karakter güçleri ve akademik başarı</Link> yazımıza bakabilirsiniz.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Eduentry kişilik değerlendirmesi nasıl işliyor?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Soru sayısı çocuğun yaşına göre değişir. Küçük yaşta yalnızca davranışta açıkça gözlemlenebilen özellikler sorulur:
+        </p>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-amber-50">
+                {['Yaş', 'Ölçülen özellik', 'Soru sayısı', 'Yaklaşık süre'].map((h) => (
+                  <th key={h} className="border border-gray-200 px-4 py-2 text-left font-semibold">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ['6–9', '12 temel özellik', '24', '5 dk'],
+                ['10–13', '15 özellik', '30', '7 dk'],
+                ['14–17', '20 özellik', '40', '9 dk'],
+                ['18–20', '24 özelliğin tamamı', '48', '11 dk'],
+              ].map((row) => (
+                <tr key={row[0]} className="even:bg-gray-50">
+                  {row.map((c, i) => <td key={i} className={`border border-gray-200 px-4 py-2 ${i === 0 ? 'font-medium' : ''}`}>{c}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Her ifadeyi 1 ile 5 yıldız arasında puanlarsınız; örneğin “Çocuğum zor bir işi bitirene kadar bırakmaz.” Olmasını istediğiniz çocuğu değil, son birkaç ayda gördüğünüz davranışı düşünün. Mümkünse diğer ebeveyn de ayrı yanıtlasın; aradaki farklar çoğu zaman konuşmaya değerdir.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Raporda ne görürsünüz?</h2>
+        <ul className="space-y-4 mb-6">
+          <Check><strong>Öne çıkan 3 güç (hesap gerekmez):</strong> Çocuğunuzun en doğal ve tutarlı biçimde sergilediği özellikler, test biter bitmez görünür.</Check>
+          <Check><strong>Tam profil (ücretsiz hesapla):</strong> Yaş grubunda ölçülen tüm özelliklerin puanları, yaşıtlarla karşılaştırma ve kişiye özel etkinlik önerileri.</Check>
+          <Check><strong>Gelişim alanları:</strong> En düşük puanlı özellikler. Bunlar kusur değildir; aynı anda tek bir alana, somut bir etkinlikle odaklanmak en verimli yoldur.</Check>
+        </ul>
+        <p className="text-gray-700 leading-relaxed">
+          Örneğin en güçlü yönü merak olan 10 yaşındaki bir çocuk için öneri şöyle olabilir: “Birlikte bir şey okuduktan veya izledikten sonra tek bir açık uçlu soru sorun ve bekleyin; sessizliği onun soruları doldursun.”
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Kişilik testi ile akademik test arasındaki fark</h2>
+        <div className="overflow-x-auto mb-6">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-gray-50">
+                <th className="border border-gray-200 px-4 py-2 text-left font-semibold"><span className="sr-only">Özellik</span></th>
+                <th className="border border-gray-200 px-4 py-2 text-left font-semibold">Kişilik değerlendirmesi</th>
+                <th className="border border-gray-200 px-4 py-2 text-left font-semibold">Akademik değerlendirme</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ['Ne ölçer?', 'Karakter özellikleri', 'Akademik ve akıl yürütme becerileri'],
+                ['Kim yanıtlar?', 'Ebeveyn', 'Çocuk'],
+                ['Soruların dili', 'Türkçe', 'İngilizce'],
+                ['Sonuç', 'Öne çıkan güçler ve gelişim alanları', 'Alan bazında standart puan ve yüzdelik'],
+                ['Kimler için?', 'Tüm aileler', 'İngilizce eğitim alan veya iki dilli çocuklar'],
+                ['Yaş', '6–20', '6–20'],
+              ].map(([row, a, b]) => (
+                <tr key={row} className="even:bg-gray-50">
+                  <td className="border border-gray-200 px-4 py-2 font-medium text-gray-700">{row}</td>
+                  <td className="border border-gray-200 px-4 py-2">{a}</td>
+                  <td className="border border-gray-200 px-4 py-2">{b}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-700 leading-relaxed">
+          İkisi birbirinin yerine geçmez. Hangisinin size uygun olduğundan emin değilseniz{' '}
+          <Link href="/tr/blog/kisilik-testi-vs-yetenek-testi" className="text-indigo-600 hover:underline">kişilik testi ve yetenek testi karşılaştırmamızı</Link> okuyun.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sonuç bir etiket değildir</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Çocukların kişiliği gelişmeye devam eder ve ebeveyn gözlemi özneldir. Sonucu “sen böylesin” demek için değil, sohbet başlatmak için kullanın. Kaygı, dikkat veya davranışla ilgili ciddi bir endişeniz varsa bu tür bir anket yeterli değildir; çocuk psikoloğuna veya çocuk psikiyatristine başvurun.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Ebeveyn olarak yapabileceğiniz en güçlü eylem, ulusal istatistiklerden çocuğunuzun bireysel konumuna geçmektir. PISA küresel hikâyeyi anlatır; sizin ihtiyacınız olan ise kendi bölümünüzü bilmek. Eduentry&apos;nin uyarlamalı değerlendirmesi bir saatten kısa sürer, tamamen ücretsizdir ve çocuğunuzu PISA&apos;nın kullandığı uluslararası ölçeğe yerleştirir. Çocuğunuzun nerede durduğunu öğrendikten sonra kaygıyla değil, kesinlikle hareket edebilirsiniz.
+          Raporu aldıktan sonra{' '}
+          <Link href="/tr/blog/cocugun-karakter-guclerini-nasil-kullanirsin" className="text-indigo-600 hover:underline">karakter güçleri raporu nasıl okunur</Link>{' '}
+          rehberimiz sonraki adımlarda size yardımcı olur.
+        </p>
+      </section>
+    </>
+  ),
+
+  'verbal-nonverbal-reasoning-test-children': (
+    <>
+      <Callout>
+        Sözel muhakeme, kelimelerle mantık yürütmeyi; sözel olmayan muhakeme, şekil ve örüntülerle soyut düşünmeyi ölçer. ABD&apos;de CogAT, İngiltere&apos;de 11+ ve uluslararası okullarda CAT4 bu becerileri kullanır. İki puan arasındaki fark, çoğu zaman puanların kendisi kadar bilgi verir.
+      </Callout>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sözel muhakeme neyi ölçer?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Sözel muhakeme yalnızca kelime bilgisi değildir. Çocuğun kavramlar arasındaki ilişkiyi görmesini ve dil üzerinden mantık kurmasını ölçer. Sık kullanılan soru türleri:
+        </p>
+        <div className="space-y-3 mb-5">
+          {[
+            { type: 'Sözel benzetme', example: '“Köpek için kulübe neyse, kuş için ___ odur.” Kavramlar arasındaki ilişkiyi sorar.' },
+            { type: 'Cümle tamamlama', example: 'Seçenekler arasından cümleye mantıken en uygun kelimeyi bulma.' },
+            { type: 'Kelime sınıflandırma', example: '“Elma, armut, havuç, kiraz” içinden gruba uymayanı bulma ve ortak özelliği fark etme.' },
+            { type: 'Mantık dizisi', example: 'Kelime veya kavram dizisinde sıradaki öğeyi bulma.' },
+          ].map(({ type, example }) => (
+            <div key={type} className="flex gap-4 p-4 border border-gray-100 rounded-xl">
+              <div className="w-2 h-2 rounded-full bg-indigo-400 mt-2 flex-shrink-0" />
+              <div>
+                <p className="font-semibold text-gray-900 mb-1">{type}</p>
+                <p className="text-sm text-gray-500 italic">{example}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <p className="text-gray-700 leading-relaxed">
+          Bol okumak, kelime dağarcığını genişletmek ve farklı türde metinlerle karşılaşmak bu beceriyi geliştirir.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sözel olmayan muhakeme neyi ölçer?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Sözel olmayan muhakeme şekiller, diyagramlar ve matrislerle kural bulmayı ölçer. Okuma gerektirmediği için test dilini yeni öğrenen, okumaya geç başlayan veya disleksisi olan çocukların potansiyelini görmeye yardımcı olur.
+        </p>
+        <div className="space-y-3 mb-5">
+          {[
+            { type: 'Matris', example: '2×2 veya 3×3 şekil tablosunda eksik kutuyu bulma.' },
+            { type: 'Şekil sınıflandırma', example: 'Diğerlerinden farklı bir kurala uyan şekli seçme.' },
+            { type: 'Kâğıt katlama', example: 'Katlanıp delinen kâğıt açıldığında deliklerin nerede olacağını bulma.' },
+            { type: 'Seri tamamlama', example: 'Dönen, yansıyan veya kurala göre değişen şekil dizisini sürdürme.' },
+          ].map(({ type, example }) => (
+            <div key={type} className="flex gap-4 p-4 border border-gray-100 rounded-xl">
+              <div className="w-2 h-2 rounded-full bg-violet-400 mt-2 flex-shrink-0" />
+              <div>
+                <p className="font-semibold text-gray-900 mb-1">{type}</p>
+                <p className="text-sm text-gray-500 italic">{example}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <p className="text-gray-700 leading-relaxed">
+          Tangram, yapboz, Rubik küpü ve matris soruları zamanla yardımcı olur; ancak bu alan kelime bilgisine göre çalışmayla daha yavaş değişir.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">İki dilli çocuklarda puanları nasıl okumalı?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          İngilizce yapılan bir sözel muhakeme testi, çocuğun mantığıyla birlikte İngilizcesini de ölçer. Evde Türkçe konuşan bir çocuğun sözel puanı bu nedenle gerçek akıl yürütme düzeyinin altında çıkabilir. Böyle bir durumda sözel olmayan puan daha adil bir göstergedir.
+        </p>
+        <ul className="space-y-4 mb-6">
+          <Bullet><strong>Sözel düşük, sözel olmayan yüksek:</strong> Test dilini hâlâ öğrenen çocuklarda sık görülür. Önce dil desteği düşünün.</Bullet>
+          <Bullet><strong>Sözel yüksek, sözel olmayan düşük:</strong> Dil açısından zengin bir ortamda büyüyen, uzamsal etkinliklerle daha az karşılaşan çocuklarda görülebilir.</Bullet>
+          <Bullet><strong>İkisi birbirine yakın:</strong> Dengeli profil. Güçlü alanları ders seçiminde değil, ilgi alanlarında arayın.</Bullet>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Üstün yetenek taramasında neden kullanılır?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          MAP gibi başarı testleri çocuğun ne öğrendiğini ölçer. Muhakeme testleri ise yeni bir problemi nasıl çözdüğüne bakar. Sık okul değiştiren veya yeterli eğitim desteği almamış bir çocuğun okul puanı ortalama kalırken muhakeme puanı yüksek çıkabilir. Programların bu testleri kullanma nedeni budur.
+        </p>
+        <p className="text-gray-700 leading-relaxed">
+          ABD&apos;deki süreci{' '}
+          <Link href="/tr/blog/abd-ust-zeka-programi-test-rehberi" className="text-indigo-600 hover:underline">ABD üstün zekâ programı test rehberimizde</Link>, başarı testleriyle farkını{' '}
+          <Link href="/tr/blog/cogat-basari-testi-farki" className="text-indigo-600 hover:underline">CogAT ve başarı testi karşılaştırmamızda</Link>{' '}
+          bulabilirsiniz.
+        </p>
+      </section>
+
+      <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
+        <div className="flex-1">
+          <p className="font-bold text-white text-lg mb-1">Muhakeme becerilerini ücretsiz ölçün</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">İngilizce, Matematik, Sözel ve Sözel Olmayan Muhakeme. 25–35 dakika, kayıt gerekmez. Sorular İngilizcedir; İngilizce eğitim alan veya iki dilli çocuklar için uygundur.</p>
+        </div>
+        <CtaLink href="/tr/akademik-degerlendirme" label="reasoning_post_cta_tr" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
+          Değerlendirmeyi başlat →
+        </CtaLink>
+      </div>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Puanlar ne anlama gelir?</h2>
+        <p className="text-gray-700 leading-relaxed mb-5">
+          Ortalaması 100, standart sapması 15 olan ölçekte puanlar yaşa göre ayarlanır. Bu yüzden 7 yaşındaki bir çocuğun 115&apos;i ile 12 yaşındaki bir çocuğun 115&apos;i, kendi yaşıtları içinde aynı konumu gösterir.
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-left p-3 font-semibold text-gray-700">Puan</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Yüzdelik</th>
+                <th className="text-left p-3 font-semibold text-gray-700">Yorum</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['85–114', '16–82', 'Yaşına göre ortalama aralık'],
+                ['115–124', '84–95', 'Ortalamanın üzerinde'],
+                ['125–129', '95–97', 'Yüksek; bazı programlar için ön eleme düzeyi'],
+                ['130 ve üzeri', '98 ve üzeri', 'Birçok üstün yetenekli programının eşiği'],
+              ].map((row) => (
+                <tr key={row[0]} className="hover:bg-gray-50/50">
+                  <td className="p-3 font-mono font-medium text-gray-900">{row[0]}</td>
+                  <td className="p-3 text-center text-indigo-600 font-medium">{row[1]}</td>
+                  <td className="p-3 text-gray-600">{row[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-700 leading-relaxed">
+          Tek bir testle karar vermeyin. Yorgunluk, dikkat ve test dili puanı etkiler; önemli bir karar öncesinde sonucu okulun gözlemi ve gerekirse bir uzmanın değerlendirmesiyle birlikte ele alın.
         </p>
       </section>
     </>
@@ -768,7 +1109,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Bu sorun, çocuklar uluslararası rekabeti olan fırsatlara talip olduğunda somutlaşıyor: yüksek sayıda yabancı başvurusu olan üniversite yerleşmeleri, küresel sıralamaya göre değerlendirilen burslar ya da düzinelerce ülkeden aynı anda işe alan çok uluslu şirketlerin mezun programları. Bu karar noktalarının hepsinde soru şu: "Bu öğrenci diğer İngiltere öğrencilerine kıyasla nasıl?" değil, "Bu öğrenci küresel havuza kıyasla nasıl?"
         </p>
         <Callout color="indigo">
-          OECD&apos;nin PISA araştırması — 15 yaşındaki akademik performansın en büyük küresel karşılaştırması — en yüksek performans gösteren ülkelerin öğrencilerinin İngiltere&apos;deki akranlarını iki ila üç okul yılı kadar geride bıraktığını tutarlı biçimde gösteriyor. Matematikte ulusal ortalamasında olan bir öğrenci, PISA standartlarına göre yaklaşık 46. küresel yüzdelikte yer alıyor.
+          OECD&apos;nin PISA araştırması — 15 yaşındaki akademik performansın en büyük küresel karşılaştırması — ülkeler arasındaki farkın büyüklüğünü gösteriyor: PISA 2025 matematikte Singapur 563, Birleşik Krallık 488, Türkiye 462 puan aldı. OECD yaklaşık 20 puanı bir yıllık öğrenme kazanımına denk sayıyor.
         </Callout>
       </section>
 
@@ -779,7 +1120,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
-            <strong>PISA (Uluslararası Öğrenci Değerlendirme Programı):</strong> 80&apos;den fazla ülkede 15 yaşındakileri Matematik, Okuma ve Fen alanlarında test eder. OECD ortalaması 472 (Matematik). Singapur 575 ile önde. İngiltere ortalaması yaklaşık 495–510. Her 30–40 PISA puanı yaklaşık bir okul yılını temsil eder. Bu fark gerçektir.
+            <strong>PISA (Uluslararası Öğrenci Değerlendirme Programı):</strong> 91 ülke ve ekonomide 15 yaşındakileri Matematik, Okuma ve Fen alanlarında test eder. PISA 2025 matematikte OECD ortalaması 463, Türkiye 462, Birleşik Krallık 488, Singapur 563. Yaklaşık 20 PISA puanı bir yıllık öğrenme kazanımına denktir.
           </Bullet>
           <Bullet>
             <strong>TIMSS (Matematik ve Fen Eğilimlerinin Uluslararası Araştırması):</strong> 4. ve 8. sınıfları test eder. Uluslararası ortalama 500 olarak belirlenir. İngiltere genellikle 4. ve 8. sınıflarda Matematikte 520–540 aralığında puan alır — saygın bir sonuç; ancak Singapur (618), Güney Kore (600) ve Çin Tayvanı&apos;nın (594) oldukça gerisinde.
@@ -856,9 +1197,9 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-3 mb-6">
           <Check><strong>Singapur ve Hong Kong:</strong> Ortalama 15 yaşındaki öğrenci Matematikte küresel 75–80. yüzdelikte performans gösteriyor — İngiltere&apos;nin yalnızca en iyi %20–25&apos;inin ürettiği düzeyde.</Check>
-          <Check><strong>Çin (katılımcı bölgeler):</strong> Başlıca şehir kohortları ortalama 590&apos;ın üzerinde PISA Matematik puanı alıyor — İngiltere ortalamasının neredeyse 100 puan üzerinde.</Check>
-          <Check><strong>Güney Kore ve Japonya:</strong> Ulusal ortalamaları (535–545) İngiltere&apos;deki öğrencilerin yalnızca en iyi %20&apos;sinin seviyesine karşılık geliyor.</Check>
-          <Check><strong>Hindistan ve Doğu Avrupa:</strong> PISA&apos;ya tam olarak katılmıyor; ancak özellikle STEM alanlarında İngiliz üniversitelerine çok sayıda yüksek başarılı aday gönderiyor.</Check>
+          <Check><strong>Çin (katılımcı bölgeler):</strong> Pekin, Şanghay, Jiangsu ve Zhejiang PISA 2025 matematikte 612 puan aldı — Birleşik Krallık ortalamasının 124 puan üzerinde.</Check>
+          <Check><strong>Güney Kore ve Japonya:</strong> PISA 2025 matematik ortalamaları 522 ve 525; Birleşik Krallık ortalamasının yaklaşık 35 puan üzerinde.</Check>
+          <Check><strong>Hindistan:</strong> PISA 2025&apos;e katılmadı; ancak özellikle STEM alanlarında İngiliz üniversitelerine çok sayıda yüksek başarılı aday gönderiyor.</Check>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           Bunların hiçbiri alarm sebebi değil. Ama bilinçli bir perspektif için sebep. İngiliz devlet okulunda yıl grubunun zirvesinde olan çocuk, küresel 60. yüzdelikte performans gösteriyor olabilir. Bu ayrımlar, hayat planlaması için önemlidir.
@@ -943,7 +1284,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">İlgili Rehberler</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {[
-            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? 2025 Sonuçları, Türkiye Sıralaması ve Hazırlık Rehberi' },
+            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? Açılımı, Türkiye Sonuçları ve LGS Farkı' },
             { href: '/tr/blog/cocugunuzun-akademik-seviyesi-nasil-olculur', tag: 'Rehber', title: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür?' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
@@ -1407,7 +1748,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">İlgili Rehberler</h2>
         <div className="grid sm:grid-cols-3 gap-4">
           {[
-            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? 2025 Sonuçları, Türkiye Sıralaması ve Hazırlık Rehberi' },
+            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? Açılımı, Türkiye Sonuçları ve LGS Farkı' },
             { href: '/tr/blog/cocugunuz-dunyada-nerede-duruyor', tag: 'Kıyaslama', title: 'Çocuğunuz Dünyada Nerede? PISA 2025 Uluslararası Kıyaslama' },
             { href: '/tr/blog/lise-staji-faydalari-universite', tag: 'Analiz', title: 'Lise Stajının Üniversite Başvurularına Faydaları' },
           ].map((link) => (
@@ -1542,7 +1883,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid sm:grid-cols-2 gap-4">
           {[
             { href: '/tr/blog/a-level-programlari-nedir', tag: 'Rehber', title: 'A Level Programları Nedir? Uluslararası Müfredat Rehberi' },
-            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? 2025 Sonuçları, Türkiye Sıralaması ve Hazırlık Rehberi' },
+            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? Açılımı, Türkiye Sonuçları ve LGS Farkı' },
             { href: '/tr/blog/cocugunuz-dunyada-nerede-duruyor', tag: 'Kıyaslama', title: 'Çocuğunuz Dünyada Nerede? PISA 2025 Uluslararası Kıyaslama' },
             { href: '/tr/blog/cocugunuzun-akademik-seviyesi-nasil-olculur', tag: 'Rehber', title: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür?' },
           ].map((link) => (
@@ -2223,188 +2564,6 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
-  'pisa-2025-kuresel-egitim-krizi-ebeveynlerin-bilmesi-gerekenler': (
-    <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        Eylül 2026&apos;da OECD, PISA 2025 — Uluslararası Öğrenci Değerlendirme Programı — sonuçlarını yayımladı ve bu sonuçlar eğitim bakanlarını, okul yöneticilerini ve ebeveynleri şoke etti. Değerlendirme tarihinde ilk kez, OECD ülkeleri üç temel alanda aynı anda en düşük ortalama performansı kaydetti: matematik, okuma ve fen bilimleri. 91 ülke ve ekonomide 760.000&apos;den fazla öğrenci katıldı; bu sonuçlar dünya genelinde 33 milyon 15 yaşlı genci temsil ediyor. Çalışmanın bu ölçeği, sonuçları istatistiksel gürültü olarak geçiştirmeyi imkânsız kılıyor.
-      </p>
-      <p className="text-gray-700 leading-relaxed">
-        Bu geçici bir dip değil. Art arda gelen PISA döngülerinde biriken, pandemi yıllarıyla şiddetlenen ve gençlerin okuma, öğrenme ve teknolojiyle etkileşim biçimlerindeki yapısal değişimlerle derinleşen on yıllık bir eğilimin hızlanmasıdır. OECD&apos;nin kendi araştırmacıları, bu sonuçları dikkat dağınıklığına, yüzeysel katılıma ve eleştirel olmayan yapay zeka kullanımına izin vererek her çocuğun yetişkin yaşamında başarılı olmak için ihtiyaç duyduğu temel becerileri aşındıran eğitim sistemleri için bir &ldquo;uyarı işareti&rdquo; olarak nitelendiriyor.
-      </p>
-      <p className="text-gray-700 leading-relaxed">
-        Ebeveynler için anlık soru soyut değildir. Kişiseldir. Bu sonuçlar çocuğunuz için ne anlama geliyor? Ulusal ortalamalar düşüyorsa, çocuğunuz bu ortalamalar içinde nerede duruyor — ve ne yapabilirsiniz? Bu makale PISA 2025 bulgularını alan alan inceliyor, verilerin aileler için gerçekte ne anlama geldiğini açıklıyor ve çocuğunuzun bireysel konumunu anlamanın neden şu anda her zamankinden daha önemli olduğunu ortaya koyuyor.
-      </p>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Nedir ve Neden Önemlidir?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA, 2000 yılından bu yana her üç yılda bir gerçekleştirilen OECD&apos;nin Uluslararası Öğrenci Değerlendirme Programı&apos;dır. Çoğu gelişmiş ülkede zorunlu eğitimin sonuna yaklaşmakta olan 15 yaşındaki öğrencileri matematik, okuma okuryazarlığı ve fen bilimlerinde test eder. 2025&apos;te 91 ülke ve ekonomi katıldı; sonuçlar dünya genelinde yaklaşık 33 milyon öğrenciyi temsil ediyor. Hiçbir eğitim araştırması bu ölçeğe veya metodolojik titizliğe yaklaşamıyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA önemlidir çünkü tek gerçek küresel ölçüttür. Ulusal sınavlar size çocukların bir ülkenin kendi sistemi içinde nasıl karşılaştığını söyler — faydalı ama sınırlı. PISA, her öğrenciye aynı koşullarda aynı soruları sorar ve her puanı aynı uluslararası ölçeğe yerleştirir. Singapur hesaplamalı problem çözmede 563 aldığında ve OECD ortalaması 500 olduğunda, bu fark gerçek ve ölçülebilirdir. Eğitim kararları alan ebeveynler için PISA, ulusal bir sistemin — ve dolayısıyla çocuklarının eğitiminin — küresel bağlamda nerede durduğu için tek güvenilir referans noktasını sunuyor.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Matematik Krizi: On Yılda 22 Puan Kayıp</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          OECD ortalama matematik puanları 2015-2025 arasında 22 puan düştü. Bunun pratik anlamını kavramak için: araştırmacılar, yaklaşık 20 PISA puan puanının yaklaşık bir yıllık okula gitmeye karşılık geldiğini tahmin ediyor. 22 puanlık bir düşüş, OECD ülkelerinde ortalama 15 yaşlı bir öğrencinin, on yıl önceki muadilinin gerisinde, bir yılı aşan bir matematiksel düzeyde performans sergilediği anlamına geliyor. Bu bir ölçüm hatası değildir. Matematiksel başarıda sistemik, çok uluslu bir çöküştür ve her çocuğunun sayısal akıcılığı ödüllendiren bir iş piyasasına gireceğini düşünen her ebeveyn için endişe verici olmalıdır.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          En iyi performans gösterenler Doğu Asya&apos;da yoğunlaşmaya devam ediyor. Çin yetki alanları — Pekin, Şanghay, Jiangsu ve Zhejiang, topluca B-S-J-Z olarak bilinir — ve Singapur, OECD ortalamasının çok üzerinde bir farkla dünyaya liderlik etmeyi sürdürüyor. Estonya, Japonya, Güney Kore, Makao (Çin), Çin Taipei ve Birleşik Krallık da küresel ilk onda yer alıyor. Bu eğitim sistemleri yüksek beklentiler, güçlü öğretmen kalitesi, matematiği ciddiye alan bir kültür ve özellikle okul saatlerinde görece sınırlı dijital dikkat dağınıklığıyla karakterize ediliyor.
-        </p>
-        <Callout color="amber">
-          <strong>Bir yıllık okul ölçütü:</strong> Her 20 PISA puanı yaklaşık bir yıllık okula gitmeye eşit. OECD&apos;nin 2015&apos;ten bu yana 22 puanlık matematik düşüşü, ortalama bir çocuğun bugün yetişkinliğe 2015&apos;teki ortalama çocuktan bir yılı aşan matematiksel kapasiteyle girdiği anlamına geliyor — okula aynı sayıda yıl gitmesine rağmen.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Okuma Çöküşü: 28 Puan — ve Yeni Bir Okuma Körlüğü</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Okuma düşüşü matematikten daha dik ve sonuçları daha geniş kapsamlıdır. OECD ortalama okuma puanları 2015-2025 arasında 28 puan düştü — yaklaşık bir buçuk yıllık okul eğitimine eşdeğer. Ancak ham sayı sorunu eksik yansıtıyor çünkü PISA 2025 aynı zamanda gençlerin nasıl okuduğunda nitel bir değişimi de ortaya koydu. &ldquo;Aceleci okuma&rdquo; gösteren öğrencilerin payı — hızı kavramanın önüne koyarak hızlı ama hatalı okumak — 2018-2025 arasında neredeyse iki katına çıkarak OECD öğrencilerinin %9&apos;una ulaştı. Bunlar teknik olarak okuryazar hale gelen ama anlamlı herhangi bir anlamda etkili okuyucu olmayan çocuklardır.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA öğrencilere karşılaştıkları bilgileri nasıl değerlendirdiklerini sorduğunda, yalnızca %46&apos;sı kaynak güvenilirliğini kontrol ETTİKLERİNİ VE iddiaları değerlendirirken bilimsel kanıtı tercih ettiklerini bildirdi. Ek %37 kaynakları kontrol eder ama nihayetinde bilimsel kanıt yerine sağduyuya dayanır. %11 kaynakları kontrol etmeksizin bilimsel otoriteye güvenir. Ve %5 her ikisini de yapmaz. Başka bir deyişle, OECD ülkelerindeki 15 yaşlıların yarısından azı, yapay zeka çıktıları ve viral dezenformasyonun hâkim olduğu bir bilgi ortamında gezinmek için gereken değerlendirme alışkanlıklarına sahip.
-        </p>
-        <Callout color="rose">
-          <strong>OECD öğrencilerinin yalnızca %46&apos;sı</strong> hem kaynak güvenilirliğini kontrol eder hem de bilgi değerlendirmede bilimsel kanıtı tercih eder. Yapay zekanın saniyeler içinde ikna edici ama tamamen uydurma metin ürettiği bir çağda, bu en yüksek bahislere sahip temel beceri açığıdır.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Fen Bilimleri: Karışık Bir Tablo, Gerçek Parlak Noktalarla</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Fen bilimleri, 2015&apos;ten bu yana OECD ülkelerinde daha ılımlı bir genel düşüş gösterdi; bu da onu üç temel alan arasında en az zarar gören alan haline getirdi — genel eğilim düşük olduğunda &ldquo;en az zarar gören&rdquo; övgüsünün sınırlı olmasına rağmen. Ülke düzeyinde daha ilginç bir tablo var. Dört ülke — Türkiye, Birleşik Krallık, Slovak Cumhuriyeti ve Kosta Rika — 2022 PISA döngüsünden bu yana fen puanlarında ölçülebilir bir iyileşme gösterdi. Bu, belirtilen ülkelerde eğitimin doğru yönde ilerlediğini gösteren gerçek bir olumlu sinyaldir.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025 ayrıca ilk kez yeni bir alan tanıttı: hesaplamalı problem çözme. Bu, öğrencilerin algoritmalar, veriler ve mantıksal dizileri içeren problemler hakkında sistematik düşünme becerilerini değerlendirdi. OECD öğrencilerinin yaklaşık üçte ikisi Seviye 3 veya üzerine ulaşırken, yaklaşık dörtte biri Seviye 5-6&apos;ya ulaşarak yüksek düzey yetkinlik gösterdi. En yüksek puanı alan yetki alanları Makao (Çin) 572, Singapur 563 ve Çin B-S-J-Z 560 olurken OECD ortalaması 500 oldu.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sınıfta Yapay Zeka: Çift Kenarlı Bir Kılıç</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025, öğrenciler arasındaki yapay zeka kullanımını sistematik olarak inceleyen ilk döngüdür ve bulgular, çoğu yorumcunun önerdiğinden daha nüanslı — ve daha endişe vericidir. OECD öğrencilerinin %46&apos;sı haftalık veya daha sık yapay zeka sohbet robotları kullandığını bildiriyor. Bu, gelişmiş dünyadaki 15 yaşlıların neredeyse yarısının yapay zeka araçlarına rutin olarak başvurduğu anlamına geliyor. PISA yapay zeka kullanımı ile akademik performans arasındaki ilişkiyi incelediğinde, belirli bir kullanım kategorisi için çarpıcı bir olumsuz ilişki buldu: belirli okul görevleri için yapay zeka kullanmak.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Metinleri özetlemek, yazılı çalışmalar yazmak veya araştırma yapmak için düzenli olarak yapay zeka kullanan öğrenciler, bu görevler için yapay zeka kullanmayan öğrencilere kıyasla fen bilimlerinde yaklaşık 20 puan daha az alıyor. Bu, aynı görevleri kendi bilişsel çabaları aracılığıyla gerçekleştiren akranlarının yaklaşık bir tam yıl gerisinde. Mekanizmanın anlaşılması zor değil: yapay zeka bilgi ve beceriyi oluşturan bilişsel çalışmayı yaptığında, öğrenci devre dışı bırakılıyor. Görev tamamlanıyor ama öğrenme gerçekleşmiyor.
-        </p>
-        <ul className="space-y-4 mb-6">
-          <Bullet>
-            <strong>OECD öğrencilerinin %46&apos;sı</strong> haftalık veya daha sık yapay zeka sohbet robotları kullanıyor — yapay zekayı ergen akademik yaşamının standart bir özelliği haline getiriyor.
-          </Bullet>
-          <Bullet>
-            <strong>~20 puan daha düşük fen puanları</strong>, özetleme, taslak oluşturma ve araştırma gibi belirli okul görevleri için yapay zeka kullanımıyla ilişkilendiriliyor — yapmayan akranların yaklaşık bir yıl gerisinde.
-          </Bullet>
-          <Bullet>
-            <strong>Genel yapay zeka kullanımı</strong> öğrenme keşfi için önemli olumsuz bir performans ilişkisi göstermiyor — zarar kullanımın kendisinde değil, ikamede yatıyor.
-          </Bullet>
-          <Bullet>
-            <strong>Öğrencilerin %28&apos;i</strong> sınıf arkadaşlarının fen derslerinin çoğunda veya tamamında dijital cihazlarla dikkatlerinin dağıldığını bildiriyor.
-          </Bullet>
-        </ul>
-        <Callout color="amber">
-          <strong>Yapay zeka ev ödevi tuzağı:</strong> PISA 2025, belirli okul görevleri için yapay zeka kullanmanın — özetleme, taslak oluşturma, araştırma — işi kendileri yapan akranların tam bir yıl gerisinde kalmakla ilişkili olduğunu ortaya koydu. Kısayol verimli hissettiriyor. Bilişsel maliyet görünmez — ta ki bir sınav puanında ortaya çıkana kadar.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Aidiyet Duygusu: Okul Başarısının Gizli Faktörü</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025&apos;teki puan düşüşlerinden daha az medya ilgisi gören ama ebeveynlerin anlaması için eşdeğer öneme sahip bir bulgu var: aidiyetin akademik sonuçlardaki rolü. OECD öğrencilerinin %76&apos;sı okullarına ait hissettiklerini bildiriyor — ve bu rakam 2022&apos;den bu yana iyileşmiş durumda. İspanya, %90 ile OECD&apos;de en yüksek aidiyet duygusunu kaydederken, Danimarka, Polonya, İtalya ve Litvanya en düşük oranları bildirdi; öğrencilerin %64 veya daha azı ait hissettiğini ifade etti.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Cinsiyet farkı dikkat çekici: kızlar OECD ülkelerinde tutarlı olarak erkeklerden daha zayıf bir okul aidiyeti duygusu bildiriyor. Okuluna ait hissetmeyen bir öğrenci, öğrenmeyle derinlemesine meşgul olma, zorlandığında yardım isteme veya güçlükle mücadele etme konusunda önemli ölçüde daha az istekli oluyor — bunların tümü akademik büyümeyle güçlü biçimde ilişkilendirilen davranışlar.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Bu Aileler İçin Ne Anlama Geliyor?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025&apos;in genel tablo, Türkiye için hem iyi hem de dikkat gerektiren haberler içeriyor. İyi haber gerçek: Türkiye, 2022 PISA döngüsünden bu yana fen puanlarını iyileştiren dört OECD ülkesinden biri. Bu, Türk eğitiminin bu alanda doğru yönde ilerlediğinin anlamlı bir göstergesi.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Ama dikkat gerektiren konular da gerçek. Okuma ve matematik puanları küresel eğilimlerle uyumlu olarak düşmeye devam etti. Yapay zeka performans açığı özellikle ilgili: akıllı telefon kullanımının yüksek olduğu ve yapay zeka araçlarının okul çalışmalarında yaygınca kullanıldığı günümüzde, en fazla düşen beceriler — eleştirel okuma, kaynak değerlendirme, sürdürülen matematiksel akıl yürütme — tam da çocukların yapay zeka dolu bir dünyada en çok ihtiyaç duydukları becerilerdir. Ebeveynler için pratik çıkarım şudur: ülke sıralamaları ulusal başarılardır, bireysel garantiler değil. Bir ülkedeki öğrenciler arasındaki çeşitlilik muazzamdır — on yıllık okul eğitimine eşdeğer 200 veya daha fazla PISA puanı farkı — ve ulusal sonuçlar tek tek çocuklar hakkında size neredeyse hiçbir şey söylemez.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuğunuzu Değerlendirmek Neden Hiç Bu Kadar Önemli Olmadı</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA ulusal ortalamaları gösterir. Bireysel çocuklar hakkında size hiçbir şey söyleyemez. Bir ebeveyn olarak, OECD genelindeki 22 puanlık matematik düşüşü bağlamdır, cevap değil. Aileniz için önemli olan soru, çocuğunuzun bu dağılım içinde nerede durduğu ve aldıkları eğitimin PISA 2025&apos;in en risk altında gösterdiği becerileri inşa edip etmediğidir.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bireysel değerlendirme olmadan, tüm önemli eğitim kararları — özel dersler, okul seçimi, ders seçimi, üniversite hedefleri — en önemli bilgi olmadan alınır: çocuğunuzun gerçekte nerede durduğu.
-        </p>
-        <Callout color="indigo">
-          PISA size sistemler hakkında bilgi verir. Eduentry size çocuğunuz hakkında bilgi verir.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Eduentry ile Çocuğunuzu Değerlendirin: Ücretsiz, Bilime Dayalı Kıyaslama</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry, PISA&apos;nın sağlayamadığı bireysel düzeyde bilgiyi ebeveynlere vermek için özel olarak tasarlanmış uyarlanabilir bir değerlendirme platformudur. Her çocuğu, önemli olan testlerle aynı uluslararası ölçeğe yerleştirmek için PISA&apos;nın ve büyük uluslararası değerlendirmelerin altında yatan psikometrik metodoloji olan Madde Yanıt Teorisi&apos;ni (MYT) kullanır. Değerlendirme her çocuğun yanıtlarına gerçek zamanlı olarak uyum sağlar; performansa göre daha zor veya daha kolay sorular sorar, böylece 6-17 yaş aralığında tam yetenek spektrumunda doğru biçimde kalibre eder.
-        </p>
-        <ul className="space-y-4 mb-6">
-          <Check>
-            <strong>Matematik</strong> — PISA matematik çerçevesiyle uyumlu sayısal akıl yürütme ve problem çözme
-          </Check>
-          <Check>
-            <strong>İngilizce</strong> — PISA okuma çerçevesiyle aynı değerlendirici çerçeveyi kullanan okuma anlama ve dil becerileri
-          </Check>
-          <Check>
-            <strong>Sözel akıl yürütme</strong> — dile uygulanan mantıksal düşünme, tüm derslerde akademik potansiyelin güçlü bir öngörücüsü
-          </Check>
-          <Check>
-            <strong>Sözel olmayan akıl yürütme</strong> — dil geçmişinden bağımsız soyut ve uzamsal akıl yürütme
-          </Check>
-          <Check>
-            <strong>Küresel yüzdelik dilim sıralaması</strong> — çocuğunuzu PISA ile aynı uluslararası ölçeğe yerleştirir
-          </Check>
-          <Check>
-            <strong>Ücretsiz, kayıt gerekmez</strong> — tam kıyaslama değerlendirmesi bir saatten kısa sürer
-          </Check>
-        </ul>
-        <div className="mt-6 mb-2">
-          <Link href="/tr" className="inline-flex items-center gap-2 bg-[#4F46E5] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#4338CA] transition-colors">
-            Ücretsiz Değerlendirmeyi Başlat
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
-          </Link>
-        </div>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sonuç: Bir Uyarı İşareti, Umutsuzluk Rehberi Değil</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025 sonuçları düşündürücüdür. Üç temel alanda aynı anda düşüş, &ldquo;aceleci okuma&rdquo;nın neredeyse iki katına çıkması, yapay zeka performans açığı, ergenlerin dezenformasyon karşısındaki savunmasızlığı — bir arada ele alındığında, bu bulgular temel becerileri gerçek baskı altında olan bir genç kuşağı tarif ediyor. Ancak krizi tespit eden aynı veriler neyin işe yaradığını da ortaya koyuyor: güçlü öğretmen-öğrenci ilişkileri, yüksek akademik beklentiler, derin ve eleştirel okumanın değer gördüğü bir kültür ve becerileri yer değiştirmek yerine inşa eden bir teknoloji yaklaşımı.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bir ebeveyn olarak şu anda yapabileceğiniz en güçlü eylem, ulusal istatistiklerden kendi çocuğunuzun bireysel konumuna geçmektir. PISA küresel hikâyeyi anlatır. Bilmeniz gereken kendi bölümünüzdür. Eduentry&apos;nin uyarlanabilir değerlendirmesi bir saatten kısa sürer, tamamen ücretsizdir ve çocuğunuzu PISA&apos;nın kullandığı uluslararası ölçeğe yerleştirir. Çocuğunuzun nerede durduğunu öğrendikten sonra, kaygıyla değil, kesinlikle hareket edebilirsiniz.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-xl font-bold text-gray-900 mb-4">İlgili Rehberler</h2>
-        <div className="grid sm:grid-cols-2 gap-4">
-          {[
-            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? 2025 Sonuçları, Türkiye Sıralaması ve Hazırlık Rehberi' },
-            { href: '/tr/blog/cocugunuz-dunyada-nerede-duruyor', tag: 'Kıyaslama', title: 'Çocuğunuz Dünyada Nerede? PISA 2025 Uluslararası Kıyaslama' },
-            { href: '/tr/blog/map-testi-nedir', tag: 'Rehber', title: 'MAP Testi Nedir? RIT Puanı ve PISA ile Karşılaştırma' },
-            { href: '/tr/blog/cocugunuzun-guclu-zayif-yonleri-liseye-hazirlik', tag: 'Rehber', title: 'Güçlü ve Zayıf Yönler: Lise Hazırlık Rehberi' },
-          ].map((link) => (
-            <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
-              <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
-              <div className="font-semibold text-gray-900 text-sm leading-snug">{link.title}</div>
-            </Link>
-          ))}
-        </div>
-      </section>
-    </>
-  ),
-
   'is-deneyimine-nasil-hazirlanilir': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
@@ -2817,7 +2976,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-work-experience-student-readiness': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        OECD, 2025 yılında yayımladığı PISA raporunda küresel eğitim sistemi için ciddi bir uyarı niteliği taşıyan veriler sundu. 91 ülkede 760.000&apos;den fazla öğrencinin katıldığı bu değerlendirme, okuma, matematik ve fen bilimlerinde şimdiye kadar kaydedilen en düşük OECD ortalama puanlarını ortaya koydu. Akademisyenler, politika yapıcılar ve ebeveynler bu sonuçların nedenlerini tartışırken, veriler içinde gizlenen başka bir hikâye dikkat çekiyor: gerçek dünyayla erken yaşta temas kuran öğrenciler, yalnızca sınıf notlarına odaklananlara kıyasla çok daha güçlü bir zemine sahip.
+        OECD, Eylül 2026&apos;da yayımladığı PISA 2025 raporunda küresel eğitim sistemi için ciddi bir uyarı niteliği taşıyan veriler sundu. 91 ülkede 760.000&apos;den fazla öğrencinin katıldığı bu değerlendirme, okuma ve matematikte şimdiye kadar kaydedilen en düşük OECD ortalama puanlarını ortaya koydu. Akademisyenler, politika yapıcılar ve ebeveynler bu sonuçların nedenlerini tartışırken, veriler içinde gizlenen başka bir hikâye dikkat çekiyor: gerçek dünyayla erken yaşta temas kuran öğrenciler, yalnızca sınıf notlarına odaklananlara kıyasla çok daha güçlü bir zemine sahip.
       </p>
       <p className="text-gray-700 leading-relaxed">
         Sınav puanlarının düşmesine ebeveynlerin verdiği refleks yanıt çoğunlukla akademik baskıyı artırmak oluyor: daha fazla ders, daha fazla ödev, daha fazla sınav pratiği. Ancak PISA 2025 verileri farklı bir yönü işaret ediyor. Asıl sorun, öğrencilerin ezberlediği bilgi miktarı değil; bu bilgiyi gerçek bağlamlarda kullanma kapasitesinin giderek zayıflaması. Ve bu kapasiteyi geliştirecek en etkili ortam sınıf değil, iş dünyasıdır.
@@ -2826,19 +2985,19 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2025 Ne Buldu?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025&apos;in bulguları sadece akademik bir düşüşü değil, derinleşen bir yapısal krizi yansıtıyor. 2015&apos;ten 2025&apos;e okuma puanları 28 puan, matematik puanları ise 22 puan geriledi. Her 30–40 PISA puanı yaklaşık bir yıllık okul eğitimine eşdeğer olduğu düşünüldüğünde, bu kayıp son derece önemli. Küresel ölçekte bakıldığında, ortalama bir OECD öğrencisi bugün on yıl öncesine kıyasla neredeyse bir okul yılı kadar geride.
+          PISA 2025&apos;in bulguları sadece akademik bir düşüşü değil, derinleşen bir yapısal krizi yansıtıyor. 2015&apos;ten 2025&apos;e okuma puanları 28 puan, matematik puanları ise 22 puan geriledi. OECD yaklaşık 20 PISA puanını bir yıllık öğrenme kazanımına denk sayıyor. Buna göre ortalama bir OECD öğrencisi bugün, on yıl önceki yaşıtının bir okul yılından fazla gerisinde. Fendeki düşüş ise daha sınırlı: 7 puan.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Rapordaki bir başka dikkat çekici veri &ldquo;aceleci okuma&rdquo; oranlarıyla ilgili. İçeriği yeterince anlamadan hızla tarayan öğrencilerin oranı 2018&apos;den 2025&apos;e yaklaşık iki katına çıktı: yüzde 4,5&apos;ten yüzde 9&apos;a. Bu, derin düşünme ve analitik okuma becerilerinde ciddi bir erozyon anlamına geliyor. Yüzeysel işleme yetenekleri gelişirken gerçek anlama kapasitesi körleşiyor.
+          Rapordaki bir başka dikkat çekici veri &ldquo;aceleci okuma&rdquo; oranlarıyla ilgili. İçeriği yeterince anlamadan hızla tarayan öğrencilerin oranı 2018&apos;den 2025&apos;e neredeyse iki katına çıkarak yüzde 9&apos;a ulaştı. Bu, derin düşünme ve analitik okuma becerilerinde ciddi bir erozyon anlamına geliyor. Yüzeysel işleme yetenekleri gelişirken gerçek anlama kapasitesi körleşiyor.
         </p>
         <Callout color="indigo">
-          <strong className="text-indigo-900">Temel veri:</strong> PISA 2025 — 91 ülkede 760.000 öğrenci, 33 milyon 15 yaşındakiyi temsil eden örneklem. Okuma&apos;da 28 puan, Matematik&apos;te 22 puanlık on yıllık gerileme. OECD ülkelerinde tüm zamanlara ait en düşük ortalama puanlar.
+          <strong className="text-indigo-900">Temel veri:</strong> PISA 2025 — 91 ülkede 760.000 öğrenci, 33 milyon 15 yaşındakiyi temsil eden örneklem. Okuma&apos;da 28 puan, Matematik&apos;te 22 puanlık on yıllık gerileme. OECD ülkelerinde bu iki alanda bugüne kadarki en düşük ortalama puanlar.
         </Callout>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Yapay zeka kullanımıyla ilgili bulgular da önemli. Ödev süreçlerinde yapay zekayı özetleme, taslak oluşturma veya araştırma gibi amaçlarla kullanan öğrenciler, kullanmayanlara kıyasla fen bilimlerinde yaklaşık 20 puan daha düşük puan aldı. Bu fark yaklaşık bir yıllık okul eğitimine denk geliyor. Öte yandan genel öğrenme amacıyla yapay zeka kullanan öğrencilerde benzer bir olumsuz etki gözlemlenmedi; bu da kritik noktanın yapay zekanın kendisi değil, öğrenme sürecini kısa devre yapmasına izin vermek olduğuna işaret ediyor.
+          Yapay zeka kullanımıyla ilgili bulgular da önemli. Ödev süreçlerinde yapay zekayı özetleme, taslak oluşturma veya araştırma gibi amaçlarla kullanan öğrenciler, kullanmayanlara kıyasla fen bilimlerinde yaklaşık 20 puan daha düşük puan aldı. Bu fark yaklaşık bir yıllık okul eğitimine denk geliyor. Öte yandan genel öğrenme amacıyla yapay zeka kullanan öğrencilerde benzer bir olumsuz etki gözlemlenmedi; OECD, bulguların bir neden-sonuç ilişkisi göstermediğini, zorlanan öğrencilerin yapay zekaya daha çok başvuruyor olabileceğini belirtiyor.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye için de özel bir not düşmek gerekiyor: ülkemiz 2022&apos;den bu yana fen bilimlerinde ölçülebilir bir gelişme kaydetti. Bu, doğru politika müdahalelerinin sonuç verdiğini ve Türk öğrencilerin zorluğun üstesinden gelebileceğini gösteren önemli bir veri. Küresel düşüşün ortasında bu olumlu trend, umudu canlı tutmak açısından anlamlı.
+          Türkiye için de özel bir not düşmek gerekiyor: ülkemiz 2022&apos;den bu yana üç alanda da ilerledi: fende 494 (+18), okumada 472 (+16), matematikte 462 (+9) puan. Okuma ve fende OECD ortalaması ilk kez geçildi. Küresel düşüşün ortasında bu olumlu trend, umudu canlı tutmak açısından anlamlı.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Üst performans sergileyen ülkeler listesi ise alışılmış şüphelilerden oluşuyor: Çin&apos;in katılımcı bölgeleri (BŞCZ), Singapur, Estonya, Japonya, Kore ve İngiltere. Bu ülkelerin ortak paydası yalnızca yoğun akademik hazırlık değil; problem çözme, eleştirel düşünme ve uygulamalı öğrenmeye verdikleri ağırlık.
@@ -2998,13 +3157,13 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Gerçek çözüm, öğrencilere öğrendiklerinin neden önemli olduğunu gösterecek ortamlar yaratmak. Gerçek problemler, gerçek geri bildirim, gerçek sorumluluk. Bu ortamı en verimli biçimde yaratan araç iş deneyimi. 14–16 yaş penceresi, bu deneyimin en yüksek gelişimsel değer ürettiği dönem. Ve başlamak için doğru zaman, hazır hissedilmeden önce.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye&apos;nin fen bilimlerindeki olumlu trendi, doğru müdahalelerin fark yaratabildiğini kanıtlıyor. Bireysel düzeyde de aynı ilke geçerli: doğru zamanda, doğru bağlamda, doğru destekle atılan bir adım, yıllarca sürecek birikim için zemin hazırlıyor. PISA 2025&apos;in asıl mesajı bu: puanları düşüren nedenler anlaşılırsa, çözüm de görünür hale geliyor.
+          Türkiye&apos;nin üç alandaki yükselişi, düşüşün kaçınılmaz olmadığını gösteriyor. Bireysel düzeyde de aynı ilke geçerli: doğru zamanda, doğru bağlamda, doğru destekle atılan bir adım, yıllarca sürecek birikim için zemin hazırlıyor. PISA 2025&apos;in asıl mesajı bu: puanları düşüren nedenler anlaşılırsa, çözüm de görünür hale geliyor.
         </p>
         <ul className="space-y-4 mb-6">
           <Check><strong>Akademik bilgi gerekli ama yeterli değil</strong> — PISA 2025 puanları düşerken işveren beklentileri yükseliyor. Aradaki boşluk gerçek dünya deneyimiyle kapanıyor.</Check>
           <Check><strong>14–16 yaş penceresi kaçırılmamalı</strong> — Hem nörobilimsel hem kimlik gelişimi açısından bu yaş, profesyonel deneyimin en yüksek dönüşüm değeri ürettiği dönem.</Check>
           <Check><strong>Yapay zeka aracı, ikame değil</strong> — Düşünme sürecini destekleyen yapay zeka kullanımı faydalı; düşünme sürecini atlayan kullanım ise ölçülebilir zarar veriyor.</Check>
-          <Check><strong>Türkiye ilerleme kaydediyor</strong> — Fen bilimlerindeki olumlu trend, Türk öğrencilerinin küresel rekabette yer alabildiğini gösteriyor. Bu ivmeyi bireysel düzeyde sürdürmek mümkün.</Check>
+          <Check><strong>Türkiye ilerleme kaydediyor</strong> — 2025&apos;te üç alanda da yükselen puanlar, Türk öğrencilerinin küresel rekabette yer alabildiğini gösteriyor. Bu ivmeyi bireysel düzeyde sürdürmek mümkün.</Check>
           <Check><strong>Başlamak için doğru zaman bugün</strong> — Değerlendirme, yönlendirme ve doğru fırsat bir araya geldiğinde, bir adım on yıllık bir avantajın başlangıcı olabilir.</Check>
         </ul>
       </section>
@@ -3014,141 +3173,102 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
   'pisa-nedir-cocugunuz-nasil-hazirlanir': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        PISA (Programme for International Student Assessment — Uluslararası Öğrenci Değerlendirme Programı), OECD tarafından her üç yılda bir 91 ülkede 15 yaşındaki öğrencilere uygulanan uluslararası bir akademik kıyaslama sınavıdır. Matematik, okuma ve fen bilimlerinde pratik düşünme becerisini ölçer; bireysel başvuru yapılamaz, öğrenciler rastgele örneklemeyle seçilir.
+        <strong>PISA</strong> (Programme for International Student Assessment — Uluslararası Öğrenci Değerlendirme Programı), OECD&apos;nin 15 yaşındaki öğrencilerin matematik, okuma ve fen becerilerini ülkeler arasında karşılaştırdığı araştırmadır. Bireysel başvuru yapılamaz ve öğrenciye karne verilmez. Son uygulama 2025&apos;te yapıldı, sonuçlar 8 Eylül 2026&apos;da açıklandı; sıradaki uygulama 2029&apos;da.
       </p>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Nedir?</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA nedir, açılımı ne?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA (Programme for International Student Assessment — Uluslararası Öğrenci Değerlendirme Programı), OECD tarafından 2000 yılından bu yana her üç yılda bir 91 ülkede uygulanan uluslararası bir akademik kıyaslama programıdır. 15 yaşındaki öğrencilerin matematik, okuma ve fen bilimlerinde edindiği bilgiyi gerçek yaşam problemlerine uygulama becerisini ölçer; müfredat ezberini değil, pratik düşünme yetkinliğini kıyaslar.
+          PISA, İngilizce “Programme for International Student Assessment” ifadesinin kısaltmasıdır. 2000 yılından beri OECD (Ekonomik İşbirliği ve Kalkınma Örgütü) yürütür; Türkiye 2003&apos;ten beri katılıyor. 2025&apos;te 91 ülke ve ekonomiden 760.000&apos;den fazla öğrenci katıldı.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Her üç yılda bir 91 ülkede gerçekleştirilen PISA, dünyanın en büyük eğitim kıyaslaması haline gelmiştir. Türk aileler için çifte öneme sahiptir: hem Türkiye'nin uluslararası eğitim sistemindeki konumunu ortaya koyar, hem de bireysel çocuğun gerçek akademik seviyesini anlamak için güvenilir bir referans çerçevesi sunar.
+          Diğer sınavlardan farkı, ezberlenen bilgiyi değil bu bilgiyi günlük hayattaki bir soruna uygulamayı ölçmesidir. Amaç öğrencileri değil, eğitim sistemlerini karşılaştırmaktır.
         </p>
         <Callout>
-          <strong className="text-indigo-900">PISA üç temel alanı ölçer:</strong> Matematik (sayısal akıl yürütme, problem çözme), Okuma (anlama, çıkarım, eleştirel okuma) ve Fen Bilimleri (bilimsel düşünme, veri yorumlama). Her alan için uluslararası ortalama puan 500 olarak belirlenmiştir.
+          <strong className="text-indigo-900">PISA&apos;nın alanları:</strong> Matematik, okuma ve fen bilimleri her uygulamada ölçülür; bunlardan biri ağırlıklı alandır (2025&apos;te fen, 2029&apos;da okuma). 2025&apos;te ayrıca ilk kez hesaplamalı problem çözme ölçüldü.
         </Callout>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Açılımı Nedir?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA, İngilizce "Programme for International Student Assessment" ifadesinin kısaltmasıdır; Türkçeye "Uluslararası Öğrenci Değerlendirme Programı" olarak çevrilir. Program, 2000 yılından bu yana OECD (Ekonomik İşbirliği ve Kalkınma Örgütü) tarafından koordine edilmektedir. Sınavın amacı ülkelerin eğitim sistemlerini kıyaslamak olduğundan, sonuçlar bireysel öğrenci bazında değil ülke ortalamaları biçiminde kamuoyuyla paylaşılır.
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA sınavına nasıl girilir? Öğrenciler nasıl seçilir?</h2>
+        <p className="text-gray-700 leading-relaxed">
+          PISA&apos;ya başvurulmaz. Önce okullar, ardından bu okullardaki 15 yaşındaki öğrenciler rastgele seçilir; öğrenciye okul idaresi haber verir. Türkiye&apos;de 2025 uygulaması 14 Nisan–16 Mayıs 2025 tarihlerinde bilgisayar üzerinden yapıldı ve 56 ildeki 203 okuldan 7.702 öğrenci katıldı.
         </p>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Sınavına Nasıl Girilir? Öğrenci Nasıl Seçilir?</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA kaç yılda bir yapılır? PISA 2026 var mı?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA sınavına bireysel başvuru yapılamaz. Her katılımcı ülkede Millî Eğitim Bakanlığı, 15 yaşındaki öğrenciler arasından rastgele örnekleme yöntemiyle yaklaşık 5.000–6.000 kişilik bir grup belirler. Seçilen öğrenciler sınavı okullarında, kendi sınıflarında uygular. Türkiye'den seçilen öğrencilerin haberi okul idaresi aracılığıyla ulaşır. Dolayısıyla PISA için kayıt veya hazırlık kursu gerekmez; seçilmek tamamen örnekleme sürecine bağlıdır.
+          PISA 2000&apos;den 2018&apos;e kadar üç yılda bir yapıldı. Pandemi nedeniyle 2021 uygulaması 2022&apos;ye kaydı, ardından 2025 geldi. Bundan sonra <strong>dört yılda bir</strong> yapılacak: sıradaki uygulama <strong>PISA 2029</strong>.
+        </p>
+        <p className="text-gray-700 leading-relaxed">
+          <strong>PISA 2026 diye bir uygulama yok.</strong> 2025&apos;teki sınavın sonuçları Eylül 2026&apos;da yayımlandığı için “PISA 2026” araması yapanlar genellikle PISA 2025 sonuçlarını arıyor.
         </p>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Kaç Yılda Bir Yapılır?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA her üç yılda bir düzenlenir. 2000 yılında başlayan program; 2003, 2006, 2009, 2012, 2015, 2018, 2022 ve en son 2025 döngüleriyle sürdürülmektedir. Bir sonraki PISA 2028 yılında gerçekleşecektir. "PISA 2026" aramaları büyük olasılıkla 2025 sonuçlarını kastetmektedir — OECD, sınav verilerini uygulamadan yaklaşık bir yıl sonra yayımlar.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Puanı Nedir?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA puanı, 15 yaşındaki bir öğrencinin matematik, okuma ve fen bilimlerinde uluslararası akranlarına kıyasla nerede durduğunu gösteren standartlaştırılmış bir skorlanma sistemidir. OECD ülkeleri için referans ortalama 500 puan olarak belirlenmiştir; her 30–40 puanlık fark yaklaşık bir okul yılına karşılık gelir.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Puanlar 100–800 arasında bir ölçekte raporlanır. 400 altı puan temel yeterliliğin altını, 600 üzeri puan ise en üst performans bantlarını işaret eder. Türkiye'nin 2025 matematik ortalaması yaklaşık 453; OECD ortalaması ise 472'dir.
-        </p>
-      </section>
-
-      <section>
-      <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">PISA verisinin ötesine geç — kişisel skorunu öğren</p>
-          <p className="text-sm text-gray-600">Ülke ortalamaları genel eğilimi gösterir. Çocuğunuzun bireysel konumu için bağımsız bir değerlendirme gerekir.</p>
-        </div>
-        <Link href="https://eduentry.ai/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
-          Ücretsiz değerlendir
-        </Link>
-      </div>
-
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2025 Sonuçları: Ne Gösteriyor?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025, OECD ülkelerinde şimdiye kadar kaydedilen en düşük ortalama puanları ortaya koydu. Okuma puanları 2015'ten bu yana 28 puan, matematik ise 22 puan geriledi. OECD'nin analizi, pandemi kaynaklı öğrenme kayıplarını ve dijital dikkat dağınıklığını başlıca nedenler olarak gösteriyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye 2025'te yaklaşık 453 matematik puanıyla OECD ortalamasının (472) altında yer almaya devam etti. Fen bilimlerindeki olumlu eğilim ise dikkat çekicidir: Türkiye 2018-2025 arasında fen puanını iyileştiren az sayıda ülke arasında yer almaktadır. En yüksek performanslı ülkeler Singapur (575), Japonya (536) ve Güney Kore (527) oldu.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bu rakamlar ne anlama gelir? Türkiye'de ulusal ortalamasında olan bir öğrenci, Singapur'daki akranının en alt çeyreğiyle yaklaşık aynı matematik düzeyindedir. Bu karşılaştırma kaygılandırıcı değil, bilgilendiricidir — çünkü boşluğu bilmek, onu kapatmanın ilk adımıdır.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Türkiye PISA Puanları: 2009–2025 Tarihsel Tablo</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Aşağıdaki tablo Türkiye'nin tüm PISA döngülerindeki matematik, okuma ve fen bilimleri ortalama puanlarını OECD matematik ortalamasıyla karşılaştırmaktadır.
-        </p>
-        <div className="overflow-x-auto not-prose">
-          <table className="w-full text-sm border-collapse">
-            <thead>
-              <tr className="bg-indigo-50">
-                <th className="text-left px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">Yıl</th>
-                <th className="text-right px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">Matematik</th>
-                <th className="text-right px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">Okuma</th>
-                <th className="text-right px-4 py-3 font-semibold text-gray-900 border-b border-gray-200">Fen</th>
-                <th className="text-right px-4 py-3 font-semibold text-indigo-600 border-b border-gray-200">OECD Ort. (Mat.)</th>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2025&apos;te Türkiye ne yaptı?</h2>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-4">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Alan', 'Türkiye', 'OECD ortalaması', '2022’ye göre', '91 ülke içinde sıra'].map((h, i) => (
+                  <th key={h} className={`p-3 font-semibold text-gray-700 ${i === 0 ? 'text-left' : 'text-center'}`}>{h}</th>
+                ))}
               </tr>
             </thead>
-            <tbody>
+            <tbody className="divide-y divide-gray-50">
               {[
-                { yil: '2009', mat: 445, oku: 464, fen: 454, oecd: 496 },
-                { yil: '2012', mat: 448, oku: 475, fen: 463, oecd: 494 },
-                { yil: '2015', mat: 420, oku: 428, fen: 425, oecd: 490 },
-                { yil: '2018', mat: 454, oku: 466, fen: 468, oecd: 489 },
-                { yil: '2022', mat: 453, oku: 479, fen: 476, oecd: 472 },
-                { yil: '2025', mat: 453, oku: 456, fen: 472, oecd: 470 },
-              ].map((r, i) => (
-                <tr key={r.yil} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
-                  <td className="px-4 py-3 font-semibold text-gray-900 border-b border-gray-100">{r.yil}</td>
-                  <td className="px-4 py-3 text-right text-gray-800 border-b border-gray-100">{r.mat}</td>
-                  <td className="px-4 py-3 text-right text-gray-800 border-b border-gray-100">{r.oku}</td>
-                  <td className="px-4 py-3 text-right text-gray-800 border-b border-gray-100">{r.fen}</td>
-                  <td className="px-4 py-3 text-right text-indigo-600 font-medium border-b border-gray-100">{r.oecd}</td>
+                ['Matematik', '462', '463', '+9', '28'],
+                ['Okuma', '472', '461', '+16', '18'],
+                ['Fen bilimleri', '494', '482', '+18', '19'],
+              ].map((row) => (
+                <tr key={row[0]}>
+                  {row.map((c, i) => (
+                    <td key={i} className={`p-3 ${i === 0 ? 'font-semibold text-gray-900' : 'text-center text-gray-700'}`}>{c}</td>
+                  ))}
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-gray-500 mt-2">Kaynak: OECD PISA veri tabanı. 2025 verileri tahmini açıklama değerlerini yansıtmaktadır.</p>
-        <p className="text-gray-700 leading-relaxed mt-4">
-          Tablonun en çarpıcı noktası <strong>2015 düşüşüdür</strong>: Türkiye bu döngüde matematikten 34 puan, okumadan 47 puan kaybetti. 2018 kısmi toparlanmasının ardından 2022–2025 arasında matematik görece sabit kalırken fen bilimlerinde sürekli bir iyileşme dikkat çekmektedir. Buna karşın Türkiye, OECD matematik ortalamasının yaklaşık 17 puan altında kalmaya devam etmektedir — bu fark PISA metodolojisine göre yarım okul yılına yakın bir öğrenme açığına karşılık gelir.
+        <p className="text-gray-700 leading-relaxed">
+          Türkiye okuma ve fende OECD ortalamasını ilk kez geçti, matematikte ortalamayı yakaladı. 91 ülkenin tam tablosu ve Türkiye&apos;nin 2003&apos;ten bu yana puanları için{' '}
+          <Link href="/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada" className="text-indigo-600 hover:underline">PISA 2025: Türkiye kaçıncı sırada?</Link>{' '}
+          yazımıza bakın.
         </p>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuğunuz PISA'ya Göre Nerede Duruyor?</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA puanı ne anlama gelir?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 15 yaşındaki öğrencileri hedefler — ancak bu, hazırlığın 15 yaşında başlaması gerektiği anlamına gelmez. Aksine, PISA düzeyindeki düşünme becerileri 6-14 yaş arasında şekillenir. Bu dönemde çocuğunuzun gerçek akademik konumunu bilmek, hangi alanlara daha fazla dikkat etmeniz gerektiğini netleştirir.
+          Ölçek kurulurken OECD ortalaması 500, standart sapma 100 olarak belirlendi. Alt veya üst sınırı yoktur ve ortalama zamanla değişir; 2025&apos;te matematikte 463&apos;tür. OECD&apos;ye göre yaklaşık 20 puan, bir yıllık öğrenme kazanımına denktir.
         </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Standartlaştırılmış bir değerlendirme olmadan, ebeveynlerin elinde yalnızca okul notu bulunur. Okul notu sınıf içi bir kıyaslamadır — öğrencinin ülke genelindeki ya da uluslararası akranlarıyla karşılaştırmasını göstermez. "A notu olan çocuğum iyi yapıyor" cümlesi, hangi referansa göre iyi yapıldığını belirtmez.
+        <p className="text-gray-700 leading-relaxed">
+          Puanlar altı yeterlik düzeyine ayrılır. 2. düzey (matematikte yaklaşık 420 puan) temel yeterlik, 5. ve 6. düzey üst düzey başarı sayılır. PISA 2025&apos;te Türkiye&apos;deki öğrencilerin matematikte %64&apos;ü, okumada %76&apos;sı, fende %81&apos;i 2. düzeye ulaştı.
         </p>
-        <Callout>
-          <strong className="text-indigo-900">Pratik örnek:</strong> İstanbul'daki seçkin bir özel okulda "A" alan bir öğrenci, uluslararası standartlaştırılmış bir değerlendirmede ilk %30'a girebilir. Anadolu'daki devlet okulunda "B" alan bir öğrenci, aynı değerlendirmede ilk %15'e yerleşebilir. Sınıf notu bunu göstermez; standartlaştırılmış puan gösterir.
-        </Callout>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Düzeyinde Hazırlık İçin Evde Ne Yapılabilir?</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA tarzı soru nasıl olur?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA ezber değil uygulama ölçtüğü için, hazırlık da aynı mantıkla yürütülmelidir. Araştırmalar, en etkili hazırlığın şu dört alışkanlıktan oluştuğunu gösteriyor:
+          Soru bir durumla başlar: bir grafik, haber metni veya alışveriş senaryosu. Öğrenci gerekli bilgiyi kendisi ayıklar, uygun yöntemi seçer ve sonucu yorumlar. Örneğin “%20 indirim kaç lira eder?” yerine iki mağazanın farklı kampanyaları verilir ve hangisinin hangi alışverişte daha ucuz olduğu sorulur. Bazı sorularda gerekçe yazmak gerekir.
+        </p>
+        <p className="text-gray-700 leading-relaxed">
+          Bu beceriler iş hayatında da işe yarar: raporu doğru okumak, bütçe yapmak, veriyi yorumlamak. PISA kariyer başarısını tahmin eden bir test değildir, ama ölçtüğü okuryazarlık birçok meslekte temel gerekliliktir.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Evde ne yapılabilir?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          PISA için özel kurs gerekmez. Ölçtüğü becerileri geliştiren alışkanlıklar LGS&apos;deki yorum sorularına da yardımcı olur:
         </p>
         <ul className="space-y-4 mb-6">
-          <Bullet><strong>Günlük düzenli okuma:</strong> Her gün 20-30 dakika, çocuğun ilgisini çeken ama biraz zorlayan metinler. Gazete köşe yazısı, bilim dergisi, tarihsel roman — içerik önemli değil; anlayarak okuma alışkanlığı önemli.</Bullet>
-          <Bullet><strong>Hesap makinesi olmadan problem çözme:</strong> Günlük hayattaki matematik problemleri — alışveriş indirimi, yolculuk süresi, bütçe hesabı — okul problemlerinden çok daha güçlü PISA hazırlığı sağlar.</Bullet>
-          <Bullet><strong>Açık uçlu soru tartışması:</strong> "Bu neden böyle oldu sence?" ya da "Farklı nasıl yapılabilirdi?" gibi sorular, PISA'nın ölçtüğü eleştirel düşünme becerisini doğrudan geliştirir.</Bullet>
-          <Bullet><strong>Mevcut düzeyi tespit etmek:</strong> Hangisine odaklanmanız gerektiğini bilmeden çalışmak verimsizdir. Standartlaştırılmış bir değerlendirme, matematik mi, okuma mı yoksa mantıksal akıl mı geliştirileceğini somut biçimde gösterir.</Bullet>
+          <Bullet><strong>Her gün 20–30 dakika okuma:</strong> Çocuğun ilgisini çeken, biraz zorlayan ve uzun metinler. Ardından “Yazar neyi savunuyor, kanıtı ne?” diye sorun.</Bullet>
+          <Bullet><strong>Gerçek hayat matematiği:</strong> Market indirimi, yolculuk süresi, harçlık bütçesi.</Bullet>
+          <Bullet><strong>Grafik ve haber yorumlama:</strong> Bir grafiğin neyi gösterdiğini, neyi göstermediğini konuşun.</Bullet>
+          <Bullet><strong>Açık uçlu sorular:</strong> “Sence neden böyle oldu?” ve “Başka nasıl yapılabilirdi?”</Bullet>
         </ul>
       </section>
 
@@ -3170,12 +3290,12 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <tbody>
               {[
                 ['Amaç', 'Uluslararası kıyaslama', 'Lise yerleştirme', 'Üniversite yerleştirme'],
-                ['Sınıf / Yaş', '9. sınıf / 15 yaş', '8. sınıf', '12. sınıf'],
+                ['Sınıf / Yaş', '15 yaş', '8. sınıf', '12. sınıf'],
                 ['Ölçtüğü', 'Pratik uygulama', 'Müfredat bilgisi', 'Müfredat + akıl yürütme'],
                 ['Soru formatı', 'Senaryo bazlı, bağlamlı', 'Çoktan seçmeli', 'Çoktan seçmeli'],
                 ['Katılım', 'Rastgele örneklem', 'Tüm 8. sınıflar', 'İsteğe bağlı'],
                 ['Bireysel puan', 'Yok (ülke ortalaması)', 'Var', 'Var'],
-                ['Döngü', 'Her 3 yılda bir', 'Yılda bir', 'Yılda bir'],
+                ['Döngü', '4 yılda bir (sıradaki 2029)', 'Yılda bir', 'Yılda bir'],
               ].map(([ozellik, pisa, lgs, yks], i) => (
                 <tr key={ozellik} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                   <td className="px-4 py-3 font-medium text-gray-900 border-b border-gray-100">{ozellik}</td>
@@ -3193,16 +3313,16 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Ücretsiz PISA Düzeyi Değerlendirmesi Nasıl Yapılır?</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuğumun düzeyini nasıl ölçebilirim?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye'de bireysel öğrenciler PISA'ya katılamaz — sınav yalnızca devlet tarafından uygulanan örneklem üzerinden yürütülür. Ancak ebeveynler, PISA ile aynı metodolojiye dayanan bağımsız araçlarla çocuklarının tahmini düzeyini öğrenebilir.
+          PISA bireysel puan vermez, dolayısıyla hiçbir ticari test çocuğunuzun “resmî PISA puanını” söyleyemez. Bunun yerine çocuğunuzu yaşıtlarıyla karşılaştıran standart bir değerlendirme kullanabilirsiniz. Eduentry&apos;nin ücretsiz{' '}
+          <Link href="/tr/akademik-degerlendirme" className="text-indigo-600 hover:underline">akademik değerlendirmesi</Link>{' '}
+          6–20 yaş için dört alanda standart puan (ortalama 100) ve yüzdelik verir; kayıt gerekmez.
         </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry'nin uyarlanabilir değerlendirmesi, PISA'nın kullandığı madde tepki teorisini (IRT) temel alır. Sınav, çocuğun verdiği yanıtlara göre gerçek zamanlı olarak zorluk düzeyini ayarlar — tıpkı PISA'nın bilgisayar uyumlu versiyonu gibi. Sonuçta ebeveyn; standartlaştırılmış puan, yüzdelik dilim sıralaması ve konu bazlı güçlü/zayıf alan analizi içeren bir rapor alır.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Sınav tamamen ücretsizdir, kayıt gerektirmez ve bir saatten kısa sürer. 6-17 yaş arasındaki tüm öğrenciler için uygundur.
-        </p>
+        <Callout color="amber">
+          <strong>Sorular İngilizcedir.</strong> Akademik değerlendirme, İngilizce eğitim alan veya iki dilli çocuklar içindir. Çocuğunuzun İngilizcesi yeterli değilse, soruları Türkçe olan ve ebeveynin yanıtladığı{' '}
+          <Link href="/tr/kisilik-degerlendirmesi" className="text-indigo-600 hover:underline">kişilik değerlendirmesiyle</Link> başlayın.
+        </Callout>
       </section>
 
       <section>
@@ -3211,7 +3331,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           {[
             { href: '/tr/blog/cocugunuz-dunyada-nerede-duruyor', tag: 'Kıyaslama', title: 'Çocuğunuz Dünyada Nerede? PISA 2025 Uluslararası Kıyaslama' },
             { href: '/tr/blog/cocugunuzun-akademik-seviyesi-nasil-olculur', tag: 'Rehber', title: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür?' },
-            { href: '/tr/blog/pisa-2025-kuresel-egitim-krizi-ebeveynlerin-bilmesi-gerekenler', tag: 'Analiz', title: 'PISA 2025: Ebeveynlerin Bilmesi Gerekenler' },
+            { href: '/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada', tag: 'Sonuçlar', title: 'PISA 2025: Türkiye Kaçıncı Sırada? 91 Ülkenin Tablosu' },
             { href: '/tr/blog/map-testi-nedir', tag: 'Rehber', title: 'MAP Testi Nedir? RIT Puanı ve PISA ile Karşılaştırma' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
@@ -3313,7 +3433,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Somut bir örnek: İstanbul'daki seçkin bir özel okulda tüm derslerden A alan bir öğrenci, uluslararası standartlaştırılmış bir değerlendirmede matematikten ilk %40'a girebilir. Aynı şehirde tüm derslerden B/C alan başka bir öğrenci ise sözel akıl yürütmede ilk %10'da yer alabilir. Okul notu bu farkı göstermez; standartlaştırılmış puan gösterir.
         </p>
         <Callout>
-          <strong className="text-indigo-900">Araştırma bulgusu:</strong> PISA 2025 verileri, yüksek okul notları ile PISA performansı arasındaki korelasyonun ülkeden ülkeye önemli ölçüde farklılaştığını göstermektedir. Türkiye dahil birçok ülkede okul notu enflasyonu — gerçek öğrenme düzeyi artmadan notların yükselmesi — belgelenmiş bir olgudur.
+          <strong className="text-indigo-900">Neden önemli?</strong> Türkiye, PISA 2025&apos;te okullar arasındaki farkların toplam başarı farkının en az yarısını açıkladığı 10 ülkeden biri. Aynı not, iki farklı okulda çok farklı düzeylere karşılık gelebilir.
         </Callout>
       </section>
 
@@ -3359,7 +3479,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Sonuçlar Nasıl Yorumlanır?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry puanı, 100 ortalama ve 15 standart sapmalı bir ölçekte sunulur — PISA, CAT4 ve MAP ile aynı format. Bu ne anlama gelir?
+          Eduentry puanı, 100 ortalama ve 15 standart sapmalı bir ölçekte sunulur — CAT4 ile aynı format. Bu ne anlama gelir?
         </p>
         <ul className="space-y-4 mb-6">
           <Bullet><strong>85-115 arası puan:</strong> Uluslararası ortalama bandı (yaklaşık %68'lik çocuk bu aralıkta yer alır).</Bullet>
@@ -3379,7 +3499,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">İlgili Rehberler</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {[
-            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? 2025 Sonuçları, Türkiye Sıralaması ve Hazırlık Rehberi' },
+            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? Açılımı, Türkiye Sonuçları ve LGS Farkı' },
             { href: '/tr/blog/cocugunuz-dunyada-nerede-duruyor', tag: 'Kıyaslama', title: 'Çocuğunuz Dünyada Nerede? PISA 2025 Uluslararası Kıyaslama' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
@@ -3970,188 +4090,6 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
-  'pisa-nedir-is-hayatini-sekillendiren-sinav': (
-    <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        Yirmi yılı aşkın süredir öğrencilerle çalışıyorum. Bu sürede bir şeyi fark ettim: aileler çocuklarının okul notlarını yakından takip ediyor, ama çocuklarının gerçek dünyaya ne kadar hazır olduğunu nadiren biliyor. İşte PISA tam bu boşluğu doldurmak için tasarlanmış — ve sonuçları her zaman rahatlatıcı değil.
-      </p>
-      <p className="text-gray-700 leading-relaxed">
-        Bu yazıyı bir istatistik raporu olarak yazmıyorum. Sizi endişelendirmek için de değil. Ama bir eğitmen olarak dürüst olmak zorundayım: PISA&#39;nın ölçtüğü şeyler ile çocuklarımızın hayata çıktığındaki gerçek hazırlık düzeyi arasında hâlâ önemli bir mesafe var. Bu mesafeyi görmek, kapatmanın ilk adımı.
-      </p>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Nedir?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA, İngilizce açılımıyla <em>Programme for International Student Assessment</em> — Uluslararası Öğrenci Değerlendirme Programı. OECD (Ekonomik İşbirliği ve Kalkınma Örgütü) tarafından her üç yılda bir düzenlenen bu değerlendirme, 91 ülkede yaklaşık 690.000 öğrenciyi aynı metodoloji ile ölçüyor. Katılımcılar 15 yaşındaki öğrenciler — lise döneminin tam ortasındaki gençler.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA&#39;yı sıradan bir sınavdan ayıran şey şu: öğrencileri ne bildikleri için değil, bildiklerini gerçek yaşam sorunlarına uygulayıp uygulayamadıkları için değerlendiriyor. Bir matematik sorusu sormak yerine, bir alışveriş listesini en verimli şekilde nasıl planlayacağınızı soruyor. Bir fen bilgisi sorusu sormak yerine, bir gazete haberindeki bilimsel iddiayı nasıl değerlendireceğinizi soruyor. PISA 2025&#39;ten itibaren hesaplamalı problem çözme de tabloya eklendi — dijital çağda giderek daha kritik bir yetkinlik.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye ilk kez 2003 yılında PISA&#39;ya katıldı. O tarihten bu yana her döngüde ülkenin eğitim sistemindeki ilerleme veya gerileme net biçimde görünür hale geliyor.
-        </p>
-        <Callout>
-          <strong className="text-indigo-900">Önemli not:</strong> PISA bir sıralama yarışması değil. Hiçbir öğrenci bireysel olarak PISA&#39;ya girmez; sınav, ulusal eğitim sistemlerini değerlendirmek için tasarlanmış temsili bir örnekleme dayanır. Ama bu, sonuçların bireysel çocuklar için önemsiz olduğu anlamına gelmiyor — tam tersine.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2025 Nedir? Türkiye Ne Elde Etti?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2025, 91 ülkedeki öğrencilerin 2024–2025 öğretim yılında katıldığı en güncel değerlendirme döngüsüdür. Sonuçlar 2026 yılında kamuoyuyla paylaşıldı. Türkiye açısından haberler genel olarak iyi — ve bunu içtenlikle söylüyorum.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye, PISA 2025&#39;te matematik, okuma ve fen bilimlerinin <strong>üçünde birden 2022 döngüsüne kıyasla ilerleme kaydetti</strong>. Bu başarıyı gösteren az sayıda ülkeden biri. Okuma ve fen bilimlerinde OECD ortalamasının üzerine çıktı; matematikte de OECD ortalamasına yakın bir konuma geldi. Minimum yeterlilik düzeyi olan Seviye 2&#39;nin üzerindeki öğrenci oranı da artış gösterdi: fen bilimlerinde öğrencilerin yüzde seksen biri bu eşiği aştı — OECD ortalamasının yedi puan üzerinde.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          2015&#39;ten bu yana bakıldığında tablo daha da etkileyici: matematikte düşük performanslı öğrenci oranı 16 puan, okumada 16 puan, fen bilimlerinde ise 25 puan azaldı. Bu, on yıllık gerçek bir sistemik ilerleme.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Peki neden hâlâ kaygı duyuyorum? Çünkü bu tablo, bütün resmi göstermiyor.
-        </p>
-        <ul className="space-y-4 mb-6">
-          <Check><strong>Fen bilimleri</strong> — Öğrencilerin %81&#39;i Seviye 2 veya üzerinde. OECD ortalaması: %74. İyi haber.</Check>
-          <Check><strong>Okuma</strong> — Öğrencilerin %76&#39;sı Seviye 2 veya üzerinde. OECD ortalaması: %69. İyi haber.</Check>
-          <Check><strong>Matematik</strong> — Öğrencilerin %64&#39;ü Seviye 2 veya üzerinde. OECD ortalaması: %65. Neredeyse eşit — ama bu, her üç öğrenciden birinin hâlâ minimum düzeyin altında olduğu anlamına geliyor.</Check>
-          <Bullet><strong>Hesaplamalı problem çözme</strong> — OECD ortalamasının <em>altında</em>. Dijital ekonomi için en kritik alan burada zayıf.</Bullet>
-          <Bullet><strong>Üst performanslılar</strong> — Seviye 5 veya 6&#39;ya ulaşan öğrenci oranı fen ve matematikte yalnızca %7–8. Uluslararası rekabette öne çıkabilecek öğrenci havuzu henüz yeterince geniş değil.</Bullet>
-        </ul>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2026 Nedir? Bu Sorunun Cevabı Sizi Şaşırtabilir</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bana sık sık &quot;PISA 2026 sonuçları ne zaman açıklanacak?&quot; diye soruyorlar. Anlayışla karşılıyorum — çünkü PISA 2025&#39;in sonuçları 2026 yılında yayımlandı. Bu zaman farkı doğal bir kafa karışıklığı yaratıyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Gerçek şu: <strong>PISA 2026 diye bir değerlendirme yoktur.</strong> PISA üç yılda bir yapılır. Sıradaki döngüler: PISA 2022, PISA 2025, PISA 2028. 2026 yılında kamuoyuyla paylaşılan sonuçlar, 2025&#39;te yapılan sınava aittir. Dolayısıyla bu yıl &quot;PISA 2026 sonuçları&quot; arayanlar aslında PISA 2025 verilerine ulaşmaya çalışıyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bir sonraki değerlendirme PISA 2028 olacak. Sonuçları ise 2029 yılında açıklanacak. Bugün lise öğrencisi olan bir çocuk bu döngüde artık değerlendirme dışında kalacak — şu anki hazırlık penceresinin kapanmadan önce kullanılması gereken nedenlerinden biri bu.
-        </p>
-      </section>
-
-      <section>
-      <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">PISA'nın ölçtüğü becerileri iş hayatında kanıtla</p>
-          <p className="text-sm text-gray-600">Analitik düşünme ve problem çözme — staj değerlendirmemiz aynı becerileri iş yeri bağlamında ölçer.</p>
-        </div>
-        <Link href="https://eduentry.ai/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
-          Ücretsiz başla
-        </Link>
-      </div>
-
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA Başarısı İş Hayatında Başarıdır — Ama Nasıl?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bu iddiayı duyduğunuzda belki &quot;abartıyor&quot; diye düşündünüz. Haklısınız — doğrudan bir nedensellik yok. PISA&#39;da yüksek puan almak, otomatik olarak iyi bir kariyer garantisi vermiyor. Ama bağlantı, düşündüğünüzden çok daha derine gidiyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA&#39;nın ölçtüğü şeye yakından bakın: <em>bilgiyi gerçek yaşam bağlamına uygulama, karmaşık metinleri anlama ve yorumlama, problem çözme süreçlerini planlama.</em> Şimdi modern işverenlerin aradığı yetkinliklere bakın: analitik düşünme, karmaşık bilgiyi işleme, belirsiz koşullarda karar alma. İkisi aynı liste.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          OECD&#39;nin uzun vadeli araştırmaları tutarlı biçimde gösteriyor: PISA puanları yüksek olan ülkelerde bireysel gelir seviyeleri, üretkenlik ve iş piyasasına entegrasyon oranları da daha yüksek. Bu bir korelasyon — ama boşuna değil. PISA&#39;nın ölçtüğü yetkinlikler, iş hayatının gerçekten talep ettiği yetkinliklerle örtüşüyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA Seviye 2 — minimum yeterlilik eşiği — şunu tanımlar: öğrenci, &quot;basit bir durumu matematiksel olarak nasıl temsil edebileceğini doğrudan talimat almadan yorumlayabilir ve tanıyabilir.&quot; Bu tanımı okuyunca aklıma hep şu geliyor: bir bütçe hesabı yapacak, bir raporu okuyup karar verecek, bir müşteriyle iletişim kuracak bir genç için bu minimum bile yetmez. İş hayatı Seviye 2&#39;yi çok hızlı aşıyor.
-        </p>
-        <Callout>
-          <strong className="text-indigo-900">Eğitmen notu:</strong> PISA&#39;nın hesaplamalı problem çözme alanını 2025&#39;te tabloya eklemesi tesadüf değil. Yapay zekanın iş süreçlerine entegre olduğu bir dünyada, algoritmik düşünme ve dijital problem çözme artık temel okuryazarlık kapsamına girdi. Türkiye&#39;nin bu alanda OECD ortalamasının altında kalması, gelecek 10 yılın iş piyasası açısından en kritik endişe noktası.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Beni Asıl Kaygılandıran: Sayıların Arkasındaki Tutumlar</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bir öğrencinin tutumu, puanından çok daha fazla şeyi anlatır. PISA 2025, Türkiye&#39;deki öğrencilerin tutumlarına ilişkin bazı bulgular da paylaştı — ve bu bulgular, puanlardan daha dikkat gerektiriyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Güzel olan: Türk öğrencilerin yüzde altmış sekizi zorlu bir çalışmayla karşılaştığında ek çaba harcadığını belirtiyor. Bu oran OECD ortalamasının sekiz puan üzerinde. Öğrencilerimiz motive — bu gerçek ve değerli.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Kaygı verici olan: Öğrencilerin yüzde yirmi sekizi &quot;okul beni yetişkin hayata hazırlamak için pek az şey yaptı&quot; ifadesine katıldığını söylüyor. OECD ortalaması yüzde yirmi dört. Türkiye bu oranın dört puan üzerinde.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bunu somutlaştırayım: her dört öğrenciden biri, geçirdiği yıllar sonunda okulun kendisini hayata hazırlamadığını hissediyor. Bu hem bir tutum sorunu hem de bir sistem sinyali. Ve bu his yanlış değil — çünkü PISA&#39;nın ölçtüğü yetkinlikler ile günlük okul deneyimi arasında gerçek bir boşluk var.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          İş hayatı bu boşluğu tolere etmiyor. Bir öğrenci ne kadar iyi not alırsa alsın, bilgiyi gerçek problemlere uygulama pratiği yapmamışsa, mülakatlarda ve ilk iş yıllarında bu eksiklik kendini gösteriyor.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuğunuz PISA&#39;ya Girmiş Olsaydı Dünya Sıralamasında Nerede Olurdu?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA bireysel öğrencileri sınavdan geçirmez — ulusal düzeyde seçilen temsili bir örnekle çalışır. Yani çocuğunuzun &quot;PISA puanı&quot; hiçbir zaman resmi olarak hesaplanmaz. Ama şu soruyu sormak mümkün: <em>eğer girmiş olsaydı, 91 ülkedeki 690.000 yaşıt arasında nerede dururdu?</em>
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bu soruyu cevaplamak için bir çocuğun PISA ile aynı metodolojiye — Madde Tepki Teorisi (IRT) — dayanan bir değerlendirmeden geçmesi gerekir. IRT, soruları öğrencinin verdiği yanıtlara göre anlık olarak ayarlayan uyarlanabilir bir ölçüm sistemidir. PISA&#39;nın bu yöntemi tercih etmesinin nedeni, hem çok zayıf hem de çok güçlü öğrencileri aynı ölçekte doğru biçimde konumlandırabilmesidir.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry&#39;nin akademik değerlendirmesi tam olarak bu metodoloji üzerine kurulu. 6–17 yaş arası çocuklara matematik, sözel akıl yürütme, sayısal akıl yürütme ve İngilizce alanlarında uyarlanabilir sorular yöneltiyor; sonuçta PISA ile aynı uluslararası ölçeğe hizalanmış standartlaştırılmış bir puan üretiyor. Bu puan, çocuğunuzun kendi okul içindeki konumunu değil — küresel dağılımdaki yerini gösteriyor.
-        </p>
-        <Callout color="emerald">
-          <strong className="text-emerald-900">Ölçeği okumak:</strong> Puan 100 ise uluslararası ortalama. 115, yaklaşık küresel ilk %16. 130, yaklaşık ilk %2. Türkiye&#39;deki bir öğrenci okulunda &quot;iyi&quot; olabilir ama uluslararası ölçekte gerçekte nerede durduğunu ancak bu tür kalibre edilmiş bir değerlendirmeyle öğrenebilir.
-        </Callout>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bence her ebeveynin bu soruyu en az bir kez sormaya hakkı var. Not karnesi okulun içine bakıyor; bu değerlendirme dışarıya — dünyaya — bakıyor. Ve iki tablo her zaman aynı hikayeyi anlatmıyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Değerlendirme bir saatten kısa sürüyor, tamamen ücretsiz ve herhangi bir kayıt olmadan başlatılabiliyor. Sonuçlar anında görüntüleniyor; dört alan için ayrı alt puanlar ve küresel yüzdelik dilim karşılaştırması içeriyor.
-        </p>
-        <div className="mt-6 mb-2">
-          <a
-            href="/tr#akademik"
-            className="inline-flex items-center gap-2 bg-[#4F46E5] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#4338CA] transition-colors"
-          >
-            Çocuğunuzun dünya sıralamasını öğrenin — ücretsiz
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
-          </a>
-        </div>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA&#39;nın Ölçtüğünü Gerçek Hayatta Geliştirmenin Yolu</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Ailelere her zaman şunu söylerim: PISA&#39;ya hazırlanmak için PISA kitabı çözmek gerekmez. PISA&#39;nın ölçtüğü yetkinlikler — bilgiyi bağlama uygulama, kritik okuma, problem çözme süreci — ancak gerçek bağlamlarda gelişir. Ve bu bağlamların en güçlüsü iş deneyimidir.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bir lise öğrencisi gerçek bir ortamda çalışırken ne oluyor? Belirsiz talimatlarla başa çıkmayı öğreniyor — PISA&#39;nın ölçtüğü problem çözme sürecinin tam kendisi. Bir rapor yazıyor, bir sunum yapıyor — okuma ve iletişim yetkinliği pratikte gelişiyor. Rakamları anlıyor, kararların hesabını tutuyor — matematiksel akıl yürütme sınıftan çok daha anlamlı bir bağlam kazanıyor.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bu yüzden PISA başarısı ile iş hayatı başarısı arasındaki bağ şu: ikisi de aynı temel yetkinlikleri gerektiriyor. Ve bu yetkinlikleri en etkili biçimde geliştiren ortam, gerçek işin içinde olmak.
-        </p>
-        <ul className="space-y-4 mb-6">
-          <Bullet><strong>Okuma anlama</strong> — Müşteri e-postasını doğru yorumlamak, bir raporu özetlemek. Sınıfta öğretilir, iş yerinde pekişir.</Bullet>
-          <Bullet><strong>Matematiksel akıl yürütme</strong> — Bütçe hesabı, veri yorumlama, maliyet analizi. Rakamların anlam kazandığı yer iş hayatıdır.</Bullet>
-          <Bullet><strong>Problem çözme</strong> — Beklenmedik durumla başa çıkma, alternatif üretme. Bunun pratiği ancak gerçek sonuçların olduğu ortamlarda yapılır.</Bullet>
-          <Bullet><strong>Hesaplamalı düşünme</strong> — Veri okuma, süreç tasarlama, dijital araçları anlama. Türkiye&#39;nin OECD ortalamasının altında kaldığı bu alan, iş dünyasının en hızlı büyüyen talebi.</Bullet>
-        </ul>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye&#39;nin PISA 2025&#39;teki ilerlemesi gerçek ve övünülecek. Ama yüksek not alan öğrencilerimizin bir kısmı, bu notları gerçek dünya bağlamında henüz test etmemiş. İş hayatına geçişte öğrencilerin en çok zorlandığı nokta bu: sınıftaki başarı ile çalışma hayatının talepleri arasındaki köprüyü kuramamak.
-        </p>
-        <Callout color="emerald">
-          <strong className="text-emerald-900">Pratik öneri:</strong> PISA&#39;nın ölçtüğü yetkinlikleri geliştirmenin en doğal yolu, lise döneminde yapılandırılmış bir iş deneyimi veya staj programına katılmaktır. Bu hem sınıf bilgisini bağlama oturttur, hem de PISA&#39;nın ölçmekte güçlük çektiği tutum ve iş yeri yetkinliklerini gerçek koşullarda geliştirir.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Son Söz: Rakamlar Soğuk, Ama Anlattıkları Gerçek</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          PISA verilerini her okuduğumda şunu hatırlıyorum: bu yüzdeler soğuk rakamlar değil. Her yüzde birinin arkasında yüz binlerce öğrenci var. Ve bu öğrencilerin her biri, bir gün iş başvurusu yapacak, bir mülakatta kendini anlatmaya çalışacak, kariyer seçimleri yapacak.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye PISA 2025&#39;te gerçekten ilerledi. Bu çabayı küçümsemek haksızlık olur. Ama ilerlemenin sürmesi için öğrencilerin okuldaki başarıyı gerçek dünya bağlamına taşıması gerekiyor. Sınıf notu ile işe hazırlık arasındaki köprüyü kurmak, ne devletin ne de okulun tek başına yapabileceği bir şey. Bu köprüyü inşa eden — çoğunlukla — aile desteği ve erken iş deneyimidir.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          Çocuğunuz hâlâ lise dönemindeyse, bu pencere açık. PISA 2028&#39;e hazırlık teorik değil; pratik, gerçek ve ulaşılabilir. Nereden başlayacağınızı bilmiyorsanız, aşağıdaki değerlendirme iyi bir başlangıç noktası.
-        </p>
-      </section>
-    </>
-  ),
-
   'international-internship-programs-tr': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
@@ -4486,7 +4424,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid sm:grid-cols-2 gap-4">
           {[
             { href: '/tr/blog/cocugunuz-dunyada-nerede-duruyor', tag: 'Rehber', title: 'Çocuğunuz Dünya Genelinde Nerede Duruyor? Uluslararası Akademik Kıyaslama' },
-            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? 2025 Sonuçları, Türkiye Sıralaması ve Hazırlık Rehberi' },
+            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? Açılımı, Türkiye Sonuçları ve LGS Farkı' },
             { href: '/tr/blog/a-level-programlari-nedir', tag: 'Rehber', title: 'A Level Programları Nedir? İngiltere\'de Lise Son Sınıf ve Üniversite Hazırlık Rehberi' },
             { href: '/tr/blog/cocugunuzun-akademik-seviyesi-nasil-olculur', tag: 'Rehber', title: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür?' },
           ].map((link) => (
@@ -4722,7 +4660,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">İlgili Rehberler</h2>
         <div className="grid sm:grid-cols-3 gap-4">
           {[
-            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? 2025 Sonuçları, Türkiye Sıralaması ve Hazırlık Rehberi' },
+            { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'Rehber', title: 'PISA Nedir? Açılımı, Türkiye Sonuçları ve LGS Farkı' },
             { href: '/tr/blog/cocugunuz-dunyada-nerede-duruyor', tag: 'Rehber', title: 'Çocuğunuz Dünya Genelinde Nerede Duruyor? Uluslararası Akademik Kıyaslama' },
             { href: '/tr/blog/cocugunuzun-akademik-seviyesi-nasil-olculur', tag: 'Rehber', title: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür?' },
           ].map((link) => (
@@ -5093,7 +5031,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          <Link href="/tr/blog/pisa-2025-kuresel-egitim-krizi-ebeveynlerin-bilmesi-gerekenler" className="text-indigo-600 hover:underline">PISA 2025 verilerine göre</Link>, bilişsel potansiyel açısından üst %10&apos;da olan çocukların yalnızca %34&apos;ü bu potansiyeli okul değerlendirmelerinde tam olarak yansıtabiliyor. Standart bir bilişsel test olmadan gerçek potansiyel görünmez kalır.
+          <Link href="/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada" className="text-indigo-600 hover:underline">PISA 2025 sonuçları</Link> ülkelerin ortalamasını gösterir, tek tek çocukları değil. Çocuğunuzun akıl yürütme becerisini görmek için bireysel ve standart bir teste ihtiyaç vardır.
         </p>
       </section>
 
@@ -5220,7 +5158,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Cattell-Horn-Carroll (CHC) modeli — bilişsel bilimdeki en ampirik güçlü çerçeve — iki temel farklı zekâ türünü birbirinden ayırır. <strong>Kristalize zekâ (Gc)</strong>, birikmiş bilgidir: kelime dağarcığı, olgular, prosedürler — okulda öğrendiğiniz ve sınavlarda yeniden ürettiğiniz içerik. <strong>Akıcı zekâ (Gf)</strong>, muhakeme yeteneğidir: örüntüleri belirleme, mantıksal zincirler kurma ve daha önce hiç karşılaşmadığınız problemleri çözme kapasitesi.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Okul sınavları, tasarım gereği, neredeyse yalnızca Gc&apos;yi test eder. Bir çocuğun Gf&apos;si — ham muhakeme motoru — not sistemine büyük ölçüde görünmezdir. OECD PISA verileri, gelişmiş ülkelerdeki öğrencilerin yüzde 15-20&apos;sinde okul performansı ile ölçülen bilişsel yetenek arasında önemli bir uçurum olduğunu göstermektedir. Daha spesifik olarak, akıcı muhakemede üst çeyrekte yer alan ama okul notlarının alt yarısında olan öğrenciler tüm öğrencilerin yüzde 12-18&apos;ini oluşturur.
+          Okul sınavları, tasarım gereği, neredeyse yalnızca Gc&apos;yi test eder. Bir çocuğun Gf&apos;si — ham muhakeme motoru — not sistemine büyük ölçüde görünmezdir. Bu yüzden akıcı muhakemesi güçlü bir çocuğun okul notları ortalama kalabilir.
         </p>
       </section>
 
@@ -5509,7 +5447,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">2026 Küresel Performans Kıyaslamaları</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>2026 küresel akademik kıyaslama eşikleri şöyledir: İngiltere gramer okulu girişi için SAS 115+ (84. yüzdelik); OECD PISA ortalaması 472–476, Singapur 575 ile lider; rekabetçi Dijital SAT puanı 1480+; elit üniversiteler için IB Diploma 45 üzerinden 40+ puan.</strong> Bu eşikler, okulların ve kabul komisyonlarının seçici başvuruları değerlendirirken kullandığı ölçütlerdir.
+          <strong>2026 küresel akademik kıyaslama eşikleri şöyledir: İngiltere gramer okulu girişi için SAS 115+ (84. yüzdelik); PISA 2025 matematikte OECD ortalaması 463, Singapur 563; rekabetçi Dijital SAT puanı 1480+; elit üniversiteler için IB Diploma 45 üzerinden 40+ puan.</strong> Bu eşikler, okulların ve kabul komisyonlarının seçici başvuruları değerlendirirken kullandığı ölçütlerdir.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Öğrenci gelişimini doğru değerlendirmek için eğitim danışmanları, ham puanları standartlaştırılmış metriklere dönüştürür. Aşağıdaki kıyaslama değerleri, her sistemde rekabetçi başvuranları genel nüfustan ayıran performans eşiklerini temsil etmektedir.
@@ -5519,7 +5457,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <strong>11+ Sözel Akıl Yürütme Trendi (2026):</strong> Rekabetçi İngiltere ve uluslararası gramer okulu yollarında, temel Standartlaştırılmış Yaş Puanı (SAS) 100&#39;de sabitlenmiştir. En üst düzey seçici yerleştirme genellikle 115–121 arasında bir SAS eşiği gerektirmektedir. Londra&#39;nın en fazla başvuru alan okulları (QE Boys ve Henrietta Barnett) için rekabetçi puanlar 127–132 arasında seyretmektedir.
           </Bullet>
           <Bullet>
-            <strong>Küresel Matematik Yetkinliği (PISA/TIMSS 2026):</strong> Singapur, Hong Kong ve Estonya gibi lider ülkeler 540–575 matematik ölçeği puanı alırken OECD medyanı 472&#39;dir. İngiltere ortalaması yaklaşık 495–510&#39;dur. Uluslararası okullara veya burs programlarına hedefleyen öğrencilerin ulusal kohortlarına göre 90. yüzdeliğin üzerinde olması beklenmektedir.
+            <strong>Küresel Matematik Yetkinliği (PISA/TIMSS 2026):</strong> PISA 2025 matematikte Singapur 563, Hong Kong 522, Estonya 508 puan alırken OECD ortalaması 463&#39;tür. Birleşik Krallık ortalaması 488, Türkiye 462&#39;dir. Uluslararası okullara veya burs programlarına hedefleyen öğrencilerin ulusal kohortlarına göre 90. yüzdeliğin üzerinde olması beklenmektedir.
           </Bullet>
           <Bullet>
             <strong>Üniversite Öncesi Geçiş (Dijital SAT):</strong> ABD üniversite giriş çerçevelerinin dijitalleşmesinin ardından, küresel başvuranların en iyi yüzde 10&#39;u için medyan puan 1480+&#39;a yerleşmiştir. Çok Aşamalı Test&#39;e (MST) geçiş, birinci modüldeki doğruluk oranının önemini artırmıştır.
@@ -5604,7 +5542,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Referanslar</h2>
         <ul className="space-y-2 text-sm text-gray-600">
-          <li>OECD — PISA 2022 Matematik, Okuma ve Fen Bilimlerinde Uluslararası Sonuçlar.</li>
+          <li>OECD — PISA 2025 Sonuçları (Cilt I), Eylül 2026.</li>
           <li>IEA — TIMSS 2023 Matematik ve Fen Bilimlerinde Uluslararası Sonuçlar.</li>
           <li>College Board — Dijital SAT Performans Metrikleri ve Kohort Ölçekleme Raporu 2025–2026.</li>
           <li>GL Assessment — Standartlaştırılmış Yaş Puanı Hesaplama Teknik Kılavuzu (2025 baskısı).</li>
@@ -7660,8 +7598,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <tbody>
               <tr><td className="border border-gray-200 px-4 py-2">Amaç</td><td className="border border-gray-200 px-4 py-2">Bireysel büyüme takibi</td><td className="border border-gray-200 px-4 py-2">Ülke karşılaştırması</td><td className="border border-gray-200 px-4 py-2">Bilişsel potansiyel</td></tr>
               <tr className="bg-gray-50"><td className="border border-gray-200 px-4 py-2">Yaş</td><td className="border border-gray-200 px-4 py-2">K–12</td><td className="border border-gray-200 px-4 py-2">15 yaş</td><td className="border border-gray-200 px-4 py-2">6–17 yaş</td></tr>
-              <tr><td className="border border-gray-200 px-4 py-2">Uygulama sıklığı</td><td className="border border-gray-200 px-4 py-2">Yılda 2–3 kez</td><td className="border border-gray-200 px-4 py-2">3 yılda bir</td><td className="border border-gray-200 px-4 py-2">Okul kararı</td></tr>
-              <tr className="bg-gray-50"><td className="border border-gray-200 px-4 py-2">Puan tipi</td><td className="border border-gray-200 px-4 py-2">RIT (100–300)</td><td className="border border-gray-200 px-4 py-2">Yüzdelik dilim</td><td className="border border-gray-200 px-4 py-2">Standard age score</td></tr>
+              <tr><td className="border border-gray-200 px-4 py-2">Uygulama sıklığı</td><td className="border border-gray-200 px-4 py-2">Yılda 2–3 kez</td><td className="border border-gray-200 px-4 py-2">4 yılda bir (sıradaki 2029)</td><td className="border border-gray-200 px-4 py-2">Okul kararı</td></tr>
+              <tr className="bg-gray-50"><td className="border border-gray-200 px-4 py-2">Puan tipi</td><td className="border border-gray-200 px-4 py-2">RIT (100–300)</td><td className="border border-gray-200 px-4 py-2">Ülke ortalaması (OECD 2025: 463 mat.)</td><td className="border border-gray-200 px-4 py-2">Standard age score</td></tr>
               <tr><td className="border border-gray-200 px-4 py-2">Erişim</td><td className="border border-gray-200 px-4 py-2">Okul lisansı</td><td className="border border-gray-200 px-4 py-2">Seçilen okullar</td><td className="border border-gray-200 px-4 py-2">Okul lisansı</td></tr>
             </tbody>
           </table>
@@ -7699,7 +7637,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
 
       <section className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
         {[
-          { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'PISA', title: 'PISA Nedir? 2026 Güncel Rehber' },
+          { href: '/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir', tag: 'PISA', title: 'PISA Nedir? Açılımı, Türkiye Sonuçları ve LGS Farkı' },
           { href: '/tr/blog/cocugunuzun-akademik-seviyesi-nasil-olculur', tag: 'Değerlendirme', title: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür?' },
           { href: '/tr/blog/cocugunuzun-guclu-zayif-yonleri-liseye-hazirlik', tag: 'Rehber', title: 'Çocuğun Güçlü ve Zayıf Yönleri Nasıl Belirlenir?' },
           { href: '/tr/akademik-degerlendirme', tag: 'Değerlendirme', title: 'Ücretsiz Adaptif Değerlendirme — PISA & MAP Uyumlu' },
@@ -8256,9 +8194,9 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA ve Uluslararası Bağlam</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
           MAP yalnızca ABD normlarına dayanır. Türk kökenli aileler veya çocuklarını uluslararası
-          standartlara göre ölçmek isteyenler için PISA 2022 verileri daha geniş bir bağlam sunar.
-          Türkiye&apos;nin PISA 2022 Matematik puanı 453 (OECD ortalaması 472), Okuma puanı ise
-          479&apos;dur (OECD ortalaması 476). Bu bağlamda &ldquo;sınıf düzeyinde&rdquo; olmak,
+          standartlara göre ölçmek isteyenler için PISA 2025 verileri daha geniş bir bağlam sunar.
+          Türkiye&apos;nin PISA 2025 Matematik puanı 462 (OECD ortalaması 463), Okuma puanı ise
+          472&apos;dir (OECD ortalaması 461). Bu bağlamda &ldquo;sınıf düzeyinde&rdquo; olmak,
           hangi ülkenin normlarına göre ölçüldüğüne bağlı olarak farklı anlamlar taşıyabilir.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
@@ -8326,8 +8264,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         hikâye daha vardır.
       </p>
       <Callout>
-        <strong>Temel bulgu:</strong> ABD, PISA 2022 Matematik&apos;te OECD ülkeleri arasında 26.
-        sıradadır — OECD ortalamasının 7 puan altında. Türkiye ise 453 puanla ortalamanın altında.
+        <strong>Temel bulgu:</strong> ABD, PISA 2025 Matematik&apos;te 463 puanla OECD ortalamasında ve OECD ülkeleri arasında
+        22. sırada; Türkiye 462 puanla hemen ardından 23. sırada.
         ABD 90. yüzdelik dilimindeki bir öğrenci küresel ölçekte yaklaşık 75. yüzdelik dilime
         karşılık gelir.
       </Callout>
@@ -8349,10 +8287,10 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2022: ABD ve Türkiye Küresel Tablosu</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2025: ABD ve Türkiye Küresel Tablosu</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA 2022 en güncel uluslararası kıyaslamadır. 81 ülkeden 690.000 15 yaşındaki
-          öğrenci katılmıştır. İşte kritik ülkeler için Matematik puanları:
+          En güncel uluslararası kıyaslama PISA 2025&apos;tir. 91 ülke ve ekonomiden 760.000&apos;den fazla
+          15 yaşındaki öğrenci katılmıştır. İşte kritik ülkeler için Matematik puanları:
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
           <table className="w-full text-sm">
@@ -8365,15 +8303,15 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Singapur', '575', '+103'],
-                ['Japonya', '536', '+64'],
-                ['Güney Kore', '527', '+55'],
-                ['Kanada', '497', '+25'],
-                ['İngiltere', '489', '+17'],
-                ['Avustralya', '487', '+15'],
-                ['OECD Ortalaması', '472', '—'],
-                ['ABD', '465', '−7'],
-                ['Türkiye', '453', '−19'],
+                ['Singapur', '563', '+100'],
+                ['Japonya', '525', '+62'],
+                ['Güney Kore', '522', '+59'],
+                ['Birleşik Krallık', '488', '+25'],
+                ['Kanada', '485', '+22'],
+                ['Avustralya', '478', '+15'],
+                ['OECD Ortalaması', '463', '—'],
+                ['ABD', '463', '0'],
+                ['Türkiye', '462', '−1'],
               ].map((row) => (
                 <tr key={row[0]} className={`hover:bg-gray-50/50 ${row[0] === 'Türkiye' || row[0] === 'ABD' ? 'font-semibold bg-indigo-50/40' : ''}`}>
                   <td className="p-4 text-gray-900 text-xs">{row[0]}</td>
@@ -8385,10 +8323,9 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye&apos;nin PISA 2022 Matematik puanı 453, OECD ortalamasının (472) yaklaşık
-          bir yıllık öğrenime karşılık gelen 19 puan altındadır. Bu bağlam, Türk kökenli
-          aileler için özellikle önemlidir: hem ABD hem de Türkiye normlarının küresel
-          liderlerle arasında ciddi bir mesafe olduğunu gösterir.
+          Türkiye ile ABD matematikte neredeyse aynı düzeyde; ikisi de Singapur&apos;un yaklaşık 100 puan
+          gerisinde. OECD yaklaşık 20 puanı bir yıllık öğrenme kazanımına denk saydığından bu büyük bir
+          farktır. ABD normlarına göre ortalama görünen bir çocuk, küresel liderlerin epey gerisinde olabilir.
         </p>
       </section>
 
@@ -8458,7 +8395,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="space-y-4">
           {[
             ['MAP ABD dışında kullanılıyor mu?', 'MAP bazı uluslararası okullarda kullanılır, ancak normları yalnızca ABD öğrencileridir. Yüzdelik dilim sıralaması küresel bir sıralama değil, ABD ulusal akranlarına göre bir sıralamalardır.'],
-            ['Türkiye PISA 2022\'de Matematik\'te kaçıncı sıradadır?', 'Türkiye 453 puanla OECD ülkeleri arasında ortanın altında yer almaktadır. OECD ortalaması 472\'dir. Singapur 575 ile liderdir.'],
+            ['Türkiye PISA 2025\'te Matematik\'te kaçıncı sıradadır?', 'Türkiye 462 puanla 91 ülke ve ekonomi arasında 28., 38 OECD ülkesi arasında 23. sıradadır. OECD ortalaması 463\'tür.'],
             ['Çocuğum hangi MAP puanıyla uluslararası ölçekte rekabetçi sayılır?', `5. sınıf Matematik için ABD 95. yüzdelik dilimi (RIT ${mathRit(5, 95)}+) küresel ölçekte gerçek anlamda rekabetçidir. 90. yüzdelik dilim (RIT ${mathRit(5, 90)}) ise yaklaşık küresel 75. yüzdelik dilime karşılık gelir.`],
           ].map(([q, a]) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -9151,52 +9088,174 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-turkiye-sonuclari-kacinci-sirada': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        <strong>Türkiye PISA 2025 sonuçları:</strong> matematik 463 puan ile 81 ülke arasında yaklaşık 36. sırada (OECD ortalaması 472), okuma 479 puan ile OECD ortalamasının (476) üzerinde ve üst yarıda. Fen bilimlerinde ise 2022'ye göre iyileşme kaydeden az sayıdaki ülkeden biri. Tam ülke sıralaması, Türkiye'nin 2000'den bu yana seyri ve çocuğunuz için pratik çıkarımlar bu sayfada.
+        <strong>Türkiye, PISA 2025&apos;te matematikte 28., okumada 18., fen bilimlerinde 19. sırada yer aldı</strong> (91 ülke ve ekonomi arasında). Puanlar: matematik 462, okuma 472, fen 494. Türkiye okuma ve fende OECD ortalamasını ilk kez geçti; matematikte ortalamanın yalnızca 1 puan gerisinde kaldı. OECD sonuçları 8 Eylül 2026&apos;da açıkladı.
       </p>
 
-      <h2>PISA 2025 matematik sıralaması: ilk 20 ülke</h2>
-      <p>
-        PISA 2025 matematik sıralamasının üst dilimi Doğu Asya ülkelerine aittir. Singapur 575 puanla zirvede; onu Japonya (536), Güney Kore (524), Tayvan (~519) ve Çin Macau (~516) izliyor. Avrupa'dan İsviçre (~508), Estonya (~505) ve Hollanda (~500) ilk 10'a giriyor. OECD ortalaması 472, Türkiye 463, Suudi Arabistan 394.
-      </p>
-      <p>
-        Türkiye ile Singapur arasındaki 112 puanlık fark OECD'nin hesaplamalarına göre yaklaşık beş yıllık öğrenme avantajına karşılık gelir. Daha somut karşılaştırma: Türkiye İspanya (472) ve Fransa (475) ile aynı kümede yer alıyor; her ikisiyle aradaki fark 9–12 puan — istatistiksel olarak yakın.
-      </p>
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Türkiye&apos;nin PISA 2025 puanları ve sıralaması</h2>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-4">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                <th className="text-left p-3 font-semibold text-gray-700">Alan</th>
+                <th className="text-center p-3 font-semibold text-gray-700">2022 puanı</th>
+                <th className="text-center p-3 font-semibold text-gray-700">2025 puanı</th>
+                <th className="text-center p-3 font-semibold text-gray-700">OECD ort. 2025</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Genel sıra (2022 → 2025)</th>
+                <th className="text-center p-3 font-semibold text-gray-700">OECD içinde sıra</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['Matematik', '453', '462 (+9)', '463', '39 → 28', '23 / 38'],
+                ['Okuma', '456', '472 (+16)', '461', '36 → 18', '13 / 38'],
+                ['Fen bilimleri', '476', '494 (+18)', '482', '34 → 19', '14 / 38'],
+              ].map(([alan, ...cells]) => (
+                <tr key={alan}>
+                  <td className="p-3 font-semibold text-gray-900">{alan}</td>
+                  {cells.map((c, i) => (
+                    <td key={i} className={`p-3 text-center ${i === 1 ? 'font-semibold text-indigo-700' : 'text-gray-700'}`}>{c}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Aynı dönemde OECD ortalaması matematikte 9, okumada 15, fende 3 puan geriledi. Eğitim Reformu Girişimi&apos;nin değerlendirmesine göre Türkiye, 2022&apos;den 2025&apos;e üç alanda da anlamlı artış gösteren tek OECD ülkesi. Sıralamadaki yükselişin bir bölümü Türkiye&apos;nin ilerlemesinden, bir bölümü de diğer ülkelerin gerilemesinden kaynaklanıyor.
+        </p>
+        <Callout color="amber">
+          <strong>Sıralamayı okurken:</strong> Sıralar ortalama puana göre dizilir. Birkaç puanlık farklar istatistiksel olarak anlamlı olmayabilir; örneğin Türkiye&apos;nin matematik puanı (462) ile OECD ortalaması (463) pratikte aynı düzeydedir.
+        </Callout>
+      </section>
 
-      <h2>PISA 2025 okuma sıralaması: Türkiye nerede?</h2>
-      <p>
-        Okuma alanında Türkiye 479 puanla OECD ortalamasının (476) üzerine çıktı. Bu, matematik karnesinden farklı ve dikkat çekici bir tablo: Türkiye okumada 81 ülke arasında üst yarıda konumlanıyor. Okuma liderliği Singapur'da (~543); Japonya (~530), Güney Kore (~526) ve İrlanda (~520) onu takip ediyor. Almanya 480, Fransa 471, İngiltere 505.
-      </p>
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA 2025 ülke sıralaması: 91 ülkenin tam tablosu</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Tablo matematik puanına göre sıralıdır. Parantez içindeki sayılar ülkenin okuma ve fen sırasını gösterir.
+        </p>
+        <div className="overflow-auto max-h-[36rem] rounded-xl border border-gray-100 mb-3">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50 sticky top-0">
+              <tr>
+                <th className="text-left p-3 font-semibold text-gray-700">Sıra</th>
+                <th className="text-left p-3 font-semibold text-gray-700">Ülke / ekonomi</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Matematik</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Okuma</th>
+                <th className="text-center p-3 font-semibold text-gray-700">Fen</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {pisaSortedBy('math').map((c) => (
+                <tr key={c.name} className={c.name === 'Türkiye' ? 'bg-indigo-50 font-semibold' : ''}>
+                  <td className="p-3 text-gray-500">{pisaRank(c, 'math')}</td>
+                  <td className="p-3 text-gray-900">{c.tr}{c.caution ? '*' : ''}</td>
+                  <td className="p-3 text-center text-gray-900">{c.math}</td>
+                  <td className="p-3 text-center text-gray-700">{c.reading} ({pisaRank(c, 'reading')})</td>
+                  <td className="p-3 text-center text-gray-700">{c.science} ({pisaRank(c, 'science')})</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-gray-500 leading-relaxed">
+          OECD ortalaması: matematik {PISA_2025_OECD_AVERAGE.math}, okuma {PISA_2025_OECD_AVERAGE.reading}, fen {PISA_2025_OECD_AVERAGE.science}. * işaretli ülkeler PISA örneklem standartlarından birini veya birkaçını karşılamadı. Özbekistan&apos;ın yalnızca fen puanı (438) yayımlandığı için tabloda yer almaz. B-S-J-Z: Pekin, Şanghay, Jiangsu ve Zhejiang.
+        </p>
+      </section>
 
-      <h2>PISA 2025 fen bilimleri: Türkiye iyileşen 4 ülkeden biri</h2>
-      <p>
-        Fen bilimlerinde küresel tablo 2022'ye kıyasla çoğunlukla durağan ya da gerileme yönündeydi. Türkiye, İngiltere, Slovakya ve Kosta Rika ile birlikte iyileşme kaydeden az sayıdaki ülkeden biri oldu. Bu olumlu sinyal, matematik ve okumadaki görece durağanlığın aksine Türkiye eğitim sisteminde fen alanında gerçek bir kapasite artışının yaşandığına işaret ediyor olabilir; ya da örnekleme dönemi etkileri söz konusu olabilir. Resmi OECD raporu 2025 sonunda yayımlandığında kesin rakamlar netleşecek.
-      </p>
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Türkiye&apos;nin yıllara göre PISA puanları (2003–2025)</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Türkiye PISA&apos;ya ilk kez 2003&apos;te katıldı. 2015&apos;teki sert düşüşün ardından puanlar toparlandı ve 2025&apos;te matematik ile fende bugüne kadarki en yüksek değerlere ulaştı. Okumada en yüksek puan ise 475 ile hâlâ 2012&apos;ye ait.
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Yıl', 'Matematik', 'Okuma', 'Fen'].map((h) => (
+                  <th key={h} className="text-center p-3 font-semibold text-gray-700">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['2003', '423', '441', '–'],
+                ['2006', '424', '447', '424'],
+                ['2009', '445', '464', '454'],
+                ['2012', '448', '475', '463'],
+                ['2015', '420', '428', '425'],
+                ['2018', '454', '466', '468'],
+                ['2022', '453', '456', '476'],
+                ['2025', '462', '472', '494'],
+              ].map((row) => (
+                <tr key={row[0]} className={row[0] === '2025' ? 'bg-indigo-50 font-semibold' : ''}>
+                  {row.map((c, i) => <td key={i} className="p-3 text-center text-gray-800">{c}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-gray-500 leading-relaxed">
+          Fen ölçeği 2006&apos;da değiştiği için 2003 fen puanı sonraki yıllarla karşılaştırılamaz.
+        </p>
+      </section>
 
-      <h2>Türkiye'nin PISA'daki tarihsel yolculuğu (2000–2025)</h2>
-      <p>
-        Türkiye, PISA'nın ilk döngüsü olan 2000 yılında matematikte ~423 puanla katıldı — o dönemki OECD ortalamasının (~500) belirgin altında. 2003–2012 arasında istikrarlı bir yükseliş yaşandı; 2012'de Türkiye matematik puanını ~448'e taşıdı. 2015'ten 2018'e kadar süren bir duraklama döneminin ardından 2022 döngüsü Türkiye için güçlü bir toparlanma getirdi; hem matematik hem okumada 2018'e kıyasla iyileşme görüldü.
-      </p>
-      <p>
-        2025 verileri bu toparlanmanın sürdüğünü gösteriyor: matematikteki ~463 puan, Türkiye'nin tarihi en yüksek PISA puanlarından biri. OECD ortalamasının ~9 puan gerisinde olmak, 2003'teki ~70 puanlık açıkla kıyaslandığında köklü bir iyileşmeyi temsil ediyor.
-      </p>
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Kaç öğrenci temel düzeye ulaşıyor?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          PISA&apos;da 2. düzey, günlük hayatta gereken asgari yeterlik kabul edilir. Ortalama puandan daha somut bir gösterge olduğu için ebeveynler açısından da daha anlamlıdır:
+        </p>
+        <ul className="space-y-4 mb-6">
+          <Check><strong>Fen:</strong> Öğrencilerin %81&apos;i 2. düzey ve üzerinde (OECD %74).</Check>
+          <Check><strong>Okuma:</strong> %76 (OECD %69).</Check>
+          <Bullet><strong>Matematik:</strong> %64 (OECD %65). Yani her üç öğrenciden biri temel matematik düzeyinin altında.</Bullet>
+          <Bullet><strong>Hesaplamalı problem çözme:</strong> 2025&apos;te ilk kez ölçülen bu alanda Türkiye 473 puan aldı; OECD ortalaması 500. En belirgin eksik burada.</Bullet>
+        </ul>
+        <p className="text-gray-700 leading-relaxed">
+          Bir başka önemli nokta: Türkiye, okullar arasındaki farkların toplam başarı farkının en az yarısını açıkladığı 10 ülkeden biri. Çocuğunuzun hangi okula gittiği, çoğu OECD ülkesine göre daha belirleyici.
+        </p>
+      </section>
 
-      <h2>PISA nedir, neden önemli?</h2>
-      <p>
-        PISA (Programme for International Student Assessment — Uluslararası Öğrenci Değerlendirme Programı), OECD tarafından her üç yılda bir 15 yaşındaki öğrencilere uygulanan küresel bir değerlendirmedir. 91 ülkede gerçekleştirilir; matematik, okuma ve fen bilimlerini ölçer. 2025 döngüsüne hesaplamalı problem çözme de eklenmiştir.
-      </p>
-      <p>
-        PISA'yı önemli kılan şey, müfredat bilgisini değil <em>uygulama becerisini</em> ölçmesidir: öğrenciye gerçek yaşam bağlamında bir problem verilir ve bunu çözmesi beklenir. Bu nedenle PISA puanı, ulusal sınav başarısıyla her zaman örtüşmez; ancak uzun vadeli akademik ve mesleki potansiyelin güçlü bir öngörücüsü olarak kabul görür.
-      </p>
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Dünyada ne oldu? Matematik ve okumada en düşük ortalamalar</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          PISA 2025&apos;e 91 ülke ve ekonomiden 760.000&apos;den fazla öğrenci katıldı. OECD ortalaması 2015&apos;ten bu yana okumada 28, matematikte 22, fende 7 puan geriledi; matematik ve okumada PISA tarihinin en düşük düzeyine indi. OECD, yaklaşık 20 puanı bir yıllık öğrenme kazanımına denk sayıyor.
+        </p>
+        <ul className="space-y-4 mb-6">
+          <Bullet><strong>Fende yükselen OECD ülkeleri:</strong> 2022&apos;ye göre yalnızca Türkiye, Birleşik Krallık, Slovakya ve Kosta Rika.</Bullet>
+          <Bullet><strong>Aceleci okuma:</strong> Metni hızla geçip yanlış yanıt verme oranı 2018&apos;den 2025&apos;e neredeyse ikiye katlanarak %9&apos;a çıktı. Uzun metin gerektiren sorularda düşüş daha belirgin.</Bullet>
+          <Bullet><strong>Dijital dikkat dağınıklığı:</strong> Öğrencilerin dörtte birinden fazlası, fen derslerinin çoğunda sınıf arkadaşlarının dijital cihazlarla dikkatinin dağıldığını söylüyor.</Bullet>
+        </ul>
+        <h3 className="text-lg font-bold text-gray-900 mb-3">Yapay zekâ ödevde zararlı mı?</h3>
+        <p className="text-gray-700 leading-relaxed">
+          Metin özetletmek, ön araştırma yaptırmak veya ödev taslağı yazdırmak için yapay zekâ kullanan öğrenciler, kullanmayanlardan fen testinde ortalama 20 puan kadar düşük aldı. OECD bunun neden-sonuç ilişkisi olmadığını özellikle vurguluyor: zorlanan öğrenciler yapay zekâya daha çok başvuruyor olabilir. Yapay zekâyı haftada bir iki kez <em>öğrenmek için</em> kullananlar ise hiç kullanmayanlarla benzer puan aldı. Türkiye, yapay zekâya düzenli olarak ödev taslağı yazdıran öğrenci oranının %40&apos;ı geçtiği ülkelerden biri.
+        </p>
+      </section>
 
-      <h2>PISA puanı ile LGS ve YKS: fark nedir?</h2>
-      <p>
-        LGS ve YKS müfredat bilgisini ve soru çözme hızını ölçerken PISA, öğrenilen bilgiyi yeni bağlamlara uygulama becerisini değerlendirir. Yüksek PISA puanı doğrudan yüksek LGS puanı anlamına gelmez; ancak her iki sınavda da başarılı olmak mümkündür. PISA türü sorularla pratik yapmak, analitik düşünce becerisini geliştirerek LGS'nin daha zorlu yorumlama sorularında da avantaj sağlayabilir.
-      </p>
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Bu sonuçlar çocuğunuz için ne anlama geliyor?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Ülke sıralaması bir çocuğun düzeyini göstermez; PISA&apos;da bireysel karne de verilmez. Yine de sonuçlardan evde kullanılabilecek üç ipucu çıkıyor:
+        </p>
+        <ul className="space-y-4 mb-6">
+          <Check><strong>Uzun metin okutun.</strong> En çok gerileyen beceri, uzun metinlerde dikkati koruyup bilgileri birleştirmek.</Check>
+          <Check><strong>Matematik temelini kontrol edin.</strong> Türkiye&apos;nin en zayıf ana alanı matematik; eksikler lise öncesinde daha kolay kapanır.</Check>
+          <Check><strong>Yapay zekâyı açıklama istemek için kullandırın,</strong> ödevi yazdırmak için değil.</Check>
+        </ul>
+        <p className="text-gray-700 leading-relaxed">
+          PISA&apos;nın ne olduğunu, öğrencilerin nasıl seçildiğini ve LGS ile YKS&apos;den farkını{' '}
+          <Link href="/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir" className="text-indigo-600 hover:underline">PISA nedir rehberimizde</Link>{' '}
+          anlattık.
+        </p>
+      </section>
 
-      <h2>Çocuğunuz Türkiye ortalamasının neresinde?</h2>
-      <p>
-        Türkiye'nin PISA ortalamasını bilmek, çocuğunuzun gerçek konumunu söylemez. Bunun için adaptif bir değerlendirmeye ihtiyacınız var: her çocuğun düzeyine göre ayarlanan, PISA ile aynı IRT (Madde Tepki Teorisi) altyapısını kullanan bir test. Eduentry'nin ücretsiz değerlendirmesi, 6–17 yaş arasındaki çocukları matematik, İngilizce, sözel ve sayısal akıl yürütme alanlarında test eder ve sonuçları uluslararası kıyaslamalı yüzdelik dilim olarak raporlar. Kayıt gerekmez, bir saatten kısa sürer.
-      </p>
+      <section>
+        <h2 className="text-xl font-bold text-gray-900 mb-4">Kaynaklar</h2>
+        <ul className="list-disc pl-5 space-y-2 text-sm text-gray-600">
+          <li><a href="https://www.oecd.org/en/publications/2026/09/pisa-2025-results-volume-i_5265bfb1.html" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">OECD, PISA 2025 Results (Volume I)</a>, 8 Eylül 2026</li>
+          <li><a href="https://egitimreformugirisimi.org/wp-content/uploads/2026/09/PISA2025BulgularininIlkDegerlendirmesi.pdf" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Eğitim Reformu Girişimi, PISA 2025 Bulgularının İlk Değerlendirmesi</a></li>
+        </ul>
+      </section>
     </>
   ),
 

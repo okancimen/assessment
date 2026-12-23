@@ -479,9 +479,9 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 ### Key blog posts — Turkish (Türkçe)
 
-**PISA Nedir? 2026 Güncel Rehber** [/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir]: PISA açılımı ve OECD'nin eğitim ölçüm sistemi. Türkiye 2009–2025 tarihsel puan tablosu (Matematik, Okuma, Fen). PISA vs LGS vs YKS karşılaştırması (7 kriter: amaç, katılım, ölçülen yetkinlikler, hazırlık yolu, puan skalası, sonuçların kullanımı). "Sınava nasıl girilir?" sorusuna tam yanıt. Çocuğun PISA düzeyini ücretsiz nasıl ölçebilirsin. Bölüm içi FAQ şeması.
+**PISA Nedir? Açılımı ve LGS Farkı** [/tr/blog/pisa-nedir-cocugunuz-nasil-hazirlanir]: PISA açılımı, öğrencilerin rastgele örneklemle seçilmesi, bireysel puan verilmemesi. 2025'ten sonra dört yılda bir; sıradaki uygulama 2029. PISA, LGS ve YKS karşılaştırması. Evde yapılabilecekler.
 
-**PISA 2025 Sonuçları: Türkiye ve Dünya** [/tr/blog/pisa-2025-kuresel-egitim-krizi-ebeveynlerin-bilmesi-gerekenler]: PISA 2025 küresel sonuçları ve Türkiye'nin matematik/okuma/fen puanları. OECD ortalamasıyla kıyaslama. Türkiye tarihsel performans trendi. Aileler için ne anlama geliyor, çocuğunu nasıl konumlandırabilirsin?
+**PISA 2025: Türkiye Kaçıncı Sırada?** [/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada]: 91 ülke ve ekonomi arasında Türkiye matematikte 28. (462), okumada 18. (472), fende 19. (494). OECD ortalamaları 463, 461, 482. 38 OECD ülkesi arasında 23., 13., 14. 2022'ye göre +9, +16, +18 puan. 91 ülkenin tam tablosu ve Türkiye'nin 2003–2025 puanları. Kaynak: OECD, 8 Eylül 2026.
 
 **MAP Testi Nedir? NWEA MAP ve PISA Karşılaştırması** [/tr/blog/map-testi-nedir]: MAP testi (NWEA MAP Growth) açıklaması. RIT puanı nasıl okunur, hangi sınıf karşılığına denk gelir. PISA ve CAT4 ile farkları. Uluslararası okullarda MAP kullanan aileler için okuma kılavuzu.
 
