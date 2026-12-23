@@ -2,13 +2,14 @@ import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { getInitialDifficulty } from '@/lib/assessment/adaptive'
 import { SUBJECTS } from '@/types'
+import { isMissingLocaleColumn, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 export async function POST(request: NextRequest) {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
 
-  const { child_id } = await request.json()
+  const { child_id, locale } = await request.json()
   if (!child_id) return NextResponse.json({ error: 'child_id is required' }, { status: 400 })
 
   // Verify child belongs to parent
@@ -29,11 +30,13 @@ export async function POST(request: NextRequest) {
   )
 
   // Create assessment
-  const { data: assessment, error: assessmentError } = await supabase
-    .from('assessments')
-    .insert({ child_id, status: 'pending' })
-    .select()
-    .single()
+  const row = { child_id, status: 'pending' }
+  const insert = (values: object) => supabase.from('assessments').insert(values).select().single()
+  let { data: assessment, error: assessmentError } = await insert({ ...row, locale: toAssessmentLocale(locale) })
+  if (isMissingLocaleColumn(assessmentError)) {
+    console.error('[assessments] assessments.locale is missing: run supabase/migration_assessment_locale.sql. Starting in English.')
+    ;({ data: assessment, error: assessmentError } = await insert(row))
+  }
 
   if (assessmentError) return NextResponse.json({ error: assessmentError.message }, { status: 500 })
 

@@ -60,7 +60,7 @@ export const metadata: Metadata = {
 }
 
 const SUBJECT_LABELS_ZH: Record<string, string> = {
-  english:             '英语',
+  english:             '语文',
   mathematics:         '数学',
   verbal_reasoning:    '语言推理',
   nonverbal_reasoning: '非语言推理',
@@ -81,7 +81,7 @@ const subjectColors: Record<string, { border: string; accent: string; bg: string
 }
 
 const BELL_SUBJECTS_ZH = [
-  { score: 103, label: '英语',     color: '#4F46E5', dotColor: '#4F46E5' },
+  { score: 103, label: '语文',     color: '#4F46E5', dotColor: '#4F46E5' },
   { score: 119, label: '数学',     color: '#0D9488', dotColor: '#0D9488' },
   { score: 113, label: '语言推理', color: '#7C3AED', dotColor: '#7C3AED' },
   { score:  91, label: '非语言',   color: '#DB2777', dotColor: '#DB2777' },
@@ -89,10 +89,10 @@ const BELL_SUBJECTS_ZH = [
 
 const FAQ_ZH = [
   { q: 'Eduentry是免费的吗？', a: '是的，完全免费。没有订阅费、隐藏收费或高级套餐。创建免费账户，添加孩子的档案，即可免费开始评估。' },
-  { q: '学术评估涵盖哪些科目？', a: '英语（阅读理解、语法、词汇）、数学（算术、代数、几何、解题）、语言推理（类比、分类、序列）和非语言推理（图形、空间思维、矩阵）。每个科目15道自适应题目。' },
+  { q: '学术评估涵盖哪些科目？', a: '语文（阅读理解、语法、词汇）、数学（算术、代数、几何、解题）、语言推理（类比、分类、序列）和非语言推理（图形、空间思维、矩阵）。每个科目15道自适应题目。' },
   { q: '什么是百分位排名？', a: '百分位排名显示您的孩子与同龄人相比的位置。位于第80百分位意味着孩子的表现超过了同年龄组80%的儿童。Eduentry使用均值100、标准差15的标准化量表——与CAT4等许多专业评估使用的量表相同。' },
   { q: '什么是实习评估？', a: '这是针对14岁以上高中生的独立34题自适应评估，分别测量能力、领域知识、工作技能和兴趣档案，覆盖四个方向：技术、商业、数据分析和数字营销。结果包括个性化的准备情况报告和AI生成的职业洞察。' },
-  { q: '可以用Eduentry准备11+考试吗？', a: '可以。四个科目——英语、数学、语言推理和非语言推理——与英国文法学校使用的11+考试结构完全对应。Eduentry提供标准化分数和百分位排名，让您在正式考试前准确了解孩子的位置。' },
+  { q: '可以用Eduentry准备11+考试吗？', a: '可以，请使用英文版测评。四个科目——英语、数学、语言推理和非语言推理——与英国文法学校使用的11+考试结构完全对应。Eduentry提供标准化分数和百分位排名，让您在正式考试前准确了解孩子的位置。' },
   { q: '什么分数算是好成绩？', a: '100是中间值。95–109属于平均范围，110–119高于平均，120+属于卓越水平。英国文法学校11+入学竞争分数通常在115分以上——在伦敦等竞争激烈地区可能需要127+。' },
   { q: '每项评估需要多长时间？', a: '学术评估包含4个科目60道题——大多数儿童在一小时内完成。实习评估包含34道题——大多数学生约20分钟完成。进度自动保存，两项评估均可分次完成。' },
   { q: '自适应技术如何工作？', a: 'Eduentry使用两参数逻辑模型（2PL）的MAP评估——与PISA、GCSE和SAT使用的模型相同。每次回答后，系统更新学生的能力估计，并选择下一道题以最大化测量精度。' },
@@ -135,7 +135,7 @@ const ACADEMIC_PROGRAM_SCHEMA_ZH = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: '自适应学术评估 — 6至17岁',
-  description: '免费自适应评估，涵盖英语、数学、语言推理和非语言推理，与英国、美国、PISA和IB标准进行国际对标。',
+  description: '免费自适应评估，涵盖语文、数学、语言推理和非语言推理，与英国、美国、PISA和IB标准进行国际对标。',
   url: 'https://eduentry.com/zh',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: { '@type': 'EducationalOccupationalCredential', name: '学术评估报告', credentialCategory: 'certificate' },
@@ -144,7 +144,7 @@ const ACADEMIC_PROGRAM_SCHEMA_ZH = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'CNY', availability: 'https://schema.org/InStock' },
   programPrerequisites: '无需任何前提条件',
   hasCourse: [
-    { '@type': 'Course', name: '英语', description: '阅读理解、语法、词汇 — 15道自适应题目' },
+    { '@type': 'Course', name: '语文', description: '阅读理解、语法、词汇 — 15道自适应题目' },
     { '@type': 'Course', name: '数学', description: '算术、代数、几何、解题 — 15道自适应题目' },
     { '@type': 'Course', name: '语言推理', description: '类比、分类、序列 — 15道自适应题目' },
     { '@type': 'Course', name: '非语言推理', description: '图案、空间推理、矩阵 — 15道自适应题目' },
@@ -241,7 +241,7 @@ export default function ChineseHomePage() {
                 您的孩子在全球处于什么水平？
               </h2>
               <p className="text-[#a1a1a7] text-sm leading-relaxed mb-8 flex-1">
-                与英国、美国、PISA和IB标准对标——按英语、数学、语言推理和非语言推理提供标准化分数和百分位排名。
+                与英国、美国、PISA和IB标准对标——按语文、数学、语言推理和非语言推理提供标准化分数和百分位排名。
               </p>
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#a1a1a7] mb-8">
                 <span>4个科目</span>
@@ -368,7 +368,7 @@ export default function ChineseHomePage() {
                 了解孩子的<br />国际学术位置。
               </h2>
               <p className="text-[#636366] text-lg leading-relaxed mb-8 max-w-lg">
-                免费自适应评估，测量英语、数学、语言推理和非语言推理，与英国、美国、PISA和IB标准对标。结果包含标准化分数、百分位排名和AI建议。
+                免费自适应评估，测量语文、数学、语言推理和非语言推理，与英国、美国、PISA和IB标准对标。结果包含标准化分数、百分位排名和AI建议。
               </p>
               <div className="flex flex-wrap gap-4">
                 <CtaLink
@@ -402,7 +402,7 @@ export default function ChineseHomePage() {
                 </div>
                 <div className="space-y-3">
                   {[
-                    { label: '英语',   score: 103, color: '#4F46E5', pct: 58 },
+                    { label: '语文',   score: 103, color: '#4F46E5', pct: 58 },
                     { label: '数学',   score: 119, color: '#0D9488', pct: 90 },
                     { label: '语言推理', score: 113, color: '#7C3AED', pct: 79 },
                     { label: '非语言', score:  91, color: '#DB2777', pct: 27 },

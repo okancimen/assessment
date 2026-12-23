@@ -234,7 +234,7 @@ export default async function DashboardPage({ locale }: { locale?: string } = {}
               </p>
             </div>
             <Link
-              href={`/children/${(children as Child[])[0].id}`}
+              href={`/children/${(children as Child[])[0].id}${locale ? `?locale=${locale}` : ''}`}
               className="shrink-0 bg-[#4F46E5] text-white text-xs font-semibold px-4 py-2 rounded-full hover:bg-[#4338CA] transition-colors whitespace-nowrap"
             >
               Start now →
@@ -278,7 +278,7 @@ export default async function DashboardPage({ locale }: { locale?: string } = {}
                       </div>
                       <div className="min-w-0">
                         <Link
-                          href={`/children/${child.id}`}
+                          href={`/children/${child.id}${locale ? `?locale=${locale}` : ''}`}
                           className="font-semibold text-base hover:underline truncate block"
                           style={{ color: '#1E293B' }}
                         >

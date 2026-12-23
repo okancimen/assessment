@@ -241,7 +241,7 @@ export default function MetodolojiPage() {
             {[
               { title: 'Standartlaştırılmış puan ve performans kategorisi', desc: 'Ortalama-100, SS-15 ölçeğinde bir puan; beş banddan birine yerleştirilmiş: Destek gerekiyor (70–84), Ortalamanın altında (85–94), Ortalama (95–109), Ortalamanın üstünde (110–119) veya Olağanüstü (120+).' },
               { title: 'Küresel yüzdelik dilim sıralaması', desc: 'Öğrencinin tüm dünyadan aynı yaştaki akranlarına kıyasla nasıl bir performans sergilediği, yüzdelik dilim olarak ifade edilir (örn. ilk %10, ilk %25).' },
-              { title: 'Derse göre ayrıntılı dökümü', desc: 'İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme için ayrı puanlar ve performans bantları.' },
+              { title: 'Derse göre ayrıntılı dökümü', desc: 'Türkçe, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme için ayrı puanlar ve performans bantları.' },
               { title: 'Uluslararası karşılaştırma', desc: 'İngiltere Ulusal Müfredatı seviyeleri, ABD sınıf eşdeğerleri, PISA yeterlilik seviyeleri ve IB programı hazırlık durumuna eşlenen puan.' },
               { title: 'Yapay zeka tarafından oluşturulan kişiselleştirilmiş öneriler', desc: 'Öğrencinin performans profiline dayalı özgün çalışma önerileri; genel puanı iyileştirme olasılığı en yüksek alanlara odaklanır.' },
             ].map(({ title, desc }) => (
@@ -266,7 +266,7 @@ export default function MetodolojiPage() {
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Değerlendirilen dersler</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
-              { name: 'İngilizce', icon: '📚', detail: 'Okuma anlama, dilbilgisi, kelime hazinesi, yazım ve yazılı dil kuralları.' },
+              { name: 'Türkçe', icon: '📚', detail: 'Okuma anlama, dilbilgisi, kelime hazinesi, yazım ve yazılı dil kuralları.' },
               { name: 'Matematik', icon: '🔢', detail: 'Aritmetik, cebir, geometri, istatistik ve matematiksel problem çözme.' },
               { name: 'Sözel Akıl Yürütme', icon: '💬', detail: 'Kelime analogisi, sınıflandırma, mantık dizileri ve dil temelli problem çözme.' },
               { name: 'Sözel Olmayan Akıl Yürütme', icon: '🔷', detail: 'Örüntü tanıma, uzamsal akıl yürütme, matris tamamlama ve görsel mantık.' },

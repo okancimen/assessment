@@ -2,6 +2,7 @@ import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { NextRequest, NextResponse } from 'next/server'
 import { cookies } from 'next/headers'
+import { assessmentPaths } from '@/lib/assessment-i18n/locales'
 
 function ageToDob(age: number): string {
   const d = new Date()
@@ -46,7 +47,7 @@ export async function GET(req: NextRequest) {
   const admin = createAdminClient()
   const { data: assessment } = await admin
     .from('assessments')
-    .select('id, guest_token, guest_name, guest_age, status')
+    .select('*')
     .eq('id', assessmentId)
     .eq('guest_token', guestToken)
     .single()
@@ -74,7 +75,7 @@ export async function GET(req: NextRequest) {
       .eq('id', assessmentId)
   }
 
-  const dest = assessment.status === 'completed' ? `/results/${assessmentId}` : '/dashboard'
+  const dest = assessment.status === 'completed' ? `/results/${assessmentId}` : assessmentPaths(assessment.locale).dashboard
   const response = NextResponse.redirect(`${origin}${dest}`)
   response.cookies.delete('ac_tok')
   return response

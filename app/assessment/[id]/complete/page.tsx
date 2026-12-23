@@ -4,6 +4,8 @@ import { isAdminEmail } from '@/lib/admin'
 import { redirect, notFound } from 'next/navigation'
 import Link from 'next/link'
 import CompleteClient from './CompleteClient'
+import { getAssessmentStrings } from '@/lib/assessment-i18n'
+import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 export default async function CompletePage({
   params,
@@ -18,18 +20,21 @@ export default async function CompletePage({
 
   const { data: assessment } = await db
     .from('assessments')
-    .select('status, assessment_type, child_id, guest_token, guest_name, children(parent_id, student_user_id, name)')
+    .select('*, children(parent_id, student_user_id, name)')
     .eq('id', id)
     .single()
 
   if (!assessment) notFound()
+
+  const locale = toAssessmentLocale(assessment.locale)
+  const t = getAssessmentStrings(locale)
 
   const isGuest = !assessment.child_id && !!assessment.guest_token
 
   if (isGuest) {
     // No server-side token check — guest auth validated in API route via X-Guest-Token header
     if (assessment.status === 'completed') redirect(`/assessment/${id}/results`)
-    return <CompleteClient assessmentId={id} childName={assessment.guest_name ?? 'there'} />
+    return <CompleteClient assessmentId={id} childName={assessment.guest_name ?? t.yourChild} locale={locale} t={t} />
   }
 
   if (!user) redirect('/auth/login')
@@ -103,5 +108,5 @@ export default async function CompletePage({
     )
   }
 
-  return <CompleteClient assessmentId={id} childName={child.name} />
+  return <CompleteClient assessmentId={id} childName={child.name} locale={locale} t={t} />
 }

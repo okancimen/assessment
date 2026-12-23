@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { cookies } from 'next/headers'
 import { generateQuestion } from '@/lib/claude/questions'
+import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { generateInternshipQuestion } from '@/lib/claude/internship-questions'
 import { estimateTheta, thetaToStandardized } from '@/lib/assessment/adaptive'
 import { classifyAiError } from '@/lib/claude/errors'
@@ -190,7 +191,7 @@ async function handleAcademicQuestion(id: string, supabase: any, assessment: any
   const usedTexts = allQuestions?.map((q: any) => q.questions?.question_text).filter(Boolean) as string[] ?? []
 
   const age = Math.floor((Date.now() - new Date(child.date_of_birth).getTime()) / (365.25 * 24 * 60 * 60 * 1000))
-  const questionData = await generateQuestion(session.current_subject as Subject, age, session.difficulty_level, usedTopics, usedTexts)
+  const questionData = await generateQuestion(session.current_subject as Subject, age, session.difficulty_level, usedTopics, usedTexts, toAssessmentLocale(assessment.locale))
 
   const { data: question, error: qError } = await supabase.from('questions').insert(questionData).select().single()
   if (qError) return NextResponse.json({ error: qError.message }, { status: 500 })

@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 }
 
 const SUBJECT_LABELS_FR: Record<string, string> = {
-  english:             'Anglais',
+  english:             'Français',
   mathematics:         'Mathématiques',
   verbal_reasoning:    'Raisonnement Verbal',
   nonverbal_reasoning: 'Raisonnement Non Verbal',
@@ -73,7 +73,7 @@ const subjectColors: Record<string, { border: string; accent: string; bg: string
 }
 
 const BELL_SUBJECTS_FR = [
-  { score: 103, label: 'Anglais',    color: '#4F46E5', dotColor: '#4F46E5' },
+  { score: 103, label: 'Français',    color: '#4F46E5', dotColor: '#4F46E5' },
   { score: 119, label: 'Maths',      color: '#0D9488', dotColor: '#0D9488' },
   { score: 113, label: 'Verbal',     color: '#7C3AED', dotColor: '#7C3AED' },
   { score:  91, label: 'Non-Verb.',  color: '#DB2777', dotColor: '#DB2777' },
@@ -81,7 +81,7 @@ const BELL_SUBJECTS_FR = [
 
 const FAQ_FR = [
   { q: 'Eduentry est-il gratuit ?', a: 'Oui, entièrement gratuit. Pas d\'abonnement, pas de frais cachés, pas de niveaux premium. Créez un compte gratuit, ajoutez le profil de votre enfant et commencez l\'évaluation sans aucun frais.' },
-  { q: 'Quelles matières couvre l\'évaluation académique ?', a: 'Anglais (compréhension de lecture, grammaire, vocabulaire), Mathématiques (arithmétique, algèbre, géométrie, résolution de problèmes), Raisonnement Verbal (analogies, classifications, séquences) et Raisonnement Non Verbal (motifs, raisonnement spatial, matrices). Chaque matière comporte 15 questions adaptatives.' },
+  { q: 'Quelles matières couvre l\'évaluation académique ?', a: 'Français (compréhension de lecture, grammaire, vocabulaire), Mathématiques (arithmétique, algèbre, géométrie, résolution de problèmes), Raisonnement Verbal (analogies, classifications, séquences) et Raisonnement Non Verbal (motifs, raisonnement spatial, matrices). Chaque matière comporte 15 questions adaptatives.' },
   { q: 'Qu\'est-ce qu\'un classement par percentile ?', a: 'Un classement par percentile montre comment votre enfant se compare à tous les enfants du même âge. Un score au percentile 80 signifie que votre enfant a obtenu de meilleurs résultats que 80 % des enfants de cet âge. Eduentry utilise une échelle standardisée avec une moyenne de 100 et un écart-type de 15 — la même échelle que le CAT4 et de nombreuses évaluations professionnelles.' },
   { q: 'Qu\'est-ce que l\'évaluation de stage ?', a: 'Une évaluation adaptative distincte de 34 questions pour les lycéens de plus de 14 ans. Elle évalue l\'aptitude générale, les connaissances sectorielles, les compétences professionnelles et le profil d\'intérêts dans quatre domaines : Technologie, Entreprise, Analyse de données et Marketing digital. Les résultats comprennent un rapport de préparation personnalisé et des insights de carrière générés par IA.' },
   { q: 'Combien de temps dure chaque évaluation ?', a: 'L\'évaluation académique comporte 60 questions en 4 matières — la plupart des enfants la complètent en moins d’une heure. L\'évaluation de stage comporte 34 questions — la plupart des élèves la terminent en environ 20 minutes. La progression est sauvegardée automatiquement, les deux peuvent donc être mises en pause et reprises à tout moment.' },
@@ -126,7 +126,7 @@ const ACADEMIC_PROGRAM_SCHEMA_FR = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: 'Évaluation Académique Adaptative — de 6 à 17 ans',
-  description: 'Évaluation adaptative gratuite en Anglais, Mathématiques, Raisonnement Verbal et Non-Verbal, comparée aux standards du Royaume-Uni, des États-Unis, de PISA et de l\'IB.',
+  description: 'Évaluation adaptative gratuite en Français, Mathématiques, Raisonnement Verbal et Non-Verbal, comparée aux standards du Royaume-Uni, des États-Unis, de PISA et de l\'IB.',
   url: 'https://eduentry.com/fr',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: { '@type': 'EducationalOccupationalCredential', name: 'Rapport d\'Évaluation Académique', credentialCategory: 'certificate' },
@@ -135,7 +135,7 @@ const ACADEMIC_PROGRAM_SCHEMA_FR = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', availability: 'https://schema.org/InStock' },
   programPrerequisites: 'Aucun prérequis',
   hasCourse: [
-    { '@type': 'Course', name: 'Anglais', description: 'Compréhension, grammaire, vocabulaire — 15 questions adaptatives' },
+    { '@type': 'Course', name: 'Français', description: 'Compréhension, grammaire, vocabulaire — 15 questions adaptatives' },
     { '@type': 'Course', name: 'Mathématiques', description: 'Arithmétique, algèbre, géométrie, résolution de problèmes — 15 questions adaptatives' },
     { '@type': 'Course', name: 'Raisonnement Verbal', description: 'Analogies, classifications, séquences — 15 questions adaptatives' },
     { '@type': 'Course', name: 'Raisonnement Non-Verbal', description: 'Patterns, raisonnement spatial, matrices — 15 questions adaptatives' },
@@ -233,7 +233,7 @@ export default function FrenchHomePage() {
               </h2>
               <p className="text-[#a1a1a7] text-sm leading-relaxed mb-8 flex-1">
                 Comparé aux standards britanniques, américains, PISA et IB — scores standardisés
-                et classements par percentile en Anglais, Mathématiques, Raisonnement Verbal et Non Verbal.
+                et classements par percentile en Français, Mathématiques, Raisonnement Verbal et Non Verbal.
               </p>
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#a1a1a7] mb-8">
                 <span>4 matières</span>
@@ -360,7 +360,7 @@ export default function FrenchHomePage() {
                 Découvrez où se situe votre enfant<br />à l&apos;échelle internationale.
               </h2>
               <p className="text-[#636366] text-lg leading-relaxed mb-8 max-w-lg">
-                Une évaluation adaptative gratuite qui mesure l&apos;Anglais, les Mathématiques, le Raisonnement Verbal et Non Verbal
+                Une évaluation adaptative gratuite qui mesure le Français, les Mathématiques, le Raisonnement Verbal et Non Verbal
                 comparé aux standards britanniques, américains, PISA et IB. Les résultats incluent un score standardisé,
                 un classement par percentile et des recommandations générées par IA.
               </p>
@@ -396,7 +396,7 @@ export default function FrenchHomePage() {
                 </div>
                 <div className="space-y-3">
                   {[
-                    { label: 'Anglais',           score: 103, color: '#4F46E5', pct: 58 },
+                    { label: 'Français',           score: 103, color: '#4F46E5', pct: 58 },
                     { label: 'Mathématiques',      score: 119, color: '#0D9488', pct: 90 },
                     { label: 'Raz. Verbal',        score: 113, color: '#7C3AED', pct: 79 },
                     { label: 'Raz. Non Verbal',    score:  91, color: '#DB2777', pct: 27 },

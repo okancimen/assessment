@@ -27,7 +27,7 @@ const content: SampleReportContent = {
   topPercent: '{age}岁年龄组前{pct}%',
 
   subjects: {
-    english:             { label: '英语',       shortLabel: '英语',     topics: ['阅读理解', '语法与标点', '词汇'] },
+    english:             { label: '语文',       shortLabel: '语文',     topics: ['阅读理解', '语法与标点', '词汇'] },
     mathematics:         { label: '数学',       shortLabel: '数学',     topics: ['算术与数', '分数与小数', '应用题'] },
     verbal_reasoning:    { label: '语言推理',   shortLabel: '语言',     topics: ['词语类比', '字母序列', '词语关系'] },
     nonverbal_reasoning: { label: '非语言推理', shortLabel: '非语言',   topics: ['图形矩阵', '序列与规律', '图形类比'] },
@@ -66,7 +66,7 @@ const content: SampleReportContent = {
       priority: '重点领域',
       scorePotential: '+5–7 SAS',
       headline: '通过广泛阅读扩充词汇量',
-      rationale: '词汇是最薄弱的知识点，正确率仅 60%，拖累了英语成绩。阅读理解和语法扎实，这是一个明确的短板。',
+      rationale: '词汇是最薄弱的知识点，正确率仅 60%，拖累了语文成绩。阅读理解和语法扎实，这是一个明确的短板。',
       actions: [
         '每天阅读一篇非虚构类英文文章（少儿新闻网站、科普杂志）——在语境中学到的生词比背单词表记得更牢',
         '准备一个词汇本：每周 5 个新词，写下释义并各造一个句子',
@@ -113,7 +113,7 @@ const content: SampleReportContent = {
   faq: [
     {
       q: 'Eduentry 评估报告包含哪些内容？',
-      a: '报告展示孩子的标准分（平均分 100，标准差 15）、相对于全球同龄人的百分位排名、英语、数学、语言推理和非语言推理的分科成绩、各知识点明细，以及由 AI 生成的个性化提升建议。',
+      a: '报告展示孩子的标准分（平均分 100，标准差 15）、相对于全球同龄人的百分位排名、语文、数学、语言推理和非语言推理的分科成绩、各知识点明细，以及由 AI 生成的个性化提升建议。',
     },
     {
       q: '什么是标准分？',

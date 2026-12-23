@@ -1,6 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk'
-import { jsonrepair } from 'jsonrepair'
 import { Subject, Question, QuestionOption, DifficultyLevel, SUBJECT_TOPICS } from '@/types'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { LANGUAGE_NAMES, LANGUAGE_RULES, isInLanguage, isTranslated } from './language'
 
 const client = new Anthropic()
 
@@ -93,6 +94,32 @@ Focus areas: completing sequences described in words, identifying the odd shape 
 The pattern or rule must be unambiguous — there must be exactly one valid completion or answer.`,
 }
 
+// Outside English, the "english" subject tests the child's own language, and every
+// other subject is written directly in that language rather than translated.
+function systemPrompt(subject: Subject, locale: AssessmentLocale): string {
+  if (!isTranslated(locale)) return SUBJECT_PROMPTS[subject]
+  const language = LANGUAGE_NAMES[locale]
+  const base = subject === 'english'
+    ? `You are an expert question writer for school assessments of ${language} as the child's main school language.
+Your task is to generate ${language} comprehension and language questions, at the level taught in schools where ${language} is the language of instruction.
+Focus areas rotate among: reading comprehension, grammar, spelling, punctuation, and vocabulary.
+Every question must have exactly one correct answer that any qualified teacher of ${language} would agree on.
+
+LANGUAGE RULES — follow these without exception:
+- Test exactly ONE rule per question. Never write a sentence with several errors and ask the student to find them all.
+- Never test English, and never translate an English grammar point that does not exist in ${language}.
+${LANGUAGE_RULES[locale]}
+- For spelling, exactly one option contains the misspelling (or exactly one is correct, if the question asks for the correct form). Check every word in every option.`
+    : SUBJECT_PROMPTS[subject]
+  return `${base}
+
+OUTPUT LANGUAGE — this overrides everything above:
+- Write question_text, every option and the explanation entirely in ${language}, in natural wording for a child of the given age. Do not translate word for word from English.
+- Word puzzles, letter codes and alphabet sequences must use the words and the alphabet or characters of ${language}. Never rely on English wordplay or English spelling.
+- Use names, places, foods and currencies that feel familiar to children who speak ${language}. Use metric units.
+- Write numbers with the digits 0-9. Use the decimal separator taught in schools in that language.`
+}
+
 export async function withOverloadRetry<T>(fn: () => Promise<T>, maxRetries = 3): Promise<T> {
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
     try {
@@ -111,12 +138,36 @@ export async function withOverloadRetry<T>(fn: () => Promise<T>, maxRetries = 3)
   throw new Error('unreachable')
 }
 
+// The API guarantees JSON in this shape. The model never sees option letters: they are
+// assigned below in random order, so an explanation cannot name the wrong letter.
+// "working" makes it solve the question before it commits to an answer; it is not stored.
+const QUESTION_FIELDS = ['question_text', 'working', 'correct_answer', 'wrong_answer_1', 'wrong_answer_2', 'wrong_answer_3', 'explanation'] as const
+const QUESTION_SCHEMA = {
+  type: 'object',
+  properties: Object.fromEntries(QUESTION_FIELDS.map((f) => [f, { type: 'string' }])),
+  required: [...QUESTION_FIELDS],
+  additionalProperties: false,
+}
+
+// A straight double quote would end a JSON field early, so each language gets marks that
+// cannot be confused with it. Turkish and Chinese are converted to their usual marks below.
+const QUOTES: Record<AssessmentLocale, string> = {
+  en: "single quotes ('like this')", tr: '«like this»', fr: '« like this »', es: '«like this»',
+  ar: '«like this»', ru: '«like this»', zh: '「like this」',
+}
+const usualQuotes = (s: string, locale: AssessmentLocale) =>
+  locale === 'tr' ? s.replace(/«\s*/g, '“').replace(/\s*»/g, '”') : locale === 'zh' ? s.replace(/「/g, '“').replace(/」/g, '”') : s
+
+const looksCutOff = (s: string) =>
+  !/[?.!:_)\]…”»’'"؟。？！：）」》]$/u.test(s) || (s.match(/[«“„「]/g)?.length ?? 0) !== (s.match(/[»”」]/g)?.length ?? 0)
+
 async function attemptGenerate(
   subject: Subject,
   age: number,
   difficulty: DifficultyLevel,
   topic: string,
-  usedQuestionTexts: string[]
+  usedQuestionTexts: string[],
+  locale: AssessmentLocale
 ): Promise<Omit<Question, 'id' | 'created_at'>> {
   const avoidSection = usedQuestionTexts.length > 0
     ? `\nDo NOT generate any of these questions (already used in this assessment):\n${usedQuestionTexts.map((t, i) => `${i + 1}. ${t}`).join('\n')}\n`
@@ -135,53 +186,46 @@ Generate ONE multiple-choice question with exactly 4 options. The question must 
 
 For Non-Verbal Reasoning: describe shapes/patterns using clear text (e.g., "circle, square, triangle, circle, square, ___")
 
-Before writing the JSON, verify:
+Before answering, verify:
 - Exactly one option is correct — not zero, not two.
 - Each wrong option is clearly incorrect and cannot be reasonably argued as right.
-- For English grammar: the question tests exactly ONE grammatical rule; no sentence in any option contains more than one deliberate error; the correct option is unchallengeable.
-- For English spelling: every word in every option is checked against British English; exactly one option has a misspelling and the other three are fully correct.
+${isTranslated(locale)
+  ? `- Everything a child reads is in ${LANGUAGE_NAMES[locale]}, with no English words left in it.\n- For grammar, spelling and punctuation: the question tests exactly ONE rule of ${LANGUAGE_NAMES[locale]} and the correct option is unchallengeable.`
+  : `- For English grammar: the question tests exactly ONE grammatical rule; no sentence in any option contains more than one deliberate error; the correct option is unchallengeable.\n- For English spelling: every word in every option is checked against British English; exactly one option has a misspelling and the other three are fully correct.`}
 - For maths: recheck your arithmetic end-to-end; for number theory verify the setup produces a positive integer solution before finalising; confirm no constraint contradicts another.
 - For verbal reasoning: confirm the relationship holds for the correct pair and fails for all distractors.
 - For non-verbal reasoning: confirm the pattern has exactly one valid completion.
 
-Respond with ONLY valid JSON, no markdown fences, no extra text:
-{
-  "question_text": "The question text here",
-  "options": [
-    {"id": "A", "text": "First option"},
-    {"id": "B", "text": "Second option"},
-    {"id": "C", "text": "Third option"},
-    {"id": "D", "text": "Fourth option"}
-  ],
-  "correct_answer": "A",
-  "explanation": "Brief explanation of why this is correct and why each other option is wrong",
-  "topic": "${topic}"
-}`
+Fields:
+- question_text: the complete question, ending in a question mark, full stop, colon or blank (___). Never list the answer options in it.
+- working: solve your own question in one or two short sentences and confirm that only one answer is right.
+- correct_answer, wrong_answer_1 to wrong_answer_3: the answer text only, with no letters, notes or hints.
+- explanation: for the child, 2-3 sentences. Why the correct answer is right and what goes wrong in the others. Quote the answers themselves; the child sees them in a random order, so never mention an option letter or number.
+Inside any field, write every quotation with ${QUOTES[locale]} and never with the straight double quote character (U+0022).`
 
   const message = await withOverloadRetry(() =>
     client.messages.create({
       model: 'claude-haiku-4-5-20251001',
-      max_tokens: 1024,
-      system: SUBJECT_PROMPTS[subject],
+      // Arabic, Russian and Turkish text needs more tokens than English.
+      max_tokens: isTranslated(locale) ? 2048 : 1024,
+      system: systemPrompt(subject, locale),
       messages: [{ role: 'user', content: prompt }],
+      output_config: { format: { type: 'json_schema', schema: QUESTION_SCHEMA } },
     })
   )
 
   const content = message.content[0]
   if (content.type !== 'text') throw new Error('Unexpected response type from Claude')
 
-  let jsonText = content.text.trim()
-  // Strip markdown fences if present
-  if (jsonText.startsWith('```')) {
-    jsonText = jsonText.replace(/^```(?:json)?\s*/, '').replace(/\s*```$/, '')
-  }
-  // Extract only the first {...} block — guards against trailing text after the JSON
-  const match = jsonText.match(/\{[\s\S]*\}/)
-  if (!match) throw new Error('No JSON object found in Claude response')
+  if (message.stop_reason !== 'end_turn') throw new Error(`Question generation stopped early (${message.stop_reason})`)
 
-  // jsonrepair handles all malformed JSON: unescaped quotes, newlines,
-  // trailing commas, missing brackets, etc.
-  const parsed = JSON.parse(jsonrepair(match[0]))
+  const raw = JSON.parse(content.text) as Record<(typeof QUESTION_FIELDS)[number], string>
+  const parsed = {
+    question_text: raw.question_text,
+    options: [raw.correct_answer, raw.wrong_answer_1, raw.wrong_answer_2, raw.wrong_answer_3]
+      .map((text, i): QuestionOption => ({ id: 'ABCD'[i] as QuestionOption['id'], text })),
+    explanation: raw.explanation,
+  }
 
   // Normalise math operator encodings so they always render correctly in JSX
   const fixOperators = (s: string) => s
@@ -193,26 +237,32 @@ Respond with ONLY valid JSON, no markdown fences, no extra text:
     .replace(/\\leq\b/g, '≤').replace(/\\geq\b/g, '≥')
     .replace(/\\neq\b/g, '≠').replace(/\\pi\b/g, 'π')
     .replace(/\\sqrt\{([^}]+)\}/g, '√($1)')
-  if (typeof parsed.question_text === 'string') parsed.question_text = fixOperators(parsed.question_text)
-  if (Array.isArray(parsed.options)) {
-    parsed.options = parsed.options.map((o: QuestionOption) => ({ ...o, text: fixOperators(o.text) }))
-  }
+  const tidy = (s: string) => usualQuotes(fixOperators(s.trim()), locale)
+  parsed.question_text = tidy(parsed.question_text)
+  parsed.explanation = tidy(parsed.explanation)
+  parsed.options = parsed.options.map((o) => ({ ...o, text: tidy(o.text) }))
+
+  // A stray quotation mark can end a field early, which leaves half a question.
+  if (looksCutOff(parsed.question_text) || looksCutOff(parsed.explanation)) throw new Error('Question looks cut off')
+  // The model's own A-D list would not match the shuffled options on screen.
+  if (/^\s*[A-DА-Г][).]\s/mu.test(parsed.question_text)) throw new Error('Question text lists its own options')
 
   // Validate no duplicate option texts
-  const optionTexts = (parsed.options as QuestionOption[]).map((o) => o.text.toLowerCase().trim())
+  const optionTexts = parsed.options.map((o) => (isTranslated(locale) ? o.text : o.text.toLowerCase()).trim())
   const uniqueTexts = new Set(optionTexts)
   if (uniqueTexts.size < parsed.options.length) {
     throw new Error('Duplicate option texts detected')
   }
 
-  if (!parsed.correct_answer) throw new Error('correct_answer null in Claude response')
+  if (!isInLanguage([parsed.question_text, ...parsed.options.map((o) => o.text)].join('\n'), locale)) throw new Error(`Question is not in the requested language (${locale})`)
 
   // Shuffle options so correct answer lands in a random position
-  const { options, correct_answer } = shuffleOptions(parsed.options as QuestionOption[], parsed.correct_answer)
+  const { options, correct_answer } = shuffleOptions(parsed.options, 'A')
 
   return {
     subject,
-    topic: parsed.topic || topic,
+    // The requested key, never the model's wording: scores and translated labels depend on it.
+    topic,
     difficulty,
     age_min: Math.max(7, age - 1),
     age_max: Math.min(16, age + 1),
@@ -228,7 +278,8 @@ export async function generateQuestion(
   age: number,
   difficulty: DifficultyLevel,
   usedTopics: string[] = [],
-  usedQuestionTexts: string[] = []
+  usedQuestionTexts: string[] = [],
+  locale: AssessmentLocale = 'en'
 ): Promise<Omit<Question, 'id' | 'created_at'>> {
   const topics = SUBJECT_TOPICS[subject]
   const availableTopics = topics.filter((t) => !usedTopics.includes(t))
@@ -240,7 +291,7 @@ export async function generateQuestion(
   let lastError: unknown
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
-      const result = await attemptGenerate(subject, age, difficulty, topic, usedQuestionTexts)
+      const result = await attemptGenerate(subject, age, difficulty, topic, usedQuestionTexts, locale)
       const isDuplicate = usedQuestionTexts.some(
         (t) => t.toLowerCase().trim() === result.question_text.toLowerCase().trim()
       )
@@ -253,8 +304,6 @@ export async function generateQuestion(
   }
 
   // Final attempt without the used-texts constraint
-  if (lastError) {
-    return attemptGenerate(subject, age, difficulty, topic, [])
-  }
-  return attemptGenerate(subject, age, difficulty, topic, [])
+  void lastError
+  return attemptGenerate(subject, age, difficulty, topic, [], locale)
 }

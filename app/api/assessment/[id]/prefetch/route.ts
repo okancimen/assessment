@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { cookies } from 'next/headers'
 import { generateQuestion } from '@/lib/claude/questions'
+import { toAssessmentLocale, type AssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { generateInternshipQuestion } from '@/lib/claude/internship-questions'
 import {
   Subject, SUBJECTS, QUESTIONS_PER_SUBJECT,
@@ -41,7 +42,7 @@ export async function POST(
     if (isGuest) {
       if (!guestToken || assessment.guest_token !== guestToken) return NextResponse.json({ ok: false })
       const guestChild = { parent_id: '', student_user_id: null, date_of_birth: guestAgeToDob(assessment.guest_age ?? 10) }
-      return handleAcademicPrefetch(id, db, session, guestChild)
+      return handleAcademicPrefetch(id, db, session, guestChild, toAssessmentLocale(assessment.locale))
     }
 
     if (!user) return NextResponse.json({ ok: false })
@@ -54,7 +55,7 @@ export async function POST(
     if (isInternship) {
       return handleInternshipPrefetch(id, db, session, isUniversity)
     }
-    return handleAcademicPrefetch(id, db, session, child)
+    return handleAcademicPrefetch(id, db, session, child, toAssessmentLocale(assessment.locale))
   } catch {
     return NextResponse.json({ ok: false })
   }
@@ -67,7 +68,7 @@ function guestAgeToDob(age: number): string {
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-async function handleAcademicPrefetch(id: string, supabase: any, session: any, child: any) {
+async function handleAcademicPrefetch(id: string, supabase: any, session: any, child: any, locale: AssessmentLocale) {
   const nextIndex = session.question_index + 1
   let targetSubject: Subject = session.current_subject as Subject
   let targetDifficulty: number = session.difficulty_level
@@ -93,7 +94,7 @@ async function handleAcademicPrefetch(id: string, supabase: any, session: any, c
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const usedTexts = usedData?.map((q: any) => q.questions?.question_text).filter(Boolean) as string[] ?? []
 
-  const questionData = await generateQuestion(targetSubject, age, targetDifficulty as 1, usedTopics, usedTexts)
+  const questionData = await generateQuestion(targetSubject, age, targetDifficulty as 1, usedTopics, usedTexts, locale)
   const { data: question } = await supabase.from('questions').insert(questionData).select().single()
   if (!question) return NextResponse.json({ ok: false })
 

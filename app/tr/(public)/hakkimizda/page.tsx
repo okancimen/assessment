@@ -116,7 +116,7 @@ export default function HakkimizdaPage() {
         <h2 className="text-2xl font-bold text-[#1d1d1f] mb-8">Dört ders, eksiksiz bir tablo</h2>
         <div className="grid sm:grid-cols-2 gap-6">
           {[
-            { label: 'İngilizce', desc: 'Okuduğunu anlama, dilbilgisi, yazım, noktalama ve kelime bilgisi — İngiltere KS1–KS4 ve Cambridge IGCSE ile uyumlu.' },
+            { label: 'Türkçe', desc: 'Okuduğunu anlama, dilbilgisi, yazım, noktalama ve kelime bilgisi. Testin dilinde sorulur; İngilizce sürümü KS1–KS4 ve Cambridge IGCSE ile uyumludur.' },
             { label: 'Matematik', desc: 'Sayı işlemleri, cebir, geometri, kesirler ve veri işleme — PISA sayısal ölçütleriyle karşılaştırmalı.' },
             { label: 'Sözel Akıl Yürütme', desc: 'Analoglar, kelime ilişkileri, diziler ve mantık — 11+, gramer okulu ve özel okul giriş sınavlarında değerlendirilen beceriler.' },
             { label: 'Sözel Olmayan Akıl Yürütme', desc: 'Örüntü tanıma, matrisler, diziler ve uzamsal akıl yürütme — dil bağımsız problem çözmeyi değerlendirir.' },

@@ -86,9 +86,12 @@ export function optimalDifficulty(theta: number, currentDifficulty = 5): Difficu
 // ── Starting difficulty ───────────────────────────────────────────────────────
 
 export function getInitialDifficulty(age: number): DifficultyLevel {
-  // θ₀ assumed 0 for all ages; use Fisher-optimal difficulty at θ=0 (which is 5)
+  // Children under 11 left before answering question 1 more often than older ones, so
+  // they start with an easier question. The level still adapts from the first answer.
+  if (age <= 7) return 3
+  if (age <= 10) return 4
   // Slight upward adjustment for older children who face a harder expected baseline
-  const ageOffset = Math.round(((age - 6) / 11) * 2) // 0 for age 6, +2 for age 17
+  const ageOffset = Math.round(((age - 6) / 11) * 2) // +1 from age 11, +2 from age 15
   return Math.max(1, Math.min(10, 5 + ageOffset)) as DifficultyLevel
 }
 

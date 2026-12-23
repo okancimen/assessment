@@ -5,13 +5,19 @@ import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import Button from '@/components/ui/Button'
 import { trackEvent } from '@/lib/analytics'
+import type { AssessmentStrings } from '@/lib/assessment-i18n/types'
+import { fmt } from '@/lib/assessment-i18n/format'
+import { assessmentPaths, claimHref, type AssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 interface CompleteClientProps {
   assessmentId: string
   childName: string
+  locale: AssessmentLocale
+  t: AssessmentStrings
 }
 
-export default function CompleteClient({ assessmentId, childName }: CompleteClientProps) {
+export default function CompleteClient({ assessmentId, childName, locale, t }: CompleteClientProps) {
+  const paths = assessmentPaths(locale)
   const router = useRouter()
   const [phase, setPhase] = useState<'computing' | 'done' | 'error'>('computing')
   const [error, setError] = useState('')
@@ -30,8 +36,7 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
       })
 
       if (!res.ok) {
-        const data = await res.json()
-        setError(data.error || 'Failed to compute results')
+        setError(t.errors.results)
         setPhase('error')
         return
       }
@@ -48,7 +53,7 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
     }
 
     finalize()
-  }, [assessmentId, router])
+  }, [assessmentId, router, t])
 
   // Auto-redirect countdown for guests
   useEffect(() => {
@@ -62,15 +67,15 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
   }, [phase, countdown, assessmentId, router])
 
   const claimUrl = guestToken
-    ? `/auth/register?redirect=${encodeURIComponent(`/api/assessment/claim?assessmentId=${assessmentId}&token=${guestToken}`)}`
-    : '/auth/register'
+    ? claimHref(paths.register, assessmentId, guestToken)
+    : paths.register
 
   if (phase === 'error') {
     return (
-      <div className="min-h-screen bg-[#f5f5f7] flex items-center justify-center px-4">
+      <div lang={t.lang} dir={t.dir} className="min-h-screen bg-[#f5f5f7] flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-white rounded-3xl border border-[#d2d2d7] p-8 text-center space-y-5">
           <div className="text-red-600 text-sm">{error}</div>
-          <Button className="bg-[#4F46E5] hover:bg-[#4338CA] text-white" onClick={() => router.push('/dashboard')}>Back to dashboard</Button>
+          <Button className="bg-[#4F46E5] hover:bg-[#4338CA] text-white" onClick={() => router.push(paths.dashboard)}>{t.backToDashboard}</Button>
         </div>
       </div>
     )
@@ -78,7 +83,7 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
 
   if (phase === 'computing') {
     return (
-      <div className="min-h-screen bg-[#f5f5f7] flex items-center justify-center px-4">
+      <div lang={t.lang} dir={t.dir} className="min-h-screen bg-[#f5f5f7] flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-white rounded-3xl border border-[#d2d2d7] shadow-sm p-8 text-center space-y-6">
           <div className="relative w-16 h-16 mx-auto">
             <div className="absolute inset-0 rounded-full border-4 border-[#e0e7ff]" />
@@ -86,10 +91,9 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
             <div className="absolute inset-2 rounded-full border-2 border-[#a5b4fc] border-b-transparent animate-spin [animation-direction:reverse] [animation-duration:0.8s]" />
           </div>
           <div className="space-y-1.5">
-            <h2 className="text-[#1d1d1f] font-semibold text-base tracking-tight">Computing your results</h2>
+            <h2 className="text-[#1d1d1f] font-semibold text-base tracking-tight">{t.complete.computing}</h2>
             <p className="text-[#6e6e73] text-sm leading-relaxed">
-              Applying Item Response Theory to {childName}&apos;s answers<br />
-              and calculating standardised scores across all subjects.
+              {fmt(t.complete.computingText, { name: childName })}
             </p>
           </div>
           <div className="flex items-center justify-center gap-1.5">
@@ -104,7 +108,7 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
 
   // phase === 'done' — guest celebration + registration CTA
   return (
-    <div className="min-h-screen bg-[#f5f5f7] flex items-center justify-center px-4">
+    <div lang={t.lang} dir={t.dir} className="min-h-screen bg-[#f5f5f7] flex items-center justify-center px-4">
       <div className="w-full max-w-md bg-white rounded-3xl border border-[#d2d2d7] shadow-sm p-6 sm:p-8 space-y-6">
         {/* Celebration */}
         <div className="text-center space-y-3">
@@ -114,20 +118,16 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
             </svg>
           </div>
           <div>
-            <h2 className="text-xl font-bold text-[#1d1d1f] tracking-tight">{childName} finished all 4 subjects!</h2>
-            <p className="text-sm text-[#6e6e73] mt-1">The full academic report is ready.</p>
+            <h2 className="text-xl font-bold text-[#1d1d1f] tracking-tight">{fmt(t.complete.title, { name: childName })}</h2>
+            <p className="text-sm text-[#6e6e73] mt-1">{t.complete.text}</p>
           </div>
         </div>
 
         {/* Registration pitch */}
         <div className="rounded-2xl bg-[#eef2ff] border border-[#c7d2fe] p-5 space-y-3">
-          <p className="text-sm font-semibold text-[#1d1d1f]">Save {childName}&apos;s results permanently</p>
+          <p className="text-sm font-semibold text-[#1d1d1f]">{fmt(t.complete.saveTitle, { name: childName })}</p>
           <ul className="space-y-1.5">
-            {[
-              'Topic-by-topic breakdown — exact weak areas per subject',
-              'AI action plan — specific next steps for each subject',
-              'Track progress with a retest in 3 months',
-            ].map((item) => (
+            {t.complete.bullets.map((item) => (
               <li key={item} className="flex items-start gap-2 text-sm text-[#3730a3]">
                 <svg className="w-4 h-4 text-[#4F46E5] mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
@@ -140,7 +140,7 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
             href={claimUrl}
             className="block w-full text-sm font-semibold text-center bg-[#4F46E5] text-white rounded-xl py-3.5 hover:bg-[#4338CA] transition-colors"
           >
-            Create free account →
+            {t.createAccount}
           </Link>
         </div>
 
@@ -149,7 +149,7 @@ export default function CompleteClient({ assessmentId, childName }: CompleteClie
           onClick={() => router.push(`/assessment/${assessmentId}/results`)}
           className="w-full text-sm text-[#6e6e73] hover:text-[#1d1d1f] py-2 transition-colors"
         >
-          See results now{countdown > 0 ? ` (${countdown})` : ''}
+          {t.complete.seeResults}{countdown > 0 ? ` (${countdown})` : ''}
         </button>
       </div>
     </div>

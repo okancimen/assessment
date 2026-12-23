@@ -29,7 +29,7 @@ export default function StartAssessmentButton({
       const res = await fetch('/api/assessments', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ child_id: childId }),
+        body: JSON.stringify({ child_id: childId, locale }),
       })
 
       if (!res.ok) {

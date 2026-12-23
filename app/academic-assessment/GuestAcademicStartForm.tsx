@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
+import Link from 'next/link'
 import { trackEvent } from '@/lib/analytics'
 
 type Strings = {
@@ -15,6 +16,8 @@ type Strings = {
   resumeSub: string
   resumeCta: string
   resumeStartNew: string
+  /** Link to the English test, for children taught in English. Not shown on the English page. */
+  englishVersion?: string
 }
 
 const STRINGS: Record<string, Strings> = {
@@ -37,10 +40,11 @@ const STRINGS: Record<string, Strings> = {
     loadingLabel: 'Başlatılıyor…',
     disclaimer: 'Hesap gerekmez · ilk konu ~8 dk · tam rapor ~32 dk',
     errorFallback: 'Bir hata oluştu. Lütfen tekrar deneyin.',
-    resumeHeading: 'ın değerlendirmesi devam ediyor',
+    resumeHeading: ' — değerlendirme devam ediyor',
     resumeSub: 'Kaldığınız yerden devam edin — cevaplarınız kaydedildi.',
     resumeCta: 'Değerlendirmeye devam et →',
     resumeStartNew: 'Yeni bir tane başlat',
+    englishVersion: 'Çocuğunuz İngilizce mi eğitim alıyor? Testi İngilizce çözün',
   },
   fr: {
     namePlaceholder: "Prénom de l'enfant",
@@ -53,6 +57,7 @@ const STRINGS: Record<string, Strings> = {
     resumeSub: 'Reprenez exactement là où vous vous étiez arrêté.',
     resumeCta: "Continuer l'évaluation →",
     resumeStartNew: 'Recommencer depuis le début',
+    englishVersion: 'Votre enfant étudie en anglais ? Passez le test en anglais',
   },
   es: {
     namePlaceholder: 'Nombre del niño/a',
@@ -65,6 +70,7 @@ const STRINGS: Record<string, Strings> = {
     resumeSub: 'Continúa exactamente donde lo dejaste — tus respuestas están guardadas.',
     resumeCta: 'Continuar evaluación →',
     resumeStartNew: 'Empezar una nueva',
+    englishVersion: '¿Tu hijo/a estudia en inglés? Haz la prueba en inglés',
   },
   ar: {
     namePlaceholder: 'اسم الطفل',
@@ -77,6 +83,7 @@ const STRINGS: Record<string, Strings> = {
     resumeSub: 'تابع من حيث توقفت — إجاباتك محفوظة.',
     resumeCta: '← متابعة التقييم',
     resumeStartNew: 'ابدأ تقييماً جديداً',
+    englishVersion: 'هل يدرس طفلك بالإنجليزية؟ أجرِ الاختبار بالإنجليزية',
   },
   ru: {
     namePlaceholder: 'Имя ребёнка',
@@ -89,6 +96,7 @@ const STRINGS: Record<string, Strings> = {
     resumeSub: 'Продолжите с того места, где остановились — ответы сохранены.',
     resumeCta: 'Продолжить оценку →',
     resumeStartNew: 'Начать заново',
+    englishVersion: 'Ребёнок учится на английском? Пройдите тест на английском',
   },
   zh: {
     namePlaceholder: '孩子的名字',
@@ -101,6 +109,7 @@ const STRINGS: Record<string, Strings> = {
     resumeSub: '从上次中断的地方继续——您的答案已保存。',
     resumeCta: '继续测评 →',
     resumeStartNew: '重新开始',
+    englishVersion: '孩子接受英语授课？请做英文版测评',
   },
 }
 
@@ -137,18 +146,18 @@ export default function GuestAcademicStartForm({ locale = 'en' }: { locale?: str
     const res = await fetch('/api/assessment/guest-start', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: name.trim(), age: Number(age) }),
+      body: JSON.stringify({ name: name.trim(), age: Number(age), locale }),
     })
     const data = await res.json().catch(() => ({}))
     if (!res.ok) {
-      setError(data.error ?? s.errorFallback)
+      setError(locale === 'en' && data.error ? data.error : s.errorFallback)
       setLoading(false)
       return
     }
     localStorage.setItem(`guestToken_${data.assessmentId}`, data.guestToken)
     localStorage.setItem(`guestAcMeta_${data.assessmentId}`, JSON.stringify({ assessmentId: data.assessmentId, name: name.trim() }))
     trackEvent('guest_assessment_started', { label: locale })
-    router.push(`/assessment/${data.assessmentId}/question?name=${encodeURIComponent(name.trim())}`)
+    router.push(`/assessment/${data.assessmentId}/question`)
   }
 
   // Show resume cards for existing sessions, with option to start fresh
@@ -156,7 +165,7 @@ export default function GuestAcademicStartForm({ locale = 'en' }: { locale?: str
     return (
       <div className="flex flex-col gap-3 w-full max-w-sm mx-auto">
         {resumeSessions.map((session) => (
-          <div key={session.assessmentId} className="rounded-2xl border border-indigo-200 bg-indigo-50 p-5 text-left space-y-3">
+          <div key={session.assessmentId} className="rounded-2xl border border-indigo-200 bg-indigo-50 p-5 text-start space-y-3">
             <div>
               <p className="font-bold text-[#1d1d1f] text-base">
                 {session.name}{s.resumeHeading}
@@ -164,7 +173,7 @@ export default function GuestAcademicStartForm({ locale = 'en' }: { locale?: str
               <p className="text-sm text-[#6e6e73] mt-0.5">{s.resumeSub}</p>
             </div>
             <button
-              onClick={() => router.push(`/assessment/${session.assessmentId}/question?name=${encodeURIComponent(session.name)}`)}
+              onClick={() => router.push(`/assessment/${session.assessmentId}/question`)}
               className="w-full bg-[#4F46E5] hover:bg-indigo-700 text-white font-bold text-sm px-6 py-3 rounded-xl transition-colors"
             >
               {s.resumeCta}
@@ -229,6 +238,9 @@ export default function GuestAcademicStartForm({ locale = 'en' }: { locale?: str
         {loading ? s.loadingLabel : s.submitLabel}
       </button>
       <p className="text-xs text-[#6e6e73]">{s.disclaimer}</p>
+      {s.englishVersion && (
+        <Link href="/academic-assessment" className="text-xs text-[#4F46E5] hover:underline">{s.englishVersion}</Link>
+      )}
     </form>
   )
 }

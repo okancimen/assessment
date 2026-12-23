@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { isAdminEmail } from '@/lib/admin'
 import { generateRecommendations } from '@/lib/claude/recommendations'
+import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 // POST: regenerate recommendations for a completed assessment
 export async function POST(
@@ -29,7 +30,7 @@ export async function POST(
       return NextResponse.json({ error: 'Result not found', detail: fetchError?.message }, { status: 404 })
     }
 
-    const assessment = result.assessments as { children: { name: string; date_of_birth: string; parent_id: string } }
+    const assessment = result.assessments as { locale?: string; children: { name: string; date_of_birth: string; parent_id: string } }
     const child = assessment.children
 
     if (!adminMode && child.parent_id !== user.id) {
@@ -44,7 +45,7 @@ export async function POST(
     console.log('[regen-recs] current recommendations:', result.recommendations)
     console.log('[regen-recs] subject_scores keys:', Object.keys(result.subject_scores ?? {}))
 
-    const recommendations = await generateRecommendations(child.name, age, result.subject_scores)
+    const recommendations = await generateRecommendations(child.name, age, result.subject_scores, toAssessmentLocale(assessment.locale))
 
     console.log('[regen-recs] generated:', JSON.stringify(recommendations))
 

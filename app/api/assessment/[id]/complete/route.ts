@@ -1,13 +1,16 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { cookies } from 'next/headers'
-import { computeResults, computeOverallScore, getScoreLabel, estimateTheta } from '@/lib/assessment/adaptive'
+import { computeResults, computeOverallScore, estimateTheta } from '@/lib/assessment/adaptive'
 import { computeTrackFit } from '@/lib/claude/internship-questions'
 import { withOverloadRetry } from '@/lib/claude/questions'
 import { sendResultsEmail, sendInternshipAdminAlertEmail } from '@/lib/email'
 import { getReadinessTier, InternshipTrack } from '@/types'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { getAdminEmails, isAdminEmail } from '@/lib/admin'
+import { getAssessmentStrings } from '@/lib/assessment-i18n'
+import { bandIndex } from '@/lib/assessment-i18n/format'
+import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import Anthropic from '@anthropic-ai/sdk'
 
 const ai = new Anthropic()
@@ -105,8 +108,9 @@ async function handleAcademicComplete(id: string, supabase: any, assessment: any
       to: user.email,
       childName: child.name,
       overallScore: standardized_score,
-      scoreLabel: getScoreLabel(standardized_score),
+      scoreLabel: getAssessmentStrings(assessment.locale).bands[bandIndex(standardized_score)],
       resultsUrl: `${siteUrl}/assessment/${id}/results`,
+      locale: toAssessmentLocale(assessment.locale),
     }).catch(() => {})
   }
 

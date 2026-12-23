@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import { sendAcademicReminderEmail, sendInternshipReminderEmail, sendNoChildReminderEmail, sendNoAssessmentReminderEmail, sendGuestResumeReminderEmail } from '@/lib/email'
+import { getAssessmentStrings } from '@/lib/assessment-i18n'
+import { assessmentPaths, claimHref, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 // Supabase admin client — bypasses RLS to read all in-progress assessments
 function adminClient() {
@@ -35,8 +37,7 @@ export async function GET(req: NextRequest) {
   const { data: assessments, error } = await supabase
     .from('assessments')
     .select(`
-      id, assessment_type, child_id, started_at,
-      reminder_sent_at, reminder_count,
+      *,
       children (
         name, parent_id,
         student_user_id
@@ -106,6 +107,7 @@ export async function GET(req: NextRequest) {
           childName: child.name,
           assessmentId: a.id,
           reminderNumber: nextCount,
+          locale: toAssessmentLocale(a.locale),
         })
       }
 
@@ -132,7 +134,7 @@ export async function GET(req: NextRequest) {
 
   const { data: guestAssessments } = await supabase
     .from('assessments')
-    .select('id, guest_name, guest_token, guest_email, started_at')
+    .select('*')
     .eq('status', 'in_progress')
     .is('child_id', null)
     .not('guest_email', 'is', null)
@@ -142,14 +144,16 @@ export async function GET(req: NextRequest) {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://eduentry.com'
 
   for (const a of guestAssessments ?? []) {
+    const locale = toAssessmentLocale(a.locale)
     const resumeUrl = `${siteUrl}/assessment/${a.id}/question?token=${encodeURIComponent(a.guest_token)}`
-    const claimUrl  = `${siteUrl}/auth/register?redirect=${encodeURIComponent(`/api/assessment/claim?assessmentId=${a.id}&token=${a.guest_token}`)}`
+    const claimUrl  = `${siteUrl}${claimHref(assessmentPaths(locale).register, a.id, a.guest_token)}`
     try {
       await sendGuestResumeReminderEmail({
         to: a.guest_email,
-        guestName: a.guest_name ?? 'your child',
+        guestName: a.guest_name ?? getAssessmentStrings(locale).yourChild,
         resumeUrl,
         claimUrl,
+        locale,
       })
       await supabase
         .from('assessments')

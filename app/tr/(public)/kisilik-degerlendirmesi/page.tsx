@@ -279,7 +279,7 @@ export default function KisilikDegerlendirmesiPage() {
                 dot: 'bg-blue-500',
                 title: 'Akademik Değerlendirme',
                 sub: 'Şu an nerede?',
-                desc: 'Sözel akıl yürütme, matematik, İngilizce — yaş normuna göre standartlaştırılmış puan ve uluslararası kıyaslama.',
+                desc: 'Sözel akıl yürütme, matematik, Türkçe — yaş normuna göre standartlaştırılmış puan ve uluslararası kıyaslama.',
                 href: '/tr/akademik-degerlendirme',
                 cta: 'Akademik Değerlendirmeyi Başlat →',
               },

@@ -7,12 +7,12 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: '免费儿童学业测评：AI自适应测试 | Eduentry' },
   description:
-    '通过英语、数学、语言推理和非语言推理四大科目全面评估孩子的学业能力。适合6–20岁。无需注册。即时出结果。',
+    '通过语文、数学、语言推理和非语言推理四大科目全面评估孩子的学业能力。适合6–20岁。无需注册。即时出结果。',
   keywords: [
     '儿童学业测评',
     '免费儿童学业测试',
     'AI自适应学业测试',
-    '儿童数学英语测试',
+    '儿童语文数学测试',
     '语言推理测试儿童',
     '非语言推理测试',
     '小学学业评估',
@@ -53,8 +53,12 @@ export const metadata: Metadata = {
 
 const FAQS = [
   {
+    q: '题目是中文的吗？',
+    a: '是的。题目、页面和报告均为中文。如果孩子接受英语授课，也可以选择英文版测评。',
+  },
+  {
     q: '测评涵盖哪些科目？',
-    a: '测评涵盖四大核心科目：英语（阅读理解、语法、拼写）、数学（运算、代数、几何、数据处理）、语言推理和非语言推理。',
+    a: '测评涵盖四大核心科目：语文（阅读理解、语法、拼写）、数学（运算、代数、几何、数据处理）、语言推理和非语言推理。',
   },
   {
     q: '自适应难度是如何运作的？',
@@ -83,7 +87,7 @@ export default function ZhXueshuPingguPage() {
             <span className="text-[#4F46E5]">学业能力水平</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            一项自适应测评，涵盖英语、数学、语言推理与非语言推理——采用英国精英学校相同的标准化评分体系。无需账户，进度会自动保存。
+            一项自适应测评，涵盖语文、数学、语言推理与非语言推理——采用英国精英学校相同的标准化评分体系。无需账户，进度会自动保存。
           </p>
           <GuestAcademicStartForm locale="zh" />
           <p className="mt-3 text-sm text-[#6e6e73]">

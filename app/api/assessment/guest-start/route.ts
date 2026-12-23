@@ -3,6 +3,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { getInitialDifficulty } from '@/lib/assessment/adaptive'
 import { getClientIp, geolocateIp } from '@/lib/geo'
 import { SUBJECTS } from '@/types'
+import { isMissingLocaleColumn, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 function ageToDob(age: number): string {
   const d = new Date()
@@ -25,17 +26,19 @@ export async function POST(req: NextRequest) {
   const guestToken = crypto.randomUUID()
   const admin = createAdminClient()
 
-  const { data: assessment, error: assessmentError } = await admin
-    .from('assessments')
-    .insert({
-      guest_token: guestToken,
-      guest_name: name.trim(),
-      guest_age: ageNum,
-      status: 'pending',
-      assessment_type: 'academic',
-    })
-    .select('id')
-    .single()
+  const row = {
+    guest_token: guestToken,
+    guest_name: name.trim(),
+    guest_age: ageNum,
+    status: 'pending',
+    assessment_type: 'academic',
+  }
+  const insert = (values: object) => admin.from('assessments').insert(values).select('id').single()
+  let { data: assessment, error: assessmentError } = await insert({ ...row, locale: toAssessmentLocale(body.locale) })
+  if (isMissingLocaleColumn(assessmentError)) {
+    console.error('[guest-start] assessments.locale is missing: run supabase/migration_assessment_locale.sql. Starting in English.')
+    ;({ data: assessment, error: assessmentError } = await insert(row))
+  }
 
   if (assessmentError || !assessment) {
     return NextResponse.json({ error: assessmentError?.message ?? 'Failed to create' }, { status: 500 })

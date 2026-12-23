@@ -313,7 +313,7 @@ export default function ImkaniyatTiflikPage() {
               <div className="p-6">
                 <div className="grid grid-cols-2 gap-3 mb-5">
                   {[
-                    { label: 'الإنجليزية والمحو الأمية', score: '87', pct: 'المئين 82' },
+                    { label: 'العربية والمحو الأمية', score: '87', pct: 'المئين 82' },
                     { label: 'الرياضيات والعددي', score: '94', pct: 'المئين 91' },
                     { label: 'التفكير اللفظي', score: '79', pct: 'المئين 74' },
                     { label: 'التفكير المكاني', score: '112', pct: 'المئين 97' },

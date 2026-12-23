@@ -472,11 +472,12 @@ const LANG_META = {
   ZH: { flag: '🇨🇳', label: '中文' },
 }
 
-export default function LanguagePickerMain() {
+/** `locale` is for pages whose address has no language in it, such as a test's results. */
+export default function LanguagePickerMain({ locale }: { locale?: string }) {
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
   const pathname = usePathname()
-  const activeLang = detectLang(pathname)
+  const activeLang = locale ? (locale.toUpperCase() as ReturnType<typeof detectLang>) : detectLang(pathname)
 
   useEffect(() => {
     function onClick(e: MouseEvent) {
