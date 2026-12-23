@@ -1021,7 +1021,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     tldr: 'Okul notları, öğrencilerin sınıf içindeki göreli başarısını ölçer — ancak altta yatan bilişsel profili ortaya koymaz. Sözel akıl yürütme, sayısal yetenek, çalışan bellek ve uzamsal beceri alanlarındaki güçlü ve zayıf yönleri lise öncesinde belirlemek, ebeveynlere ve öğretmenlere belirsiz bir karne yerine somut bir yol haritası sunar.',
 
     date: '2026-09-27',
-    dateModified: '2026-11-04',
+    dateModified: '2026-12-23',
     readTime: '12 dk okuma',
     tags: ['Akademik Değerlendirme', 'Çocuk Gelişimi', 'Lise Hazırlığı', 'Bilişsel Profil'],
     faqs: [
@@ -1700,7 +1700,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       'Çocuğunuzun gelecekte işsiz kalmaması için 8 alışkanlık: eleştirel düşünme, dijital okuryazarlık, finansal zeka ve gerçek iş deneyimi.',
     tldr: 'McKinsey\'nin araştırmasına göre 2030\'a kadar küresel iş gücünün %14\'ü — yaklaşık 375 milyon çalışan — meslek değiştirmek zorunda kalacak. Yapay zekanın kolayca ikame edemediği beceriler ise tutarlı biçimde şunlar öne çıkıyor: eleştirel düşünme, yaratıcılık, duygusal zeka ve inisiyatif. Bu beceriler okul notlarıyla değil, erken yaşta edinilen alışkanlıklarla kazanılıyor.',
     date: '2026-10-04',
-    dateModified: '2026-10-04',
+    dateModified: '2026-12-23',
     readTime: '13 dk okuma',
     tags: ['Çocuk Gelişimi', 'Kariyer Gelişimi', 'Ebeveyn Rehberi', 'Dijital Okuryazarlık', 'Yapay Zeka', 'Finansal Okuryazarlık', 'Girişimcilik'],
     howToSteps: [
@@ -2356,8 +2356,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     contentSlug: 'map-score-global-benchmark',
     title: 'Çocuğunuzun MAP Puanı Küresel Olarak Ne Anlama Gelir? ABD ve Uluslararası Karşılaştırma',
     shortTitle: 'MAP Puanı Küresel Bağlam: ABD ve Uluslararası Kıyaslama',
-    description: `MAP puanları yalnızca ABD\'ye göre normlara dayanır. PISA 2025 matematik: ABD 463, Türkiye 462, OECD 463. ABD\'de 90. yüzdelik dilim (5. sınıf MAP RIT ${mathRit(5, 90)}) küresel 75. yüzdelik dilime karşılık gelir.`,
-    tldr: `MAP Growth çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır — küresel akranlarıyla değil. PISA 2025\'te ABD matematikte 463 puanla OECD ülkeleri arasında 22. sırada ve tam OECD ortalamasında. ABD\'de 90. yüzdelik dilimde olan bir öğrenci (5. sınıf Matematik RIT ${mathRit(5, 90)}) küresel ölçekte yaklaşık 75. yüzdelik dilime denk gelir. Türkiye 462 puanla hemen ardında. Çocuğunuz uluslararası üniversiteye veya küresel kariyere hedef koyuyorsa yalnızca ABD normları hikâyenin tamamını anlatmaz.`,
+    description: 'MAP puanı çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır. PISA 2025 matematikte ABD 463, Türkiye 462, OECD 463, Singapur 563 puan aldı.',
+    tldr: `MAP Growth çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır — küresel akranlarıyla değil. PISA 2025\'te ABD matematikte 463 puanla OECD ülkeleri arasında 22. sırada ve tam OECD ortalamasında. Türkiye 462 puanla hemen ardında. Çocuğunuz uluslararası üniversiteye veya küresel kariyere hedef koyuyorsa yalnızca ABD normları hikâyenin tamamını anlatmaz.`,
     date: '2026-11-09',
     dateModified: '2026-12-23',
     readTime: '8 dk okuma',
@@ -2373,7 +2373,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Hangi MAP RIT puanı uluslararası düzeyde rekabetçidir?',
-        a: `Resmi bir MAP–PISA dönüşümü yoktur; ancak kabaca bir kılavuz olarak 5. sınıf Matematik için: ABD 50. yüzdelik dilim (RIT ${mathRit(5, 50)}) uluslararası yaklaşık 43. yüzdelik dilime karşılık gelir. 90. yüzdelik dilim (RIT ${mathRit(5, 90)}) ise uluslararası yaklaşık 75. yüzdelik dilime denk gelir. ABD 95. yüzdelik dilimin üzerindeki (RIT ${mathRit(5, 95)}+) öğrenciler küresel ölçekte gerçekten rekabetçidir.`,
+        a: `Resmî bir MAP–PISA dönüşümü yoktur. ABD ve OECD matematik ortalaması aynı olduğundan ABD 50. yüzdelik (5. sınıf RIT ${mathRit(5, 50)}) OECD ülkeleri arasında da kabaca ortalamadır. Singapur ortalaması ise 100 PISA puanı daha yüksektir. ABD 95. yüzdelik ve üzeri (RIT ${mathRit(5, 95)}+) güçlü bir sonuçtur.`,
       },
     ],
     cta: {

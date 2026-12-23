@@ -202,17 +202,17 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
   {
     slug: 'pisa-2025-work-experience-student-readiness',
     title: 'PISA 2025: Bir Bursun Kapatabileceği Beceri Açığı',
-    description: 'PISA 2025, araştırmanın tarihindeki en dik küresel uygulamalı akıl yürütme puanı düşüşünü gösterdi. Üniversite öğrencileri için bu ne anlama geliyor — ve yapılandırılmış iş deneyimi bunu nasıl ele alıyor?',
+    description: 'PISA 2025\'te OECD ortalamaları matematik ve okumada bugüne kadarki en düşük düzeyine indi. Üniversite öğrencileri için bu ne anlama geliyor — ve yapılandırılmış iş deneyimi bunu nasıl ele alıyor?',
     tag: 'Üniversite Burs Programı',
     readTime: '5 dk',
     sections: [
       {
         heading: 'PISA 2025 gerçekte ne buldu?',
-        body: `PISA 2025, araştırmanın 2000 yılında başlamasından bu yana ortalama okuma ve matematik puanlarında tek bir döngüdeki en büyük düşüşü kaydetti. Düşüş bir bölgeyle sınırlı değildi — OECD üye ülkelerinde genel olarak tutarlıydı ve uygulamalı akıl yürütme ve veri yorumlama alanlarında özellikle keskin düşüşlerle birlikte geldi.\n\nRapor yazarları muhtemel neden hakkında açıktı: kritik gelişim yılları sekteye uğramış ve daha geniş bir uygulamalı öğrenme yerine müfredatı daraltarak yanıt veren bir eğitim sistemi.`,
+        body: `PISA 2025'te OECD ortalaması matematikte 463, okumada 461 ile bugüne kadarki en düşük düzeyine indi. 2015'ten bu yana okuma 28, matematik 22 puan geriledi; fen ise 7 puanlık düşüşle büyük ölçüde sabit kaldı. OECD yaklaşık 20 puanı bir yıllık öğrenme kazanımına denk sayıyor. Türkiye ise 2022'ye göre üç alanda da yükseldi.\n\nOECD, okumada özellikle bilgiyi değerlendirme, eleştirel düşünme ve farklı kanıtları birleştirme becerilerindeki düşüşe dikkat çekiyor.`,
       },
       {
         heading: 'Uygulamalı akıl yürütme açığı',
-        body: `İşverenler için en önemli PISA bulgusu uygulamalı akıl yürütme puanı — alışılmamış bir problemi alma, mevcut verilerden akıl yürütme ve savunulabilir bir sonuca varma becerisi. Bu puan, alan bilgisi puanlarından daha büyük bir marjla düştü; bu da "teoriyi biliyor" ile "bunu baskı altında uygulayabiliyor" arasındaki uçurun genişlediği anlamına geliyor.\n\nİşverenler yeni mezunları işe aldıklarında tam da bunu bildiriyor: içerik hatırlayabilen ama belirsizlik koşullarında harekete geçmekte zorlanan adaylar. Gerçek müşteri angajmanının içine koyan, gerçek bir brifingle ve gerçek bir son tarihle bir burs, bu açığa en doğrudan yanıttır.`,
+        body: `PISA'nın ölçtüğü şey işverenler için önemli: alışılmamış bir problemi ele alma, eldeki bilgilerden akıl yürütme ve savunulabilir bir sonuca varma becerisi. PISA, öğrencilerin müfredatın ne kadarını hatırladığını değil, bilgiyi nasıl uyguladığını ölçer.\n\nİşverenler yeni mezunları işe aldıklarında tam da bunu bildiriyor: içerik hatırlayabilen ama belirsizlik koşullarında harekete geçmekte zorlanan adaylar. Gerçek müşteri angajmanının içine koyan, gerçek bir brifingle ve gerçek bir son tarihle bir burs, bu açığa en doğrudan yanıttır.`,
       },
       {
         heading: 'Eduentry fellowship değerlendirmesi neyi test ediyor?',
@@ -220,7 +220,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Neden şimdi önemli?',
-        body: `PISA düşüşü, açığı proaktif olarak kapatan öğrenciler için özel bir fırsat yaratıyor. Uygulamalı akıl yürütme puanlarının ortalamada daha düşük olduğu bir kohortta, kanıtlanabilir uygulamalı deneyime sahip bir aday, beş yıl önce olduğundan çok daha belirgin öne çıkıyor.\n\nBurs, açığı kapatmanın en hızlı yollarından biri — her hafta deneyimli pratisyenler tarafından incelenen üç aylık gerçek uygulamalı çalışma, herhangi bir ek nitelikten çok daha önemli bir sinyal üretiyor.`,
+        body: `PISA düşüşü, açığı proaktif olarak kapatan öğrenciler için özel bir fırsat yaratıyor. Okuma ve matematik puanlarının ortalamada daha düşük olduğu bir kohortta, kanıtlanabilir uygulamalı deneyime sahip bir aday, beş yıl önce olduğundan çok daha belirgin öne çıkıyor.\n\nBurs, açığı kapatmanın en hızlı yollarından biri — her hafta deneyimli pratisyenler tarafından incelenen üç aylık gerçek uygulamalı çalışma, herhangi bir ek nitelikten çok daha önemli bir sinyal üretiyor.`,
       },
     ],
     cta: { label: 'Burs değerlendirmesini tamamla →', href: '/work-experience/apply' },

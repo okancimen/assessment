@@ -209,10 +209,10 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     shortTitle: '¿Cómo se compara tu hijo a nivel mundial?',
     description:
       'Los colegios selectivos y las universidades piensan en percentiles globales. Qué muestran los datos internacionales y qué significan para tu hijo.',
-    tldr: 'La puntuación media PISA en matemáticas de la OCDE es 472. España obtuvo una media de 474 en matemáticas en PISA 2022 — ligeramente por encima de la media OCDE, pero aproximadamente 100 puntos por debajo de Singapur (575). Una diferencia de 40 puntos PISA equivale a aproximadamente un año de escolarización.',
+    tldr: 'En PISA 2025, la media de la OCDE en matemáticas es 463. España obtiene 457 puntos, 6 por debajo de la media y 106 por debajo de Singapur (563). La OCDE considera que unos 20 puntos equivalen a un año de aprendizaje.',
 
     date: '2026-07-02',
-    dateModified: '2026-07-02',
+    dateModified: '2026-12-23',
     readTime: '10 min de lectura',
     tags: ['Benchmarks internacionales', 'PISA', 'Guía para padres', 'Pruebas estandarizadas', 'Desarrollo infantil'],
     faqs: [
@@ -222,7 +222,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: "¿Qué es una puntuación PISA 'buena' para la edad de mi hijo?",
-        a: 'PISA evalúa a estudiantes de 15 años en más de 80 países. La media de la OCDE es 472 en Matemáticas. Una puntuación por encima de 500 sitúa al estudiante sobre la media de la OCDE; por encima de 550, en aproximadamente el 20% superior mundial; por encima de 600, en torno al 5% superior. La media nacional del Reino Unido ronda 495–510, lo que significa que un estudiante en la media nacional ya está ligeramente por encima de la media de la OCDE — pero muy por detrás de países líderes como Singapur (575) y Japón (536).',
+        a: 'PISA evalúa solo a estudiantes de 15 años y no da puntuaciones individuales, así que la referencia son las medias de los países. En matemáticas, en PISA 2025: OCDE 463, España 457, Reino Unido 488, Japón 525 y Singapur 563. En esa escala, unos 420 puntos marcan el nivel básico (nivel 2), 545 el inicio del nivel 4 y 607 el del nivel 5.',
       },
       {
         q: '¿El ranking del colegio de mi hijo me dice cómo se compara globalmente?',
@@ -234,7 +234,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Cómo se compara el Reino Unido con otros países en los rankings educativos globales?',
-        a: 'El Reino Unido rinde por encima de la media de la OCDE en Lectura y Ciencias, y alrededor de la media en Matemáticas. Los sistemas educativos asiáticos de mayor rendimiento — Singapur, Hong Kong, Corea del Sur, Japón — superan al Reino Unido en 60–100 puntos PISA. En términos prácticos, un estudiante en la media nacional del Reino Unido en Matemáticas rinde aproximadamente al mismo nivel que un estudiante del cuartil inferior en Japón o Corea del Sur.',
+        a: 'El Reino Unido está por encima de la media de la OCDE en las tres materias de PISA 2025: matemáticas 488 (OCDE 463), lectura 494 (461) y ciencias 511 (482). En matemáticas, Japón (525) y Corea del Sur (522) le sacan unos 35 puntos, casi dos años de aprendizaje, y Singapur (563) le saca 75. España obtiene 457, 451 y 477.',
       },
     ],
     cta: {
@@ -476,23 +476,23 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     slug: 'pisa-2025-crisis-educativa-mundial-que-deben-saber-los-padres',
     title: 'PISA 2025: Crisis Educativa Mundial — Lo Que Todo Padre Necesita Saber',
     shortTitle: 'PISA 2025 Resultados: España y Comparativa por Países',
-    description: 'PISA 2025 muestra las puntuaciones más bajas de la OCDE en matemáticas, lectura y ciencias. Qué significa para las familias y por qué evaluar a tu hijo.',
-    tldr: 'PISA 2025 registró las puntuaciones medias más bajas en matemáticas, lectura y ciencias de la historia del programa. España se situó por debajo de la media OCDE en matemáticas y lectura. El informe PISA 2025 reveló que los estudiantes que utilizan IA para tareas específicas (resumir, redactar, investigar) obtienen aproximadamente 20 puntos menos en ciencias que quienes no lo hacen.',
+    description: 'PISA 2025: España obtiene 457 en matemáticas, 451 en lectura y 477 en ciencias, por debajo de la media OCDE. Comparativa por países y qué hacer.',
+    tldr: 'PISA 2025 registró las medias de la OCDE más bajas hasta ahora en matemáticas (463) y lectura (461); ciencias se mantuvo bastante estable (482). España obtuvo 457, 451 y 477, por debajo de la media en las tres materias. Quienes usan IA para resumir, redactar o investigar obtienen unos 20 puntos menos en ciencias, una relación que no es necesariamente causal.',
 
     date: '2026-09-10',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-23',
     readTime: '12 min de lectura',
     tags: ['PISA', 'Educación Global', 'Evaluación Académica', 'Matemáticas', 'Lectura'],
     faqs: [
-      { q: '¿Qué es PISA y por qué importa?', a: 'PISA (Programa para la Evaluación Internacional de Alumnos) evalúa a estudiantes de 15 años en 91 países en matemáticas, lectura y ciencias cada tres años. Es el estudio educativo más grande del mundo y la medida más autorizada para comparar sistemas educativos a nivel global.' },
+      { q: '¿Qué es PISA y por qué importa?', a: 'PISA (Programa para la Evaluación Internacional de Alumnos) evalúa a estudiantes de 15 años en matemáticas, lectura y ciencias. En 2025 participaron más de 760.000 estudiantes de 91 países y economías. Se realizaba cada tres años hasta 2018; después de 2025 pasa a un ciclo de cuatro años y la próxima edición es PISA 2029.' },
       { q: '¿Por qué han bajado tanto las puntuaciones en matemáticas y lectura?', a: 'Los investigadores señalan múltiples factores: pérdida de aprendizaje relacionada con la pandemia, mayor distracción digital (el 28% de los estudiantes dice que sus compañeros se distraen con dispositivos durante las clases), y el aumento de la "lectura apresurada": escanear contenido rápidamente sin comprensión real. Esta tasa casi se duplicó entre 2018 y 2025.' },
       { q: '¿Usar IA para los deberes perjudica el aprendizaje de mi hijo?', a: 'PISA 2025 encontró que los estudiantes que usan IA para tareas específicas como resumir textos, redactar o investigar obtienen alrededor de 20 puntos menos en ciencias que sus compañeros que no lo hacen — equivalente a aproximadamente un año de escolarización. El uso general de la IA con fines de aprendizaje no mostró efecto negativo cuando se combina con educación en alfabetización digital.' },
-      { q: '¿Cuáles son las puntuaciones PISA 2025 de España, Francia, Turquía y Arabia Saudita?', a: 'Puntuaciones medias en matemáticas: Singapur 575, Japón 536, Corea del Sur 524, Reino Unido 495, Francia 475, España 472, media OCDE 472, Turquía 463, Arabia Saudita 394. En lectura: Singapur 543, Japón 516, media OCDE 476, España 488, Francia 479, Turquía 479, Arabia Saudita 404. España destaca con una puntuación de lectura de 488, por encima de la media OCDE (476) y por encima de Francia. En matemáticas, España se sitúa exactamente en la media OCDE. Arabia Saudita queda significativamente por debajo en ambas áreas.' },
-      { q: '¿Cómo puedo saber si mi hijo está al nivel internacional?', a: 'Eduentry ofrece una evaluación adaptativa gratuita alineada con la misma escala internacional que PISA. Evalúa a niños de 6 a 17 años en matemáticas, inglés, razonamiento verbal y no verbal, y ofrece a los padres una clasificación percentil que muestra exactamente cómo se compara su hijo con sus pares a nivel mundial.' },
+      { q: '¿Cuáles son las puntuaciones PISA 2025 de España, Francia, Turquía y Arabia Saudita?', a: 'Puntuaciones medias en matemáticas en PISA 2025: Singapur 563, Japón 525, Corea del Sur 522, Reino Unido 488, media OCDE 463, Turquía 462, Francia 458, España 457, Arabia Saudí 390. En lectura: Singapur 535, Japón 503, Reino Unido 494, Turquía 472, media OCDE 461, Francia 456, España 451, Arabia Saudí 387. En ciencias, Turquía obtiene 494, Francia 483 y España 477, con una media OCDE de 482. España queda por debajo de la media en las tres materias: 6 puntos en matemáticas, 10 en lectura y 5 en ciencias.' },
+      { q: '¿Cómo puedo saber si mi hijo está al nivel internacional?', a: 'Eduentry ofrece una evaluación adaptativa gratuita con una puntuación estandarizada (media 100). Evalúa a niños de 6 a 17 años en matemáticas, inglés, razonamiento verbal y no verbal, y ofrece a los padres una clasificación percentil que muestra exactamente cómo se compara su hijo con sus pares a nivel mundial.' },
     ],
     cta: {
       heading: 'Descubre dónde está tu hijo — gratis',
-      body: 'La evaluación adaptativa de Eduentry evalúa a niños de 6 a 17 años en matemáticas, inglés, razonamiento verbal y no verbal en la misma escala internacional que PISA. Obtén un percentil global en menos de una hora.',
+      body: 'La evaluación adaptativa de Eduentry evalúa a niños de 6 a 17 años en matemáticas, inglés, razonamiento verbal y no verbal, con una puntuación estandarizada (media 100). Obtén un percentil global en menos de una hora.',
       label: 'Comenzar evaluación gratuita',
       href: 'https://eduentry.com/es',
     },
@@ -502,15 +502,16 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     title: '¿Qué es PISA? Resultados 2025, la pregunta sobre "PISA 2026" y su vínculo con el éxito profesional',
     shortTitle: '¿Qué es PISA? Resultados 2025 por país',
     description: '¿Qué es PISA, qué mide y existe PISA 2026? Y lo más importante: ¿predice el éxito profesional? Un análisis honesto desde la experiencia docente.',
-    tldr: 'PISA (Programa para la Evaluación Internacional de Alumnos) es una evaluación trienal que examina a jóvenes de 15 años en 91 países. Mide matemáticas, lectura y ciencias; la media OCDE ronda los 472–476 puntos en las tres materias. Las habilidades que evalúa PISA — razonamiento cuantitativo, comprensión lectora y resolución de problemas — coinciden con las más demandadas por los empleadores.',
+    tldr: 'PISA es la evaluación de la OCDE a estudiantes de 15 años en matemáticas, lectura y ciencias. En 2025 participaron 91 países y economías; las medias de la OCDE fueron 463, 461 y 482, y España obtuvo 457, 451 y 477. PISA 2026 no existe: la próxima edición es PISA 2029.',
 
     date: '2026-09-21',
+    dateModified: '2026-12-23',
     readTime: '11 min de lectura',
     tags: ['PISA', 'Desarrollo profesional', 'Evaluación académica', 'Prácticas', 'Guía para padres'],
     faqs: [
       {
         q: '¿Qué es PISA y cada cuántos años se realiza?',
-        a: 'PISA (Programme for International Student Assessment) es una evaluación de la OCDE que se aplica cada tres años en 91 países a estudiantes de 15 años. Mide matemáticas, lectura y ciencias; en 2025 se incorporó también la resolución de problemas computacionales. No es una competición: es la herramienta de referencia mundial para comparar sistemas educativos a escala internacional.',
+        a: 'PISA (Programme for International Student Assessment) es una evaluación de la OCDE a estudiantes de 15 años en matemáticas, lectura y ciencias; en 2025 se añadió la resolución de problemas computacionales. Se realizaba cada tres años hasta 2018 y, después de 2025, pasa a un ciclo de cuatro años. La próxima edición es PISA 2029.',
       },
       {
         q: '¿Qué es PISA 2025 y cuáles fueron los resultados globales?',
@@ -518,7 +519,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Existe PISA 2026?',
-        a: 'No. PISA se realiza cada tres años: el ciclo anterior fue PISA 2022, el más reciente es PISA 2025. Muchas personas buscan "PISA 2026" porque los resultados de PISA 2025 se publicaron en 2026, lo que genera confusión. El próximo ciclo será PISA 2028, con resultados previstos en 2029.',
+        a: 'No. Las últimas ediciones son PISA 2022 y PISA 2025. Muchas personas buscan "PISA 2026" porque los resultados de PISA 2025 se publicaron el 8 de septiembre de 2026. PISA pasa ahora a un ciclo de cuatro años: la próxima edición es PISA 2029.',
       },
       {
         q: '¿El rendimiento en PISA predice el éxito profesional?',
@@ -526,16 +527,16 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: 'PISA 2025 por países: ¿cómo quedan España, Francia, Turquía y Arabia Saudita?',
-        a: 'Ranking de matemáticas PISA 2025: Singapur 575, Japón 536, Corea del Sur 524, Reino Unido 495, Francia 475, España 472, media OCDE 472, Turquía 463, Arabia Saudita 394. En lectura: Singapur 543, Japón 516, media OCDE 476, España 488, Francia 479, Turquía 479, Arabia Saudita 404. España es uno de los países con mejor puntuación relativa en lectura respecto a sus matemáticas — un punto fuerte del sistema educativo español. Turquía supera la media OCDE en lectura pero no en matemáticas. Arabia Saudita queda muy por debajo de la media en ambas materias.',
+        a: 'Puntuaciones medias en matemáticas en PISA 2025: Singapur 563, Japón 525, Corea del Sur 522, Reino Unido 488, media OCDE 463, Turquía 462, Francia 458, España 457, Arabia Saudí 390. En lectura: Singapur 535, Japón 503, Reino Unido 494, Turquía 472, media OCDE 461, Francia 456, España 451, Arabia Saudí 387. En ciencias, Turquía obtiene 494, Francia 483 y España 477, con una media OCDE de 482. España queda por debajo de la media en las tres materias: 6 puntos en matemáticas, 10 en lectura y 5 en ciencias.',
       },
       {
         q: '¿Cómo saber en qué posición mundial estaría mi hijo si hubiera hecho PISA?',
-        a: 'PISA no evalúa a estudiantes individuales: trabaja con muestras representativas. Pero existe una forma de obtener una puntuación equivalente: la evaluación adaptativa de Eduentry, basada en la misma metodología (Teoría de Respuesta al Ítem), genera una puntuación estandarizada alineada con la escala internacional de PISA. Puedes ver en qué percentil global se sitúa tu hijo en matemáticas, comprensión lectora y razonamiento, en menos de una hora y de forma gratuita.',
+        a: 'PISA no evalúa a estudiantes individuales: trabaja con muestras representativas. Para situar a tu hijo de forma individual, la evaluación adaptativa de Eduentry, basada en la misma metodología (Teoría de Respuesta al Ítem), genera una puntuación estandarizada (media 100) y un percentil; no es una puntuación PISA. Puedes ver en qué percentil global se sitúa tu hijo en matemáticas, comprensión lectora y razonamiento, en menos de una hora y de forma gratuita.',
       },
     ],
     cta: {
       heading: 'Descubre dónde se sitúa tu hijo a nivel mundial — gratis',
-      body: 'La evaluación adaptativa de Eduentry genera una puntuación estandarizada alineada con PISA para niños de 6 a 17 años: matemáticas, comprensión lectora y razonamiento. Menos de una hora, sin registro previo.',
+      body: 'La evaluación adaptativa de Eduentry genera una puntuación estandarizada para niños de 6 a 17 años: matemáticas, comprensión lectora y razonamiento. Menos de una hora, sin registro previo.',
       label: 'Iniciar evaluación gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -545,16 +546,17 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     contentSlug: 'pisa-2025-work-experience-student-readiness',
     title: 'PISA 2025: Las Notas Caen en Todo el Mundo — Por Qué la Experiencia Laboral es la Respuesta',
     shortTitle: 'PISA 2025 y Experiencia Laboral: La Brecha de Preparación',
-    description: 'PISA 2025 registra las puntuaciones más bajas de la historia. Los datos apuntan a una solución: el contacto con el mundo laboral desarrolla otras habilidades.',
-    tldr: 'PISA 2025 evaluó a 690.000 estudiantes de 15 años en 91 países. Los países con mayor integración del aprendizaje basado en trabajo en la educación secundaria (Alemania, Suiza, Austria) puntúan sistemáticamente por encima de las medias OCDE. Los datos PISA muestran una correlación positiva entre la experiencia profesional estructurada durante el bachillerato y el rendimiento en ciencias y matemáticas.',
+    description: 'PISA 2025: las medias de la OCDE en matemáticas y lectura son las más bajas registradas. Qué dice sobre las habilidades aplicadas y la experiencia laboral.',
+    tldr: 'PISA 2025 evaluó a más de 760.000 estudiantes de 15 años en 91 países y economías. Las medias de la OCDE en matemáticas y lectura son las más bajas registradas; ciencias se mantuvo bastante estable. PISA mide la capacidad de aplicar conocimientos, y una experiencia laboral bien organizada es una forma de desarrollarla.',
 
     date: '2026-09-11',
+    dateModified: '2026-12-23',
     readTime: '13 min de lectura',
     tags: ['Work Experience', 'Internship', 'Student Skills', 'Future of Education', 'Career Development'],
     faqs: [
       {
         q: '¿Qué encontró PISA 2025 sobre el rendimiento de los estudiantes?',
-        a: 'PISA 2025 evaluó a más de 760.000 estudiantes en 91 países y encontró que los puntajes promedio de la OCDE en lectura, matemáticas y ciencias están en sus niveles más bajos jamás registrados. La lectura cayó 28 puntos y las matemáticas 22 puntos entre 2015 y 2025. El informe también encontró que los estudiantes que usan IA para tareas escolares obtienen aproximadamente 20 puntos menos que los que no la usan.',
+        a: 'PISA 2025 evaluó a más de 760.000 estudiantes en 91 países y encontró que los puntajes promedio de la OCDE en lectura y matemáticas están en sus niveles más bajos jamás registrados, mientras que ciencias se mantuvo bastante estable (7 puntos menos desde 2015). La lectura cayó 28 puntos y las matemáticas 22 puntos entre 2015 y 2025. El informe también encontró que los estudiantes que usan IA para ciertas tareas escolares obtienen unos 20 puntos menos en ciencias; la OCDE advierte que no es necesariamente una relación causal.',
       },
       {
         q: '¿Por qué es importante la experiencia laboral temprana para los estudiantes?',
@@ -710,7 +712,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'Las notas escolares miden el rendimiento relativo en clase, no el perfil cognitivo subyacente del alumno. Identificar las fortalezas y debilidades en razonamiento verbal, aptitud numérica, memoria de trabajo y razonamiento espacial antes del bachillerato proporciona a padres y docentes una hoja de ruta precisa, mucho más útil que un boletín de notas convencional.',
 
     date: '2026-09-27',
-    dateModified: '2026-09-27',
+    dateModified: '2026-12-23',
     readTime: '12 min de lectura',
     tags: ['Evaluación académica', 'Desarrollo infantil', 'Preparación bachillerato', 'Perfil cognitivo'],
     faqs: [
@@ -833,6 +835,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       'Las notas solo muestran el rendimiento actual, no el potencial. Cómo la evaluación adaptativa revela fortalezas y carencias de tu hijo de 6 a 17 años.',
     tldr: 'La evaluación adaptativa de Eduentry mide los cuatro dominios cognitivos que predicen el éxito escolar: razonamiento verbal, razonamiento no verbal, habilidades matemáticas y competencia en inglés. El sistema se ajusta en tiempo real a cada respuesta, trazando el techo real del niño sin ansiedad ante los exámenes.',
     date: '2026-09-30',
+    dateModified: '2026-12-23',
     readTime: '8 min de lectura',
     tags: ['Evaluación Académica', 'Desarrollo Infantil', 'Guía para Padres', 'Perfil Cognitivo', 'Razonamiento Verbal'],
     faqs: [
@@ -854,7 +857,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Qué puedo hacer con los resultados?',
-        a: 'El informe da una puntuación estandarizada para cada uno de los cuatro dominios calibrada con la misma escala de 100 puntos de PISA. Razonamiento verbal fuerte → invertir en actividades lingüísticas. Razonamiento no verbal alto → explorar programas de programación, robótica o diseño. Habilidad matemática por debajo de la norma → encontrar apoyo específico antes de que se acumule en secundaria.',
+        a: 'El informe da una puntuación estandarizada para cada uno de los cuatro dominios en una escala de media 100. Razonamiento verbal fuerte → invertir en actividades lingüísticas. Razonamiento no verbal alto → explorar programas de programación, robótica o diseño. Habilidad matemática por debajo de la norma → encontrar apoyo específico antes de que se acumule en secundaria.',
       },
     ],
     cta: {
@@ -1113,18 +1116,18 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     title: 'Informe de Referencias Académicas Globales 2026: Tendencias Internacionales de Puntuación y Evaluación',
     shortTitle: 'Informe de Referencias Académicas Globales 2026',
     description: 'Tendencias de los exámenes estandarizados internacionales en 2026: puntuaciones SAS, PISA/TIMSS, el SAT digital y los percentiles para admisiones selectivas.',
-    tldr: 'La puntuación media PISA de la OCDE en matemáticas, lectura y ciencias es aproximadamente 472–476. El Reino Unido supera la media de la OCDE en lectura y ciencias y está en la media o ligeramente por encima en matemáticas. Singapur lidera a nivel mundial en las tres asignaturas, con una puntuación 70–100 puntos PISA por encima del Reino Unido.',
+    tldr: 'En PISA 2025, la media de la OCDE es 463 en matemáticas, 461 en lectura y 482 en ciencias. El Reino Unido está por encima en las tres materias (488, 494, 511). Singapur obtiene 563 en matemáticas, 75 puntos más que el Reino Unido; la OCDE considera que unos 20 puntos equivalen a un año de aprendizaje.',
     date: '2026-06-16',
-    dateModified: '2026-10-02',
+    dateModified: '2026-12-23',
     readTime: '9 min de lectura',
     tags: ['Pruebas Estandarizadas', 'Referencias Internacionales', '11+', 'SAT Digital', 'PISA', 'Colegios Selectivos', 'SAS', 'IB'],
     faqs: [
       { q: '¿Cuál es una buena puntuación estandarizada para entrar en un colegio selectivo en el Reino Unido?', a: 'Para la mayoría de los colegios selectivos en Inglaterra, una Puntuación de Edad Estandarizada (SAS) de 115 o superior coloca al niño en el rango selectivo. Los colegios más competitivos de Londres requieren puntuaciones de 127–132, lo que corresponde al percentil 97–99.' },
       { q: '¿Cómo se compara el examen 11+ del Reino Unido con los estándares académicos internacionales?', a: 'La escala SAS del 11+ del Reino Unido (media 100, DE 15) es directamente comparable a las evaluaciones cognitivas internacionales como CAT4, CogAT y WISC-V. Un SAS de 115 corresponde aproximadamente al percentil 84.' },
-      { q: '¿Cuál es la puntuación PISA promedio del Reino Unido?', a: 'El Reino Unido generalmente obtiene entre 495 y 510 en Matemáticas PISA, por encima de la media de la OCDE de 472 pero por debajo de países líderes como Singapur (575), Japón (536) y Corea del Sur (527).' },
-      { q: '¿Qué es una buena puntuación PISA para un niño?', a: 'Una puntuación superior a 545 (Nivel 5) coloca al estudiante en el 8–10% superior a nivel global. La media de la OCDE es aproximadamente 472–476. Singapur lidera con 575 en Matemáticas.' },
+      { q: '¿Cuál es la puntuación PISA promedio del Reino Unido?', a: 'En PISA 2025, el Reino Unido obtuvo 488 en matemáticas, 494 en lectura y 511 en ciencias, por encima de las medias de la OCDE (463, 461 y 482). En matemáticas está por detrás de Singapur (563), Japón (525) y Corea del Sur (522).' },
+      { q: '¿Qué es una buena puntuación PISA para un niño?', a: 'PISA no da puntuaciones individuales. En la escala de matemáticas, unos 420 puntos marcan el nivel básico (nivel 2), 545 el inicio del nivel 4 y 607 el del nivel 5, el de alto rendimiento. La media de la OCDE en 2025 fue 463.' },
       { q: '¿Qué es una Puntuación de Edad Estandarizada (SAS) y cómo se calcula?', a: 'El SAS es una puntuación normalizada con media 100 y desviación estándar 15, ajustada por la edad exacta del niño en meses. Corrige la brecha de desarrollo entre los niños nacidos en otoño y los nacidos en verano dentro del mismo curso escolar.' },
-      { q: '¿Cómo se compara Singapur con el Reino Unido en estándares educativos?', a: 'Singapur lidera constantemente los rankings PISA, con aproximadamente 575 en Matemáticas frente a los 495–510 del Reino Unido — una brecha de aproximadamente 2–3 años de escolarización.' },
+      { q: '¿Cómo se compara Singapur con el Reino Unido en estándares educativos?', a: 'En PISA 2025, Singapur obtuvo 563 en matemáticas y el Reino Unido 488. Son 75 puntos de diferencia, más de tres años de aprendizaje según la equivalencia de la OCDE (unos 20 puntos por año).' },
       { q: '¿Cómo funciona el SAT Digital en 2026?', a: 'El SAT Digital usa Pruebas Adaptativas por Etapas (MST): todos hacen el mismo primer módulo, y el rendimiento determina el segundo módulo. Cometer demasiados errores en el Módulo 1 dirige al alumno al módulo más fácil, limitando la puntuación máxima a aproximadamente 1350.' },
       { q: '¿Cuál es la puntuación media del diploma IB en todo el mundo?', a: 'La puntuación media mundial del Diploma IB es aproximadamente 29–30 sobre un máximo de 45. Los estudiantes que apuntan a universidades de élite del Reino Unido generalmente necesitan 40+ puntos.' },
       { q: '¿En qué percentil necesita estar mi hijo para entrar en un colegio selectivo?', a: 'Para la mayoría de los colegios selectivos del Reino Unido, el percentil 84 o superior (SAS 115+). Para los más competitivos, el umbral efectivo es el percentil 97–99. Para admisiones selectivas internacionales, el percentil 90 es generalmente el mínimo competitivo.' },
@@ -1263,7 +1266,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       '8 hábitos que protegen a los niños del desempleo: pensamiento crítico, IA, educación financiera y experiencia real, según McKinsey, el FEM y la OCDE.',
     tldr: 'McKinsey estima que unos 375 millones de trabajadores en todo el mundo — el 14% de la fuerza laboral — necesitarán cambiar de ocupación para 2030. Pero las habilidades más difíciles de replicar para la IA son consistentes en todos los estudios principales: pensamiento crítico, creatividad, inteligencia emocional e iniciativa. Estas no se construyen con calificaciones; se construyen con hábitos formados temprano.',
     date: '2026-10-04',
-    dateModified: '2026-10-04',
+    dateModified: '2026-12-23',
     readTime: '13 min de lectura',
     tags: ['Desarrollo Infantil', 'Desarrollo Profesional', 'Guía para Padres', 'Alfabetización Digital', 'Emprendimiento'],
     faqs: [

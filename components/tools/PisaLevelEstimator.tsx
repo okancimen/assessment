@@ -56,7 +56,7 @@ export default function PisaLevelEstimator() {
             className="mt-1.5 w-full rounded-xl border border-[#d2d2d7] bg-white px-4 py-3 text-sm text-[#1d1d1f] focus:outline-none focus:border-[#4F46E5]"
           />
         </label>
-        <p className="text-xs text-[#6e6e73] mt-1.5">Scores typically range from ~200 to ~700. OECD average ≈ 490.</p>
+        <p className="text-xs text-[#6e6e73] mt-1.5">Scores typically range from ~200 to ~700. OECD average ≈ {oecdAvg.avg}.</p>
       </div>
 
       {/* Result */}
@@ -112,7 +112,7 @@ export default function PisaLevelEstimator() {
       {level && (
         <div>
           <p className="text-xs font-semibold text-[#6e6e73] uppercase tracking-wider mb-2">
-            Country averages for context (PISA 2022)
+            Country averages for context (PISA 2025)
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
             {COUNTRY_AVERAGES.map(({ country, flag, avg }) => (
@@ -156,8 +156,8 @@ export default function PisaLevelEstimator() {
       )}
 
       <p className="text-[11px] text-[#94A3B8] leading-relaxed">
-        PISA proficiency cut scores based on OECD PISA 2022 results (published November 2023). Country averages
-        are composite (Reading + Maths + Science) rounded to the nearest whole number. PISA scores are not
+        Proficiency levels use the OECD cut scores for Mathematics; Reading and Science differ slightly. Country averages
+        are composite (Reading + Maths + Science) rounded to the nearest whole number, from PISA 2025 (OECD, September 2026). PISA scores are not
         directly comparable across subjects or cycles. Not an official OECD tool.
       </p>
     </div>

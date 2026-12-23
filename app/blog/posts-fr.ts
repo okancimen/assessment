@@ -202,10 +202,10 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     shortTitle: 'Comment se compare votre enfant à l\'échelle mondiale ?',
     description:
       'Comprendre les comparaisons académiques internationales : comment lire les scores PISA, les repères britanniques et les niveaux IB pour votre enfant.',
-    tldr: 'La moyenne PISA en mathématiques de l\'OCDE est de 472 points. La France a obtenu 474 points en maths lors de PISA 2022 — légèrement au-dessus de la moyenne OCDE, mais environ 100 points en dessous de Singapour (575). Une différence de 40 points PISA équivaut à environ un an de scolarisation.',
+    tldr: 'En mathématiques, la moyenne de l\'OCDE à PISA 2025 est de 463 points. La France obtient 458 points, 5 de moins que la moyenne et 105 de moins que Singapour (563). Pour l\'OCDE, environ 20 points correspondent à une année d\'apprentissage.',
 
     date: '2026-09-09',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-23',
     readTime: '8 min de lecture',
     tags: ['Academic Assessment', 'Child Development', 'PISA'],
     faqs: [
@@ -215,11 +215,11 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'Qu\'est-ce que PISA et pourquoi est-ce important ?',
-        a: 'PISA (Programme International pour le Suivi des Acquis des élèves) est l\'évaluation internationale la plus reconnue, menée tous les trois ans par l\'OCDE auprès de 600 000 élèves de 15 ans dans plus de 80 pays. Elle mesure la capacité à appliquer les connaissances en lecture, mathématiques et sciences dans des contextes réels — pas seulement à mémoriser le programme scolaire. Les résultats sont largement utilisés pour comparer les systèmes éducatifs.',
+        a: 'PISA (Programme international pour le suivi des acquis des élèves) est l\'enquête de l\'OCDE qui compare les élèves de 15 ans en lecture, mathématiques et sciences. L\'édition 2025 a réuni plus de 760 000 élèves dans 91 pays et économies. Elle mesure la capacité à appliquer ses connaissances dans des situations réelles. Le prochain cycle aura lieu en 2029.',
       },
       {
         q: 'Comment fonctionne la notation standardisée d\'Eduentry ?',
-        a: 'Eduentry utilise la même échelle que PISA et CAT4 : moyenne 100, écart-type 15. Un score de 100 correspond exactement à la moyenne. 110-119 signifie au-dessus de la moyenne, 120+ est exceptionnel. Les scores sont calculés à l\'aide de la Théorie de Réponse à l\'Item (TRI) avec estimation MAP — la même méthode que les grandes évaluations professionnelles.',
+        a: 'Eduentry utilise la même échelle que le CAT4 : moyenne 100, écart-type 15. Un score de 100 correspond exactement à la moyenne. 110-119 signifie au-dessus de la moyenne, 120+ est exceptionnel. Les scores sont calculés à l\'aide de la Théorie de Réponse à l\'Item (TRI) avec estimation MAP — la même méthode que les grandes évaluations professionnelles.',
       },
       {
         q: 'Mon enfant peut-il améliorer son score ?',
@@ -531,20 +531,20 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
   },
   {
     slug: 'score-pisa-france-analyse',
-    title: 'Scores PISA France 2022 : analyse et ce que cela signifie pour votre enfant',
+    title: 'Scores PISA France 2025 : analyse et ce que cela signifie pour votre enfant',
     shortTitle: 'Scores PISA France 2025 : résultats et classement',
     description:
-      'Les résultats PISA 2022 de la France : sa place face aux autres pays, les compétences évaluées et comment interpréter ces scores pour votre enfant.',
-    tldr: 'La France a obtenu en 2022 une moyenne PISA de 474 en mathématiques, 474 en lecture et 487 en sciences — légèrement en dessous de la moyenne OCDE dans les deux premières matières. La France se classe derrière l\'Estonie, le Japon, la Corée du Sud et le Canada dans les trois domaines.',
+      'Résultats PISA 2025 de la France : 458 en maths, 456 en lecture, 483 en sciences. Sa place parmi 91 pays et comment lire ces scores pour votre enfant.',
+    tldr: 'À PISA 2025, la France obtient 458 en mathématiques, 456 en lecture et 483 en sciences, pour des moyennes OCDE de 463, 461 et 482. Elle se classe 33e, 28e et 27e sur 91 pays et économies. Par rapport à 2022, elle perd 16 points en mathématiques, 18 en lecture et 4 en sciences.',
 
     date: '2026-09-09',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-23',
     readTime: '9 min de lecture',
     tags: ['PISA', 'Academic Assessment', 'Child Development', 'France'],
     faqs: [
       {
         q: 'Où se situe la France dans le classement PISA 2025 — et comment se comparent la Turquie, l\'Espagne et l\'Arabie Saoudite ?',
-        a: 'Scores moyens PISA 2025 en mathématiques : Singapour 575, Japon 536, Corée du Sud 524, Royaume-Uni 495, France 475, Espagne 472, moyenne OCDE 472, Turquie 463, Arabie Saoudite 394. En lecture : Singapour 543, Japon 516, moyenne OCDE 476, Espagne 488, France 479, Turquie 479, Arabie Saoudite 404. La France se situe juste au-dessus de la moyenne OCDE, l\'Espagne performe légèrement mieux en lecture malgré un score similaire en maths. La Turquie dépasse la moyenne OCDE en lecture mais reste en dessous en mathématiques. L\'Arabie Saoudite se situe nettement en dessous de la moyenne dans les deux domaines.',
+        a: 'Scores moyens en mathématiques à PISA 2025 : Singapour 563, Japon 525, Corée du Sud 522, Royaume-Uni 488, moyenne OCDE 463, Turquie 462, France 458, Espagne 457, Arabie saoudite 390. En lecture : Singapour 535, Japon 503, Royaume-Uni 494, Turquie 472, moyenne OCDE 461, France 456, Espagne 451, Arabie saoudite 387. En sciences, la Turquie obtient 494, la France 483 et l\'Espagne 477, pour une moyenne OCDE de 482. La France est donc proche de la moyenne : 5 points en dessous en mathématiques et en lecture, 1 point au-dessus en sciences.',
       },
       {
         q: 'Que mesure exactement PISA ?',
@@ -608,16 +608,17 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     contentSlug: 'pisa-2025-work-experience-student-readiness',
     title: 'PISA 2025 : Les Notes Chutent Partout — Pourquoi l\'Expérience Professionnelle est la Réponse',
     shortTitle: 'PISA 2025 et Expérience Professionnelle',
-    description: 'PISA 2025 révèle les résultats les plus bas jamais mesurés. Les données pointent une solution : le contact avec le monde réel développe d\'autres compétences.',
-    tldr: 'PISA 2025 a évalué 690 000 élèves de 15 ans dans 91 pays. Les pays qui intègrent davantage l\'apprentissage en milieu professionnel dans l\'enseignement secondaire (Allemagne, Suisse, Autriche) obtiennent systématiquement des scores supérieurs aux moyennes OCDE. Les données PISA montrent une corrélation positive entre l\'expérience professionnelle structurée au lycée et les performances en sciences et en mathématiques.',
+    description: 'PISA 2025 : les moyennes de l\'OCDE en maths et en lecture sont au plus bas. Ce que cela dit des compétences appliquées et du rôle de l\'expérience pro.',
+    tldr: 'PISA 2025 a évalué plus de 760 000 élèves de 15 ans dans 91 pays et économies. Les moyennes de l\'OCDE en mathématiques et en lecture sont les plus basses jamais mesurées ; les sciences restent globalement stables. PISA mesure la capacité à appliquer ses connaissances, et une expérience professionnelle bien encadrée est une façon de la développer.',
 
     date: '2026-09-11',
+    dateModified: '2026-12-23',
     readTime: '13 min de lecture',
     tags: ['Work Experience', 'Internship', 'Student Skills', 'Future of Education', 'Career Development'],
     faqs: [
       {
         q: 'Que révèle PISA 2025 sur les performances des élèves ?',
-        a: 'PISA 2025 a évalué plus de 760 000 élèves dans 91 pays et a constaté que les scores moyens de l\'OCDE en lecture, mathématiques et sciences sont à leurs niveaux les plus bas jamais enregistrés. La lecture a chuté de 28 points et les mathématiques de 22 points entre 2015 et 2025. Les élèves qui utilisent l\'IA pour les devoirs obtiennent environ 20 points de moins que ceux qui ne l\'utilisent pas.',
+        a: 'PISA 2025 a évalué plus de 760 000 élèves dans 91 pays et a constaté que les scores moyens de l\'OCDE en lecture et en mathématiques sont à leurs niveaux les plus bas jamais enregistrés, tandis que les sciences restent globalement stables (−7 points depuis 2015). La lecture a chuté de 28 points et les mathématiques de 22 points entre 2015 et 2025. Les élèves qui confient à l\'IA certaines tâches scolaires obtiennent environ 20 points de moins en sciences ; l\'OCDE précise que ce lien n\'est pas forcément causal.',
       },
       {
         q: 'Pourquoi l\'expérience professionnelle précoce est-elle importante ?',
@@ -639,23 +640,23 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     slug: 'pisa-2025-crise-education-mondiale-ce-que-les-parents-doivent-savoir',
     title: 'PISA 2025 : Crise de l\'Éducation Mondiale — Ce Que Chaque Parent Doit Savoir',
     shortTitle: 'PISA 2025 : La Crise de l\'Éducation Mondiale',
-    description: 'PISA 2025 : les scores les plus bas jamais mesurés en maths, lecture et sciences dans l\'OCDE. Ce que cela signifie pour les familles et votre enfant.',
-    tldr: 'PISA 2025 a enregistré les moyennes les plus basses en mathématiques, lecture et sciences depuis la création du programme à l\'échelle des pays OCDE. PISA 2025 révèle que les élèves qui utilisent l\'IA pour des tâches spécifiques (résumer, rédiger, rechercher) obtiennent environ 20 points de moins en sciences que ceux qui ne l\'utilisent pas — l\'équivalent d\'environ un an de scolarisation.',
+    description: 'PISA 2025 : moyennes OCDE au plus bas en maths (463) et en lecture (461). Scores de la France et des autres pays, et ce que les parents peuvent faire.',
+    tldr: 'PISA 2025 enregistre les moyennes OCDE les plus basses jamais mesurées en mathématiques (463) et en lecture (461) ; les sciences restent globalement stables (482). La France obtient 458, 456 et 483. Les élèves qui utilisent l\'IA pour résumer, rédiger ou rechercher ont environ 20 points de moins en sciences, un lien qui n\'est pas forcément causal.',
 
     date: '2026-09-10',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-23',
     readTime: '12 min de lecture',
     tags: ['PISA', 'Éducation Mondiale', 'Évaluation Académique', 'Mathématiques', 'Lecture'],
     faqs: [
-      { q: 'Qu\'est-ce que PISA et pourquoi est-ce important ?', a: 'PISA (Programme International pour le Suivi des Acquis des élèves) évalue les élèves de 15 ans dans 91 pays en mathématiques, lecture et sciences tous les trois ans. C\'est le plus grand benchmark éducatif standardisé au monde et la mesure la plus fiable pour comparer les systèmes éducatifs à l\'échelle mondiale.' },
+      { q: 'Qu\'est-ce que PISA et pourquoi est-ce important ?', a: 'PISA (Programme international pour le suivi des acquis des élèves) évalue les élèves de 15 ans en mathématiques, lecture et sciences. Plus de 760 000 élèves de 91 pays et économies ont participé en 2025. L\'enquête avait lieu tous les trois ans jusqu\'en 2018 ; après 2025, elle passe à un rythme de quatre ans, et le prochain cycle est PISA 2029.' },
       { q: 'Pourquoi les scores en mathématiques et en lecture ont-ils autant chuté ?', a: 'Les chercheurs pointent plusieurs facteurs : les pertes d\'apprentissage liées à la pandémie, la distraction numérique accrue (28 % des élèves déclarent que leurs camarades sont distraits par des appareils pendant les cours de sciences), et la montée de la « lecture hâtive » — parcourir rapidement le contenu sans vraie compréhension. Ce taux a presque doublé entre 2018 et 2025.' },
       { q: 'L\'utilisation de l\'IA pour les devoirs nuit-elle à l\'apprentissage de mon enfant ?', a: 'PISA 2025 a constaté que les élèves qui utilisent l\'IA pour des tâches scolaires spécifiques comme résumer, rédiger ou faire des recherches obtiennent environ 20 points de moins en sciences que leurs pairs qui ne le font pas — l\'équivalent d\'environ une année de scolarité. L\'utilisation générale de l\'IA à des fins d\'apprentissage n\'a montré aucun effet négatif lorsqu\'elle est couplée à une éducation à l\'IA.' },
-      { q: 'Quels sont les scores PISA 2025 de la France, la Turquie, l\'Espagne et l\'Arabie Saoudite ?', a: 'Scores moyens en mathématiques : Singapour 575, Japon 536, Corée du Sud 524, Royaume-Uni 495, France 475, Espagne 472, moyenne OCDE 472, Turquie 463, Arabie Saoudite 394. En lecture : Singapour 543, Japon 516, moyenne OCDE 476, Espagne 488, France 479, Turquie 479, Arabie Saoudite 404. La France se maintient légèrement au-dessus de la moyenne OCDE ; l\'Espagne performe remarquablement en lecture (488). La Turquie dépasse la moyenne OCDE en lecture malgré un retard en mathématiques. L\'Arabie Saoudite se situe nettement en dessous de la moyenne OCDE dans les deux domaines.' },
-      { q: 'Comment savoir si mon enfant est au niveau international ?', a: 'Eduentry propose une évaluation adaptative gratuite alignée sur la même échelle internationale que PISA. Elle teste les enfants de 6 à 17 ans en mathématiques, anglais, raisonnement verbal et non verbal, et fournit aux parents un rang percentile montrant exactement où leur enfant se situe par rapport à ses pairs dans le monde.' },
+      { q: 'Quels sont les scores PISA 2025 de la France, la Turquie, l\'Espagne et l\'Arabie Saoudite ?', a: 'Scores moyens en mathématiques à PISA 2025 : Singapour 563, Japon 525, Corée du Sud 522, Royaume-Uni 488, moyenne OCDE 463, Turquie 462, France 458, Espagne 457, Arabie saoudite 390. En lecture : Singapour 535, Japon 503, Royaume-Uni 494, Turquie 472, moyenne OCDE 461, France 456, Espagne 451, Arabie saoudite 387. En sciences, la Turquie obtient 494, la France 483 et l\'Espagne 477, pour une moyenne OCDE de 482. La France est donc proche de la moyenne : 5 points en dessous en mathématiques et en lecture, 1 point au-dessus en sciences.' },
+      { q: 'Comment savoir si mon enfant est au niveau international ?', a: 'Eduentry propose une évaluation adaptative gratuite avec un score standardisé (moyenne 100). Elle teste les enfants de 6 à 17 ans en mathématiques, anglais, raisonnement verbal et non verbal, et fournit aux parents un rang percentile montrant exactement où leur enfant se situe par rapport à ses pairs dans le monde.' },
     ],
     cta: {
       heading: 'Découvrez où se situe votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative d\'Eduentry teste les 6–17 ans en mathématiques, anglais, raisonnement verbal et non verbal sur la même échelle internationale que PISA. Obtenez un rang percentile mondial en moins d’une heure.',
+      body: 'L\'évaluation adaptative d\'Eduentry teste les 6–17 ans en mathématiques, anglais, raisonnement verbal et non verbal, avec un score standardisé (moyenne 100). Obtenez un rang percentile mondial en moins d’une heure.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -665,15 +666,16 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     title: 'PISA, c\'est quoi ? Résultats 2025, la question sur « PISA 2026 » et le lien avec la réussite professionnelle',
     shortTitle: 'PISA c\'est quoi ? Résultats 2025 par pays',
     description: 'Qu\'est-ce que PISA, que mesure-t-il, PISA 2026 existe-t-il ? Et surtout, prédit-il la réussite professionnelle ? L\'analyse honnête d\'un éducateur.',
-    tldr: 'PISA (Programme International pour le Suivi des Acquis des élèves) évalue les compétences de jeunes de 15 ans dans 91 pays tous les trois ans. Il mesure les mathématiques, la lecture et les sciences ; la moyenne OCDE est d\'environ 472–476 points par matière. Les compétences mesurées par PISA — raisonnement quantitatif, compréhension en lecture, résolution de problèmes — correspondent aux aptitudes les plus demandées par les employeurs.',
+    tldr: 'PISA est l\'enquête de l\'OCDE sur les compétences des élèves de 15 ans en mathématiques, lecture et sciences. En 2025, 91 pays et économies ont participé ; les moyennes OCDE sont de 463, 461 et 482, et la France obtient 458, 456 et 483. PISA 2026 n\'existe pas : le prochain cycle est PISA 2029.',
 
     date: '2026-09-21',
+    dateModified: '2026-12-23',
     readTime: '11 min de lecture',
     tags: ['PISA', 'Développement professionnel', 'Évaluation académique', 'Stage', 'Guide parents'],
     faqs: [
       {
         q: 'Qu\'est-ce que PISA et à quelle fréquence se déroule-t-il ?',
-        a: 'PISA (Programme for International Student Assessment) est une évaluation de l\'OCDE menée tous les trois ans dans 91 pays auprès d\'élèves de 15 ans. Il mesure les mathématiques, la lecture et les sciences ; en 2025, la résolution de problèmes computationnels a été ajoutée. Ce n\'est pas un concours : c\'est l\'outil de référence mondial pour comparer les systèmes éducatifs à l\'échelle internationale.',
+        a: 'PISA (Programme for International Student Assessment) est une enquête de l\'OCDE auprès des élèves de 15 ans en mathématiques, lecture et sciences ; en 2025, la résolution de problèmes computationnels a été ajoutée. Elle avait lieu tous les trois ans jusqu\'en 2018 ; après 2025, elle passe à un rythme de quatre ans. Le prochain cycle est PISA 2029.',
       },
       {
         q: 'Qu\'est-ce que PISA 2025 et quels ont été les résultats ?',
@@ -681,7 +683,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'PISA 2026 existe-t-il ?',
-        a: 'Non. PISA se déroule tous les trois ans : le cycle précédent était PISA 2022, le plus récent est PISA 2025. Beaucoup cherchent « PISA 2026 » parce que les résultats de PISA 2025 ont été publiés en 2026, ce qui crée une confusion. Le prochain cycle sera PISA 2028, avec des résultats prévus en 2029.',
+        a: 'Non. Les derniers cycles sont PISA 2022 et PISA 2025. Beaucoup cherchent « PISA 2026 » parce que les résultats de PISA 2025 ont été publiés le 8 septembre 2026. PISA passe désormais à un rythme de quatre ans : le prochain cycle est PISA 2029.',
       },
       {
         q: 'La performance au PISA prédit-elle le succès professionnel ?',
@@ -689,11 +691,11 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'PISA 2025 par pays : où se classent la France, la Turquie, l\'Espagne et l\'Arabie Saoudite ?',
-        a: 'Classement mathématiques PISA 2025 : Singapour 575, Japon 536, Corée du Sud 524, Royaume-Uni 495, France 475, Espagne 472, moyenne OCDE 472, Turquie 463, Arabie Saoudite 394. En lecture : Singapour 543, Japon 516, moyenne OCDE 476, Espagne 488, France 479, Turquie 479, Arabie Saoudite 404. La France et l\'Espagne se situent près de la moyenne OCDE, la Turquie est légèrement en dessous en maths mais au-dessus en lecture, l\'Arabie Saoudite reste nettement en retrait.',
+        a: 'Scores moyens en mathématiques à PISA 2025 : Singapour 563, Japon 525, Corée du Sud 522, Royaume-Uni 488, moyenne OCDE 463, Turquie 462, France 458, Espagne 457, Arabie saoudite 390. En lecture : Singapour 535, Japon 503, Royaume-Uni 494, Turquie 472, moyenne OCDE 461, France 456, Espagne 451, Arabie saoudite 387. En sciences, la Turquie obtient 494, la France 483 et l\'Espagne 477, pour une moyenne OCDE de 482. La France est donc proche de la moyenne : 5 points en dessous en mathématiques et en lecture, 1 point au-dessus en sciences.',
       },
       {
         q: 'Comment savoir où se situerait mon enfant au classement mondial s\'il avait passé le PISA ?',
-        a: 'Le PISA n\'évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs. Mais il existe un moyen d\'obtenir un score équivalent : l\'évaluation adaptative d\'Eduentry, basée sur la même méthodologie (Théorie de Réponse à l\'Item), génère un score standardisé aligné sur l\'échelle internationale du PISA. Vous pouvez voir dans quel percentile mondial se situe votre enfant en mathématiques, compréhension de lecture et raisonnement, en 20-30 minutes et gratuitement.',
+        a: 'Le PISA n\'évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs. Pour situer votre enfant individuellement, l\'évaluation adaptative d\'Eduentry, basée sur la même méthodologie (Théorie de Réponse à l\'Item), génère un score standardisé (moyenne 100) et un percentile ; ce n\'est pas un score PISA. Vous pouvez voir dans quel percentile mondial se situe votre enfant en mathématiques, compréhension de lecture et raisonnement, en 20-30 minutes et gratuitement.',
       },
     ],
     cta: {
@@ -1099,6 +1101,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       "Les bulletins montrent les notes, pas le potentiel. Comment l'évaluation adaptative révèle les forces et les lacunes de votre enfant de 6 à 17 ans.",
     tldr: "L'évaluation adaptive d'Eduentry mesure les quatre domaines cognitifs qui prédisent la réussite scolaire : raisonnement verbal, raisonnement non verbal, compétences mathématiques et maîtrise de l'anglais. Le système s'adapte en temps réel à chaque réponse, cartographiant le plafond réel de l'enfant sans anxiété.",
     date: '2026-09-30',
+    dateModified: '2026-12-23',
     readTime: '8 min de lecture',
     tags: ['Évaluation Académique', 'Développement Enfant', 'Guide Parents', 'Profil Cognitif', 'Raisonnement Verbal'],
     faqs: [
@@ -1120,7 +1123,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: "Que puis-je faire avec les résultats ?",
-        a: "Le rapport fournit un score standardisé pour chacun des quatre domaines, calibré sur la même échelle PISA à 100 points. Raisonnement verbal fort → investir dans des activités langagières. Raisonnement non verbal élevé → explorer la programmation, la robotique ou le design. Compétences mathématiques en dessous de la norme → trouver un soutien ciblé avant qu'elles ne s'aggravent au collège.",
+        a: "Le rapport fournit un score standardisé pour chacun des quatre domaines, sur une échelle de moyenne 100. Raisonnement verbal fort → investir dans des activités langagières. Raisonnement non verbal élevé → explorer la programmation, la robotique ou le design. Compétences mathématiques en dessous de la norme → trouver un soutien ciblé avant qu'elles ne s'aggravent au collège.",
       },
     ],
     cta: {
@@ -1199,7 +1202,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       'Votre enfant est intelligent, mais son bulletin ne le montre pas. Pourquoi les notes ne mesurent pas les capacités et comment révéler son vrai potentiel.',
     tldr: 'Les enfants intelligents ont de mauvaises notes quand il y a un décalage entre leur profil cognitif et la façon dont l\'école mesure la performance. Les notes scolaires mesurent principalement l\'intelligence cristallisée — les connaissances mémorisées et restituées — tandis que beaucoup d\'enfants brillants ont une intelligence fluide exceptionnelle : la capacité de raisonner, détecter des patterns et résoudre des problèmes nouveaux que les examens standardisés capturent rarement.',
     date: '2026-10-01',
-    dateModified: '2026-10-01',
+    dateModified: '2026-12-23',
     readTime: '9 min de lecture',
     tags: ['Enfant Intelligent Mauvaises Notes', 'Sous-Performance Scolaire', 'Évaluation Cognitive', 'Surdoué Sous-Performant', 'Potentiel Enfant', 'Réussite Scolaire', 'Mémoire de Travail', 'Guide Parents'],
     faqs: [
@@ -1318,18 +1321,18 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     title: 'Rapport sur les Références Académiques Mondiales 2026: Tendances Internationales de Notation et d\'Évaluation',
     shortTitle: 'Rapport Références Académiques Mondiales 2026',
     description: 'Tendances 2026 des tests standardisés internationaux : scores SAS, repères PISA/TIMSS, SAT numérique et seuils de percentiles pour les admissions sélectives.',
-    tldr: 'La moyenne PISA de l\'OCDE en mathématiques, lecture et sciences est d\'environ 472–476. Le Royaume-Uni se situe au-dessus de la moyenne de l\'OCDE en lecture et sciences, et dans la moyenne en mathématiques. Singapour est leader mondial dans les trois matières, avec un score 70–100 points PISA supérieur au Royaume-Uni — un écart équivalent à environ 2–3 années de scolarité.',
+    tldr: 'À PISA 2025, la moyenne de l\'OCDE est de 463 en mathématiques, 461 en lecture et 482 en sciences. Le Royaume-Uni est au-dessus dans les trois matières (488, 494, 511). Singapour obtient 563 en mathématiques, soit 75 points de plus que le Royaume-Uni ; pour l\'OCDE, environ 20 points correspondent à une année d\'apprentissage.',
     date: '2026-06-16',
-    dateModified: '2026-10-02',
+    dateModified: '2026-12-23',
     readTime: '9 min de lecture',
     tags: ['Tests Standardisés', 'Références Internationales', '11+', 'SAT Numérique', 'PISA', 'Écoles Sélectives', 'SAS', 'IB'],
     faqs: [
       { q: 'Quel est un bon score standardisé pour entrer dans une école sélective au Royaume-Uni?', a: 'Pour la plupart des grammar schools en Angleterre, un Score d\'Âge Standardisé (SAS) de 115 ou plus place l\'enfant dans la fourchette sélective. Les écoles les plus compétitives de Londres exigent des scores de 127–132, ce qui correspond au percentile 97–99.' },
       { q: 'Comment le 11+ britannique se compare-t-il aux standards académiques internationaux?', a: 'L\'échelle SAS du 11+ (moyenne 100, ET 15) est directement comparable aux évaluations cognitives internationales comme CAT4, CogAT et WISC-V. Un SAS de 115 correspond approximativement au 84e percentile.' },
-      { q: 'Quel est le score PISA moyen du Royaume-Uni?', a: 'Le Royaume-Uni obtient généralement entre 495 et 510 en Mathématiques PISA, au-dessus de la moyenne OCDE de 472 mais en dessous de Singapour (575), du Japon (536) et de la Corée du Sud (527).' },
-      { q: 'Qu\'est-ce qu\'un bon score PISA pour un enfant?', a: 'Un score supérieur à 545 (Niveau 5) place l\'élève dans les 8–10% meilleurs mondialement. La moyenne OCDE est d\'environ 472–476. Singapour mène avec 575 en Mathématiques.' },
+      { q: 'Quel est le score PISA moyen du Royaume-Uni?', a: 'À PISA 2025, le Royaume-Uni obtient 488 en mathématiques, 494 en lecture et 511 en sciences, au-dessus des moyennes de l\'OCDE (463, 461 et 482). En mathématiques, il est derrière Singapour (563), le Japon (525) et la Corée du Sud (522).' },
+      { q: 'Qu\'est-ce qu\'un bon score PISA pour un enfant?', a: 'PISA ne donne pas de score individuel. Sur l\'échelle de mathématiques, environ 420 points correspondent au niveau de base (niveau 2), 545 au début du niveau 4 et 607 au début du niveau 5, celui des élèves très performants. La moyenne de l\'OCDE en 2025 est de 463.' },
       { q: 'Qu\'est-ce qu\'un Score d\'Âge Standardisé (SAS) et comment est-il calculé?', a: 'Un SAS est un score normalisé avec une moyenne de 100 et un écart-type de 15, ajusté pour l\'âge précis de l\'enfant en mois. Il corrige l\'écart de développement entre les enfants nés en automne et ceux nés en été dans la même année scolaire.' },
-      { q: 'Comment Singapour se compare-t-il au Royaume-Uni en matière d\'éducation?', a: 'Singapour domine constamment les classements PISA, avec environ 575 en Mathématiques contre 495–510 pour le Royaume-Uni — un écart équivalent à 2–3 années de scolarité.' },
+      { q: 'Comment Singapour se compare-t-il au Royaume-Uni en matière d\'éducation?', a: 'À PISA 2025, Singapour obtient 563 en mathématiques contre 488 pour le Royaume-Uni. Cet écart de 75 points représente plus de trois années d\'apprentissage, puisque l\'OCDE assimile environ 20 points à une année.' },
       { q: 'Comment fonctionne le SAT Numérique en 2026?', a: 'Le SAT Numérique utilise des Tests Adaptatifs Multi-Étapes (MST): tous les candidats font le même premier module, et les performances déterminent le deuxième module. Trop d\'erreurs au Module 1 oriente vers le module plus facile, plafonnant le score maximum à environ 1350.' },
       { q: 'Quel est le score moyen du diplôme IB dans le monde?', a: 'Le score moyen mondial du Diplôme IB est d\'environ 29–30 sur un maximum de 45. Les étudiants visant des universités d\'élite au Royaume-Uni ont généralement besoin de 40+ points.' },
       { q: 'À quel percentile mon enfant doit-il se situer pour entrer dans une école sélective?', a: 'Pour la plupart des grammar schools du RU, le 84e percentile ou plus (SAS 115+). Pour les plus compétitives, le seuil effectif est le 97e–99e percentile. Pour les admissions sélectives internationales, le 90e percentile est généralement le minimum compétitif.' },
@@ -1527,7 +1530,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       '8 habitudes qui protègent les enfants du chômage : pensée critique, maîtrise de l\'IA, culture financière et expérience réelle, selon McKinsey et l\'OCDE.',
     tldr: 'McKinsey estime que 375 millions de travailleurs dans le monde — 14% de la main-d\'œuvre — devront changer de métier d\'ici 2030. Mais les compétences les plus difficiles à reproduire pour l\'IA sont constantes dans toutes les grandes études : la pensée critique, la créativité, l\'intelligence émotionnelle et l\'initiative. Celles-ci ne se construisent pas avec des notes ; elles se construisent avec des habitudes formées tôt.',
     date: '2026-10-04',
-    dateModified: '2026-10-04',
+    dateModified: '2026-12-23',
     readTime: '13 min de lecture',
     tags: ['Développement de l\'Enfant', 'Développement de Carrière', 'Guide des Parents', 'Alphabétisation Numérique', 'Entrepreneuriat'],
     faqs: [

@@ -105,7 +105,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
   'pisa-2025-zhongguo-jiazhang-zhinan': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        PISA 2025——经合组织国际学生评估项目——公布的结果令全球教育界震惊。经合组织成员国的数学、阅读和科学平均分均跌至历史最低水平。对于家长、学校和政府来说，这提出了一个紧迫的问题：学生的学业成绩到底发生了什么，应该如何应对？
+        PISA 2025——经合组织国际学生评估项目——公布的结果令全球教育界震惊。经合组织成员国的数学（463分）和阅读（461分）平均分跌至历史最低水平，科学（482分）大体稳定。对于家长、学校和政府来说，这提出了一个紧迫的问题：学生的学业成绩到底发生了什么，应该如何应对？
       </p>
 
       <section>
@@ -115,7 +115,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-4 mb-6">
           <Bullet>经合组织阅读平均分从2015年到2025年下降了28分；数学平均分下降了22分。</Bullet>
-          <Bullet>领先教育体系（新加坡、日本、韩国）与经合组织平均水平之间的差距进一步扩大。</Bullet>
+          <Bullet>数学方面，中国四省市612分、新加坡563分、日本525分、韩国522分，经合组织平均463分。</Bullet>
           <Bullet>使用人工智能完成特定作业（摘要、起草、研究）的学生，科学成绩比不使用人工智能的学生低约20分——相当于一年的学校教育。</Bullet>
           <Bullet>28%的学生报告称同学在科学课上使用数字设备分心。</Bullet>
         </ul>
@@ -137,7 +137,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">中国在全球教育排名中的位置</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          来自中国大陆、香港和澳门的学生在PISA数学方面持续位居全球前列。新加坡（575分）、日本（536分）和韩国（527分）等亚洲教育体系大幅领先大多数西方国家。这意味着，一个处于英国数学平均水平的学生，大约相当于新加坡或日本的后四分之一水平。
+          PISA 2025数学，中国四省市（北京、上海、江苏、浙江）以612分居全球第一，新加坡563分、澳门549分、日本525分，韩国和香港均为522分。经合组织平均分为463分，英国为488分。经合组织认为约20分相当于一年的学习进步。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           这不是恐慌的理由——而是做出明智决策的背景。对于孩子考虑竞争性项目或国际职业的家庭来说，了解全球标准比只了解国内排名更有参考价值。
@@ -181,10 +181,10 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">什么是PISA及为何重要</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA（国际学生评估项目）是经合组织每三年对80多个国家超过60万名15岁学生进行的最大规模全球教育比较。它测量阅读、数学和科学领域的能力——不仅是事实知识，还有将这些知识应用于解决现实问题的能力。
+          PISA（国际学生评估项目）是经合组织对15岁学生进行的最大规模全球教育比较，2025年有91个国家和经济体的76万多名学生参加。它测量阅读、数学和科学领域的能力——不仅是事实知识，还有将这些知识应用于解决现实问题的能力。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          经合组织数学平均分约为472分。新加坡（575分）、日本（536分）和韩国（527分）大幅领先大多数西方国家。实际上，这意味着一名处于英国数学平均水平的学生，与亚洲顶尖教育体系中后四分之一的学生水平相当。
+          PISA 2025经合组织数学平均分为463分，英国488分，中国四省市612分，新加坡563分，日本525分，韩国522分。经合组织认为约20分相当于一年的学习进步，因此英国比日本落后近两年，比新加坡落后三年以上。
         </p>
       </section>
 
@@ -852,7 +852,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">PISA是什么？</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA是<em>Programme for International Student Assessment</em>（国际学生评估项目）的缩写，由经合组织（OECD）主导，每三年在91个国家和地区对15岁学生进行一次大规模评估。参与人数超过69万名青少年，涵盖数学、阅读和科学三大核心领域。
+          PISA是<em>Programme for International Student Assessment</em>（国际学生评估项目）的缩写，由经合组织（OECD）主导，对15岁学生进行大规模评估。2025年有91个国家和经济体的76万多名学生参加，涵盖数学、阅读和科学三大核心领域。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           PISA与普通考试的本质区别在于：它评估的不是学生<em>记住了什么</em>，而是他们能否将所学知识<strong>应用于真实情境</strong>。一道数学题不会直接考公式，而是问你如何规划一份购物清单最省钱；一道阅读题不考背诵，而是让你判断一篇新闻报道中科学论断的可靠性。这正是PISA最有价值的地方——也是最令教育者深思的地方。
@@ -875,7 +875,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-4 mb-6">
           <Bullet><strong>经合组织平均分持续下滑。</strong>阅读和数学均分较历史高点明显回落，延续了自2018年以来的下降趋势。</Bullet>
-          <Bullet><strong>东亚教育体系一枝独秀。</strong>新加坡（数学575分）、日本、韩国持续领跑。与经合组织平均水平之间的差距进一步扩大。</Bullet>
+          <Bullet><strong>东亚教育体系一枝独秀。</strong>数学方面，中国四省市612分、新加坡563分、日本525分、韩国522分，远高于经合组织平均的463分。</Bullet>
           <Bullet><strong>计算问题解决能力首次纳入评估。</strong>各国在这一新增维度上的差距显著，揭示了数字经济时代的教育准备程度鸿沟。</Bullet>
           <Bullet><strong>学习态度数据令人深思。</strong>超过四分之一的学生表示"学校为我进入成人世界所做的准备很少"。这不仅是一个数字，更是一个系统信号。</Bullet>
         </ul>
@@ -890,10 +890,10 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           不存在。这是一个非常普遍的误解，值得直接澄清。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA每<strong>三年</strong>举行一次。完整的时间线是：PISA 2022 → PISA 2025 → PISA 2028。很多人搜索"PISA 2026"，是因为PISA 2025的结果恰好在2026年对外发布，造成了名称上的混淆。2026年发布的内容，是PISA 2025的数据，而不是一个新的评估周期。
+          PISA在2018年以前每三年举行一次，2021年一轮因疫情推迟到2022年，随后是PISA 2025。此后改为每<strong>四年</strong>一次。很多人搜索"PISA 2026"，是因为PISA 2025的结果恰好在2026年对外发布，造成了名称上的混淆。2026年发布的内容，是PISA 2025的数据，而不是一个新的评估周期。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          下一轮评估将是<strong>PISA 2028</strong>，预计结果于2029年公布。今天还在读高中的学生，将不会再参与PISA评估——这也意味着，当下的准备窗口比很多家长意识到的更加有限。
+          下一轮评估将是<strong>PISA 2029</strong>，对象是届时15岁的学生，也就是现在大约12至13岁的孩子。
         </p>
       </section>
 
@@ -935,13 +935,13 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">如果您的孩子参加了PISA，会在全球排名中处于什么位置？</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA不测试个别学生——它通过具有代表性的样本来评估教育系统。这意味着您的孩子永远不会得到一个"官方PISA分数"。但这个问题依然可以被回答：<em>如果参加了，他们会在91个国家的690,000名同龄人中处于什么位置？</em>
+          PISA不测试个别学生——它通过具有代表性的样本来评估教育系统。这意味着您的孩子永远不会得到一个"官方PISA分数"。但这个问题依然可以被回答：<em>如果参加了，他们会在91个国家和经济体的76万多名同龄人中处于什么位置？</em>
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           要回答这个问题，需要一个基于相同方法论的评估——<strong>项目反应理论（IRT）</strong>。IRT是一种自适应测量系统，根据学生的实时作答动态调整题目难度。PISA采用IRT的原因在于：它能够在同一个量表上精确定位能力极强和极弱的学生，而不会因为题目太难或太简单而失去测量精度。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry的学业评估正是建立在这一方法论之上。它为6至17岁的孩子提供数学、阅读理解和逻辑推理方面的自适应题目，最终生成与PISA国际量表对齐的标准化分数。这个分数反映的，不是孩子在班级里的位置，而是在全球分布中的坐标。
+          Eduentry的学业评估正是建立在这一方法论之上。它为6至17岁的孩子提供数学、阅读理解和逻辑推理方面的自适应题目，最终生成标准化分数（均值100）和百分位。这不是PISA分数；它反映的不是孩子在班级里的位置，而是在同龄人中的位置。
         </p>
         <Callout color="emerald">
           <strong className="text-emerald-900">如何解读分数：</strong>100分代表国际平均水平；115分约处于全球前16%；130分约处于全球前2%。一个在本地学校表现"良好"的孩子，在国际量表上可能处于非常不同的位置——而这两种信息所揭示的，是完全不同的两幅图景。
@@ -1674,7 +1674,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
             <strong>语言推理（Verbal Reasoning）</strong>——理解词汇关系、类比、句子结构和语言逻辑的能力。语言推理强的孩子通常在阅读理解、写作、历史和人文学科中表现突出，也更容易从口头指令中提取信息。对于在双语或多语环境中成长的华人孩子，需要注意：语言推理测试通常在特定语言中进行，英语语言推理分数可能受到英语熟练度的干扰，而非反映真实的推理能力。
           </Bullet>
           <Bullet>
-            <strong>数字与量化推理（Numerical / Quantitative Reasoning）</strong>——理解数量关系、数学模式和抽象数字操作的能力，区别于算术运算的机械熟练度。在PISA数学测试中，中国（含上海、北京、江苏、浙江）持续位居全球前列，得分约590分，远超经合组织平均分472分。但这一亮眼的宏观数据背后，存在显著的个体差异。即便在高水平教育体系中，个体的数字推理能力档案依然呈正态分布——了解一个孩子处于这个分布的哪个位置，是制定有效数学备考策略的前提。
+            <strong>数字与量化推理（Numerical / Quantitative Reasoning）</strong>——理解数量关系、数学模式和抽象数字操作的能力，区别于算术运算的机械熟练度。在PISA数学测试中，中国四省市（北京、上海、江苏、浙江）在2025年以612分居全球第一，远超经合组织平均分463分。但这一亮眼的宏观数据背后，存在显著的个体差异。即便在高水平教育体系中，个体的数字推理能力档案依然呈正态分布——了解一个孩子处于这个分布的哪个位置，是制定有效数学备考策略的前提。
           </Bullet>
           <Bullet>
             <strong>工作记忆（Working Memory）</strong>——在处理任务的同时，在脑中临时存储和操作信息的能力。工作记忆对学习几乎所有学科都至关重要，尤其是数学（多步骤计算）、阅读理解（在句子结尾仍记得句子开头）和听课记笔记。工作记忆也是最容易被教育体系忽视、却最能解释学业困难的认知维度之一：一个工作记忆有限的孩子，在标准化考试中可能因此无法发挥真实能力，但这个短板本身是可以通过元认知（metacognition）训练和脚手架教学（scaffolding instruction）来有效补偿的。
@@ -2497,7 +2497,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           Cattell-Horn-Carroll（CHC）模型——认知科学中实证最为充分的框架——区分了两种根本不同类型的智力。<strong>晶体智力（Gc）</strong>是积累的知识：词汇、事实、程序——在学校学习并在考试中再现的内容。<strong>流体智力（Gf）</strong>是推理能力：识别模式、形成逻辑链条和解决从未遇到过的新问题的能力。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          学校考试在设计上几乎完全测试Gc。孩子的Gf——其纯粹的推理引擎——在评分系统中基本是不可见的。OECD PISA数据显示，在发达国家，15-20%的学生在学业表现与测量认知能力之间存在显著差距。更具体地说，研究表明，流体推理排在前四分之一但学校成绩在后半部分的学生占所有学生的12-18%。
+          学校考试在设计上几乎完全测试Gc。孩子的Gf——其纯粹的推理引擎——在评分系统中基本是不可见的。因此，流体推理能力强的孩子，学校成绩也可能只是中等。
         </p>
       </section>
 
@@ -2644,14 +2644,14 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">2026年全球学术基准</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>2026年全球学术基准如下：英国文法学校入学需要SAS 115+（第84百分位）；经合组织PISA平均分472–476，新加坡以575分领先；数字SAT竞争性分数为1480+；顶尖大学IB文凭需要45分中的40+分。</strong>这些门槛是学校和招生委员会在评估选拔性候选人时实际使用的指标。
+          <strong>2026年全球学术基准如下：英国文法学校入学需要SAS 115+（第84百分位）；PISA 2025经合组织数学平均分463，新加坡563分；数字SAT竞争性分数为1480+；顶尖大学IB文凭需要45分中的40+分。</strong>这些门槛是学校和招生委员会在评估选拔性候选人时实际使用的指标。
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
             <strong>11+语言推理趋势（2026）：</strong>基准标准化年龄分数（SAS）为100。伦敦最具竞争力的学校（QE Boys、Henrietta Barnett）要求127–132分，将候选人置于第98百分位以上。
           </Bullet>
           <Bullet>
-            <strong>全球数学能力（PISA/TIMSS 2026）：</strong>新加坡、香港和爱沙尼亚维持540–575的数学成绩，而经合组织中位数为472。英国全国平均分约为495–510。
+            <strong>全球数学能力（PISA 2025）：</strong>新加坡563分、香港522分、爱沙尼亚508分，经合组织平均463分，英国488分。
           </Bullet>
           <Bullet>
             <strong>大学预科转变（数字SAT）：</strong>全球前10%申请者的中位数分数已稳定在1480+。向多阶段自适应测试的转变增加了第一模块准确性的重要性。
@@ -2680,7 +2680,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
             <tbody className="divide-y divide-gray-50">
               {[
                 ['小学升学（11岁+）', '标准化年龄分数（SAS）', '115–121+', 'GL Assessment / CEM / ISEB'],
-                ['初中基线（14–15岁）', '量表分数/能力带', '第4级+（PISA基线）', '经合组织/国家评估框架'],
+                ['初中基线（14–15岁）', '量表分数/能力带', '第2级+（PISA基线）', '经合组织/国家评估框架'],
                 ['美国大学通道', '数字量表分数（400–1600）', '1450+（常春藤：1540+）', 'College Board（数字SAT）'],
                 ['英国/英联邦大学通道', '等级边界（A*–U / 9–1）', '3门A-Level A*/A', 'UCAS / Pearson / Cambridge'],
                 ['IB文凭', '积分（1–45）', '40+分', 'IB组织（日内瓦）'],
@@ -2723,7 +2723,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">参考资料</h2>
         <ul className="space-y-2 text-sm text-gray-600">
-          <li>经合组织——2022年PISA数学、阅读和科学国际成绩报告。</li>
+          <li>经合组织——PISA 2025结果（第一卷），2026年9月。</li>
           <li>IEA——2023年TIMSS数学和科学国际成绩报告。</li>
           <li>College Board——2025–2026年数字SAT绩效指标与队列缩放报告。</li>
           <li>GL Assessment——标准化年龄分数计算技术手册（2025年版）。</li>
@@ -2776,7 +2776,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">4. 财商教育</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          经合组织2023年PISA金融素养评估发现，只有33%的15岁青少年表现出对基本金融概念的理解。财商教育不是背诵规则；而是与金钱建立健康关系。这种关系在早期形成。
+          在PISA 2022金融素养评估中，参与的经合组织国家有18%的15岁学生未达到基础水平，只有11%达到优秀水平。财商教育不是背诵规则；而是与金钱建立健康关系。这种关系在早期形成。
         </p>
         <ul className="space-y-3 mb-4">
           <Check><strong>6–10岁：</strong>三罐系统——花费、储蓄、捐赠</Check>

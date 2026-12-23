@@ -125,7 +125,7 @@ export default function FangfalunPage() {
         <section>
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">标准化量表</h2>
           <p className="text-[#636366] leading-relaxed mb-6">
-            Eduentry使用均值100、标准差15的标准化量表——与PISA相同的量表。这意味着：
+            Eduentry使用均值100、标准差15的标准化量表——与CAT4相同的量表。这意味着：
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 mb-6">
             {[
@@ -142,7 +142,7 @@ export default function FangfalunPage() {
             ))}
           </div>
           <p className="text-sm text-[#636366]">
-            68%的学生分数在85至115之间。这一量表直接可与PISA分数、英国CAT4和大多数专业认知评估进行比较。
+            68%的学生分数在85至115之间。英国CAT4和许多专业认知评估也使用这一量表。PISA使用另一种量表（均值500、标准差100）。
           </p>
           <p className="text-sm text-[#636366] mt-3">
             想看看这些分数在实际报告中如何呈现？{' '}

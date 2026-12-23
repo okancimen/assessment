@@ -12,14 +12,14 @@ const URL = 'https://eduentry.com/tools/pisa-score-lookup'
 export const metadata: Metadata = {
   title: { absolute: 'PISA Score Lookup: Level & Country Comparison | Eduentry' },
   description:
-    'Enter a PISA score to see its proficiency level and how it compares with country averages in Reading, Mathematics and Science (PISA 2022).',
-  keywords: 'PISA score lookup, PISA proficiency level calculator, PISA score meaning, PISA 2022 results, OECD PISA levels explained, PISA country comparison',
+    'Enter a PISA score to see its proficiency level and how it compares with country averages in Reading, Mathematics and Science (PISA 2025).',
+  keywords: 'PISA score lookup, PISA proficiency level calculator, PISA score meaning, PISA 2025 results, OECD PISA levels explained, PISA country comparison',
   alternates: { canonical: URL },
   robots: { index: true, follow: true },
   openGraph: {
     url: URL,
     title: 'PISA Score Lookup: Proficiency Level & Country Comparison Tool 2026',
-    description: 'Look up any PISA score to see the proficiency level (Below 1 to Level 6) and how it compares to country averages from PISA 2022.',
+    description: 'Look up any PISA score to see the proficiency level (Below 1 to Level 6) and how it compares to country averages from PISA 2025.',
     type: 'website',
   },
   twitter: { card: 'summary_large_image', title: 'PISA Score Lookup Tool', description: 'Enter a PISA score to see the proficiency level and compare against international country averages.' },
@@ -41,7 +41,7 @@ const WEB_APP_SCHEMA = {
   name: 'PISA Score Lookup',
   url: URL,
   applicationCategory: 'EducationalApplication',
-  description: 'Look up a PISA score to see the proficiency level (1–6), a plain-English description of what it means, and how it compares to PISA 2022 country averages.',
+  description: 'Look up a PISA score to see the proficiency level (1–6), a plain-English description of what it means, and how it compares to PISA 2025 country averages.',
   operatingSystem: 'All',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 }
@@ -49,7 +49,7 @@ const WEB_APP_SCHEMA = {
 const FAQ = [
   {
     q: 'What is a good PISA score?',
-    a: 'The OECD average across PISA 2022 was approximately 490. OECD considers Level 2 (scores roughly 420–481) the minimum baseline for participation in modern society. Level 3 (482–544) is considered "adequate"; Level 4 and above (545+) is considered high proficiency. Singapore\'s average of ~561 is the highest nationally, placing it at Level 4.',
+    a: 'The OECD average in PISA 2025 was 463 in maths, 461 in reading and 482 in science, or 469 across the three. The OECD treats Level 2 (from about 420 points in maths) as the baseline for taking part in modern society, and Level 5 and above (from about 607 in maths) as top performance. The highest combined average was 579, for the four Chinese jurisdictions that took part, followed by Singapore with 553.',
   },
   {
     q: 'What does PISA Level 2 mean?',
@@ -57,15 +57,15 @@ const FAQ = [
   },
   {
     q: 'What is the difference between PISA Reading, Maths, and Science scores?',
-    a: 'PISA tests 15-year-olds in three domains every three years. Each domain has its own scale: the cut-score for each proficiency level is the same across domains (e.g. Level 2 starts at ~420 for all three), but the distributions of scores vary. PISA 2022 had a Mathematics focus, so the Math scores from that cycle are most detailed. This tool uses the same cut scores for all three domains as published by the OECD.',
+    a: 'PISA tests 15-year-olds in three domains, each with its own scale and its own cut scores for the proficiency levels. The cut scores are similar but not identical. This tool uses the maths cut scores (Level 2 from about 420) for all three, so treat reading and science levels near a boundary as approximate. Science was the main focus of PISA 2025. PISA ran every three years until 2018; after 2025 it moves to a four-year cycle, with the next round in 2029.',
   },
   {
     q: 'How is PISA scored?',
-    a: 'PISA scores are placed on a scale with an OECD mean of approximately 500 and a standard deviation of approximately 100. The scale was originally anchored in 2000 for Reading, 2003 for Maths, and 2006 for Science, and has been maintained on a linked scale since. Individual students do not receive a score — PISA uses plausible values and matrix sampling — but reported national averages can be compared over time.',
+    a: 'PISA scores are placed on a scale that was set with an OECD mean of 500 and a standard deviation of 100. Averages have fallen since: in 2025 they were 463 in maths, 461 in reading and 482 in science. The scale was originally anchored in 2000 for Reading, 2003 for Maths, and 2006 for Science, and has been maintained on a linked scale since. Individual students do not receive a score — PISA uses plausible values and matrix sampling — but reported national averages can be compared over time.',
   },
   {
     q: 'Which countries perform best in PISA?',
-    a: 'In PISA 2022, the highest-scoring education systems were Singapore (1st), Japan (2nd–3rd), South Korea (2nd–3rd), Taiwan, and Hong Kong/Macao (China). Among OECD members, Japan and South Korea lead. The UK scored approximately 494 (composite), just above the OECD average of 490. The UAE scored approximately 450.',
+    a: 'In PISA 2025, four Chinese jurisdictions (Beijing, Shanghai, Jiangsu and Zhejiang) ranked first in maths (612) and science (597), and Singapore ranked first in reading (535). Among OECD members, Japan, South Korea and Estonia lead in maths. The UK averaged 498 across the three subjects against an OECD average of 469. The UAE averaged 448.',
   },
   {
     q: 'Can I use PISA scores to assess my own child?',
@@ -106,14 +106,14 @@ export default function PisaScoreLookupPage() {
         {/* Hero */}
         <div className="mb-8">
           <div className="inline-flex items-center gap-2 bg-white text-[#4F46E5] rounded-full px-4 py-1.5 text-sm font-medium mb-5 border border-[#d2d2d7]">
-            OECD · PISA 2022 · Reading · Maths · Science
+            OECD · PISA 2025 · Reading · Maths · Science
           </div>
           <h1 className="text-4xl sm:text-5xl font-bold text-[#1d1d1f] mb-4 leading-tight">
             PISA Score Lookup
           </h1>
           <p className="text-lg text-[#6e6e73] leading-relaxed max-w-2xl mb-5">
             Enter any PISA score to see the <strong className="text-[#1d1d1f]">proficiency level (Below 1 to Level 6)</strong>,
-            a plain-English description of what students can do at that level, and how it compares to PISA 2022 country averages.
+            a plain-English description of what students can do at that level, and how it compares to PISA 2025 country averages.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:items-center">
             <AuthorByline />
@@ -156,7 +156,7 @@ export default function PisaScoreLookupPage() {
 
         {/* Country averages table */}
         <section className="mb-12">
-          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-2">PISA 2022 country averages</h2>
+          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-2">PISA 2025 country averages</h2>
           <p className="text-sm text-[#6e6e73] mb-4">Composite (Reading + Mathematics + Science) averages, rounded to the nearest whole number.</p>
           <div className="bg-white rounded-2xl border border-[#d2d2d7] overflow-hidden">
             <table className="w-full text-sm">
