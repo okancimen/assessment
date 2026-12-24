@@ -397,7 +397,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <strong>Semanas de experiencia laboral organizadas por el colegio</strong> — La mayoría de los institutos del Reino Unido organizan bloques de una o dos semanas de experiencia laboral para alumnos de 10.º curso. La calidad varía enormemente en función de las relaciones del colegio con los empleadores. Si tu colegio ofrece esto, trátalo como el mínimo, no como el techo — complementa con una colocación más estructurada en 12.º o 13.º.
           </Bullet>
           <Bullet>
-            <strong>Programas de Spring Insight</strong> — Las grandes firmas de servicios profesionales (KPMG, Deloitte, PwC, EY, Goldman Sachs, Morgan Stanley) organizan semanas de Spring Insight para alumnos de 12.º curso, especialmente de contextos desfavorecidos. Estos programas son competitivos, selectivos y muy valiosos — frecuentemente conducen directamente a ofertas de prácticas de verano en 13.º.
+            <strong>Programas para Year 12</strong> — Algunas grandes empresas, como Deloitte, PwC y JPMorganChase, organizan programas cortos para estudiantes de esa edad, a menudo de contextos desfavorecidos. Las «spring weeks» de los bancos son distintas: son para universitarios. Estos programas son competitivos, selectivos y muy valiosos — frecuentemente conducen directamente a ofertas de prácticas de verano en 13.º.
           </Bullet>
           <Bullet>
             <strong>Experiencia laboral virtual</strong> — Plataformas como Springpod, Forage y Bright Network ofrecen programas virtuales estructurados dirigidos por grandes empleadores. Son menos inmersivas que las colocaciones presenciales pero muy accesibles, gratuitas y cada vez más reconocidas por empleadores y equipos de admisión universitaria.
@@ -491,7 +491,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <strong>Programas formales de grandes empresas tecnológicas</strong> — Google, Microsoft, Amazon, IBM, Meta y Apple tienen todos programas de acceso para estudiantes. En el Reino Unido, BT Group, Sky y la división tecnológica de la BBC organizan colocaciones estructuradas para estudiantes de instituto. Estos programas son competitivos, selectivos y de alta calidad — merece la pena solicitarlos incluso si tienes pocas posibilidades, porque el proceso de solicitud es una práctica valiosa.
           </Bullet>
           <Bullet>
-            <strong>Divisiones tecnológicas de firmas de servicios profesionales</strong> — KPMG, Deloitte, PwC, EY y Accenture tienen todas semanas de Spring Insight específicas de tecnología para alumnos de 12.º. Son menos conocidas que los programas principales de la firma pero significativamente menos competitivas, y vienen con exposición a la aplicación tecnológica a escala empresarial.
+            <strong>Divisiones tecnológicas de firmas de servicios profesionales</strong> — algunas grandes empresas ofrecen programas cortos o experiencia laboral virtual para estudiantes de 12.º. Consulta en la página de cada empresa quién puede participar.
           </Bullet>
           <Bullet>
             <strong>Start-ups y scale-ups tecnológicas del Reino Unido</strong> — El Reino Unido tiene uno de los ecosistemas de start-ups tecnológicas más activos de Europa, concentrado principalmente en Londres pero con clusters significativos en Manchester, Bristol, Edimburgo y Cambridge. Las start-ups suelen estar más dispuestas que las grandes organizaciones a acoger a estudiantes de instituto motivados, y la amplitud de exposición suele ser mayor.
@@ -872,7 +872,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
   'business-work-experience-year-12': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        El primer año de Bachillerato (16–17 años) es cuando la mayoría de los estudiantes del Reino Unido se implican seriamente por primera vez con la experiencia laboral en empresa. Es el año en que las solicitudes a UCAS empiezan a sentirse reales, el año en que los programas Spring Insight de los grandes empleadores abren sus solicitudes, y el año en que el consejo de orientación laboral escolar apunta con más frecuencia hacia colocaciones formales. Pero 1.º de Bachillerato no es el comienzo de la oportunidad — y para quienes empiezan aquí, entender el panorama completo de los 12 a los 18 años es la diferencia entre un enfoque reactivo y uno estratégico.
+        El primer año de Bachillerato (16–17 años) es cuando la mayoría de los estudiantes del Reino Unido se implican seriamente por primera vez con la experiencia laboral en empresa. Es el año en que las solicitudes a UCAS empiezan a sentirse reales, el año en que muchos programas de empresas para estudiantes de esta edad abren sus solicitudes, y el año en que el consejo de orientación laboral escolar apunta con más frecuencia hacia colocaciones formales. Pero 1.º de Bachillerato no es el comienzo de la oportunidad — y para quienes empiezan aquí, entender el panorama completo de los 12 a los 18 años es la diferencia entre un enfoque reactivo y uno estratégico.
       </p>
       <p className="text-gray-700 leading-relaxed">
         Esta guía cubre la experiencia laboral en empresa en cada etapa desde 1.º de ESO hasta 2.º de Bachillerato, con datos sobre lo que las colocaciones realmente producen para los resultados universitarios y profesionales, y una guía práctica para conseguir una que destaque.
@@ -936,7 +936,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           <div className="border border-gray-100 rounded-xl p-6">
             <div className="font-bold text-gray-900 mb-1">16–17 años · 1.º de Bachillerato</div>
             <p className="text-sm text-gray-600 leading-relaxed">
-              1.º de Bachillerato es la ventana principal. Los programas Spring Insight y Summer Insight de los grandes empleadores están diseñados específicamente para este grupo de edad. Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey, BCG y la mayoría de los grandes bancos y firmas de servicios profesionales del Reino Unido abren solicitudes en septiembre–noviembre para el año siguiente. Estos programas son competitivos — entre 10 y 20 solicitudes por plaza es lo habitual para los esquemas de primer nivel — pero son los más estructurados, los más directamente útiles para UCAS, y los más propensos a producir contactos y referencias profesionales.
+              1.º de Bachillerato es la ventana principal. Muchos programas escolares de empresas están pensados para este grupo de edad. Comprueba los requisitos, porque muchos los tienen. Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey, BCG y la mayoría de los grandes bancos y firmas de servicios profesionales del Reino Unido abren solicitudes en septiembre–noviembre para el año siguiente. Estos programas son competitivos — entre 10 y 20 solicitudes por plaza es lo habitual para los esquemas de primer nivel — pero son los más estructurados, los más directamente útiles para UCAS, y los más propensos a producir contactos y referencias profesionales.
             </p>
           </div>
 
@@ -959,7 +959,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <strong>Firmas de servicios profesionales</strong> — KPMG, Deloitte, PwC, EY y Grant Thornton organizan programas Summer Insight para estudiantes de 1.º de Bachillerato en funciones como auditoría, consultoría, fiscalidad y tecnología. Las solicitudes suelen abrirse en septiembre–octubre. Las plazas son limitadas y se cubren rápido; solicitar pronto es una ventaja documentada.
           </Bullet>
           <Bullet>
-            <strong>Banca de inversión y servicios financieros</strong> — Goldman Sachs, Barclays, HSBC, Lloyds y JP Morgan organizan semanas de Spring Insight (normalmente marzo–abril) y programas de Analista de Verano. Goldman Sachs Spring Insight recibe típicamente 15–20 solicitudes por plaza.
+            <strong>Banca de inversión y servicios financieros</strong> — las «spring weeks» y los programas de analista de verano de los bancos son para universitarios. Hay menos programas escolares: JPMorganChase, por ejemplo, organiza uno de dos semanas con la Social Mobility Foundation, que tiene sus propios requisitos.
           </Bullet>
           <Bullet>
             <strong>Consultoría de gestión</strong> — McKinsey (Programa Insight), BCG, Bain y Oliver Wyman reclutan a estudiantes de 1.º de Bachillerato para programas de insight y jornadas de puertas abiertas. Las plazas son limitadas pero la densidad de aprendizaje es alta.
@@ -1244,7 +1244,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Tipos de prácticas de verano disponibles para estudiantes de instituto</h2>
         <ul className="space-y-5 mb-6">
-          <Check><strong>Programas formales de grandes empleadores</strong> — Goldman Sachs, JP Morgan, KPMG, Deloitte, Google, Microsoft y similares organizan semanas de "Spring Insight" o programas de verano para estudiantes de 16-17 años. Competitivos (10-20 solicitudes por plaza) pero remunerados y con alta densidad de aprendizaje.</Check>
+          <Check><strong>Programas formales de grandes empleadores</strong> — algunas empresas, como Deloitte, PwC y JPMorganChase, organizan programas cortos para estudiantes de 16-17 años. Muchos tienen requisitos y no todos son remunerados.</Check>
           <Check><strong>Prácticas en pymes por contacto directo</strong> — el canal más accesible y subestimado. Una empresa local de 10-50 personas en tu área de interés, contactada directamente con una propuesta bien elaborada, tiene una tasa de respuesta significativamente más alta que los portales competitivos.</Check>
           <Check><strong>Experiencias virtuales de trabajo</strong> — Springpod, Forage y Bright Network ofrecen programas de trabajo virtual con empresas reales. No sustituyen las prácticas presenciales pero son un punto de partida válido para construir vocabulario y referencias.</Check>
           <Check><strong>Voluntariado con responsabilidad real</strong> — organizaciones sin ánimo de lucro frecuentemente ofrecen responsabilidades más sustanciales que las prácticas corporativas formales a un nivel equivalente.</Check>
@@ -1378,7 +1378,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Qué programas de prácticas en finanzas están disponibles para estudiantes de instituto</h2>
         <ul className="space-y-5 mb-6">
-          <Check><strong>Programas de "Spring Insight" en banca de inversión</strong> — Goldman Sachs, JP Morgan, Deutsche Bank, Credit Suisse y UBS organizan programas de 1-2 semanas en spring break para estudiantes de primer año de bachillerato (16-17 años). Remunerados, selectivos y con alta densidad de contenido.</Check>
+          <Check><strong>Programas escolares de grandes empresas</strong> — En el Reino Unido, JPMorganChase (con la Social Mobility Foundation), EY Foundation y Deloitte tienen programas cortos para estudiantes de 16-17 años, con requisitos de acceso. Las «spring weeks» de los bancos son para universitarios.</Check>
           <Check><strong>Programas de firmas de servicios profesionales</strong> — KPMG, Deloitte, PwC y EY tienen esquemas específicos para estudiantes de bachillerato en sus divisiones de asesoría y auditoría. Solicitudes abren en septiembre-noviembre.</Check>
           <Check><strong>Speakers for Schools</strong> — programa gratuito del Reino Unido que conecta a estudiantes con profesionales del sector financiero para visitas, conferencias y en algunos casos observaciones de trabajo. Accesible desde 14 años.</Check>
           <Check><strong>Contacto directo con firmas locales</strong> — asesores financieros independientes, firmas de contabilidad medianas y gestores de patrimonio locales frecuentemente aceptan estudiantes sin programa formal cuando se les contacta directamente con una propuesta personalizada.</Check>

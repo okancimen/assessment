@@ -297,11 +297,11 @@ export const UK_CONTENT_US_GIFTED: Record<string, React.ReactNode> = {
           {[
             {
               name: 'ISEE (Independent School Entrance Exam)',
-              detail: 'No guessing penalty — answer every question. Can be taken once per season (max 3 times per year). Five levels: Primary (Grade 2 entry), Lower (Grades 5–6), Middle (Grades 7–8), Upper (Grades 9–12). Scores reported as stanines (1–9) and scaled scores. Administered by ERB.',
+              detail: 'No guessing penalty — answer every question. Can be taken once per season (max 3 times per year). Four levels, based on the grade your child is applying to: Primary (Grades 2–4), Lower (Grades 5–6), Middle (Grades 7–8), Upper (Grades 9–12). Scores reported as stanines (1–9) and scaled scores. Administered by ERB.',
             },
             {
               name: 'SSAT (Secondary School Admission Test)',
-              detail: 'Guessing penalty: ¼ point deducted per wrong answer — strategic omission matters. No retake limit. Three levels: Elementary (Grades 3–4), Middle (Grades 5–7), Upper (Grades 8–11). Scores reported as percentile ranks (1–99). Verbal section uses analogies. Administered by SSATB.',
+              detail: 'Guessing penalty at Middle and Upper level: ¼ point deducted per wrong answer. Up to 6 Standard paper tests and 1 Flex test per testing year at Middle and Upper level (2 Standard and 1 Flex at Elementary); computer-based tests have separate limits. Three levels: Elementary (Grades 3–4), Middle (Grades 5–7), Upper (Grades 8–11). Scores reported as percentile ranks (1–99). Verbal section uses analogies. Run by the Enrollment Management Association.',
             },
           ].map(({ name, detail }) => (
             <div key={name} className="border border-gray-100 rounded-xl p-5">
@@ -382,21 +382,17 @@ export const UK_CONTENT_US_GIFTED: Record<string, React.ReactNode> = {
         <p className="text-gray-700 leading-relaxed mb-4">
           Both the ISEE and SSAT reward a combination of verbal ability, mathematical reasoning, and
           reading speed. Preparation should begin 6–12 months before the target test date. Start with
-          a diagnostic practice test from official materials (ERB for ISEE, SSATB for SSAT) to identify
+          a diagnostic practice test from official materials (ERB for ISEE, the official SSAT site for the SSAT) to identify
           weak areas. For most students, vocabulary building and timed reading comprehension practice
           produce the largest score gains.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           For the SSAT specifically, students must also practise the penalty-for-guessing strategy:
-          which questions to attempt and which to skip. A wrong answer on the SSAT costs more than
-          an omission, so students who answer every question when unsure will score lower than students
-          who develop a consistent skip strategy.
+          which questions to attempt and which to skip. At Middle and Upper level, a wrong answer costs ¼ point and a skipped question costs nothing. Guessing usually makes sense once your child can rule out at least one option.
         </p>
         <Callout>
           Consider taking both tests on a trial basis if your schools accept either. A student who
-          performs better on one format can then focus preparation on that test. Since the SSAT has
-          no retake limit, some families take it multiple times across the testing season and submit
-          only the best scores.
+          performs better on one format can then focus preparation on that test. The SSAT allows more attempts in a testing year than the ISEE, so it suits families who want a second or third try.
         </Callout>
       </section>
 

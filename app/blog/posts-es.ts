@@ -125,16 +125,16 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     shortTitle: 'Experiencia empresarial en el instituto',
     description:
       'Experiencia laboral en empresas para estudiantes en el Reino Unido: qué implica, dónde encontrarla, cómo conseguirla y cómo destacar en cada solicitud.',
-    tldr: 'La experiencia laboral empresarial para estudiantes de instituto en el Reino Unido suele consistir en una práctica de una o dos semanas o un programa estructurado de empresa. La mayoría de los grandes empleadores empiezan a aceptar estudiantes desde Year 10 (14–15 años). Empresas del FTSE 100 como Barclays, Goldman Sachs, KPMG y Deloitte ofrecen programas Spring Insight para Year 12, con convocatorias abiertas en septiembre–noviembre.',
+    tldr: 'La experiencia laboral empresarial para estudiantes de instituto en el Reino Unido suele consistir en una práctica de una o dos semanas o un programa estructurado de empresa. La mayoría de los grandes empleadores empiezan a aceptar estudiantes desde Year 10 (14–15 años). Algunas grandes empresas, como Deloitte y PwC, ofrecen programas cortos para estudiantes de Year 12, a menudo con requisitos. Las «spring weeks» de los bancos son para universitarios.',
 
     date: '2026-06-30',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-24',
     readTime: '10 min de lectura',
     tags: ['Prácticas', 'Desarrollo profesional', 'Experiencia laboral', 'Empresa'],
     faqs: [
       {
         q: '¿Hay una edad mínima para la experiencia laboral empresarial en el Reino Unido?',
-        a: 'No existe una edad mínima más allá de las normas generales de empleo infantil en el Reino Unido. La mayoría de los programas formales de experiencia laboral aceptan solicitudes de estudiantes desde 10.º curso (14–15 años). Muchas empresas del FTSE 100 organizan programas específicos de Spring Insight y Summer work experience especialmente para estudiantes de 12.º y 13.º curso. Empezar con 14–15 años te da tiempo para reflexionar sobre la experiencia y construir sobre ella antes de tu solicitud universitaria.',
+        a: 'No existe una edad mínima más allá de las normas generales de empleo infantil en el Reino Unido. La mayoría de los programas formales de experiencia laboral aceptan solicitudes de estudiantes desde 10.º curso (14–15 años). Algunas grandes empresas organizan programas cortos para estudiantes de 12.º y 13.º curso, a menudo con requisitos. Empezar con 14–15 años te da tiempo para reflexionar sobre la experiencia y construir sobre ella antes de tu solicitud universitaria.',
       },
       {
         q: '¿Qué se hace en una colocación de experiencia laboral empresarial?',
@@ -170,7 +170,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'Los estudiantes de 14 a 18 años en el Reino Unido pueden acceder a experiencia laboral en tecnología a través de programas de Google, Microsoft, Amazon, IBM, BT, Sky y BBC Technology, así como de KPMG, Deloitte, PwC y EY. Las empresas tecnológicas más pequeñas suelen ofrecer mayor responsabilidad práctica que las grandes corporaciones.',
 
     date: '2026-06-30',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-24',
     readTime: '11 min de lectura',
     tags: ['Prácticas', 'Desarrollo profesional', 'Experiencia laboral'],
     faqs: [
@@ -180,7 +180,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿En qué curso debería solicitar las prácticas tecnológicas?',
-        a: 'Las solicitudes para programas tecnológicos competitivos suelen abrirse entre septiembre y noviembre para el verano siguiente. Los estudiantes de 10.º curso (14–15 años) son elegibles para muchos programas abiertos de experiencia laboral; los de 12.º curso (16–17 años) pueden acceder a las semanas formales de Spring Insight y a los programas de prácticas de verano en grandes empresas tecnológicas. Cuanto antes empieces, más opciones tendrás.',
+        a: 'Las solicitudes para programas tecnológicos competitivos suelen abrirse entre septiembre y noviembre para el verano siguiente. Los estudiantes de 10.º curso (14–15 años) son elegibles para muchos programas abiertos de experiencia laboral; los de 12.º curso (16–17 años) también pueden solicitar programas cortos en algunas grandes empresas. Cuanto antes empieces, más opciones tendrás.',
       },
       {
         q: '¿Qué empresas tecnológicas del Reino Unido ofrecen prácticas a estudiantes de instituto?',
@@ -292,13 +292,13 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'Empresas del FTSE 100 como Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey Insight y BCG ofrecen programas Spring o Summer Insight para alumnos de Year 12. Las convocatorias se abren en septiembre–noviembre para plazas del año siguiente. Son muy competitivos — con aproximadamente 10–20 solicitudes por plaza en las empresas más selectivas.',
 
     date: '2026-07-09',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-24',
     readTime: '10 min de lectura',
     tags: ['Prácticas', 'Desarrollo profesional', 'Experiencia laboral', 'Empresa', 'Acceso universitario'],
     faqs: [
       {
         q: '¿Qué es la experiencia laboral en empresa en 1.º de Bachillerato?',
-        a: 'La experiencia laboral en empresa en 1.º de Bachillerato (16–17 años) suele consistir en una colocación de una o dos semanas en una empresa, o un programa estructurado de varias semanas en verano organizado por un gran empleador. Las tareas van desde rotar por departamentos y completar un proyecto analítico hasta asistir a reuniones de equipo y presentar conclusiones. Muchas empresas del FTSE 100 organizan jornadas de "Spring Insight" y programas de verano específicamente para estudiantes de 1.º de Bachillerato.',
+        a: 'La experiencia laboral en empresa en 1.º de Bachillerato (16–17 años) suele consistir en una colocación de una o dos semanas en una empresa, o un programa estructurado de varias semanas en verano organizado por un gran empleador. Las tareas van desde rotar por departamentos y completar un proyecto analítico hasta asistir a reuniones de equipo y presentar conclusiones. Algunas grandes empresas organizan programas cortos para esta edad, a menudo con requisitos.',
       },
       {
         q: '¿En qué curso debería empezar a buscar experiencia laboral en empresa?',
@@ -306,7 +306,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Qué grandes empresas ofrecen experiencia laboral para 1.º de Bachillerato?',
-        a: 'Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey (programa Insight), BCG y la mayoría de los grandes bancos y firmas de servicios profesionales del Reino Unido organizan programas Spring Insight o Summer Insight específicamente para 1.º de Bachillerato. Las solicitudes suelen abrirse en septiembre–noviembre. Estos programas son competitivos — entre 10 y 20 solicitudes por plaza es lo habitual.',
+        a: 'Por ejemplo, ASPIRE de Deloitte, Smart Futures de EY Foundation y un programa de JPMorganChase con la Social Mobility Foundation. La mayoría tiene requisitos y las fechas cambian cada año. Las «spring weeks» de los bancos son para universitarios.',
       },
       {
         q: '¿Cómo fortalece la experiencia laboral en empresa las solicitudes universitarias?',
@@ -404,7 +404,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'Las prácticas de verano en el Reino Unido para estudiantes de instituto suelen durar una o dos semanas y tienen lugar de junio a agosto. Los grandes empleadores (Goldman Sachs, KPMG, Deloitte) abren las convocatorias en septiembre–noviembre del año anterior. Las agencias pequeñas y las pymes aceptan solicitudes con mayor flexibilidad.',
 
     date: '2026-09-09',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-24',
     readTime: '10 min de lectura',
     tags: ['Prácticas', 'Desarrollo profesional', 'Experiencia laboral', 'Instituto'],
     faqs: [
@@ -461,11 +461,11 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'Las principales entidades financieras en España que ofrecen prácticas para estudiantes de bachillerato incluyen Santander, BBVA, CaixaBank y Deloitte. Las convocatorias se abren en septiembre–noviembre. La competencia es alta — entre 10 y 20 solicitudes por plaza en los bancos más grandes — por lo que contar con evidencia verificable de aptitud numérica mejora las probabilidades de selección.',
 
     date: '2026-09-09',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-24',
     readTime: '10 min de lectura',
     tags: ['Prácticas', 'Desarrollo profesional', 'Experiencia laboral', 'Empresa'],
     faqs: [
-      { q: '¿Cuáles son los mejores programas de prácticas en finanzas para estudiantes de instituto en el Reino Unido?', a: 'Los más relevantes para estudiantes de 15-17 años: Goldman Sachs Possibilities Summit, JP Morgan Winning Women (para chicas), Barclays LifeSkills, KPMG School Leavers Programme (para 18+), y los programas Spring Insight de Credit Suisse y Deutsche Bank. Para jóvenes de 14-15 años, los programas de Speakers for Schools permiten visitas y conferencias en entidades financieras.' },
+      { q: '¿Cuáles son los mejores programas de prácticas en finanzas para estudiantes de instituto en el Reino Unido?', a: 'Los más relevantes para estudiantes de 15-17 años: Goldman Sachs Possibilities Summit, JP Morgan Winning Women (para chicas), Barclays LifeSkills, KPMG School Leavers Programme (para 18+). Para jóvenes de 14-15 años, los programas de Speakers for Schools permiten visitas y conferencias en entidades financieras.' },
       { q: '¿Necesito hacer Matemáticas A-level para prácticas en finanzas?', a: 'Para la mayoría de los programas de prácticas de estudiante, Matemáticas A-level o GCSE con buena nota es un indicador de aptitud cuantitativa que los reclutadores buscan — pero rara vez es un requisito excluyente. Lo que más importa es demostrar interés genuino en el sector, comprensión básica de cómo funcionan los mercados financieros, y capacidad de comunicar con claridad.' },
       { q: '¿Qué se hace en prácticas en finanzas siendo estudiante de instituto?', a: 'A nivel de prácticas de estudiante (1-2 semanas): rotación por departamentos (trading, banca de inversión, gestión de riesgos, operaciones), asistencia a presentaciones internas, un pequeño proyecto analítico con presentación de resultados, y reuniones one-to-one con profesionales del sector. El objetivo principal es observación e inmersión — no se gestiona dinero real ni se toman decisiones de inversión.' },
       { q: '¿Cómo preparo una solicitud para prácticas en finanzas sin experiencia previa?', a: 'Cuatro elementos diferencian solicitudes: (1) Conciencia comercial demostrable — lee el FT o BBC Business regularmente y entiende los términos básicos; (2) Una conexión específica entre el programa y tus intereses — "quiero entender cómo el banco gestiona el riesgo de tipo de cambio" es mejor que "me interesan las finanzas"; (3) Cualquier evidencia de aptitud cuantitativa; (4) Un informe de evaluación verificado que muestra tu perfil de aptitud de forma objetiva.' },
@@ -1505,19 +1505,20 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
   {
     slug: 'practicas-finanzas-bachillerato-reino-unido',
     contentSlug: 'finance-work-experience-sixth-form-uk',
-    title: 'Prácticas en Finanzas para Bachillerato en el Reino Unido: Banca de Inversión, Big 4 y Cómo Conseguirlas',
+    title: 'Prácticas en finanzas en el Reino Unido para Year 12 y 13',
     shortTitle: 'Prácticas en Finanzas para Bachillerato UK',
-    description: 'Cómo los estudiantes de Year 12 y Year 13 en el Reino Unido pueden conseguir prácticas en finanzas — semanas Spring Insight en Goldman Sachs, Barclays y JPMorgan, programas de las Big 4 y qué hace que una solicitud destaque.',
-    tldr: 'Las principales vías para prácticas en finanzas para bachilleres en el Reino Unido son: semanas Spring Insight en bancos de inversión (Goldman Sachs, Barclays, HSBC, JPMorgan — solicitudes de septiembre a noviembre para programas de febrero/marzo) y esquemas de prácticas de las Big 4 (KPMG, Deloitte, PwC, EY). La competencia por los programas de bancos nombrados es alta.',
+    description: 'Prácticas en finanzas para estudiantes de Year 12 y 13 en el Reino Unido: programas de Deloitte, EY Foundation, JPMorganChase, KPMG y PwC, requisitos y contacto con empresas pequeñas.',
+    tldr: 'Deloitte, EY Foundation, JPMorganChase, KPMG y PwC ofrecen programas cortos para estudiantes de Year 12 o 13, y la mayoría tiene requisitos. Las «spring weeks» de los bancos son, por lo general, para universitarios. Escribir directamente a empresas pequeñas es una opción abierta a todos.',
     date: '2026-10-27',
+    dateModified: '2026-12-24',
     readTime: '11 min de lectura',
     tags: ['Prácticas', 'Desarrollo Profesional', 'Experiencia Laboral', 'Negocios', 'Admisiones Universitarias'],
     faqs: [
-      { q: '¿Qué prácticas en finanzas pueden hacer los estudiantes de Year 12 en el Reino Unido?', a: 'Tres rutas principales: (1) Semanas Spring Insight en bancos de inversión — Goldman Sachs, Barclays, HSBC y JPMorgan ofrecen programas de una a dos semanas para Year 12, generalmente en febrero o marzo. (2) Prácticas de las Big 4 — KPMG, Deloitte, PwC y EY. (3) Solicitudes directas a empresas de servicios financieros más pequeñas.' },
-      { q: '¿Cuándo debo solicitar las prácticas en finanzas?', a: 'Para los programas Spring Insight, la ventana de solicitud es típicamente de septiembre a noviembre del Year 12, para colocaciones en febrero o marzo del año siguiente. El error más común es solicitar en enero, cuando la mayoría de los programas competitivos ya están cerrados.' },
-      { q: '¿Cómo ayudan las prácticas en finanzas en la solicitud universitaria?', a: 'Las prácticas en finanzas fortalecen una declaración personal para economía, finanzas, contabilidad y matemáticas reemplazando afirmaciones genéricas de interés con observaciones específicas de entornos comerciales reales.' },
+      { q: '¿Qué prácticas en finanzas pueden hacer los estudiantes de Year 12 en el Reino Unido?', a: 'Por ejemplo, ASPIRE de Deloitte, Smart Futures de EY Foundation y el programa de JPMorganChase con la Social Mobility Foundation. Pueden exigir cierto tipo de escuela, nivel de ingresos o residencia. También se puede escribir a empresas pequeñas.' },
+      { q: '¿Pueden los estudiantes de Year 12 solicitar una «spring week» en un banco?', a: 'Por lo general, no. Estos programas son para universitarios, normalmente de primer año en carreras de tres años o de segundo año en carreras de cuatro.' },
+      { q: '¿Cuándo debo solicitar las prácticas en finanzas?', a: 'Las fechas cambian según la empresa y el año. Consulta las páginas oficiales al empezar Year 12 y presenta la solicitud pronto. A las empresas pequeñas puedes escribirles en cualquier momento.' },
     ],
-    cta: { heading: 'Conoce tu nivel numérico antes de solicitar', body: 'Los bancos de inversión y las Big 4 evalúan la aptitud numérica. Evaluación adaptativa gratuita para estudiantes mayores de 14 años.', label: 'Hacer la evaluación gratuita', href: '/academic-assessment' },
+    cta: { heading: 'Descubre tus puntos fuertes con los números', body: 'Evaluación gratuita para estudiantes de hasta 17 años: puntos fuertes y débiles en matemáticas y razonamiento.', label: 'Hacer la evaluación gratuita', href: '/academic-assessment' },
   },
   {
     slug: 'como-ayudar-hijo-conseguir-experiencia-laboral',
@@ -1539,19 +1540,20 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
   {
     slug: 'test-personalidad-vs-test-aptitud',
     contentSlug: 'personality-vs-aptitude-test',
-    title: 'Test de Personalidad vs Test de Aptitud: Diferencias Clave y Por Qué Tu Hijo Necesita Ambos',
+    title: 'Test de personalidad y test de aptitud: diferencias y cómo usar ambos',
     shortTitle: 'Test de Personalidad vs Test de Aptitud',
-    description: 'Un test de personalidad revela quién es tu hijo — valores, motivaciones y rasgos de carácter. Un test de aptitud mide lo que puede hacer — razonamiento, memoria de trabajo y capacidad cognitiva. Por qué ninguno es suficiente solo.',
-    tldr: 'Un test de personalidad (como las fortalezas de carácter VIA) identifica motivaciones, valores y tendencias conductuales — no mide la inteligencia. Un test de aptitud mide la capacidad cognitiva: razonamiento verbal, numérico y abstracto. La investigación muestra que alta aptitud con baja autorregulación rinde por debajo de aptitud moderada con alta perseverancia. Eduentry combina ambas en una sola sesión: razonamiento cognitivo + 24 fortalezas VIA, edades 6–22.',
+    description: 'El test de personalidad describe cómo suele comportarse tu hijo. El de aptitud mide cómo razona. Diferencias, límites y cómo leer los dos resultados juntos.',
+    tldr: 'Un test de personalidad describe conductas y valores. Un test de aptitud mide el razonamiento verbal, numérico y no verbal. Ninguno sustituye al otro. Juntos ayudan a pensar si tu hijo necesita apoyo en habilidades o en hábitos de estudio. Ninguno es un diagnóstico.',
     date: '2026-11-02',
+    dateModified: '2026-12-24',
     readTime: '9 min de lectura',
     tags: ['Evaluación de Personalidad', 'Test de Aptitud', 'Desarrollo Infantil', 'Guía para Padres', 'Fortalezas de Carácter'],
     faqs: [
-      { q: '¿Cuál es la diferencia entre un test de personalidad y un test de aptitud?', a: 'Un test de personalidad mide quién es tu hijo: sus valores, motivaciones y rasgos de carácter — cómo se enfrenta a los retos y qué le da energía. El marco VIA identifica 24 fortalezas en 6 virtudes. Un test de aptitud mide lo que puede hacer: razonamiento verbal, numérico y abstracto. Los dos se complementan y ninguno sustituye al otro.' },
-      { q: '¿Puede un test de personalidad predecir el éxito académico?', a: 'Sí, a través de rasgos específicos. La Autorregulación, la Perseverancia, la Curiosidad, el Amor al Aprendizaje y el Entusiasmo predicen el rendimiento académico de forma independiente. Un niño con aptitud media pero alta autorregulación supera con frecuencia a un niño con alta aptitud pero baja autorregulación. Sin embargo, la personalidad no puede compensar brechas cognitivas muy grandes.' },
-      { q: '¿Cuál debería hacer primero — personalidad o aptitud?', a: 'Depende de la pregunta. Si tu hijo rinde por debajo de lo esperado y quieres saber por qué, haz ambas a la vez. Para dirección profesional o estilo de aprendizaje, la evaluación de personalidad responde antes. Para programas dotados o selección escolar, el test de aptitud es prioritario.' },
+      { q: '¿Cuál es la diferencia entre un test de personalidad y un test de aptitud?', a: 'El test de personalidad describe cómo suele comportarse tu hijo y no tiene respuestas correctas. El de aptitud mide el razonamiento con palabras, números y figuras, y sí las tiene.' },
+      { q: '¿Puede un test de personalidad predecir el éxito académico?', a: 'En parte. En un estudio de 2005 con alumnos de 8.º grado, la autodisciplina predijo las notas mejor que el CI. También influyen la enseñanza, el hogar y los conocimientos previos, así que no permite una predicción segura para un niño concreto.' },
+      { q: '¿Cuál debería hacer primero, personalidad o aptitud?', a: 'Depende de tu pregunta. Empieza por la evaluación académica para ver puntos fuertes y débiles en las materias, o por la de personalidad para entender qué motiva a tu hijo.' },
     ],
-    cta: { heading: 'Perfil completo de tu hijo — aptitud + personalidad, gratis', body: 'Razonamiento cognitivo (verbal, numérico, abstracto) + 24 fortalezas VIA en una sola sesión. Edades 6–22. Informe inmediato, sin cuenta.', label: 'Iniciar evaluación gratuita', href: '/academic-assessment' },
+    cta: { heading: 'Dos evaluaciones gratuitas: académica y de personalidad', body: 'Académica de 6 a 17 años y de personalidad de 6 a 20. Se hacen por separado y sin cuenta.', label: 'Iniciar evaluación gratuita', href: '/academic-assessment' },
   },
   {
     slug: 'fortalezas-debilidades-nino-7-14-anos',

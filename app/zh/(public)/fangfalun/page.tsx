@@ -45,7 +45,7 @@ const FAQ_SCHEMA = {
     { '@type': 'Question', name: '什么是题目反应理论（IRT）？', acceptedAnswer: { '@type': 'Answer', text: '题目反应理论（IRT）是一种测量理论，它根据每道题目的统计特性（难度、区分度和猜测因子）进行建模。Eduentry的测评基于IRT，能够提供精准的能力估计，并与国际基准进行比较。' } },
     { '@type': 'Question', name: 'Eduentry的方法论是如何运作的？', acceptedAnswer: { '@type': 'Answer', text: '每当孩子回答一道题，系统会即时更新能力估计值，并据此调整下一道题的难度。这使得测评结果比标准测试更加精准，且所需题目数量大幅减少。' } },
     { '@type': 'Question', name: '测评结果是否与国际标准对标？', acceptedAnswer: { '@type': 'Answer', text: '是的。Eduentry的测评结果旨在与PISA、英国国家课程及IB等国际标准进行比较。系统提供标准化分数及全球百分位排名。' } },
-    { '@type': 'Question', name: '什么是VIA品格优势框架？', acceptedAnswer: { '@type': 'Answer', text: 'VIA品格优势框架由积极心理学先驱马丁·塞利格曼博士和尼尔·梅耶森博士开发。该框架识别出24项普世性格特征，归纳于6大核心美德：智慧、勇气、人性、公正、节制与超越。已在不同文化中获得验证，被190多个国家的研究人员使用。' } },
+    { '@type': 'Question', name: '什么是VIA品格优势框架？', acceptedAnswer: { '@type': 'Answer', text: 'VIA品格优势框架由积极心理学先驱马丁·塞利格曼博士和克里斯托弗·彼得森博士开发。该框架识别出24项普世性格特征，归纳于6大核心美德：智慧、勇气、人性、公正、节制与超越。已在不同文化中获得验证，被190多个国家的研究人员使用。' } },
     { '@type': 'Question', name: '为什么性格评估由家长而非孩子填写？', acceptedAnswer: { '@type': 'Answer', text: '儿童的自我认知——尤其是6至13岁——变化迅速且可能前后不一致。家长观察反映了每天陪伴孩子的人的客观视角，能产生更稳定、准确的性格档案。' } },
   ],
 }
@@ -207,7 +207,7 @@ export default function FangfalunPage() {
 
           <h3 className="text-xl font-bold text-[#1d1d1f] mb-3 mt-6">VIA品格优势框架</h3>
           <p className="text-[#636366] leading-relaxed mb-4">
-            评估基于VIA品格优势框架，由积极心理学先驱马丁·塞利格曼博士和尼尔·梅耶森博士开发。该框架识别出24项普世性格特征，归纳于6大核心美德：智慧、勇气、人性、公正、节制与超越。已在不同文化中获得验证，被190多个国家的研究人员使用。
+            评估基于VIA品格优势框架，由积极心理学先驱马丁·塞利格曼博士和克里斯托弗·彼得森博士开发。该框架识别出24项普世性格特征，归纳于6大核心美德：智慧、勇气、人性、公正、节制与超越。已在不同文化中获得验证，被190多个国家的研究人员使用。
           </p>
 
           <h3 className="text-xl font-bold text-[#1d1d1f] mb-3 mt-6">家长评定问卷设计</h3>

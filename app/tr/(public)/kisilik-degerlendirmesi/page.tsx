@@ -241,7 +241,7 @@ export default function KisilikDegerlendirmesiPage() {
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-4">Pozitif Psikolojinin Altın Standardı</h2>
           <p className="text-base text-[#6e6e73] leading-relaxed mb-8">
-            Platformumuz, öncü psikologlar Dr. Martin Seligman ve Dr. Neal Mayerson tarafından geliştirilen VIA Güçlü Yönleri çerçevesini uyarlar. 190&apos;dan fazla ülkede araştırmacılar ve eğitimciler tarafından kullanılan bu model, 6 temel erdem altında 24 evrensel özelliği tanımlar.
+            Platformumuz, öncü psikologlar Dr. Christopher Peterson ve Dr. Martin Seligman tarafından geliştirilen VIA Güçlü Yönleri çerçevesini uyarlar. 190&apos;dan fazla ülkede araştırmacılar ve eğitimciler tarafından kullanılan bu model, 6 temel erdem altında 24 evrensel özelliği tanımlar.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {VIRTUES.map((v) => (
@@ -325,7 +325,7 @@ export default function KisilikDegerlendirmesiPage() {
             {[
               {
                 title: 'VIA Güçlü Yönler Çerçevesi',
-                body: 'Dr. Martin Seligman ve Dr. Neal Mayerson tarafından geliştirilen VIA sınıflandırması, 50\'den fazla kültürde doğrulanmış 24 evrensel karakter özelliğini tanımlar. Ölçüm, tanı değil gelişim odaklıdır: hiçbir özellik "iyi" veya "kötü" değildir; profil hangi güçlerin öne çıktığını, hangilerinin yatırım beklediğini gösterir.',
+                body: 'Dr. Christopher Peterson ve Dr. Martin Seligman tarafından geliştirilen VIA sınıflandırması, 50\'den fazla kültürde doğrulanmış 24 evrensel karakter özelliğini tanımlar. Ölçüm, tanı değil gelişim odaklıdır: hiçbir özellik "iyi" veya "kötü" değildir; profil hangi güçlerin öne çıktığını, hangilerinin yatırım beklediğini gösterir.',
               },
               {
                 title: 'Ebeveyn Gözlemi Yöntemi',

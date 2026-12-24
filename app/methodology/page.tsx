@@ -379,7 +379,7 @@ export default function MethodologyPage() {
 
             <h3 className="text-lg font-bold text-gray-800 mb-3 mt-6">The VIA Character Strengths Framework</h3>
             <p className="text-gray-600 leading-relaxed mb-4">
-              The assessment is built on the VIA Character Strengths framework, developed by positive psychologists Dr. Martin Seligman and Dr. Neal Mayerson. It identifies 24 universal character traits grouped under 6 core virtues: Wisdom, Courage, Humanity, Justice, Temperance, and Transcendence. The framework has been validated across cultures and is used by researchers in over 190 countries.
+              The assessment is built on the VIA Character Strengths framework, developed by positive psychologists Dr. Christopher Peterson and Dr. Martin Seligman. It identifies 24 universal character traits grouped under 6 core virtues: Wisdom, Courage, Humanity, Justice, Temperance, and Transcendence. The framework has been validated across cultures and is used by researchers in over 190 countries.
             </p>
 
             <h3 className="text-lg font-bold text-gray-800 mb-3 mt-6">Parent-Rated Survey Design</h3>

@@ -146,15 +146,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: 'UK Business Work Experience: How to Get a Placement',
     description:
       'How to find a business work placement in Year 10–13 in the UK — which sectors take under-18s, how to approach employers, and what makes a strong application.',
-    tldr: 'Business work experience for UK school students typically means a one- or two-week placement or a structured employer programme. Most formal large-employer schemes start accepting students from Year 10 (age 14–15). FTSE 100 firms including Barclays, Goldman Sachs, KPMG, and Deloitte run dedicated Year 12 Spring Insight programmes, with application windows opening September–November.',
+    tldr: 'Business work experience for UK school students typically means a one- or two-week placement or a structured employer programme. Most formal large-employer schemes start accepting students from Year 10 (age 14–15). Some large firms, including Deloitte and PwC, run short sixth-form programmes, often with eligibility rules. Bank spring weeks are for university students.',
     date: '2026-06-30',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-24',
     readTime: '10 min read',
     tags: ['Internship', 'Career Development', 'Work Experience', 'Business'],
     faqs: [
       {
         q: 'What age can you do business work experience in the UK?',
-        a: 'There is no legal minimum for work experience in the UK beyond general child employment rules. Most formal business work experience programmes accept students from Year 10 (age 14–15) upward. Many FTSE 100 companies run dedicated Spring Insight and Summer work experience schemes for Year 12 and Year 13 students specifically. Starting at 14–15 gives you more time to reflect on the experience and build on it before your UCAS application.',
+        a: 'There is no legal minimum for work experience in the UK beyond general child employment rules. Most formal business work experience programmes accept students from Year 10 (age 14–15) upward. Some large companies run short work experience programmes for Year 12 and Year 13 students, often with eligibility rules. Starting at 14–15 gives you more time to reflect on the experience and build on it before your UCAS application.',
       },
       {
         q: 'What do you actually do on a business work experience placement?',
@@ -174,9 +174,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     howToSteps: [
-      { name: 'Identify your target placement type', text: 'Choose between school-arranged work experience, Spring Insight weeks at major firms (KPMG, Deloitte, Goldman Sachs), virtual programmes on Springpod or Forage, or direct applications to local SMEs. Large-firm schemes offer prestige; smaller firms give more responsibility.' },
+      { name: 'Identify your target placement type', text: 'Choose between school-arranged work experience, sixth-form programmes at large firms (such as Deloitte or PwC), virtual programmes on Springpod or Forage, or direct applications to local SMEs. Large-firm schemes offer prestige; smaller firms give more responsibility.' },
       { name: 'Build your evidence base before applying', text: 'Take a free aptitude assessment to produce a verified competency report. Prepare a one-paragraph answer to "why business?" that references something specific about the organisation — not just general interest.' },
-      { name: 'Research and shortlist organisations', text: 'Large-firm Spring Insight applications typically open September–November. For SMEs, direct email applications work year-round. Aim to apply to at least one structured programme and two or three smaller firms in parallel.' },
+      { name: 'Research and shortlist organisations', text: 'Dates for large-firm programmes change each year, so check the official pages early in the school year. For SMEs, direct email applications work year-round. Aim to apply to at least one structured programme and two or three smaller firms in parallel.' },
       { name: 'Write a targeted application', text: 'Write a focused cover letter (one side of A4 maximum) naming one specific thing the company does and why it interests you commercially. Attach your assessment score — verified aptitude data distinguishes your application from generic expressions of enthusiasm.' },
       { name: 'Prepare for the placement', text: 'Research the company thoroughly before your first day. Prepare two or three intelligent questions for professionals you will meet. Bring a notebook, arrive early, and treat every task — however small — as a real deliverable.' },
       { name: 'Document your experience for university applications', text: 'Keep a brief daily log of what you did, what you observed, and what you learned. After the placement, write a 200-word reflection. This becomes the raw material for your UCAS personal statement and interview answers.' },
@@ -196,7 +196,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'How UK students in Year 12 (and earlier) can get tech work experience — formal schemes at Google, Microsoft, BT and IBM, plus how to approach local start-ups with no portfolio.',
     tldr: 'UK students aged 14–18 can access technology work experience through formal programmes at Google, Microsoft, Amazon, IBM, BT, Sky, and BBC Technology, and via KPMG, Deloitte, PwC, and EY tech schemes. Smaller tech firms typically offer more hands-on responsibility and broader exposure than large corporates.',
     date: '2026-06-30',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-24',
     readTime: '11 min read',
     tags: ['Internship', 'Career Development', 'Work Experience'],
     faqs: [
@@ -206,7 +206,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What year should I apply for a tech internship?',
-        a: 'Applications for competitive tech schemes typically open in September–November for the following summer. Year 10 students (age 14–15) are eligible for many open work experience programmes; Year 12 students (age 16–17) have access to formal Spring Insight weeks and Summer internship programmes at larger technology companies. The earlier you start, the more options you have — a Year 10 placement gives you material for your personal statement and a second chance to deepen your experience in Year 12.',
+        a: 'Applications for competitive tech schemes typically open in September–November for the following summer. Year 10 students (age 14–15) are eligible for many open work experience programmes; Year 12 students (age 16–17) can also apply to short sixth-form programmes at some larger companies. The earlier you start, the more options you have — a Year 10 placement gives you material for your personal statement and a second chance to deepen your experience in Year 12.',
       },
       {
         q: 'What tech companies offer internships to school students in the UK?',
@@ -223,7 +223,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     howToSteps: [
       { name: 'Identify your area of technology interest', text: 'The tech industry covers software development, UX design, data analysis, cybersecurity, IT support, and product management. Knowing which area interests you helps you target the right firms and speak credibly in applications.' },
-      { name: 'Research available programmes by year group', text: 'Year 10 (age 14–15): many open work experience programmes and virtual schemes. Year 12 (age 16–17): formal Spring Insight weeks and summer programmes at Google, Microsoft, Amazon, IBM, BT, Sky, and the BBC. Scheme applications typically open September–November for the following summer.' },
+      { name: 'Research available programmes by year group', text: 'Year 10 (age 14–15): many open work experience programmes and virtual schemes. Year 12 (age 16–17): short sixth-form programmes at some larger employers. Check each employer\'s early careers page for dates and who can apply.' },
       { name: 'Build your evidence base before applying', text: 'You don\'t need a portfolio — but evidence of computational thinking helps. This includes a free aptitude assessment score, a small personal project, an online course certificate (Codecademy, freeCodeCamp), or participation in a hackathon or coding club.' },
       { name: 'Prepare your application documents', text: 'Write a concise cover letter explaining which area of technology interests you. Be specific about one thing the company does. Attach your aptitude assessment score — a 34-question adaptive readiness report gives recruiters verifiable evidence of your potential.' },
       { name: 'Apply early and to a mix of firm sizes', text: 'Large firm applications (formal schemes) should be submitted September–November. For smaller tech firms, direct email applications can go year-round. Smaller firms typically offer more hands-on responsibility and broader exposure — apply to both categories.' },
@@ -238,48 +238,32 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'finance-work-experience-sixth-form-uk',
-    title: 'Finance Work Experience for Sixth Form Students: Investment Banking, Big 4 and How to Get In',
+    title: 'Finance Work Experience for Sixth Form Students in the UK (Year 12 and 13)',
     shortTitle: 'Finance Work Experience Sixth Form UK',
-    description:
-      'How UK Year 12 and Year 13 students can get finance work experience — Spring Insight weeks at Goldman Sachs, Barclays and JPMorgan, Big 4 accounting placements, and what actually makes an application stand out.',
-    tldr: 'The main routes to finance work experience for UK sixth formers are: Spring Insight weeks at investment banks (Goldman Sachs, Barclays, HSBC, JPMorgan, UBS, Deutsche Bank — applications open September–November for February/March programmes); Big 4 accounting work experience schemes (KPMG, Deloitte, PwC, EY — Year 12 preference, applications typically open October–December); and direct approaches to smaller financial services firms. Competition for named bank programmes is high — applicants with a verified numerical aptitude score and clear commercial rationale consistently outperform those with generic interest statements.',
+    description: 'Finance work experience for UK Year 12 and 13 students: programmes at Deloitte, EY Foundation, JPMorganChase, KPMG and PwC, who can apply, and how to approach smaller firms.',
+    tldr: 'Deloitte, EY Foundation, JPMorganChase, KPMG and PwC run short finance programmes for UK sixth formers, and most have eligibility rules. Bank spring weeks are generally for university students, not Year 12. Writing directly to smaller finance firms is open to everyone.',
     date: '2026-10-27',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     readTime: '11 min read',
     tags: ['Internship', 'Career Development', 'Work Experience', 'Business', 'University Admissions'],
     faqs: [
-      {
-        q: 'What finance work experience can Year 12 students get in the UK?',
-        a: 'Year 12 students have access to three main routes: (1) Spring Insight weeks at investment banks — Goldman Sachs, Barclays, HSBC, JPMorgan, UBS, and Deutsche Bank all run structured one- to two-week programmes for Year 12 students, typically held in February or March. Applications open September–November. (2) Big 4 accounting work experience — KPMG, Deloitte, PwC, and EY all offer Year 12 schemes covering audit, tax, consulting, and technology. (3) Direct applications to smaller financial services firms — asset managers, financial advisory firms, insurance companies, and fintech start-ups often take students informally with a strong direct approach.',
-      },
-      {
-        q: 'How competitive is a Goldman Sachs or JPMorgan Spring Insight week?',
-        a: 'Very. Goldman Sachs and JPMorgan Spring Insight programmes receive thousands of applications for a few hundred places — acceptance rates are typically 5–10%. The application process includes a motivation statement, numerical reasoning questions, and sometimes a video interview. The strongest applications combine: a specific and credible reason for choosing finance (not just "I like maths"), evidence of commercial awareness (awareness of what the bank actually does beyond generic descriptions), and, where possible, a verified aptitude score that quantifies the numerical ability the bank needs to infer from a CV alone.',
-      },
-      {
-        q: 'Do I need A-level Maths to get finance work experience?',
-        a: 'For investment banking Spring Insight programmes, A-level Mathematics (or Further Maths) is strongly preferred and is an implicit baseline at firms like Goldman Sachs, JPMorgan, and Barclays. Big 4 accounting schemes are more flexible — EY and Deloitte explicitly state that any A-level combination is welcome, and they recruit heavily from economics, business, history, and even English students. Smaller financial services firms and local independent financial advisers rarely require specific A-levels and are often open to any student who can demonstrate interest and basic numeracy.',
-      },
-      {
-        q: 'When should I apply for finance work experience?',
-        a: 'For Spring Insight programmes at investment banks, the application window is typically September to November of Year 12, for placements the following February or March. This means applications open before many students have received A-level predicted grades. Big 4 accounting schemes follow a similar timeline. The most common mistake is applying in January, when most competitive programmes are already closed. Set calendar reminders for September of Year 12.',
-      },
-      {
-        q: 'How does finance work experience help my university application?',
-        a: 'Finance work experience strengthens a UCAS personal statement for economics, finance, accounting, mathematics, and law courses in two specific ways: it replaces generic assertions of interest with specific observations from real commercial environments, and it demonstrates the professional maturity that admissions teams at the London School of Economics, Warwick, Bath, and similar programmes look for in candidates. For students applying to medicine or law who want to demonstrate analytical and commercial skills, a finance placement also signals the intellectual range that competitive admissions readers reward.',
-      },
+      { q: 'What finance work experience can Year 12 students get in the UK?', a: 'Examples include Deloitte ASPIRE, EY Foundation Smart Futures and the JPMorganChase programme run with the Social Mobility Foundation. They may have rules about school type, income or residence. Students can also write directly to accountancy practices, financial advisers and fintech start-ups.' },
+      { q: 'Can Year 12 students apply for bank spring weeks?', a: 'Generally no. Spring weeks at investment banks are for university students, usually first years on three-year degrees and second years on four-year degrees.' },
+      { q: 'Do I need A-level Maths to get finance work experience?', a: 'It depends on the programme, so check the employer’s page. Even without A-level Maths, an example that shows you can work with numbers will help your application.' },
+      { q: 'When should I apply for finance work experience?', a: 'Dates differ by employer and change each year. Check the employers’ early careers pages at the start of Year 12 and apply early, because some close when places are filled. Small firms can be contacted at any time.' },
+      { q: 'How does finance work experience help my university application?', a: 'It gives you something specific to write about: what you saw, what you did and what you want to understand better. That is stronger than saying you are interested in finance.' },
     ],
     howToSteps: [
-      { name: 'Research the programmes available to you', text: 'Map out your target firms and check their programme eligibility (most Spring Insight weeks are Year 12 only). Goldman Sachs, Barclays, HSBC, JPMorgan, UBS, Deutsche Bank, and KPMG all have dedicated sixth-form pages.' },
-      { name: 'Set application deadline alerts for September', text: 'Most competitive programmes close October–November. Missing the window means waiting a full year. Set phone reminders for September 1st of Year 12.' },
-      { name: 'Build your commercial awareness baseline', text: 'Read the FT or BBC Business News for four weeks before applying. Know what the firm you are applying to actually does — which products, which clients, which markets. Name one specific thing the firm has done recently in your motivation statement.' },
-      { name: 'Take a verified aptitude assessment before applying', text: 'Investment banking and accounting firms screen heavily for numerical and verbal reasoning. A free aptitude assessment score gives you a verified number to reference, and tells you where to focus preparation if your numerical score is below competitive range.' },
-      { name: 'Write a targeted motivation statement', text: 'One paragraph: why finance specifically (not business generically), why this firm specifically, and one piece of evidence — a piece of news, a book, a teacher, a competition — that supports the claim. Generic statements are the most common rejection reason.' },
-      { name: 'Document and reflect on the placement', text: 'Keep a daily log: what you did, one thing you observed about how the firm makes money, one question you asked a professional. This becomes the raw material for your personal statement and future interview answers.' },
+      { name: 'Check which programmes you can join', text: 'Read the eligibility rules on each employer’s page, including year group, school type and residence.' },
+      { name: 'Note the dates', text: 'Write down opening and closing dates at the start of Year 12. Apply early.' },
+      { name: 'Contact smaller firms', text: 'Send short, specific emails to local accountants, financial advisers and fintech start-ups.' },
+      { name: 'Follow business news', text: 'Read business news for a few weeks and choose one story that relates to the firm.' },
+      { name: 'Write a specific application', text: 'Explain why finance, why this firm and what you want to learn.' },
+      { name: 'Keep notes', text: 'Each day, note one task, one observation and one question.' },
     ],
     cta: {
-      heading: 'Know your numerical baseline before you apply',
-      body: 'Investment banks and Big 4 firms screen for numerical aptitude. Free adaptive assessment for students aged 14+ — get a verified score across Maths, Verbal and Quantitative Reasoning before your September application deadline.',
+      heading: 'See where your number skills are strong',
+      body: 'Free assessment for students up to age 17. See strengths and gaps in maths and reasoning before you apply.',
       label: 'Take the free assessment',
       href: '/academic-assessment',
     },
@@ -292,7 +276,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       "What parents can actively do — from using their professional network to preparing their child for the first day — to make sure work experience at 14–16 is structured, documented, and genuinely useful for UCAS.",
     tldr: "Parents have more leverage than they realise: your professional network is the single highest-conversion route to a Year 10 or Year 11 work experience placement. An email from a parent to a manager they know converts at a far higher rate than a cold student application. The key is matching the placement to aptitude, ensuring the employer gives a real brief (not just observation), and building a post-placement reflection document that becomes the raw material for the UCAS personal statement.",
     date: '2026-10-27',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     readTime: '10 min read',
     tags: ['Internship', 'Work Experience', 'Career Development', 'Parent Guide', 'UK Education', 'University Admissions'],
     faqs: [
@@ -1021,15 +1005,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: 'ISEE vs SSAT Private School Guide',
     description:
       'ISEE vs SSAT: how each private school entrance test works, how scores are reported, key differences, which to choose and how to prepare.',
-    tldr: 'The ISEE reports scores on a stanine scale (1–9); the SSAT reports a percentile rank. Most competitive US independent schools expect a stanine of 7–9 on the ISEE (the 77th–99th percentile range) or the 75th+ percentile on the SSAT. Some schools specify one test; others accept either.',
+    tldr: 'The ISEE and SSAT are entrance exams used by US independent schools. The ISEE has no penalty for wrong answers and can be taken once per season, up to three times a year. The SSAT deducts ¼ point per wrong answer at Middle and Upper level but allows more attempts. Check which test your target schools accept.',
     date: '2026-06-17',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-24',
     readTime: '8 min read',
     tags: ['ISEE', 'SSAT', 'Private School', 'US Education', 'Entrance Exam'],
     faqs: [
       {
         q: 'What is the difference between the ISEE and SSAT?',
-        a: 'The key practical differences: the ISEE has no guessing penalty (answer every question) while the SSAT deducts ¼ point per wrong answer. The ISEE can only be taken once per testing season (max 3 times per year); the SSAT has no retake limit. The SSAT verbal section uses analogies, which many students find harder than the ISEE\'s synonyms and sentence completion format.',
+        a: 'The ISEE has no penalty for wrong answers; the SSAT deducts ¼ point per wrong answer at Middle and Upper level. The ISEE can be taken once per season, up to three times a year. The SSAT allows more attempts but also has yearly limits. The SSAT verbal section uses analogies; the ISEE uses sentence completion.',
       },
       {
         q: 'What is a good ISEE score for private school admission?',
@@ -1037,7 +1021,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How many times can you take the ISEE?',
-        a: 'Students can take the ISEE once per testing season. There are three seasons per year (Fall, Winter, Spring), so the maximum is three times in a 12-month period. This makes the ISEE less forgiving of a bad test day than the SSAT, which has no retake restrictions. Families who want flexibility often prefer the SSAT for this reason.',
+        a: 'Once per testing season and up to three times per school year. The seasons are August–November, December–March and April–July. The SSAT allows up to 6 Standard paper tests and 1 Flex test per testing year at Middle and Upper level, with separate limits for computer-based tests.',
       },
       {
         q: 'Do all US private schools require the ISEE or SSAT?',
@@ -2119,13 +2103,13 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     tldr: 'FTSE 100 employers including Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey (Insight), and BCG run Year 12 Spring or Summer Insight schemes. Application windows typically open September–November for placements the following year. These programmes are competitive, with approximately 10–20 applications per place at the most selective firms.',
 
     date: '2026-07-09',
-    dateModified: '2026-09-10',
+    dateModified: '2026-12-24',
     readTime: '10 min read',
     tags: ['Internship', 'Career Development', 'Work Experience', 'Business', 'University Admissions'],
     faqs: [
       {
         q: 'What is business work experience in Year 12?',
-        a: 'Year 12 business work experience (age 16–17) typically involves a one- or two-week placement in a company, or a structured programme run by a large employer across several weeks in summer. Tasks range from shadowing across departments and completing an analytical project to attending team meetings and presenting findings. Many FTSE 100 companies run dedicated "Spring Insight" days and summer schemes specifically for Year 12 students, with application windows typically opening in September–November.',
+        a: 'Year 12 business work experience (age 16–17) typically involves a one- or two-week placement in a company, or a structured programme run by a large employer across several weeks in summer. Tasks range from shadowing across departments and completing an analytical project to attending team meetings and presenting findings. Some large companies run short programmes for Year 12 students, often with eligibility rules.',
       },
       {
         q: 'What year group should I start looking for business work experience?',
@@ -2133,7 +2117,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What large companies offer Year 12 business work experience?',
-        a: 'Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey (Insight programme), BCG, and most major UK banks and professional services firms run Spring Insight or Summer Insight schemes specifically for Year 12. Applications typically open September–November for the following year. These programmes are competitive — often 10–20 applications per place — so a clear professional interest, a well-prepared application, and an assessment score demonstrating commercial aptitude all improve shortlisting odds.',
+        a: 'Examples include Deloitte ASPIRE, EY Foundation Smart Futures and a JPMorganChase programme run with the Social Mobility Foundation. Most have eligibility rules, and dates change each year. Bank spring weeks are for university students. Places are limited, so a clear professional interest, a well-prepared application, and an assessment score demonstrating commercial aptitude all improve shortlisting odds.',
       },
       {
         q: 'Does business work experience help with UCAS applications?',
@@ -2919,7 +2903,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'How to find a student internship with no experience: which platforms work, when to apply (Sept–Nov for large firms), how to write a cold email, and what to put on a blank CV.',
     tldr: 'Students with prior internship experience receive job offers at a 70% higher rate before graduation (NACE, 2020). The biggest barrier is the experience paradox — you need experience to get experience. An adaptive internship readiness assessment gives you a verifiable talent profile that lets employers see your potential before you have a track record.',
     date: '2026-10-01',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-24',
     readTime: '8 min read',
     tags: ['Student Internship', 'How to Find Internship', 'Internship Readiness', 'High School Internship', 'No Experience Internship', 'Internship Tips', 'Adaptive Assessment', 'Career Development'],
     faqs: [
@@ -2966,7 +2950,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     howToSteps: [
       { name: 'Identify your strongest sectors', text: 'Complete a free internship readiness assessment to benchmark your aptitude across technology, data analytics, business management, and digital marketing. Your domain scores show which sectors match your natural strengths — start there.' },
-      { name: 'Research formal schemes in your sector', text: 'For business: Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY Spring Insight programmes. For tech: Google, Microsoft, IBM, BT. For digital marketing: Springpod and Forage virtual programmes. Application windows typically open September–November.' },
+      { name: 'Research formal schemes in your sector', text: 'For business: sixth-form programmes at firms such as Deloitte, EY Foundation and PwC. For tech: Google, Microsoft, IBM, BT. For digital marketing: Springpod and Forage virtual programmes. Application windows typically open September–November.' },
       { name: 'Build your evidence base without prior experience', text: 'A third-party aptitude report gives employers a verifiable signal before you have a track record. Download your Eduentry talent report and include it in applications as a supporting document — it sidesteps the experience paradox.' },
       { name: 'Write targeted application emails to SMEs', text: 'For smaller companies, direct email outreach works year-round. Keep it concise: one sentence on why you want to work at that specific company, one sentence on what you can offer (your strongest domain from the assessment), and a brief request for a one-week placement.' },
       { name: 'Set up job alerts on internship platforms', text: 'Register on Bright Network, RateMyPlacement, Springpod, and Forage. Set alerts for your target sector and year group. Apply to roles within 24–48 hours of posting — many schemes fill before their stated deadline.' },
@@ -3577,9 +3561,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'How to Find an Internship as a Student: A Complete Parent\'s Guide',
     shortTitle: 'How to Find a Student Internship: Parent\'s Guide',
     description: 'A practical guide for parents on finding internships and work experience for students aged 14–22 globally — what to look for, where to search, and how to stand out.',
-    tldr: 'Finding a student internship requires solving the experience paradox: most programmes want prior experience, but students need a placement to build it. The most accessible route in 2026 is a structured remote programme like the MGN Global Career Fellowship (ages 14–22), which accepts students on assessed potential rather than CV history and delivers a verifiable MD reference letter and a real work portfolio.',
+    tldr: 'Start with free routes: family contacts, your child\'s school, local businesses and volunteering. Prepare a one-page CV and a short letter written for each organisation. Remote programmes can help if there is nothing nearby, but some charge a fee, so ask who pays, who reviews the work and whether the reference can be verified.',
     date: '2026-10-26',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     readTime: '10 min read',
     tags: ['Internship', 'Work Experience', 'Student Career', 'Parent Guide', 'University Preparation'],
     faqs: [
@@ -3593,79 +3577,79 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'Do remote internships count the same as in-person ones?',
-        a: 'For most purposes, yes — and in some cases more so. A verifiable reference letter from the managing director of a Singapore-registered technology company carries significant weight in a university personal statement. What matters is the credibility of the organisation, the quality of the work produced, and the documentation the student receives.',
+        a: 'They can, if the student did real work and can show it. What matters is who the organisation is, what the student produced and whether the reference can be checked. If the internship is compulsory for school or university, ask first whether a remote programme is accepted.',
       },
       {
         q: 'What should a student include in an internship application?',
-        a: 'A one-page CV covering education, any extracurricular activities, and a brief skills section; a short covering letter (three paragraphs maximum) explaining why they want the placement and what they hope to contribute; and, for selective programmes, a psychometric assessment score that gives recruiters objective evidence of aptitude independent of academic grades.',
+        a: 'A one-page CV with education, activities, projects and skills, and a short letter of up to three paragraphs explaining why they want this placement and what they hope to learn.',
       },
       {
         q: 'How competitive are student internships?',
-        a: 'More competitive than most parents expect. Structured programmes at reputable organisations typically accept fewer than 30% of applicants. The earlier a student starts building their profile — relevant projects, an assessment score, a reference — the more competitive they become.',
+        a: 'Well-known companies receive many applications for short programmes. Smaller local organisations receive fewer, so a clear, personal email can work well.',
       },
       {
         q: 'Does an internship help with university applications?',
-        a: 'Substantially. Admissions tutors consistently cite professional experience as a differentiator in competitive personal statements because most applicants lack it. A student who can describe a real business problem they contributed to solving, with a verifiable reference to back the claim, is demonstrably more prepared for independent university study.',
+        a: 'It can, especially when it relates to the course. What helps most is a specific example of what the student did, noticed and learned. It does not replace grades or guarantee an offer.',
       },
       {
         q: 'Is the MGN Global Career Fellowship right for my child?',
-        a: 'The Fellowship suits students aged 14–22 who can commit 8–10 hours per week to project work, have solid English, and want structured professional experience without relocating. It is selective — acceptance rates are under 30% — so it suits motivated students ready to be assessed. The programme requires completion of an Eduentry psychometric assessment as part of the application.',
+        a: 'It is a paid remote programme for ages 14–22, run by Magenta Networks, the company that owns Eduentry. In December 2026 the price was US$1,500 per month for 2–3 hours a week, or US$2,000 for a six-week summer programme at 8–10 hours a week. Compare it with free options first and check the current price and terms.',
       },
     ],
     howToSteps: [
-      { name: 'Complete an Eduentry psychometric assessment', text: 'Before applying anywhere, complete an Eduentry assessment (30–45 minutes). This gives an objective baseline of your student\'s aptitude across four domains and produces the score required for selective programmes like the MGN Fellowship.' },
-      { name: 'Identify the right type of placement', text: 'Choose between local in-person work experience (good for sector exploration), remote project-based programmes (better credentials, no relocation), and large-company insight weeks (highly competitive, best suited to students aged 16+).' },
-      { name: 'Prepare the application materials', text: 'Write a one-page CV and a three-paragraph covering letter. Name one specific department or project type the student wants to work on — generic applications are filtered out first.' },
-      { name: 'Apply to the MGN Global Career Fellowship', text: 'Submit the application at mgnnetworks.com/en/fellowship.html. Cohorts start on the 1st of each month; the review takes five business days. Spots are limited to five per cohort.' },
-      { name: 'Complete onboarding and deliver real work', text: 'Week 1 is onboarding (~8 hours). From week 2, students work on live briefs with senior mentor feedback within 48 hours. On completion, they receive a verifiable reference letter and a compiled portfolio.' },
+      { name: 'List strengths with examples', text: 'Write down the subjects and tasks your child does well, with one example for each.' },
+      { name: 'Choose the right type of placement', text: 'Compare local work experience, school-arranged placements, short company programmes and remote projects. Check the cost of any remote programme.' },
+      { name: 'Prepare the CV and letter', text: 'Write a one-page CV and a letter of up to three short paragraphs for each organisation.' },
+      { name: 'Ask people you know and local businesses', text: 'Send short, specific emails that name the week or month your child is free.' },
+      { name: 'Follow up and keep notes', text: 'Send one polite reminder after a week. During the placement, note what your child did and learned.' },
     ],
     cta: {
-      heading: 'Global Career Fellowship — remote internship for ages 14–22',
-      body: 'Project-based placement inside real companies. Fully remote, year-round cohorts starting the 1st of each month. Selective admission — under 30% acceptance rate. Requires Eduentry psychometric assessment.',
-      label: 'Apply for the Fellowship',
+      heading: 'MGN Global Career Fellowship: a paid remote programme, ages 14–22',
+      body: 'Paid project programme run by Magenta Networks, the owner of Eduentry. Check the price and terms before applying.',
+      label: 'See the programme and prices',
       href: 'https://mgnnetworks.com/en/fellowship.html',
     },
   },
   {
     slug: 'personality-vs-aptitude-test',
-    title: 'Personality Test vs Aptitude Test: What\'s the Difference and Why Your Child Needs Both',
+    title: 'Personality Test vs Aptitude Test: What\'s the Difference and How to Use Both',
     shortTitle: 'Personality Test vs Aptitude Test: A Guide for Parents',
-    description: 'A personality test reveals who your child is — values, motivations, character traits. An aptitude test measures what they can do — reasoning, working memory, cognitive ability. Here\'s what each predicts, how they interact, and why neither alone is enough.',
-    tldr: 'A personality test (like VIA character strengths) identifies your child\'s motivations, values, and behavioural tendencies — it does not measure intelligence. An aptitude test measures cognitive ability: verbal reasoning, numerical reasoning, and abstract thinking. Research consistently shows that high aptitude with low self-regulation underperforms moderate aptitude with high perseverance. Knowing both tells you whether a performance gap is a capability issue or an engagement issue — two problems that need entirely different solutions. Eduentry\'s free assessment covers both: cognitive reasoning + 24 VIA character strengths, ages 6–22, in one sitting.',
+    description: 'A personality test describes how your child usually behaves. An aptitude test measures how they reason. The differences, the limits and how to read both results together.',
+    tldr: 'A personality test describes behaviour and values. An aptitude test measures verbal, numerical and nonverbal reasoning. Neither replaces the other. Read together, they can help you think about whether your child needs help with skills or with study habits. Neither is a diagnosis.',
     date: '2026-11-02',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     readTime: '9 min read',
     tags: ['Personality Assessment', 'Aptitude Test', 'Child Development', 'Parent Guide', 'Character Strengths'],
     faqs: [
       {
         q: 'What is the difference between a personality test and an aptitude test?',
-        a: 'A personality test measures who your child is: their values, motivations, and character traits — how they typically behave, what energises them, and how they engage with challenges. The most widely validated personality framework for children is the VIA Character Strengths model (24 traits across 6 virtues). An aptitude test measures what your child can do: their cognitive ability — specifically verbal reasoning (language and logic), numerical reasoning (arithmetic and pattern), and abstract/nonverbal reasoning (pattern recognition without words or numbers). Both are complementary. Neither replaces the other.',
+        a: 'A personality test describes how your child usually behaves and has no right answers. An aptitude test measures reasoning with words, numbers and shapes, and its questions have right answers. Neither replaces the other.',
       },
       {
         q: 'Can a personality test predict academic success?',
-        a: 'Yes — but only for specific traits. Research consistently identifies five character strengths that independently predict academic performance: Self-Regulation (study habits and focus), Perseverance (completing difficult tasks), Curiosity (depth of engagement), Love of Learning (intrinsic motivation), and Zest (energy and attendance). A child with high self-regulation but average cognitive ability typically outperforms a child with high cognitive ability but poor self-regulation over a school year. However, a personality test cannot tell you whether a child has the cognitive tools to succeed at a given level — that requires an aptitude test.',
+        a: 'Partly. In a 2005 study of 8th-grade students, self-discipline predicted final grades more strongly than IQ. Teaching, home life and prior knowledge also matter, so a test cannot make a firm prediction for one child.',
       },
       {
         q: 'Which should my child take first — personality or aptitude?',
-        a: 'It depends on the question you are trying to answer. If your child is underperforming and you want to know why, take both simultaneously — you need the aptitude profile to know if it is a capability gap, and the personality profile to know if it is an engagement or self-regulation gap. If you are thinking about career direction or learning style, the personality assessment is more immediately useful. If you are preparing for a gifted programme referral or school placement, the aptitude test is the priority. For a complete picture, Eduentry combines both in a single assessment session.',
+        a: 'It depends on your question. Start with the academic assessment if you want to see strengths and gaps in school subjects. Start with the personality assessment if you want to understand what motivates your child.',
       },
       {
         q: 'Does personality type affect which school subjects a child does well in?',
-        a: 'Yes, through the mechanism of engagement rather than ability. A child with high Curiosity and Love of Learning tends to go deeper in subjects they find interesting, producing higher marks independent of raw ability. A child with high Social Intelligence often excels in humanities and group projects. A child with high Creativity performs well in open-ended assessment. But these tendencies are tendencies — not ceilings. A child can have low natural curiosity about mathematics and still achieve highly with strong self-regulation and a good teacher. Personality shapes the path; aptitude shapes the ceiling.',
+        a: 'It can influence interest and effort, but it does not decide results. A child who is not curious about a subject can still do well with good teaching and steady practice.',
       },
       {
         q: 'How does Eduentry combine personality and aptitude testing?',
-        a: 'Eduentry\'s free assessment covers both dimensions in one sitting. The cognitive (aptitude) section is an adaptive test measuring verbal reasoning, numerical reasoning, and abstract reasoning — approximately 30–45 minutes. The personality section (VIA character strengths) is parent-rated and covers 12–24 traits depending on the child\'s age (6–20), taking about 5 minutes. The combined report shows a cognitive percentile profile alongside the top 3 Signature Strengths and 2 Growth Areas, allowing parents and educators to see both dimensions side by side.',
+        a: 'Eduentry has two separate free assessments, each with its own report. The academic assessment is for ages 6–17 and takes 30–45 minutes. The personality assessment is for ages 6–20, is answered by a parent and takes about 5 minutes. You can read the two reports together.',
       },
     ],
     howToSteps: [
-      { name: 'Take the cognitive aptitude assessment (~30–45 minutes)', text: 'Complete the adaptive test covering verbal reasoning, numerical reasoning, and abstract/nonverbal reasoning. Each question adjusts based on your previous answer, producing a precise percentile score benchmarked against an international peer group. No account needed to start.' },
-      { name: 'Complete the character strengths assessment (~5–12 minutes)', text: 'Answer the parent-rated VIA character strengths questions for your child. The system selects the right age tier automatically (6–9, 10–13, 14–17, or 18–20). You rate observed behaviours on a 1–5 scale — no specialist knowledge required.' },
-      { name: 'Read the combined report and identify which quadrant your child is in', text: 'The report shows the cognitive percentile profile (verbal, numerical, abstract) alongside the top 3 Signature Strengths and 2 Growth Areas side by side. Use the four-quadrant framework — high aptitude + strong strengths, high aptitude + low self-regulation, average aptitude + high perseverance, or average aptitude + low engagement — to identify the right next steps.' },
+      { name: 'Take the academic assessment (30–45 minutes)', text: 'Your child answers adaptive questions in maths, English and reasoning. There is no time limit and no account is needed.' },
+      { name: 'Complete the character strengths assessment (about 5 minutes)', text: 'You rate how often you see certain behaviours on a 1–5 scale. The questions depend on your child’s age.' },
+      { name: 'Read the two reports together', text: 'Look for one skill to support and one habit to build. Talk to your child’s teacher if a difficulty continues.' },
     ],
     cta: {
-      heading: 'Get your child\'s full profile — aptitude + personality, free',
-      body: 'Cognitive reasoning (verbal, numerical, abstract) + 24 VIA character strengths in one sitting. Ages 6–22. Instant report, no account needed.',
+      heading: 'Two free assessments: academic and personality',
+      body: 'Academic for ages 6–17, personality for ages 6–20. Take them separately, no account needed.',
       label: 'Start free assessment',
       href: '/your-childs-potential',
     },

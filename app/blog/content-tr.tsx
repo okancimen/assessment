@@ -928,7 +928,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <strong>Okul tarafından düzenlenen iş deneyimi haftaları</strong> — İngiliz ortaokulların çoğu, 10. Sınıf öğrencileri için bir veya iki haftalık iş deneyimi bloğu düzenliyor. Kalite, okulun işveren ilişkilerine bağlı olarak büyük farklılıklar gösteriyor. Okulunuz bunu sunuyorsa, bunu tavan olarak değil minimum olarak değerlendirin — 12. veya 13. Sınıfta daha yapılandırılmış bir yerleştirmeyle tamamlayın.
           </Bullet>
           <Bullet>
-            <strong>Spring Insight programları</strong> — Büyük profesyonel hizmet firmaları (KPMG, Deloitte, PwC, EY, Goldman Sachs, Morgan Stanley) özellikle dezavantajlı kesimlerden 12. Sınıf öğrencileri için Spring Insight haftaları düzenliyor. Bu programlar rekabetçi, seçici ve son derece değerli — sıklıkla doğrudan 13. Sınıfta Summer staj tekliflerine yol açıyor.
+            <strong>Year 12 programları</strong> — Deloitte, PwC ve JPMorganChase gibi bazı büyük şirketler, çoğunlukla dezavantajlı kesimlerden gelen lise öğrencileri için kısa programlar düzenliyor. Bankaların “spring week” programları farklıdır; üniversite öğrencileri içindir. Bu programlar rekabetçi, seçici ve son derece değerli — sıklıkla doğrudan 13. Sınıfta Summer staj tekliflerine yol açıyor.
           </Bullet>
           <Bullet>
             <strong>Sanal iş deneyimi</strong> — Springpod, Forage ve Bright Network gibi platformlar, büyük işverenler tarafından yürütülen yapılandırılmış sanal programlar sunuyor. Yüz yüze yerleştirmelerden daha az sürükleyici olmakla birlikte, son derece erişilebilir, ücretsiz ve giderek artan biçimde işverenler ve üniversite kabul ekipleri tarafından tanınıyor.
@@ -1042,7 +1042,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <strong>Büyük teknoloji şirketlerinin formal programları</strong> — Google, Microsoft, Amazon, IBM, Meta ve Apple hepsinin öğrenci erişim programları var. Birleşik Krallık'ta BT Group, Sky ve BBC'nin teknoloji bölümü okul çağında yapılandırılmış yerleştirmeler düzenliyor. Bu programlar rekabetçi, seçici ve yüksek kaliteli — belirsiz şanslarınız olsa bile başvurmaya değer, çünkü başvuru süreci değerli bir pratik.
           </Bullet>
           <Bullet>
-            <strong>Profesyonel hizmet teknoloji bölümleri</strong> — KPMG, Deloitte, PwC, EY ve Accenture hepsinin 12. Sınıf öğrencileri için teknolojiye özel Spring Insight haftaları var. Bunlar firmanın ana programlarından daha az biliniyor ancak önemli ölçüde daha az rekabetçi ve kurumsal ölçekli teknoloji uygulamasına maruziyetle sunuluyor.
+            <strong>Profesyonel hizmet teknoloji bölümleri</strong> — bazı büyük şirketler Year 12 öğrencileri için kısa programlar veya sanal iş deneyimi sunuyor. Kimlerin başvurabileceğini şirketin kariyer sayfasından kontrol edin.
           </Bullet>
           <Bullet>
             <strong>İngiliz teknoloji start-up'ları ve scale-up'ları</strong> — Birleşik Krallık, Avrupa'nın en aktif teknoloji start-up ekosistemlerinden birine sahip; ağırlıklı olarak Londra'da ama Manchester, Bristol, Edinburgh ve Cambridge'de de önemli kümeler var. Start-up'lar büyük kuruluşlara göre genellikle motive okul çağındaki öğrencileri almaya daha istekli ve maruziyet genişliği genellikle daha büyük.
@@ -1718,7 +1718,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">A Level Yıllarında Staj ve İş Deneyimi</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A Level döneminin (16–18 yaş) önemli bir avantajı, büyük şirketlerin yapılandırılmış giriş programları için tam uygunluk yaşıdır. Barclays, KPMG, Google, Amazon ve benzeri şirketler bu yaş grubunu hedefleyen Spring Insight haftaları ve yaz iş deneyimi programları düzenler.
+          A Level döneminin (16–18 yaş) önemli bir avantajı, büyük şirketlerin yapılandırılmış giriş programları için tam uygunluk yaşıdır. Bazı büyük şirketler bu yaş grubu için kısa iş deneyimi programları düzenler; çoğunun katılım koşulları vardır.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Bu yerleştirmeler iki açıdan kritik önem taşır. Birincisi, UCAS kişisel beyanını güçlendirir: A Level derslerini seçme nedenini gerçek mesleki gözlemlerle destekleyen bir adayın başvurusu, yalnızca "bu alana ilgi duyuyorum" yazan bir adayın başvurusundan yapısal olarak daha güçlüdür. İkincisi, konu seçimini doğrular: Finansa ilgi duyan bir öğrenci, A Level'da Ekonomi ve Matematik seçmeden önce bir yaz KPMG'de zaman geçirerek gerçekten bu alanı isteyip istemediğini anlayabilir.
@@ -4114,7 +4114,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <Check><strong>Erasmus+ KA131</strong> — AB üyesi veya ortak ülkelerdeki şirket ve kurumlarda 2–12 aylık ücretli staj. Türkiye'deki üniversiteler Erasmus Beyannamesi kapsamında bu programdan yararlanabiliyor. Burs katkısı ülkeye ve süriye göre değişmekle birlikte ortalama aylık 300–600 € bandındadır.</Check>
           <Check><strong>IAESTE</strong> — Mühendislik, fen bilimleri, BT ve mimarlık öğrencileri için teknik staj değişim programı. 80'den fazla ülkede geçerli, başvurular üniversite IAESTE komitesi üzerinden yapılır.</Check>
           <Check><strong>AIESEC</strong> — Genç profesyonellere yönelik küresel staj ve gönüllülük platformu. Türkiye'deki üniversitelerde aktif komiteleri bulunan AIESEC, hem inbound hem outbound staj bağlantısı sağlıyor.</Check>
-          <Check><strong>Özel sektör uzaktan programları</strong> — Magenta Networks Global Career Fellowship gibi doğrudan şirket programları, coğrafi kısıtlama olmaksızın yapılandırılmış uzaktan staj deneyimi sunuyor. Lise öğrencileri için bu genellikle tek erişilebilir seçenektir.</Check>
+          <Check><strong>Özel sektör uzaktan programları</strong> — bazı şirketler yaşadığınız yerden bağımsız olarak uzaktan proje deneyimi sunuyor. Bir kısmı ücretlidir; örneğin Eduentry’nin sahibi Magenta Networks’ün yürüttüğü Global Career Fellowship ücretli bir programdır.</Check>
           <Check><strong>LinkedIn ve doğrudan başvuru</strong> — Özellikle teknoloji ve dijital pazarlama alanında faaliyet gösteren küçük ve orta ölçekli uluslararası şirketler, güçlü bir profil ve portföyle kendi ağları üzerinden stajyer kabul ediyor.</Check>
         </ul>
         <Callout>

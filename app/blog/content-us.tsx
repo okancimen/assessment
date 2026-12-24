@@ -606,222 +606,6 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
-  'isee-ssat-private-school-guide': (
-    <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        If your child is applying to independent (private) schools in the United States, there is a
-        good chance they will need to take either the ISEE (Independent School Entrance Exam) or
-        the SSAT (Secondary School Admission Test). Both are widely accepted, both test reasoning and
-        academic skills, and both are significantly harder than most standardised tests students
-        encounter in public school. Choosing the right test — and preparing for it correctly —
-        can make a meaningful difference to your child&apos;s application. This guide covers
-        everything you need to know.
-      </p>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">What Are the ISEE and SSAT?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The <strong>ISEE</strong> is administered by the Educational Records Bureau (ERB) and is accepted
-          by more than 1,200 independent schools worldwide. The <strong>SSAT</strong> is administered by
-          the Secondary School Admission Test Board and is accepted by over 2,600 independent schools.
-          Both tests are used for grades 3 through 12, with different levels for different entry grades.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          The key thing to know upfront: both tests compare your child only against other independent
-          school applicants — not against the general student population. Independent school applicants
-          as a group are a highly selected pool, so a score in the 50th percentile on the SSAT
-          is the median of independent school applicants, not the median of all students.
-          A score that would be &quot;average&quot; on a general-population test might fall in the
-          30th–40th percentile on the SSAT simply because the applicant pool is academically stronger.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">ISEE Overview</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The ISEE has five levels, each designed for a specific entry grade range:
-        </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-5">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-4 font-semibold text-gray-700">Level</th>
-                <th className="text-left p-4 font-semibold text-gray-700">Applying to grade</th>
-                <th className="text-left p-4 font-semibold text-gray-700">Current grade</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Primary', '2nd, 3rd, or 4th grade', '1st, 2nd, or 3rd grade'],
-                ['Lower', '5th or 6th grade', '4th or 5th grade'],
-                ['Middle', '7th or 8th grade', '6th or 7th grade'],
-                ['Upper', '9th–12th grade', '8th–11th grade'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-4 text-gray-600">{row[1]}</td>
-                  <td className="p-4 text-gray-500">{row[2]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The ISEE (Lower through Upper levels) consists of five sections: Verbal Reasoning
-          (synonyms and sentence completion), Quantitative Reasoning (word problems and
-          quantitative comparisons), Reading Comprehension, Mathematics Achievement,
-          and an Essay (unscored but sent to schools). Total testing time is approximately
-          2 hours and 40 minutes.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Scores are reported on a scale of 760–940 for each section, with a stanine score
-          from 1 to 9 (where 5 is average, 7–9 is above average, and 9 is exceptional).
-          Schools typically look primarily at the stanine, particularly stanines 7 and above
-          for competitive schools.
-        </p>
-        <Callout>
-          <strong className="text-indigo-900">Important ISEE rule:</strong> Students can only take the ISEE
-          once per testing season (Fall, Winter, Spring). There are three testing seasons per year,
-          meaning a student can take the ISEE a maximum of three times in a 12-month period.
-          This makes strategic preparation especially important — there is no &quot;take it again
-          next month&quot; option.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">SSAT Overview</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The SSAT also has three levels for grades 3–11:
-        </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-5">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-4 font-semibold text-gray-700">Level</th>
-                <th className="text-left p-4 font-semibold text-gray-700">Current grade</th>
-                <th className="text-left p-4 font-semibold text-gray-700">Score scale</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Elementary', 'Grades 3–4', '900–1800'],
-                ['Middle', 'Grades 5–7', '1320–2130'],
-                ['Upper', 'Grades 8–11', '1500–2400'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-4 text-gray-600">{row[1]}</td>
-                  <td className="p-4 text-gray-500 font-mono">{row[2]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The SSAT (Middle and Upper levels) consists of five sections: Verbal (analogies and
-          synonyms), Quantitative (two sections of math), Reading Comprehension, and an Essay
-          (unscored). The verbal section is widely considered the most challenging part of
-          the SSAT, with analogies requiring sophisticated vocabulary and logical reasoning.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Scores are reported as a scaled score and a percentile rank. Unlike general-population
-          tests, the SSAT compares your child against other independent school applicants who
-          have taken the test in the past three years — a significantly more competitive
-          reference group.
-        </p>
-        <Callout color="amber">
-          <strong className="text-amber-800">Guessing penalty:</strong> The SSAT deducts ¼ of a point
-          for each incorrect answer (there is no penalty for skipped questions). Students who
-          can eliminate even one or two obviously wrong answers should guess from the remaining
-          options. Students who genuinely have no idea should skip rather than guess randomly.
-          This is the opposite of the advice for many other standardised tests.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Key Differences Between ISEE and SSAT</h2>
-        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-4">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50">
-              <tr>
-                <th className="text-left p-4 font-semibold text-gray-700">Factor</th>
-                <th className="text-left p-4 font-semibold text-gray-700">ISEE</th>
-                <th className="text-left p-4 font-semibold text-gray-700">SSAT</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-50">
-              {[
-                ['Retake frequency', 'Once per season (max 3×/year)', 'No limit (can retake monthly)'],
-                ['Guessing penalty', 'No penalty', '−¼ point per wrong answer'],
-                ['Verbal format', 'Synonyms + sentence completion', 'Analogies + synonyms'],
-                ['Quantitative format', 'Quantitative reasoning + math achievement', 'Two quantitative sections (math)'],
-                ['Scoring comparison group', 'Independent school applicants', 'Independent school applicants'],
-                ['Accepted by', '1,200+ schools', '2,600+ schools'],
-              ].map((row) => (
-                <tr key={row[0]} className="hover:bg-gray-50/50">
-                  <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
-                  <td className="p-4 text-gray-600">{row[1]}</td>
-                  <td className="p-4 text-gray-600">{row[2]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Which Test Should My Child Take?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The most important first step is to check your target school&apos;s preference. Most schools
-          accept both, but some explicitly prefer one over the other. If your school has no preference,
-          use the following guidelines:
-        </p>
-        <ul className="space-y-4">
-          <Check><strong>Choose the ISEE</strong> if your child tends to guess randomly under pressure. The ISEE has no guessing penalty, which removes the need for a complex guessing strategy.</Check>
-          <Check><strong>Choose the SSAT</strong> if your child may need multiple attempts. The unlimited retake policy gives families the flexibility to try again if the first result is not competitive.</Check>
-          <Check><strong>Choose the ISEE</strong> if your child is stronger in reading comprehension than in vocabulary analogies. The ISEE&apos;s verbal section (synonyms + sentence completion) is considered more accessible than the SSAT&apos;s analogy format.</Check>
-          <Check><strong>Consider both</strong> if your target schools accept either, your child has time to prepare for one, and you want the flexibility to submit the stronger result.</Check>
-        </ul>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Preparation Timeline</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          For most students, 3–6 months of structured preparation produces meaningful improvement on
-          both tests. The verbal section (on both tests) responds well to vocabulary building over
-          a longer horizon — 6–12 months of wide reading and deliberate vocabulary practice
-          is more effective than intensive drilling in the month before the test.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The quantitative section responds to targeted content review: identify which math topics
-          your child is weakest on (using a diagnostic assessment) and focus preparation time
-          proportionally on gaps rather than strengths.
-        </p>
-        <p className="text-gray-700 leading-relaxed">
-          In the final 6 weeks, shift to timed full practice tests under real conditions — same
-          environment, same timing, no interruptions. Review every error systematically.
-          The goal is not a perfect score but a score that accurately reflects your child&apos;s
-          genuine academic ability for their target schools.
-        </p>
-      </section>
-
-      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Start with a diagnostic benchmark</p>
-          <p className="text-sm text-gray-600 leading-relaxed">
-            Before purchasing prep materials, use a free adaptive assessment to identify your child&apos;s actual subject gaps across English, Maths, Verbal and Non-Verbal Reasoning — the four domains both tests draw on.
-          </p>
-        </div>
-        <Link
-          href="/academic-assessment"
-          className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap"
-        >
-          Free diagnostic assessment →
-        </Link>
-      </div>
-    </>
-  ),
-
   'how-to-prepare-gifted-test': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
@@ -2363,7 +2147,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is a Child Personality Assessment?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A child personality assessment measures character traits — the values, motivations, and behavioural tendencies that shape how a child engages with the world. It is not an IQ test, a clinical diagnosis, or a Myers-Briggs personality type. The most widely validated framework for children is the <strong>VIA (Values in Action) Character Strengths</strong> model, developed by positive psychologists Dr. Martin Seligman and Dr. Neal Mayerson.
+          A child personality assessment measures character traits — the values, motivations, and behavioural tendencies that shape how a child engages with the world. It is not an IQ test, a clinical diagnosis, or a Myers-Briggs personality type. The most widely validated framework for children is the <strong>VIA (Values in Action) Character Strengths</strong> model, developed by positive psychologists Dr. Christopher Peterson and Dr. Martin Seligman.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Unlike academic assessments — which measure what a child <em>can do</em> — a character strengths assessment reveals <em>who they are</em>: which traits they demonstrate most naturally, which deserve more development, and how those traits interact with their academic performance and social life.
@@ -3173,10 +2957,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'how-to-find-internship-as-a-student': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        Every year, parents of high-achieving students hit the same wall: their child is motivated, capable, and ready — but the internship search goes nowhere. Most programmes say "experience preferred." Cold emails go unanswered. Local options are limited. The good news is that the internship landscape has shifted significantly since 2020. Remote, structured programmes now give students in Singapore, Dubai, Toronto, São Paulo, and London equal access to the same professional opportunities. This guide walks through exactly how to find and land the right placement.
-      </p>
-      <p className="text-gray-700 leading-relaxed">
-        Research from the National Association of Colleges and Employers consistently shows that students with professional experience before university receive job offers at significantly higher rates than peers without it. The advantage compounds: a student who starts building their professional profile at 15 arrives at their university application with evidence, references, and vocabulary that most 17-year-olds simply cannot match.
+        Every year, parents of high-achieving students hit the same wall: their child is motivated, capable, and ready — but the internship search goes nowhere. Most programmes say "experience preferred." Cold emails go unanswered. Local options are limited. The good news is that the internship landscape has shifted significantly since 2020. Remote programmes have opened up more options for students who live far from large cities, although some charge a fee. This guide explains the main routes and how to apply.
       </p>
 
       <section>
@@ -3198,7 +2979,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
                 ['Local work shadowing', '1–2 weeks observing a professional in your area', 'Sector exploration, ages 14–15'],
                 ['School-arranged placement', 'Coordinated by the school, often compulsory', 'First exposure, lower competition'],
                 ['Large-company insight week', 'Structured 1-week programme at a major firm', 'Ages 16+, highly competitive'],
-                ['Remote structured programme', 'Project-based work for a real company, fully remote', 'All ages, global access, strongest credentials'],
+                ['Remote structured programme', 'Project-based work for a real company, fully remote', 'Students with no suitable employer nearby; some charge a fee'],
               ].map(([type, desc, best]) => (
                 <tr key={type} className="border-b border-gray-100">
                   <td className="p-3 font-medium text-gray-900 border border-gray-200">{type}</td>
@@ -3210,7 +2991,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          For parents outside the UK or US where large-company schemes are concentrated, remote structured programmes are the most accessible and most credential-generating option available.
+          Start with the free routes: family contacts, your child&apos;s school, local businesses and volunteering. Consider a remote programme if none of these work.
         </p>
       </section>
 
@@ -3223,17 +3004,17 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           <strong>Geographic concentration.</strong> The majority of formal student internship programmes are based in a handful of cities — London, New York, Singapore, Dubai. Students outside those hubs have far fewer options unless they pursue remote placements.
         </Bullet>
         <Bullet>
-          <strong>Competitive entry.</strong> Structured programmes at reputable organisations — even those designed for school-age students — typically accept fewer than 30% of applicants. Students who apply with a blank CV and a generic covering letter rarely progress past the first filter.
+          <strong>Competitive entry.</strong> Structured programmes at reputable organisations — even those designed for school-age students — receive many applications. Students who apply with a blank CV and a generic covering letter rarely progress past the first filter.
         </Bullet>
         <Bullet>
-          <strong>No objective evidence of potential.</strong> Without grades, references, or prior work history, it is genuinely difficult for an employer to differentiate between two equally enthusiastic 15-year-olds. Students who can supply a verified psychometric assessment score immediately separate themselves from the field.
+          <strong>No objective evidence of potential.</strong> Without grades, references, or prior work history, it is genuinely difficult for an employer to differentiate between two equally enthusiastic 15-year-olds. Even a small personal project can help a student stand out.
         </Bullet>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">The Global Approach: Remote Structured Programmes</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Remote project-based programmes have changed what is possible for students outside the traditional internship hubs. Instead of needing to be in London or New York, a motivated 16-year-old in Cairo, Kuala Lumpur, or Buenos Aires can now join the same cohort as a student in Singapore and work on the same live business brief.
+          Remote project-based programmes have changed what is possible for students outside the traditional internship hubs. A student can now work on a real project without living near the company.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           What distinguishes a strong remote programme from a box-ticking exercise:
@@ -3241,83 +3022,55 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <Bullet><strong>Real deliverables.</strong> Students produce work — reports, analyses, strategies — that a real organisation actually uses, rather than completing training modules or reading case studies.</Bullet>
         <Bullet><strong>Senior feedback.</strong> Each deliverable is reviewed by an experienced professional, not an automated marking scheme. The feedback is the learning.</Bullet>
         <Bullet><strong>Verifiable credentials.</strong> The reference letter at the end names the organisation, the director, and the specific project. It can be independently verified. This is what makes it valuable in a university personal statement or a future job application.</Bullet>
-        <Bullet><strong>Selective admission.</strong> A programme that accepts everyone is a programme that means nothing to an employer. Selectivity is what gives the credential its signal value.</Bullet>
+        <Bullet><strong>Clear costs.</strong> Ask for the total price and the cancellation and refund terms in writing. If the family pays, it is a paid educational service, not a job.</Bullet>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">The MGN Global Career Fellowship</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The MGN Global Career Fellowship — run by Magenta Networks, a Singapore-registered technology and talent group — places high-potential students aged 14–22 as Junior Consultants inside its portfolio companies. It is one of the few programmes of its type that is fully remote, year-round, and explicitly designed for students without prior professional experience.
-        </p>
-
-        <h3 className="text-xl font-semibold text-gray-900 mb-3">What Students Work On</h3>
-        <p className="text-gray-700 leading-relaxed mb-4">Fellows are placed in one of four departments based on their aptitude profile and stated interest:</p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose mb-4">
-          {[
-            { track: 'Marketing & Growth', examples: 'Competitive analysis, content strategy, SEO audits' },
-            { track: 'Data & Research', examples: 'Market analysis, dashboards, survey design' },
-            { track: 'Strategy & Operations', examples: 'Business models, process mapping, investor materials' },
-            { track: 'Technology', examples: 'Feature specs, technical documentation, QA testing, AI direction' },
-          ].map(({ track, examples }) => (
-            <div key={track} className="border border-gray-100 rounded-xl p-4 bg-gray-50">
-              <div className="font-semibold text-gray-900 text-sm mb-1">{track}</div>
-              <div className="text-xs text-gray-600">{examples}</div>
-            </div>
-          ))}
-        </div>
-
-        <h3 className="text-xl font-semibold text-gray-900 mb-3">Programme Structure</h3>
-        <Bullet><strong>Cohort size:</strong> Maximum 5 fellows per cohort — small enough for meaningful mentor contact.</Bullet>
-        <Bullet><strong>Time commitment:</strong> 8–10 hours per week, fully asynchronous.</Bullet>
-        <Bullet><strong>Cohort start dates:</strong> The 1st of every month, year-round. Students can pause during exam periods.</Bullet>
-        <Bullet><strong>Mentor feedback:</strong> Senior review within 48 hours on every deliverable submitted.</Bullet>
-
-        <h3 className="text-xl font-semibold text-gray-900 mb-3">What Fellows Receive</h3>
-        <Bullet><strong>International reference letter</strong> from the Managing Director — verifiable on LinkedIn.</Bullet>
-        <Bullet><strong>Compiled work portfolio</strong> of completed project deliverables.</Bullet>
-        <Bullet><strong>Professional vocabulary and frameworks</strong> transferred through real project cycles.</Bullet>
-
-        <Callout>
-          The Fellowship requires completion of an Eduentry psychometric assessment as part of the application process. The assessment (30–45 minutes) provides the aptitude data used to match each student to the right department track.
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">One Paid Option: The MGN Global Career Fellowship</h2>
+        <Callout color="amber">
+          <strong>Please note:</strong> this is a <strong>paid programme</strong>: families pay a fee. It is run by Magenta Networks, the company that also owns Eduentry. Compare it with the free routes above before you decide.
         </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Prepare Your Student's Application</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Selective programmes filter applications in three stages: initial screening, aptitude review, and offer. Most unsuccessful applications fail at stage one — not because the student lacks potential, but because the application does not communicate it clearly.
+        <p className="text-gray-700 leading-relaxed mt-4 mb-4">
+          Students aged 14–22 work remotely on projects for Magenta Networks&apos; companies. The{' '}
+          <a href="https://mgnnetworks.com/en/fellowship.html" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">programme page</a>{' '}
+          listed the following in December 2026:
         </p>
-
-        <h3 className="text-xl font-semibold text-gray-900 mb-3">Step 1: Complete the Eduentry Psychometric Assessment</h3>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Before any application, complete the Eduentry academic assessment. It takes 30–45 minutes and covers verbal reasoning, quantitative reasoning, English, and mathematics — the four domains most predictive of professional performance. The score is a required component of the MGN Fellowship application and provides objective evidence of aptitude that a blank CV cannot supply.
-        </p>
-
-        <h3 className="text-xl font-semibold text-gray-900 mb-3">Step 2: Build a One-Page CV</h3>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          A student CV at this stage should cover: current school and predicted or achieved grades; extracurricular activities with any leadership roles; personal projects (a coding project, a blog, a business idea they have researched); and a two-line skills summary. Keep it to one page. Programmes that accept students aged 14–18 do not expect three pages of work history — they expect clarity and confidence.
-        </p>
-
-        <h3 className="text-xl font-semibold text-gray-900 mb-3">Step 3: Write a Targeted Covering Letter</h3>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Three paragraphs is the right length. Paragraph one: which department track the student is applying for, and one specific reason why. Paragraph two: one concrete example of a skill or project that is relevant to that track. Paragraph three: what the student wants to learn and contribute during the fellowship. Generic letters that could apply to any programme are filtered out in the first pass.
-        </p>
-
-        <h3 className="text-xl font-semibold text-gray-900 mb-3">Step 4: Apply for the Next Cohort</h3>
+        <ul className="space-y-4 mb-4">
+          <Bullet><strong>Monthly programme:</strong> US$1,500 per month for 2–3 hours a week.</Bullet>
+          <Bullet><strong>Summer programme:</strong> US$2,000 for six weeks at 8–10 hours a week.</Bullet>
+          <Bullet><strong>Departments:</strong> marketing, data and research, strategy and operations, technology.</Bullet>
+          <Bullet><strong>Support:</strong> up to 5 students in a monthly cohort, with feedback on submitted work within 48 hours.</Bullet>
+          <Bullet><strong>At the end:</strong> a reference letter and a portfolio for students whose work meets the standard.</Bullet>
+          <Bullet><strong>Application:</strong> a form and an Eduentry assessment.</Bullet>
+        </ul>
         <p className="text-gray-700 leading-relaxed">
-          Cohorts start on the 1st of each month, with a five-business-day review after submission. Each cohort is capped at five fellows. Apply early — the next available cohort often fills before the month ends.
+          It is not an employment or formal internship contract. Prices and terms can change, so check the page before applying.
         </p>
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">What Your Student Walks Away With</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The tangible outputs of a completed fellowship distinguish it from most student work experience programmes:
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Prepare Your Student&apos;s Application</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">These steps work for any placement, free or paid.</p>
+
+        <h3 className="text-lg font-bold text-gray-900 mt-6 mb-3">Step 1: List Strengths with Examples</h3>
+        <p className="text-gray-700 leading-relaxed">
+          Write down the subjects and tasks your child does well, with one example for each.
         </p>
-        <Bullet><strong>A verifiable reference letter.</strong> Signed by the Managing Director, verifiable on LinkedIn by any university admissions tutor or future employer who wants to check it.</Bullet>
-        <Bullet><strong>A portfolio of real deliverables.</strong> Not "I observed a team meeting" — actual outputs: a competitive analysis, a market research report, a feature specification. Something a parent can read and a university can evaluate.</Bullet>
-        <Bullet><strong>A department track credit.</strong> Students who complete the programme are designated as a Marketing Fellow, Data Fellow, Strategy Fellow, or Technology Fellow — a concrete credential that can be listed on a CV and personal statement.</Bullet>
-        <Bullet><strong>Professional confidence.</strong> The single most consistent feedback from fellows and their parents is that the programme changes how a student talks about their interests in interviews and personal statements — because they have now actually done something professional, not just read about it.</Bullet>
+
+        <h3 className="text-lg font-bold text-gray-900 mt-6 mb-3">Step 2: Build a One-Page CV</h3>
+        <p className="text-gray-700 leading-relaxed">
+          Include school, activities, personal projects and skills. Employers do not expect a teenager to have a work history.
+        </p>
+
+        <h3 className="text-lg font-bold text-gray-900 mt-6 mb-3">Step 3: Write a Short Covering Letter</h3>
+        <p className="text-gray-700 leading-relaxed">
+          Three short paragraphs are enough: why this organisation, one relevant example, and what your child wants to learn.
+        </p>
+
+        <h3 className="text-lg font-bold text-gray-900 mt-6 mb-3">Step 4: Follow Up</h3>
+        <p className="text-gray-700 leading-relaxed">
+          If there is no reply after a week, send one polite reminder. The student should write the emails; parents can read them first.
+        </p>
       </section>
 
       <section>
@@ -3446,13 +3199,13 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           Both tests assess your child — but they measure completely different things, answer different questions, and produce results that are most powerful when read together.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A <strong>personality test</strong> measures <em>who your child is</em>: their values, motivations, and character traits. It reveals how they typically engage with challenges, what energises them, how they relate to others, and which behavioural tendencies are most natural to them. The most widely validated personality framework for children is the <strong>VIA (Values in Action) Character Strengths</strong> model — 24 character strengths organised across 6 virtues, developed by positive psychologists Dr. Martin Seligman and Dr. Neal Mayerson.
+          A <strong>personality test</strong> measures <em>who your child is</em>: their values, motivations, and character traits. It reveals how they typically engage with challenges, what energises them, how they relate to others, and which behavioural tendencies are most natural to them. One framework used with children is the <strong>VIA (Values in Action) Character Strengths</strong> model — 24 character strengths organised across 6 virtues, developed by psychologists Christopher Peterson and Martin Seligman.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           An <strong>aptitude test</strong> measures <em>what your child can do</em>: their cognitive ability — specifically how quickly and accurately they reason with words (verbal reasoning), numbers (numerical reasoning), and abstract patterns (nonverbal reasoning). Well-known aptitude tests include the CogAT, WISC-V, and NNAT. These tests are used for gifted programme identification, school placement, and benchmarking against national norms.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          The key distinction is this: aptitude measures the <em>ceiling</em> of what a child can achieve with a given level of effort. Personality determines how close to that ceiling they actually get.
+          Neither replaces the other, and neither sets a limit on what a child can achieve.
         </p>
       </section>
 
@@ -3487,7 +3240,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Five strengths have the strongest independent research links to academic performance: <strong>Self-Regulation</strong> (study habits and sustained focus), <strong>Perseverance</strong> (task completion under difficulty), <strong>Curiosity</strong> (depth of engagement), <strong>Love of Learning</strong> (intrinsic motivation), and <strong>Zest</strong> (energy and attendance). A child who scores high on these five traits consistently outperforms their cognitive test scores would predict — and a child who scores low on them consistently underperforms.
+          Strengths such as <strong>Self-Regulation</strong>, <strong>Perseverance</strong>, <strong>Curiosity</strong> and <strong>Love of Learning</strong> are closely related to study habits and motivation. When a parent answers the questions, the result reflects what that parent has noticed.
         </p>
         <p className="text-gray-700 leading-relaxed">
           Importantly, a personality test cannot tell you how fast your child reasons or how large their working memory is. It cannot screen for giftedness. It cannot predict whether your child will pass an 11-plus or earn a place in a GT programme. For that, you need an aptitude test.
@@ -3507,7 +3260,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               label: 'Numerical Reasoning',
-              desc: 'The ability to recognise numerical patterns, apply arithmetic and algebraic logic, and interpret data. Predicts performance in Mathematics and quantitative sciences, and is assessed in most gifted identification batteries (CogAT Quantitative, WISC-V Working Memory).',
+              desc: 'The ability to recognise numerical patterns, apply arithmetic and algebraic logic, and interpret data. Predicts performance in Mathematics and quantitative sciences, and is assessed in most gifted identification batteries (for example, the CogAT Quantitative battery).',
             },
             {
               label: 'Abstract / Nonverbal Reasoning',
@@ -3543,8 +3296,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
                 ['Can it change?', 'Yes — with deliberate practice over months', 'Stable in the short term; develops with age'],
                 ['Predicts', 'Engagement, resilience, wellbeing, career fit', 'Academic potential, problem-solving ceiling'],
                 ['Used for', 'Self-awareness, strength development, career direction', 'School placement, gifted identification, benchmarking'],
-                ['Format', 'Parent-rated behaviour questions', 'Timed reasoning tasks (adaptive or fixed)'],
-                ['Time', '5–12 minutes', '20–60 minutes'],
+                ['Format', 'Parent-rated behaviour questions', 'Reasoning tasks (adaptive or fixed; some are timed)'],
+                ['Time', 'About 5 minutes on Eduentry', '30–45 minutes on Eduentry'],
                 ['Examples', 'VIA Strengths, Big Five (OCEAN)', 'CogAT, WISC-V, NNAT, Eduentry'],
               ].map(([dim, pers, apt]) => (
                 <tr key={dim} className="even:bg-gray-50">
@@ -3561,13 +3314,13 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Can Personality Predict Academic Success?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Yes — but only through specific pathways, and not independently of cognitive ability.
+          Partly. Study habits matter, but so do teaching, home life, health and prior knowledge.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A landmark 2005 meta-analysis by Angela Duckworth and Martin Seligman found that self-discipline (closely related to the VIA strength of Self-Regulation) predicted academic performance more strongly than IQ in a sample of 8th-grade students. A 2019 meta-analysis of 38 studies found that character strengths interventions in school settings produced significant improvements in academic performance and engagement, independent of cognitive ability.
+          In a 2005 study by Angela Duckworth and Martin Seligman, self-discipline predicted the final grades of 8th-grade students more strongly than IQ. The students came from one school, so this is not a rule that applies to every child.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The mechanism is straightforward: character strengths affect <em>how a child uses their cognitive ability</em>. A child with a high aptitude score but low perseverance skips the hard problems. A child with average aptitude but high self-regulation does every problem twice. Over a school year, the second child often outperforms the first.
+          The mechanism is straightforward: character strengths affect <em>how a child uses their cognitive ability</em>. A child with a high aptitude score but low perseverance skips the hard problems. A child with average aptitude but high self-regulation does every problem twice. Over a school year, that can make a real difference.
         </p>
         <p className="text-gray-700 leading-relaxed">
           However, character strengths cannot compensate for very large cognitive gaps in highly academic settings. A child at the 20th percentile in verbal reasoning cannot write a university-level essay by working harder — the cognitive foundation is not yet there. This is why a personality test and an aptitude test answer different questions and need to be read together.
@@ -3629,7 +3382,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               label: 'Average aptitude + high perseverance and love of learning',
-              action: 'Maintain consistent challenge. This child is likely to catch up over time — research shows high conscientiousness increasingly outperforms raw aptitude over multi-year periods. Protect their intrinsic motivation; do not overschedule or over-pressurise.',
+              action: 'Maintain consistent challenge. This child is likely to catch up over time — steady work adds up over the years. Protect their intrinsic motivation; do not overschedule or over-pressurise.',
               color: 'bg-blue-50 border-blue-100',
               text: 'text-blue-700',
             },
@@ -3649,15 +3402,15 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">How Eduentry Covers Both in One Assessment</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Two Separate Assessments on Eduentry</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry&apos;s free assessment is designed to produce both profiles in a single session:
+          Eduentry has two free assessments. Each gives its own report:
         </p>
         <div className="space-y-4 mb-6">
           {[
-            { step: '1', title: 'Cognitive aptitude assessment (~30–45 minutes)', detail: 'An adaptive test covering verbal reasoning, numerical reasoning, and abstract/nonverbal reasoning. The adaptive format means each question adjusts based on the previous answer, producing a precise percentile estimate with fewer questions than fixed-format tests. Results are benchmarked against an international peer group.' },
-            { step: '2', title: 'Character strengths assessment (~5–12 minutes)', detail: 'Parent-rated VIA character strengths covering 12–24 traits depending on the child\'s age (6–22). Four age-calibrated tiers (6–9, 10–13, 14–17, 18–20) use age-appropriate question language. The report identifies the top 3 Signature Strengths, 2 Growth Areas, and AI-generated development activities for each.' },
-            { step: '3', title: 'Combined report', detail: 'Both profiles appear in the same report. Cognitive percentile (verbal, numerical, abstract) alongside personality Signature Strengths and Growth Areas. This makes it straightforward to identify which of the four quadrant positions above your child sits in and what the right next steps are.' },
+            { step: '1', title: 'Academic assessment (30–45 minutes, ages 6–17)', detail: 'Your child answers adaptive questions in maths, English and reasoning. There is no time limit. Scores are not based on national norms and do not replace an official test.' },
+            { step: '2', title: 'Character strengths assessment (about 5 minutes, ages 6–20)', detail: 'You answer questions about your child, based on the VIA character strengths. The report shows the top 3 strengths. A free account adds 2 growth areas and every trait measured.' },
+            { step: '3', title: 'Read the two reports together', detail: 'Use the four situations above as a starting point for a conversation with your child or their teacher. Neither report is a diagnosis.' },
           ].map(({ step, title, detail }) => (
             <div key={step} className="flex gap-4 p-5 rounded-xl border border-gray-100">
               <div className="w-8 h-8 rounded-full bg-indigo-100 text-indigo-600 font-bold flex items-center justify-center flex-shrink-0 text-sm">{step}</div>

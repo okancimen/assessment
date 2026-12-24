@@ -44,7 +44,7 @@ const FAQ_SCHEMA = {
     { '@type': 'Question', name: 'Madde Tepki Teorisi (MTT) nedir?', acceptedAnswer: { '@type': 'Answer', text: 'Madde Tepki Teorisi (MTT), her soruyu güçlük, ayırt edicilik ve şans faktörü gibi istatistiksel özelliklere göre modelleyen bir ölçme teorisidir. Eduentry\'nin değerlendirmeleri, uluslararası benchmarklarla karşılaştırılabilir hassas yetenek tahminleri sunmak için MTT\'ye dayanmaktadır.' } },
     { '@type': 'Question', name: 'Eduentry\'nin metodolojisi nasıl işler?', acceptedAnswer: { '@type': 'Answer', text: 'Çocuk her soruyu yanıtladıkça sistem, yetenek tahminini anlık olarak günceller ve bir sonraki sorunun güçlük seviyesini ayarlar. Bu süreç, çok daha az soruyla standart testlerden daha doğru ölçümler elde edilmesini sağlar.' } },
     { '@type': 'Question', name: 'Değerlendirmeler uluslararası standartlarla uyumlu mu?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Eduentry\'nin sonuçları PISA, İngiltere Ulusal Müfredatı ve IB gibi uluslararası standartlarla karşılaştırılabilecek şekilde tasarlanmıştır. Standart skorlar ve küresel yüzdelik dilim sıralamaları sunulmaktadır.' } },
-    { '@type': 'Question', name: 'VIA Karakter Güçleri çerçevesi nedir?', acceptedAnswer: { '@type': 'Answer', text: 'VIA Karakter Güçleri, Dr. Martin Seligman ve Dr. Neal Mayerson tarafından geliştirilen pozitif psikoloji çerçevesidir. 6 temel erdem altında gruplanmış 24 evrensel karakter özelliğini tanımlar: Bilgelik, Cesaret, İnsanlık, Adalet, Ölçülülük ve Aşkınlık. 190\'dan fazla ülkede araştırmacılar tarafından kullanılmaktadır.' } },
+    { '@type': 'Question', name: 'VIA Karakter Güçleri çerçevesi nedir?', acceptedAnswer: { '@type': 'Answer', text: 'VIA Karakter Güçleri, Dr. Christopher Peterson ve Dr. Martin Seligman tarafından geliştirilen pozitif psikoloji çerçevesidir. 6 temel erdem altında gruplanmış 24 evrensel karakter özelliğini tanımlar: Bilgelik, Cesaret, İnsanlık, Adalet, Ölçülülük ve Aşkınlık. 190\'dan fazla ülkede araştırmacılar tarafından kullanılmaktadır.' } },
     { '@type': 'Question', name: 'Kişilik değerlendirmesi neden çocuk değil ebeveyn tarafından doldurulur?', acceptedAnswer: { '@type': 'Answer', text: 'Çocukların öz algıları — özellikle 6–13 yaş grubunda — hızla değişir ve tutarsız olabilir. Ebeveyn gözlemi, her gün çocuğu gören birinin nesnel bakış açısını yansıtır ve daha istikrarlı, doğru bir karakter profili ortaya çıkarır.' } },
   ],
 }
@@ -296,7 +296,7 @@ export default function MetodolojiPage() {
 
           <h3 className="text-lg font-bold text-[#1d1d1f] mb-3 mt-6">VIA Kişilik Güçleri çerçevesi</h3>
           <p className="text-[#6e6e73] leading-relaxed mb-4">
-            Değerlendirme, pozitif psikolojinin öncüleri Dr. Martin Seligman ve Dr. Neal Mayerson tarafından geliştirilen VIA Kişilik Güçleri çerçevesine dayanır. Bu çerçeve, 6 temel erdem altında gruplandırılmış 24 evrensel karakter özelliğini tanımlar: Bilgelik, Cesaret, İnsanlık, Adalet, Ölçülülük ve Aşkınlık. 190&apos;dan fazla ülkede araştırmacılar tarafından kullanılmaktadır.
+            Değerlendirme, pozitif psikolojinin öncüleri Dr. Christopher Peterson ve Dr. Martin Seligman tarafından geliştirilen VIA Kişilik Güçleri çerçevesine dayanır. Bu çerçeve, 6 temel erdem altında gruplandırılmış 24 evrensel karakter özelliğini tanımlar: Bilgelik, Cesaret, İnsanlık, Adalet, Ölçülülük ve Aşkınlık. 190&apos;dan fazla ülkede araştırmacılar tarafından kullanılmaktadır.
           </p>
 
           <h3 className="text-lg font-bold text-[#1d1d1f] mb-3 mt-6">Ebeveyn değerlendirmesi tasarımı</h3>

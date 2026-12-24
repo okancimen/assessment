@@ -205,7 +205,7 @@ export default function EvaluacionDePersonalidadPage() {
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-6">Basado en el Estándar Oro de la Psicología Positiva</h2>
           <p className="text-lg text-[#6e6e73] leading-relaxed mb-8">
-            Nuestra plataforma adapta el mundialmente reconocido marco de Fortalezas de Carácter VIA, desarrollado por los psicólogos pioneros Dr. Martin Seligman y Dr. Neal Mayerson. Utilizado en más de 190 países por investigadores y educadores, este modelo identifica 24 rasgos universales agrupados bajo 6 virtudes fundamentales: Sabiduría, Valor, Humanidad, Justicia, Templanza y Trascendencia.
+            Nuestra plataforma adapta el mundialmente reconocido marco de Fortalezas de Carácter VIA, desarrollado por los psicólogos pioneros Dr. Christopher Peterson y Dr. Martin Seligman. Utilizado en más de 190 países por investigadores y educadores, este modelo identifica 24 rasgos universales agrupados bajo 6 virtudes fundamentales: Sabiduría, Valor, Humanidad, Justicia, Templanza y Trascendencia.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-2">
             {VIRTUES.map((v) => (

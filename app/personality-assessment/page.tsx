@@ -335,7 +335,7 @@ export default async function PersonalityAssessmentPage({
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-6">Built on the Gold Standard of Positive Psychology</h2>
           <p className="text-lg text-[#6e6e73] leading-relaxed mb-8">
-            Our platform adapts the world-renowned VIA Character Strengths framework, developed by pioneer psychologists Dr. Martin Seligman and Dr. Neal Mayerson. Used in over 190 countries by researchers and educators, this model identifies 24 universal traits grouped under 6 core virtues: Wisdom, Courage, Humanity, Justice, Temperance, and Transcendence.
+            Our platform adapts the world-renowned VIA Character Strengths framework, developed by pioneer psychologists Dr. Christopher Peterson and Dr. Martin Seligman. Used in over 190 countries by researchers and educators, this model identifies 24 universal traits grouped under 6 core virtues: Wisdom, Courage, Humanity, Justice, Temperance, and Transcendence.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-2">
             {VIRTUES.map((v) => (

@@ -1776,7 +1776,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>School-arranged work experience weeks</strong> — Most UK secondary schools organise a one- or two-week work experience block for Year 10 students. Quality varies enormously depending on the school&apos;s employer relationships. If your school offers this, treat it as your minimum, not your ceiling — supplement it with a more structured placement in Year 12 or 13.
           </Bullet>
           <Bullet>
-            <strong>Spring Insight programmes</strong> — Major professional services firms (KPMG, Deloitte, PwC, EY, Goldman Sachs, Morgan Stanley) run Spring Insight weeks specifically for Year 12 students from underrepresented backgrounds. These are competitive, selective, and extremely valuable — they often lead directly to Summer internship offers in Year 13. Applications typically open in October for the following Spring.
+            <strong>Year 12 programmes</strong> — Some large firms, including Deloitte, PwC and JPMorganChase, run short programmes for sixth formers, often for students from underrepresented backgrounds. Bank &ldquo;spring weeks&rdquo; are different: they are for university students. These are competitive, selective, and extremely valuable — they often lead directly to Summer internship offers in Year 13. Applications typically open in October for the following Spring.
           </Bullet>
           <Bullet>
             <strong>Virtual work experience</strong> — Platforms including Springpod, Forage, and Bright Network offer structured virtual programmes run by major employers. These are less immersive than in-person placements but highly accessible, free, and increasingly recognised by employers and university admissions teams. A Springpod virtual programme at a firm like Unilever or Barclays demonstrates genuine initiative.
@@ -1912,7 +1912,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Large tech company formal programmes</strong> — Google, Microsoft, Amazon, IBM, Meta, and Apple all run student outreach programmes. In the UK, BT Group, Sky, and the BBC&apos;s technology division run structured school-age placements. These programmes are competitive, selective, and high-quality — and they are worth applying to even if your chances are uncertain, because the application process itself is valuable practice.
           </Bullet>
           <Bullet>
-            <strong>Professional services technology divisions</strong> — KPMG, Deloitte, PwC, EY, and Accenture all run technology-specific Spring Insight weeks for Year 12 students. These are less well-known than the firm&apos;s main programmes but significantly less competitive, and they offer exposure to enterprise-scale technology implementation — a different and equally valuable perspective from pure tech firms.
+            <strong>Professional services technology divisions</strong> — some large firms offer short programmes or virtual work experience for sixth formers. Check each firm&apos;s early careers page for who can apply. They can offer exposure to enterprise-scale technology implementation — a different and equally valuable perspective from pure tech firms.
           </Bullet>
           <Bullet>
             <strong>UK tech start-ups and scale-ups</strong> — The UK has one of Europe&apos;s most active technology start-up ecosystems, concentrated in London but with significant clusters in Manchester, Bristol, Edinburgh, and Cambridge. Start-ups are often more willing than large organisations to take on motivated school-age students, and the breadth of exposure is typically greater — you will see a wider range of technical and commercial functions in one placement than you would in a large firm.
@@ -2830,7 +2830,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
   'business-work-experience-year-12': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        Year 12 is when most UK students first seriously engage with business work experience. It is the year UCAS applications begin to feel real, the year large employer Spring Insight programmes open their applications, and the year school career advice most commonly points toward formal placements. But Year 12 (age 16–17) is not the beginning of the opportunity — and for students starting here, understanding the full landscape from age 12 to 18 is the difference between a reactive and a strategic approach.
+        Year 12 is when most UK students first seriously engage with business work experience. It is the year UCAS applications begin to feel real, the year many employers&apos; sixth-form programmes accept applications, and the year school career advice most commonly points toward formal placements. But Year 12 (age 16–17) is not the beginning of the opportunity — and for students starting here, understanding the full landscape from age 12 to 18 is the difference between a reactive and a strategic approach.
       </p>
       <p className="text-gray-700 leading-relaxed">
         This guide covers business work experience at every stage from Year 7 to Year 13, with data on what placements actually produce for university and career outcomes, and a practical guide to securing one that stands out.
@@ -2908,7 +2908,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           <div className="border border-gray-100 rounded-xl p-6">
             <div className="font-bold text-gray-900 mb-1">Age 16–17 · Year 12</div>
             <p className="text-sm text-gray-600 leading-relaxed">
-              Year 12 is the prime window. The major employer Spring Insight and Summer Insight programmes are specifically designed for this year group. Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey, BCG, and most large UK banks and professional services firms open applications in September–November for the following year. These programmes are competitive — 10 to 20 applications per place is typical for top-tier schemes — but they are the most structured, the most directly useful for UCAS, and the most likely to produce professional contacts and references. A Year 12 student who secures and documents a recognisable placement well has the most immediately valuable work experience profile of any year group.
+              Year 12 is the prime window. Many employers&apos; school programmes are designed for this year group. Check who can apply, as many have eligibility rules. Barclays, Goldman Sachs, KPMG, Deloitte, PwC, EY, McKinsey, BCG, and most large UK banks and professional services firms open applications in September–November for the following year. These programmes are competitive — 10 to 20 applications per place is typical for top-tier schemes — but they are the most structured, the most directly useful for UCAS, and the most likely to produce professional contacts and references. A Year 12 student who secures and documents a recognisable placement well has the most immediately valuable work experience profile of any year group.
             </p>
           </div>
 
@@ -2931,7 +2931,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Professional services firms</strong> — KPMG, Deloitte, PwC, EY, and Grant Thornton all run Summer Insight programmes for Year 12 students across functions including audit, consulting, tax, and technology. Applications typically open in September–October. Places are limited and filled fast; early application is a documented advantage.
           </Bullet>
           <Bullet>
-            <strong>Investment banking and financial services</strong> — Goldman Sachs, Barclays, HSBC, Lloyds, and JP Morgan run Spring Insight weeks (typically March–April) and Summer Analyst programmes. Some also run virtual insight days throughout the year. These are among the most competitive schemes — Goldman Sachs Spring Insight typically receives 15–20 applications per place.
+            <strong>Investment banking and financial services</strong> — bank spring weeks and summer analyst programmes are for university students. School programmes are fewer: JPMorganChase, for example, runs a two-week programme with the Social Mobility Foundation, which has its own eligibility rules.
           </Bullet>
           <Bullet>
             <strong>Management consulting</strong> — McKinsey (Insight Programme), BCG, Bain, and Oliver Wyman recruit Year 12 students for insight programmes and open days. Places are limited but the learning density is high — and the network value extends years forward.
@@ -5194,7 +5194,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['FTSE 100 / large corporates (Barclays, Deloitte, KPMG Spring Insight)', 'September–November', 'Summer (Jul–Sep)'],
+                ['FTSE 100 / large corporates (sixth-form programmes)', 'September–November', 'Summer (Jul–Sep)'],
                 ['Mid-size firms', 'January–March', 'Summer or term-time'],
                 ['SMEs and startups', 'Year-round', 'Flexible'],
                 ['Public sector (NHS, councils, civil service)', 'March–May', 'Summer'],
@@ -6668,87 +6668,97 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
   'finance-work-experience-sixth-form-uk': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        Finance is consistently the most searched work experience sector among UK sixth formers — and also the most competitive. Investment banks receive thousands of applications for Spring Insight weeks with acceptance rates of 5–10%. Big 4 accounting firms are more accessible but still selective. The students who secure placements are not necessarily the most academically exceptional; they are the ones who apply on time, write specific motivation statements, and arrive with a credible understanding of what the firm actually does. This guide covers every route available to UK Year 12 and Year 13 students, what the application process actually involves, and what makes the difference.
+        Finance is a popular choice for work experience, but there are fewer formal programmes for UK sixth formers than many guides suggest. Most have eligibility rules. This guide covers what Year 12 and Year 13 students can apply for, how to approach smaller firms, and how to use the experience afterwards.
       </p>
 
       <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Spring Insight Weeks at Investment Banks</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Bank Spring Weeks Are for University Students</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Spring Insight weeks are one- to two-week structured programmes run by investment banks specifically for Year 12 students. They are the most prestigious finance work experience available to school students in the UK and the most competitive. The main programmes:
-        </p>
-        <ul className="space-y-3 mb-4">
-          <Bullet><strong>Goldman Sachs Spring Insight</strong> — one week, London. Divisions include Investment Banking, Sales and Trading, Asset Management, and Technology. Applications open September, close October/November.</Bullet>
-          <Bullet><strong>JPMorgan Year 12 Insight</strong> — structured programme covering corporate banking, markets, and operations. Applications follow a similar September–November window.</Bullet>
-          <Bullet><strong>Barclays Year 12 Bespoke</strong> — one week across multiple business areas. One of the more accessible named bank programmes in terms of application volume.</Bullet>
-          <Bullet><strong>HSBC Insight Week</strong> — covers retail banking, commercial banking, global banking and markets. Competitive but with a broader intake than Goldman or JPMorgan.</Bullet>
-          <Bullet><strong>UBS and Deutsche Bank</strong> — both run smaller Year 12 programmes with applications typically opening October.</Bullet>
-        </ul>
-        <Callout>
-          <strong className="text-indigo-900">Critical timing note:</strong> Most Spring Insight applications close in October or November of Year 12 — before most students have even thought about work experience. Missing this window means waiting a full year. Set a calendar reminder for 1 September of Year 12.
-        </Callout>
-        <p className="text-gray-700 leading-relaxed mt-4">
-          The application process for named bank programmes typically involves a short motivation form (why finance, why this firm, what you hope to learn), followed by an online numerical and verbal reasoning test, and sometimes a brief video interview. The numerical reasoning test is the most common screening stage — knowing your quantitative baseline before applying is more useful than preparing generically.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Big 4 Accounting Work Experience</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          KPMG, Deloitte, PwC, and EY all run dedicated Year 12 work experience programmes. These are generally less competitive than investment banking Spring Insight weeks and accept a broader range of A-level subjects — EY and Deloitte explicitly state that any combination is welcome. The programmes typically cover:
-        </p>
-        <ul className="space-y-3 mb-4">
-          <Bullet><strong>Audit</strong> — working with financial statements, client visits, understanding how businesses are verified</Bullet>
-          <Bullet><strong>Tax</strong> — corporate and personal tax compliance, understanding how tax affects commercial decisions</Bullet>
-          <Bullet><strong>Consulting</strong> — strategy and transformation work, problem-solving frameworks, client presentations</Bullet>
-          <Bullet><strong>Technology / Risk</strong> — cybersecurity, data analytics, IT advisory</Bullet>
-        </ul>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Big 4 applications typically open in October and close December–January for spring and summer programmes. Students who apply in January for the following year will find most places already filled. KPMG&apos;s Year 12 programme is among the most structured — each student is assigned a buddy and a mentor and given a real client case to work through.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Beyond the Named Firms: Smaller Finance Employers</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Competition for named-bank programmes is high enough that most students benefit from a parallel strategy: apply to one or two prestigious programmes and simultaneously approach smaller financial services firms directly. Smaller employers worth targeting:
-        </p>
-        <ul className="space-y-3 mb-4">
-          <Bullet><strong>Independent Financial Advisers (IFAs)</strong> — often take students informally with a direct email; strong for understanding personal finance and client relationships</Bullet>
-          <Bullet><strong>Asset managers and fund managers</strong> — smaller firms in the City and Canary Wharf frequently take Year 12 students; more hands-on than large banks</Bullet>
-          <Bullet><strong>Fintech start-ups</strong> — high responsibility, broad exposure, often flexible about timing; a good route if you want to see how financial products are built rather than sold</Bullet>
-          <Bullet><strong>Local accountancy practices</strong> — ideal for Big 4 aspirants who want to understand accounting fundamentals before a structured programme</Bullet>
-        </ul>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          For direct approaches to smaller firms, a brief, professional email — written by the student, not the parent — that names the firm specifically, explains why finance interests them, and makes a concrete ask (one week in [month]) converts at a surprisingly high rate. Most firms receive very few such requests from school students.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">What Makes a Finance Application Stand Out</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The single most common rejection reason for competitive finance work experience programmes is a generic motivation statement. Assessors at Goldman Sachs, JPMorgan, and KPMG read hundreds of versions of &ldquo;I have always been interested in finance and enjoy maths&rdquo; — and they have become skilled at dismissing them. What distinguishes the applications that convert:
-        </p>
-        <ul className="space-y-3 mb-4">
-          <Check>A specific reason for this firm that references something real — a product, a deal, a client sector, a recent news event — not just its reputation</Check>
-          <Check>A concrete description of what you want to learn, phrased in terms of the firm&apos;s actual work (not generically &ldquo;how finance works&rdquo;)</Check>
-          <Check>Evidence of numerical ability — A-level Maths predicted grade, competition results, or a verified assessment score</Check>
-          <Check>Commercial awareness demonstrated by a specific example — something you read, heard, or discussed that made you think about how financial markets or firms operate</Check>
-        </ul>
-        <Callout>
-          <strong className="text-indigo-900">One preparation tactic that works:</strong> Read the FT or BBC Business News every morning for four weeks before applying. Pick one story per week that relates to the firm you are targeting. Use one of those stories specifically in your motivation statement — it signals that your interest is real, not stated.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Use Finance Work Experience in Your UCAS Personal Statement</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Finance work experience strengthens a personal statement for economics, finance, mathematics, accounting, and law in a specific and structurally important way: it replaces assertions with evidence. An admissions reader at LSE, Warwick, Bath, or King&apos;s who reads &ldquo;I am passionate about economics and finance&rdquo; has no way to verify the claim. The same reader who reads &ldquo;During my Spring Insight week at Barclays Corporate Banking, I observed how a relationship manager structured a syndicated loan for a mid-market manufacturer — which made me want to understand how covenant structure affects a borrower&apos;s operational decisions&rdquo; has something specific to engage with.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          The key is documentation. Keep a brief daily log during the placement: one task you completed, one thing you observed about how the firm makes money, one question you asked a professional. Within a week of finishing, write a 200-word reflection. That material, written while the experience is fresh, becomes the raw content for a personal statement written a year later — and it shows.
+          &ldquo;Spring weeks&rdquo; or &ldquo;spring insight&rdquo; programmes at investment banks are generally open to <strong>university students</strong>: first years on three-year degrees and second years on four-year degrees. Year 12 students cannot normally apply. If banking interests you, make a note to look at them early in your first term at university, because applications often open in the autumn.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          For a broader guide to positioning work experience for competitive university applications, see our post on <Link href="/blog/business-work-experience-high-school-uk" className="text-indigo-600 hover:underline font-medium">business work experience for UK secondary school students</Link>.
+          Programmes for school students are separate, and there are fewer of them.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Finance Programmes for Year 12 and Year 13</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          This list is based on the{' '}
+          <a href="https://www.prospects.ac.uk/further-education/year-12-work-experience" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Prospects guide for 2027</a>{' '}
+          and the employers&apos; own pages, checked in December 2026.
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
+          <table className="w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Employer', 'Programme', 'Who it is for'].map((h) => (
+                  <th key={h} className="text-left p-4 font-semibold text-gray-700">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-50">
+              {[
+                ['Deloitte', 'ASPIRE: three days in audit and tax', 'Year 12 students at state schools'],
+                ['EY Foundation', 'Smart Futures: up to two weeks of paid work experience', 'Year 12 students; check the foundation’s criteria'],
+                ['JPMorganChase', 'Aspiring Professionals: two weeks, with the Social Mobility Foundation', 'Students who meet the foundation’s criteria'],
+                ['KPMG', 'Discovery: three days, paid', 'Year 13 students from low-income backgrounds considering an apprenticeship'],
+                ['PwC', 'New World, New Skills: four days in summer', 'Students from lower socioeconomic backgrounds'],
+              ].map((row) => (
+                <tr key={row[0]}>
+                  <td className="p-4 font-semibold text-gray-900">{row[0]}</td>
+                  <td className="p-4 text-gray-600">{row[1]}</td>
+                  <td className="p-4 text-gray-600">{row[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <Callout color="amber">
+          <strong>Read the eligibility rules first.</strong> Many of these programmes exist to widen access. They may depend on your school type, family income, or right to live and work in the UK. Dates change each year, so check the employer&apos;s page.
+        </Callout>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Write to Smaller Finance Employers</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          This route is open to everyone, including students who do not meet the rules above:
+        </p>
+        <ul className="space-y-4 mb-4">
+          <Bullet><strong>Local accountancy practices</strong> — a close look at basic accounting</Bullet>
+          <Bullet><strong>Independent financial advisers</strong> — personal finance and client relationships</Bullet>
+          <Bullet><strong>Small asset managers</strong> — how investment decisions are made</Bullet>
+          <Bullet><strong>Fintech start-ups</strong> — how financial products are built</Bullet>
+        </ul>
+        <p className="text-gray-700 leading-relaxed">
+          The student should write the email, not the parent. Keep it short: why this firm, why finance, and which week. If you cannot find a placement, free virtual work experience is a good way to learn about the sector.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">What Makes an Application Stronger</h2>
+        <ul className="space-y-4 mb-6">
+          <Check>A specific reason for this firm: a product, a type of client or a recent news story</Check>
+          <Check>A clear description of what you want to learn</Check>
+          <Check>Evidence that you can work with numbers, such as a maths grade, a competition or a project</Check>
+          <Check>One example of business news you followed and what it made you think about</Check>
+          <Cross>Sentences anyone could write, such as &ldquo;I have always been interested in finance and enjoy maths&rdquo;</Cross>
+        </ul>
+        <p className="text-gray-700 leading-relaxed">
+          Some programmes use online numerical tests. Try the employer&apos;s practice questions first.
+        </p>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Use the Experience in Your UCAS Application</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Make three notes each day: one task you did, one thing you noticed about how the firm makes money, and one question you asked. Within a week of finishing, write a short reflection.
+        </p>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          In your application, describe something you saw and the question it raised, instead of saying you are &ldquo;passionate about economics&rdquo;. Only write about things you did or saw, and never share the firm&apos;s confidential information.
+        </p>
+        <p className="text-gray-700 leading-relaxed">
+          For a broader guide, see <Link href="/blog/how-to-get-internship-no-experience-high-school" className="text-indigo-600 hover:underline">how to get an internship with no experience</Link>.
         </p>
       </section>
     </>
@@ -6766,7 +6776,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           Year 10 (age 14–15) is the conventional starting point for UK work experience, and for good reason. It is the earliest age at which most formal employer schemes accept students, and it is the point at which developmental research identifies the most receptive window for professional identity formation. A child who completes a structured placement at 14 arrives at their UCAS application at 17 with something most of their peers do not have: time to compound.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A student who references two years of documented professional exposure — a Year 10 placement at a local architecture practice, followed by a Year 12 Spring Insight week at a bank — is telling a story of sustained, genuine interest. A student who references a single last-minute placement at 17 is telling a story of a requirement met. Admissions readers at competitive university programmes can distinguish between the two.
+          A student who references two years of documented professional exposure — a Year 10 placement at a local architecture practice, followed by a week at an accountancy firm in Year 12 — is telling a story of sustained, genuine interest. A student who references a single last-minute placement at 17 is telling a story of a requirement met. Admissions readers at competitive university programmes can distinguish between the two.
         </p>
         <Callout>
           <strong className="text-indigo-900">The compounding argument:</strong> Work experience at 14 is not valuable because it is impressive at 14. It is valuable because it gives your child two or three years to build on it — more placements, more specific knowledge, a longer personal statement narrative — before the UCAS deadline.

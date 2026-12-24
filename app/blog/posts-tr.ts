@@ -129,16 +129,16 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     shortTitle: 'Lisede İş Dünyası Deneyimi: Nasıl Bulunur?',
     description:
       'İngiltere\'de lise öğrencileri için iş deneyimi: neleri kapsar, yer nerede bulunur, nasıl alınır ve doğrulanmış bir puan başvuruyu nasıl güçlendirir.',
-    tldr: 'İngiltere\'de lise öğrencileri için iş deneyimi genellikle bir ila iki haftalık yerleştirme veya yapılandırılmış bir işveren programı şeklinde gerçekleşir. Büyük işveren programlarının çoğu Year 10 (14–15 yaş) öğrencilerini kabul etmeye başlar. Barclays, Goldman Sachs, KPMG ve Deloitte gibi FTSE 100 şirketleri, başvuru penceresi Eylül–Kasım\'da açılan Year 12 Spring Insight programları düzenliyor.',
+    tldr: 'İngiltere\'de lise öğrencileri için iş deneyimi genellikle bir ila iki haftalık yerleştirme veya yapılandırılmış bir işveren programı şeklinde gerçekleşir. Büyük işveren programlarının çoğu Year 10 (14–15 yaş) öğrencilerini kabul etmeye başlar. Deloitte ve PwC gibi bazı büyük şirketlerin Year 12 için kısa programları vardır; çoğunun katılım koşulu bulunur. Bankaların “spring week” programları üniversite öğrencileri içindir.',
 
     date: '2026-06-30',
-    dateModified: '2026-06-30',
+    dateModified: '2026-12-24',
     readTime: '10 dk okuma',
     tags: ['Staj', 'Kariyer Gelişimi', 'İş Deneyimi', 'İş Dünyası'],
     faqs: [
       {
         q: 'Birleşik Krallık\'ta iş dünyası deneyimi için yaş sınırı nedir?',
-        a: 'Birleşik Krallık\'ta genel çocuk istihdam kurallarının ötesinde asgari bir yaş sınırı yoktur. Formal iş dünyası deneyimi programlarının çoğu, 10. Sınıf öğrencilerinden (14–15 yaş) itibaren başvuru kabul ediyor. Birçok FTSE 100 şirketi, özellikle 12. ve 13. Sınıf öğrencileri için Spring Insight ve Summer iş deneyimi şemaları düzenliyor. 14–15 yaşında başlamak, UCAS başvurunuzdan önce deneyimi yansıtma ve üzerine inşa etme zamanı tanıyor.',
+        a: 'Birleşik Krallık\'ta genel çocuk istihdam kurallarının ötesinde asgari bir yaş sınırı yoktur. Formal iş dünyası deneyimi programlarının çoğu, 10. Sınıf öğrencilerinden (14–15 yaş) itibaren başvuru kabul ediyor. Bazı büyük şirketler 12. ve 13. Sınıf öğrencileri için kısa programlar düzenliyor; çoğunun katılım koşulu var. 14–15 yaşında başlamak, UCAS başvurunuzdan önce deneyimi yansıtma ve üzerine inşa etme zamanı tanıyor.',
       },
       {
         q: 'Bir iş dünyası deneyimi yerleştirmesinde ne yapıyorsunuz?',
@@ -174,7 +174,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     tldr: '14–18 yaş arası İngiliz öğrenciler, Google, Microsoft, Amazon, IBM, BT, Sky ve BBC Technology\'nin resmi programlarının yanı sıra KPMG, Deloitte, PwC ve EY\'nin teknoloji şemalarından yararlanabiliyor. Küçük teknoloji şirketleri genellikle büyük kurumsal firmalara kıyasla daha fazla pratik sorumluluk ve geniş kapsam sunuyor.',
 
     date: '2026-06-30',
-    dateModified: '2026-07-03',
+    dateModified: '2026-12-24',
     readTime: '11 dk okuma',
     tags: ['Staj', 'Kariyer Gelişimi', 'İş Deneyimi'],
     faqs: [
@@ -184,7 +184,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Teknoloji stajı için hangi yıl başvurmalıyım?',
-        a: 'Rekabetçi teknoloji şemaları için başvurular genellikle Eylül–Kasım arasında sonraki yaz için açılıyor. 10. Sınıf öğrencileri (14–15 yaş) birçok açık iş deneyimi programına uygun; 12. Sınıf öğrencileri (16–17 yaş) büyük teknoloji şirketlerindeki resmi Spring Insight haftalarına ve Summer staj programlarına erişebiliyor. Ne kadar erken başlarsanız o kadar çok seçeneğiniz olur.',
+        a: 'Rekabetçi teknoloji şemaları için başvurular genellikle Eylül–Kasım arasında sonraki yaz için açılıyor. 10. Sınıf öğrencileri (14–15 yaş) birçok açık iş deneyimi programına uygun; 12. Sınıf öğrencileri (16–17 yaş) bazı büyük şirketlerin kısa programlarına da başvurabiliyor. Ne kadar erken başlarsanız o kadar çok seçeneğiniz olur.',
       },
       {
         q: 'İngiltere\'de okul öğrencilerine staj teklif eden teknoloji şirketleri hangileri?',
@@ -293,7 +293,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     tldr: 'A-Level, İngiltere\'de 16–18 yaş arası öğrencilerin üniversite öncesinde aldığı iki yıllık bir yeterlilik programıdır. Öğrenciler tipik olarak 3 veya 4 ders seçer; her ders bağımsız sınav ve değerlendirmelerle belirlenir. Önde gelen sınav kurulları Cambridge, Edexcel ve OCR\'dır.',
 
     date: '2026-07-20',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-24',
     readTime: '10 dk okuma',
     tags: ['A Level', 'İngiltere Eğitim Sistemi', 'Üniversite Kabulü', 'Kariyer Gelişimi', 'İş Deneyimi', 'A Level Programları'],
     faqs: [
@@ -967,13 +967,13 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     tldr: 'Yurtdışı staj için başlıca fırsatlar: AIESEC (öğrenci liderliğinde küresel staj değişimi), Erasmus+ (Avrupa çalışma yerleştirme hibeleri), IAESTE (fen ve mühendislikte uluslararası değişim), Microsoft TEALS, Google STEP ve Amazon Future Engineer gibi çok uluslu şirket programları. Başvurular genellikle 6–12 ay öncesinden yapılır.',
 
     date: '2026-09-21',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-24',
     readTime: '11 dk okuma',
     tags: ['Yurtdışı Staj', 'Uluslararası Staj', 'Erasmus', 'Staj Başvurusu', 'Yurt Dışında Staj', 'Kariyer Gelişimi', 'Uluslararası Staj Programı'],
     faqs: [
       {
         q: 'Yurtdışı staj nasıl bulunur?',
-        a: 'Yurtdışı staj bulmak için dört temel yol var: (1) Erasmus+ — üniversitenizin Erasmus ofisi aracılığıyla Avrupa\'daki kurumlara başvurun; (2) AIESEC ve IAESTE — öğrenci örgütlerinin eşleştirme platformları üzerinden başvurun; (3) Doğrudan şirket başvurusu — LinkedIn\'de "internship" anahtar kelimesiyle hedef ülkede arama yapın; (4) Uzaktan staj programları — coğrafi kısıtlama olmaksızın Magenta Networks Global Career Fellowship gibi yapılandırılmış programlara katılın. Lise öğrencileri için en erişilebilir yol uzaktan ve özel sektör programlarıdır.',
+        a: 'Yurtdışı staj bulmak için dört temel yol var: (1) Erasmus+ — üniversitenizin Erasmus ofisi aracılığıyla Avrupa\'daki kurumlara başvurun; (2) AIESEC ve IAESTE — öğrenci örgütlerinin eşleştirme platformları üzerinden başvurun; (3) Doğrudan şirket başvurusu — LinkedIn\'de "internship" anahtar kelimesiyle hedef ülkede arama yapın; (4) Uzaktan staj programları — bir kısmı ücretlidir; örneğin Eduentry’nin sahibi Magenta Networks’ün Global Career Fellowship programı. Ücreti ve koşulları önceden kontrol edin. Lise öğrencileri için en erişilebilir yol uzaktan ve özel sektör programlarıdır.',
       },
       {
         q: 'Yurtdışı staj maaşlı mı?',
@@ -993,7 +993,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Lise öğrencileri yurt dışında staj yapabilir mi?',
-        a: 'Evet. Erasmus+ KA131 doğrudan lise öğrencilerine kapalı olsa da birkaç alternatif yol var: AIESEC\'in lise programları, British Council\'ın değişim şemaları, uluslararası okul ortaklıkları ve özel sektör programları (örneğin Magenta Networks gibi şirketlerin Global Career Fellowship gibi uzaktan staj programları). 14–17 yaş arası için bu özel programlar genellikle tek yapılandırılmış seçenektir.',
+        a: 'Evet. Erasmus+ KA131 doğrudan lise öğrencilerine kapalı olsa da birkaç alternatif yol var: AIESEC\'in lise programları, British Council\'ın değişim şemaları, uluslararası okul ortaklıkları ve özel sektör programları (örneğin Eduentry’nin sahibi Magenta Networks’ün ücretli Global Career Fellowship programı). 14–17 yaş arası için bu özel programlar genellikle tek yapılandırılmış seçenektir.',
       },
       {
         q: 'Uluslararası staj için İngilizce seviyesi ne olmalı?',

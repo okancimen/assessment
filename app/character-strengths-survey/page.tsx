@@ -71,7 +71,7 @@ const FAQ_SCHEMA = {
       name: 'What are the 24 VIA character strengths?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The 24 VIA Character Strengths are: Creativity, Curiosity, Judgment, Love of Learning, Perspective (Wisdom virtue); Bravery, Perseverance, Honesty, Zest (Courage virtue); Love, Kindness, Social Intelligence (Humanity virtue); Teamwork, Fairness, Leadership (Justice virtue); Forgiveness, Humility, Prudence, Self-Regulation (Temperance virtue); Appreciation of Beauty, Gratitude, Hope, Humor, Spirituality (Transcendence virtue). The VIA framework was developed by Dr. Martin Seligman and Dr. Neal Mayerson and has been validated across 190+ countries.',
+        text: 'The 24 VIA Character Strengths are: Creativity, Curiosity, Judgment, Love of Learning, Perspective (Wisdom virtue); Bravery, Perseverance, Honesty, Zest (Courage virtue); Love, Kindness, Social Intelligence (Humanity virtue); Teamwork, Fairness, Leadership (Justice virtue); Forgiveness, Humility, Prudence, Self-Regulation (Temperance virtue); Appreciation of Beauty, Gratitude, Hope, Humor, Spirituality (Transcendence virtue). The VIA framework was developed by Dr. Christopher Peterson and Dr. Martin Seligman and has been validated across 190+ countries.',
       },
     },
     {
@@ -111,7 +111,7 @@ const FAQ_SCHEMA = {
       name: 'Is the character strengths framework scientifically validated?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. The VIA Character Strengths framework was developed by Dr. Martin Seligman (founder of Positive Psychology) and Dr. Neal Mayerson at the VIA Institute on Character. It is one of the most extensively peer-reviewed personality frameworks in positive psychology, with studies published in leading journals and validated across cultures in over 190 countries. Over 10 million people have completed VIA surveys worldwide.',
+        text: 'Yes. The VIA Character Strengths framework was developed by Dr. Christopher Peterson and Dr. Martin Seligman (a founder of Positive Psychology), with the VIA Institute on Character. It is one of the most extensively peer-reviewed personality frameworks in positive psychology, with studies published in leading journals and validated across cultures in over 190 countries. Over 10 million people have completed VIA surveys worldwide.',
       },
     },
   ],
@@ -231,7 +231,7 @@ export default function CharacterStrengthsSurveyPage() {
             Eduentry&rsquo;s survey is built on the{' '}
             <strong className="text-gray-700">VIA Classification of Character Strengths</strong>, developed
             by Dr. Martin Seligman (founder of Positive Psychology, University of Pennsylvania) and
-            Dr. Neal Mayerson. The VIA framework has been validated in peer-reviewed research across 190+
+            Dr. Christopher Peterson. The VIA framework has been validated in peer-reviewed research across 190+
             countries and is used by researchers, schools, and therapists worldwide.
           </p>
           <div className="bg-violet-50 border border-violet-100 rounded-2xl p-6">

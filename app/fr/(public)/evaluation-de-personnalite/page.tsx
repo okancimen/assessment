@@ -205,7 +205,7 @@ export default function EvaluationDePersonnalitePage() {
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-6">Fondé sur le Standard Or de la Psychologie Positive</h2>
           <p className="text-lg text-[#6e6e73] leading-relaxed mb-8">
-            Notre plateforme adapte le cadre mondialement reconnu des Forces de Caractère VIA, développé par les psychologues pionniers Dr. Martin Seligman et Dr. Neal Mayerson. Utilisé dans plus de 190 pays par des chercheurs et éducateurs, ce modèle identifie 24 traits universels regroupés sous 6 vertus fondamentales : Sagesse, Courage, Humanité, Justice, Tempérance et Transcendance.
+            Notre plateforme adapte le cadre mondialement reconnu des Forces de Caractère VIA, développé par les psychologues pionniers Dr. Christopher Peterson et Dr. Martin Seligman. Utilisé dans plus de 190 pays par des chercheurs et éducateurs, ce modèle identifie 24 traits universels regroupés sous 6 vertus fondamentales : Sagesse, Courage, Humanité, Justice, Tempérance et Transcendance.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-2">
             {VIRTUES.map((v) => (
