@@ -8,13 +8,13 @@ const PAGE_URL = `${BASE_URL}/tr/work-experience`
 export const metadata: Metadata = {
   title: { absolute: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai' },
   description:
-    '20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10’a giren üniversite öğrencileri Magenta Networks’ün 3 aylık ücretli hibrit programına davet edilir. Program ücreti 1.500 ABD dolarından başlar.',
+    '20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10’a giren üniversite öğrencileri Magenta Networks’ün 3 aylık ücretli hibrit programına davet edilir. Program ücreti aylık 1.500 ABD dolarından başlar.',
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
     title: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai',
-    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret 1.500 ABD dolarından başlar.',
+    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret aylık 1.500 ABD dolarından başlar.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai Ücretli Üniversite Programı' }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     site: '@eduentrycom',
     creator: '@eduentrycom',
     title: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai',
-    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret 1.500 ABD dolarından başlar.',
+    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret aylık 1.500 ABD dolarından başlar.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -60,7 +60,7 @@ const TRACKS = [
   {
     icon: '◈',
     title: 'İş Geliştirme & Teknoloji Araştırması',
-    desc: 'Pazar araştırması, müşteri iletişimleri, rekabet analizi ve teknik şartname yazımı.',
+    desc: 'Pazar araştırması, iş iletişimi, rekabet analizi ve teknik şartname yazımı.',
     color: '#F59E0B',
     bg: 'rgba(245,158,11,0.08)',
     border: 'rgba(245,158,11,0.2)',
@@ -75,11 +75,11 @@ const FAQS = [
   },
   {
     q: 'Program ne kadar zaman gerektiriyor?',
-    a: '3 aylık program boyunca haftada 10–15 saat. %80\'i canlı müşteri teslimlarında uzaktan uygulama (Jira, Slack, GitHub). %20\'si haftalık mentorluk toplantıları ve Singapur teknoloji liderleriyle Capstone Demo Günü.',
+    a: '3 aylık program boyunca haftada 10–15 saat. %80\'i Magenta Networks\'ün yönettiği şirketlerde gerçek projeler üzerinde uzaktan çalışma (Jira, Slack, GitHub). %20\'si haftalık mentorluk toplantıları ve Singapur teknoloji liderleriyle Capstone Demo Günü.',
   },
   {
     q: 'Başvurmanın veya katılmanın maliyeti var mı?',
-    a: 'AI testi ücretsizdir. Program ise ücretlidir: öğrenciler 1.500 ABD dolarından başlayan bir ücret öder. Maaşlı bir iş değildir. Katılıp katılmayacağına davet aldıktan sonra karar verirsin; ödemeden önce toplam ücreti ve koşulları kontrol et.',
+    a: 'AI testi ücretsizdir. Program ise ücretlidir: öğrenciler aylık 1.500 ABD dolarından başlayan bir ücret öder. Maaşlı bir iş değildir. Katılıp katılmayacağına davet aldıktan sonra karar verirsin; ödemeden önce toplam ücreti ve koşulları kontrol et.',
   },
   {
     q: 'Programın ardından ne olur?',
@@ -99,13 +99,17 @@ const SERVICE_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Magenta Networks Ücretli Üniversite Programı',
-  description: 'Üniversite öğrencileri için 3 aylık ücretli hibrit program (1.500 ABD dolarından başlar). Ücretsiz yapay zeka testi → ilk %10, Singapur teknoloji projeleri, haftalık mentorluk ve doğrulanmış program sertifikası.',
+  description: 'Üniversite öğrencileri için 3 aylık ücretli hibrit program (aylık 1.500 ABD dolarından başlar). Ücretsiz yapay zeka testi → ilk %10, Magenta Networks’ün yönettiği şirketlerde gerçek projeler, haftalık mentorluk ve doğrulanmış program sertifikası.',
   url: `${PAGE_URL}`,
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.ai' },
   serviceType: 'Çalışma Deneyimi Programı',
   areaServed: 'Worldwide',
   inLanguage: 'tr',
-  offers: { '@type': 'AggregateOffer', lowPrice: '1500', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
+  offers: {
+    '@type': 'Offer',
+    availability: 'https://schema.org/InStock',
+    priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: '1500', priceCurrency: 'USD', unitCode: 'MON' },
+  },
 }
 
 const FAQ_JSON_LD = {
@@ -152,9 +156,13 @@ export default function WorkExperienceTRPage() {
             </span>
           </h1>
 
-          <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
-            20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10'e giren öğrenciler Magenta Networks aracılığıyla canlı Singapur teknoloji teslimları üzerinde çalıştıkları
-            <strong className="text-white"> 3 aylık ücretli hibrit programa</strong> davet edilir. Test ücretsizdir; program ücreti 1.500 ABD dolarından başlar.
+          <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-4">
+            20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10'e giren öğrenciler Magenta Networks’ün yönettiği şirketlerde gerçek projeler üzerinde çalıştıkları
+            <strong className="text-white"> 3 aylık ücretli hibrit programa</strong> davet edilir. Test ücretsizdir; program ücreti aylık 1.500 ABD dolarından başlar.
+          </p>
+
+          <p className="text-sm text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
+            Eduentry’nin sahibi Magenta Networks’tür. Projeler dışarıdaki işverenler için değil, Magenta Networks’ün yönettiği şirketler içindir.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
@@ -243,10 +251,10 @@ export default function WorkExperienceTRPage() {
               <div className="text-5xl font-black text-[#A78BFA] mb-4">80<span className="text-3xl">%</span></div>
               <h3 className="text-xl font-bold text-white mb-3">Uzaktan Uygulama</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Gerçek Magenta Networks angajmanları için canlı müşteri teslimları üzerinde çalış. Küresel teknoloji ekipleri tarafından kullanılan aynı yığın — Jira, Slack ve GitHub — aracılığıyla yönetilir.
+                Magenta Networks’ün yönettiği şirketlerde gerçek projeler üzerinde çalış. Projeler, küresel teknoloji ekiplerinin de kullandığı Jira, Slack ve GitHub ile yönetilir.
               </p>
               <ul className="space-y-2">
-                {['Canlı müşteri projeleri', 'Jira görev yönetimi', 'GitHub versiyon kontrolü', 'Slack asenkron iletişim'].map(item => (
+                {['Gerçek şirket projeleri', 'Jira görev yönetimi', 'GitHub versiyon kontrolü', 'Slack asenkron iletişim'].map(item => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white/70">
                     <span className="w-1 h-1 rounded-full bg-[#A78BFA]" />{item}
                   </li>
@@ -258,7 +266,7 @@ export default function WorkExperienceTRPage() {
               <div className="text-5xl font-black text-[#818CF8] mb-4">20<span className="text-3xl">%</span></div>
               <h3 className="text-xl font-bold text-white mb-3">Global Mentorluk & Toplantılar</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Singapur teknoloji liderleriyle haftalık kod ve strateji incelemeleri. Katılımcıların teslimlarını Magenta Networks paydaşlarına sunduğu Capstone Demo Günü ile tamamlanır.
+                Singapur teknoloji liderleriyle haftalık kod ve strateji incelemeleri. Katılımcıların çalışmalarını Magenta Networks ekibine sunduğu Capstone Demo Günü ile tamamlanır.
               </p>
               <ul className="space-y-2">
                 {['Haftalık mentor incelemeleri', 'Singapur teknoloji liderleri', 'Capstone Demo Günü', 'Doğrulanmış program sertifikası'].map(item => (

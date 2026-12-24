@@ -186,7 +186,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'What makes experience useful to you',
-        body: `Any job can teach you something. Part-time bar work builds resilience and time management. An office attachment builds familiarity with a workplace.\n\nFor later applications it helps to have a defined project, a named supervisor, regular feedback, and a piece of work you can describe. The Magenta Networks fellowship is organised this way: 80% execution on live client deliverables, 20% mentorship from Singapore-based tech leads, with a Capstone Demo Day at the end.`,
+        body: `Any job can teach you something. Part-time bar work builds resilience and time management. An office attachment builds familiarity with a workplace.\n\nFor later applications it helps to have a defined project, a named supervisor, regular feedback, and a piece of work you can describe. The Magenta Networks fellowship is organised this way: 80% execution on real projects at companies run by Magenta Networks (which also owns Eduentry), 20% mentorship from Singapore-based tech leads, with a Capstone Demo Day at the end.`,
       },
       {
         heading: 'What this means at university specifically',
@@ -194,7 +194,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'What the fellowship costs',
-        body: `The Magenta Networks fellowship is a paid programme: students pay a fee, starting from US$1,500, and there is no salary. In return, participants work on applied projects for three months and can receive a reference and a portfolio.\n\nThe OECD research describes work experience in general. It does not study this programme, and it does not show that paying for a programme leads to a better career. Compare the full cost with paid jobs and free placements before you decide.`,
+        body: `The Magenta Networks fellowship is a paid programme: students pay a fee, starting from US$1,500 per month, and there is no salary. In return, participants work on applied projects for three months and can receive a reference and a portfolio.\n\nThe OECD research describes work experience in general. It does not study this programme, and it does not show that paying for a programme leads to a better career. Compare the full cost with paid jobs and free placements before you decide.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -212,7 +212,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'The applied reasoning gap',
-        body: `What PISA measures matters to employers: the ability to take an unfamiliar problem, reason from the available information and reach a defensible conclusion. It tests how students apply knowledge, not how much of the curriculum they remember.\n\nThis is exactly what employers report when they interview new graduates: candidates who can recall content but struggle to act on it in conditions of ambiguity. A fellowship that puts you inside a real client engagement, with a real brief and a real deadline, is the most direct response to this gap.`,
+        body: `What PISA measures matters to employers: the ability to take an unfamiliar problem, reason from the available information and reach a defensible conclusion. It tests how students apply knowledge, not how much of the curriculum they remember.\n\nThis is exactly what employers report when they interview new graduates: candidates who can recall content but struggle to act on it in conditions of ambiguity. A fellowship that puts you on a real company project, with a real brief and a real deadline, is the most direct response to this gap.`,
       },
       {
         heading: 'What the Eduentry fellowship assessment tests',
@@ -220,7 +220,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'Why now matters',
-        body: `PISA tests 15-year-olds, so it does not measure university students or predict who gets hired. It is still a good reminder to practise reading critically and working with numbers.\n\nThe Magenta Networks fellowship is one way to gain applied experience: three months of project work, reviewed weekly. It is a paid programme, with fees from US$1,500. Paid jobs, free placements and your own projects can build the same skills.`,
+        body: `PISA tests 15-year-olds, so it does not measure university students or predict who gets hired. It is still a good reminder to practise reading critically and working with numbers.\n\nThe Magenta Networks fellowship is one way to gain applied experience: three months of project work, reviewed weekly. It is a paid programme, with fees from US$1,500 per month. Paid jobs, free placements and your own projects can build the same skills.`,
       },
     ],
     cta: { label: 'Take the fellowship assessment →', href: '/work-experience/apply' },
@@ -242,11 +242,11 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'How the Magenta Networks fellowship is structured',
-        body: `The fellowship runs on a model designed to produce compounding experience:\n\n**80% execution.** You work on live client deliverables inside real Magenta Networks engagements, managed through Jira, GitHub, and Slack — the same stack used by the permanent team. Your outputs go into production, not into a drawer.\n\n**20% mentorship.** Weekly one-to-ones with Singapore-based tech and strategy leads. Explicit feedback on your work. A final Capstone Demo Day where you present your deliverables to Magenta Networks stakeholders.\n\n**Exit deliverable.** A verified fellowship certificate, a detailed skills report, and a reference from your named supervisor at Magenta Networks.`,
+        body: `The fellowship runs on a model designed to produce compounding experience:\n\n**80% execution.** You work on real projects at companies run by Magenta Networks, which also owns Eduentry. They are managed through Jira, GitHub, and Slack — the same stack used by the permanent team. Your outputs go into production, not into a drawer.\n\n**20% mentorship.** Weekly one-to-ones with Singapore-based tech and strategy leads. Explicit feedback on your work. A final Capstone Demo Day where you present your work to the Magenta Networks team.\n\n**Exit deliverable.** A verified fellowship certificate, a detailed skills report, and a reference from your named supervisor at Magenta Networks.`,
       },
       {
         heading: 'When to apply and what to expect',
-        body: `The fellowship is selective — top 10% of assessment scores. The assessment takes 20 minutes and is free. The fellowship itself is a paid programme, with fees from US$1,500. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials.`,
+        body: `The fellowship is selective — top 10% of assessment scores. The assessment takes 20 minutes and is free. The fellowship itself is a paid programme, with fees from US$1,500 per month. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -272,7 +272,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'Comparing the two',
-        body: `The Magenta Networks fellowship includes defined deliverables, weekly supervisor feedback, a final presentation, and a certificate at the end.\n\nFor a university student weighing a part-time job against a fellowship, cost matters too. A part-time job pays you. The fellowship charges a fee, starting from US$1,500, and offers project work, feedback and a reference. Choose the option that fits your goals and your budget.`,
+        body: `The Magenta Networks fellowship includes defined deliverables, weekly supervisor feedback, a final presentation, and a certificate at the end.\n\nFor a university student weighing a part-time job against a fellowship, cost matters too. A part-time job pays you. The fellowship charges a fee, starting from US$1,500 per month, and offers project work, feedback and a reference. Choose the option that fits your goals and your budget.`,
       },
     ],
     cta: { label: 'View the fellowship structure →', href: '/work-experience' },

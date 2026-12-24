@@ -106,7 +106,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [Data Analytics Track](https://eduentry.ai/data-analytics): Assessment covering data interpretation, SQL, statistics, and insight generation. Produces a Data Analytics readiness score and report.
 - [Digital Marketing Track](https://eduentry.ai/digital-marketing): Assessment covering SEO, social media, campaign management, and content strategy. Produces a Digital Marketing readiness score and report.
 - [About Eduentry.ai](https://eduentry.ai/about): About the Eduentry.ai platform — free adaptive internship readiness assessment for students aged 14–18.
-- [University Work Experience & Fellowship](https://eduentry.ai/work-experience): 20-minute internship readiness assessment for university students. The assessment is free. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks (fees from US$1,500).
+- [University Work Experience & Fellowship](https://eduentry.ai/work-experience): 20-minute internship readiness assessment for university students. The assessment is free. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks (fees from US$1,500 per month).
 - [Blog](https://eduentry.com/blog): Articles on internship preparation, work experience, career development, and university admissions for students aged 14–18.
 
 ### Eduentry.ai — Turkish (Türkçe)
@@ -116,7 +116,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [İş Dünyası](https://eduentry.ai/tr/is-dunyasi): İş dünyası pisti değerlendirmesi — strateji, finans, operasyon, liderlik.
 - [Veri Analitiği](https://eduentry.ai/tr/veri-analitigi): Veri analitiği pisti değerlendirmesi — grafikler, SQL, içgörüler, istatistik.
 - [Dijital Pazarlama](https://eduentry.ai/tr/dijital-pazarlama): Dijital pazarlama pisti değerlendirmesi — SEO, sosyal medya, kampanyalar, içerik.
-- [Üniversite Çalışma Deneyimi TR](https://eduentry.ai/tr/work-experience): Üniversite öğrencileri için 20 dakikalık staj hazırlık testi. Test ücretsizdir. İlk %10, Magenta Networks’ün 3 aylık ücretli programına davet edilir (1.500 ABD dolarından başlar).
+- [Üniversite Çalışma Deneyimi TR](https://eduentry.ai/tr/work-experience): Üniversite öğrencileri için 20 dakikalık staj hazırlık testi. Test ücretsizdir. İlk %10, Magenta Networks’ün 3 aylık ücretli programına davet edilir (aylık 1.500 ABD dolarından başlar).
 - [Blog TR](https://eduentry.com/tr/blog): Türkçe staj ve kariyer rehberleri.
 
 ### Eduentry.ai — Spanish (Español)

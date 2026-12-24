@@ -8,13 +8,13 @@ const PAGE_URL = `${BASE_URL}/work-experience`
 export const metadata: Metadata = {
   title: { absolute: 'University Work Experience & Global Fellowship — Eduentry.ai' },
   description:
-    'Take the 20-minute AI Internship Readiness Assessment. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks. Fees start from US$1,500.',
+    'Take the 20-minute AI Internship Readiness Assessment. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks. Fees start from US$1,500 per month.',
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
     title: 'University Work Experience & Global Fellowship — Eduentry.ai',
-    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a paid 3-month programme for invited students. Fees from US$1,500.',
+    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a paid 3-month programme for invited students. Fees from US$1,500 per month.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai University Fellowship' }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     site: '@eduentrycom',
     creator: '@eduentrycom',
     title: 'University Work Experience & Global Fellowship — Eduentry.ai',
-    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a paid 3-month programme for invited students. Fees from US$1,500.',
+    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a paid 3-month programme for invited students. Fees from US$1,500 per month.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -60,7 +60,7 @@ const TRACKS = [
   {
     icon: '◈',
     title: 'Business Development & Tech Research',
-    desc: 'Market research, client communications, competitive analysis, and technical specification writing.',
+    desc: 'Market research, business communications, competitive analysis, and technical specification writing.',
     color: '#F59E0B',
     bg: 'rgba(245,158,11,0.08)',
     border: 'rgba(245,158,11,0.2)',
@@ -75,11 +75,11 @@ const FAQS = [
   },
   {
     q: 'How much time does the fellowship require?',
-    a: '10–15 hours per week across the 3-month programme. 80% is remote execution on live client deliverables (Jira, Slack, GitHub). 20% is weekly mentorship syncs and the Capstone Demo Day with Singapore tech leads.',
+    a: '10–15 hours per week across the 3-month programme. 80% is remote work on real projects at companies run by Magenta Networks (Jira, Slack, GitHub). 20% is weekly mentorship syncs and the Capstone Demo Day with Singapore tech leads.',
   },
   {
     q: 'Is there a cost to apply or participate?',
-    a: 'The AI assessment is free. The fellowship is a paid programme: students pay a fee, starting from US$1,500. It is not a salaried job. You decide whether to join after you are invited, and you should check the full price and terms before you pay.',
+    a: 'The AI assessment is free. The fellowship is a paid programme: students pay a fee, starting from US$1,500 per month. It is not a salaried job. You decide whether to join after you are invited, and you should check the full price and terms before you pay.',
   },
   {
     q: 'What happens after the fellowship?',
@@ -99,12 +99,16 @@ const SERVICE_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Magenta Networks University Fellowship',
-  description: 'A paid 3-month hybrid fellowship for university students, with fees from US$1,500. Free AI assessment → top 10% invited to work on live Singapore tech deliverables, weekly mentorship, and a verified exit certificate.',
+  description: 'A paid 3-month hybrid fellowship for university students, with fees from US$1,500 per month. Free AI assessment → top 10% invited to work on real projects at companies run by Magenta Networks, weekly mentorship, and a verified exit certificate.',
   url: `${PAGE_URL}`,
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.ai' },
   serviceType: 'Work Experience Fellowship',
   areaServed: 'Worldwide',
-  offers: { '@type': 'AggregateOffer', lowPrice: '1500', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
+  offers: {
+    '@type': 'Offer',
+    availability: 'https://schema.org/InStock',
+    priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: '1500', priceCurrency: 'USD', unitCode: 'MON' },
+  },
 }
 
 const FAQ_JSON_LD = {
@@ -156,10 +160,14 @@ export default function WorkExperiencePage() {
           </h1>
 
           {/* Subheadline */}
-          <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
+          <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-4">
             Take the 20-minute AI Internship Readiness Assessment. Top 10% are invited to a
-            <strong className="text-white"> paid 3-month hybrid fellowship</strong> working on live Singapore
-            tech deliverables with Magenta Networks. The assessment is free; fellowship fees start from US$1,500.
+            <strong className="text-white"> paid 3-month hybrid fellowship</strong> working on real projects
+            at companies run by Magenta Networks. The assessment is free; fellowship fees start from US$1,500 per month.
+          </p>
+
+          <p className="text-sm text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
+            Magenta Networks owns Eduentry. Projects are for companies it runs, not outside employers.
           </p>
 
           {/* CTAs */}
@@ -242,7 +250,7 @@ export default function WorkExperiencePage() {
           <div className="text-center mb-14">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">THE PROGRAMME</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white">3-Month Hybrid Fellowship</h2>
-            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Remote-first and mentored. This is a paid programme: fees start from US$1,500.</p>
+            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Remote-first and mentored. This is a paid programme: fees start from US$1,500 per month.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-6">
@@ -251,10 +259,10 @@ export default function WorkExperiencePage() {
               <div className="text-5xl font-black text-[#A78BFA] mb-4">80<span className="text-3xl">%</span></div>
               <h3 className="text-xl font-bold text-white mb-3">Remote Execution</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Work on live client deliverables for real Magenta Networks engagements. Managed entirely through Jira, Slack, and GitHub — the same stack used by global tech teams.
+                Work on real projects at companies run by Magenta Networks. Managed entirely through Jira, Slack, and GitHub — the same stack used by global tech teams.
               </p>
               <ul className="space-y-2">
-                {['Live client projects', 'Jira task management', 'GitHub version control', 'Slack async comms'].map(item => (
+                {['Real company projects', 'Jira task management', 'GitHub version control', 'Slack async comms'].map(item => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white/70">
                     <span className="w-1 h-1 rounded-full bg-[#A78BFA]" />{item}
                   </li>
@@ -267,7 +275,7 @@ export default function WorkExperiencePage() {
               <div className="text-5xl font-black text-[#818CF8] mb-4">20<span className="text-3xl">%</span></div>
               <h3 className="text-xl font-bold text-white mb-3">Global Mentorship & Syncs</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Weekly code and strategy reviews with Singapore tech leads. Culminates in a Capstone Demo Day where fellows present deliverables to Magenta Networks stakeholders.
+                Weekly code and strategy reviews with Singapore tech leads. Culminates in a Capstone Demo Day where fellows present their work to the Magenta Networks team.
               </p>
               <ul className="space-y-2">
                 {['Weekly mentor reviews', 'Singapore tech leads', 'Capstone Demo Day', 'Verified fellowship certificate'].map(item => (

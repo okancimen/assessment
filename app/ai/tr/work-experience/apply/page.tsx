@@ -172,7 +172,7 @@ export default function WorkExperienceApplyTRPage() {
             <form onSubmit={handleAuth} className="space-y-5">
               <div>
                 <h1 className="text-xl font-bold text-white mb-1">Hesabını oluştur</h1>
-                <p className="text-sm text-gray-400">Program başvuruna başla. Test ücretsizdir. Program ücretlidir ve 1.500 ABD dolarından başlar.</p>
+                <p className="text-sm text-gray-400">Program başvuruna başla. Test ücretsizdir. Program ücretlidir ve aylık 1.500 ABD dolarından başlar.</p>
               </div>
 
               <div className="flex rounded-lg border border-white/[0.08] p-1 gap-1">
@@ -364,7 +364,7 @@ export default function WorkExperienceApplyTRPage() {
               </button>
 
               <p className="text-xs text-center text-white/25">
-                Test ücretsizdir. Davet edilirsen program ücretlidir ve 1.500 ABD dolarından başlar.
+                Test ücretsizdir. Davet edilirsen program ücretlidir ve aylık 1.500 ABD dolarından başlar.
               </p>
             </form>
           )}
