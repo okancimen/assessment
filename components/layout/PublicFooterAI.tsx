@@ -1,5 +1,6 @@
 'use client'
 
+import CookieSettingsButton from '@/components/CookieSettingsButton'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
@@ -65,49 +66,49 @@ const LABELS: Record<Locale, {
   tracks: string; learn: string; account: string; legal: string
   howItWorks: string; blog: string; insights: string; fellowship: string
   signIn: string; applyFree: string
-  privacy: string; terms: string; copyright: string
+  cookies: string; privacy: string; terms: string; copyright: string
 }> = {
   en: {
     tracks: 'Tracks', learn: 'Learn', account: 'Account', legal: 'Legal',
     howItWorks: 'How it works', blog: 'Blog', insights: 'Insights', fellowship: 'Fellowship',
     signIn: 'Sign in', applyFree: 'Apply free',
-    privacy: 'Privacy', terms: 'Terms', copyright: '© 2026 Eduentry. All rights reserved.',
+    cookies: 'Cookie settings', privacy: 'Privacy', terms: 'Terms', copyright: '© 2026 Eduentry. All rights reserved.',
   },
   tr: {
     tracks: 'Alanlar', learn: 'Keşfet', account: 'Hesap', legal: 'Hukuki',
     howItWorks: 'Nasıl çalışır', blog: 'Blog', insights: 'Görüşler', fellowship: 'İş Tecrübesi',
     signIn: 'Giriş yap', applyFree: 'Ücretsiz başvur',
-    privacy: 'Gizlilik', terms: 'Kullanım şartları', copyright: '© 2026 Eduentry. Tüm hakları saklıdır.',
+    cookies: 'Çerez ayarları', privacy: 'Gizlilik', terms: 'Kullanım şartları', copyright: '© 2026 Eduentry. Tüm hakları saklıdır.',
   },
   es: {
     tracks: 'Áreas', learn: 'Explorar', account: 'Cuenta', legal: 'Legal',
     howItWorks: 'Cómo funciona', blog: 'Blog', insights: 'Insights', fellowship: 'Fellowship',
     signIn: 'Iniciar sesión', applyFree: 'Solicitar gratis',
-    privacy: 'Privacidad', terms: 'Términos de uso', copyright: '© 2026 Eduentry. Todos los derechos reservados.',
+    cookies: 'Configurar cookies', privacy: 'Privacidad', terms: 'Términos de uso', copyright: '© 2026 Eduentry. Todos los derechos reservados.',
   },
   fr: {
     tracks: 'Filières', learn: 'Apprendre', account: 'Compte', legal: 'Mentions légales',
     howItWorks: 'Comment ça marche', blog: 'Blog', insights: 'Insights', fellowship: 'Fellowship',
     signIn: 'Se connecter', applyFree: 'Postuler gratuitement',
-    privacy: 'Confidentialité', terms: "Conditions d'utilisation", copyright: '© 2026 Eduentry. Tous droits réservés.',
+    cookies: 'Gérer les cookies', privacy: 'Confidentialité', terms: "Conditions d'utilisation", copyright: '© 2026 Eduentry. Tous droits réservés.',
   },
   ar: {
     tracks: 'المسارات', learn: 'تعلم', account: 'الحساب', legal: 'قانوني',
     howItWorks: 'كيف يعمل', blog: 'المدونة', insights: 'Insights', fellowship: 'Fellowship',
     signIn: 'تسجيل الدخول', applyFree: 'التقديم مجاناً',
-    privacy: 'الخصوصية', terms: 'الشروط والأحكام', copyright: '© 2026 Eduentry. جميع الحقوق محفوظة.',
+    cookies: 'إعدادات ملفات الارتباط', privacy: 'الخصوصية', terms: 'الشروط والأحكام', copyright: '© 2026 Eduentry. جميع الحقوق محفوظة.',
   },
   ru: {
     tracks: 'Направления', learn: 'Узнать больше', account: 'Аккаунт', legal: 'Правовые',
     howItWorks: 'Как это работает', blog: 'Блог', insights: 'Insights', fellowship: 'Fellowship',
     signIn: 'Войти', applyFree: 'Подать заявку',
-    privacy: 'Конфиденциальность', terms: 'Условия использования', copyright: '© 2026 Eduentry. Все права защищены.',
+    cookies: 'Настройки cookie', privacy: 'Конфиденциальность', terms: 'Условия использования', copyright: '© 2026 Eduentry. Все права защищены.',
   },
   zh: {
     tracks: '方向', learn: '了解更多', account: '账户', legal: '法律',
     howItWorks: '工作原理', blog: '博客', insights: '洞察', fellowship: 'Fellowship',
     signIn: '登录', applyFree: '免费申请',
-    privacy: '隐私政策', terms: '使用条款', copyright: '© 2026 Eduentry. 版权所有。',
+    cookies: 'Cookie 设置', privacy: '隐私政策', terms: '使用条款', copyright: '© 2026 Eduentry. 版权所有。',
   },
 }
 
@@ -165,6 +166,7 @@ export default function PublicFooterAI() {
             <p className="font-mono text-[10px] font-semibold text-white/25 uppercase tracking-[0.15em] mb-3">{L.legal}</p>
             <ul className="space-y-2">
               <li><Link href="/privacy" className="text-xs text-white/70 hover:text-white transition-colors">{L.privacy}</Link></li>
+              <li><CookieSettingsButton label={L.cookies} className="text-xs text-white/70 hover:text-white transition-colors" /></li>
               <li><Link href="/terms"   className="text-xs text-white/70 hover:text-white transition-colors">{L.terms}</Link></li>
             </ul>
           </div>

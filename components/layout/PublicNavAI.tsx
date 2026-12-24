@@ -1,5 +1,6 @@
 'use client'
 
+import { useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
@@ -72,6 +73,7 @@ const NAV: Record<Locale, { howItWorks: string; tracks: string; signIn: string; 
   zh: { howItWorks: '工作原理',             tracks: '方向',          signIn: '登录',             applyFree: '免费开始',                   insights: '洞察',        fellowship: 'Fellowship' },
 }
 
+const MENU_LABEL: Record<Locale, string> = { en: 'Menu', tr: 'Menü', es: 'Menú', fr: 'Menu', ar: 'القائمة', ru: 'Меню', zh: '菜单' }
 const HOME: Record<Locale, string>       = { en: '/', tr: '/tr', es: '/es', fr: '/fr', ar: '/ar', ru: '/ru', zh: '/zh' }
 const BLOG: Record<Locale, string>       = { en: 'https://eduentry.com/blog', tr: 'https://eduentry.com/tr/blog', es: 'https://eduentry.com/es/blog', fr: 'https://eduentry.com/fr/blog', ar: 'https://eduentry.com/ar/blog', ru: 'https://eduentry.com/ru/blog', zh: 'https://eduentry.com/zh/blog' }
 const HOW: Record<Locale, string>        = { en: '/#how-it-works', tr: '/tr#how-it-works', es: '/es#how-it-works', fr: '/fr#how-it-works', ar: '/ar#how-it-works', ru: '/ru#how-it-works', zh: '/zh#how-it-works' }
@@ -84,6 +86,11 @@ export default function PublicNavAI() {
   const nav = NAV[locale]
   const tracks = TRACKS[locale]
   const isRTL = locale === 'ar'
+  // Remember the page the menu was opened on, so that going to another page closes it.
+  const [menuPath, setMenuPath] = useState<string | null>(null)
+  const menuOpen = menuPath === pathname
+  const closeMenu = () => setMenuPath(null)
+  const menuLink = 'flex items-center min-h-11 text-[15px] text-white/80 hover:text-white transition-colors'
 
   return (
     <nav className="sticky top-0 z-50 bg-black border-b border-white/[0.07]">
@@ -167,8 +174,41 @@ export default function PublicNavAI() {
             </div>
           </div>
           <LanguagePicker />
+          <button
+            type="button"
+            onClick={() => setMenuPath(menuOpen ? null : pathname)}
+            aria-label={MENU_LABEL[locale]}
+            aria-expanded={menuOpen}
+            aria-controls="ai-mobile-menu"
+            className="md:hidden -me-3 w-11 h-11 flex items-center justify-center text-white/80 hover:text-white"
+          >
+            <svg className="w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" aria-hidden="true">
+              {menuOpen ? <path d="M5 5l10 10M15 5L5 15" /> : <path d="M3 6h14M3 10h14M3 14h14" />}
+            </svg>
+          </button>
         </div>
       </div>
+
+      {menuOpen && (
+        <div
+          id="ai-mobile-menu"
+          dir={isRTL ? 'rtl' : undefined}
+          onKeyDown={(e) => { if (e.key === 'Escape') closeMenu() }}
+          className="md:hidden border-t border-white/[0.07] bg-black px-6 pt-3 pb-6 max-h-[calc(100dvh-2.75rem)] overflow-y-auto"
+        >
+          <p className="text-xs text-white/50 pt-2 pb-1">{nav.tracks}</p>
+          {tracks.map(({ href, label }) => (
+            <Link key={href} href={href} onClick={closeMenu} className={menuLink}>{label}</Link>
+          ))}
+          <div className="border-t border-white/[0.07] my-3" />
+          <Link href={HOW[locale]} onClick={closeMenu} className={menuLink}>{nav.howItWorks}</Link>
+          <Link href={INSIGHTS[locale]} onClick={closeMenu} className={menuLink}>{nav.insights}</Link>
+          <Link href={FELLOWSHIP[locale]} onClick={closeMenu} className={menuLink}>{nav.fellowship}</Link>
+          <a href={BLOG[locale]} className={menuLink}>Blog</a>
+          <div className="border-t border-white/[0.07] my-3" />
+          <Link href="/auth/login" onClick={closeMenu} className={menuLink}>{nav.signIn}</Link>
+        </div>
+      )}
     </nav>
   )
 }

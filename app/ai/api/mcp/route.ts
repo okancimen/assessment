@@ -100,12 +100,12 @@ async function callTool(name: string, args: Record<string, unknown>): Promise<st
       const raw = args.score
       const score = typeof raw === 'number' ? raw : Number(raw)
       if (isNaN(score) || score < 0 || score > 100) {
-        return 'Score must be a number between 0 and 100. Eduentry.ai internship readiness scores are percentages.'
+        return 'Score must be a number between 0 and 100. Eduentry.ai readiness scores run from 0 to 100 and are not percentiles.'
       }
       let band: string, advice: string
       if (score >= 85) {
         band = 'High Readiness'
-        advice = 'Strong preparation across all four phases. Ready to apply for structured internship placements.'
+        advice = 'Strong preparation across all four phases. A good base for internship applications.'
       } else if (score >= 65) {
         band = 'Developing Readiness'
         advice = 'Solid foundation with specific gaps. Review domain knowledge and workplace skills sections before applying.'
@@ -147,7 +147,7 @@ const TOOLS = [
   },
   {
     name: 'explain_readiness_score',
-    description: 'Explain what an Eduentry.ai internship readiness score (0–100) means — performance band, placement readiness, and next steps.',
+    description: 'Explain what an Eduentry.ai internship readiness score (0–100) means — performance band and next steps.',
     inputSchema: {
       type: 'object',
       properties: {

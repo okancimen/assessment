@@ -15,7 +15,7 @@ export default function Image() {
         </div>
 
         <div style={{ fontSize: 58, fontWeight: 800, color: '#ffffff', lineHeight: 1.1, marginBottom: 24, maxWidth: 900, display: 'flex', flexWrap: 'wrap' }}>
-          Get placed in a real internship.
+          Get ready for a real internship.
         </div>
 
         <div style={{ fontSize: 24, color: '#86868b', marginBottom: 48, lineHeight: 1.4, maxWidth: 800, display: 'flex' }}>

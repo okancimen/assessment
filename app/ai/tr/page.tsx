@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import OecdEvidence from '@/components/ai/OecdEvidence'
 import Link from 'next/link'
 import { INTERNSHIP_TRACKS } from '@/types'
 import { BLOG_POSTS_TR } from '@/app/blog/posts-tr'
@@ -19,7 +20,6 @@ export const metadata: Metadata = {
     'iş dünyası stajı lise öğrencisi',
     'veri analitiği stajı lise',
     'dijital pazarlama stajı öğrenci',
-    'staj yerleştirme öğrenci',
     'kariyer hazırlığı değerlendirmesi',
     'iş deneyimi değerlendirme lise',
     'ücretsiz yetenek testi öğrenci',
@@ -149,7 +149,7 @@ const SERVICE_SCHEMA = {
 const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: "Eduentry.ai ile İngiltere'de staja nasıl yerleşilir",
+  name: "Eduentry.ai ile staja hazırlık düzeyi nasıl ölçülür",
   inLanguage: 'tr',
   totalTime: 'PT20M',
   step: [
@@ -194,9 +194,9 @@ export default function TurkishHomePage() {
             </span>
           </div>
           <h1 className="text-5xl sm:text-7xl font-bold tracking-tight mb-6 leading-[1.05]">
-            <span className="text-white">Gerçek bir iş tecrübesi</span>
+            <span className="text-white">Gerçek iş hayatına</span>
             <br />
-            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">edin.</span>
+            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">hazırlan.</span>
           </h1>
           <p className="text-lg sm:text-xl text-white/50 max-w-[43rem] mx-auto mb-10 leading-relaxed">
             Erken atılan her adım, gelecekte seni birkaç adım öne taşır. Peki, sen profesyonel dünyaya adım atmaya ne kadar hazırsın? Lise ve üniversite öğrencileri için tasarlanan 34 soruluk akıllı staj analizi ile tanış! 4 kritik profesyonel kulvardaki yetkinliklerini ölç, sana özel gelişim raporunu al ve iş dünyasına hazır olduğunu şimdiden göster.
@@ -267,13 +267,13 @@ export default function TurkishHomePage() {
       <section id="how-it-works" className="py-24 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// Süreç</p>
-          <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">Üç adımda yerleştirme.</h2>
+          <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">Üç adımda raporun.</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 relative">
             <div className="hidden sm:block absolute top-6 left-[calc(16.7%+1rem)] right-[calc(16.7%+1rem)] h-px bg-gradient-to-r from-[#4F46E5]/40 via-[#7C3AED]/40 to-[#4F46E5]/10" />
             {[
               { n: '01', title: 'Kayıt ol ve başvur',       desc: 'Ücretsiz hesabını oluştur. Kendin, okulun ve alan tercihlerini paylaş.' },
               { n: '02', title: 'Değerlendirmeyi tamamla',  desc: '34 uyarlanabilir soru, dört aşama. İstediğin zaman devam et.' },
-              { n: '03', title: 'Raporunu al',               desc: 'Kişiselleştirilmiş hazırlık raporu ve staj yerleştirme eşleşmen anında hazır.' },
+              { n: '03', title: 'Raporunu al',               desc: 'Kişiselleştirilmiş hazırlık raporun ve alan uyum profilin hazır.' },
             ].map(({ n, title, desc }) => (
               <div key={n} className="relative">
                 <div className="w-12 h-12 rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#4F46E5]/20 to-[#7C3AED]/10 flex items-center justify-center mb-6">
@@ -320,7 +320,7 @@ export default function TurkishHomePage() {
           <div className="grid sm:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-6 leading-tight">Raporun.<br /><span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Anında.</span></h2>
-              <p className="text-white/40 text-sm leading-relaxed mb-8">Son soruyu tamamladığın anda puanlama başlar. Bekleme yok. Saniyeler içinde hesabında hazır.</p>
+              <p className="text-white/40 text-sm leading-relaxed mb-8">Son soruyu tamamladığın anda puanlama başlar. Raporun ardından hesabında görünür.</p>
               <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Değerlendirmeyi başlat
                 <svg className="w-4 h-4 text-[#7C3AED]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
@@ -349,20 +349,7 @@ export default function TurkishHomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// Kanıt</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-12">Erken deneyimin neden önemi var.</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
-              { stat: '5×',  desc: '16 yaşından önce 4+ işveren deneyimi olan öğrencilerin 19 yaşında NEET olma ihtimali 5 kat daha az', source: 'Education and Employers, 2018' },
-              { stat: '83%', desc: "İşverenlerin %83'ü yeni mezunları işe alırken staj deneyimini önemli buluyor", source: 'NACE, 2023' },
-              { stat: '70%', desc: 'Staj deneyimi olan öğrencilerde mezuniyetten önce iş teklifi alma oranı %70 daha yüksek', source: 'NACE, 2020' },
-            ].map(({ stat, desc, source }) => (
-              <div key={stat} className="relative overflow-hidden rounded-2xl border border-white/[0.06] p-8 bg-white/[0.01]">
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#4F46E5]/40 to-transparent" />
-                <div className="font-mono text-5xl font-bold bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent mb-3">{stat}</div>
-                <p className="text-sm text-white/60 leading-snug mb-3">{desc}</p>
-                <p className="font-mono text-[10px] text-white/20">{source}</p>
-              </div>
-            ))}
-          </div>
+          <OecdEvidence locale="tr" />
         </div>
       </section>
 

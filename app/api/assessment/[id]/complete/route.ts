@@ -120,8 +120,8 @@ async function handleInternshipComplete(id: string, supabase: any, assessment: a
   const { data: row } = await supabase
     .from(isUniversity ? 'university_profiles' : 'internship_profiles')
     .select(isUniversity
-      ? 'personal_statement, track_preference, university_name, year_group'
-      : 'personal_statement, track_preferences, admin_assigned_track, school_name, year_group')
+      ? 'track_preference, university_name, year_group'
+      : 'track_preferences, admin_assigned_track, school_name, year_group')
     .eq('assessment_id', id).single()
   const profile = row && (isUniversity
     ? { ...row, school_name: row.university_name, track_preferences: [row.track_preference] }
@@ -151,20 +151,18 @@ async function handleInternshipComplete(id: string, supabase: any, assessment: a
 
   const track = (profile?.admin_assigned_track ?? profile?.track_preferences?.[0] ?? 'general') as InternshipTrack
   const trackLabel = track.replace('_', ' ')
-  const statementContext = profile?.personal_statement ? `\n\nStudent's personal statement:\n"${profile.personal_statement}"` : ''
 
+  // The privacy policy says names, schools and personal statements never go to the AI.
   const summaryPrompt = `You are writing a personalised assessment summary for a ${isUniversity ? 'university' : 'high school'} student's internship application report.
 
-Student: ${child.name}
 Track: ${trackLabel}
-${isUniversity ? 'University' : 'School'}: ${profile?.school_name ?? 'Unknown'}, ${profile?.year_group ?? ''}
 Readiness tier: ${tier}
 Aptitude score: ${aptitudeScore}/100
 Domain knowledge score: ${domainScore}/100
 Workplace skills score: ${softSkillsScore}/100
-Overall score: ${overall}/100${statementContext}
+Overall score: ${overall}/100
 
-Write a warm, encouraging, and professional 2-3 sentence summary appropriate for ${isUniversity ? 'the student' : 'both the student and their parent'} to read. Focus on strengths and potential. Do not mention specific numeric scores — only describe qualities and readiness level. End with one forward-looking sentence about the student's potential.`
+Write a warm, encouraging, and professional 2-3 sentence summary appropriate for ${isUniversity ? 'the student' : 'both the student and their parent'} to read. Focus on strengths and potential. Do not mention specific numeric scores — only describe qualities and readiness level. You do not know the student's name: write "the student", and never use a placeholder. End with one forward-looking sentence about the student's potential.`
 
   let aiSummary = ''
   try {

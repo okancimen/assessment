@@ -68,8 +68,8 @@ function RegisterForm() {
       sessionStorage.setItem('intern_dob', form.date_of_birth)
       sessionStorage.setItem('intern_name', form.full_name)
       void fetch('/api/user/update-location', { method: 'POST' })
-      const qp = new URLSearchParams({ dob: form.date_of_birth, name: form.full_name })
-      router.push(`/internship/apply?${qp.toString()}`)
+      // Personal details stay in sessionStorage: the address is seen by server logs and analytics.
+      router.push('/internship/apply')
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong')
     } finally {
@@ -97,9 +97,8 @@ function RegisterForm() {
       sessionStorage.setItem('intern_name', form.full_name)
       if (form.parent_email) sessionStorage.setItem('intern_parent_email', form.parent_email)
       void fetch('/api/user/update-location', { method: 'POST' })
-      const qp = new URLSearchParams({ dob: form.date_of_birth, name: form.full_name })
-      if (form.parent_email) qp.set('parent_email', form.parent_email)
-      router.push(`/internship/apply?${qp.toString()}`)
+      // Personal details stay in sessionStorage: the address is seen by server logs and analytics.
+      router.push('/internship/apply')
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Registration failed')
     } finally {

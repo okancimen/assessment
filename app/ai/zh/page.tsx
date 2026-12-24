@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import OecdEvidence from '@/components/ai/OecdEvidence'
 import Link from 'next/link'
 import { INTERNSHIP_TRACKS } from '@/types'
 import { BLOG_POSTS_ZH } from '@/app/blog/posts-zh'
@@ -94,8 +95,8 @@ const FAQS = [
   { q: '需要多长时间？',             a: '34道题分四个阶段，约20分钟。评估完全可恢复——你可以随时暂停并在方便时继续。' },
   { q: '应该选哪个方向？',           a: '申请时，你最多可以按优先级排列三个方向偏好。兴趣画像阶段也会帮助识别你最适合的方向——报告中会体现出来。' },
   { q: '何时能收到报告？',           a: '完成后立即获得。一旦完成34道题，AI即刻计算分数，报告在你的账户中立即可查——无需等待。' },
-  { q: '可以在简历中提到这份评估吗？', a: '可以。你的准备报告包含可量化的分数和按方向细分的技能概览，可以直接在求职申请中提及。许多学生将其写入求职信和面试材料。' },
-  { q: '必须在英国才能参加吗？',      a: '评估对所有14至18岁的学生开放。实习目前在英国进行，因此实际参与需要能够在英国工作——但评估和报告向所有人开放。' },
+  { q: '可以在简历中提到这份评估吗？', a: '可以。你的准备报告包含可量化的分数和按方向细分的技能概览，可以直接在求职申请中提及。这是我们自有测试给出的0至100分，并非官方证书。' },
+  { q: '必须在英国才能参加吗？',      a: '不必。无论身在何处，14至18岁的学生都可以参加评估并获得报告。Eduentry不安排实习：你需要自行向雇主申请，工作许可规定因国家而异。' },
 ]
 
 const internshipPosts = BLOG_POSTS_ZH.slice(0, 3)
@@ -150,15 +151,15 @@ const SERVICE_SCHEMA = {
 const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: '如何通过Eduentry.ai获得实习机会',
-  description: '面向14至18岁高中生的34道题免费自适应评估。从注册到实习分配，共四步。',
+  name: '如何通过Eduentry.ai了解自己的实习准备度',
+  description: '面向14至18岁高中生的34道题免费自适应评估。从注册到获得报告，共四步。',
   inLanguage: 'zh',
   totalTime: 'PT20M',
   step: [
     { '@type': 'HowToStep', position: 1, name: '创建账户', text: '不到一分钟即可免费创建Eduentry.ai账户——无需填写付款信息。' },
     { '@type': 'HowToStep', position: 2, name: '提交申请', text: '告诉我们你是谁、你就读的学校，以及你对科技、商业、数据分析或数字营销的偏好方向。' },
     { '@type': 'HowToStep', position: 3, name: '完成评估', text: '34道自适应题目分四个阶段：综合能力、专业知识、职场技能和兴趣画像。约20分钟，随时可恢复。' },
-    { '@type': 'HowToStep', position: 4, name: '获取报告', text: '获得AI生成的个性化准备报告，包含你的准备度评级、各阶段详情和实习匹配结果。' },
+    { '@type': 'HowToStep', position: 4, name: '获取报告', text: '获得AI生成的个性化准备报告，包含你的准备度评级、各阶段详情和方向适配分析。' },
   ],
 }
 
@@ -200,9 +201,9 @@ export default function ChineseHomePage() {
           </div>
 
           <h1 className="text-5xl sm:text-7xl font-bold tracking-tight mb-6 leading-[1.05]">
-            <span className="text-white">获得真实的</span>
+            <span className="text-white">为真实的</span>
             <br />
-            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">职场经验。</span>
+            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">职场做好准备。</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-white/50 max-w-xl mx-auto mb-10 leading-relaxed">
@@ -310,14 +311,14 @@ export default function ChineseHomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// 流程</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">
-            三步完成申请。
+            三步获得报告。
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 relative">
             <div className="hidden sm:block absolute top-6 left-[calc(16.7%+1rem)] right-[calc(16.7%+1rem)] h-px bg-gradient-to-r from-[#4F46E5]/40 via-[#7C3AED]/40 to-[#4F46E5]/10" />
             {[
               { n: '01', title: '注册并申请', desc: '创建免费账户。告诉我们你的情况、学校和方向偏好。' },
               { n: '02', title: '完成评估',   desc: '34道自适应题分四个阶段。随时可暂停恢复——没有时间压力。' },
-              { n: '03', title: '获取报告',   desc: 'AI撰写的准备报告，含评分、洞察和实习匹配结果。' },
+              { n: '03', title: '获取报告',   desc: 'AI撰写的准备报告，含评分、洞察和方向适配分析。' },
             ].map(({ n, title, desc }) => (
               <div key={n} className="relative">
                 <div className="w-12 h-12 rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#4F46E5]/20 to-[#7C3AED]/10 flex items-center justify-center mb-6">
@@ -376,7 +377,7 @@ export default function ChineseHomePage() {
                 <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">即刻生成。</span>
               </h2>
               <p className="text-white/40 text-sm leading-relaxed mb-8">
-                完成最后一道题的瞬间，AI评分立即运行。无需等待，无需邮件。完整报告在几秒内出现在你的账户中。
+                完成最后一道题的瞬间，AI评分立即运行。随后完整报告会出现在你的账户中。
               </p>
               <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 开始评估
@@ -410,20 +411,7 @@ export default function ChineseHomePage() {
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-12">
             为什么早起步很重要。
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
-              { stat: '5×',  desc: '在16岁前有4次以上雇主接触经历的学生，19岁时成为NEET的可能性低5倍', source: 'Education and Employers, 2018' },
-              { stat: '83%', desc: '的雇主表示实习经验在招聘应届毕业生时很重要', source: 'NACE, 2023' },
-              { stat: '70%', desc: '有实习经验的学生在毕业前获得工作邀约的比率更高', source: 'NACE, 2020' },
-            ].map(({ stat, desc, source }) => (
-              <div key={stat} className="relative overflow-hidden rounded-2xl border border-white/[0.06] p-8 bg-white/[0.01]">
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#4F46E5]/40 to-transparent" />
-                <div className="font-mono text-5xl font-bold bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent mb-3">{stat}</div>
-                <p className="text-sm text-white/60 leading-snug mb-3">{desc}</p>
-                <p className="font-mono text-[10px] text-white/20">{source}</p>
-              </div>
-            ))}
-          </div>
+          <OecdEvidence locale="zh" />
         </div>
       </section>
 
@@ -501,7 +489,7 @@ export default function ChineseHomePage() {
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">完全免费。</span>
           </h2>
           <p className="text-white/40 mb-10 text-lg">
-            34道题。20分钟。个性化AI报告，迈向真实职场经验的第一步。
+            34道题。20分钟。一份个性化AI报告，让你在申请实习前清楚需要提升哪些方面。
           </p>
           <Link
             href="/apply"

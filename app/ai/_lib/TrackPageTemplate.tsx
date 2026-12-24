@@ -52,6 +52,18 @@ const LOCALE_SLUGS: Record<Locale, Record<TrackId, string>> = {
   },
 }
 
+// Facts about the test itself, the same for every track.
+const FACT_LABELS: Record<Locale, [string, string, string, string]> = {
+  tr: ['soru', 'aşama', 'dakika', 'öğrenciler için ücretsiz'],
+  es: ['preguntas', 'fases', 'minutos', 'gratis para estudiantes'],
+  fr: ['questions', 'phases', 'minutes', 'gratuit pour les lycéens'],
+  ar: ['سؤالاً', 'مراحل', 'دقيقة', 'مجاني للطلاب'],
+  zh: ['道题', '个阶段', '分钟', '学生免费'],
+  ru: ['вопроса', 'этапа', 'минут', 'бесплатно для учеников'],
+}
+const testFacts = (locale: Locale) =>
+  ['34', '4', '~20', '£0'].map((stat, i) => ({ stat, label: FACT_LABELS[locale][i] }))
+
 export default function TrackPageTemplate({ track, locale }: Props) {
   const d = TRACK_I18N[locale][track]
   const BASE_URL = 'https://eduentry.ai'
@@ -116,7 +128,6 @@ export default function TrackPageTemplate({ track, locale }: Props) {
     educationalCredentialAwarded: {
       '@type': 'EducationalOccupationalCredential',
       name: PROGRAM_NAMES[track].credential,
-      credentialCategory: 'certificate',
     },
     occupationalCategory: PROGRAM_NAMES[track].occupation,
     timeToComplete: 'PT20M',
@@ -191,7 +202,7 @@ export default function TrackPageTemplate({ track, locale }: Props) {
       {/* Stats strip */}
       <section className="py-16 px-6 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
-          {d.stats.map(({ stat, label }) => (
+          {testFacts(locale).map(({ stat, label }) => (
             <div key={stat}>
               <div className="text-4xl font-bold text-white mb-2">{stat}</div>
               <div className="text-white/40 text-sm leading-snug">{label}</div>
@@ -233,11 +244,10 @@ export default function TrackPageTemplate({ track, locale }: Props) {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {d.roles.list.map(({ title, skills, salary }) => (
+            {d.roles.list.map(({ title, skills }) => (
               <div key={title} className="bg-[#0a0a0a] rounded-2xl p-6 border border-white/[0.08]">
                 <h3 className="font-bold text-white mb-2">{title}</h3>
-                <p className="text-sm text-white/50 leading-relaxed mb-4">{skills}</p>
-                <div className="text-sm font-semibold text-[#818CF8]">{salary}</div>
+                <p className="text-sm text-white/50 leading-relaxed">{skills}</p>
               </div>
             ))}
           </div>

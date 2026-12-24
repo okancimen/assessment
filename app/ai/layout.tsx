@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: '%s | Eduentry.ai',
   },
   description:
-    'Free AI-powered internship readiness assessment for high school students aged 14+. Measure aptitude, domain knowledge, and workplace skills. Get placed in a real internship.',
+    'Free AI-powered internship readiness assessment for high school students aged 14+. Measure aptitude, domain knowledge, and workplace skills. Get a personalised report.',
   keywords: [
     'internship readiness assessment',
     'free internship test students',
@@ -23,7 +23,6 @@ export const metadata: Metadata = {
     'digital marketing internship',
     'year 10 11 12 13 internship',
     'university admissions work experience',
-    'student internship placement',
     'career readiness assessment',
   ],
   authors: [{ name: 'Eduentry' }],
@@ -38,7 +37,7 @@ export const metadata: Metadata = {
     siteName: 'Eduentry.ai',
     title: 'Eduentry.ai — Internship Readiness Assessment',
     description:
-      'Free AI-powered internship readiness assessment for high school students. Get placed in Tech, Business, Data Analytics, or Digital Marketing.',
+      'Free AI-powered internship readiness assessment for high school students. Tracks in Tech, Business, Data Analytics and Digital Marketing.',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai — Internship Readiness Assessment' }],
   },
   twitter: {
@@ -72,8 +71,8 @@ const SCHEMA = {
         'High school work experience',
         'Student career development',
         'Aptitude testing for students',
-        'Technology internship placement',
-        'Business internship placement',
+        'Technology internships',
+        'Business internships',
         'Data analytics internship',
         'Digital marketing internship',
         'University application work experience',

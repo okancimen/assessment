@@ -64,13 +64,13 @@ const HIGH_SCHOOL_POSTS = [
 const FELLOWSHIP_POSTS = [
   {
     slug: 'oecd-teenage-work-experience-career-outcomes',
-    title: 'OECD Araştırması: Erken İş Deneyiminin Kariyer Sonuçları Üzerindeki Gizli Gücü',
-    desc: 'OECD verilerinin onlarca yılı, 20 yaşından önce yapılandırılmış iş deneyimi edinen öğrencilerin uzun vadeli kazanç ve kariyer yolu hakkında ne söylüyor.',
+    title: 'OECD Kariyer Verileri Program Başvuruna Ne Anlam Katıyor?',
+    desc: 'OECD, erken iş deneyimi ile yetişkinlikteki iş sonuçları arasında ne buldu ve araştırma neyi söylemiyor?',
   },
   {
     slug: 'pisa-2025-work-experience-student-readiness',
-    title: 'PISA 2025: Notlar Neden Düşüyor ve Eksik Cevap Neden İş Deneyimi?',
-    desc: 'Küresel akademik performans düşüyor. Veriler, sınıf öğreniminin tek başına kapatamadiği yapısal bir açığa işaret ediyor.',
+    title: 'PISA 2025: Sonuçlar Öğrenciler İçin Ne Anlama Geliyor?',
+    desc: 'PISA 2025 okuma ve matematikte ne buldu ve bu becerileri nasıl çalışabilirsin?',
   },
   {
     slug: 'how-to-find-internship-as-student',
@@ -79,8 +79,8 @@ const FELLOWSHIP_POSTS = [
   },
   {
     slug: 'oecd-teenage-part-time-work-benefits',
-    title: 'Kariyer İçin 3 Aylık Programın Yarı Zamanlı İşten Neden Daha İyi Olduğu',
-    desc: 'OECD araştırması yapılandırılmış ve yapılandırılmamış iş deneyimini ayırt ediyor. Kariyer sonuçlarındaki fark büyük.',
+    title: '3 Aylık Program mı, Yarı Zamanlı İş mi? Nasıl Seçersin?',
+    desc: 'Her birinin ne sunduğu, maliyeti ve nasıl karar vereceğin.',
   },
 ]
 

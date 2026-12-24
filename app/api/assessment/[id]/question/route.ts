@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { cookies } from 'next/headers'
 import { generateQuestion } from '@/lib/claude/questions'
 import { pickFirstQuestion } from '@/lib/assessment/first-question'
+import { pickInternshipFirstQuestion } from '@/lib/assessment/internship-first-questions'
 import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { generateInternshipQuestion } from '@/lib/claude/internship-questions'
 import { estimateTheta, thetaToStandardized } from '@/lib/assessment/adaptive'
@@ -258,6 +259,35 @@ async function handleInternshipQuestion(id: string, supabase: any, assessment: a
     return NextResponse.json({ subject_break: true, next_subject: nextSubject, track })
   }
 
+  // After a refresh, show the same question again. A second question for this slot
+  // would be refused by the database, and the student's answer would not be recorded.
+  const { data: existingEntry } = await supabase
+    .from('assessment_questions')
+    .select('question_id, questions(*)')
+    .eq('assessment_id', id)
+    .eq('subject', currentSubject)
+    .eq('question_order', session.question_index)
+    .is('selected_answer', null)
+    .maybeSingle()
+
+  if (existingEntry?.questions) {
+    if (assessment.status === 'pending') {
+      await supabase.from('assessments')
+        .update({ status: 'in_progress', started_at: new Date().toISOString() }).eq('id', id)
+    }
+    const { correct_answer: _ca, ...safeExisting } = existingEntry.questions
+    void _ca
+    return NextResponse.json({
+      question: safeExisting,
+      session: {
+        current_subject: currentSubject, subject_index: session.subject_index,
+        question_index: session.question_index, difficulty_level: session.difficulty_level,
+        completed_subjects: session.completed_subjects ?? [],
+      },
+      track,
+    })
+  }
+
   const prefetch = session.prefetched_question
   if (prefetch?.subject === currentSubject && prefetch?.difficulty === session.difficulty_level) {
     await recordQuestion(supabase, assessment, session, prefetch.question.id, true)
@@ -286,7 +316,9 @@ async function handleInternshipQuestion(id: string, supabase: any, assessment: a
         .map((q: any) => (q.questions.options as { text: string }[]).map((o) => o.text))
     : []
 
-  const questionData = await generateInternshipQuestion(currentSubject, track, session.difficulty_level, usedTexts, usedInterestOptions, isUniversity)
+  const isFirst = session.subject_index === 0 && session.question_index === 0
+  const questionData = (isFirst ? pickInternshipFirstQuestion(session.difficulty_level, isUniversity) : null)
+    ?? await generateInternshipQuestion(currentSubject, track, session.difficulty_level, usedTexts, usedInterestOptions, isUniversity)
 
   const { data: question, error: qError } = await supabase.from('questions').insert({
     subject: currentSubject, topic: questionData.topic, difficulty: questionData.difficulty,

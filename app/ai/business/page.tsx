@@ -14,7 +14,7 @@ const TRACK_URL = `${BASE_URL}/business`
 export const metadata: Metadata = {
   title: 'Business Internship Assessment — Get Your Business Readiness Report',
   description:
-    'Free AI-powered assessment for students aged 14–18 pursuing business internships in the UK. Tests market analysis, financial literacy, business case reasoning, and strategy. Get placed in a real business internship.',
+    'Free AI-powered assessment for students aged 14–18 pursuing business internships in the UK. Tests market analysis, financial literacy, business case reasoning, and strategy.',
   keywords: [
     'business internship high school students UK',
     'business internship assessment year 12',
@@ -50,12 +50,12 @@ const OTHER_TRACKS = [
 ]
 
 const ROLES = [
-  { title: 'Business Analyst', skills: 'Requirements gathering, process mapping, stakeholder communication, Excel modelling', salary: '£28k–£42k' },
-  { title: 'Junior Financial Analyst', skills: 'Financial modelling, variance analysis, forecasting, reporting', salary: '£30k–£48k' },
-  { title: 'Operations Coordinator', skills: 'Logistics, supplier management, process optimisation, scheduling', salary: '£24k–£35k' },
-  { title: 'Strategy & Planning Analyst', skills: 'Market research, competitive analysis, scenario planning, presentations', salary: '£32k–£50k' },
-  { title: 'HR Administrator', skills: 'Recruitment coordination, employee relations, policy compliance, HRIS systems', salary: '£22k–£32k' },
-  { title: 'Management Consultant Analyst', skills: 'Problem structuring, client communication, data synthesis, slide decks', salary: '£38k–£60k' },
+  { title: 'Business Analyst', skills: 'Requirements gathering, process mapping, stakeholder communication, Excel modelling' },
+  { title: 'Junior Financial Analyst', skills: 'Financial modelling, variance analysis, forecasting, reporting' },
+  { title: 'Operations Coordinator', skills: 'Logistics, supplier management, process optimisation, scheduling' },
+  { title: 'Strategy & Planning Analyst', skills: 'Market research, competitive analysis, scenario planning, presentations' },
+  { title: 'HR Administrator', skills: 'Recruitment coordination, employee relations, policy compliance, HRIS systems' },
+  { title: 'Management Consultant Analyst', skills: 'Problem structuring, client communication, data synthesis, slide decks' },
 ]
 
 const DOMAIN_TOPICS = [
@@ -74,11 +74,11 @@ const DOMAIN_TOPICS = [
 const FAQS = [
   {
     q: 'Do I need business or economics A-levels to take the Business track?',
-    a: 'Not at all. The Business domain is built around commercial awareness and reasoning — skills you develop through reading the news, understanding how companies work, and thinking about decisions analytically. A-level economics helps, but students without it regularly score in the top tier.',
+    a: 'Not at all. The Business domain is built around commercial awareness and reasoning — skills you develop through reading the news, understanding how companies work, and thinking about decisions analytically. A-level economics helps, but you do not need it.',
   },
   {
     q: 'What kinds of companies offer business internships to students aged 14–18?',
-    a: 'All FTSE 100 companies run formal work experience programmes, and most have dedicated student pathways. Beyond those, law firms, consulting practices, banks, insurance companies, retailers, and SMEs across every sector place students via structured schemes. Eduentry matches you to employers aligned with your assessment performance.',
+    a: 'Some large employers run work experience or insight programmes for school students, and many small local firms take students on if asked. Dates, minimum ages and locations change every year, so check each employer’s own careers page. Eduentry does not arrange internships: you apply to the employer directly.',
   },
   {
     q: 'How does commercial awareness factor into the assessment?',
@@ -86,7 +86,7 @@ const FAQS = [
   },
   {
     q: 'Can I use my Eduentry report for a finance or law firm application?',
-    a: 'Yes. Spring insight programmes and work experience weeks at major finance and law firms increasingly ask for evidence of assessed readiness. Your Eduentry report provides a credible third-party measurement of your aptitude and domain knowledge, supplementing your personal statement.',
+    a: 'You can use it as supporting information. It gives you something specific to talk about: your score in each section and what you did to improve. It is a result from our own test, not an official qualification, and we do not know of any university or employer that requires it. Treat it as preparation, alongside your grades, projects and experience.',
   },
   {
     q: 'How is the Business track different from the Data Analytics track?',
@@ -145,7 +145,6 @@ export default function BusinessTrackPage() {
     educationalCredentialAwarded: {
       '@type': 'EducationalOccupationalCredential',
       name: 'Business Internship Readiness Report',
-      credentialCategory: 'certificate',
     },
     occupationalCategory: 'Business',
     timeToComplete: 'PT20M',
@@ -185,7 +184,7 @@ export default function BusinessTrackPage() {
           </h1>
 
           <p className="text-xl text-white/50 leading-relaxed max-w-2xl mb-10">
-            Business management is the most popular degree subject in the UK — which means competition for internships is fierce. Our assessment measures the commercial awareness and analytical thinking that sets strong candidates apart, and gives you a credible report to prove it.
+            Our free 34-question assessment covers market analysis, financial literacy and strategy. You get scores from 0 to 100 and a personalised report to help you prepare your applications.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
@@ -219,10 +218,10 @@ export default function BusinessTrackPage() {
       <section className="py-16 px-6 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
           {[
-            { stat: '68%', label: 'of employers rate work experience as their top hiring factor (CBI)' },
-            { stat: '100%', label: 'of FTSE 100 companies run formal student programmes' },
-            { stat: '85k', label: 'business degrees awarded in the UK each year — most of any subject' },
-            { stat: '£38k', label: 'average business analyst starting salary in London' },
+            { stat: '34', label: 'questions' },
+            { stat: '4', label: 'phases' },
+            { stat: '~20', label: 'minutes' },
+            { stat: '£0', label: 'free for students' },
           ].map(({ stat, label }) => (
             <div key={stat}>
               <div className="text-4xl font-bold text-white mb-2">{stat}</div>
@@ -269,16 +268,15 @@ export default function BusinessTrackPage() {
               Where a Business internship leads.
             </h2>
             <p className="text-xl text-white/50 max-w-2xl leading-relaxed">
-              A business internship early in your academic career signals commercial maturity. These are the roles our top Business track candidates go on to pursue.
+              Examples of jobs in this field and the skills they use. Eduentry does not arrange internships or jobs.
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {ROLES.map(({ title, skills, salary }) => (
+            {ROLES.map(({ title, skills }) => (
               <div key={title} className="bg-[#0a0a0a] rounded-2xl p-6 border border-white/[0.08]">
                 <h3 className="font-bold text-white mb-2">{title}</h3>
                 <p className="text-sm text-white/50 leading-relaxed mb-4">{skills}</p>
-                <div className="text-sm font-semibold text-[#A78BFA]">{salary}</div>
               </div>
             ))}
           </div>
@@ -309,7 +307,7 @@ export default function BusinessTrackPage() {
             {[
               {
                 title: 'The current affairs reader',
-                body: 'You read the Financial Times, BBC Business, or The Economist and find yourself thinking about why companies make the decisions they do. You already have commercial intuition — this assessment gives it a credible, verified score.',
+                body: 'You read the Financial Times, BBC Business, or The Economist and find yourself thinking about why companies make the decisions they do. This assessment shows where you are strong and what to work on.',
               },
               {
                 title: 'The Economics or Business studies student',
@@ -317,7 +315,7 @@ export default function BusinessTrackPage() {
               },
               {
                 title: 'The entrepreneurial student',
-                body: "You've run a school enterprise, sold something online, or organised events. You understand what it means to deliver results. This assessment gives that practical experience a measurable score that employers can act on.",
+                body: "You've run a school enterprise, sold something online, or organised events. You understand what it means to deliver results. This assessment shows where you are strong and what to work on.",
               },
             ].map(({ title, body }) => (
               <div key={title} className="border-t-2 border-[#7C3AED] pt-6">
@@ -336,7 +334,7 @@ export default function BusinessTrackPage() {
             All 34 questions, broken down.
           </h2>
           <p className="text-xl text-white/50 mb-12 max-w-2xl leading-relaxed">
-            Our adaptive engine adjusts question difficulty in real time. The result is a report that accurately reflects your ceiling — not just your average.
+            Our adaptive engine adjusts question difficulty in real time. Your report shows your score in each phase.
           </p>
 
           <div className="overflow-x-auto">
@@ -489,7 +487,7 @@ export default function BusinessTrackPage() {
             Your business internship starts here.
           </h2>
           <p className="text-xl text-white/50 mb-10 max-w-xl mx-auto leading-relaxed">
-            Free 34-question assessment. AI readiness report. Real placement opportunities. No CV required to start.
+            Free 34-question assessment. AI readiness report. No CV required to start.
           </p>
           <CtaLink
             href="/apply"

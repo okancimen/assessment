@@ -14,7 +14,7 @@ const TRACK_URL = `${BASE_URL}/digital-marketing`
 export const metadata: Metadata = {
   title: 'Digital Marketing Internship Assessment — Get Your Marketing Readiness Report',
   description:
-    'Free AI-powered assessment for students aged 14–18 pursuing digital marketing internships in the UK. Tests SEO, social media strategy, content marketing, analytics, and campaign planning. Get placed in a real marketing internship.',
+    'Free AI-powered assessment for students aged 14–18 pursuing digital marketing internships in the UK. Tests SEO, social media strategy, content marketing, analytics, and campaign planning.',
   keywords: [
     'digital marketing internship students UK',
     'social media internship high school',
@@ -50,12 +50,12 @@ const OTHER_TRACKS = [
 ]
 
 const ROLES = [
-  { title: 'Social Media Manager', skills: 'Platform strategy, content scheduling, community management, paid social, analytics', salary: '£25k–£42k' },
-  { title: 'Content Creator / Writer', skills: 'SEO copywriting, blog strategy, email newsletters, video scripts, brand voice', salary: '£22k–£38k' },
-  { title: 'SEO Analyst', skills: 'Keyword research, on-page optimisation, technical SEO, link building, GA4/GSC', salary: '£26k–£45k' },
-  { title: 'Digital Marketing Executive', skills: 'Multi-channel campaigns, performance tracking, A/B testing, CRM integration', salary: '£24k–£38k' },
-  { title: 'PPC / Paid Media Analyst', skills: 'Google Ads, Meta Ads, audience targeting, bidding strategy, ROAS optimisation', salary: '£28k–£48k' },
-  { title: 'Email Marketing Coordinator', skills: 'Segmentation, automated flows, A/B testing subject lines, deliverability, Klaviyo', salary: '£24k–£36k' },
+  { title: 'Social Media Manager', skills: 'Platform strategy, content scheduling, community management, paid social, analytics' },
+  { title: 'Content Creator / Writer', skills: 'SEO copywriting, blog strategy, email newsletters, video scripts, brand voice' },
+  { title: 'SEO Analyst', skills: 'Keyword research, on-page optimisation, technical SEO, link building, GA4/GSC' },
+  { title: 'Digital Marketing Executive', skills: 'Multi-channel campaigns, performance tracking, A/B testing, CRM integration' },
+  { title: 'PPC / Paid Media Analyst', skills: 'Google Ads, Meta Ads, audience targeting, bidding strategy, ROAS optimisation' },
+  { title: 'Email Marketing Coordinator', skills: 'Segmentation, automated flows, A/B testing subject lines, deliverability, Klaviyo' },
 ]
 
 const DOMAIN_TOPICS = [
@@ -78,7 +78,7 @@ const FAQS = [
   },
   {
     q: 'What types of companies offer digital marketing internships to students?',
-    a: 'Almost every business now has digital marketing needs — e-commerce brands, agencies, SaaS companies, retailers, charities, and local businesses all run student work experience. Digital marketing agencies often take on students for defined project weeks, which gives you exposure across multiple client industries simultaneously.',
+    a: 'Some large employers run work experience or insight programmes for school students, and many small local firms take students on if asked. Dates, minimum ages and locations change every year, so check each employer’s own careers page. Eduentry does not arrange internships: you apply to the employer directly.',
   },
   {
     q: "How does the assessment test SEO if I haven't used Google Search Console?",
@@ -86,7 +86,7 @@ const FAQS = [
   },
   {
     q: 'Will my readiness report help me get into a marketing degree or apprenticeship?',
-    a: 'Both. Marketing and media degrees increasingly value demonstrated digital literacy over predicted grades alone. Degree apprenticeships at agencies and in-house marketing teams specifically look for candidates who can show applied commercial awareness — your Eduentry report provides exactly that evidence.',
+    a: 'You can use it as supporting information. It gives you something specific to talk about: your score in each section and what you did to improve. It is a result from our own test, not an official qualification, and we do not know of any university or employer that requires it. Treat it as preparation, alongside your grades, projects and experience.',
   },
   {
     q: 'Is Digital Marketing the right track if I enjoy writing and creativity?',
@@ -145,7 +145,6 @@ export default function DigitalMarketingTrackPage() {
     educationalCredentialAwarded: {
       '@type': 'EducationalOccupationalCredential',
       name: 'Digital Marketing Internship Readiness Report',
-      credentialCategory: 'certificate',
     },
     occupationalCategory: 'Digital Marketing',
     timeToComplete: 'PT20M',
@@ -185,7 +184,7 @@ export default function DigitalMarketingTrackPage() {
           </h1>
 
           <p className="text-xl text-white/50 leading-relaxed max-w-2xl mb-10">
-            UK digital ad spend hit £29.6 billion in 2023 — and every pound of it needs people who understand channels, audiences, and measurement. Our free assessment proves you&apos;re one of them, with a report employers can act on before they&apos;ve even met you.
+            Our free 34-question assessment covers SEO, social media, content and campaign analysis. You get scores from 0 to 100 and a personalised report to help you prepare your applications.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
@@ -219,10 +218,10 @@ export default function DigitalMarketingTrackPage() {
       <section className="py-16 px-6 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
           {[
-            { stat: '£29.6B', label: 'UK digital ad spend in 2023 (IAB)' },
-            { stat: '32%', label: 'growth in digital marketing roles 2021–2024' },
-            { stat: '77%', label: 'of marketing hirers struggle to find digitally-skilled candidates' },
-            { stat: 'Top 5', label: 'fastest-growing job titles: Social Media Manager (LinkedIn UK)' },
+            { stat: '34', label: 'questions' },
+            { stat: '4', label: 'phases' },
+            { stat: '~20', label: 'minutes' },
+            { stat: '£0', label: 'free for students' },
           ].map(({ stat, label }) => (
             <div key={stat}>
               <div className="text-4xl font-bold text-white mb-2">{stat}</div>
@@ -269,16 +268,15 @@ export default function DigitalMarketingTrackPage() {
               Where a Digital Marketing internship leads.
             </h2>
             <p className="text-xl text-white/50 max-w-2xl leading-relaxed">
-              Digital marketing is a broad field with clear specialisation paths. Start with an internship that exposes you to multiple channels — then double down on the one you&apos;re best at.
+              Examples of jobs in this field and the skills they use. Eduentry does not arrange internships or jobs.
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {ROLES.map(({ title, skills, salary }) => (
+            {ROLES.map(({ title, skills }) => (
               <div key={title} className="bg-[#0a0a0a] rounded-2xl p-6 border border-white/[0.08]">
                 <h3 className="font-bold text-white mb-2">{title}</h3>
                 <p className="text-sm text-white/50 leading-relaxed mb-4">{skills}</p>
-                <div className="text-sm font-semibold text-[#A78BFA]">{salary}</div>
               </div>
             ))}
           </div>
@@ -309,7 +307,7 @@ export default function DigitalMarketingTrackPage() {
             {[
               {
                 title: 'The content-first creator',
-                body: "You've built a YouTube channel, run a TikTok account, written a blog, or created content for a school or community project. You understand intuitively what makes people stop and engage. This assessment gives that creative instinct a commercial score.",
+                body: "You've built a YouTube channel, run a TikTok account, written a blog, or created content for a school or community project. You understand intuitively what makes people stop and engage. This assessment shows where you are strong and what to work on.",
               },
               {
                 title: 'The analytically-minded marketer',
@@ -336,7 +334,7 @@ export default function DigitalMarketingTrackPage() {
             All 34 questions, broken down.
           </h2>
           <p className="text-xl text-white/50 mb-12 max-w-2xl leading-relaxed">
-            Adaptive difficulty means the assessment calibrates to your level in real time — so your readiness report reflects genuine performance, not luck.
+            Adaptive difficulty means the assessment calibrates to your level in real time — so your readiness report reflects your own level.
           </p>
 
           <div className="overflow-x-auto">
@@ -489,7 +487,7 @@ export default function DigitalMarketingTrackPage() {
             Your digital marketing internship starts here.
           </h2>
           <p className="text-xl text-white/50 mb-10 max-w-xl mx-auto leading-relaxed">
-            Free 34-question assessment. AI readiness report. Real placement opportunities. No CV required to start.
+            Free 34-question assessment. AI readiness report. No CV required to start.
           </p>
           <CtaLink
             href="/apply"

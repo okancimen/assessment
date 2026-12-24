@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import OecdEvidence from '@/components/ai/OecdEvidence'
 import Image from 'next/image'
 import { INTERNSHIP_TRACKS, INTERNSHIP_TRACK_LABELS, INTERNSHIP_TRACK_DESCRIPTIONS } from '@/types'
 import { BLOG_POSTS } from '@/app/blog/posts'
@@ -25,7 +26,6 @@ export const metadata: Metadata = {
     'career readiness assessment year 9 10 11 12 13',
     'UCAS work experience personal statement',
     'free aptitude test students UK',
-    'high school internship placement UK',
     'adaptive assessment students career',
     'summer internship school leavers UK',
   ],
@@ -86,8 +86,8 @@ const FAQS = [
   { q: 'How long does it take?',               a: 'Around 20 minutes across 34 questions in four phases. The assessment is fully resumable — you can stop and continue later.' },
   { q: 'What track should I choose?',          a: 'You rank up to three track preferences when you apply. The Interest Profile phase also helps identify where you fit best — your report reflects this.' },
   { q: 'When do I get my readiness report?',   a: 'Immediately after you finish. Once you complete all 34 questions, the AI scoring runs instantly and your report is ready in your account — no waiting.' },
-  { q: 'Can I use my assessment in my CV?',    a: 'Yes. Your readiness report includes a measurable score and a skill breakdown by track that you can reference directly in applications. Many of our students carry it into personal statements and job interviews.' },
-  { q: 'Do I need to be a UK resident?',       a: 'The assessment is open to any student aged 14–18. Internship placements are currently UK-based, so you will need to be able to work in the UK for the placement itself — but the assessment and report are available to everyone.' },
+  { q: 'Can I use my assessment in my CV?',    a: 'Yes. Your readiness report includes a measurable score and a skill breakdown by track that you can reference directly in applications. It is a 0–100 score from our own test, not an official qualification.' },
+  { q: 'Do I need to be a UK resident?',       a: 'No. The assessment and report are open to any student aged 14–18, wherever you live. Eduentry does not arrange internships: you apply to employers yourself, and work-permission rules depend on the country.' },
 ]
 
 const internshipPosts = BLOG_POSTS
@@ -146,14 +146,14 @@ const SERVICE_SCHEMA = {
 const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'How to get placed in a UK internship with Eduentry.ai',
-  description: 'Free 34-question adaptive assessment for high school students aged 14–18. Three steps from registration to internship placement match.',
+  name: 'How to check your internship readiness with Eduentry.ai',
+  description: 'Free 34-question adaptive assessment for high school students aged 14–18. Three steps from registration to your readiness report.',
   inLanguage: 'en-GB',
   totalTime: 'PT20M',
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Register & apply', text: 'Create your free Eduentry.ai account and tell us about yourself, your school year, and your track preferences across Technology, Business, Data Analytics, or Digital Marketing.' },
     { '@type': 'HowToStep', position: 2, name: 'Take the assessment', text: '34 adaptive questions across four phases: General Aptitude, Domain Knowledge, Workplace Skills, and Interest Profile. Takes approximately 20 minutes. Resume any time.' },
-    { '@type': 'HowToStep', position: 3, name: 'Get your report', text: 'Receive an AI-written personalised readiness report with a readiness tier, phase-by-phase breakdown, and internship placement match.' },
+    { '@type': 'HowToStep', position: 3, name: 'Get your report', text: 'Receive an AI-written personalised readiness report with a readiness tier, phase-by-phase breakdown, and track fit profile.' },
   ],
 }
 
@@ -198,13 +198,13 @@ export default function AIHomePage() {
 
           {/* Heading */}
           <h1 className="text-5xl sm:text-7xl font-bold tracking-tight mb-6 leading-[1.05]">
-            <span className="text-white">Get placed in a</span>
+            <span className="text-white">Get ready for</span>
             <br />
-            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">real work life.</span>
+            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">real work.</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-white/50 max-w-[43rem] mx-auto mb-10 leading-relaxed">
-            A free 34-question adaptive assessment for high school and university students. Measure your aptitude, domain knowledge, and workplace skills across 4 professional areas — and get placed in a real internship.
+            A free 34-question adaptive assessment for high school and university students. Measure your aptitude, domain knowledge, and workplace skills across 4 professional areas, and get a report you can use when you apply for internships.
           </p>
 
           {/* CTAs */}
@@ -315,7 +315,7 @@ export default function AIHomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// Process</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">
-            Three steps to placement.
+            Three steps to your report.
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 relative">
             {/* Connector line (desktop) */}
@@ -323,7 +323,7 @@ export default function AIHomePage() {
             {[
               { n: '01', title: 'Register & apply',    desc: 'Create your free account. Tell us about yourself, your school year, and track preferences.' },
               { n: '02', title: 'Take the assessment', desc: '34 adaptive questions across four phases. Resume any time — no time pressure.' },
-              { n: '03', title: 'Get your report',     desc: 'AI-written readiness report with scores, insights, and your internship placement match.' },
+              { n: '03', title: 'Get your report',     desc: 'AI-written readiness report with scores, insights, and your track fit.' },
             ].map(({ n, title, desc }) => (
               <div key={n} className="relative">
                 <div className="w-12 h-12 rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#4F46E5]/20 to-[#7C3AED]/10 flex items-center justify-center mb-6">
@@ -382,7 +382,7 @@ export default function AIHomePage() {
                 <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Instant.</span>
               </h2>
               <p className="text-white/40 text-sm leading-relaxed mb-8">
-                The moment you finish your final question, the AI scoring runs. No waiting. No email. Your full report is live in your account within seconds.
+                The moment you finish your final question, the AI scoring runs. Your full report then appears in your account.
               </p>
               <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Start the assessment
@@ -416,20 +416,7 @@ export default function AIHomePage() {
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-12">
             Why early experience matters.
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
-              { stat: '5×', desc: 'less likely to be NEET at 19 for students with 4+ employer encounters before age 16', source: 'Education and Employers, 2018' },
-              { stat: '83%', desc: 'of employers say internship experience is important when hiring new graduates', source: 'NACE, 2023' },
-              { stat: '70%', desc: 'higher job offer rate before graduation for students with internship experience', source: 'NACE, 2020' },
-            ].map(({ stat, desc, source }) => (
-              <div key={stat} className="relative overflow-hidden rounded-2xl border border-white/[0.06] p-8 bg-white/[0.01]">
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#4F46E5]/40 to-transparent" />
-                <div className="font-mono text-5xl font-bold bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent mb-3">{stat}</div>
-                <p className="text-sm text-white/60 leading-snug mb-3">{desc}</p>
-                <p className="font-mono text-[10px] text-white/20">{source}</p>
-              </div>
-            ))}
-          </div>
+          <OecdEvidence locale="en" />
         </div>
       </section>
 
@@ -507,7 +494,7 @@ export default function AIHomePage() {
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">It&apos;s free.</span>
           </h2>
           <p className="text-white/40 mb-10 text-lg">
-            34 questions. 20 minutes. A personalised AI report and your first step toward a real internship.
+            34 questions. 20 minutes. A personalised AI report and a clear idea of what to work on before you apply for internships.
           </p>
           <Link
             href="/apply"

@@ -21,14 +21,14 @@ export async function POST(
 
     const { data: assessment } = await db
       .from('assessments')
-      .select('*, children(parent_id, student_user_id, name)')
+      .select('*, children(parent_id, student_user_id)')
       .eq('id', id)
       .in('assessment_type', ['internship', 'internship_university'])
       .single()
 
     if (!assessment) return NextResponse.json({ error: 'Not found' }, { status: 404 })
 
-    const child = assessment.children as { parent_id: string; student_user_id: string | null; name: string }
+    const child = assessment.children as { parent_id: string; student_user_id: string | null }
     if (!adminMode && child.parent_id !== user.id && child.student_user_id !== user.id) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
@@ -62,10 +62,9 @@ export async function POST(
 
     const prompt = `You are writing personalised phase insight cards for a ${assessment.assessment_type === 'internship_university' ? 'university' : 'high school'} student's internship assessment report.
 
-Student: ${child.name}
 Overall readiness tier: ${scores.tier ?? 'Developing'}
 
-For each phase below, write exactly 2-3 bullet points: 1-2 strength observations and exactly 1 growth area. Keep each bullet under 20 words. Tone: encouraging, honest, professional. Suitable for both student and parent.
+For each phase below, write exactly 2-3 bullet points: 1-2 strength observations and exactly 1 growth area. Keep each bullet under 20 words. Tone: encouraging, honest, professional. Suitable for both student and parent. You do not know the student's name, so do not use a name or a placeholder.
 
 Phases:
 - ${INTERNSHIP_PHASE_LABELS.aptitude}: score ${scores.aptitude ?? 0}/100

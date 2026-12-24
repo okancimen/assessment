@@ -1,3 +1,4 @@
+import CookieSettingsButton from '@/components/CookieSettingsButton'
 import Link from 'next/link'
 import Logo from '@/components/ui/Logo'
 import PublicFooterTR from './PublicFooterTR'
@@ -78,6 +79,7 @@ export default function PublicFooter({ locale }: { locale?: string }) {
               <p className="text-xs font-semibold text-[#1d1d1f] mb-3">Legal</p>
               <ul className="space-y-2.5">
                 <li><Link href="/privacy" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Privacy</Link></li>
+                <li><CookieSettingsButton label="Cookie settings" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors" /></li>
                 <li><Link href="/terms" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Terms</Link></li>
               </ul>
             </div>

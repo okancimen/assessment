@@ -184,7 +184,7 @@ export default function WorkExperiencePage() {
 
           {/* Trust bar */}
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
-            <span className="text-xs text-white/30 uppercase tracking-widest font-mono">Trusted by</span>
+            <span className="text-xs text-white/30 uppercase tracking-widest font-mono">Run by</span>
             <a href="https://mgnnetworks.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:opacity-100 opacity-80 transition-opacity cursor-pointer group">
               <Image src="/logos/magenta-networks.png" alt="Magenta Networks" width={28} height={28} className="rounded-sm opacity-90" style={{ filter: 'drop-shadow(0 0 4px rgba(255,255,255,0.1))' }} />
               <span className="text-sm text-white/60 font-medium group-hover:text-white/90 group-hover:underline transition-colors">Magenta Networks</span>
@@ -304,13 +304,13 @@ export default function WorkExperiencePage() {
                   </div>
                   <h3 className="text-xl font-bold text-white mb-2">20-Minute Adaptive AI Test</h3>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    Evaluates hard skills and soft skills using a 2PL Item Response Theory model. Four phases: General Aptitude, Domain Knowledge, Soft Skills (SJT), and Interest Profile.
+                    Questions adapt to your answers. Four phases: General Aptitude, Domain Knowledge, Soft Skills (SJT), and Interest Profile.
                   </p>
-                  <p className="mt-3 text-xs text-white/40">Free · No sign-in required to start</p>
+                  <p className="mt-3 text-xs text-white/40">Free · You need an account so we can save your answers</p>
                 </div>
                 <div className="hidden sm:flex sm:w-1/2 items-start justify-start sm:pl-10 pt-1">
                   <div className="rounded-xl px-4 py-2 text-xs font-mono border border-[#A78BFA]/20 bg-[#A78BFA]/[0.06] text-[#A78BFA]">
-                    Instant AI Employability Report (PDF)
+                    AI readiness report in your account
                   </div>
                 </div>
               </div>
@@ -381,22 +381,22 @@ export default function WorkExperiencePage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">FURTHER READING</p>
-            <h2 className="text-3xl font-bold text-white">Research Behind the Fellowship</h2>
-            <p className="mt-4 text-gray-400 max-w-xl mx-auto text-sm">Evidence and guides on why real work experience matters — and how to make the most of it.</p>
+            <h2 className="text-3xl font-bold text-white">Further Reading on Work Experience</h2>
+            <p className="mt-4 text-gray-400 max-w-xl mx-auto text-sm">General research and guides about work experience. These studies did not look at this programme.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-5">
             {[
               {
                 title: 'OECD Research: The Hidden Power of Teenage Work Experience on Career Outcomes',
-                desc: 'What decades of OECD data say about the long-term earnings and career trajectory of students who gained structured work experience before 20.',
+                desc: 'What the OECD found about early experience of work and adult job outcomes, and what the research does not say.',
                 href: 'https://eduentry.com/blog/oecd-teenage-work-experience-career-outcomes',
                 tag: 'Research',
                 color: '#A78BFA',
               },
               {
                 title: 'PISA 2025 Says Grades Are Falling — Here\'s Why Work Experience Is the Missing Answer',
-                desc: 'Global academic performance is declining. The data points to a structural gap that classroom learning alone cannot close.',
+                desc: 'What PISA 2025 found in reading and maths, and what it means for students.',
                 href: 'https://eduentry.com/blog/pisa-2025-work-experience-student-readiness',
                 tag: 'Data',
                 color: '#60A5FA',

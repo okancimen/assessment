@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
-import { getInternshipSubjects, InternshipTrack } from '@/types'
+import { getInternshipSubjects, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
 import { sendInternshipConfirmationEmail, sendParentLinkNotificationEmail } from '@/lib/email'
 import { createAdminClient } from '@/lib/supabase/admin'
 
@@ -27,6 +27,14 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 })
     }
 
+    if (!Array.isArray(track_preferences) || !track_preferences.every((t) => INTERNSHIP_TRACKS.includes(t))) {
+      return NextResponse.json({ error: 'Invalid track' }, { status: 400 })
+    }
+    // The CV is a path in the private bucket, and must be in the applicant's own folder.
+    if (cv_url && !(typeof cv_url === 'string' && cv_url.startsWith(`${user.id}/`) && !cv_url.includes('..'))) {
+      return NextResponse.json({ error: 'Invalid CV' }, { status: 400 })
+    }
+
     // Calculate age for GDPR consent check
     const age = Math.floor(
       (Date.now() - new Date(date_of_birth).getTime()) / (365.25 * 24 * 60 * 60 * 1000)
@@ -37,21 +45,35 @@ export async function POST(request: NextRequest) {
 
     const primaryTrack = track_preferences[0] as InternshipTrack
 
-    // Determine if user is a parent or a student self-registering
-    // Check if this user already has a parent profile (children records)
-    const { data: existingChildren } = await supabase
+    // Database rules only let a parent write these rows, but a student invited by a parent
+    // applies too. Every record used below is looked up by, or created for, the signed-in user.
+    const db = createAdminClient()
+
+    // A student who applied before has a record linked to their own login. Look for it first:
+    // without a linked parent, that record also names the student as parent_id.
+    // A student can have a second record from the university fellowship, so take the oldest.
+    const { data: ownRecords, error: ownError } = await db
+      .from('children')
+      .select('id, parent_id')
+      .eq('student_user_id', user.id)
+      .order('created_at', { ascending: true })
+    if (ownError) return NextResponse.json({ error: ownError.message }, { status: 500 })
+    const existingSelf = ownRecords?.find((c) => c.parent_id !== null) ?? null
+
+    // Otherwise, a user who already has children is a parent applying for a child
+    const { data: existingChildren } = await db
       .from('children')
       .select('id')
       .eq('parent_id', user.id)
       .limit(1)
 
-    const isParentAccount = (existingChildren?.length ?? 0) > 0
+    const isParentAccount = !existingSelf && (existingChildren?.length ?? 0) > 0
 
     let childId: string
 
     if (isParentAccount) {
       // Parent is creating the application on behalf of child
-      const { data: child, error: childError } = await supabase
+      const { data: child, error: childError } = await db
         .from('children')
         .insert({ parent_id: user.id, name: full_name, date_of_birth })
         .select()
@@ -60,20 +82,13 @@ export async function POST(request: NextRequest) {
       childId = child.id
     } else {
       // Student self-registering — create or find children record linked to their own account
-      const { data: existingSelf } = await supabase
-        .from('children')
-        .select('id')
-        .eq('student_user_id', user.id)
-        .maybeSingle()
-
       if (existingSelf) {
         childId = existingSelf.id
       } else {
         // Try to link to parent if parent_email provided
         let parentId: string | null = null
         if (parent_email) {
-          const adminClient = createAdminClient()
-          const { data: parentUsers } = await adminClient.auth.admin.listUsers()
+          const { data: parentUsers } = await db.auth.admin.listUsers()
           const parentUser = parentUsers?.users?.find((u) => u.email === parent_email)
           if (parentUser) {
             parentId = parentUser.id
@@ -83,7 +98,7 @@ export async function POST(request: NextRequest) {
         }
 
         if (parentId) {
-          const { data: child, error: childError } = await supabase
+          const { data: child, error: childError } = await db
             .from('children')
             .insert({
               parent_id: parentId,
@@ -98,7 +113,7 @@ export async function POST(request: NextRequest) {
           childId = child.id
         } else {
           // Standalone student — create with own ID as parent placeholder
-          const { data: child, error: childError } = await supabase
+          const { data: child, error: childError } = await db
             .from('children')
             .insert({
               parent_id: user.id,
@@ -116,7 +131,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Check for existing active internship assessment for this child
-    const { data: existing } = await supabase
+    const { data: existing } = await db
       .from('assessments')
       .select('id, status, retake_unlocked')
       .eq('child_id', childId)
@@ -130,7 +145,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Create assessment
-    const { data: assessment, error: assessmentError } = await supabase
+    const { data: assessment, error: assessmentError } = await db
       .from('assessments')
       .insert({ child_id: childId, status: 'pending', assessment_type: 'internship' })
       .select()
@@ -140,7 +155,7 @@ export async function POST(request: NextRequest) {
 
     // Create assessment session
     const subjects = getInternshipSubjects(primaryTrack)
-    await supabase.from('assessment_sessions').insert({
+    await db.from('assessment_sessions').insert({
       assessment_id: assessment.id,
       current_subject: subjects[0],
       subject_index: 0,
@@ -151,7 +166,7 @@ export async function POST(request: NextRequest) {
     })
 
     // Create internship profile
-    const { error: profileError } = await supabase.from('internship_profiles').insert({
+    const { error: profileError } = await db.from('internship_profiles').insert({
       assessment_id: assessment.id,
       child_id: childId,
       school_name,

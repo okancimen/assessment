@@ -1,3 +1,4 @@
+import CookieSettingsButton from '@/components/CookieSettingsButton'
 import Link from 'next/link'
 import Logo from '@/components/ui/Logo'
 
@@ -64,6 +65,7 @@ export default function PublicFooterFR() {
               <p className="text-xs font-semibold text-[#1d1d1f] mb-3">Mentions légales</p>
               <ul className="space-y-2.5">
                 <li><Link href="/privacy" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Confidentialité</Link></li>
+                <li><CookieSettingsButton label="Gérer les cookies" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors" /></li>
                 <li><Link href="/terms" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Conditions</Link></li>
               </ul>
             </div>

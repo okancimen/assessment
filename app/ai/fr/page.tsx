@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import OecdEvidence from '@/components/ai/OecdEvidence'
 import Link from 'next/link'
 import { INTERNSHIP_TRACKS } from '@/types'
 import { BLOG_POSTS_FR } from '@/app/blog/posts-fr'
@@ -96,8 +97,8 @@ const FAQS = [
   { q: 'Combien de temps cela prend-il ?',           a: "34 questions en quatre phases, environ 20 minutes. L'évaluation est entièrement reprenablee — vous pouvez la mettre en pause et la reprendre à tout moment." },
   { q: 'Quel domaine dois-je choisir ?',             a: "Lors de la candidature, vous pouvez classer jusqu'à trois préférences de domaine. La phase Profil d'intérêts aide aussi à identifier où vous vous épanouissez le mieux — le rapport le reflète." },
   { q: 'Quand est-ce que je reçois mon rapport ?',   a: 'Immédiatement après avoir terminé. Une fois les 34 questions complétées, le score IA est calculé instantanément et le rapport est disponible dans votre compte — sans attente.' },
-  { q: "Puis-je mentionner l'évaluation dans mon CV ?", a: "Oui. Votre rapport de préparation comprend un score mesurable et un bilan de compétences par domaine que vous pouvez mentionner directement dans vos candidatures. De nombreux lycéens l'incluent dans leurs lettres de motivation et entretiens." },
-  { q: 'Dois-je résider au Royaume-Uni ?',           a: "L'évaluation est ouverte à tout lycéen de 14 à 18 ans. Les stages sont actuellement au Royaume-Uni, vous devrez donc pouvoir y travailler pour le placement lui-même — mais l'évaluation et le rapport sont disponibles partout." },
+  { q: "Puis-je mentionner l'évaluation dans mon CV ?", a: "Oui. Votre rapport de préparation comprend un score mesurable et un bilan de compétences par domaine que vous pouvez mentionner directement dans vos candidatures. C'est un score de 0 à 100 issu de notre propre test, pas un diplôme officiel." },
+  { q: 'Dois-je résider au Royaume-Uni ?',           a: "Non. L'évaluation et le rapport sont ouverts à tout lycéen de 14 à 18 ans, où qu'il habite. Eduentry n'organise pas de stages : vous candidatez vous-même auprès des entreprises, et les règles d'autorisation de travail dépendent du pays." },
 ]
 
 const internshipPosts = BLOG_POSTS_FR.slice(0, 3)
@@ -152,15 +153,15 @@ const SERVICE_SCHEMA = {
 const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'Comment obtenir un stage avec Eduentry.ai',
-  description: "Évaluation adaptative gratuite de 34 questions pour lycéens de 14 à 18 ans. Quatre étapes de l'inscription à l'attribution du stage.",
+  name: 'Comment évaluer votre préparation au stage avec Eduentry.ai',
+  description: "Évaluation adaptative gratuite de 34 questions pour lycéens de 14 à 18 ans. Quatre étapes de l'inscription à votre rapport.",
   inLanguage: 'fr',
   totalTime: 'PT20M',
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Créez votre compte', text: "Créez votre compte Eduentry.ai gratuit en moins d'une minute — sans données de paiement." },
     { '@type': 'HowToStep', position: 2, name: 'Candidatez', text: 'Dites-nous qui vous êtes, votre lycée et vos préférences de domaine parmi Technologie, Entreprise, Analyse de données ou Marketing digital.' },
     { '@type': 'HowToStep', position: 3, name: "Complétez l'évaluation", text: "34 questions adaptatives en quatre phases : Aptitude générale, Connaissances du domaine, Compétences professionnelles et Profil d'intérêts. Environ 20 minutes. Reprenez quand vous voulez." },
-    { '@type': 'HowToStep', position: 4, name: 'Recevez votre rapport', text: "Obtenez votre rapport de préparation personnalisé rédigé par IA avec votre niveau de préparation, le détail par phase et l'attribution de stage." },
+    { '@type': 'HowToStep', position: 4, name: 'Recevez votre rapport', text: "Obtenez votre rapport de préparation personnalisé rédigé par IA avec votre niveau de préparation, le détail par phase et votre profil par domaine." },
   ],
 }
 
@@ -202,7 +203,7 @@ export default function FrenchHomePage() {
           </div>
 
           <h1 className="text-5xl sm:text-7xl font-bold tracking-tight mb-6 leading-[1.05]">
-            <span className="text-white">Décroche une</span>
+            <span className="text-white">Prépare-toi à une</span>
             <br />
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">expérience réelle.</span>
           </h1>
@@ -315,14 +316,14 @@ export default function FrenchHomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// Processus</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">
-            Trois étapes pour y arriver.
+            Trois étapes jusqu&apos;à votre rapport.
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 relative">
             <div className="hidden sm:block absolute top-6 left-[calc(16.7%+1rem)] right-[calc(16.7%+1rem)] h-px bg-gradient-to-r from-[#4F46E5]/40 via-[#7C3AED]/40 to-[#4F46E5]/10" />
             {[
               { n: '01', title: 'Inscrivez-vous et postulez',  desc: 'Créez votre compte gratuit. Dites-nous qui vous êtes, votre lycée et vos préférences de domaine.' },
               { n: '02', title: "Passez l'évaluation",         desc: '34 questions adaptatives en quatre phases. Reprenez à tout moment — sans pression de temps.' },
-              { n: '03', title: 'Obtenez votre rapport',       desc: 'Rapport de préparation rédigé par IA avec scores, insights et attribution de stage.' },
+              { n: '03', title: 'Obtenez votre rapport',       desc: 'Rapport de préparation rédigé par IA avec scores, insights et profil par domaine.' },
             ].map(({ n, title, desc }) => (
               <div key={n} className="relative">
                 <div className="w-12 h-12 rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#4F46E5]/20 to-[#7C3AED]/10 flex items-center justify-center mb-6">
@@ -381,7 +382,7 @@ export default function FrenchHomePage() {
                 <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Immédiat.</span>
               </h2>
               <p className="text-white/40 text-sm leading-relaxed mb-8">
-                Dès que vous terminez votre dernière question, le score IA se calcule. Sans attente. Sans email. Votre rapport complet est disponible dans votre compte en quelques secondes.
+                Dès que vous terminez votre dernière question, le score IA se calcule. Votre rapport complet apparaît ensuite dans votre compte.
               </p>
               <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Commencer l&apos;évaluation
@@ -415,20 +416,7 @@ export default function FrenchHomePage() {
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-12">
             Pourquoi l&apos;expérience précoce compte.
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
-              { stat: '5×',  desc: 'moins de risques d\'être NEET à 19 ans pour les lycéens ayant eu 4+ expériences professionnelles avant 16 ans', source: 'Education and Employers, 2018' },
-              { stat: '83%', desc: 'des employeurs jugent l\'expérience en stage importante lors du recrutement de jeunes diplômés', source: 'NACE, 2023' },
-              { stat: '70%', desc: 'taux d\'offres d\'emploi avant l\'obtention du diplôme plus élevé pour les étudiants ayant fait des stages', source: 'NACE, 2020' },
-            ].map(({ stat, desc, source }) => (
-              <div key={stat} className="relative overflow-hidden rounded-2xl border border-white/[0.06] p-8 bg-white/[0.01]">
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#4F46E5]/40 to-transparent" />
-                <div className="font-mono text-5xl font-bold bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent mb-3">{stat}</div>
-                <p className="text-sm text-white/60 leading-snug mb-3">{desc}</p>
-                <p className="font-mono text-[10px] text-white/20">{source}</p>
-              </div>
-            ))}
-          </div>
+          <OecdEvidence locale="fr" />
         </div>
       </section>
 
@@ -506,7 +494,7 @@ export default function FrenchHomePage() {
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">C&apos;est gratuit.</span>
           </h2>
           <p className="text-white/40 mb-10 text-lg">
-            34 questions. 20 minutes. Un rapport IA personnalisé et votre premier pas vers un stage réel.
+            34 questions. 20 minutes. Un rapport IA personnalisé et une idée claire de ce qu&apos;il faut travailler avant de candidater.
           </p>
           <Link
             href="/apply"

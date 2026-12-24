@@ -14,7 +14,7 @@ const TRACK_URL = `${BASE_URL}/data-analytics`
 export const metadata: Metadata = {
   title: 'Data Analytics Internship Assessment — Get Your Data Readiness Report',
   description:
-    'Free AI-powered assessment for students aged 14–18 pursuing data analytics internships in the UK. Tests chart reading, statistics, spreadsheet logic, SQL basics, and data storytelling. Get placed in a real data internship.',
+    'Free AI-powered assessment for students aged 14–18 pursuing data analytics internships in the UK. Tests chart reading, statistics, spreadsheet logic, SQL basics, and data storytelling.',
   keywords: [
     'data analytics internship students UK',
     'data science internship high school',
@@ -50,12 +50,12 @@ const OTHER_TRACKS = [
 ]
 
 const ROLES = [
-  { title: 'Junior Data Analyst', skills: 'SQL, Excel, Python basics, data cleaning, dashboard creation, stakeholder reporting', salary: '£28k–£45k' },
-  { title: 'Business Intelligence Analyst', skills: 'Power BI, Tableau, data modelling, KPI tracking, executive dashboards', salary: '£32k–£52k' },
-  { title: 'Market Research Analyst', skills: 'Survey design, data collection, segmentation, competitive benchmarking', salary: '£26k–£40k' },
-  { title: 'Reporting Analyst', skills: 'Automated reporting, Excel/Google Sheets, data reconciliation, SLA tracking', salary: '£24k–£38k' },
-  { title: 'Data Quality Analyst', skills: 'Data validation, anomaly detection, master data management, documentation', salary: '£26k–£42k' },
-  { title: 'Graduate Data Scientist (pathway)', skills: 'Statistical modelling, Python/R, ML pipelines, experimentation design', salary: '£40k–£70k' },
+  { title: 'Junior Data Analyst', skills: 'SQL, Excel, Python basics, data cleaning, dashboard creation, stakeholder reporting' },
+  { title: 'Business Intelligence Analyst', skills: 'Power BI, Tableau, data modelling, KPI tracking, executive dashboards' },
+  { title: 'Market Research Analyst', skills: 'Survey design, data collection, segmentation, competitive benchmarking' },
+  { title: 'Reporting Analyst', skills: 'Automated reporting, Excel/Google Sheets, data reconciliation, SLA tracking' },
+  { title: 'Data Quality Analyst', skills: 'Data validation, anomaly detection, master data management, documentation' },
+  { title: 'Graduate Data Scientist (pathway)', skills: 'Statistical modelling, Python/R, ML pipelines, experimentation design' },
 ]
 
 const DOMAIN_TOPICS = [
@@ -78,7 +78,7 @@ const FAQS = [
   },
   {
     q: 'What companies hire student data interns in the UK?',
-    a: 'Data roles exist across every sector — retailers like Tesco and ASOS, banks like HSBC and Barclays, NHS trusts, HMRC, and technology companies all run data internship programmes for students. Many SMEs also take on student data interns for project-based work. The shortage of data-literate candidates means even a high school student with proven skills stands out.',
+    a: 'Some large employers run work experience or insight programmes for school students, and many small local firms take students on if asked. Dates, minimum ages and locations change every year, so check each employer’s own careers page. Eduentry does not arrange internships: you apply to the employer directly.',
   },
   {
     q: 'How is data analytics different from just using Excel?',
@@ -86,7 +86,7 @@ const FAQS = [
   },
   {
     q: 'Will the readiness report help me get into a Data Science or Statistics degree?',
-    a: 'Mathematics, Statistics, and Data Science programmes increasingly look for evidence of analytical thinking beyond exam results. A verified assessment score demonstrating strong data reasoning and statistical inference skills gives your UCAS application a concrete evidence point to reference.',
+    a: 'You can use it as supporting information. It gives you something specific to talk about: your score in each section and what you did to improve. It is a result from our own test, not an official qualification, and we do not know of any university or employer that requires it. Treat it as preparation, alongside your grades, projects and experience.',
   },
   {
     q: 'What is the difference between the Data Analytics and Technology tracks?',
@@ -145,7 +145,6 @@ export default function DataAnalyticsTrackPage() {
     educationalCredentialAwarded: {
       '@type': 'EducationalOccupationalCredential',
       name: 'Data Analytics Internship Readiness Report',
-      credentialCategory: 'certificate',
     },
     occupationalCategory: 'Data Analytics',
     timeToComplete: 'PT20M',
@@ -185,7 +184,7 @@ export default function DataAnalyticsTrackPage() {
           </h1>
 
           <p className="text-xl text-white/50 leading-relaxed max-w-2xl mb-10">
-            Data analyst roles grew 40% in the UK between 2022 and 2024 — yet 82% of companies say they can&apos;t find candidates with the right skills. Our free assessment measures your data literacy, statistical reasoning, and insight communication, and produces a report employers can act on.
+            Our free 34-question assessment covers chart reading, statistics and SQL basics. You get scores from 0 to 100 and a personalised report to help you prepare your applications.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
@@ -219,10 +218,10 @@ export default function DataAnalyticsTrackPage() {
       <section className="py-16 px-6 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
           {[
-            { stat: '40%', label: 'growth in data analyst roles in the UK 2022–2024' },
-            { stat: '2.7M', label: 'data jobs expected in the UK by 2028' },
-            { stat: '82%', label: 'of companies struggle to find data-literate candidates' },
-            { stat: '£55k', label: 'average senior data analyst salary in London' },
+            { stat: '34', label: 'questions' },
+            { stat: '4', label: 'phases' },
+            { stat: '~20', label: 'minutes' },
+            { stat: '£0', label: 'free for students' },
           ].map(({ stat, label }) => (
             <div key={stat}>
               <div className="text-4xl font-bold text-white mb-2">{stat}</div>
@@ -269,16 +268,15 @@ export default function DataAnalyticsTrackPage() {
               Where a Data Analytics internship leads.
             </h2>
             <p className="text-xl text-white/50 max-w-2xl leading-relaxed">
-              Data literacy is the most transferable skill in the modern economy. These are the roles our top Data Analytics track candidates pursue — across sectors, not just tech.
+              Examples of jobs in this field and the skills they use. Eduentry does not arrange internships or jobs.
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {ROLES.map(({ title, skills, salary }) => (
+            {ROLES.map(({ title, skills }) => (
               <div key={title} className="bg-[#0a0a0a] rounded-2xl p-6 border border-white/[0.08]">
                 <h3 className="font-bold text-white mb-2">{title}</h3>
                 <p className="text-sm text-white/50 leading-relaxed mb-4">{skills}</p>
-                <div className="text-sm font-semibold text-[#818CF8]">{salary}</div>
               </div>
             ))}
           </div>
@@ -302,18 +300,18 @@ export default function DataAnalyticsTrackPage() {
             Who the Data Analytics track is for.
           </h2>
           <p className="text-xl text-white/50 mb-14 max-w-2xl leading-relaxed">
-            You don&apos;t need to be a mathematician — you need to be someone who asks &quot;what does this data actually tell us?&quot; If that&apos;s your natural instinct, this track is your competitive advantage.
+            You don&apos;t need to be a mathematician — you need to be someone who asks &quot;what does this data actually tell us?&quot; If that&apos;s your natural instinct, this track is for you.
           </p>
 
           <div className="grid sm:grid-cols-3 gap-6">
             {[
               {
                 title: 'The numbers-curious student',
-                body: "You naturally look for patterns in information. You've used Excel beyond the basics, you notice when a statistic in an article doesn't add up, and you find yourself asking \"how do they know that?\" This assessment validates that instinct with a verified score.",
+                body: "You naturally look for patterns in information. You've used Excel beyond the basics, you notice when a statistic in an article doesn't add up, and you find yourself asking \"how do they know that?\" This assessment shows where you are strong and what to work on.",
               },
               {
                 title: 'The Maths or Science student',
-                body: "You're strong in Maths, Statistics, Physics, or Biology and you're looking for a career path that applies those skills in a business context. Data analytics is that bridge — and employers are actively looking for analytical students with real-world exposure.",
+                body: "You're strong in Maths, Statistics, Physics, or Biology and you're looking for a career path that applies those skills in a business context. Data analytics is that bridge.",
               },
               {
                 title: 'The spreadsheet power user',
@@ -489,7 +487,7 @@ export default function DataAnalyticsTrackPage() {
             Your data internship starts here.
           </h2>
           <p className="text-xl text-white/50 mb-10 max-w-xl mx-auto leading-relaxed">
-            Free 34-question assessment. AI readiness report. Real placement opportunities. No CV required to start.
+            Free 34-question assessment. AI readiness report. No CV required to start.
           </p>
           <CtaLink
             href="/apply"

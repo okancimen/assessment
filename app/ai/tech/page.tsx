@@ -14,7 +14,7 @@ const TRACK_URL = `${BASE_URL}/tech`
 export const metadata: Metadata = {
   title: 'Technology Internship Assessment — Get Your Tech Readiness Report',
   description:
-    'Free AI-powered assessment for students aged 14–18 pursuing tech internships in the UK. Tests coding logic, algorithms, cybersecurity, UX, and software skills. Get placed in a real technology internship.',
+    'Free AI-powered assessment for students aged 14–18 pursuing tech internships in the UK. Tests coding logic, algorithms, cybersecurity, UX, and software skills.',
   keywords: [
     'tech internship assessment UK',
     'technology internship high school students',
@@ -50,12 +50,12 @@ const OTHER_TRACKS = [
 ]
 
 const ROLES = [
-  { title: 'Junior Software Developer', skills: 'Python, JavaScript, version control, code review', salary: '£28k–£45k' },
-  { title: 'IT Support Analyst', skills: 'Troubleshooting, networking, ticketing systems, end-user support', salary: '£22k–£32k' },
-  { title: 'Cybersecurity Analyst', skills: 'Threat detection, SIEM tools, vulnerability scanning, incident response', salary: '£35k–£60k' },
-  { title: 'UX / UI Designer', skills: 'Figma, user research, wireframing, accessibility, design systems', salary: '£30k–£55k' },
-  { title: 'Data Engineer', skills: 'SQL, ETL pipelines, cloud infrastructure, data modelling', salary: '£40k–£70k' },
-  { title: 'QA / Test Engineer', skills: 'Test automation, bug reporting, Selenium, regression testing', salary: '£28k–£48k' },
+  { title: 'Junior Software Developer', skills: 'Python, JavaScript, version control, code review' },
+  { title: 'IT Support Analyst', skills: 'Troubleshooting, networking, ticketing systems, end-user support' },
+  { title: 'Cybersecurity Analyst', skills: 'Threat detection, SIEM tools, vulnerability scanning, incident response' },
+  { title: 'UX / UI Designer', skills: 'Figma, user research, wireframing, accessibility, design systems' },
+  { title: 'Data Engineer', skills: 'SQL, ETL pipelines, cloud infrastructure, data modelling' },
+  { title: 'QA / Test Engineer', skills: 'Test automation, bug reporting, Selenium, regression testing' },
 ]
 
 const DOMAIN_TOPICS = [
@@ -74,11 +74,11 @@ const DOMAIN_TOPICS = [
 const FAQS = [
   {
     q: 'Do I need to know how to code to take the Technology track?',
-    a: 'No — the assessment tests computational thinking and logical reasoning, not programming syntax. Students with no coding experience regularly score in the top tier. That said, if you have written any code before, the domain questions will feel more familiar.',
+    a: 'No — the assessment tests computational thinking and logical reasoning, not programming syntax. You can do well without any coding experience. If you have written any code before, the domain questions will feel more familiar.',
   },
   {
     q: 'What types of tech companies offer internships to students aged 14–18?',
-    a: 'Thousands of UK companies run structured work experience and internship schemes for secondary school students — from global firms like Google, Microsoft, and Amazon through to funded schemes run by local tech start-ups and scale-ups. Many specifically seek students with assessment data to back their application.',
+    a: 'Some large employers run work experience or insight programmes for school students, and many small local firms take students on if asked. Dates, minimum ages and locations change every year, so check each employer’s own careers page. Eduentry does not arrange internships: you apply to the employer directly.',
   },
   {
     q: 'How does the Technology domain section compare to GCSE Computer Science?',
@@ -86,11 +86,11 @@ const FAQS = [
   },
   {
     q: 'Will my Eduentry readiness report help with a university CS application?',
-    a: 'Evidence of structured work experience and measurable skills is increasingly valued by CS admissions teams, especially at post-92 and Russell Group universities. Your readiness report gives you a concrete artefact to reference in personal statements and interviews.',
+    a: 'You can use it as supporting information. It gives you something specific to talk about: your score in each section and what you did to improve. It is a result from our own test, not an official qualification, and we do not know of any university or employer that requires it. Treat it as preparation, alongside your grades, projects and experience.',
   },
   {
     q: 'Can I retake the assessment if I want a better score?',
-    a: 'Each account receives one full assessment. This ensures your report reflects genuine performance — which is what employers value. If you are not ready, our blog has targeted preparation guides for the Technology track.',
+    a: 'Each account receives one full assessment. If you are not ready, our blog has targeted preparation guides for the Technology track.',
   },
 ]
 
@@ -145,7 +145,6 @@ export default function TechTrackPage() {
     educationalCredentialAwarded: {
       '@type': 'EducationalOccupationalCredential',
       name: 'Technology Internship Readiness Report',
-      credentialCategory: 'certificate',
     },
     occupationalCategory: 'Technology',
     timeToComplete: 'PT20M',
@@ -185,7 +184,7 @@ export default function TechTrackPage() {
           </h1>
 
           <p className="text-xl text-white/50 leading-relaxed max-w-2xl mb-10">
-            The UK tech sector employs 1.7 million people — and employers are desperate for junior talent they can trust. Our free 34-question assessment gives you a measurable readiness score and a personalised AI report to back every application.
+            Our free 34-question assessment covers coding logic, algorithms, cybersecurity and UX. You get scores from 0 to 100 and a personalised report to help you prepare your applications.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
@@ -219,10 +218,10 @@ export default function TechTrackPage() {
       <section className="py-16 px-6 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-5xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
           {[
-            { stat: '1.7M', label: 'tech jobs in the UK' },
-            { stat: '72%', label: 'of employers report skills shortages' },
-            { stat: '£45k+', label: 'avg software developer salary' },
-            { stat: '10×', label: 'years of consecutive growth in tech hiring' },
+            { stat: '34', label: 'questions' },
+            { stat: '4', label: 'phases' },
+            { stat: '~20', label: 'minutes' },
+            { stat: '£0', label: 'free for students' },
           ].map(({ stat, label }) => (
             <div key={stat}>
               <div className="text-4xl font-bold text-white mb-2">{stat}</div>
@@ -269,16 +268,15 @@ export default function TechTrackPage() {
               Where a Technology internship leads.
             </h2>
             <p className="text-xl text-white/50 max-w-2xl leading-relaxed">
-              Your first tech internship is a launchpad. These are the roles our top Technology track candidates go on to secure — either directly or as a graduate.
+              Examples of jobs in this field and the skills they use. Eduentry does not arrange internships or jobs.
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {ROLES.map(({ title, skills, salary }) => (
+            {ROLES.map(({ title, skills }) => (
               <div key={title} className="bg-[#0a0a0a] rounded-2xl p-6 border border-white/[0.08]">
                 <h3 className="font-bold text-white mb-2">{title}</h3>
                 <p className="text-sm text-white/50 leading-relaxed mb-4">{skills}</p>
-                <div className="text-sm font-semibold text-[#818CF8]">{salary}</div>
               </div>
             ))}
           </div>
@@ -309,7 +307,7 @@ export default function TechTrackPage() {
             {[
               {
                 title: 'The self-taught coder',
-                body: "You've built things on your own — Scratch, Python tutorials, game mods, websites. You've never had a formal internship but you know how to solve problems with technology. This assessment gives that self-taught ability a credible, verifiable score.",
+                body: "You've built things on your own — Scratch, Python tutorials, game mods, websites. You've never had a formal internship but you know how to solve problems with technology. This assessment shows where you are strong and what to work on.",
               },
               {
                 title: 'The GCSE Computer Science student',
@@ -489,7 +487,7 @@ export default function TechTrackPage() {
             Your tech internship starts here.
           </h2>
           <p className="text-xl text-white/50 mb-10 max-w-xl mx-auto leading-relaxed">
-            Free 34-question assessment. AI readiness report. Real placement opportunities. No CV required to start.
+            Free 34-question assessment. AI readiness report. No CV required to start.
           </p>
           <CtaLink
             href="/apply"

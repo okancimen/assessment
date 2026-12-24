@@ -1,7 +1,7 @@
 export type TrackId = 'tech' | 'business' | 'data-analytics' | 'digital-marketing'
 export type Locale = 'tr' | 'es' | 'fr' | 'ar' | 'zh' | 'ru'
 
-interface Role { title: string; skills: string; salary: string }
+interface Role { title: string; skills: string }
 interface DomainTopic { n: string; topic: string; detail: string }
 interface Faq { q: string; a: string }
 interface Phase { phase: string; q: number; measure: string }
@@ -11,7 +11,6 @@ interface OtherTrack { href: string; label: string; desc: string }
 export interface TrackData {
   meta: { title: string; description: string }
   hero: { badge: string; h1: string; p: string; cta: string; blogLink: string; trust: string[] }
-  stats: { stat: string; label: string }[]
   domain: { heading: string; intro: string; topics: DomainTopic[] }
   roles: { heading: string; intro: string; list: Role[] }
   whoFor: { heading: string; intro: string; profiles: Profile[] }
@@ -32,22 +31,16 @@ const TR: Record<TrackId, TrackData> = {
   'tech': {
     meta: {
       title: 'Teknoloji Staj Değerlendirmesi — Teknoloji Hazırlık Raporu Al',
-      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli teknoloji staj değerlendirmesi. Kodlama mantığı, algoritmalar, siber güvenlik, UX ve yazılım becerileri. Gerçek bir teknoloji stajı bul.',
+      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli teknoloji staj değerlendirmesi. Kodlama mantığı, algoritmalar, siber güvenlik, UX ve yazılım becerileri.',
     },
     hero: {
       badge: 'Teknoloji Alanı',
       h1: 'Teknoloji stajına hazır olduğunu kanıtla.',
-      p: 'İngiltere teknoloji sektörü 1,7 milyon kişiyi istihdam ediyor ve işverenler güvenebilecekleri genç yeteneklere ihtiyaç duyuyor. Ücretsiz 34 soruluk değerlendirmemiz, her başvuruyu destekleyecek ölçülebilir bir hazırlık puanı ve kişiselleştirilmiş yapay zeka raporu sağlar.',
+      p: 'Ücretsiz 34 soruluk değerlendirmemiz kodlama mantığı, algoritmalar, siber güvenlik ve UX gibi konulardaki hazırlığını ölçer. Sonunda 0–100 arası puanlar ve başvurularına hazırlanırken kullanabileceğin kişisel bir rapor alırsın.',
       cta: 'Ücretsiz başvur — Teknoloji alanı →',
       blogLink: 'Staj rehberlerini oku',
       trust: ['✓ Öğrenciler için ücretsiz', '✓ 14–18 yaş', '✓ 20 dakika', '✓ Yapay zeka puanlaması', '✓ Kişiselleştirilmiş hazırlık raporu'],
     },
-    stats: [
-      { stat: '350k+', label: 'Türkiye\'deki yazılım geliştiricisi (TÜBİTAK, 2024)' },
-      { stat: '%40', label: '2021–2024 Türkiye teknoloji sektörü iş ilanı artışı' },
-      { stat: '₺80k+', label: 'Junior geliştirici ortalama aylık maaş (İstanbul, 2025)' },
-      { stat: '1M', label: 'TOBB 2030 hedefi: Türkiye yazılım geliştirici sayısı' },
-    ],
     domain: {
       heading: 'Teknoloji alanı ne ölçer.',
       intro: '10 senaryo bazlı soru — herhangi bir teknoloji stajyerinin ilk gününde karşılaşacağı temel konuları kapsar.',
@@ -66,21 +59,21 @@ const TR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'Teknoloji stajının götürdüğü yerler.',
-      intro: 'İlk teknoloji stajın bir sıçrama tahtasıdır. Teknoloji alanı adaylarımızın ilerleyen dönemde güvence altına aldığı pozisyonlar:',
+      intro: 'Bu alandaki işlerden örnekler ve kullandıkları beceriler. Eduentry staj veya iş yerleştirmesi yapmaz.',
       list: [
-        { title: 'Junior Yazılım Geliştirici', skills: 'Python, JavaScript, versiyon kontrolü, kod incelemesi', salary: '£28k–£45k' },
-        { title: 'BT Destek Analisti', skills: 'Sorun giderme, ağ, bilet sistemleri, son kullanıcı desteği', salary: '£22k–£32k' },
-        { title: 'Siber Güvenlik Analisti', skills: 'Tehdit tespiti, SIEM araçları, güvenlik açığı taraması, olay yanıtı', salary: '£35k–£60k' },
-        { title: 'UX / UI Tasarımcı', skills: 'Figma, kullanıcı araştırması, wireframing, erişilebilirlik, tasarım sistemleri', salary: '£30k–£55k' },
-        { title: 'Veri Mühendisi', skills: 'SQL, ETL hattı, bulut altyapısı, veri modelleme', salary: '£40k–£70k' },
-        { title: 'QA / Test Mühendisi', skills: 'Test otomasyonu, hata raporlama, Selenium, regresyon testi', salary: '£28k–£48k' },
+        { title: 'Junior Yazılım Geliştirici', skills: 'Python, JavaScript, versiyon kontrolü, kod incelemesi' },
+        { title: 'BT Destek Analisti', skills: 'Sorun giderme, ağ, bilet sistemleri, son kullanıcı desteği' },
+        { title: 'Siber Güvenlik Analisti', skills: 'Tehdit tespiti, SIEM araçları, güvenlik açığı taraması, olay yanıtı' },
+        { title: 'UX / UI Tasarımcı', skills: 'Figma, kullanıcı araştırması, wireframing, erişilebilirlik, tasarım sistemleri' },
+        { title: 'Veri Mühendisi', skills: 'SQL, ETL hattı, bulut altyapısı, veri modelleme' },
+        { title: 'QA / Test Mühendisi', skills: 'Test otomasyonu, hata raporlama, Selenium, regresyon testi' },
       ],
     },
     whoFor: {
       heading: 'Teknoloji alanı kimler için.',
       intro: "Dolu bir yarışma özgeçmişine ihtiyaç yoktur. Bir teknolog gibi düşünebildiğini kanıtlaman gerekiyor — bu değerlendirme tam olarak bunu ölçer.",
       profiles: [
-        { title: 'Öz öğreniciler', body: 'Kendi başına bir şeyler inşa ettin — Scratch, Python öğreticileri, oyun modları, web siteleri. Hiç resmi stajın olmadı ama teknolojiyle problem çözmeyi biliyorsun. Bu değerlendirme o kendi kendine öğrenilen yeteneğe güvenilir, doğrulanabilir bir puan verir.' },
+        { title: 'Öz öğreniciler', body: 'Kendi başına bir şeyler inşa ettin — Scratch, Python öğreticileri, oyun modları, web siteleri. Hiç resmi stajın olmadı ama teknolojiyle problem çözmeyi biliyorsun. Bu değerlendirme nerede güçlü olduğunu ve neyi geliştirmen gerektiğini gösterir.' },
         { title: 'GCSE Bilgisayar Bilimi öğrencisi', body: "GCSE'de Bilgisayar Bilimi okuyor ya da okumak üzeresin ve teorik bilgini destekleyecek gerçek iş deneyimi istiyorsun. Alan soruları aynı kavramsal düzeyde hazırlanmış — senaryo bazlı, ezber değil." },
         { title: 'Meraklı problem çözücüler', body: "Bilişimi resmi olarak öğrenmedin ama doğal olarak analitiksin — bulmacaları seviyorsun, şeylerin nasıl çalıştığını merak ediyorsun. Genel yetenek aşamaları senin için tasarlandı. Merak ve muhakeme burada önemlidir." },
       ],
@@ -98,11 +91,11 @@ const TR: Record<TrackId, TrackData> = {
     faq: {
       heading: 'Sıkça sorulan sorular.',
       list: [
-        { q: 'Teknoloji alanını almak için kod yazmayı bilmem gerekiyor mu?', a: 'Hayır — değerlendirme hesaplamalı düşünceyi ve mantıksal akıl yürütmeyi ölçer, programlama sözdizimini değil. Hiç kodlama deneyimi olmayan öğrenciler düzenli olarak en yüksek dilimde puan alır. Bununla birlikte, daha önce kod yazdıysan alan soruları daha tanıdık gelecektir.' },
-        { q: "14–18 yaş öğrencilerine staj teklif eden teknoloji şirketleri nasıl bulunur?", a: "Binlerce İngiliz şirketi lise öğrencileri için yapılandırılmış iş deneyimi ve staj programları yürütüyor — Google, Microsoft ve Amazon gibi küresel firmalardan yerel teknoloji start-up ve scale-up'ların finanse ettiği programlara kadar. Birçoğu özellikle değerlendirme verisiyle başvurularını destekleyebilen öğrencileri arıyor." },
+        { q: 'Teknoloji alanını almak için kod yazmayı bilmem gerekiyor mu?', a: 'Hayır — değerlendirme hesaplamalı düşünceyi ve mantıksal akıl yürütmeyi ölçer, programlama sözdizimini değil. Kodlama deneyimin olmadan da iyi bir sonuç alabilirsin. Bununla birlikte, daha önce kod yazdıysan alan soruları daha tanıdık gelecektir.' },
+        { q: "14–18 yaş öğrencilerine staj teklif eden teknoloji şirketleri nasıl bulunur?", a: 'Bazı büyük şirketler lise öğrencileri için iş deneyimi veya tanıtım programları açar; birçok küçük yerel işletme de istek üzerine öğrenci kabul eder. Tarihler, yaş sınırları ve konumlar her yıl değişir, bu yüzden şirketin kendi kariyer sayfasına bak. Eduentry staj ayarlamaz; başvuruyu doğrudan şirkete sen yaparsın.' },
         { q: 'Teknoloji alanı GCSE Bilgisayar Bilimi ile nasıl karşılaştırılır?', a: "Alan soruları benzer kavramları (algoritmalar, veri, ağlar) kapsar ancak sınav tarzı değil, senaryo bazlıdır. Kavramı gerçek bir iş durumuna uygularsın. GCSE CS okumayan öğrenciler yine de iyi performans gösterebilir — senaryolar erişilebilir tasarlanmıştır." },
-        { q: 'Eduentry hazırlık raporum üniversite Bilgisayar Bilimi başvurusuna yardımcı olur mu?', a: "Ölçülebilir becerilerin kanıtı ve yapılandırılmış iş deneyimi, özellikle post-92 ve Russell Group üniversitelerinde giderek daha fazla değer görüyor. Hazırlık raporun, kişisel beyanda ve mülakatda referans gösterebileceğin somut bir materyal sağlar." },
-        { q: 'Daha iyi puan almak için yeniden değerlendirme alabilir miyim?', a: 'Her hesap bir tam değerlendirme hakkı alır. Bu, raporunun gerçek performansı yansıtmasını sağlar — işverenlerin değer verdiği de budur. Hazır değilsen blogumuzda Teknoloji alanı için hedefli hazırlık rehberleri mevcuttur.' },
+        { q: 'Eduentry hazırlık raporum üniversite Bilgisayar Bilimi başvurusuna yardımcı olur mu?', a: 'Destekleyici bir bilgi olarak kullanabilirsin: her bölümdeki puanın ve gelişmek için ne yaptığın üzerine somut bir şey anlatmanı sağlar. Bu bizim kendi testimizin sonucudur, resmi bir belge değildir ve bunu şart koşan bir üniversite veya işveren bilmiyoruz. Notlarının, projelerinin ve deneyiminin yanında bir hazırlık aracı olarak düşün.' },
+        { q: 'Daha iyi puan almak için yeniden değerlendirme alabilir miyim?', a: 'Her hesap bir tam değerlendirme hakkı alır. Hazır değilsen blogumuzda Teknoloji alanı için hedefli hazırlık rehberleri mevcuttur.' },
       ],
     },
     otherTracks: {
@@ -120,7 +113,7 @@ const TR: Record<TrackId, TrackData> = {
         'Bir teknoloji ekibi staj başvurusunu değerlendirirken ilk filtre neredeyse hiçbir zaman notlar değildir. İşverenler somut bir sinyal arıyor: bu kişi hafif baskı altında mantıklı düşünebiliyor mu? Yıllarını sistem hatalarını çözerek geçirmiş bir teknoloji ekibi müdürü, ilk üç çözümün işe yaramadığı sorunları çözmüş biridir. Aradığı şey Bilgisayar Bilimi dersinden A alan biri değil; yapılandırılmış belirsizlikle başa çıkabilen, tanımadığı bir problemi parçalara ayırıp makul bir girişimde bulunan biridir. Bu yetenek, adayın bir mantık problemini nasıl ele aldığında, oluşturduğu küçük bir şeyi nasıl anlattığında ve CV\'sinin teknolojiyi gerçekten anlayıp anlamadığını yansıtıp yansıtmadığında ortaya çıkar.',
         'Teknoloji stajlarına başvuran öğrencilerin en yaygın hatası, henüz sahip olmadıkları deneyimleri ön plana çıkarırken gerçek düşüncelerini göz ardı etmektir. "Pek kodlama deneyimim yok ama problem çözmeyi seviyorum" yazan öğrenci seçiciye hiçbir şey söylememiştir. "Çevrimiçi bir Python betiğini inceleyerek mantığını değiştirdim" yazan öğrenci ise gerçek bir şey göstermiştir. Seçiciler "teknolojiyle tutkuluyum" ve "öğrenmeye hevesliyim" gibi ifadeleri defalarca okuyor; bu ifadeler anlamsızlaştı. Öne çıkan şey özgünlüktür: yaptığın belirli bir şey, çözdüğün belirli bir problem, önce zorlandığın sonra anladığın belirli bir kavram. Özgünlüğün yokluğu, umut vaat eden öğrencilerin ilk aşamada elenmesinin en tutarlı nedenidir.',
         'Teknoloji alanında on beş ya da on altı yaşında güçlü bir aday, cilalı bir ürün geliştirmiş olmak zorunda değildir. Göstermesi gereken şey, teknolojiyi sadece tüketmek yerine düşünerek kullandığıdır. Algoritmanın ne olduğunu, versiyon kontrolünün neden var olduğunu ve bir web isteğinin tarayıcıdan sunucuya nasıl gittiğini sade bir dille açıklayabilmeli. Kısa bir mantık parçasını okuyup ne yapacağını tahmin edebilmeli. Bir şey ürettiğine dair bir kaydı olmalı; değiştirilmiş bir Scratch oyunu, formül dolu bir elektronik tablo veya basit bir HTML sayfası olsa bile. Çıta mutlak anlamda düşük değil — ama çoğu adayın sandığından daha yüksek.',
-        'Eduentry Teknoloji değerlendirmesi, teknoloji seçicilerinin önem verdiği sinyallerin tam olarak etrafında kurulmuştur. Domain bölümü sözdizimi ezberi değil, algoritma takibi, hata ayıklama muhakemesi, sistem kavramları ve teknoloji etiğini test eder. Genel yetenek aşamaları, teknoloji ekiplerinin her şeyin üstünde değer verdiği altta yatan muhakeme yeteneğini ölçer. Değerlendirmeyi tamamladığında raporun, bu alanların her birinde doğrudan başvurularda kullanabileceğin bir yüzdelik sırası sunar. 78. yüzdelik sırası bir domain bilgisi sonucu, seçiciye senin hazırlığın hakkında somut bir şey söyler — kendi bildirdiğin "teknolojiyi seviyorum" iddiasının hiçbir zaman söyleyemeyeceği bir şeyi.',
+        'Eduentry Teknoloji değerlendirmesi, bu becerilerin etrafında kurulmuştur. Domain bölümü sözdizimi ezberi değil, algoritma takibi, hata ayıklama muhakemesi, sistem kavramları ve teknoloji etiğini test eder. Genel yetenek aşamaları, teknoloji ekiplerinin her şeyin üstünde değer verdiği altta yatan muhakeme yeteneğini ölçer. Raporun her aşama için 0–100 arası bir puan verir. Bu, bizim kendi testimizin sonucudur ve diğer öğrencilerle bir sıralama değildir. Nerede güçlü olduğunu ve neyi çalışman gerektiğini görmek, başvurularında somut bir örnek vermek için kullanabilirsin.',
       ],
     },
     prepGuide: {
@@ -134,7 +127,7 @@ const TR: Record<TrackId, TrackData> = {
     },
     finalCta: {
       h2: 'Teknoloji stajın burada başlıyor.',
-      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Gerçek yerleştirme fırsatları. Başlamak için CV gerekmez.',
+      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Başlamak için CV gerekmez.',
       btn: 'Ücretsiz başvur — Teknoloji alanı →',
       footnote: '14–18 yaş tüm öğrenciler için ücretsiz · 20 dakika · Anında sonuç',
     },
@@ -145,22 +138,16 @@ const TR: Record<TrackId, TrackData> = {
   'business': {
     meta: {
       title: 'İş Dünyası Staj Değerlendirmesi — İş Hazırlık Raporu Al',
-      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli iş dünyası staj değerlendirmesi. Pazar analizi, finansal okuryazarlık, iş senaryoları ve strateji. Gerçek bir iş stajı bul.',
+      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli iş dünyası staj değerlendirmesi. Pazar analizi, finansal okuryazarlık, iş senaryoları ve strateji.',
     },
     hero: {
       badge: 'İş Dünyası Alanı',
       h1: 'Ticari olarak hazır olduğunu kanıtla.',
-      p: "İşletme yönetimi İngiltere'nin en popüler derece konusu — bu da staj rekabetini kıyasıya kılıyor. Değerlendirmemiz, güçlü adayları öne çıkaran ticari farkındalık ve analitik düşünceyi ölçer ve bunu kanıtlayan güvenilir bir rapor sağlar.",
+      p: 'Ücretsiz 34 soruluk değerlendirmemiz pazar analizi, finansal okuryazarlık ve strateji gibi konulardaki hazırlığını ölçer. Sonunda 0–100 arası puanlar ve başvurularına hazırlanırken kullanabileceğin kişisel bir rapor alırsın.',
       cta: 'Ücretsiz başvur — İş Dünyası alanı →',
       blogLink: 'Staj rehberlerini oku',
       trust: ['✓ Öğrenciler için ücretsiz', '✓ 14–18 yaş', '✓ 20 dakika', '✓ Yapay zeka puanlaması', '✓ Kişiselleştirilmiş hazırlık raporu'],
     },
-    stats: [
-      { stat: '1,5M+', label: 'Türkiye\'deki aktif şirket sayısı (TÜİK)' },
-      { stat: '#17', label: 'IMF küresel ekonomi sıralamasında Türkiye (nominal GSYİH)' },
-      { stat: '₺60k+', label: 'İş analisti başlangıç maaşı (İstanbul, 2025)' },
-      { stat: '%28', label: '2022–2024 yönetim ve analiz pozisyonlarında büyüme' },
-    ],
     domain: {
       heading: 'İş Dünyası alanı ne ölçer.',
       intro: '10 senaryo bazlı soru — her iş stajyerinin ofisteki ilk günden itibaren ihtiyaç duyduğu ticari muhakeme, finansal okuryazarlık ve stratejik düşünceyi kapsar.',
@@ -179,23 +166,23 @@ const TR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'İş Dünyası stajının götürdüğü yerler.',
-      intro: 'Akademik kariyerinin erken döneminde bir iş stajı ticari olgunluğa işaret eder. İş Dünyası alanı adaylarımızın peşinden gittiği pozisyonlar:',
+      intro: 'Bu alandaki işlerden örnekler ve kullandıkları beceriler. Eduentry staj veya iş yerleştirmesi yapmaz.',
       list: [
-        { title: 'İş Analisti', skills: 'Gereksinim toplama, süreç haritalama, paydaş iletişimi, Excel modelleme', salary: '£28k–£42k' },
-        { title: 'Junior Finansal Analist', skills: 'Finansal modelleme, varyans analizi, tahminleme, raporlama', salary: '£30k–£48k' },
-        { title: 'Operasyon Koordinatörü', skills: 'Lojistik, tedarikçi yönetimi, süreç optimizasyonu, zamanlama', salary: '£24k–£35k' },
-        { title: 'Strateji ve Planlama Analisti', skills: 'Pazar araştırması, rekabetçi analiz, senaryo planlaması, sunumlar', salary: '£32k–£50k' },
-        { title: 'İK İdarecisi', skills: 'İşe alım koordinasyonu, çalışan ilişkileri, politika uyumu, HRIS sistemleri', salary: '£22k–£32k' },
-        { title: 'Yönetim Danışmanı Analisti', skills: 'Problem yapılandırma, müşteri iletişimi, veri sentezi, slayt setleri', salary: '£38k–£60k' },
+        { title: 'İş Analisti', skills: 'Gereksinim toplama, süreç haritalama, paydaş iletişimi, Excel modelleme' },
+        { title: 'Junior Finansal Analist', skills: 'Finansal modelleme, varyans analizi, tahminleme, raporlama' },
+        { title: 'Operasyon Koordinatörü', skills: 'Lojistik, tedarikçi yönetimi, süreç optimizasyonu, zamanlama' },
+        { title: 'Strateji ve Planlama Analisti', skills: 'Pazar araştırması, rekabetçi analiz, senaryo planlaması, sunumlar' },
+        { title: 'İK İdarecisi', skills: 'İşe alım koordinasyonu, çalışan ilişkileri, politika uyumu, HRIS sistemleri' },
+        { title: 'Yönetim Danışmanı Analisti', skills: 'Problem yapılandırma, müşteri iletişimi, veri sentezi, slayt setleri' },
       ],
     },
     whoFor: {
       heading: 'İş Dünyası alanı kimler için.',
       intro: 'Ticari farkındalık sınıflarda öğretilmez — dünyanın nasıl çalıştığına dikkat ederek gelişir. Bu seni tanımlıyorsa, bu alan senin için yapıldı.',
       profiles: [
-        { title: 'Güncel olayları takip edenler', body: "Financial Times, BBC Business veya The Economist okuyorsun ve şirketlerin neden bu kararları aldığını düşünüyorsun. Zaten ticari sezgin var — bu değerlendirme ona güvenilir, doğrulanmış bir puan verir." },
+        { title: 'Güncel olayları takip edenler', body: 'Financial Times, BBC Business veya The Economist okuyorsun ve şirketlerin neden bu kararları aldığını düşünüyorsun. Bu değerlendirme nerede güçlü olduğunu ve neyi geliştirmen gerektiğini gösterir.' },
         { title: 'Ekonomi veya İşletme öğrencisi', body: "GCSE veya A-level'de Ekonomi, İşletme veya Muhasebe okuyorsun ve teorik bilgine bağlam katacak gerçek iş deneyimi istiyorsun. Alan soruları tam olarak öğrendiklerini zorlamak ve ödüllendirmek için hazırlandı." },
-        { title: 'Girişimci ruhlu öğrenciler', body: 'Okul işletmesi kurdun, online bir şeyler sattın veya etkinlikler düzenledin. Sonuç üretmenin ne anlama geldiğini anlıyorsun. Bu değerlendirme o pratik deneyime işverenlerin üzerinde hareket edebileceği ölçülebilir bir puan verir.' },
+        { title: 'Girişimci ruhlu öğrenciler', body: 'Okul işletmesi kurdun, online bir şeyler sattın veya etkinlikler düzenledin. Sonuç üretmenin ne anlama geldiğini anlıyorsun. Bu değerlendirme nerede güçlü olduğunu ve neyi geliştirmen gerektiğini gösterir.' },
       ],
     },
     phases: {
@@ -211,10 +198,10 @@ const TR: Record<TrackId, TrackData> = {
     faq: {
       heading: 'Sıkça sorulan sorular.',
       list: [
-        { q: 'İş Dünyası alanını almak için İşletme veya Ekonomi A-level gerekiyor mu?', a: "Hiç de değil. İş Dünyası alanı ticari farkındalık ve muhakeme üzerine kuruludur — haber okuyarak, şirketlerin nasıl çalıştığını anlayarak ve kararları analitik biçimde düşünerek geliştirilen beceriler. A-level ekonomisi yardımcı olur, ancak bunu almayan öğrenciler düzenli olarak en yüksek dilimde puan alır." },
-        { q: "14–18 yaş öğrencilerine iş stajı teklif eden şirket türleri hangileridir?", a: "Tüm FTSE 100 şirketleri resmi iş deneyimi programları yürütür ve çoğunun özel öğrenci yolları vardır. Bunların yanı sıra hukuk firmaları, danışmanlık şirketleri, bankalar, sigorta şirketleri, perakendeciler ve her sektördeki KOBİ'ler yapılandırılmış programlar aracılığıyla öğrencileri yerleştirir." },
+        { q: 'İş Dünyası alanını almak için İşletme veya Ekonomi A-level gerekiyor mu?', a: 'Hiç de değil. İş Dünyası alanı ticari farkındalık ve muhakeme üzerine kuruludur — haber okuyarak, şirketlerin nasıl çalıştığını anlayarak ve kararları analitik biçimde düşünerek geliştirilen beceriler. A-level ekonomisi yardımcı olur, ancak şart değildir.' },
+        { q: "14–18 yaş öğrencilerine iş stajı teklif eden şirket türleri hangileridir?", a: 'Bazı büyük şirketler lise öğrencileri için iş deneyimi veya tanıtım programları açar; birçok küçük yerel işletme de istek üzerine öğrenci kabul eder. Tarihler, yaş sınırları ve konumlar her yıl değişir, bu yüzden şirketin kendi kariyer sayfasına bak. Eduentry staj ayarlamaz; başvuruyu doğrudan şirkete sen yaparsın.' },
         { q: "Ticari farkındalık değerlendirmede nasıl ölçülür?", a: "Ticari farkındalık olgusal hatırlama yerine senaryo bazlı sorularla ölçülür. Bir durum verilir — bir karar veren şirket, piyasa değişimi, müşteri şikayeti — ve bunun içinden muhakeme etmen istenir. Haftada bir kez kaliteli gazete okumak iş kelime dağarcığını ezberlemeye göre daha iyi hazırlıktır." },
-        { q: 'Eduentry raporumu finans veya hukuk firması başvurusunda kullanabilir miyim?', a: "Evet. Büyük finans ve hukuk firmalarındaki Spring Insight programları ve iş deneyimi haftaları giderek artan biçimde değerlendirilmiş hazırlık kanıtı istiyor. Eduentry raporu, kişisel beyanını destekleyen güvenilir bir üçüncü taraf yetenek ve alan bilgisi ölçümü sağlar." },
+        { q: 'Eduentry raporumu finans veya hukuk firması başvurusunda kullanabilir miyim?', a: 'Destekleyici bir bilgi olarak kullanabilirsin: her bölümdeki puanın ve gelişmek için ne yaptığın üzerine somut bir şey anlatmanı sağlar. Bu bizim kendi testimizin sonucudur, resmi bir belge değildir ve bunu şart koşan bir üniversite veya işveren bilmiyoruz. Notlarının, projelerinin ve deneyiminin yanında bir hazırlık aracı olarak düşün.' },
         { q: 'İş Dünyası alanı ile Veri Analitiği alanı arasındaki fark nedir?', a: "İş Dünyası strateji, finans, operasyonlar ve paydaş düşüncesine odaklanır — nicel destekli nitel muhakeme. Veri Analitiği grafik okuma, istatistiksel çıkarım ve veri kümelerinden içgörü elde etmeye vurgu yapar. Her ikisine de ilgi duyuyorsan, İlgi Profili aşaması birincil uyumunu netleştirmeye yardımcı olur." },
       ],
     },
@@ -233,7 +220,7 @@ const TR: Record<TrackId, TrackData> = {
         'İş stajı seçiminde adayları güvenilir biçimde öne çıkaran özellik ticari farkındalıktır — ve bu, iş sözcüklerini bilmekle aynı şey değildir. Bankalar, danışmanlık firmaları ve ticari ekiplerdeki seçiciler, bir öğrencinin FAVÖK tanımını ezberleyip ezberlemediğini test etmiyor. Öğrencinin ticari dünyaya gerçek ilgi gösterip göstermediğini test ediyorlar: şirketlerin neden bu kararları aldığını merak ederek haber takip ediyor mu, bir iş senaryosunu ilk göze çarpan cevaba sığınmadan değerlendirebiliyor mu, iş problemlerinin neredeyse her zaman temiz çözümler değil ödünleşimler olduğunu anlıyor mu? Eline kalem alarak bir hafta Financial Times okuyan ve okuduklarını dikkatlice düşünen bir öğrenci, her zaman bir ders kitabı sözlüğü ezberleyenden daha iyi performans gösterir.',
         'İş başvurucularının en tutarlı hatası, başvuru sürecinin her aşamasında genel olmaktır. "Finansla ilgileniyorum" ifadesi kimseyi kısa listeye almaz. "Tesco/Booker birleşmesini okudum ve analistlerin beklediği sinerjilerin neden yakalanmasının zor olduğunu anlamaya çalıştım" ifadesi işe yarar. Rekabetçi staj programlarındaki seçiciler deneyimli okuyuculardır. Hazırlanmış adayın nasıl göründüğünü ve hazırlanmamış birinin nasıl seslendiğini biliyorlar. Birincisinin somut örnekleri var; ikincisinin kanıtsız coşkusu. Aralarındaki fark nadiren yetenektir — genellikle hazırlanmış adayın üç hafta okuyup düşündüğü, hazırlanmayanın ise yalnızca niyetlendiğidir.',
         'İş Dünyası alanında on beş ya da on altı yaşında güçlü bir adayın, iyi notlardan hem daha nadir hem de daha değerli iki özelliği vardır. Birincisi, ticari kararların nasıl alındığına dair gerçek merak: bazı işletmelerin neden başarılı, diğerlerinin neden başarısız olduğu konusunda fikirleri var; son bir iş haberini kendi kelimeleriyle anlatabiliyorlar ve günlük işlemlerin ekonomisini fark ediyorlar. İkinci özellik yapılandırılmış düşüncedir: bir iş problemi veya vaka çalışması senaryosuyla karşılaştığında doğrudan cevaba atlamıyor, temel değişkenleri belirliyor, hangi bilgilerin eksik olduğunu düşünüyor ve ödünleşimleri kabul eden bir öneri yönünde akıl yürütüyor. Bu özelliklerin hiçbiri resmi iş eğitimi gerektirmiyor.',
-        'Eduentry İş Dünyası değerlendirmesi, ticari seçicilerin ilk aşamada ölçtükleriyle tam olarak hizalanmıştır. Domain bölümü piyasa akıl yürütme, kavramsal düzeyde finansal okuryazarlık, iş vakası analizi ve paydaş düşüncesini test eder; tümü senaryo bazlı, hiçbiri ezbere dayanmaz. Sözel muhakeme bölümü, iş rollerinin gerektirdiği yapılandırılmış düşünceyi tam olarak test eder. İş Dünyası alanında güçlü bir Eduentry sonucu, sana ticari bir ortama hazır olduğunun doğrulanabilir, üçüncü taraf sinyalini verir — kişisel beyandaki iş tutkusu iddiasından çok daha güvenilir.',
+        'Eduentry İş Dünyası değerlendirmesi, bu becerilerin etrafında kurulmuştur. Domain bölümü piyasa akıl yürütme, kavramsal düzeyde finansal okuryazarlık, iş vakası analizi ve paydaş düşüncesini test eder; tümü senaryo bazlı, hiçbiri ezbere dayanmaz. Sözel muhakeme bölümü, iş rollerinin gerektirdiği yapılandırılmış düşünceyi tam olarak test eder. Raporun her aşama için 0–100 arası bir puan verir. Bu, bizim kendi testimizin sonucudur ve diğer öğrencilerle bir sıralama değildir. Nerede güçlü olduğunu ve neyi çalışman gerektiğini görmek, başvurularında somut bir örnek vermek için kullanabilirsin.',
       ],
     },
     prepGuide: {
@@ -247,7 +234,7 @@ const TR: Record<TrackId, TrackData> = {
     },
     finalCta: {
       h2: 'İş dünyası stajın burada başlıyor.',
-      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Gerçek yerleştirme fırsatları. Başlamak için CV gerekmez.',
+      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Başlamak için CV gerekmez.',
       btn: 'Ücretsiz başvur — İş Dünyası alanı →',
       footnote: '14–18 yaş tüm öğrenciler için ücretsiz · 20 dakika · Anında sonuç',
     },
@@ -258,22 +245,16 @@ const TR: Record<TrackId, TrackData> = {
   'data-analytics': {
     meta: {
       title: 'Veri Analitiği Staj Değerlendirmesi — Veri Hazırlık Raporu Al',
-      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli veri analitiği staj değerlendirmesi. Grafik okuma, istatistik, elektronik tablo mantığı, SQL temelleri ve veri anlatımı. Gerçek bir veri stajı bul.',
+      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli veri analitiği staj değerlendirmesi. Grafik okuma, istatistik, elektronik tablo mantığı, SQL temelleri ve veri anlatımı.',
     },
     hero: {
       badge: 'Veri Analitiği Alanı',
       h1: 'Veriyi karara dönüştürebildiğini kanıtla.',
-      p: "Veri analisti pozisyonları 2022–2024 yılları arasında İngiltere'de %40 büyüdü — ancak şirketlerin %82'si doğru becerilere sahip adaylar bulamadıklarını söylüyor. Değerlendirmemiz veri okuryazarlığını, istatistiksel muhakemeni ve içgörü iletişimini ölçer ve işverenlerin üzerinde hareket edebileceği bir rapor sağlar.",
+      p: 'Ücretsiz 34 soruluk değerlendirmemiz grafik okuma, istatistik ve SQL temelleri gibi konulardaki hazırlığını ölçer. Sonunda 0–100 arası puanlar ve başvurularına hazırlanırken kullanabileceğin kişisel bir rapor alırsın.',
       cta: 'Ücretsiz başvur — Veri Analitiği alanı →',
       blogLink: 'Staj rehberlerini oku',
       trust: ['✓ Öğrenciler için ücretsiz', '✓ 14–18 yaş', '✓ 20 dakika', '✓ Yapay zeka puanlaması', '✓ Kişiselleştirilmiş hazırlık raporu'],
     },
-    stats: [
-      { stat: '%65', label: '2022–2025 Türkiye veri analitiği iş ilanı artışı' },
-      { stat: '₺95k+', label: 'Kıdemli veri analisti ortalama aylık maaş (Türkiye)' },
-      { stat: '180k+', label: 'Türkiye\'deki veri ve analitik profesyonel tahmini' },
-      { stat: '2027', label: 'Dijital Türkiye hedefi: 300k veri ve yapay zeka uzmanı' },
-    ],
     domain: {
       heading: 'Veri Analitiği alanı ne ölçer.',
       intro: '10 senaryo bazlı soru — grafik okumadan SQL mantığına, bulgunu teknik olmayan bir paydaşa iletmeye kadar junior bir veri analistinin ilk haftasında kullandığı her beceriyi kapsar.',
@@ -292,22 +273,22 @@ const TR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'Veri Analitiği stajının götürdüğü yerler.',
-      intro: 'Veri okuryazarlığı modern ekonominin en aktarılabilir becerisidir. Veri Analitiği alanı adaylarımızın peşinden gittiği pozisyonlar — sektör fark etmeksizin:',
+      intro: 'Bu alandaki işlerden örnekler ve kullandıkları beceriler. Eduentry staj veya iş yerleştirmesi yapmaz.',
       list: [
-        { title: 'Junior Veri Analisti', skills: 'SQL, Excel, temel Python, veri temizleme, gösterge paneli oluşturma, paydaş raporlama', salary: '£28k–£45k' },
-        { title: 'İş Zekası Analisti', skills: 'Power BI, Tableau, veri modelleme, KPI takibi, yönetici gösterge panelleri', salary: '£32k–£52k' },
-        { title: 'Pazar Araştırma Analisti', skills: 'Anket tasarımı, veri toplama, segmentasyon, rekabetçi karşılaştırma', salary: '£26k–£40k' },
-        { title: 'Raporlama Analisti', skills: 'Otomatik raporlama, Excel/Google Sheets, veri uzlaştırma, SLA takibi', salary: '£24k–£38k' },
-        { title: 'Veri Kalite Analisti', skills: 'Veri doğrulama, anomali tespiti, ana veri yönetimi, dokümantasyon', salary: '£26k–£42k' },
-        { title: 'Lisans Veri Bilimci (kariyer yolu)', skills: 'İstatistiksel modelleme, Python/R, ML hattı, deney tasarımı', salary: '£40k–£70k' },
+        { title: 'Junior Veri Analisti', skills: 'SQL, Excel, temel Python, veri temizleme, gösterge paneli oluşturma, paydaş raporlama' },
+        { title: 'İş Zekası Analisti', skills: 'Power BI, Tableau, veri modelleme, KPI takibi, yönetici gösterge panelleri' },
+        { title: 'Pazar Araştırma Analisti', skills: 'Anket tasarımı, veri toplama, segmentasyon, rekabetçi karşılaştırma' },
+        { title: 'Raporlama Analisti', skills: 'Otomatik raporlama, Excel/Google Sheets, veri uzlaştırma, SLA takibi' },
+        { title: 'Veri Kalite Analisti', skills: 'Veri doğrulama, anomali tespiti, ana veri yönetimi, dokümantasyon' },
+        { title: 'Lisans Veri Bilimci (kariyer yolu)', skills: 'İstatistiksel modelleme, Python/R, ML hattı, deney tasarımı' },
       ],
     },
     whoFor: {
       heading: 'Veri Analitiği alanı kimler için.',
       intro: '"Bu veri bize gerçekte ne söylüyor?" diye soran biri olman gerekiyor — matematikçi olman değil. Bu senin doğal içgüdünseyse, bu alan rekabet avantajındır.',
       profiles: [
-        { title: 'Sayılara meraklı öğrenciler', body: 'Bilgide doğal olarak örüntü arıyorsun. Excel\'i temel özelliklerinin ötesinde kullandın, bir makaledeki istatistiğin tutarsız olduğunu fark ediyorsun ve "bunu nasıl biliyorlar?" diye soruyorsun. Bu değerlendirme o içgüdüyü doğrulanmış bir puanla onaylıyor.' },
-        { title: 'Matematik veya Fen Bilimleri öğrencisi', body: 'Matematik, İstatistik, Fizik veya Biyoloji\'nde güçsün ve bu becerileri iş bağlamında uygulayan bir kariyer yolu arıyorsun. Veri analitiği tam bu köprü — ve işverenler gerçek dünya maruziyetine sahip analitik öğrencileri aktif olarak arıyor.' },
+        { title: 'Sayılara meraklı öğrenciler', body: 'Bilgide doğal olarak örüntü arıyorsun. Excel\'i temel özelliklerinin ötesinde kullandın, bir makaledeki istatistiğin tutarsız olduğunu fark ediyorsun ve "bunu nasıl biliyorlar?" diye soruyorsun. Bu değerlendirme nerede güçlü olduğunu ve neyi geliştirmen gerektiğini gösterir.' },
+        { title: 'Matematik veya Fen Bilimleri öğrencisi', body: 'Matematik, İstatistik, Fizik veya Biyoloji\'nde güçsün ve bu becerileri iş bağlamında uygulayan bir kariyer yolu arıyorsun. Veri analitiği tam bu köprü.' },
         { title: 'Elektronik tablo uzmanları', body: "Google Sheets veya Excel'i ciddiye aldın — modeller oluşturuyor, verileri takip ediyor, bir proje veya girişim için grafikler oluşturuyorsun. Değerlendirme tam olarak bu pratik veri içgüdülerini ödüllendirmek üzere tasarlandı." },
       ],
     },
@@ -325,9 +306,9 @@ const TR: Record<TrackId, TrackData> = {
       heading: 'Sıkça sorulan sorular.',
       list: [
         { q: 'Veri Analitiği alanını almak için Python veya SQL bilmem gerekiyor mu?', a: "Düşündüğün seviyede değil. SQL soruları sorguları okuyup yorumlamayı ister — sıfırdan yazmayı değil. Python alan bölümünde yer almıyor. Excel'i ciddiye aldıysan, Google Sheets formülleriyle çalıştıysan veya okulda herhangi bir veri çalışması yaptıysan iyi hazırlanmışsın demektir." },
-        { q: "İngiltere'de öğrenci veri stajyeri alan şirketler hangileridir?", a: "Veri rolleri her sektörde mevcuttur — Tesco ve ASOS gibi perakendeciler, HSBC ve Barclays gibi bankalar, NHS güvenleri, HMRC ve teknoloji şirketleri, öğrenciler için veri staj programları yürütüyor. Birçok KOBİ de proje bazlı çalışmalar için öğrenci veri stajyeri alıyor. Veri okuryazarı adayların azlığı, kanıtlanmış becerilere sahip lise öğrencilerinin bile öne çıkmasını sağlıyor." },
+        { q: "İngiltere'de öğrenci veri stajyeri alan şirketler hangileridir?", a: 'Bazı büyük şirketler lise öğrencileri için iş deneyimi veya tanıtım programları açar; birçok küçük yerel işletme de istek üzerine öğrenci kabul eder. Tarihler, yaş sınırları ve konumlar her yıl değişir, bu yüzden şirketin kendi kariyer sayfasına bak. Eduentry staj ayarlamaz; başvuruyu doğrudan şirkete sen yaparsın.' },
         { q: 'Veri analitiği sadece Excel kullanmaktan nasıl farklıdır?', a: "Excel bir araçtır — veri analitiği bir düşünme biçimidir. Alan, bir veri kümesinden doğru soruyu sorma, hataları tespit etme, doğru görselleştirmeyi seçme ve verinin gerçekte ne anlama geldiğini iletme yeteneğini test eder. Bu beceriler Excel, Python, Power BI veya başka herhangi bir araç kullansan da geçerlidir." },
-        { q: 'Hazırlık raporum Veri Bilimi veya İstatistik derecesine girmeme yardımcı olur mu?', a: "Matematik, İstatistik ve Veri Bilimi programları, giderek daha fazla sınav sonuçlarının ötesinde analitik düşünce kanıtı arıyor. Güçlü veri muhakemesi ve istatistiksel çıkarım becerileri gösteren doğrulanmış bir değerlendirme puanı, UCAS başvuruna referans gösterebileceğin somut bir kanıt noktası sağlar." },
+        { q: 'Hazırlık raporum Veri Bilimi veya İstatistik derecesine girmeme yardımcı olur mu?', a: 'Destekleyici bir bilgi olarak kullanabilirsin: her bölümdeki puanın ve gelişmek için ne yaptığın üzerine somut bir şey anlatmanı sağlar. Bu bizim kendi testimizin sonucudur, resmi bir belge değildir ve bunu şart koşan bir üniversite veya işveren bilmiyoruz. Notlarının, projelerinin ve deneyiminin yanında bir hazırlık aracı olarak düşün.' },
         { q: 'Veri Analitiği ile Teknoloji alanı arasındaki fark nedir?', a: "Veri Analitiği, yapılandırılmış veriden içgörüleri yorumlamaya, görselleştirmeye ve iletmeye odaklanır — sektörün analitik ve iş zekası tarafına daha yakın. Teknoloji, kodlama mantığı, yazılım geliştirme, siber güvenlik ve sistem tasarımına odaklanır. Her ikisine de çekiliyorsan, ideal gününü açıklayan birini seç: veri kümeleri ve gösterge panelleriyle mi çalışmak, yoksa yazılım ve sistemler mi inşa etmek?" },
       ],
     },
@@ -346,7 +327,7 @@ const TR: Record<TrackId, TrackData> = {
         'Veri analitiği seçicileri, birçok öğrencinin gerçekten sahip olsa bile göstermeyi başaramadığı belirli bir kapasiteyi arıyor: ham sayılardan, ne bulgusu olması gerektiği söylenmeden, anlamlı bir bulguya geçme yeteneği. Bir veri ekibi öğrenci başvurusunu incelerken örtük olarak şunu soruyor: bu kişiyi bir veri seti önüne koyup ilginç olanı sorsak, gerçek bir şey bulur mu? Bu yetenek istatistik derecesi gerektirmiyor. Sayıların gerçekte ne söylediğine dikkatli ve meraklı bir ilgi gerektiriyor. Önceden belirlenmiş bir sonuçla veriye yaklaşan, en bariz yoruma atlayan veya gürültüyü sinyal olarak yanılan öğrenciler staj düzeyinde zorlanır. Sabırlı ve dürüst merakla yaklaşanlar neredeyse her zaman başarılı olur.',
         'Veri başvurucularının sistematik olarak düştüğü tuzak şudur: korelasyonu nedensellikle karıştırmak. Üst düzey analistler bunu hemen fark eder ve erken kariyer adaylarında büyük bir kırmızı bayraktır. İki istatistiğin birlikte hareket ettiği bir senaryo sunarsan, acemi analist bunu açıkça belirtmeden nedensellik olarak ele alır. Deneyimli analist ise "bunlar ilişkili, ama bu şu anlama gelmez ki..." der ve bir üçüncü faktörün açıklama olabileceğini düşünür. Bu ayrımı zihinsel alışkanlık olarak geliştirmek — her ilişki için alternatif açıklamalar aramak — veri alanında çoğu akranının önüne geçirir.',
         'On beş ya da on altı yaşında güçlü bir veri analitiği adayı, istatistik formülleri bilmek zorunda değil. Göstermesi gereken şey, veri düşüncesi için doğal bir yatkınlığa sahip olduğudur: bir grafik gördüklerinde gerçekte ne gösterdiğini sorgularlar; öne sürülen bir istatistikle karşılaştıklarında bu sayının nereden geldiğini düşünürler; belirsiz büyüklük iddiası gördüklerinde "ama bu neyle karşılaştırıldığında?" diye sorarlar. Bu düşünme biçimi yetiştirebileceğin bir alışkanlıktır. Boş veri seti alıp anlamlı sorular soran ve eğilimleri belgeleyen öğrenciler, çok fazla araç bilen ama veriye nasıl yaklaşacağını bilmeyen öğrencilerden neredeyse her zaman daha iyi performans gösterir.',
-        'Eduentry Veri Analitiği değerlendirmesi, bu kapasitelerin etrafında inşa edilmiştir. Domain bölümü senaryo bazlı grafik yorumlama, temel istatistik akıl yürütme, SQL kavramları ve veri etiği sorularını içeriyor. Raporun sorduğun analitik soruların kalitesini ve rakamlar arasındaki sinyalleri ne kadar net belirleyebildiğini yansıtıyor; bu, bir veri ekibinin staj adayından aradığı şeyi doğrudan eşleştiriyor. Değerlendirmeyi tamamladığında her bölümdeki yüzdelik sıralamanı biliyorsun — başvuruya net ve ölçülebilir biçimde referans verebileceğin üçüncü taraf bir doğrulama.',
+        'Eduentry Veri Analitiği değerlendirmesi, bu kapasitelerin etrafında inşa edilmiştir. Domain bölümü senaryo bazlı grafik yorumlama, temel istatistik akıl yürütme, SQL kavramları ve veri etiği sorularını içeriyor. Raporun her aşama için 0–100 arası bir puan verir. Bu, bizim kendi testimizin sonucudur ve diğer öğrencilerle bir sıralama değildir. Nerede güçlü olduğunu ve neyi çalışman gerektiğini görmek, başvurularında somut bir örnek vermek için kullanabilirsin.',
       ],
     },
     prepGuide: {
@@ -360,7 +341,7 @@ const TR: Record<TrackId, TrackData> = {
     },
     finalCta: {
       h2: 'Veri stajın burada başlıyor.',
-      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Gerçek yerleştirme fırsatları. Başlamak için CV gerekmez.',
+      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Başlamak için CV gerekmez.',
       btn: 'Ücretsiz başvur — Veri Analitiği alanı →',
       footnote: '14–18 yaş tüm öğrenciler için ücretsiz · 20 dakika · Anında sonuç',
     },
@@ -371,22 +352,16 @@ const TR: Record<TrackId, TrackData> = {
   'digital-marketing': {
     meta: {
       title: 'Dijital Pazarlama Staj Değerlendirmesi — Pazarlama Hazırlık Raporu Al',
-      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli dijital pazarlama staj değerlendirmesi. SEO, sosyal medya stratejisi, içerik pazarlaması, analitik ve kampanya planlaması. Gerçek bir pazarlama stajı bul.',
+      description: '14–18 yaş arası öğrenciler için ücretsiz yapay zeka destekli dijital pazarlama staj değerlendirmesi. SEO, sosyal medya stratejisi, içerik pazarlaması, analitik ve kampanya planlaması.',
     },
     hero: {
       badge: 'Dijital Pazarlama Alanı',
       h1: 'Kitle büyüterek sonuç ürettiğini kanıtla.',
-      p: "İngiltere dijital reklam harcaması 2023'te 29,6 milyar sterline ulaştı — ve bu paranın her bir kururuşu kanalları, kitleleri ve ölçümü anlayan insanlara ihtiyaç duyuyor. Ücretsiz değerlendirmemiz bunu kanıtlıyor, işverenlerinin seni tanımadan önce üzerinde hareket edebileceği bir raporla.",
+      p: 'Ücretsiz 34 soruluk değerlendirmemiz SEO, sosyal medya, içerik ve kampanya analizi gibi konulardaki hazırlığını ölçer. Sonunda 0–100 arası puanlar ve başvurularına hazırlanırken kullanabileceğin kişisel bir rapor alırsın.',
       cta: 'Ücretsiz başvur — Dijital Pazarlama alanı →',
       blogLink: 'Staj rehberlerini oku',
       trust: ['✓ Öğrenciler için ücretsiz', '✓ 14–18 yaş', '✓ 20 dakika', '✓ Yapay zeka puanlaması', '✓ Kişiselleştirilmiş hazırlık raporu'],
     },
-    stats: [
-      { stat: '52M+', label: 'Türkiye\'deki sosyal medya kullanıcısı (DataReportal, 2024)' },
-      { stat: '₺30Mrd+', label: 'Türkiye dijital reklam harcaması (IAB Türkiye, 2024)' },
-      { stat: '%38', label: '2021–2024 dijital pazarlama iş ilanı artışı (Türkiye)' },
-      { stat: 'İlk 3', label: 'Instagram kullanımında Avrupa\'nın en üst sırasındaki ülkeler (DataReportal)' },
-    ],
     domain: {
       heading: 'Dijital Pazarlama alanı ne ölçer.',
       intro: '10 senaryo bazlı soru — organik aramadan ücretli sosyal medyaya, e-postaya kadar her önemli dijital kanalı kapsar. Her soru seni gerçek bir pazarlama kararının içine koyar.',
@@ -405,21 +380,21 @@ const TR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'Dijital Pazarlama stajının götürdüğü yerler.',
-      intro: 'Dijital pazarlama, net uzmanlaşma yollarına sahip geniş bir alandır. Birden fazla kanalı kapsayan bir stajla başla — sonra en iyisi olduğun kanalda uzmanlaş.',
+      intro: 'Bu alandaki işlerden örnekler ve kullandıkları beceriler. Eduentry staj veya iş yerleştirmesi yapmaz.',
       list: [
-        { title: 'Sosyal Medya Yöneticisi', skills: 'Platform stratejisi, içerik programlama, topluluk yönetimi, ücretli sosyal, analitik', salary: '£25k–£42k' },
-        { title: 'İçerik Oluşturucu / Yazar', skills: 'SEO metin yazarlığı, blog stratejisi, e-posta bültenleri, video senaryoları, marka sesi', salary: '£22k–£38k' },
-        { title: 'SEO Analisti', skills: "Anahtar kelime araştırması, sayfa içi optimizasyon, teknik SEO, bağlantı kurma, GA4/GSC", salary: '£26k–£45k' },
-        { title: 'Dijital Pazarlama Uzmanı', skills: 'Çok kanallı kampanyalar, performans takibi, A/B testi, CRM entegrasyonu', salary: '£24k–£38k' },
-        { title: 'PPC / Ücretli Medya Analisti', skills: 'Google Ads, Meta Ads, kitle hedefleme, teklif stratejisi, ROAS optimizasyonu', salary: '£28k–£48k' },
-        { title: 'E-posta Pazarlama Koordinatörü', skills: 'Segmentasyon, otomatik akışlar, konu satırı A/B testi, teslim edilebilirlik, Klaviyo', salary: '£24k–£36k' },
+        { title: 'Sosyal Medya Yöneticisi', skills: 'Platform stratejisi, içerik programlama, topluluk yönetimi, ücretli sosyal, analitik' },
+        { title: 'İçerik Oluşturucu / Yazar', skills: 'SEO metin yazarlığı, blog stratejisi, e-posta bültenleri, video senaryoları, marka sesi' },
+        { title: 'SEO Analisti', skills: "Anahtar kelime araştırması, sayfa içi optimizasyon, teknik SEO, bağlantı kurma, GA4/GSC" },
+        { title: 'Dijital Pazarlama Uzmanı', skills: 'Çok kanallı kampanyalar, performans takibi, A/B testi, CRM entegrasyonu' },
+        { title: 'PPC / Ücretli Medya Analisti', skills: 'Google Ads, Meta Ads, kitle hedefleme, teklif stratejisi, ROAS optimizasyonu' },
+        { title: 'E-posta Pazarlama Koordinatörü', skills: 'Segmentasyon, otomatik akışlar, konu satırı A/B testi, teslim edilebilirlik, Klaviyo' },
       ],
     },
     whoFor: {
       heading: 'Dijital Pazarlama alanı kimler için.',
       intro: 'En iyi dijital pazarlamacılar yaratıcı içgüdüyü analitik düşünceyle birleştirir. Her ikisine de çekiliyorsan, bu alan tam olarak bu kombinasyonu ödüllendirir.',
       profiles: [
-        { title: 'İçerik odaklı yaratıcılar', body: "Bir YouTube kanalı kurdun, TikTok hesabı yürüttün, blog yazdın veya bir okul ya da topluluk projesi için içerik oluşturdun. İnsanların neden durup meşgul olduğunu sezgisel olarak anlıyorsun. Bu değerlendirme o yaratıcı içgüdüye ticari bir puan verir." },
+        { title: 'İçerik odaklı yaratıcılar', body: 'Bir YouTube kanalı kurdun, TikTok hesabı yürüttün, blog yazdın veya bir okul ya da topluluk projesi için içerik oluşturdun. İnsanların neden durup meşgul olduğunu sezgisel olarak anlıyorsun. Bu değerlendirme nerede güçlü olduğunu ve neyi geliştirmen gerektiğini gösterir.' },
         { title: 'Analitik düşünceli pazarlamacılar', body: "Pazarlamanın arkasındaki veriye ilgi duyuyorsun — neden bazı kampanyalar diğerlerini geçiyor, reklam harcamaları gelire nasıl çevrilir, etkileşim metrikleri gerçekte ne anlama geliyor. Yalnızca üretmek değil, sonuçları ölçmek istiyorsun." },
         { title: 'Çok yönlü öğrenciler', body: "İngilizce, Medya Araştırmaları veya İşletme'de güçsün ve yazma, strateji ve teknolojiyi harmanlayan bir kariyer istiyorsun. Dijital pazarlama, üçünün de eşit derecede önemli olduğu — ve genişliğin ödüllendirildiği, cezalandırılmadığı — nadir alanlardan biridir." },
       ],
@@ -438,9 +413,9 @@ const TR: Record<TrackId, TrackData> = {
       heading: 'Sıkça sorulan sorular.',
       list: [
         { q: 'Bu alanda iyi olmak için büyük bir sosyal medya takipçi kitlesine ihtiyaç var mı?', a: "Kesinlikle hayır. Değerlendirme dijital pazarlama hakkında stratejik düşünceyi ölçer — neden belirli kararların işe yaradığını, hangi metriklerin başarıyı işaret ettiğini, bir kampanyanın nasıl planlanacağını. Kendi sosyal hesapların sezgi geliştirmeye yardımcı olur, ancak 100k takipçi içerik stratejisinin neden işe yaradığını anlamanın yerini tutmaz." },
-        { q: "14–18 yaş öğrencilerine dijital pazarlama stajı teklif eden şirket türleri hangileridir?", a: "Neredeyse her işletmenin artık dijital pazarlama ihtiyacı var — e-ticaret markaları, ajanslar, SaaS şirketleri, perakendeciler, hayır kurumları ve yerel işletmeler öğrenci iş deneyimi yürütüyor. Dijital pazarlama ajansları genellikle belirli proje haftaları için öğrenci alır, bu da sana aynı anda birden fazla müşteri sektörüne maruz kalma fırsatı sunar." },
+        { q: "14–18 yaş öğrencilerine dijital pazarlama stajı teklif eden şirket türleri hangileridir?", a: 'Bazı büyük şirketler lise öğrencileri için iş deneyimi veya tanıtım programları açar; birçok küçük yerel işletme de istek üzerine öğrenci kabul eder. Tarihler, yaş sınırları ve konumlar her yıl değişir, bu yüzden şirketin kendi kariyer sayfasına bak. Eduentry staj ayarlamaz; başvuruyu doğrudan şirkete sen yaparsın.' },
         { q: "Değerlendirme Google Search Console kullanmadıysam SEO'yu nasıl test eder?", a: "SEO soruları kavramsal — arama sıralamalarını neyin etkilediğini anlayıp anlamadığını test eder, belirli bir aracı çalıştırıp çalıştıramayacağını değil. Bir web sitesinin diğerinin üzerinde neden sıralandığını merak ettiysen veya merakla SEO hakkında okuduysan, temel bilgiye sahipsin demektir. Araca özgü bilgi işte öğrenilir." },
-        { q: 'Hazırlık raporum pazarlama derecesi veya çıraklık başvurusuna yardımcı olur mu?', a: "Her ikisine de. Pazarlama ve medya dereceleri, yalnızca tahmini notların ötesinde giderek artan biçimde gösterilmiş dijital okuryazarlığa değer veriyor. Ajanslar ve şirket içi pazarlama ekiplerindeki derece çıraklıkları özellikle uygulamalı ticari farkındalık gösterebilen adayları arıyor — Eduentry raporu tam olarak bu kanıtı sağlar." },
+        { q: 'Hazırlık raporum pazarlama derecesi veya çıraklık başvurusuna yardımcı olur mu?', a: 'Destekleyici bir bilgi olarak kullanabilirsin: her bölümdeki puanın ve gelişmek için ne yaptığın üzerine somut bir şey anlatmanı sağlar. Bu bizim kendi testimizin sonucudur, resmi bir belge değildir ve bunu şart koşan bir üniversite veya işveren bilmiyoruz. Notlarının, projelerinin ve deneyiminin yanında bir hazırlık aracı olarak düşün.' },
         { q: 'Yazarlık ve yaratıcılıktan keyif alıyorsam Dijital Pazarlama doğru alan mı?', a: "Evet — ancak ticari bir bakış açısıyla. En iyi dijital pazarlamacılar yaratıcı içgüdüyü analitik titizlikle birleştirir. Alan her ikisini de test eder: metin yazarlığı ve ses tonu soruları yaratıcı yargıyı ödüllendirir, analitik ve KPI soruları ise yaratıcılığın işe yarayıp yaramadığını ölçme yeteneğini. Yalnızca birinde güçsense, rapor tam olarak nerede gelişmen gerektiğini gösterir." },
       ],
     },
@@ -459,7 +434,7 @@ const TR: Record<TrackId, TrackData> = {
         'Dijital pazarlama stajı değerlendirmesinde seçicilerin ilk aşamada aradığı şey, çoğu öğrencinin tahmin ettiğinden farklıdır. Araç listesi değil, anlama yeteneğidir. Küçük bir işletmenin sosyal medya hesapları veya bir markanın içerik stratejisi üzerinde çalışmış olan dijital pazarlama ekibi müdürü, sahada gerçekten ne işlediğini anlayan birini arıyor: platformların kitleler üzerinde nasıl farklı etki yaptığını, ilginin nasıl ölçüleceğini, tek bir mükemmel içeriğin neden sadece ne yayınlandığına değil, neden yayınlandığına bağlı olduğunu. Bunları anlayan bir öğrenci, dijital araçları listeleyen ama bu araçların neden çalıştığını açıklayamayan birinden çok daha ilginç.',
         'Dijital pazarlama başvurucularının en yaygın hatası araçlara ve platformlara odaklanmak, bunların arkasındaki prensipler yerine. "Instagram ve TikTok kullanmayı biliyorum" ifadesi, araçları düşünmeden kullanan on milyonlarca kişiyle aynı seviyeye koyar. "X markasının Instagram hesabını takip ettim ve en iyi performans gösteren gönderilerin daha kısa başlıklar ve doğal ışık kullandığını fark ettim" ifadesi gerçek bir şey gösteriyor. Seçiciler hangi platformları bildiğini değil, onları nasıl düşündüğünü arıyor. Bir içerik kararını neden aldığını açıklayabilme yeteneği — sezgiyle değil, gözlemle — bu farkı oluşturuyor.',
         'On beş ya da on altı yaşında güçlü bir dijital pazarlama adayı dijital reklam satın almak zorunda değil. Gerçekten dikkat eden biridir: en sevdikleri içerik oluşturucunun neden iş yaptığını ve daha geniş bir kitlenin neden aynı şekilde reaksiyon gösterdiğini açıklayabilir. Belirli bir e-ticaret sürecinde veya sosyal medya kampanyasında neyin işe yaramış olabileceğini ve neyin işe yaramamış olduğunu akıl yürütebilir. Bir markanın içerik stratejisi hakkında fikir sahibi ve bu fikri gerekçelendirebilir. Bu merak biçimi, bir pazarlama ekibinin ilk günden itibaren değer verdiği şeydir.',
-        'Eduentry Dijital Pazarlama değerlendirmesi, bu anlama katmanlarını senaryo bazlı sorularla test eder. Domain bölümü SEO mantığı, sosyal medya stratejisi, kampanya ölçümü ve içerik kanalı seçimini kapsar — hangi araçların var olduğunu değil, pazarlama prensiplerini anlamayı gerektiren sorular. Genel yetenek aşamaları, iyi bir pazarlamacının her zaman ihtiyaç duyduğu sözlü ve sayısal muhakemeyi ölçer: argümanları çözme, eğilimleri yorumlama, rakamları karşılaştırma. Değerlendirmeyi tamamladığında raporun başvuruya referans verebileceğin yüzdelik sıralamaları sunar ve seni "pazarlamayı seviyorum" iddiasından çok daha güvenilir bir adaya dönüştürür.',
+        'Eduentry Dijital Pazarlama değerlendirmesi, bu anlama katmanlarını senaryo bazlı sorularla test eder. Domain bölümü SEO mantığı, sosyal medya stratejisi, kampanya ölçümü ve içerik kanalı seçimini kapsar — hangi araçların var olduğunu değil, pazarlama prensiplerini anlamayı gerektiren sorular. Genel yetenek aşamaları, iyi bir pazarlamacının her zaman ihtiyaç duyduğu sözlü ve sayısal muhakemeyi ölçer: argümanları çözme, eğilimleri yorumlama, rakamları karşılaştırma. Raporun her aşama için 0–100 arası bir puan verir. Bu, bizim kendi testimizin sonucudur ve diğer öğrencilerle bir sıralama değildir. Nerede güçlü olduğunu ve neyi çalışman gerektiğini görmek, başvurularında somut bir örnek vermek için kullanabilirsin.',
       ],
     },
     prepGuide: {
@@ -473,7 +448,7 @@ const TR: Record<TrackId, TrackData> = {
     },
     finalCta: {
       h2: 'Dijital pazarlama stajın burada başlıyor.',
-      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Gerçek yerleştirme fırsatları. Başlamak için CV gerekmez.',
+      p: 'Ücretsiz 34 soruluk değerlendirme. Yapay zeka hazırlık raporu. Başlamak için CV gerekmez.',
       btn: 'Ücretsiz başvur — Dijital Pazarlama alanı →',
       footnote: '14–18 yaş tüm öğrenciler için ücretsiz · 20 dakika · Anında sonuç',
     },
@@ -488,22 +463,16 @@ const ES: Record<TrackId, TrackData> = {
   'tech': {
     meta: {
       title: 'Evaluación de prácticas en Tecnología — Obtén tu informe de preparación tecnológica',
-      description: 'Evaluación de prácticas en tecnología gratuita con IA para estudiantes de 14 a 18 años. Lógica de programación, algoritmos, ciberseguridad, UX y habilidades de software. Consigue unas prácticas tecnológicas reales.',
+      description: 'Evaluación de prácticas en tecnología gratuita con IA para estudiantes de 14 a 18 años. Lógica de programación, algoritmos, ciberseguridad, UX y habilidades de software.',
     },
     hero: {
       badge: 'Área Tecnología',
       h1: 'Demuestra que estás listo para unas prácticas tecnológicas.',
-      p: 'El sector tecnológico del Reino Unido emplea a 1,7 millones de personas y los empleadores necesitan desesperadamente talento junior en quien confiar. Nuestra evaluación gratuita de 34 preguntas te da una puntuación de preparación medible y un informe de IA personalizado para respaldar cada solicitud.',
+      p: 'Nuestra evaluación gratuita de 34 preguntas mide tu preparación en lógica de programación, algoritmos, ciberseguridad y UX. Recibes puntuaciones de 0 a 100 y un informe personalizado que te ayuda a preparar tus solicitudes.',
       cta: 'Solicitar gratis — área Tecnología →',
       blogLink: 'Leer guías de prácticas',
       trust: ['✓ Gratuita para estudiantes', '✓ 14–18 años', '✓ 20 minutos', '✓ Puntuación con IA', '✓ Informe de preparación personalizado'],
     },
-    stats: [
-      { stat: '280k+', label: 'empleos tecnológicos en España (Adecco Tech, 2024)' },
-      { stat: '%35', label: 'crecimiento del sector tech en España 2020–2024' },
-      { stat: '35k€+', label: 'salario medio de desarrollador junior en España' },
-      { stat: '#9', label: 'posición de España en el ecosistema startup europeo (StartupBlink 2024)' },
-    ],
     domain: {
       heading: 'Qué evalúa el área de Tecnología.',
       intro: '10 preguntas basadas en escenarios que cubren los temas fundamentales con los que se enfrenta cualquier becario de tecnología en su primer día.',
@@ -522,21 +491,21 @@ const ES: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'A dónde lleva una práctica en Tecnología.',
-      intro: 'Tus primeras prácticas tecnológicas son una plataforma de lanzamiento. Estos son los roles que consiguen nuestros mejores candidatos del área Tecnología:',
+      intro: 'Ejemplos de trabajos en este campo y las habilidades que usan. Eduentry no gestiona prácticas ni empleos.',
       list: [
-        { title: 'Desarrollador de software junior', skills: 'Python, JavaScript, control de versiones, revisión de código', salary: '£28k–£45k' },
-        { title: 'Analista de soporte informático', skills: 'Resolución de problemas, redes, sistemas de tickets, soporte a usuarios', salary: '£22k–£32k' },
-        { title: 'Analista de ciberseguridad', skills: 'Detección de amenazas, herramientas SIEM, análisis de vulnerabilidades, respuesta a incidentes', salary: '£35k–£60k' },
-        { title: 'Diseñador UX / UI', skills: 'Figma, investigación de usuarios, wireframing, accesibilidad, sistemas de diseño', salary: '£30k–£55k' },
-        { title: 'Ingeniero de datos', skills: 'SQL, pipelines ETL, infraestructura en la nube, modelado de datos', salary: '£40k–£70k' },
-        { title: 'Ingeniero QA / Tester', skills: 'Automatización de pruebas, informes de errores, Selenium, pruebas de regresión', salary: '£28k–£48k' },
+        { title: 'Desarrollador de software junior', skills: 'Python, JavaScript, control de versiones, revisión de código' },
+        { title: 'Analista de soporte informático', skills: 'Resolución de problemas, redes, sistemas de tickets, soporte a usuarios' },
+        { title: 'Analista de ciberseguridad', skills: 'Detección de amenazas, herramientas SIEM, análisis de vulnerabilidades, respuesta a incidentes' },
+        { title: 'Diseñador UX / UI', skills: 'Figma, investigación de usuarios, wireframing, accesibilidad, sistemas de diseño' },
+        { title: 'Ingeniero de datos', skills: 'SQL, pipelines ETL, infraestructura en la nube, modelado de datos' },
+        { title: 'Ingeniero QA / Tester', skills: 'Automatización de pruebas, informes de errores, Selenium, pruebas de regresión' },
       ],
     },
     whoFor: {
       heading: 'Para quién es el área Tecnología.',
       intro: 'No necesitas un CV lleno de competiciones. Necesitas demostrar que puedes pensar como un tecnólogo — y eso es exactamente lo que mide esta evaluación.',
       profiles: [
-        { title: 'El programador autodidacta', body: 'Has construido cosas por tu cuenta — Scratch, tutoriales de Python, mods de juegos, sitios web. Nunca has tenido unas prácticas formales pero sabes resolver problemas con tecnología. Esta evaluación le da a esa habilidad autodidacta una puntuación creíble y verificable.' },
+        { title: 'El programador autodidacta', body: 'Has construido cosas por tu cuenta — Scratch, tutoriales de Python, mods de juegos, sitios web. Nunca has tenido unas prácticas formales pero sabes resolver problemas con tecnología. Esta evaluación te muestra dónde eres fuerte y qué te conviene mejorar.' },
         { title: 'El estudiante de GCSE Computer Science', body: 'Estás estudiando (o a punto de estudiar) Informática en GCSE y quieres experiencia laboral real para complementar la teoría. Las preguntas del dominio están planteadas al mismo nivel conceptual — basadas en escenarios, no en memorización.' },
         { title: 'El resolvedor de problemas curioso', body: 'No has estudiado informática formalmente pero eres naturalmente analítico — disfrutas los puzzles, la lógica, descubrir cómo funcionan las cosas. Las fases de aptitud general fueron diseñadas pensando en ti. La curiosidad y el razonamiento importan aquí.' },
       ],
@@ -554,11 +523,11 @@ const ES: Record<TrackId, TrackData> = {
     faq: {
       heading: 'Preguntas frecuentes.',
       list: [
-        { q: '¿Necesito saber programar para hacer el área Tecnología?', a: 'No — la evaluación mide el pensamiento computacional y el razonamiento lógico, no la sintaxis de programación. Los estudiantes sin experiencia en programación obtienen regularmente puntuaciones en el nivel más alto. Dicho esto, si ya has escrito código antes, las preguntas del dominio te resultarán más familiares.' },
-        { q: '¿Qué tipos de empresas tecnológicas ofrecen prácticas a estudiantes de 14 a 18 años?', a: 'Miles de empresas del Reino Unido tienen programas estructurados de experiencia laboral y prácticas para estudiantes de instituto — desde empresas globales como Google, Microsoft y Amazon hasta programas financiados por start-ups y scale-ups tecnológicas locales. Muchas buscan específicamente estudiantes que puedan respaldar su solicitud con datos de evaluación.' },
+        { q: '¿Necesito saber programar para hacer el área Tecnología?', a: 'No — la evaluación mide el pensamiento computacional y el razonamiento lógico, no la sintaxis de programación. También puedes obtener un buen resultado sin experiencia en programación. Dicho esto, si ya has escrito código antes, las preguntas del dominio te resultarán más familiares.' },
+        { q: '¿Qué tipos de empresas tecnológicas ofrecen prácticas a estudiantes de 14 a 18 años?', a: 'Algunas grandes empresas ofrecen programas de experiencia laboral para estudiantes de secundaria, y muchas empresas locales pequeñas aceptan estudiantes si se lo piden. Las fechas, las edades mínimas y los lugares cambian cada año, así que consulta la página de empleo de cada empresa. Eduentry no gestiona prácticas: la solicitud la haces tú directamente.' },
         { q: '¿Cómo se compara el área Tecnología con el GCSE de Informática?', a: 'Las preguntas del dominio se basan en conceptos similares (algoritmos, datos, redes) pero están planteadas en forma de escenarios, no como examen. Aplicas el concepto a una situación laboral real. Los estudiantes que no han estudiado GCSE CS también pueden rendir bien — los escenarios están diseñados para ser accesibles.' },
-        { q: '¿Mi informe de preparación de Eduentry me ayudará con una solicitud universitaria de Informática?', a: 'La evidencia de experiencia laboral estructurada y habilidades medibles es cada vez más valorada por los equipos de admisión de Informática, especialmente en universidades post-92 y del Russell Group. Tu informe de preparación te da un artefacto concreto al que hacer referencia en la carta de presentación y las entrevistas.' },
-        { q: '¿Puedo repetir la evaluación si quiero una mejor puntuación?', a: 'Cada cuenta recibe una evaluación completa. Esto garantiza que tu informe refleje el rendimiento real, que es lo que valoran los empleadores. Si no estás listo, nuestro blog tiene guías de preparación específicas para el área Tecnología.' },
+        { q: '¿Mi informe de preparación de Eduentry me ayudará con una solicitud universitaria de Informática?', a: 'Puedes usarlo como información de apoyo: te da algo concreto que contar sobre tus puntuaciones en cada área y lo que hiciste para mejorar. Es el resultado de nuestra propia prueba, no un título oficial, y no conocemos ninguna universidad o empresa que lo exija. Úsalo como preparación, junto a tus notas, proyectos y experiencia.' },
+        { q: '¿Puedo repetir la evaluación si quiero una mejor puntuación?', a: 'Cada cuenta recibe una evaluación completa. Si no estás listo, nuestro blog tiene guías de preparación específicas para el área Tecnología.' },
       ],
     },
     otherTracks: {
@@ -572,7 +541,7 @@ const ES: Record<TrackId, TrackData> = {
     blog: { heading: 'Lecturas recomendadas' },
     finalCta: {
       h2: 'Tus prácticas tecnológicas empiezan aquí.',
-      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. Oportunidades de colocación reales. No necesitas CV para empezar.',
+      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. No necesitas CV para empezar.',
       btn: 'Solicitar gratis — área Tecnología →',
       footnote: 'Gratuita para todos los estudiantes de 14 a 18 años · 20 minutos · Resultados instantáneos',
     },
@@ -583,22 +552,16 @@ const ES: Record<TrackId, TrackData> = {
   'business': {
     meta: {
       title: 'Evaluación de prácticas en Empresa — Obtén tu informe de preparación empresarial',
-      description: 'Evaluación de prácticas en empresa gratuita con IA para estudiantes de 14 a 18 años. Análisis de mercado, alfabetización financiera, razonamiento en casos de negocio y estrategia. Consigue unas prácticas empresariales reales.',
+      description: 'Evaluación de prácticas en empresa gratuita con IA para estudiantes de 14 a 18 años. Análisis de mercado, alfabetización financiera, razonamiento en casos de negocio y estrategia.',
     },
     hero: {
       badge: 'Área Empresa',
       h1: 'Demuestra que estás listo comercialmente.',
-      p: 'Administración de Empresas es la carrera universitaria más popular del Reino Unido — lo que hace que la competencia por las prácticas sea feroz. Nuestra evaluación mide la conciencia comercial y el pensamiento analítico que diferencia a los candidatos sólidos, y te da un informe creíble para demostrarlo.',
+      p: 'Nuestra evaluación gratuita de 34 preguntas mide tu preparación en análisis de mercado, finanzas básicas y estrategia. Recibes puntuaciones de 0 a 100 y un informe personalizado que te ayuda a preparar tus solicitudes.',
       cta: 'Solicitar gratis — área Empresa →',
       blogLink: 'Leer guías de prácticas',
       trust: ['✓ Gratuita para estudiantes', '✓ 14–18 años', '✓ 20 minutos', '✓ Puntuación con IA', '✓ Informe de preparación personalizado'],
     },
-    stats: [
-      { stat: '3,3M', label: 'pymes en España — una de las mayores densidades de Europa (INE)' },
-      { stat: '#14', label: 'posición de España en el PIB mundial (FMI, 2024)' },
-      { stat: '30k€+', label: 'salario inicial medio de analista de negocio en España' },
-      { stat: '%30', label: 'crecimiento de vacantes en análisis de negocio (2022–2024)' },
-    ],
     domain: {
       heading: 'Qué evalúa el área de Empresa.',
       intro: '10 preguntas basadas en escenarios que cubren el razonamiento comercial, la alfabetización financiera y el pensamiento estratégico que cualquier becario de empresa necesita desde su primer día.',
@@ -617,23 +580,23 @@ const ES: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'A dónde lleva una práctica en Empresa.',
-      intro: 'Unas prácticas empresariales al inicio de tu carrera académica demuestran madurez comercial. Estos son los roles que persiguen nuestros mejores candidatos del área Empresa:',
+      intro: 'Ejemplos de trabajos en este campo y las habilidades que usan. Eduentry no gestiona prácticas ni empleos.',
       list: [
-        { title: 'Analista de negocio', skills: 'Recopilación de requisitos, mapeo de procesos, comunicación con stakeholders, modelado en Excel', salary: '£28k–£42k' },
-        { title: 'Analista financiero junior', skills: 'Modelado financiero, análisis de varianzas, previsiones, reporting', salary: '£30k–£48k' },
-        { title: 'Coordinador de operaciones', skills: 'Logística, gestión de proveedores, optimización de procesos, programación', salary: '£24k–£35k' },
-        { title: 'Analista de estrategia y planificación', skills: 'Investigación de mercado, análisis competitivo, planificación de escenarios, presentaciones', salary: '£32k–£50k' },
-        { title: 'Administrativo de RRHH', skills: 'Coordinación de selección, relaciones laborales, cumplimiento de políticas, sistemas HRIS', salary: '£22k–£32k' },
-        { title: 'Analista de consultoría de gestión', skills: 'Estructuración de problemas, comunicación con clientes, síntesis de datos, presentaciones', salary: '£38k–£60k' },
+        { title: 'Analista de negocio', skills: 'Recopilación de requisitos, mapeo de procesos, comunicación con stakeholders, modelado en Excel' },
+        { title: 'Analista financiero junior', skills: 'Modelado financiero, análisis de varianzas, previsiones, reporting' },
+        { title: 'Coordinador de operaciones', skills: 'Logística, gestión de proveedores, optimización de procesos, programación' },
+        { title: 'Analista de estrategia y planificación', skills: 'Investigación de mercado, análisis competitivo, planificación de escenarios, presentaciones' },
+        { title: 'Administrativo de RRHH', skills: 'Coordinación de selección, relaciones laborales, cumplimiento de políticas, sistemas HRIS' },
+        { title: 'Analista de consultoría de gestión', skills: 'Estructuración de problemas, comunicación con clientes, síntesis de datos, presentaciones' },
       ],
     },
     whoFor: {
       heading: 'Para quién es el área Empresa.',
       intro: 'La conciencia comercial no se enseña en las aulas — se desarrolla prestando atención a cómo funciona el mundo. Si eso te describe, esta área fue hecha para ti.',
       profiles: [
-        { title: 'El lector de actualidad', body: 'Lees el Financial Times, BBC Business o The Economist y te encuentras pensando en por qué las empresas toman las decisiones que toman. Ya tienes intuición comercial — esta evaluación le da una puntuación creíble y verificada.' },
+        { title: 'El lector de actualidad', body: 'Lees el Financial Times, BBC Business o The Economist y te encuentras pensando en por qué las empresas toman las decisiones que toman. Esta evaluación te muestra dónde eres fuerte y qué te conviene mejorar.' },
         { title: 'El estudiante de Economía o Empresariales', body: "Estás estudiando Economía, Empresariales o Contabilidad en GCSE o A-level y quieres experiencia laboral real para dar contexto a tu conocimiento teórico. Las preguntas del dominio están calibradas para desafiar y recompensar exactamente lo que has estado aprendiendo." },
-        { title: 'El estudiante emprendedor', body: 'Has montado una empresa escolar, vendido algo online u organizado eventos. Entiendes lo que significa entregar resultados. Esta evaluación le da a esa experiencia práctica una puntuación medible que los empleadores pueden utilizar.' },
+        { title: 'El estudiante emprendedor', body: 'Has montado una empresa escolar, vendido algo online u organizado eventos. Entiendes lo que significa entregar resultados. Esta evaluación te muestra dónde eres fuerte y qué te conviene mejorar.' },
       ],
     },
     phases: {
@@ -649,10 +612,10 @@ const ES: Record<TrackId, TrackData> = {
     faq: {
       heading: 'Preguntas frecuentes.',
       list: [
-        { q: '¿Necesito A-level de Empresariales o Economía para hacer el área Empresa?', a: 'En absoluto. El área Empresa se basa en la conciencia comercial y el razonamiento — habilidades que se desarrollan leyendo las noticias, entendiendo cómo funcionan las empresas y pensando en las decisiones de forma analítica. El A-level de economía ayuda, pero los estudiantes sin él obtienen regularmente puntuaciones en el nivel más alto.' },
-        { q: '¿Qué tipos de empresas ofrecen prácticas empresariales a estudiantes de 14 a 18 años?', a: 'Todas las empresas del FTSE 100 tienen programas formales de experiencia laboral y la mayoría tiene vías específicas para estudiantes. Además, firmas de abogados, consultoras, bancos, aseguradoras, retailers y pymes de todos los sectores colocan a estudiantes a través de esquemas estructurados.' },
+        { q: '¿Necesito A-level de Empresariales o Economía para hacer el área Empresa?', a: 'En absoluto. El área Empresa se basa en la conciencia comercial y el razonamiento — habilidades que se desarrollan leyendo las noticias, entendiendo cómo funcionan las empresas y pensando en las decisiones de forma analítica. El A-level de economía ayuda, pero no es necesario.' },
+        { q: '¿Qué tipos de empresas ofrecen prácticas empresariales a estudiantes de 14 a 18 años?', a: 'Algunas grandes empresas ofrecen programas de experiencia laboral para estudiantes de secundaria, y muchas empresas locales pequeñas aceptan estudiantes si se lo piden. Las fechas, las edades mínimas y los lugares cambian cada año, así que consulta la página de empleo de cada empresa. Eduentry no gestiona prácticas: la solicitud la haces tú directamente.' },
         { q: '¿Cómo se evalúa la conciencia comercial en la evaluación?', a: "La conciencia comercial se evalúa mediante preguntas basadas en escenarios, no en memorización de hechos. Se te presenta una situación — una empresa ante una decisión, un cambio de mercado, una queja de un cliente — y se te pide que razones a través de ella. Leer un periódico de calidad una vez a la semana es mejor preparación que memorizar vocabulario empresarial." },
-        { q: '¿Puedo usar mi informe de Eduentry para solicitar prácticas en una firma financiera o jurídica?', a: 'Sí. Los programas de Spring Insight y las semanas de experiencia laboral en las principales firmas financieras y jurídicas solicitan cada vez más evidencia de preparación evaluada. Tu informe de Eduentry proporciona una medición fiable de terceros de tu aptitud y conocimiento del dominio, complementando tu carta de presentación.' },
+        { q: '¿Puedo usar mi informe de Eduentry para solicitar prácticas en una firma financiera o jurídica?', a: 'Puedes usarlo como información de apoyo: te da algo concreto que contar sobre tus puntuaciones en cada área y lo que hiciste para mejorar. Es el resultado de nuestra propia prueba, no un título oficial, y no conocemos ninguna universidad o empresa que lo exija. Úsalo como preparación, junto a tus notas, proyectos y experiencia.' },
         { q: '¿Cuál es la diferencia entre el área Empresa y el área Análisis de datos?', a: "Empresa se centra en estrategia, finanzas, operaciones y pensamiento sobre stakeholders — razonamiento cualitativo con apoyo cuantitativo. Análisis de datos enfatiza la lectura de gráficos, la inferencia estadística y la obtención de insights de conjuntos de datos. Si te atraen ambas, la fase de Perfil de intereses te ayudará a clarificar tu encaje principal." },
       ],
     },
@@ -667,7 +630,7 @@ const ES: Record<TrackId, TrackData> = {
     blog: { heading: 'Lecturas recomendadas' },
     finalCta: {
       h2: 'Tus prácticas empresariales empiezan aquí.',
-      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. Oportunidades de colocación reales. No necesitas CV para empezar.',
+      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. No necesitas CV para empezar.',
       btn: 'Solicitar gratis — área Empresa →',
       footnote: 'Gratuita para todos los estudiantes de 14 a 18 años · 20 minutos · Resultados instantáneos',
     },
@@ -678,22 +641,16 @@ const ES: Record<TrackId, TrackData> = {
   'data-analytics': {
     meta: {
       title: 'Evaluación de prácticas en Análisis de datos — Obtén tu informe de preparación en datos',
-      description: 'Evaluación de prácticas en análisis de datos gratuita con IA para estudiantes de 14 a 18 años. Lectura de gráficos, estadística, razonamiento con hojas de cálculo, fundamentos de SQL y comunicación de datos. Consigue unas prácticas de datos reales.',
+      description: 'Evaluación de prácticas en análisis de datos gratuita con IA para estudiantes de 14 a 18 años. Lectura de gráficos, estadística, razonamiento con hojas de cálculo, fundamentos de SQL y comunicación de datos.',
     },
     hero: {
       badge: 'Área Análisis de datos',
       h1: 'Demuestra que puedes convertir datos en decisiones.',
-      p: 'Los roles de analista de datos crecieron un 40% en el Reino Unido entre 2022 y 2024, pero el 82% de las empresas dice que no encuentra candidatos con las habilidades adecuadas. Nuestra evaluación gratuita mide tu alfabetización en datos, razonamiento estadístico y comunicación de insights, y produce un informe que los empleadores pueden utilizar.',
+      p: 'Nuestra evaluación gratuita de 34 preguntas mide tu preparación en lectura de gráficos, estadística y fundamentos de SQL. Recibes puntuaciones de 0 a 100 y un informe personalizado que te ayuda a preparar tus solicitudes.',
       cta: 'Solicitar gratis — área Análisis de datos →',
       blogLink: 'Leer guías de prácticas',
       trust: ['✓ Gratuita para estudiantes', '✓ 14–18 años', '✓ 20 minutos', '✓ Puntuación con IA', '✓ Informe de preparación personalizado'],
     },
-    stats: [
-      { stat: '%48', label: 'crecimiento de vacantes en análisis de datos en España (2022–2024)' },
-      { stat: '38k€+', label: 'salario medio de analista de datos sénior en Madrid' },
-      { stat: '90k+', label: 'profesionales de datos en España' },
-      { stat: '€4Mrd', label: 'mercado de data analytics en España (IDC, 2024)' },
-    ],
     domain: {
       heading: 'Qué evalúa el área de Análisis de datos.',
       intro: '10 preguntas basadas en escenarios que cubren cada habilidad que usa un analista de datos junior en su primera semana — desde leer gráficos hasta escribir lógica SQL o comunicar un hallazgo a un stakeholder no técnico.',
@@ -712,22 +669,22 @@ const ES: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'A dónde lleva una práctica en Análisis de datos.',
-      intro: 'La alfabetización en datos es la habilidad más transferible de la economía moderna. Estos son los roles que persiguen nuestros mejores candidatos del área Análisis de datos — en todos los sectores:',
+      intro: 'Ejemplos de trabajos en este campo y las habilidades que usan. Eduentry no gestiona prácticas ni empleos.',
       list: [
-        { title: 'Analista de datos junior', skills: 'SQL, Excel, Python básico, limpieza de datos, creación de dashboards, reporting a stakeholders', salary: '£28k–£45k' },
-        { title: 'Analista de inteligencia empresarial', skills: 'Power BI, Tableau, modelado de datos, seguimiento de KPIs, dashboards para dirección', salary: '£32k–£52k' },
-        { title: 'Analista de investigación de mercado', skills: 'Diseño de encuestas, recopilación de datos, segmentación, benchmarking competitivo', salary: '£26k–£40k' },
-        { title: 'Analista de reporting', skills: 'Reporting automatizado, Excel/Google Sheets, conciliación de datos, seguimiento de SLAs', salary: '£24k–£38k' },
-        { title: 'Analista de calidad de datos', skills: 'Validación de datos, detección de anomalías, gestión de datos maestros, documentación', salary: '£26k–£42k' },
-        { title: 'Científico de datos de licenciatura (trayectoria)', skills: 'Modelado estadístico, Python/R, pipelines de ML, diseño de experimentos', salary: '£40k–£70k' },
+        { title: 'Analista de datos junior', skills: 'SQL, Excel, Python básico, limpieza de datos, creación de dashboards, reporting a stakeholders' },
+        { title: 'Analista de inteligencia empresarial', skills: 'Power BI, Tableau, modelado de datos, seguimiento de KPIs, dashboards para dirección' },
+        { title: 'Analista de investigación de mercado', skills: 'Diseño de encuestas, recopilación de datos, segmentación, benchmarking competitivo' },
+        { title: 'Analista de reporting', skills: 'Reporting automatizado, Excel/Google Sheets, conciliación de datos, seguimiento de SLAs' },
+        { title: 'Analista de calidad de datos', skills: 'Validación de datos, detección de anomalías, gestión de datos maestros, documentación' },
+        { title: 'Científico de datos de licenciatura (trayectoria)', skills: 'Modelado estadístico, Python/R, pipelines de ML, diseño de experimentos' },
       ],
     },
     whoFor: {
       heading: 'Para quién es el área Análisis de datos.',
       intro: 'No necesitas ser matemático — necesitas ser alguien que pregunta "¿qué nos dicen realmente estos datos?". Si ese es tu instinto natural, esta área es tu ventaja competitiva.',
       profiles: [
-        { title: 'El estudiante curioso con los números', body: "Buscas naturalmente patrones en la información. Has usado Excel más allá de lo básico, notas cuando una estadística en un artículo no cuadra, y te encuentras preguntando '¿cómo saben eso?'. Esta evaluación valida ese instinto con una puntuación verificada." },
-        { title: 'El estudiante de Matemáticas o Ciencias', body: "Eres fuerte en Matemáticas, Estadística, Física o Biología y buscas una trayectoria profesional que aplique esas habilidades en un contexto empresarial. El análisis de datos es ese puente — y los empleadores buscan activamente a estudiantes analíticos con exposición al mundo real." },
+        { title: 'El estudiante curioso con los números', body: 'Buscas naturalmente patrones en la información. Has usado Excel más allá de lo básico, notas cuando una estadística en un artículo no cuadra, y te encuentras preguntando \'¿cómo saben eso?\'. Esta evaluación te muestra dónde eres fuerte y qué te conviene mejorar.' },
+        { title: 'El estudiante de Matemáticas o Ciencias', body: 'Eres fuerte en Matemáticas, Estadística, Física o Biología y buscas una trayectoria profesional que aplique esas habilidades en un contexto empresarial. El análisis de datos es ese puente.' },
         { title: 'El usuario avanzado de hojas de cálculo', body: "Has usado Google Sheets o Excel en serio — construyendo modelos, haciendo seguimiento de datos, creando gráficos para un proyecto o iniciativa. Tienes instintos prácticos de datos que la evaluación está específicamente diseñada para recompensar." },
       ],
     },
@@ -745,9 +702,9 @@ const ES: Record<TrackId, TrackData> = {
       heading: 'Preguntas frecuentes.',
       list: [
         { q: '¿Necesito saber Python o SQL para hacer el área Análisis de datos?', a: "No al nivel que podrías pensar. Las preguntas de SQL piden leer e interpretar consultas, no escribirlas desde cero. Python no aparece en la sección del dominio. Si has usado Excel con seriedad, trabajado con fórmulas de Google Sheets, o hecho algún trabajo de datos en el colegio, estás bien preparado." },
-        { q: '¿Qué empresas contratan a becarios de datos estudiantes en el Reino Unido?', a: 'Los roles de datos existen en todos los sectores — retailers como Tesco y ASOS, bancos como HSBC y Barclays, el NHS, HMRC y empresas tecnológicas tienen programas de prácticas de datos para estudiantes. Muchas pymes también contratan a becarios de datos estudiantes para trabajos basados en proyectos. La escasez de candidatos con alfabetización en datos hace que incluso un estudiante de instituto con habilidades demostradas destaque.' },
+        { q: '¿Qué empresas contratan a becarios de datos estudiantes en el Reino Unido?', a: 'Algunas grandes empresas ofrecen programas de experiencia laboral para estudiantes de secundaria, y muchas empresas locales pequeñas aceptan estudiantes si se lo piden. Las fechas, las edades mínimas y los lugares cambian cada año, así que consulta la página de empleo de cada empresa. Eduentry no gestiona prácticas: la solicitud la haces tú directamente.' },
         { q: '¿En qué se diferencia el análisis de datos de simplemente usar Excel?', a: "Excel es una herramienta — el análisis de datos es una forma de pensar. El dominio evalúa tu capacidad para hacer la pregunta correcta a un conjunto de datos, detectar errores, elegir la visualización correcta y comunicar lo que los datos realmente significan. Esas habilidades se aplican tanto si usas Excel, Python, Power BI o cualquier otra herramienta." },
-        { q: '¿El informe de preparación me ayudará a entrar en una carrera de Ciencia de datos o Estadística?', a: 'Los programas de Matemáticas, Estadística y Ciencia de datos buscan cada vez más evidencia de pensamiento analítico más allá de las calificaciones de exámenes. Una puntuación de evaluación verificada que demuestre un sólido razonamiento con datos y habilidades de inferencia estadística le da a tu solicitud universitaria un punto de evidencia concreto al que hacer referencia.' },
+        { q: '¿El informe de preparación me ayudará a entrar en una carrera de Ciencia de datos o Estadística?', a: 'Puedes usarlo como información de apoyo: te da algo concreto que contar sobre tus puntuaciones en cada área y lo que hiciste para mejorar. Es el resultado de nuestra propia prueba, no un título oficial, y no conocemos ninguna universidad o empresa que lo exija. Úsalo como preparación, junto a tus notas, proyectos y experiencia.' },
         { q: '¿Cuál es la diferencia entre las áreas Análisis de datos y Tecnología?', a: "Análisis de datos se centra en interpretar, visualizar y comunicar insights a partir de datos estructurados — más cercano al lado del analista y la inteligencia empresarial del sector. Tecnología se centra en la lógica de código, el desarrollo de software, la ciberseguridad y el diseño de sistemas. Si te atraen ambas, elige la que describe tu día ideal: trabajar con conjuntos de datos y dashboards, o construir software y sistemas." },
       ],
     },
@@ -762,7 +719,7 @@ const ES: Record<TrackId, TrackData> = {
     blog: { heading: 'Lecturas recomendadas' },
     finalCta: {
       h2: 'Tus prácticas de datos empiezan aquí.',
-      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. Oportunidades de colocación reales. No necesitas CV para empezar.',
+      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. No necesitas CV para empezar.',
       btn: 'Solicitar gratis — área Análisis de datos →',
       footnote: 'Gratuita para todos los estudiantes de 14 a 18 años · 20 minutos · Resultados instantáneos',
     },
@@ -773,22 +730,16 @@ const ES: Record<TrackId, TrackData> = {
   'digital-marketing': {
     meta: {
       title: 'Evaluación de prácticas en Marketing digital — Obtén tu informe de preparación en marketing',
-      description: 'Evaluación de prácticas en marketing digital gratuita con IA para estudiantes de 14 a 18 años. SEO, estrategia en redes sociales, marketing de contenidos, analítica y planificación de campañas. Consigue unas prácticas de marketing reales.',
+      description: 'Evaluación de prácticas en marketing digital gratuita con IA para estudiantes de 14 a 18 años. SEO, estrategia en redes sociales, marketing de contenidos, analítica y planificación de campañas.',
     },
     hero: {
       badge: 'Área Marketing digital',
       h1: 'Demuestra que puedes hacer crecer una audiencia y generar resultados.',
-      p: 'El gasto en publicidad digital en el Reino Unido alcanzó 29.600 millones de libras en 2023 — y cada libra necesita personas que entiendan canales, audiencias y medición. Nuestra evaluación gratuita demuestra que eres una de ellas, con un informe que los empleadores pueden usar antes incluso de haberte conocido.',
+      p: 'Nuestra evaluación gratuita de 34 preguntas mide tu preparación en SEO, redes sociales, contenidos y análisis de campañas. Recibes puntuaciones de 0 a 100 y un informe personalizado que te ayuda a preparar tus solicitudes.',
       cta: 'Solicitar gratis — área Marketing digital →',
       blogLink: 'Leer guías de prácticas',
       trust: ['✓ Gratuita para estudiantes', '✓ 14–18 años', '✓ 20 minutos', '✓ Puntuación con IA', '✓ Informe de preparación personalizado'],
     },
-    stats: [
-      { stat: '42M+', label: 'usuarios de internet en España (IAB Spain, 2024)' },
-      { stat: '€3,5Mrd', label: 'inversión en publicidad digital en España (IAB Spain, 2024)' },
-      { stat: '%32', label: 'crecimiento de vacantes en marketing digital (2021–2024)' },
-      { stat: '580M', label: 'hispanohablantes en el mundo — el mayor mercado hispanoparlante digital' },
-    ],
     domain: {
       heading: 'Qué evalúa el área de Marketing digital.',
       intro: '10 preguntas basadas en escenarios que abarcan todos los canales digitales principales — desde búsqueda orgánica hasta social pagado y email. Cada pregunta te sitúa ante una decisión real de marketing.',
@@ -807,21 +758,21 @@ const ES: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'A dónde lleva una práctica en Marketing digital.',
-      intro: 'El marketing digital es un campo amplio con trayectorias de especialización claras. Empieza con unas prácticas que te expongan a múltiples canales — luego especialízate en el que mejor se te da.',
+      intro: 'Ejemplos de trabajos en este campo y las habilidades que usan. Eduentry no gestiona prácticas ni empleos.',
       list: [
-        { title: 'Responsable de redes sociales', skills: 'Estrategia de plataforma, programación de contenidos, gestión de comunidad, social pagado, analítica', salary: '£25k–£42k' },
-        { title: 'Creador de contenidos / Redactor', skills: 'Redacción SEO, estrategia de blog, boletines de email, guiones de vídeo, voz de marca', salary: '£22k–£38k' },
-        { title: 'Analista SEO', skills: 'Investigación de palabras clave, optimización on-page, SEO técnico, construcción de enlaces, GA4/GSC', salary: '£26k–£45k' },
-        { title: 'Especialista en marketing digital', skills: 'Campañas multicanal, seguimiento de rendimiento, pruebas A/B, integración CRM', salary: '£24k–£38k' },
-        { title: 'Analista PPC / Medios de pago', skills: 'Google Ads, Meta Ads, segmentación de audiencia, estrategia de pujas, optimización de ROAS', salary: '£28k–£48k' },
-        { title: 'Coordinador de email marketing', skills: 'Segmentación, flujos automatizados, pruebas A/B de asuntos, entregabilidad, Klaviyo', salary: '£24k–£36k' },
+        { title: 'Responsable de redes sociales', skills: 'Estrategia de plataforma, programación de contenidos, gestión de comunidad, social pagado, analítica' },
+        { title: 'Creador de contenidos / Redactor', skills: 'Redacción SEO, estrategia de blog, boletines de email, guiones de vídeo, voz de marca' },
+        { title: 'Analista SEO', skills: 'Investigación de palabras clave, optimización on-page, SEO técnico, construcción de enlaces, GA4/GSC' },
+        { title: 'Especialista en marketing digital', skills: 'Campañas multicanal, seguimiento de rendimiento, pruebas A/B, integración CRM' },
+        { title: 'Analista PPC / Medios de pago', skills: 'Google Ads, Meta Ads, segmentación de audiencia, estrategia de pujas, optimización de ROAS' },
+        { title: 'Coordinador de email marketing', skills: 'Segmentación, flujos automatizados, pruebas A/B de asuntos, entregabilidad, Klaviyo' },
       ],
     },
     whoFor: {
       heading: 'Para quién es el área Marketing digital.',
       intro: 'Los mejores especialistas en marketing digital combinan instinto creativo con pensamiento analítico. Si te atraen ambos lados, esta área recompensa exactamente esa combinación.',
       profiles: [
-        { title: 'El creador de contenidos', body: "Has creado un canal de YouTube, gestionado una cuenta de TikTok, escrito un blog o creado contenido para un proyecto escolar o comunitario. Entiendes intuitivamente qué hace que la gente se detenga y se involucre. Esta evaluación le da a ese instinto creativo una puntuación comercial." },
+        { title: 'El creador de contenidos', body: 'Has creado un canal de YouTube, gestionado una cuenta de TikTok, escrito un blog o creado contenido para un proyecto escolar o comunitario. Entiendes intuitivamente qué hace que la gente se detenga y se involucre. Esta evaluación te muestra dónde eres fuerte y qué te conviene mejorar.' },
         { title: 'El especialista en marketing analítico', body: "Te atrae el dato detrás del marketing — por qué algunas campañas superan a otras, cómo el gasto publicitario se traduce en ingresos, qué señalan realmente las métricas de engagement. Quieres un rol donde midas resultados, no solo los produzcas." },
         { title: 'El estudiante polifacético', body: "Eres fuerte en Lengua, Comunicación o Empresariales, y quieres una carrera que combine redacción, estrategia y tecnología. El marketing digital es uno de los pocos campos donde los tres importan por igual — y donde la amplitud se recompensa, no se penaliza." },
       ],
@@ -840,9 +791,9 @@ const ES: Record<TrackId, TrackData> = {
       heading: 'Preguntas frecuentes.',
       list: [
         { q: '¿Necesito tener muchos seguidores en redes sociales para rendir bien en esta área?', a: 'En absoluto. La evaluación mide el pensamiento estratégico sobre marketing digital — por qué ciertas decisiones funcionan, qué métricas señalan el éxito, cómo planificar una campaña. Tener tus propias cuentas ayuda a desarrollar la intuición, pero 100k seguidores no sustituyen a entender por qué funciona una estrategia de contenido.' },
-        { q: '¿Qué tipos de empresas ofrecen prácticas de marketing digital a estudiantes?', a: 'Casi todos los negocios tienen ya necesidades de marketing digital — marcas de e-commerce, agencias, empresas SaaS, retailers, ONGs y negocios locales organizan experiencias laborales para estudiantes. Las agencias de marketing digital suelen contratar a estudiantes para semanas de proyecto definidas, lo que te da exposición simultánea a múltiples industrias de clientes.' },
+        { q: '¿Qué tipos de empresas ofrecen prácticas de marketing digital a estudiantes?', a: 'Algunas grandes empresas ofrecen programas de experiencia laboral para estudiantes de secundaria, y muchas empresas locales pequeñas aceptan estudiantes si se lo piden. Las fechas, las edades mínimas y los lugares cambian cada año, así que consulta la página de empleo de cada empresa. Eduentry no gestiona prácticas: la solicitud la haces tú directamente.' },
         { q: "¿Cómo evalúa el SEO la evaluación si no he usado Google Search Console?", a: "Las preguntas de SEO son conceptuales — evalúan si entiendes qué afecta al posicionamiento en buscadores, no si sabes operar una herramienta específica. Si alguna vez has investigado por qué un sitio web aparece por encima de otro, o has leído sobre SEO por curiosidad, ya tienes la base. El conocimiento específico de herramientas se puede aprender en el trabajo." },
-        { q: '¿Mi informe de preparación me ayudará a entrar en una carrera o aprendizaje de marketing?', a: 'Ambos. Las carreras y títulos de medios de comunicación valoran cada vez más la alfabetización digital demostrada más allá de las notas previstas. Los aprendizajes de grado en agencias y equipos de marketing internos buscan específicamente candidatos que puedan demostrar conciencia comercial aplicada — tu informe de Eduentry proporciona exactamente esa evidencia.' },
+        { q: '¿Mi informe de preparación me ayudará a entrar en una carrera o aprendizaje de marketing?', a: 'Puedes usarlo como información de apoyo: te da algo concreto que contar sobre tus puntuaciones en cada área y lo que hiciste para mejorar. Es el resultado de nuestra propia prueba, no un título oficial, y no conocemos ninguna universidad o empresa que lo exija. Úsalo como preparación, junto a tus notas, proyectos y experiencia.' },
         { q: '¿El Marketing digital es el área correcta si me gusta escribir y la creatividad?', a: "Sí — pero con un enfoque comercial. Los mejores especialistas en marketing digital combinan el instinto creativo con el rigor analítico. El dominio evalúa ambos: las preguntas de redacción y tono de voz recompensan el juicio creativo, mientras que las de analítica y KPIs recompensan tu capacidad para medir si la creatividad funcionó. Si solo eres fuerte en uno, el informe te mostrará exactamente dónde desarrollarte." },
       ],
     },
@@ -857,7 +808,7 @@ const ES: Record<TrackId, TrackData> = {
     blog: { heading: 'Lecturas recomendadas' },
     finalCta: {
       h2: 'Tus prácticas de marketing digital empiezan aquí.',
-      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. Oportunidades de colocación reales. No necesitas CV para empezar.',
+      p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. No necesitas CV para empezar.',
       btn: 'Solicitar gratis — área Marketing digital →',
       footnote: 'Gratuita para todos los estudiantes de 14 a 18 años · 20 minutos · Resultados instantáneos',
     },

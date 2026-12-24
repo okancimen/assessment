@@ -7,14 +7,13 @@ const LANG_NAMES: Record<string, string> = {
 }
 
 export async function generatePersonalitySummary(opts: {
-  childName: string
   age: number
   traitScores: Record<Trait, number>
   topStrengths: Trait[]
   growthAreas: Trait[]
   locale?: string
 }): Promise<string> {
-  const { childName, age, traitScores, topStrengths, growthAreas, locale = 'en' } = opts
+  const { age, traitScores, topStrengths, growthAreas, locale = 'en' } = opts
   const lang = LANG_NAMES[locale] ?? 'English'
 
   const scoreLines = (Object.entries(traitScores) as [Trait, number][])
@@ -27,7 +26,7 @@ export async function generatePersonalitySummary(opts: {
 
   const prompt = `You are a warm and insightful child development specialist writing a personality profile.
 
-A parent has completed a character strengths assessment for their child ${childName}, aged ${age}.
+A parent has completed a character strengths assessment for their child, aged ${age}.
 
 Trait scores (1–5 scale, 5 = very strong):
 ${scoreLines}
@@ -35,11 +34,11 @@ ${scoreLines}
 Top strengths: ${strengths}
 Areas to nurture: ${growth}
 
-Write a warm, specific, 2–3 paragraph narrative summary of ${childName}'s personality profile for their parent.
-- Open with what makes ${childName} unique based on their strongest traits
+Write a warm, specific, 2–3 paragraph narrative summary of the child's personality profile for their parent.
+- Open with what makes the child unique based on their strongest traits
 - In the second paragraph, gently describe the growth areas as opportunities rather than weaknesses
 - Close with an encouraging, forward-looking sentence
-- Use the parent's name "your child" rather than repeating ${childName} too often
+- You do not know the child's name: write "your child" (or the natural equivalent in the output language), and never use a placeholder
 - Keep language positive, concrete, and free of clinical jargon
 - Do NOT mention VIA, character strengths framework, or any assessment methodology by name
 - Write in ${lang}`

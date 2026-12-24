@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import OecdEvidence from '@/components/ai/OecdEvidence'
 import Link from 'next/link'
 import { INTERNSHIP_TRACKS } from '@/types'
 import { BLOG_POSTS_RU } from '@/app/blog/posts-ru'
@@ -96,8 +97,8 @@ const FAQS = [
   { q: 'Сколько времени это занимает?',        a: '34 вопроса в четырёх фазах, около 20 минут. Оценку можно прервать и продолжить в любое время.' },
   { q: 'Какую область выбрать?',               a: 'При подаче заявки можно указать до трёх предпочтительных областей. Фаза «Профиль интересов» также помогает определить, где вы проявляете себя лучше всего — это отражается в отчёте.' },
   { q: 'Когда я получу отчёт?',               a: 'Сразу после прохождения. После завершения всех 34 вопросов ИИ-оценка рассчитывается мгновенно и отчёт становится доступен в вашем аккаунте — без ожидания.' },
-  { q: 'Можно ли упомянуть оценку в резюме?', a: 'Да. Отчёт о готовности включает измеримый балл и разбивку навыков по областям, которые можно напрямую использовать в заявлениях о приёме на работу. Многие школьники включают это в сопроводительные письма и рассказывают на собеседованиях.' },
-  { q: 'Нужно ли проживать в Великобритании?', a: 'Оценка доступна любому школьнику 14–18 лет. Стажировки проходят в Великобритании, поэтому для самого трудоустройства нужна возможность работать там — но сама оценка и отчёт доступны из любой точки мира.' },
+  { q: 'Можно ли упомянуть оценку в резюме?', a: 'Да. Отчёт о готовности включает измеримый балл и разбивку навыков по областям, которые можно напрямую использовать в заявлениях о приёме на работу. Это балл от 0 до 100 по нашему собственному тесту, а не официальный документ об образовании.' },
+  { q: 'Нужно ли проживать в Великобритании?', a: 'Нет. Оценка и отчёт доступны любому школьнику 14–18 лет из любой страны. Eduentry не организует стажировки: заявки работодателям вы подаёте сами, а правила разрешения на работу зависят от страны.' },
 ]
 
 const internshipPosts = BLOG_POSTS_RU.slice(0, 3)
@@ -152,15 +153,15 @@ const SERVICE_SCHEMA = {
 const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'Как получить стажировку с Eduentry.ai',
-  description: 'Бесплатная адаптивная оценка из 34 вопросов для старшеклассников 14–18 лет. Четыре шага от регистрации до получения стажировки.',
+  name: 'Как проверить готовность к стажировке с Eduentry.ai',
+  description: 'Бесплатная адаптивная оценка из 34 вопросов для старшеклассников 14–18 лет. Четыре шага от регистрации до отчёта.',
   inLanguage: 'ru',
   totalTime: 'PT20M',
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Создайте аккаунт', text: 'Создайте бесплатный аккаунт Eduentry.ai менее чем за минуту — без платёжных данных.' },
     { '@type': 'HowToStep', position: 2, name: 'Подайте заявку', text: 'Расскажите нам о себе, своей школе и предпочтительных областях: технологии, бизнес, анализ данных или цифровой маркетинг.' },
     { '@type': 'HowToStep', position: 3, name: 'Пройдите оценку', text: '34 адаптивных вопроса в четырёх фазах: общие способности, знания в предметной области, профессиональные навыки и профиль интересов. Около 20 минут. Можно прервать и продолжить в любое время.' },
-    { '@type': 'HowToStep', position: 4, name: 'Получите отчёт', text: 'Получите персонализированный ИИ-отчёт о готовности с уровнем подготовки, разбивкой по фазам и назначением стажировки.' },
+    { '@type': 'HowToStep', position: 4, name: 'Получите отчёт', text: 'Получите персонализированный ИИ-отчёт о готовности с уровнем подготовки, разбивкой по фазам и профилем по направлениям.' },
   ],
 }
 
@@ -202,9 +203,9 @@ export default function RussianHomePage() {
           </div>
 
           <h1 className="text-5xl sm:text-7xl font-bold tracking-tight mb-6 leading-[1.05]">
-            <span className="text-white">Получи реальный</span>
+            <span className="text-white">Подготовься получить</span>
             <br />
-            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">опыт работы.</span>
+            <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">реальный опыт.</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-white/50 max-w-xl mx-auto mb-10 leading-relaxed">
@@ -315,14 +316,14 @@ export default function RussianHomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// Процесс</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">
-            Три шага к стажировке.
+            Три шага до отчёта.
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 relative">
             <div className="hidden sm:block absolute top-6 left-[calc(16.7%+1rem)] right-[calc(16.7%+1rem)] h-px bg-gradient-to-r from-[#4F46E5]/40 via-[#7C3AED]/40 to-[#4F46E5]/10" />
             {[
               { n: '01', title: 'Зарегистрируйся и подай заявку', desc: 'Создай бесплатный аккаунт. Расскажи о себе, своей школе и предпочтительных направлениях.' },
               { n: '02', title: 'Пройди оценку',                   desc: '34 адаптивных вопроса в четырёх фазах. Прерывай и продолжай в любое время — без временного давления.' },
-              { n: '03', title: 'Получи отчёт',                    desc: 'ИИ-отчёт о готовности с баллами, инсайтами и назначением стажировки.' },
+              { n: '03', title: 'Получи отчёт',                    desc: 'ИИ-отчёт о готовности с баллами, инсайтами и профилем по направлениям.' },
             ].map(({ n, title, desc }) => (
               <div key={n} className="relative">
                 <div className="w-12 h-12 rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#4F46E5]/20 to-[#7C3AED]/10 flex items-center justify-center mb-6">
@@ -381,7 +382,7 @@ export default function RussianHomePage() {
                 <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Мгновенно.</span>
               </h2>
               <p className="text-white/40 text-sm leading-relaxed mb-8">
-                Как только ты заканчиваешь последний вопрос, ИИ-оценка рассчитывается. Без ожидания. Без писем. Полный отчёт доступен в аккаунте в течение нескольких секунд.
+                Как только ты заканчиваешь последний вопрос, ИИ-оценка рассчитывается. После этого полный отчёт появляется в аккаунте.
               </p>
               <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Начать оценку
@@ -415,20 +416,7 @@ export default function RussianHomePage() {
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-12">
             Почему ранний опыт важен.
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
-              { stat: '5×',  desc: 'меньше шансов оказаться NEET в 19 лет у школьников с 4+ встречами с работодателями до 16 лет', source: 'Education and Employers, 2018' },
-              { stat: '83%', desc: 'работодателей считают опыт стажировки важным при найме выпускников', source: 'NACE, 2023' },
-              { stat: '70%', desc: 'более высокий процент получения предложений о работе до окончания учёбы у студентов со стажировкой', source: 'NACE, 2020' },
-            ].map(({ stat, desc, source }) => (
-              <div key={stat} className="relative overflow-hidden rounded-2xl border border-white/[0.06] p-8 bg-white/[0.01]">
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#4F46E5]/40 to-transparent" />
-                <div className="font-mono text-5xl font-bold bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent mb-3">{stat}</div>
-                <p className="text-sm text-white/60 leading-snug mb-3">{desc}</p>
-                <p className="font-mono text-[10px] text-white/20">{source}</p>
-              </div>
-            ))}
-          </div>
+          <OecdEvidence locale="ru" />
         </div>
       </section>
 
@@ -506,7 +494,7 @@ export default function RussianHomePage() {
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">Это бесплатно.</span>
           </h2>
           <p className="text-white/40 mb-10 text-lg">
-            34 вопроса. 20 минут. Персонализированный ИИ-отчёт и первый шаг к реальной стажировке.
+            34 вопроса. 20 минут. Персонализированный ИИ-отчёт и понимание, что подтянуть до подачи заявок на стажировку.
           </p>
           <Link
             href="/apply"

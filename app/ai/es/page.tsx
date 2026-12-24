@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import OecdEvidence from '@/components/ai/OecdEvidence'
 import Link from 'next/link'
 import { INTERNSHIP_TRACKS } from '@/types'
 import { BLOG_POSTS_ES } from '@/app/blog/posts-es'
@@ -21,7 +22,6 @@ export const metadata: Metadata = {
     'evaluación adaptativa orientación profesional',
     'test aptitud estudiantes gratis',
     'experiencia laboral evaluación instituto',
-    'colocación prácticas estudiantes',
     'carta de presentación prácticas estudiantes',
     'prácticas verano jóvenes Reino Unido',
     'evaluación habilidades profesionales adolescentes',
@@ -98,8 +98,8 @@ const FAQS = [
   { q: '¿Cuánto tiempo lleva?',                 a: '34 preguntas en cuatro fases, aproximadamente 20 minutos. La evaluación es completamente reanudable — puedes pausarla y continuarla cuando quieras.' },
   { q: '¿Qué área debo elegir?',                a: 'Al solicitar, puedes ordenar hasta tres preferencias de área. La fase de Perfil de intereses también ayuda a identificar dónde encajas mejor — el informe lo refleja.' },
   { q: '¿Cuándo recibo mi informe de preparación?', a: 'Inmediatamente después de terminar. Una vez que completas las 34 preguntas, la puntuación con IA se ejecuta al instante y el informe queda disponible en tu cuenta — sin esperas.' },
-  { q: '¿Puedo usar la evaluación en mi CV?',   a: 'Sí. Tu informe de preparación incluye una puntuación medible y un desglose de habilidades por área que puedes mencionar directamente en tus solicitudes. Muchos de nuestros estudiantes lo incluyen en sus cartas de presentación y entrevistas de trabajo.' },
-  { q: '¿Necesito residir en el Reino Unido?',  a: 'La evaluación está abierta a cualquier estudiante de 14 a 18 años. Las prácticas son actualmente en el Reino Unido, por lo que necesitarás poder trabajar allí para la colocación en sí — pero la evaluación y el informe están disponibles para todos.' },
+  { q: '¿Puedo usar la evaluación en mi CV?',   a: 'Sí. Tu informe de preparación incluye una puntuación medible y un desglose de habilidades por área que puedes mencionar directamente en tus solicitudes. Es una puntuación de 0 a 100 de nuestra propia prueba, no un título oficial.' },
+  { q: '¿Necesito residir en el Reino Unido?',  a: 'No. La evaluación y el informe están abiertos a cualquier estudiante de 14 a 18 años, viva donde viva. Eduentry no gestiona prácticas: tú solicitas directamente a las empresas, y los permisos de trabajo dependen de cada país.' },
 ]
 
 const internshipPosts = BLOG_POSTS_ES.slice(0, 3)
@@ -154,15 +154,15 @@ const SERVICE_SCHEMA = {
 const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'Cómo conseguir unas prácticas en el Reino Unido con Eduentry.ai',
-  description: 'Evaluación adaptativa gratuita de 34 preguntas para estudiantes de instituto de 14 a 18 años. Cuatro pasos desde el registro hasta la asignación de prácticas.',
+  name: 'Cómo medir tu preparación para unas prácticas con Eduentry.ai',
+  description: 'Evaluación adaptativa gratuita de 34 preguntas para estudiantes de instituto de 14 a 18 años. Cuatro pasos desde el registro hasta tu informe.',
   inLanguage: 'es',
   totalTime: 'PT20M',
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Regístrate', text: 'Crea tu cuenta gratuita de Eduentry.ai en menos de un minuto — sin datos de pago.' },
     { '@type': 'HowToStep', position: 2, name: 'Solicita', text: 'Cuéntanos quién eres, tu instituto y tus preferencias de área entre Tecnología, Empresa, Análisis de datos o Marketing digital.' },
     { '@type': 'HowToStep', position: 3, name: 'Completa la evaluación', text: '34 preguntas adaptativas en cuatro fases: Aptitud general, Conocimientos del sector, Habilidades profesionales y Perfil de intereses. Aproximadamente 20 minutos. Reanúdala cuando quieras.' },
-    { '@type': 'HowToStep', position: 4, name: 'Recibe tu informe', text: 'Obtén tu informe de preparación personalizado redactado por IA con tu nivel de preparación, desglose por fases y asignación de prácticas.' },
+    { '@type': 'HowToStep', position: 4, name: 'Recibe tu informe', text: 'Obtén tu informe de preparación personalizado redactado por IA con tu nivel de preparación, desglose por fases y perfil de idoneidad por área.' },
   ],
 }
 
@@ -204,7 +204,7 @@ export default function SpanishHomePage() {
           </div>
 
           <h1 className="text-5xl sm:text-7xl font-bold tracking-tight mb-6 leading-[1.05]">
-            <span className="text-white">Consigue una</span>
+            <span className="text-white">Prepárate para una</span>
             <br />
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">experiencia real.</span>
           </h1>
@@ -317,14 +317,14 @@ export default function SpanishHomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// Proceso</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">
-            Tres pasos para conseguirlo.
+            Tres pasos hasta tu informe.
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 relative">
             <div className="hidden sm:block absolute top-6 left-[calc(16.7%+1rem)] right-[calc(16.7%+1rem)] h-px bg-gradient-to-r from-[#4F46E5]/40 via-[#7C3AED]/40 to-[#4F46E5]/10" />
             {[
               { n: '01', title: 'Regístrate y solicita',   desc: 'Crea tu cuenta gratuita. Cuéntanos quién eres, tu colegio y tus preferencias de área.' },
               { n: '02', title: 'Completa la evaluación',  desc: '34 preguntas adaptativas en cuatro fases. Reanúdala cuando quieras — sin presión de tiempo.' },
-              { n: '03', title: 'Recibe tu informe',       desc: 'Informe de preparación redactado por IA con puntuaciones, insights y tu asignación de prácticas.' },
+              { n: '03', title: 'Recibe tu informe',       desc: 'Informe de preparación redactado por IA con puntuaciones, insights y tu perfil por área.' },
             ].map(({ n, title, desc }) => (
               <div key={n} className="relative">
                 <div className="w-12 h-12 rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#4F46E5]/20 to-[#7C3AED]/10 flex items-center justify-center mb-6">
@@ -383,7 +383,7 @@ export default function SpanishHomePage() {
                 <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Al instante.</span>
               </h2>
               <p className="text-white/40 text-sm leading-relaxed mb-8">
-                En el momento en que terminas tu última pregunta, la puntuación con IA se ejecuta. Sin esperas. Sin emails. Tu informe completo está en tu cuenta en segundos.
+                En el momento en que terminas tu última pregunta, la puntuación con IA se ejecuta. Después, tu informe completo aparece en tu cuenta.
               </p>
               <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Comenzar la evaluación
@@ -417,20 +417,7 @@ export default function SpanishHomePage() {
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-12">
             Por qué importa empezar antes.
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
-              { stat: '5×',  desc: 'menos probabilidades de estar en situación NEET a los 19 para estudiantes con 4+ experiencias con empleadores antes de los 16', source: 'Education and Employers, 2018' },
-              { stat: '83%', desc: 'de los empleadores considera importante la experiencia en prácticas al contratar recién graduados', source: 'NACE, 2023' },
-              { stat: '70%', desc: 'más tasa de ofertas de trabajo antes de graduarse para estudiantes con experiencia en prácticas', source: 'NACE, 2020' },
-            ].map(({ stat, desc, source }) => (
-              <div key={stat} className="relative overflow-hidden rounded-2xl border border-white/[0.06] p-8 bg-white/[0.01]">
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#4F46E5]/40 to-transparent" />
-                <div className="font-mono text-5xl font-bold bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent mb-3">{stat}</div>
-                <p className="text-sm text-white/60 leading-snug mb-3">{desc}</p>
-                <p className="font-mono text-[10px] text-white/20">{source}</p>
-              </div>
-            ))}
-          </div>
+          <OecdEvidence locale="es" />
         </div>
       </section>
 
@@ -508,7 +495,7 @@ export default function SpanishHomePage() {
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">Es gratis.</span>
           </h2>
           <p className="text-white/40 mb-10 text-lg">
-            34 preguntas. 20 minutos. Un informe personalizado con IA y tu primer paso hacia una experiencia real.
+            34 preguntas. 20 minutos. Un informe personalizado con IA y una idea clara de qué mejorar antes de solicitar prácticas.
           </p>
           <Link
             href="/apply"

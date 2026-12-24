@@ -417,10 +417,8 @@ async function callTool(name: string, args: Record<string, unknown>): Promise<st
         .update({ status: 'completed', completed_at: new Date().toISOString() })
         .eq('id', assessmentId)
 
-      const childName = assessment.guest_name ?? 'Your child'
       const age = assessment.guest_age ?? 10
       generatePersonalitySummary({
-        childName,
         age,
         traitScores: traitScores as Record<Trait, number>,
         topStrengths,

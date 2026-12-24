@@ -64,13 +64,13 @@ const HIGH_SCHOOL_POSTS = [
 const FELLOWSHIP_POSTS = [
   {
     slug: 'oecd-teenage-work-experience-career-outcomes',
-    title: 'OECD Research: The Hidden Power of Teenage Work Experience on Career Outcomes',
-    desc: 'What decades of OECD data say about long-term earnings for students who gained structured work experience before 20.',
+    title: 'What OECD Career Data Means for Your Fellowship Application',
+    desc: 'What the OECD found about early experience of work and adult job outcomes, and what the research does not say.',
   },
   {
     slug: 'pisa-2025-work-experience-student-readiness',
-    title: "PISA 2025: Why Work Experience Is the Missing Answer",
-    desc: 'Global academic performance is declining. The data points to a structural gap classroom learning cannot close.',
+    title: "PISA 2025: What the Results Mean for Students",
+    desc: 'What PISA 2025 found in reading and maths, and how to practise those skills.',
   },
   {
     slug: 'how-to-find-internship-as-student',
@@ -79,8 +79,8 @@ const FELLOWSHIP_POSTS = [
   },
   {
     slug: 'oecd-teenage-part-time-work-benefits',
-    title: 'Part-Time Jobs for Teenagers: The OECD-Backed Benefits',
-    desc: 'What the research says about structured early work experience and how to maximise its impact on your career.',
+    title: '3-Month Fellowship or Part-Time Job: How to Choose',
+    desc: 'What each one offers, what it costs, and how to decide.',
   },
 ]
 
@@ -97,7 +97,7 @@ const BLOG_POSTS = [
   { slug: 'how-to-get-internship-no-experience-high-school', title: 'How to Get an Internship with No Experience',                tag: 'Guide'    },
   { slug: 'how-to-differentiate-yourself-at-15',          title: 'How Students Differentiate Themselves at 15',                  tag: 'Strategy' },
   { slug: 'oecd-teenage-work-experience-career-outcomes',  title: 'OECD Research: Hidden Power of Teenage Work Experience',       tag: 'Research' },
-  { slug: 'pisa-2025-work-experience-student-readiness',   title: 'PISA 2025: Why Work Experience Is the Missing Answer',         tag: 'Research' },
+  { slug: 'pisa-2025-work-experience-student-readiness',   title: 'PISA 2025: What the Results Mean for Students',         tag: 'Research' },
   { slug: 'how-to-find-internship-as-student',             title: 'How to Find an Internship as a Student',                      tag: 'Guide'    },
   { slug: 'oecd-teenage-part-time-work-benefits',          title: 'Part-Time Jobs for Teenagers: OECD-Backed Benefits',          tag: 'Research' },
 ]

@@ -45,7 +45,7 @@ export async function POST(
     console.log('[regen-recs] current recommendations:', result.recommendations)
     console.log('[regen-recs] subject_scores keys:', Object.keys(result.subject_scores ?? {}))
 
-    const recommendations = await generateRecommendations(child.name, age, result.subject_scores, toAssessmentLocale(assessment.locale))
+    const recommendations = await generateRecommendations(age, result.subject_scores, toAssessmentLocale(assessment.locale))
 
     console.log('[regen-recs] generated:', JSON.stringify(recommendations))
 

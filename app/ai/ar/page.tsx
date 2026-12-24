@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import OecdEvidence from '@/components/ai/OecdEvidence'
 import Link from 'next/link'
 import { INTERNSHIP_TRACKS } from '@/types'
 import { BLOG_POSTS_AR } from '@/app/blog/posts-ar'
@@ -95,8 +96,8 @@ const FAQS = [
   { q: 'كم من الوقت يستغرق؟',                   a: '34 سؤالاً في أربع مراحل، حوالي 20 دقيقة. التقييم قابل للاستئناف بالكامل — يمكنك إيقافه وإكماله في أي وقت.' },
   { q: 'أي مجال يجب أن أختار؟',                 a: 'عند التقديم، يمكنك ترتيب ما يصل إلى ثلاثة تفضيلات. تساعد مرحلة ملف الاهتمامات أيضاً في تحديد المجال الأنسب لك — وسيعكس التقرير ذلك.' },
   { q: 'متى أتلقى تقريري؟',                     a: 'فوراً بعد الانتهاء. بمجرد إكمال الـ34 سؤالاً، يُحسب الذكاء الاصطناعي النتيجة على الفور ويصبح التقرير متاحاً في حسابك — دون انتظار.' },
-  { q: 'هل يمكنني ذكر التقييم في سيرتي الذاتية؟', a: 'نعم. يتضمن تقرير الجاهزية نتيجة قابلة للقياس وتفصيلاً للمهارات حسب المجال يمكنك ذكرهما مباشرةً في طلباتك. يدرجه كثير من طلابنا في خطابات التقديم والمقابلات.' },
-  { q: 'هل يجب أن أكون في المملكة المتحدة؟',   a: 'التقييم مفتوح لأي طالب من 14 إلى 18 عاماً. التدريب متاح حالياً في المملكة المتحدة، لذا ستحتاج إلى القدرة على العمل هناك للحضور الفعلي — لكن التقييم والتقرير متاحان للجميع.' },
+  { q: 'هل يمكنني ذكر التقييم في سيرتي الذاتية؟', a: 'نعم. يتضمن تقرير الجاهزية نتيجة قابلة للقياس وتفصيلاً للمهارات حسب المجال يمكنك ذكرهما مباشرةً في طلباتك. وهي درجة من 0 إلى 100 من اختبارنا الخاص وليست شهادة رسمية.' },
+  { q: 'هل يجب أن أكون في المملكة المتحدة؟',   a: 'لا. التقييم والتقرير متاحان لأي طالب من 14 إلى 18 عاماً أينما كان. لا تنظّم Eduentry فرص التدريب: أنت من يتقدم إلى جهات العمل مباشرةً، وتختلف شروط تصريح العمل من بلد إلى آخر.' },
 ]
 
 const internshipPosts = BLOG_POSTS_AR.slice(0, 3)
@@ -151,15 +152,15 @@ const SERVICE_SCHEMA = {
 const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'كيف تحصل على تدريب مهني مع Eduentry.ai',
-  description: 'تقييم تكيفي مجاني من 34 سؤالاً لطلاب الثانوية من 14 إلى 18 عاماً. أربع خطوات من التسجيل حتى الحصول على التدريب.',
+  name: 'كيف تقيس جاهزيتك للتدريب مع Eduentry.ai',
+  description: 'تقييم تكيفي مجاني من 34 سؤالاً لطلاب الثانوية من 14 إلى 18 عاماً. أربع خطوات من التسجيل حتى تقريرك.',
   inLanguage: 'ar',
   totalTime: 'PT20M',
   step: [
     { '@type': 'HowToStep', position: 1, name: 'أنشئ حسابك', text: 'أنشئ حسابك المجاني على Eduentry.ai في أقل من دقيقة — دون بيانات دفع.' },
     { '@type': 'HowToStep', position: 2, name: 'قدِّم طلبك', text: 'أخبرنا من أنت، ومدرستك، وتفضيلاتك من بين التكنولوجيا والأعمال وتحليل البيانات والتسويق الرقمي.' },
     { '@type': 'HowToStep', position: 3, name: 'أكمل التقييم', text: '34 سؤالاً تكيفياً في أربع مراحل: الكفاءة العامة، المعرفة التخصصية، المهارات المهنية، وملف الاهتمامات. حوالي 20 دقيقة. استأنف متى تشاء.' },
-    { '@type': 'HowToStep', position: 4, name: 'تلقَّ تقريرك', text: 'احصل على تقرير جاهزيتك الشخصي المُعدّ بالذكاء الاصطناعي مع مستوى جاهزيتك، وتفصيل المراحل، وتوزيع التدريب.' },
+    { '@type': 'HowToStep', position: 4, name: 'تلقَّ تقريرك', text: 'احصل على تقرير جاهزيتك الشخصي المُعدّ بالذكاء الاصطناعي مع مستوى جاهزيتك، وتفصيل المراحل، وملف توافق المسار.' },
   ],
 }
 
@@ -201,7 +202,7 @@ export default function ArabicHomePage() {
           </div>
 
           <h1 className="text-5xl sm:text-7xl font-bold tracking-tight mb-6 leading-[1.05]">
-            <span className="text-white">اكتسب خبرة مهنية</span>
+            <span className="text-white">استعد لخبرة مهنية</span>
             <br />
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">حقيقية.</span>
           </h1>
@@ -315,14 +316,14 @@ export default function ArabicHomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// العملية</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-16">
-            ثلاث خطوات للوصول.
+            ثلاث خطوات إلى تقريرك.
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 relative">
             <div className="hidden sm:block absolute top-6 left-[calc(16.7%+1rem)] right-[calc(16.7%+1rem)] h-px bg-gradient-to-r from-[#4F46E5]/40 via-[#7C3AED]/40 to-[#4F46E5]/10" />
             {[
               { n: '01', title: 'سجّل وتقدّم',    desc: 'أنشئ حسابك المجاني. أخبرنا من أنت، ومدرستك، وتفضيلاتك للمسارات.' },
               { n: '02', title: 'أجرِ التقييم',    desc: '34 سؤالاً تكيفياً في أربع مراحل. استأنف في أي وقت — دون ضغط زمني.' },
-              { n: '03', title: 'تلقَّ تقريرك',    desc: 'تقرير جاهزية مُعدّ بالذكاء الاصطناعي مع الدرجات والرؤى ومطابقة التدريب.' },
+              { n: '03', title: 'تلقَّ تقريرك',    desc: 'تقرير جاهزية مُعدّ بالذكاء الاصطناعي مع الدرجات والرؤى وملف توافق المسار.' },
             ].map(({ n, title, desc }) => (
               <div key={n} className="relative">
                 <div className="w-12 h-12 rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#4F46E5]/20 to-[#7C3AED]/10 flex items-center justify-center mb-6" dir="ltr">
@@ -381,7 +382,7 @@ export default function ArabicHomePage() {
                 <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">فوراً.</span>
               </h2>
               <p className="text-white/40 text-sm leading-relaxed mb-8">
-                بمجرد الانتهاء من آخر سؤال، تُحسب درجة الذكاء الاصطناعي على الفور. بدون انتظار. بدون بريد إلكتروني. تقريرك الكامل جاهز في حسابك خلال ثوانٍ.
+                بمجرد الانتهاء من آخر سؤال، تُحسب درجة الذكاء الاصطناعي على الفور. ثم يظهر تقريرك الكامل في حسابك.
               </p>
               <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 ابدأ التقييم
@@ -415,20 +416,7 @@ export default function ArabicHomePage() {
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-12">
             لماذا تهم التجربة المبكرة.
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {[
-              { stat: '5×',  desc: 'أقل احتمالاً لأن يكون الطلاب عاطلين في سن 19 ممن لديهم 4+ تجارب عمل قبل سن 16', source: 'Education and Employers, 2018' },
-              { stat: '83%', desc: 'من أصحاب العمل يرون أن خبرة التدريب مهمة عند توظيف الخريجين الجدد', source: 'NACE, 2023' },
-              { stat: '70%', desc: 'معدل أعلى في الحصول على عروض عمل قبل التخرج لدى الطلاب ذوي خبرة التدريب', source: 'NACE, 2020' },
-            ].map(({ stat, desc, source }) => (
-              <div key={stat} className="relative overflow-hidden rounded-2xl border border-white/[0.06] p-8 bg-white/[0.01]">
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#4F46E5]/40 to-transparent" />
-                <div className="font-mono text-5xl font-bold bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent mb-3" dir="ltr">{stat}</div>
-                <p className="text-sm text-white/60 leading-snug mb-3">{desc}</p>
-                <p className="font-mono text-[10px] text-white/20" dir="ltr">{source}</p>
-              </div>
-            ))}
-          </div>
+          <OecdEvidence locale="ar" />
         </div>
       </section>
 
@@ -506,7 +494,7 @@ export default function ArabicHomePage() {
             <span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">إنه مجاني.</span>
           </h2>
           <p className="text-white/40 mb-10 text-lg">
-            34 سؤالاً. 20 دقيقة. تقرير ذكاء اصطناعي شخصي وخطوتك الأولى نحو خبرة مهنية حقيقية.
+            34 سؤالاً. 20 دقيقة. تقرير ذكاء اصطناعي شخصي وفكرة واضحة عما تحتاج إلى تطويره قبل التقديم على التدريب.
           </p>
           <Link
             href="/apply"

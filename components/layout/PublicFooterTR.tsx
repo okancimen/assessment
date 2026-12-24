@@ -1,3 +1,4 @@
+import CookieSettingsButton from '@/components/CookieSettingsButton'
 import Link from 'next/link'
 import Logo from '@/components/ui/Logo'
 
@@ -64,6 +65,7 @@ export default function PublicFooterTR() {
               <p className="text-xs font-semibold text-[#1d1d1f] mb-3">Hukuki</p>
               <ul className="space-y-2.5">
                 <li><Link href="/privacy" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Gizlilik</Link></li>
+                <li><CookieSettingsButton label="Çerez ayarları" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors" /></li>
                 <li><Link href="/terms" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Koşullar</Link></li>
               </ul>
             </div>

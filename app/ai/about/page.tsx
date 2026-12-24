@@ -7,7 +7,7 @@ const PAGE_URL = `${BASE_URL}/about`
 export const metadata: Metadata = {
   title: { absolute: 'About Eduentry.ai — Internship Readiness Assessment for Students' },
   description:
-    'Eduentry.ai is a free adaptive internship assessment platform for UK secondary school students aged 14–18. We measure aptitude, domain knowledge, and workplace skills — then match students to real internship opportunities.',
+    'Eduentry.ai is a free adaptive internship assessment platform for UK secondary school students aged 14–18. We measure aptitude, domain knowledge, and workplace skills, and give each student a personalised report.',
   keywords: [
     'about Eduentry',
     'internship assessment platform UK',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     title: 'About Eduentry.ai',
-    description: 'Free adaptive internship assessment for UK students aged 14–18. We measure what matters — then match students to real opportunities.',
+    description: 'Free adaptive internship assessment for UK students aged 14–18. See where you are strong and what to work on before you apply.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
     locale: 'en_GB',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'About Eduentry.ai',
-    description: 'Free adaptive internship assessment for UK students aged 14–18. We measure what matters — then match students to real opportunities.',
+    description: 'Free adaptive internship assessment for UK students aged 14–18. See where you are strong and what to work on before you apply.',
   },
 }
 
@@ -121,17 +121,17 @@ export default function AboutPage() {
               At the same time, employers running internship and work experience programmes face the opposite problem: a high volume of undifferentiated applications with no reliable signal of candidate readiness. CVs written by 15-year-olds do not carry useful information. School references are not standardised. Interview processes at scale are expensive and slow.
             </p>
             <p className="text-white/50 leading-relaxed">
-              Eduentry.ai was built to close both gaps simultaneously. A free, standardised assessment gives every student — regardless of background — a credible, third-party measurement of their readiness to contribute to a professional environment. And it gives employers and schools a shortlisting tool that works on evidence rather than proxy signals.
+              Eduentry.ai was built to help with this. A free assessment gives every student, regardless of background, a clear picture of their strengths and what to practise. It is a preparation tool: we do not arrange internships, and it does not replace an employer’s own selection.
             </p>
           </section>
 
           <section className="border-t border-white/[0.06] pt-12">
             <h2 className="text-2xl font-bold text-white mb-4">Our assessment methodology</h2>
             <p className="text-white/50 leading-relaxed mb-4">
-              The assessment is built on item response theory (IRT), the same psychometric framework used in professional aptitude testing, university admissions tests, and national standardised assessments. Adaptive delivery means each student receives a sequence of questions calibrated to their demonstrated ability — harder questions when a student is performing well, adjusted questions when they are not. This produces more accurate ability estimates in fewer questions than fixed-format tests.
+              The assessment is adaptive: questions get harder when a student answers well and easier when they do not. Each phase is scored from 0 to 100. The scores come from our own test. They are not nationally standardised and do not rank a student against others.
             </p>
             <p className="text-white/50 leading-relaxed mb-4">
-              The General Aptitude phase measures fluid reasoning — the ability to identify patterns, draw inferences, and process new information — which research consistently identifies as the strongest predictor of performance in unfamiliar professional environments. The Domain Knowledge phase tests applied understanding of track-specific concepts through scenario-based questions that mirror real workplace decisions. The Workplace Skills phase uses a situational judgement format, presenting students with professional scenarios and asking them to evaluate the effectiveness of different responses. The Interest Profile maps stated preferences against validated work style dimensions to assess track alignment.
+              The General Aptitude phase measures fluid reasoning — the ability to identify patterns, draw inferences, and process new information — which is useful in any unfamiliar work setting. The Domain Knowledge phase tests applied understanding of track-specific concepts through scenario-based questions that mirror real workplace decisions. The Workplace Skills phase uses a situational judgement format, presenting students with professional scenarios and asking them to evaluate the effectiveness of different responses. The Interest Profile maps stated preferences against validated work style dimensions to assess track alignment.
             </p>
             <p className="text-white/50 leading-relaxed">
               The AI-written readiness report synthesises scores across all four phases into a personalised narrative. It identifies where a student performed strongest, where development would have the greatest impact, and what their profile suggests about their readiness for different types of professional environment. The report is written in plain English and designed to be shared directly with employers and career advisors.
@@ -162,7 +162,7 @@ export default function AboutPage() {
           <section className="border-t border-white/[0.06] pt-12">
             <h2 className="text-2xl font-bold text-white mb-4">Privacy and data</h2>
             <p className="text-white/50 leading-relaxed mb-4">
-              Student data is processed in accordance with UK GDPR. Assessment responses and readiness reports are stored securely and are not shared with third parties without explicit student consent. Students control their own reports — employers and schools see only what students choose to share with them. We do not sell student data.
+              Student data is processed in accordance with UK GDPR. Assessment answers and reports are stored in your account. We use service providers to run the site, including Anthropic’s AI for questions and reports; the privacy policy lists them and what they receive. Students control their own reports — employers and schools see only what students choose to share with them. We do not sell student data.
             </p>
             <p className="text-white/50 leading-relaxed">
               For schools and employers accessing cohort-level data through a partnership arrangement, aggregated dashboard data is provided under a data processing agreement. Individual student reports remain under student control at all times.

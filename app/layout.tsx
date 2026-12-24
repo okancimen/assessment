@@ -3,6 +3,7 @@ import { Geist } from "next/font/google";
 import Script from "next/script";
 import { headers } from "next/headers";
 import ConditionalAnalytics from "@/components/ConditionalAnalytics";
+import CookieBanner from "@/components/CookieBanner";
 import WebMCPTools from "@/components/WebMCPTools";
 import "./globals.css";
 
@@ -153,6 +154,7 @@ export default async function RootLayout({
         {children}
         <WebMCPTools />
         <ConditionalAnalytics />
+        <CookieBanner />
       </body>
     </html>
   );

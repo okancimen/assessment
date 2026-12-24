@@ -4,22 +4,16 @@ const FR: Record<TrackId, TrackData> = {
   'tech': {
     meta: {
       title: 'Évaluation de stage en Technologie — Obtenez votre rapport de préparation tech',
-      description: 'Évaluation de stage en technologie gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. Logique de programmation, algorithmes, cybersécurité, UX et développement logiciel. Trouvez un vrai stage tech en France et au Royaume-Uni.',
+      description: 'Évaluation de stage en technologie gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. Logique de programmation, algorithmes, cybersécurité, UX et développement logiciel.',
     },
     hero: {
       badge: 'Filière Technologie',
       h1: 'Prouvez que vous êtes prêt pour un stage en technologie.',
-      p: 'Le secteur technologique britannique emploie 1,7 million de personnes et les employeurs cherchent des jeunes talents fiables. Notre évaluation gratuite en 34 questions vous donne un score de préparation mesurable et un rapport IA personnalisé pour soutenir chaque candidature.',
+      p: 'Notre évaluation gratuite en 34 questions mesure votre préparation dans des domaines comme la logique de programmation, les algorithmes, la cybersécurité et l’UX. Vous recevez des scores de 0 à 100 et un rapport personnalisé pour préparer vos candidatures.',
       cta: 'Commencer gratuitement — filière Technologie →',
       blogLink: 'Lire nos guides de stage',
       trust: ['✓ Gratuit pour les lycéens', '✓ 14–18 ans', '✓ 20 minutes', '✓ Notation par IA', '✓ Rapport de préparation personnalisé'],
     },
-    stats: [
-      { stat: '500k', label: 'emplois tech en France (Numeum, 2024)' },
-      { stat: '8,3Mrd€', label: 'levées de fonds des startups françaises en 2023 (La French Tech)' },
-      { stat: '38k€+', label: 'salaire moyen d\'un développeur junior en France' },
-      { stat: '#3', label: 'rang de la France dans l\'écosystème startup européen (StartupBlink 2024)' },
-    ],
     domain: {
       heading: 'Ce que mesure la filière Technologie.',
       intro: '10 questions basées sur des scénarios couvrant les sujets fondamentaux auxquels tout stagiaire tech est confronté dès son premier jour.',
@@ -38,21 +32,21 @@ const FR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'Où mène un stage en Technologie.',
-      intro: 'Votre premier stage tech est un tremplin. Voici les postes que décrochent nos meilleurs candidats de la filière Technologie :',
+      intro: 'Exemples de métiers de ce domaine et des compétences qu’ils demandent. Eduentry n’organise ni stages ni recrutements.',
       list: [
-        { title: 'Développeur logiciel junior', skills: 'Python, JavaScript, gestion de versions, revue de code', salary: '£28k–£45k' },
-        { title: 'Analyste support informatique', skills: 'Dépannage, réseaux, systèmes de tickets, assistance utilisateurs', salary: '£22k–£32k' },
-        { title: 'Analyste en cybersécurité', skills: 'Détection de menaces, outils SIEM, analyse de vulnérabilités, réponse aux incidents', salary: '£35k–£60k' },
-        { title: 'Designer UX / UI', skills: 'Figma, recherche utilisateur, wireframing, accessibilité, systèmes de design', salary: '£30k–£55k' },
-        { title: 'Ingénieur data', skills: 'SQL, pipelines ETL, infrastructure cloud, modélisation de données', salary: '£40k–£70k' },
-        { title: 'Ingénieur QA / Testeur', skills: 'Automatisation des tests, rapports de bugs, Selenium, tests de régression', salary: '£28k–£48k' },
+        { title: 'Développeur logiciel junior', skills: 'Python, JavaScript, gestion de versions, revue de code' },
+        { title: 'Analyste support informatique', skills: 'Dépannage, réseaux, systèmes de tickets, assistance utilisateurs' },
+        { title: 'Analyste en cybersécurité', skills: 'Détection de menaces, outils SIEM, analyse de vulnérabilités, réponse aux incidents' },
+        { title: 'Designer UX / UI', skills: 'Figma, recherche utilisateur, wireframing, accessibilité, systèmes de design' },
+        { title: 'Ingénieur data', skills: 'SQL, pipelines ETL, infrastructure cloud, modélisation de données' },
+        { title: 'Ingénieur QA / Testeur', skills: 'Automatisation des tests, rapports de bugs, Selenium, tests de régression' },
       ],
     },
     whoFor: {
       heading: 'À qui s\'adresse la filière Technologie.',
       intro: 'Pas besoin d\'un CV rempli de concours. Il faut démontrer que vous pensez comme un technologiste — c\'est exactement ce que mesure cette évaluation.',
       profiles: [
-        { title: 'L\'autodidacte passionné', body: 'Vous avez construit des choses par vous-même — Scratch, tutoriels Python, mods de jeux, sites web. Jamais eu de stage formel, mais vous résolvez des problèmes avec la technologie. Cette évaluation donne à cette compétence autodidacte un score crédible et vérifiable.' },
+        { title: 'L\'autodidacte passionné', body: 'Vous avez construit des choses par vous-même — Scratch, tutoriels Python, mods de jeux, sites web. Jamais eu de stage formel, mais vous résolvez des problèmes avec la technologie. Cette évaluation vous montre où vous êtes solide et ce que vous pouvez améliorer.' },
         { title: 'L\'élève de Terminale en spécialité NSI', body: 'Vous étudiez (ou allez étudier) la spécialité Numérique et Sciences Informatiques et cherchez une expérience professionnelle réelle pour compléter la théorie. Les questions de domaine sont au même niveau conceptuel — basées sur des scénarios, pas sur la mémorisation.' },
         { title: 'Le résolveur de problèmes curieux', body: 'Vous n\'avez pas étudié l\'informatique formellement mais vous êtes naturellement analytique — vous aimez les puzzles, vous vous demandez comment les choses fonctionnent. Les phases d\'aptitude générale ont été conçues pour vous. La curiosité et le raisonnement comptent ici.' },
       ],
@@ -70,11 +64,11 @@ const FR: Record<TrackId, TrackData> = {
     faq: {
       heading: 'Questions fréquentes.',
       list: [
-        { q: 'Faut-il savoir coder pour passer la filière Technologie ?', a: 'Non — l\'évaluation mesure la pensée computationnelle et le raisonnement logique, pas la syntaxe de programmation. Des lycéens sans aucune expérience en code obtiennent régulièrement des scores dans les tranches les plus élevées. Cela dit, si vous avez déjà écrit du code, les questions de domaine vous seront plus familières.' },
-        { q: 'Quelles entreprises tech proposent des stages aux 14–18 ans ?', a: 'Des milliers d\'entreprises britanniques organisent des programmes structurés de stage pour lycéens — des grandes multinationales comme Google, Microsoft et Amazon jusqu\'aux start-ups et scale-ups tech locales. Beaucoup recherchent spécifiquement des candidats capables de soutenir leur dossier avec des données d\'évaluation.' },
+        { q: 'Faut-il savoir coder pour passer la filière Technologie ?', a: 'Non — l\'évaluation mesure la pensée computationnelle et le raisonnement logique, pas la syntaxe de programmation. Vous pouvez aussi obtenir un bon résultat sans expérience en code. Cela dit, si vous avez déjà écrit du code, les questions de domaine vous seront plus familières.' },
+        { q: 'Quelles entreprises tech proposent des stages aux 14–18 ans ?', a: 'Certaines grandes entreprises proposent des programmes de découverte aux lycéens, et beaucoup de petites entreprises locales accueillent des élèves qui en font la demande. Les dates, l’âge minimum et les lieux changent chaque année : consultez la page carrières de chaque entreprise. Eduentry n’organise pas de stages ; vous candidatez directement.' },
         { q: 'Comment la filière Technologie se compare-t-elle à la spécialité NSI ?', a: 'Les questions de domaine couvrent des concepts similaires (algorithmes, données, réseaux) mais sont formulées sous forme de scénarios, pas comme un examen. Vous appliquez le concept à une situation professionnelle réelle. Les élèves qui ne font pas NSI peuvent aussi très bien réussir — les scénarios sont conçus pour être accessibles.' },
-        { q: 'Mon rapport Eduentry m\'aidera-t-il pour une candidature en classe prépa ou école d\'ingénieur ?', a: 'La preuve de compétences mesurables et d\'une expérience professionnelle structurée est de plus en plus valorisée dans les dossiers de CPGE et d\'écoles d\'ingénieurs, notamment pour montrer une motivation authentique pour le domaine. Votre rapport vous donne un artefact concret à mentionner en entretien ou dans votre lettre de motivation.' },
-        { q: 'Puis-je repasser l\'évaluation pour obtenir un meilleur score ?', a: 'Chaque compte dispose d\'une évaluation complète. Cela garantit que votre rapport reflète des performances réelles, ce qui est ce que valorisent les employeurs. Si vous n\'êtes pas encore prêt, notre blog propose des guides de préparation ciblés pour la filière Technologie.' },
+        { q: 'Mon rapport Eduentry m\'aidera-t-il pour une candidature en classe prépa ou école d\'ingénieur ?', a: 'Vous pouvez vous en servir comme élément d’appui : il vous donne quelque chose de concret à raconter sur vos scores dans chaque domaine et sur ce que vous avez fait pour progresser. C’est le résultat de notre propre test, pas un diplôme officiel, et nous ne connaissons aucun établissement ni employeur qui l’exige. Voyez-le comme une préparation, à côté de vos notes, de vos projets et de votre expérience.' },
+        { q: 'Puis-je repasser l\'évaluation pour obtenir un meilleur score ?', a: 'Chaque compte dispose d\'une évaluation complète. Si vous n\'êtes pas encore prêt, notre blog propose des guides de préparation ciblés pour la filière Technologie.' },
       ],
     },
     otherTracks: {
@@ -88,7 +82,7 @@ const FR: Record<TrackId, TrackData> = {
     blog: { heading: 'Lectures recommandées' },
     finalCta: {
       h2: 'Votre stage tech commence ici.',
-      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Opportunités de placement réelles. Pas de CV nécessaire pour commencer.',
+      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Pas de CV nécessaire pour commencer.',
       btn: 'Commencer gratuitement — filière Technologie →',
       footnote: 'Gratuit pour tous les lycéens de 14 à 18 ans · 20 minutes · Résultats instantanés',
     },
@@ -107,22 +101,16 @@ const FR: Record<TrackId, TrackData> = {
   'business': {
     meta: {
       title: 'Évaluation de stage en Entreprise — Obtenez votre rapport de préparation business',
-      description: 'Évaluation de stage en entreprise gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. Analyse de marché, culture financière, raisonnement sur des cas business et stratégie. Trouvez un vrai stage en entreprise.',
+      description: 'Évaluation de stage en entreprise gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. Analyse de marché, culture financière, raisonnement sur des cas business et stratégie.',
     },
     hero: {
       badge: 'Filière Entreprise',
       h1: 'Prouvez que vous avez la maturité commerciale.',
-      p: 'Le master en gestion est l\'une des formations les plus demandées en France et au Royaume-Uni — ce qui rend la concurrence pour les stages redoutable. Notre évaluation mesure la culture business et la pensée analytique qui distinguent les candidats solides, et vous fournit un rapport crédible pour le prouver.',
+      p: 'Notre évaluation gratuite en 34 questions mesure votre préparation dans des domaines comme l’analyse de marché, la culture financière et la stratégie. Vous recevez des scores de 0 à 100 et un rapport personnalisé pour préparer vos candidatures.',
       cta: 'Commencer gratuitement — filière Entreprise →',
       blogLink: 'Lire nos guides de stage',
       trust: ['✓ Gratuit pour les lycéens', '✓ 14–18 ans', '✓ 20 minutes', '✓ Notation par IA', '✓ Rapport de préparation personnalisé'],
     },
-    stats: [
-      { stat: '29', label: 'entreprises françaises dans le Fortune Global 500 (2024)' },
-      { stat: '#7', label: 'rang de la France dans le PIB mondial (FMI, 2024)' },
-      { stat: '32k€+', label: 'salaire d\'entrée analyste business hors Île-de-France' },
-      { stat: '230k', label: 'étudiants en école de commerce et gestion en France' },
-    ],
     domain: {
       heading: 'Ce que mesure la filière Entreprise.',
       intro: '10 questions basées sur des scénarios couvrant le raisonnement commercial, la culture financière et la pensée stratégique dont tout stagiaire en entreprise a besoin dès son premier jour.',
@@ -141,23 +129,23 @@ const FR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'Où mène un stage en Entreprise.',
-      intro: 'Un stage business tôt dans votre parcours scolaire signale une maturité commerciale. Voici les postes que poursuivent nos meilleurs candidats de la filière Entreprise :',
+      intro: 'Exemples de métiers de ce domaine et des compétences qu’ils demandent. Eduentry n’organise ni stages ni recrutements.',
       list: [
-        { title: 'Analyste business', skills: 'Recueil des besoins, cartographie de processus, communication avec les parties prenantes, modélisation Excel', salary: '£28k–£42k' },
-        { title: 'Analyste financier junior', skills: 'Modélisation financière, analyse des écarts, prévisions, reporting', salary: '£30k–£48k' },
-        { title: 'Coordinateur opérations', skills: 'Logistique, gestion fournisseurs, optimisation de processus, planification', salary: '£24k–£35k' },
-        { title: 'Analyste stratégie et planification', skills: 'Étude de marché, analyse concurrentielle, planification de scénarios, présentations', salary: '£32k–£50k' },
-        { title: 'Assistant RH', skills: 'Coordination du recrutement, relations sociales, conformité aux politiques, SIRH', salary: '£22k–£32k' },
-        { title: 'Analyste en conseil en management', skills: 'Structuration de problèmes, communication client, synthèse de données, diaporamas', salary: '£38k–£60k' },
+        { title: 'Analyste business', skills: 'Recueil des besoins, cartographie de processus, communication avec les parties prenantes, modélisation Excel' },
+        { title: 'Analyste financier junior', skills: 'Modélisation financière, analyse des écarts, prévisions, reporting' },
+        { title: 'Coordinateur opérations', skills: 'Logistique, gestion fournisseurs, optimisation de processus, planification' },
+        { title: 'Analyste stratégie et planification', skills: 'Étude de marché, analyse concurrentielle, planification de scénarios, présentations' },
+        { title: 'Assistant RH', skills: 'Coordination du recrutement, relations sociales, conformité aux politiques, SIRH' },
+        { title: 'Analyste en conseil en management', skills: 'Structuration de problèmes, communication client, synthèse de données, diaporamas' },
       ],
     },
     whoFor: {
       heading: 'À qui s\'adresse la filière Entreprise.',
       intro: 'La culture commerciale ne s\'enseigne pas en cours — elle se développe en observant comment le monde fonctionne. Si cela vous décrit, cette filière a été faite pour vous.',
       profiles: [
-        { title: 'Le lecteur d\'actualité économique', body: 'Vous lisez Les Échos, le Financial Times ou L\'Usine Nouvelle et vous vous surprenez à analyser pourquoi les entreprises prennent telle ou telle décision. Vous avez déjà un instinct commercial — cette évaluation lui donne un score crédible et vérifié.' },
+        { title: 'Le lecteur d\'actualité économique', body: 'Vous lisez Les Échos, le Financial Times ou L\'Usine Nouvelle et vous vous surprenez à analyser pourquoi les entreprises prennent telle ou telle décision. Cette évaluation vous montre où vous êtes solide et ce que vous pouvez améliorer.' },
         { title: 'L\'élève en spécialité SES ou STMG', body: 'Vous étudiez Sciences Économiques et Sociales ou Sciences et Technologies du Management au lycée et cherchez une expérience professionnelle réelle pour donner du contexte à vos connaissances théoriques. Les questions de domaine sont calibrées pour challenger et récompenser exactement ce que vous avez appris.' },
-        { title: 'L\'élève entrepreneur', body: 'Vous avez lancé une mini-entreprise au lycée, vendu quelque chose en ligne ou organisé des événements. Vous comprenez ce que signifie produire des résultats. Cette évaluation donne à cette expérience pratique un score mesurable que les employeurs peuvent utiliser.' },
+        { title: 'L\'élève entrepreneur', body: 'Vous avez lancé une mini-entreprise au lycée, vendu quelque chose en ligne ou organisé des événements. Vous comprenez ce que signifie produire des résultats. Cette évaluation vous montre où vous êtes solide et ce que vous pouvez améliorer.' },
       ],
     },
     phases: {
@@ -173,10 +161,10 @@ const FR: Record<TrackId, TrackData> = {
     faq: {
       heading: 'Questions fréquentes.',
       list: [
-        { q: 'Faut-il étudier l\'économie ou la gestion pour passer la filière Entreprise ?', a: 'Pas du tout. La filière Entreprise repose sur la culture commerciale et le raisonnement — des compétences qui se développent en lisant l\'actualité, en comprenant le fonctionnement des entreprises et en analysant les décisions. La spécialité SES aide, mais des élèves sans ce parcours obtiennent régulièrement des scores dans les tranches les plus élevées.' },
-        { q: 'Quelles entreprises proposent des stages business aux 14–18 ans ?', a: 'Toutes les grandes entreprises du FTSE 100 ont des programmes formels d\'expérience professionnelle, et la plupart ont des parcours dédiés aux lycéens. Des cabinets d\'avocats, de conseil, des banques, des compagnies d\'assurance, des retailers et des PME de tous secteurs accueillent également des lycéens en stage structuré.' },
+        { q: 'Faut-il étudier l\'économie ou la gestion pour passer la filière Entreprise ?', a: 'Pas du tout. La filière Entreprise repose sur la culture commerciale et le raisonnement — des compétences qui se développent en lisant l\'actualité, en comprenant le fonctionnement des entreprises et en analysant les décisions. La spécialité SES aide, mais elle n’est pas nécessaire.' },
+        { q: 'Quelles entreprises proposent des stages business aux 14–18 ans ?', a: 'Certaines grandes entreprises proposent des programmes de découverte aux lycéens, et beaucoup de petites entreprises locales accueillent des élèves qui en font la demande. Les dates, l’âge minimum et les lieux changent chaque année : consultez la page carrières de chaque entreprise. Eduentry n’organise pas de stages ; vous candidatez directement.' },
         { q: 'Comment la culture commerciale est-elle évaluée dans l\'évaluation ?', a: 'La culture commerciale est mesurée par des questions basées sur des scénarios, pas par la mémorisation de définitions. On vous présente une situation — une entreprise face à une décision, une évolution de marché, une réclamation client — et on vous demande de raisonner à partir de celle-ci. Lire un journal économique de qualité une fois par semaine prépare mieux que d\'apprendre le vocabulaire business par cœur.' },
-        { q: 'Puis-je utiliser mon rapport Eduentry pour candidater à un cabinet financier ou juridique ?', a: 'Oui. Les programmes Spring Insight et les semaines d\'expérience professionnelle dans les grands cabinets financiers et juridiques demandent de plus en plus une preuve évaluée de préparation. Votre rapport Eduentry fournit une mesure fiable et tierce de votre aptitude et de vos connaissances du domaine.' },
+        { q: 'Puis-je utiliser mon rapport Eduentry pour candidater à un cabinet financier ou juridique ?', a: 'Vous pouvez vous en servir comme élément d’appui : il vous donne quelque chose de concret à raconter sur vos scores dans chaque domaine et sur ce que vous avez fait pour progresser. C’est le résultat de notre propre test, pas un diplôme officiel, et nous ne connaissons aucun établissement ni employeur qui l’exige. Voyez-le comme une préparation, à côté de vos notes, de vos projets et de votre expérience.' },
         { q: 'Quelle est la différence entre la filière Entreprise et la filière Analyse de données ?', a: 'La filière Entreprise se concentre sur la stratégie, la finance, les opérations et la prise en compte des parties prenantes — du raisonnement qualitatif soutenu par des données chiffrées. La filière Analyse de données met l\'accent sur la lecture de graphiques, l\'inférence statistique et l\'extraction d\'insights à partir de jeux de données. Si les deux vous attirent, la phase Profil d\'intérêts vous aidera à clarifier votre principal point d\'alignement.' },
       ],
     },
@@ -191,7 +179,7 @@ const FR: Record<TrackId, TrackData> = {
     blog: { heading: 'Lectures recommandées' },
     finalCta: {
       h2: 'Votre stage en entreprise commence ici.',
-      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Opportunités de placement réelles. Pas de CV nécessaire pour commencer.',
+      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Pas de CV nécessaire pour commencer.',
       btn: 'Commencer gratuitement — filière Entreprise →',
       footnote: 'Gratuit pour tous les lycéens de 14 à 18 ans · 20 minutes · Résultats instantanés',
     },
@@ -210,22 +198,16 @@ const FR: Record<TrackId, TrackData> = {
   'data-analytics': {
     meta: {
       title: 'Évaluation de stage en Analyse de données — Obtenez votre rapport de préparation data',
-      description: 'Évaluation de stage en analyse de données gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. Lecture de graphiques, statistiques, logique tableur, bases SQL et communication de données. Trouvez un vrai stage data.',
+      description: 'Évaluation de stage en analyse de données gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. Lecture de graphiques, statistiques, logique tableur, bases SQL et communication de données.',
     },
     hero: {
       badge: 'Filière Analyse de données',
       h1: 'Prouvez que vous savez transformer des données en décisions.',
-      p: 'Les postes d\'analyste de données ont progressé de 40 % au Royaume-Uni entre 2022 et 2024, mais 82 % des entreprises peinent à trouver des candidats avec les bonnes compétences. Notre évaluation gratuite mesure votre culture des données, votre raisonnement statistique et votre capacité à communiquer des insights — et produit un rapport sur lequel les employeurs peuvent agir.',
+      p: 'Notre évaluation gratuite en 34 questions mesure votre préparation dans des domaines comme la lecture de graphiques, les statistiques et les bases du SQL. Vous recevez des scores de 0 à 100 et un rapport personnalisé pour préparer vos candidatures.',
       cta: 'Commencer gratuitement — filière Analyse de données →',
       blogLink: 'Lire nos guides de stage',
       trust: ['✓ Gratuit pour les lycéens', '✓ 14–18 ans', '✓ 20 minutes', '✓ Notation par IA', '✓ Rapport de préparation personnalisé'],
     },
-    stats: [
-      { stat: '50 %', label: 'croissance des offres data en France (2022–2024)' },
-      { stat: '42k€+', label: 'salaire moyen data analyst junior à Paris' },
-      { stat: '180k+', label: 'professionnels de la data en France' },
-      { stat: '€5Mrd', label: 'marché de la data analytics en France (IDC, 2024)' },
-    ],
     domain: {
       heading: 'Ce que mesure la filière Analyse de données.',
       intro: '10 questions basées sur des scénarios couvrant toutes les compétences qu\'un analyste de données junior utilise dès sa première semaine — de la lecture de graphiques à la logique SQL en passant par la communication d\'un insight à un interlocuteur non technique.',
@@ -244,22 +226,22 @@ const FR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'Où mène un stage en Analyse de données.',
-      intro: 'La culture des données est la compétence la plus transférable de l\'économie moderne. Voici les postes que poursuivent nos meilleurs candidats de la filière Analyse de données — tous secteurs confondus :',
+      intro: 'Exemples de métiers de ce domaine et des compétences qu’ils demandent. Eduentry n’organise ni stages ni recrutements.',
       list: [
-        { title: 'Analyste de données junior', skills: 'SQL, Excel, Python basique, nettoyage de données, création de tableaux de bord, reporting aux parties prenantes', salary: '£28k–£45k' },
-        { title: 'Analyste Business Intelligence', skills: 'Power BI, Tableau, modélisation de données, suivi des KPI, tableaux de bord pour la direction', salary: '£32k–£52k' },
-        { title: 'Analyste étude de marché', skills: 'Conception de sondages, collecte de données, segmentation, benchmarking concurrentiel', salary: '£26k–£40k' },
-        { title: 'Analyste reporting', skills: 'Reporting automatisé, Excel/Google Sheets, rapprochement de données, suivi des SLA', salary: '£24k–£38k' },
-        { title: 'Analyste qualité des données', skills: 'Validation de données, détection d\'anomalies, gestion des données de référence, documentation', salary: '£26k–£42k' },
-        { title: 'Data Scientist (parcours après licence)', skills: 'Modélisation statistique, Python/R, pipelines ML, conception d\'expériences', salary: '£40k–£70k' },
+        { title: 'Analyste de données junior', skills: 'SQL, Excel, Python basique, nettoyage de données, création de tableaux de bord, reporting aux parties prenantes' },
+        { title: 'Analyste Business Intelligence', skills: 'Power BI, Tableau, modélisation de données, suivi des KPI, tableaux de bord pour la direction' },
+        { title: 'Analyste étude de marché', skills: 'Conception de sondages, collecte de données, segmentation, benchmarking concurrentiel' },
+        { title: 'Analyste reporting', skills: 'Reporting automatisé, Excel/Google Sheets, rapprochement de données, suivi des SLA' },
+        { title: 'Analyste qualité des données', skills: 'Validation de données, détection d\'anomalies, gestion des données de référence, documentation' },
+        { title: 'Data Scientist (parcours après licence)', skills: 'Modélisation statistique, Python/R, pipelines ML, conception d\'expériences' },
       ],
     },
     whoFor: {
       heading: 'À qui s\'adresse la filière Analyse de données.',
       intro: 'Pas besoin d\'être mathématicien — il faut être quelqu\'un qui se demande « que nous disent vraiment ces données ? ». Si c\'est votre réflexe naturel, cette filière est votre avantage concurrentiel.',
       profiles: [
-        { title: 'L\'élève curieux avec les chiffres', body: 'Vous cherchez naturellement des tendances dans l\'information. Vous avez utilisé Excel au-delà des fonctions de base, vous remarquez quand une statistique dans un article ne tient pas, et vous vous demandez « comment savent-ils ça ? ». Cette évaluation valide cet instinct avec un score vérifié.' },
-        { title: 'L\'élève fort en maths ou en sciences', body: 'Vous êtes solide en Mathématiques, Physique-Chimie ou SVT et cherchez une voie professionnelle qui applique ces compétences dans un contexte business. L\'analyse de données est ce pont — et les employeurs recherchent activement des élèves analytiques avec une exposition au monde réel.' },
+        { title: 'L\'élève curieux avec les chiffres', body: 'Vous cherchez naturellement des tendances dans l\'information. Vous avez utilisé Excel au-delà des fonctions de base, vous remarquez quand une statistique dans un article ne tient pas, et vous vous demandez « comment savent-ils ça ? ». Cette évaluation vous montre où vous êtes solide et ce que vous pouvez améliorer.' },
+        { title: 'L\'élève fort en maths ou en sciences', body: 'Vous êtes solide en Mathématiques, Physique-Chimie ou SVT et cherchez une voie professionnelle qui applique ces compétences dans un contexte business. L’analyse de données est ce pont.' },
         { title: 'L\'expert des tableurs', body: 'Vous avez utilisé Google Sheets ou Excel sérieusement — en construisant des modèles, en suivant des données, en créant des graphiques pour un projet ou une initiative. L\'évaluation est conçue précisément pour récompenser ces instincts data pratiques.' },
       ],
     },
@@ -277,9 +259,9 @@ const FR: Record<TrackId, TrackData> = {
       heading: 'Questions fréquentes.',
       list: [
         { q: 'Faut-il connaître Python ou SQL pour passer la filière Analyse de données ?', a: 'Pas au niveau que vous imaginez. Les questions SQL demandent de lire et d\'interpréter des requêtes, pas d\'en écrire de zéro. Python n\'apparaît pas dans la section de domaine. Si vous avez utilisé Excel sérieusement, travaillé avec des formules Google Sheets ou réalisé un travail de données en cours, vous êtes bien préparé.' },
-        { q: 'Quelles entreprises recrutent des stagiaires data lycéens au Royaume-Uni ?', a: 'Les rôles data existent dans tous les secteurs — des retailers comme Tesco et ASOS, des banques comme HSBC et Barclays, le NHS, HMRC et des entreprises tech ont des programmes de stage data pour lycéens. De nombreuses PME recrutent aussi des stagiaires data lycéens pour des travaux en mode projet. La rareté des candidats à l\'aise avec les données signifie même qu\'un lycéen aux compétences démontrées se démarque.' },
+        { q: 'Quelles entreprises recrutent des stagiaires data lycéens au Royaume-Uni ?', a: 'Certaines grandes entreprises proposent des programmes de découverte aux lycéens, et beaucoup de petites entreprises locales accueillent des élèves qui en font la demande. Les dates, l’âge minimum et les lieux changent chaque année : consultez la page carrières de chaque entreprise. Eduentry n’organise pas de stages ; vous candidatez directement.' },
         { q: 'En quoi l\'analyse de données diffère-t-elle d\'une simple utilisation d\'Excel ?', a: 'Excel est un outil — l\'analyse de données est une façon de penser. Le domaine évalue votre capacité à poser la bonne question face à un jeu de données, à détecter des erreurs, à choisir la bonne visualisation et à communiquer ce que les données signifient réellement. Ces compétences s\'appliquent que vous utilisiez Excel, Python, Power BI ou tout autre outil.' },
-        { q: 'Mon rapport de préparation m\'aidera-t-il à intégrer une licence ou un master en Data Science ou Statistiques ?', a: 'Les programmes de Mathématiques, Statistiques et Data Science cherchent de plus en plus des preuves de pensée analytique au-delà des notes d\'examen. Un score d\'évaluation vérifié démontrant un solide raisonnement data et des compétences en inférence statistique vous donne un point de preuve concret à mentionner dans votre dossier ou lors d\'entretiens.' },
+        { q: 'Mon rapport de préparation m\'aidera-t-il à intégrer une licence ou un master en Data Science ou Statistiques ?', a: 'Vous pouvez vous en servir comme élément d’appui : il vous donne quelque chose de concret à raconter sur vos scores dans chaque domaine et sur ce que vous avez fait pour progresser. C’est le résultat de notre propre test, pas un diplôme officiel, et nous ne connaissons aucun établissement ni employeur qui l’exige. Voyez-le comme une préparation, à côté de vos notes, de vos projets et de votre expérience.' },
         { q: 'Quelle est la différence entre les filières Analyse de données et Technologie ?', a: 'L\'Analyse de données se concentre sur l\'interprétation, la visualisation et la communication d\'insights à partir de données structurées — plus proche du côté analytique et Business Intelligence du secteur. La Technologie se concentre sur la logique de code, le développement logiciel, la cybersécurité et la conception de systèmes. Si les deux vous attirent, choisissez celle qui décrit votre journée idéale : travailler avec des jeux de données et des tableaux de bord, ou construire des logiciels et des systèmes.' },
       ],
     },
@@ -294,7 +276,7 @@ const FR: Record<TrackId, TrackData> = {
     blog: { heading: 'Lectures recommandées' },
     finalCta: {
       h2: 'Votre stage data commence ici.',
-      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Opportunités de placement réelles. Pas de CV nécessaire pour commencer.',
+      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Pas de CV nécessaire pour commencer.',
       btn: 'Commencer gratuitement — filière Analyse de données →',
       footnote: 'Gratuit pour tous les lycéens de 14 à 18 ans · 20 minutes · Résultats instantanés',
     },
@@ -313,22 +295,16 @@ const FR: Record<TrackId, TrackData> = {
   'digital-marketing': {
     meta: {
       title: 'Évaluation de stage en Marketing digital — Obtenez votre rapport de préparation marketing',
-      description: 'Évaluation de stage en marketing digital gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. SEO, stratégie réseaux sociaux, marketing de contenu, analytics et planification de campagnes. Trouvez un vrai stage en marketing.',
+      description: 'Évaluation de stage en marketing digital gratuite propulsée par l\'IA pour les lycéens de 14 à 18 ans. SEO, stratégie réseaux sociaux, marketing de contenu, analytics et planification de campagnes.',
     },
     hero: {
       badge: 'Filière Marketing digital',
       h1: 'Prouvez que vous savez développer une audience et générer des résultats.',
-      p: 'Les dépenses publicitaires digitales au Royaume-Uni ont atteint 29,6 milliards de livres en 2023 — et chaque livre nécessite des personnes qui comprennent les canaux, les audiences et la mesure. Notre évaluation gratuite le démontre, avec un rapport que les employeurs peuvent utiliser avant même de vous avoir rencontré.',
+      p: 'Notre évaluation gratuite en 34 questions mesure votre préparation dans des domaines comme le SEO, les réseaux sociaux, le contenu et l’analyse de campagnes. Vous recevez des scores de 0 à 100 et un rapport personnalisé pour préparer vos candidatures.',
       cta: 'Commencer gratuitement — filière Marketing digital →',
       blogLink: 'Lire nos guides de stage',
       trust: ['✓ Gratuit pour les lycéens', '✓ 14–18 ans', '✓ 20 minutes', '✓ Notation par IA', '✓ Rapport de préparation personnalisé'],
     },
-    stats: [
-      { stat: '55M+', label: 'internautes en France (Médiamétrie, 2024)' },
-      { stat: '7,5Mrd€', label: 'dépenses en publicité digitale en France (SRI/BUMP, 2023)' },
-      { stat: '28 %', label: 'croissance des offres en marketing digital (2021–2024)' },
-      { stat: '200k+', label: 'professionnels du marketing digital en France' },
-    ],
     domain: {
       heading: 'Ce que mesure la filière Marketing digital.',
       intro: '10 questions basées sur des scénarios couvrant tous les grands canaux digitaux — du référencement naturel au social payant en passant par l\'e-mailing. Chaque question vous place au cœur d\'une vraie décision marketing.',
@@ -347,21 +323,21 @@ const FR: Record<TrackId, TrackData> = {
     },
     roles: {
       heading: 'Où mène un stage en Marketing digital.',
-      intro: 'Le marketing digital est un domaine vaste avec des voies de spécialisation claires. Commencez par un stage couvrant plusieurs canaux — puis spécialisez-vous là où vous excellez.',
+      intro: 'Exemples de métiers de ce domaine et des compétences qu’ils demandent. Eduentry n’organise ni stages ni recrutements.',
       list: [
-        { title: 'Chargé de réseaux sociaux', skills: 'Stratégie plateforme, planification éditoriale, community management, social payant, analytics', salary: '£25k–£42k' },
-        { title: 'Chargé de contenu / Rédacteur web', skills: 'Rédaction SEO, stratégie blog, newsletters, scripts vidéo, voix de marque', salary: '£22k–£38k' },
-        { title: 'Analyste SEO', skills: 'Recherche de mots-clés, optimisation on-page, SEO technique, link building, GA4/GSC', salary: '£26k–£45k' },
-        { title: 'Chargé de marketing digital', skills: 'Campagnes multicanal, suivi de performance, tests A/B, intégration CRM', salary: '£24k–£38k' },
-        { title: 'Analyste SEA / Médias payants', skills: 'Google Ads, Meta Ads, ciblage d\'audience, stratégie d\'enchères, optimisation du ROAS', salary: '£28k–£48k' },
-        { title: 'Coordinateur e-mail marketing', skills: 'Segmentation, scénarios automatisés, tests A/B objet, délivrabilité, Klaviyo', salary: '£24k–£36k' },
+        { title: 'Chargé de réseaux sociaux', skills: 'Stratégie plateforme, planification éditoriale, community management, social payant, analytics' },
+        { title: 'Chargé de contenu / Rédacteur web', skills: 'Rédaction SEO, stratégie blog, newsletters, scripts vidéo, voix de marque' },
+        { title: 'Analyste SEO', skills: 'Recherche de mots-clés, optimisation on-page, SEO technique, link building, GA4/GSC' },
+        { title: 'Chargé de marketing digital', skills: 'Campagnes multicanal, suivi de performance, tests A/B, intégration CRM' },
+        { title: 'Analyste SEA / Médias payants', skills: 'Google Ads, Meta Ads, ciblage d\'audience, stratégie d\'enchères, optimisation du ROAS' },
+        { title: 'Coordinateur e-mail marketing', skills: 'Segmentation, scénarios automatisés, tests A/B objet, délivrabilité, Klaviyo' },
       ],
     },
     whoFor: {
       heading: 'À qui s\'adresse la filière Marketing digital.',
       intro: 'Les meilleurs spécialistes du marketing digital combinent instinct créatif et pensée analytique. Si les deux vous attirent, cette filière récompense exactement cette combinaison.',
       profiles: [
-        { title: 'Le créateur de contenu', body: 'Vous avez créé une chaîne YouTube, géré un compte TikTok, tenu un blog ou produit du contenu pour un projet scolaire ou associatif. Vous comprenez intuitivement ce qui pousse les gens à s\'arrêter et à s\'engager. Cette évaluation donne à cet instinct créatif un score commercial.' },
+        { title: 'Le créateur de contenu', body: 'Vous avez créé une chaîne YouTube, géré un compte TikTok, tenu un blog ou produit du contenu pour un projet scolaire ou associatif. Vous comprenez intuitivement ce qui pousse les gens à s\'arrêter et à s\'engager. Cette évaluation vous montre où vous êtes solide et ce que vous pouvez améliorer.' },
         { title: 'Le marketeur analytique', body: 'Ce qui vous attire dans le marketing, c\'est la donnée derrière — pourquoi certaines campagnes surpassent les autres, comment la dépense publicitaire se convertit en chiffre d\'affaires, ce que signalent réellement les métriques d\'engagement. Vous voulez mesurer les résultats, pas seulement les produire.' },
         { title: 'L\'élève polyvalent', body: 'Vous êtes solide en Français, en Communication ou en Management et cherchez une carrière qui mêle rédaction, stratégie et technologie. Le marketing digital est l\'un des rares domaines où les trois comptent à part égale — et où la polyvalence est un atout, pas un défaut.' },
       ],
@@ -380,9 +356,9 @@ const FR: Record<TrackId, TrackData> = {
       heading: 'Questions fréquentes.',
       list: [
         { q: 'Faut-il avoir beaucoup d\'abonnés sur les réseaux sociaux pour réussir dans cette filière ?', a: 'Absolument pas. L\'évaluation mesure la réflexion stratégique en marketing digital — pourquoi certaines décisions fonctionnent, quelles métriques signalent le succès, comment planifier une campagne. Avoir vos propres comptes aide à développer l\'intuition, mais 100 000 abonnés ne remplacent pas la compréhension de pourquoi une stratégie de contenu fonctionne.' },
-        { q: 'Quelles entreprises proposent des stages en marketing digital aux lycéens ?', a: 'Pratiquement toutes les entreprises ont désormais des besoins en marketing digital — marques e-commerce, agences, éditeurs SaaS, retailers, associations et commerces locaux organisent des expériences professionnelles pour lycéens. Les agences de marketing digital recrutent souvent des lycéens pour des semaines de projet définies, ce qui vous expose simultanément à plusieurs secteurs clients.' },
+        { q: 'Quelles entreprises proposent des stages en marketing digital aux lycéens ?', a: 'Certaines grandes entreprises proposent des programmes de découverte aux lycéens, et beaucoup de petites entreprises locales accueillent des élèves qui en font la demande. Les dates, l’âge minimum et les lieux changent chaque année : consultez la page carrières de chaque entreprise. Eduentry n’organise pas de stages ; vous candidatez directement.' },
         { q: 'Comment l\'évaluation teste-t-elle le SEO si je n\'ai jamais utilisé Google Search Console ?', a: 'Les questions SEO sont conceptuelles — elles évaluent si vous comprenez ce qui influence le positionnement dans les moteurs de recherche, pas si vous savez utiliser un outil particulier. Si vous vous êtes déjà demandé pourquoi un site apparaît au-dessus d\'un autre, ou si vous avez lu sur le SEO par curiosité, vous avez les bases. Les connaissances d\'outils spécifiques s\'acquièrent en entreprise.' },
-        { q: 'Mon rapport de préparation m\'aidera-t-il à intégrer une formation ou un apprentissage en marketing ?', a: 'Les deux. Les BTS Communication, les licences en marketing et les bachelors digitaux valorisent de plus en plus une culture digitale démontrée au-delà des bulletins scolaires. Les alternances en agences et équipes marketing internes recherchent spécifiquement des candidats capables de démontrer une sensibilité commerciale appliquée — votre rapport Eduentry fournit exactement cette preuve.' },
+        { q: 'Mon rapport de préparation m\'aidera-t-il à intégrer une formation ou un apprentissage en marketing ?', a: 'Vous pouvez vous en servir comme élément d’appui : il vous donne quelque chose de concret à raconter sur vos scores dans chaque domaine et sur ce que vous avez fait pour progresser. C’est le résultat de notre propre test, pas un diplôme officiel, et nous ne connaissons aucun établissement ni employeur qui l’exige. Voyez-le comme une préparation, à côté de vos notes, de vos projets et de votre expérience.' },
         { q: 'Est-ce que Marketing digital est la bonne filière si j\'aime écrire et créer ?', a: 'Oui — mais avec une dimension commerciale. Les meilleurs spécialistes du marketing digital combinent instinct créatif et rigueur analytique. Le domaine évalue les deux : les questions de copywriting et de ton éditorial récompensent le jugement créatif, tandis que les questions d\'analytics et de KPI récompensent votre capacité à mesurer si la créativité a porté ses fruits. Si vous n\'êtes fort que d\'un côté, le rapport vous montrera précisément où progresser.' },
       ],
     },
@@ -397,7 +373,7 @@ const FR: Record<TrackId, TrackData> = {
     blog: { heading: 'Lectures recommandées' },
     finalCta: {
       h2: 'Votre stage en marketing digital commence ici.',
-      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Opportunités de placement réelles. Pas de CV nécessaire pour commencer.',
+      p: 'Évaluation gratuite en 34 questions. Rapport IA de préparation. Pas de CV nécessaire pour commencer.',
       btn: 'Commencer gratuitement — filière Marketing digital →',
       footnote: 'Gratuit pour tous les lycéens de 14 à 18 ans · 20 minutes · Résultats instantanés',
     },

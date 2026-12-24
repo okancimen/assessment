@@ -177,7 +177,7 @@ export default function WorkExperienceTRPage() {
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
-            <span className="text-xs text-white/30 uppercase tracking-widest font-mono">Güvenilenler</span>
+            <span className="text-xs text-white/30 uppercase tracking-widest font-mono">Programı yürüten</span>
             <a href="https://mgnnetworks.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:opacity-100 opacity-80 transition-opacity cursor-pointer group">
               <Image src="/logos/magenta-networks.png" alt="Magenta Networks" width={28} height={28} className="rounded-sm opacity-90" style={{ filter: 'drop-shadow(0 0 4px rgba(255,255,255,0.1))' }} />
               <span className="text-sm text-white/60 font-medium group-hover:text-white/90 group-hover:underline transition-colors">Magenta Networks</span>
@@ -292,13 +292,13 @@ export default function WorkExperienceTRPage() {
                   </div>
                   <h3 className="text-xl font-bold text-white mb-2">20 Dakikalık Uyarlanabilir AI Testi</h3>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    2PL Madde Tepki Teorisi modeli kullanarak sert ve sosyal becerileri değerlendirir. Dört aşama: Genel Yetenek, Alan Bilgisi, Sosyal Beceriler (SJT) ve İlgi Profili.
+                    Sorular verdiğin cevaplara göre uyarlanır. Dört aşama: Genel Yetenek, Alan Bilgisi, Sosyal Beceriler (SJT) ve İlgi Profili.
                   </p>
-                  <p className="mt-3 text-xs text-white/40">Ücretsiz · Başlamak için giriş gerekmez</p>
+                  <p className="mt-3 text-xs text-white/40">Ücretsiz · Cevaplarını kaydedebilmemiz için hesap gerekir</p>
                 </div>
                 <div className="hidden sm:flex sm:w-1/2 items-start justify-start sm:pl-10 pt-1">
                   <div className="rounded-xl px-4 py-2 text-xs font-mono border border-[#A78BFA]/20 bg-[#A78BFA]/[0.06] text-[#A78BFA]">
-                    Anında AI İstihdam Edilebilirlik Raporu (PDF)
+                    Hesabında yapay zeka hazırlık raporu
                   </div>
                 </div>
               </div>
@@ -362,28 +362,28 @@ export default function WorkExperienceTRPage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">DAHA FAZLA OKU</p>
-            <h2 className="text-3xl font-bold text-white">Programın Arkasındaki Araştırma</h2>
-            <p className="mt-4 text-gray-400 max-w-xl mx-auto text-sm">Gerçek iş deneyiminin neden önemli olduğuna dair kanıt ve rehberler.</p>
+            <h2 className="text-3xl font-bold text-white">İş Deneyimi Üzerine Okumalar</h2>
+            <p className="mt-4 text-gray-400 max-w-xl mx-auto text-sm">İş deneyimi üzerine genel araştırma ve rehberler. Bu çalışmalar bu programı incelemedi.</p>
           </div>
           <div className="grid sm:grid-cols-2 gap-5">
             {[
               {
                 title: 'OECD Araştırması: Erken İş Deneyiminin Kariyer Sonuçları Üzerindeki Gizli Gücü',
-                desc: 'OECD verilerinin onlarca yılı, 20 yaşından önce yapılandırılmış iş deneyimi edinen öğrenciler için uzun vadeli kazanç ve kariyer yolu hakkında ne söylüyor.',
+                desc: 'OECD, erken iş deneyimi ile yetişkinlikteki iş sonuçları arasında ne buldu ve araştırma neyi söylemiyor?',
                 href: '/tr/insights/oecd-teenage-work-experience-career-outcomes',
                 tag: 'Araştırma',
                 color: '#A78BFA',
               },
               {
                 title: 'PISA 2025: Notlar Neden Düşüyor ve Çözüm Neden İş Deneyimi?',
-                desc: 'Küresel akademik performans düşüyor. Veriler, sınıf öğreniminin tek başına kapatamadiği yapısal bir açığa işaret ediyor.',
+                desc: 'PISA 2025 okuma ve matematikte ne buldu ve öğrenciler için ne anlama geliyor?',
                 href: '/tr/insights/pisa-2025-work-experience-student-readiness',
                 tag: 'Veri',
                 color: '#60A5FA',
               },
               {
-                title: 'Kariyer İçin 3 Aylık Programın Yarı Zamanlı İşten Neden Daha İyi Olduğu',
-                desc: 'OECD araştırması yapılandırılmış ve yapılandırılmamış iş deneyimini ayırt ediyor. Kariyer sonuçlarındaki fark büyük.',
+                title: '3 Aylık Program mı, Yarı Zamanlı İş mi? Nasıl Seçersin?',
+                desc: 'Her birinin ne sunduğu, maliyeti ve nasıl karar vereceğin.',
                 href: '/tr/insights/oecd-teenage-part-time-work-benefits',
                 tag: 'Araştırma',
                 color: '#34D399',

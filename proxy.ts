@@ -19,6 +19,8 @@ function detectLanguage(acceptLanguage: string | null): string {
   return 'en'
 }
 
+const LOCALE_LANG: Record<string, string> = { tr: 'tr', es: 'es', fr: 'fr', ar: 'ar', ru: 'ru', zh: 'zh' }
+
 const INTERNSHIP_PAGES: Record<string, string> = {
   '/internship': '/en',
   '/es/practicas': '/es',
@@ -109,7 +111,10 @@ export async function proxy(request: NextRequest) {
       pathname === '/llms.txt' ||
       pathname === '/api/mcp'
     ) {
-      return NextResponse.rewrite(new URL(`/ai${pathname}`, request.url))
+      // app/layout.tsx reads x-locale for the <html lang> attribute
+      const headers = new Headers(request.headers)
+      headers.set('x-locale', LOCALE_LANG[pathname.split('/')[1]] ?? 'en-GB')
+      return NextResponse.rewrite(new URL(`/ai${pathname}`, request.url), { request: { headers } })
     }
     // Functional routes → reuse existing internship/shared pages
     const rewrites: [string, string][] = [
@@ -201,8 +206,7 @@ export async function proxy(request: NextRequest) {
   }
 
   const localeSegment = request.nextUrl.pathname.split('/')[1]
-  const localeMap: Record<string, string> = { tr: 'tr', es: 'es', fr: 'fr', ar: 'ar', ru: 'ru', zh: 'zh' }
-  supabaseResponse.headers.set('x-locale', localeMap[localeSegment] ?? 'en-GB')
+  supabaseResponse.headers.set('x-locale', LOCALE_LANG[localeSegment] ?? 'en-GB')
 
   return supabaseResponse
 }

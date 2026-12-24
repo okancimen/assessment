@@ -9,7 +9,6 @@ export interface Recommendation {
 }
 
 export async function generateRecommendations(
-  childName: string,
   age: number,
   subjectScores: Record<string, { standardized_score: number; percentage: number }>,
   locale: AssessmentLocale = 'en'
@@ -25,7 +24,7 @@ export async function generateRecommendations(
 
   const prompt = `You are an educational advisor reviewing a child's standardised academic assessment.
 
-Child: ${childName}, Age: ${age} years
+Child's age: ${age} years
 Results (mean=100, SD=15 scale — lower scores need more support):
 ${scoreLines}
 

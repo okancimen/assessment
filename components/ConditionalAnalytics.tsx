@@ -1,14 +1,18 @@
 'use client'
 
 import Script from 'next/script'
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
+import { readConsent, subscribeConsent } from '@/lib/consent'
 
 type Site = 'com' | 'ai' | null
 
+/** Google Analytics and Clarity. Nothing loads until the visitor accepts analytics cookies. */
 export default function ConditionalAnalytics() {
+  const consent = useSyncExternalStore(subscribeConsent, readConsent, () => null)
   const [site, setSite] = useState<Site>(null)
 
   useEffect(() => {
+    if (consent !== 'granted') return
     const isAI = window.location.hostname.includes('eduentry.ai')
     const load = () => setSite(isAI ? 'ai' : 'com')
 
@@ -20,9 +24,9 @@ export default function ConditionalAnalytics() {
       events.forEach(e => window.removeEventListener(e, load))
       clearTimeout(timer)
     }
-  }, [])
+  }, [consent])
 
-  if (!site) return null
+  if (consent !== 'granted' || !site) return null
 
   if (site === 'ai') {
     return (

@@ -43,10 +43,11 @@ export default function InternshipApplyPage() {
   const needsConsent = age !== null && age < 16
 
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search)
-    const storedDob = params.get('dob') || sessionStorage.getItem('intern_dob')
-    const storedName = params.get('name') || sessionStorage.getItem('intern_name')
-    const storedParent = params.get('parent_email') || sessionStorage.getItem('intern_parent_email')
+    // Older links carried these details in the address; remove them from it.
+    if (window.location.search) window.history.replaceState(null, '', window.location.pathname)
+    const storedDob = sessionStorage.getItem('intern_dob')
+    const storedName = sessionStorage.getItem('intern_name')
+    const storedParent = sessionStorage.getItem('intern_parent_email')
     if (storedDob) setDob(storedDob)
     if (storedName) setFullName(storedName)
     if (storedParent) setParentEmail(storedParent)
@@ -134,8 +135,10 @@ export default function InternshipApplyPage() {
         }),
       })
       const data = await res.json()
-      if (!res.ok) throw new Error(data.error || 'Application failed')
-      trackEvent('internship_apply', { track_count: trackPrefs.length, year_group: yearGroup })
+      // 409: this student already has an unfinished test, so continue with it.
+      const alreadyApplied = res.status === 409 && !!data.assessment_id
+      if (!res.ok && !alreadyApplied) throw new Error(data.error || 'Application failed')
+      if (!alreadyApplied) trackEvent('internship_apply', { track_count: trackPrefs.length, year_group: yearGroup })
       sessionStorage.removeItem('intern_dob')
       sessionStorage.removeItem('intern_name')
       sessionStorage.removeItem('intern_parent_email')

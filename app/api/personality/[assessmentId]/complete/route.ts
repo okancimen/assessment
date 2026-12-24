@@ -30,7 +30,6 @@ export async function POST(
   const body = await req.json().catch(() => ({}))
   const locale: string = body.locale ?? 'en'
 
-  let childName: string
   let childDob: string
   let ageTier: 1 | 2 | 3 | 4
 
@@ -49,7 +48,6 @@ export async function POST(
 
     if (assessment) {
       if (assessment.status === 'completed') return NextResponse.json({ ok: true })
-      childName = assessment.guest_name ?? 'Your child'
       childDob = ageToDob(assessment.guest_age ?? 10)
       ageTier = assessment.age_tier as 1 | 2 | 3 | 4
       // fall through to scoring
@@ -66,7 +64,6 @@ export async function POST(
       if (ownedAssessment.status === 'completed') return NextResponse.json({ ok: true })
 
       const child = ownedAssessment.children as unknown as { name: string; date_of_birth: string }
-      childName = child.name
       childDob = child.date_of_birth
       ageTier = ownedAssessment.age_tier as 1 | 2 | 3 | 4
     } else {
@@ -84,7 +81,6 @@ export async function POST(
     if (assessment.status === 'completed') return NextResponse.json({ ok: true })
 
     const child = assessment.children as unknown as { name: string; date_of_birth: string }
-    childName = child.name
     childDob = child.date_of_birth
     ageTier = assessment.age_tier as 1 | 2 | 3 | 4
   } else {
@@ -152,7 +148,6 @@ export async function POST(
   after(async () => {
     try {
       const aiSummary = await generatePersonalitySummary({
-        childName,
         age,
         traitScores: traitScores as Record<Trait, number>,
         topStrengths,
