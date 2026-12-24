@@ -1700,7 +1700,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       'Çocuğunuzun gelecekte işsiz kalmaması için 8 alışkanlık: eleştirel düşünme, dijital okuryazarlık, finansal zeka ve gerçek iş deneyimi.',
     tldr: 'McKinsey\'nin araştırmasına göre 2030\'a kadar küresel iş gücünün %14\'ü — yaklaşık 375 milyon çalışan — meslek değiştirmek zorunda kalacak. Yapay zekanın kolayca ikame edemediği beceriler ise tutarlı biçimde şunlar öne çıkıyor: eleştirel düşünme, yaratıcılık, duygusal zeka ve inisiyatif. Bu beceriler okul notlarıyla değil, erken yaşta edinilen alışkanlıklarla kazanılıyor.',
     date: '2026-10-04',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '13 dk okuma',
     tags: ['Çocuk Gelişimi', 'Kariyer Gelişimi', 'Ebeveyn Rehberi', 'Dijital Okuryazarlık', 'Yapay Zeka', 'Finansal Okuryazarlık', 'Girişimcilik'],
     howToSteps: [
@@ -2051,7 +2051,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       'Dubai\'de lise hangi müfredatla okunmalı? GCSE + A Level vs IB Diploma karşılaştırması, KHDA Outstanding okullar, Türkiye ve UK üniversitelerine başvuru yolu — Dubai\'deki Türk aileler için.',
     tldr: 'Dubai\'de lise eğitimi KHDA lisanslı özel okullarda verilir. En yaygın müfredat İngiliz sistemidir (GCSE + A Level); ardından IB Diploma Programı ve Amerikan müfredatı gelir. A Level, UK ve uluslararası üniversiteler için; IB ise ABD ve Kanada dahil küresel seçenekler için güçlü bir temeldir.',
     date: '2026-10-19',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-24',
     readTime: '9 dk okuma',
     tags: ['Dubai', 'Lise', 'BAE Eğitim Sistemi', 'A Level', 'GCSE', 'IB', 'Ebeveyn Rehberi'],
     faqs: [
@@ -2323,7 +2323,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: `"Sınıf düzeyi" sabit bir nokta değil, bir aralıktır. MAP Matematik ortalamaları: 3. sınıf = RIT ${mathRit(3, 50)}, 4. sınıf = ${mathRit(4, 50)}, 5. sınıf = ${mathRit(5, 50)}. Sınıf sınıf kıyaslamalar, ileri/geride olma işaretleri ve ne yapmanız gerektiği.`,
     tldr: `"Sınıf düzeyi" sabit bir nokta değil, bir aralıktır. Çocuğunuz standart bir testte ulusal 25.–75. yüzdelik dilim arasında puan alıyorsa "sınıf düzeyindedir". MAP Matematik ulusal ortalaması güz döneminde 3. sınıfta RIT ${mathRit(3, 50)}, 4. sınıfta ${mathRit(4, 50)}, 5. sınıfta ${mathRit(5, 50)} puandır. Okul notları zayıf bir göstergedir — bir çocuk A alırken ulusal 50. yüzdelik dilimin altında olabilir. En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir.`,
     date: '2026-11-09',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '8 dk okuma',
     tags: ['Sınıf Düzeyi', 'NWEA MAP', 'ABD Eğitimi', 'Akademik Değerlendirme', 'Çocuk Gelişimi'],
     faqs: [
@@ -2359,7 +2359,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'MAP puanı çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır. PISA 2025 matematikte ABD 463, Türkiye 462, OECD 463, Singapur 563 puan aldı.',
     tldr: `MAP Growth çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır — küresel akranlarıyla değil. PISA 2025\'te ABD matematikte 463 puanla OECD ülkeleri arasında 22. sırada ve tam OECD ortalamasında. Türkiye 462 puanla hemen ardında. Çocuğunuz uluslararası üniversiteye veya küresel kariyere hedef koyuyorsa yalnızca ABD normları hikâyenin tamamını anlatmaz.`,
     date: '2026-11-09',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '8 dk okuma',
     tags: ['NWEA MAP', 'PISA', 'Uluslararası Eğitim', 'Akademik Değerlendirme', 'ABD Eğitimi'],
     faqs: [
@@ -2391,6 +2391,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'Çoğu ücretsiz çevrimiçi değerlendirme yalnızca matematik ve okumayı test eder — muhakemeyi atlayarak. Gerçek bir akademik değerlendirmenin neleri kapsadığı, kaçınılacak kırmızı bayraklar ve IRT uyarlanabilir testin nasıl işlediği.',
     tldr: '"Ücretsiz" çevrimiçi akademik değerlendirmelerin çoğu üç kriterden en az birinde başarısız olur: yalnızca matematik ve okumayı test ederler (muhakemeyi atlayarak), kendi kullanıcılarına kıyasla bir yüzdelik dilim bildirirler (normlara dayalı değil) ya da sabit yerine uyarlanabilir test kullanırlar. Anlamlı bir ücretsiz değerlendirme IRT uyarlanabilir teknoloji kullanır, müfredat derslerinin yanı sıra sözel ve sözel olmayan muhakemeyi de kapsar ve ulusal veya uluslararası norm grubuna göre sonuç bildirir.',
     date: '2026-11-09',
+    dateModified: '2026-12-24',
     readTime: '8 dk okuma',
     tags: ['Akademik Değerlendirme', 'Çevrimiçi Test', 'Çocuk Değerlendirme', 'Uyarlanabilir Test', 'IRT'],
     faqs: [
@@ -2462,6 +2463,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'CogAT muhakeme yeteneğini ölçer (ortalama 100, SD 16); MAP müfredat ustalığını ölçer (RIT ölçeği). Üstün zekâ tanımlamasında birlikte nasıl kullanıldıkları, puanlar ayrıştığında ne yapılacağı ve her birinin ne zaman kullanılacağı.',
     tldr: 'CogAT çocuğunuzun nasıl düşündüğünü ölçer — bilişsel işlemin etkinliğini. MAP Growth ve eyalet başarı testleri çocuğunuzun ne öğrendiğini ölçer — müfredat ustalığını. Araştırmalar yüksek CogAT + düşük öz-düzenlemenin, orta CogAT + yüksek azim ile geride kaldığını gösteriyor. Her ikisi birlikte bir performans açığının kapasite sorunu mu yoksa öğrenme fırsatı sorunu mu olduğunu ortaya koyar.',
     date: '2026-11-09',
+    dateModified: '2026-12-24',
     readTime: '8 dk okuma',
     tags: ['CogAT', 'NWEA MAP', 'Başarı Testi', 'Üstün Zekâ Programları', 'ABD Eğitimi'],
     faqs: [
@@ -2497,7 +2499,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: `9 yaşındaki bir çocuk genellikle 3.–4. sınıf aralığındadır. MAP Matematik ortalamaları: 3. sınıf = ${mathRit(3, 50)}, 4. sınıf = ${mathRit(4, 50)}. Üstün zekâ aralığı (90. yüzdelik dilim): 3. sınıf = ${mathRit(3, 90)}, 4. sınıf = ${mathRit(4, 90)}. Okuma ve muhakeme kıyaslamaları ve ek test ne zaman değerlendirilmeli.`,
     tldr: `9 yaşındaki bir çocuk genellikle 3.–4. sınıf aralığındadır. Ulusal MAP Matematik RIT ortalaması 3. sınıfta (güz) ${mathRit(3, 50)}; 4. sınıfta ${mathRit(4, 50)} puandır. 3. sınıfta ${mathRit(3, 90)}+ veya 4. sınıfta ${mathRit(4, 90)}+ puan çocuğu ulusal 90. yüzdelik dilime yerleştirir — çoğu ABD bölgesinde üstün zekâ sevkinin eşiği. Okuma için: 3. sınıf ortalaması ${readingRit(3, 50)} (üstün zekâ aralığı: ${readingRit(3, 90)}+); 4. sınıf ortalaması ${readingRit(4, 50)} (üstün zekâ aralığı: ${readingRit(4, 90)}+). Standartlaştırılmış muhakeme değerlendirmesinde (ortalama 100, SD 15) 9 yaşında 119+ puan 90. yüzdelik dilime karşılık gelir.`,
     date: '2026-11-09',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '8 dk okuma',
     tags: ['Sınıf Düzeyi', 'NWEA MAP', '9 Yaş', 'Üstün Zekâ Programları', 'Akademik Değerlendirme'],
     faqs: [
@@ -2665,7 +2667,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       'Staj değerlendirme formu nasıl doldurulur? Teknik beceriler, iletişim, dakiklik ve genel değerlendirme kriterleri. İşveren ve staj koordinatörü için puanlama rehberi ve sık yapılan hatalar.',
     tldr: 'Staj değerlendirme formu, işverenin stajyerin performansını teknik beceriler, iş tutumu, iletişim ve genel başarı gibi kriterler üzerinden puanladığı resmi bir belgedir. Tamamlanan form okula teslim edilir ve öğrencinin staj notunun hesaplanmasında kullanılır.',
     date: '2026-11-13',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-24',
     readTime: '7 dk okuma',
     tags: ['Staj', 'Staj Değerlendirme', 'Zorunlu Staj', 'Üniversite', 'Kariyer Rehberi'],
     faqs: [
@@ -2787,7 +2789,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'CAT4 SAS 115 = 84. yüzdelik dilim · SAS 120 = 91. yüzdelik dilim · SAS 127 = 96. yüzdelik dilim. Tam SAS → stanin → yüzdelik dilim tablosu ve İngiltere, BAE ve uluslararası okulların hangi eşikleri kullandığı.',
     tldr: 'CAT4 SAS puanları yaşa göre normalleştirilmiştir — SAS 100, çocuğunuzun yaşından bağımsız olarak her zaman 50. yüzdelik dilime karşılık gelir. Temel eşikler: SAS 112+, stanin 7\'ye girer (ortalamanın üzeri); SAS 120+, stanin 8\'e girer (yüksek); SAS 127+, stanin 9\'a girer (çok yüksek). BAE uluslararası okulları genellikle üstün zekalı tanımlaması için SAS 112+ kullanır; BAE seçici okullar (Dubai College gibi) SAS 115–120+ arar. Dört pil (Sözel, Sayısal, Sözel Olmayan, Uzamsal) ayrı puanlar üretir — piller arasındaki profil genellikle ortalama SAS\'tan daha açıklayıcıdır.',
     date: '2026-12-07',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     readTime: '6 dk okuma',
     tags: ['CAT4', 'BAE', 'Bilişsel Test', 'SAS Puanı', 'Değerlendirme', 'İngiliz Müfredatı'],
     faqs: [

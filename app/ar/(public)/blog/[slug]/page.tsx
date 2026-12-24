@@ -166,7 +166,7 @@ export default async function ARBlogPostPage({ params }: { params: Promise<{ slu
       )}
 
       <article className="prose prose-gray max-w-none space-y-12">
-        {getArabicBlogContent(post.contentSlug ?? slug)}
+        {getArabicBlogContent(slug, post.contentSlug)}
       </article>
       <AuthorBox locale="ar" />
 

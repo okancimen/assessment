@@ -1530,7 +1530,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       '8 habitudes qui protègent les enfants du chômage : pensée critique, maîtrise de l\'IA, culture financière et expérience réelle, selon McKinsey et l\'OCDE.',
     tldr: 'McKinsey estime que 375 millions de travailleurs dans le monde — 14% de la main-d\'œuvre — devront changer de métier d\'ici 2030. Mais les compétences les plus difficiles à reproduire pour l\'IA sont constantes dans toutes les grandes études : la pensée critique, la créativité, l\'intelligence émotionnelle et l\'initiative. Celles-ci ne se construisent pas avec des notes ; elles se construisent avec des habitudes formées tôt.',
     date: '2026-10-04',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '13 min de lecture',
     tags: ['Développement de l\'Enfant', 'Développement de Carrière', 'Guide des Parents', 'Alphabétisation Numérique', 'Entrepreneuriat'],
     faqs: [

@@ -166,7 +166,7 @@ export default async function FRBlogPostPage({ params }: { params: Promise<{ slu
       )}
 
       <article className="prose prose-gray max-w-none space-y-12">
-        {getFrenchBlogContent(post.contentSlug ?? slug)}
+        {getFrenchBlogContent(slug, post.contentSlug)}
       </article>
       <AuthorBox locale="fr" />
 

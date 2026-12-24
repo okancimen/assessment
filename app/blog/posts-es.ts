@@ -1266,7 +1266,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       '8 hábitos que protegen a los niños del desempleo: pensamiento crítico, IA, educación financiera y experiencia real, según McKinsey, el FEM y la OCDE.',
     tldr: 'McKinsey estima que unos 375 millones de trabajadores en todo el mundo — el 14% de la fuerza laboral — necesitarán cambiar de ocupación para 2030. Pero las habilidades más difíciles de replicar para la IA son consistentes en todos los estudios principales: pensamiento crítico, creatividad, inteligencia emocional e iniciativa. Estas no se construyen con calificaciones; se construyen con hábitos formados temprano.',
     date: '2026-10-04',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '13 min de lectura',
     tags: ['Desarrollo Infantil', 'Desarrollo Profesional', 'Guía para Padres', 'Alfabetización Digital', 'Emprendimiento'],
     faqs: [

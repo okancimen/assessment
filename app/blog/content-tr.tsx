@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
-import { US_CONTENT } from './content-us'
+import { localizedBlogContent } from './localized-content'
 import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit, readingRit } from '@/lib/nwea-rit-data'
 import { PISA_2025_OECD_AVERAGE, pisaRank, pisaSortedBy } from '@/lib/pisa-2025-data'
 import CtaLink from '@/components/ui/CtaLink'
@@ -9038,6 +9038,112 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
+  'staj-degerlendirme-formu': (
+    <>
+      <Callout>
+        Staj değerlendirme formunu stajyer değil, stajyerle birlikte çalışan yetkili doldurur. Her okulun formu ve teslim kuralı farklıdır. Önce bölümünüzün staj yönergesine bakın; bu yazıdaki örnekler genel bir rehberdir.
+      </Callout>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Formda genellikle neler bulunur?</h2>
+        <ul className="space-y-2 text-gray-700">
+          <Bullet><strong>Öğrenci bilgileri:</strong> ad soyad, öğrenci numarası, bölüm.</Bullet>
+          <Bullet><strong>İşyeri bilgileri:</strong> kurumun adı, stajın yapıldığı birim, yetkilinin adı ve görevi.</Bullet>
+          <Bullet><strong>Staj bilgileri:</strong> başlangıç ve bitiş tarihi, çalışılan gün sayısı, devamsızlık.</Bullet>
+          <Bullet><strong>Puanlama bölümü:</strong> mesleki bilgi, iletişim, devam ve ekip çalışması gibi ölçütler.</Bullet>
+          <Bullet><strong>Görüş bölümü:</strong> yetkilinin kısa yorumu.</Bullet>
+          <Bullet><strong>Onay:</strong> tarih, imza ve isteniyorsa kaşe.</Bullet>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">İşveren için: form adım adım nasıl doldurulur?</h2>
+        <ol className="space-y-3 text-gray-700 list-decimal pl-5">
+          <li><strong>Tarihleri ve gün sayısını kontrol edin.</strong> Formdaki bilgiler staj defteri ve işyeri kayıtlarıyla aynı olmalıdır.</li>
+          <li><strong>Stajyerle çalışan kişiye danışın.</strong> Formu başka biri imzalayacaksa, puanları günlük işi gören kişiyle birlikte verin.</li>
+          <li><strong>Her ölçütü ayrı değerlendirin.</strong> Bir konudaki iyi ya da kötü izlenim diğer puanları etkilemesin.</li>
+          <li><strong>Puanı bir örnekle destekleyin.</strong> Yorum bölümüne stajyerin yaptığı somut bir işi yazın.</li>
+          <li><strong>Boş alan bırakmayın.</strong> Değerlendiremediğiniz bir ölçüt varsa nedenini belirtin.</li>
+          <li><strong>İmzalayın ve istenen yolla teslim edin.</strong> Bazı okullar kapalı zarf, bazıları çevrimiçi gönderim ister.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Puanlama örneği: 1–5 arası ne anlama gelir?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Formda puanların açıklaması varsa onu kullanın. Yoksa aşağıdaki tablo tutarlı puan vermenize yardımcı olabilir. Resmî bir ölçek değildir.
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100">
+          <table className="min-w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Puan', 'Anlamı', 'Örnek'].map((h) => (
+                  <th key={h} className="px-4 py-3 text-left font-semibold text-gray-700">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100">
+              {[
+                ['5', 'Çok iyi', 'İşi kendi başına ve zamanında bitirdi, öneri de getirdi'],
+                ['4', 'İyi', 'İşi az destekle doğru biçimde tamamladı'],
+                ['3', 'Yeterli', 'İşi yönlendirmeyle tamamladı'],
+                ['2', 'Geliştirilmeli', 'Sık hatırlatma ve düzeltme gerekti'],
+                ['1', 'Yetersiz', 'Desteğe rağmen verilen işler tamamlanmadı'],
+              ].map((row) => (
+                <tr key={row[0]}>
+                  <td className="px-4 py-3 font-semibold text-gray-900">{row[0]}</td>
+                  <td className="px-4 py-3 text-gray-800">{row[1]}</td>
+                  <td className="px-4 py-3 text-gray-600">{row[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Yorum bölümüne ne yazılır?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          “Başarılı bir stajyerdi” gibi genel cümleler okula fazla bilgi vermez. Yapılan işi, sonucu ve geliştirilebilecek bir yönü yazın. Aşağıdakiler yalnızca örnektir; gerçek duruma göre değiştirin.
+        </p>
+        <ul className="space-y-2 text-gray-700">
+          <Check>“Haftalık satış tablosunu hazırladı. İkinci haftadan sonra tabloyu kontrol gerektirmeden tamamladı.”</Check>
+          <Check>“Müşteri e-postalarına yanıt taslağı yazdı. Yazım dili açıktı; teknik terimlerde desteğe ihtiyaç duydu.”</Check>
+          <Cross>“İyiydi, memnun kaldık.”</Cross>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Öğrenci için: ne yapmalısın?</h2>
+        <ul className="space-y-2 text-gray-700">
+          <Bullet><strong>Staj başlamadan:</strong> formu ve teslim kuralını bölümünden öğren.</Bullet>
+          <Bullet><strong>İlk hafta:</strong> formu yetkiliye göster; hangi ölçütlere göre değerlendirileceğini baştan bil.</Bullet>
+          <Bullet><strong>Staj ortasında:</strong> kısa bir geri bildirim iste. Eksiklerini düzeltmek için zamanın olur.</Bullet>
+          <Bullet><strong>Son hafta:</strong> formu nazikçe hatırlat; tarih, imza ve kaşe eksik mi kontrol et.</Bullet>
+          <Bullet><strong>Yapma:</strong> formu kendin doldurma, imzalama ya da puanları değiştirme.</Bullet>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sık yapılan hatalar</h2>
+        <ul className="space-y-2 text-gray-700">
+          <Cross>Tarihlerin veya gün sayısının staj defteriyle uyuşmaması</Cross>
+          <Cross>İmza, kaşe ya da tarihin eksik olması</Cross>
+          <Cross>Bütün ölçütlere düşünmeden aynı puanın verilmesi</Cross>
+          <Cross>Formun staj bittikten haftalar sonra istenmesi</Cross>
+          <Cross>Okulun kendi formu yerine başka bir formun kullanılması</Cross>
+        </ul>
+        <p className="text-gray-700 leading-relaxed mt-4">
+          Stajın bittiğini gösteren diğer belge için{' '}
+          <Link href="/tr/blog/staj-belgesi-nasil-alinir" className="text-indigo-600 hover:underline">staj belgesi nasıl alınır</Link>{' '}
+          yazımıza, rapor için{' '}
+          <Link href="/tr/blog/staj-raporu-nasil-yazilir" className="text-indigo-600 hover:underline">staj raporu nasıl yazılır</Link>{' '}
+          yazımıza bakabilirsin.
+        </p>
+      </section>
+    </>
+  ),
+
   'staj-belgesi-nasil-alinir': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
@@ -9881,6 +9987,6 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
 
 }
 
-export function getTurkishBlogContent(slug: string): React.ReactNode {
-  return TR_CONTENT[slug] ?? US_CONTENT[slug] ?? null
+export function getTurkishBlogContent(slug: string, contentSlug?: string): React.ReactNode {
+  return localizedBlogContent('tr', TR_CONTENT, slug, contentSlug)
 }

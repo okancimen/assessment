@@ -166,7 +166,7 @@ export default async function ESBlogPostPage({ params }: { params: Promise<{ slu
       )}
 
       <article className="prose prose-gray max-w-none space-y-12">
-        {getSpanishBlogContent(post.contentSlug ?? slug)}
+        {getSpanishBlogContent(slug, post.contentSlug)}
       </article>
       <AuthorBox locale="es" />
 

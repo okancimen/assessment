@@ -176,7 +176,7 @@ export default async function TRBlogPostPage({ params }: { params: Promise<{ slu
       </div>
 
       <article className="prose prose-gray max-w-none space-y-12">
-        {getTurkishBlogContent(post.contentSlug ?? slug)}
+        {getTurkishBlogContent(slug, post.contentSlug)}
       </article>
       <AuthorBox locale="tr" />
 

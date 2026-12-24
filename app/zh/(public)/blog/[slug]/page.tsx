@@ -166,7 +166,7 @@ export default async function ZHBlogPostPage({ params }: { params: Promise<{ slu
       )}
 
       <article className="prose prose-gray max-w-none space-y-12">
-        {getChineseBlogContent(post.contentSlug ?? slug)}
+        {getChineseBlogContent(slug, post.contentSlug)}
       </article>
       <AuthorBox locale="zh" />
 

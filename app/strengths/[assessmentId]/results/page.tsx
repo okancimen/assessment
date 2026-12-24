@@ -111,7 +111,9 @@ export default async function StrengthsResultsPage({
     }
   }
 
-  // Peer comparison: aggregate across ALL platform users, same age tier, min 5 peers
+  // Peer comparison: aggregate across ALL platform users, same age tier.
+  // Below this number the average is meaningless and could reveal one child's scores.
+  const MIN_PEERS = 5
   const AGE_RANGES: Record<number, string> = { 1: '6–9', 2: '10–13', 3: '14–17', 4: '18–20' }
   const ageRange = AGE_RANGES[pa.age_tier] ?? ''
 
@@ -124,14 +126,14 @@ export default async function StrengthsResultsPage({
 
   let peerAvgScores: Record<string, number> | null = null
   let peerCount = 0
-  if (peerAssessments && peerAssessments.length >= 1) {
+  if (peerAssessments && peerAssessments.length >= MIN_PEERS) {
     const peerIds = peerAssessments.map((a) => a.id)
     const { data: peerResults } = await admin
       .from('personality_results')
       .select('trait_scores')
       .in('assessment_id', peerIds)
 
-    if (peerResults && peerResults.length >= 1) {
+    if (peerResults && peerResults.length >= MIN_PEERS) {
       peerCount = peerResults.length
       const totals: Record<string, { sum: number; count: number }> = {}
       for (const r of peerResults) {

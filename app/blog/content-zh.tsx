@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
-import { US_CONTENT } from './content-us'
+import { localizedBlogContent } from './localized-content'
 import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit } from '@/lib/nwea-rit-data'
 
 export const ZH_CONTENT: Record<string, React.ReactNode> = {
@@ -3725,6 +3725,6 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
 
 }
 
-export function getChineseBlogContent(slug: string): React.ReactNode {
-  return ZH_CONTENT[slug] ?? US_CONTENT[slug] ?? null
+export function getChineseBlogContent(slug: string, contentSlug?: string): React.ReactNode {
+  return localizedBlogContent('zh', ZH_CONTENT, slug, contentSlug)
 }
