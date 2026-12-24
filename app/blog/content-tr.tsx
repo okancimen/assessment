@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { localizedBlogContent } from './localized-content'
+import { TR_GUIDES } from './content-tr-guides'
 import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit, readingRit } from '@/lib/nwea-rit-data'
 import { PISA_2025_OECD_AVERAGE, pisaRank, pisaSortedBy } from '@/lib/pisa-2025-data'
 import CtaLink from '@/components/ui/CtaLink'
@@ -21,6 +22,8 @@ const EdualistCtaTR = (
 )
 
 export const TR_CONTENT: Record<string, React.ReactNode> = {
+
+  ...TR_GUIDES,
 
   'wisc-v-scores-explained': (
     <>
