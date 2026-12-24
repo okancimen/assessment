@@ -106,7 +106,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [Data Analytics Track](https://eduentry.ai/data-analytics): Assessment covering data interpretation, SQL, statistics, and insight generation. Produces a Data Analytics readiness score and report.
 - [Digital Marketing Track](https://eduentry.ai/digital-marketing): Assessment covering SEO, social media, campaign management, and content strategy. Produces a Digital Marketing readiness score and report.
 - [About Eduentry.ai](https://eduentry.ai/about): About the Eduentry.ai platform — free adaptive internship readiness assessment for students aged 14–18.
-- [University Work Experience & Fellowship](https://eduentry.ai/work-experience): 20-minute internship readiness assessment for university students. The assessment is free. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks (fees from US$1,500 per month).
+- [University Work Experience & Fellowship](https://eduentry.ai/work-experience): 20-minute internship readiness assessment for university students. The assessment is free. Top scorers are invited to a fee-paying 3-month hybrid fellowship with Magenta Networks (fees from US$1,500 per month).
 - [Blog](https://eduentry.com/blog): Articles on internship preparation, work experience, career development, and university admissions for students aged 14–18.
 
 ### Eduentry.ai — Turkish (Türkçe)

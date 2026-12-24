@@ -330,7 +330,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **About** [https://eduentry.ai/about]: About the Eduentry.ai platform — free adaptive internship readiness assessment for students aged 14–18, AI-generated report, and global fellowship pathway.
 
-**University Work Experience & Fellowship** [https://eduentry.ai/work-experience]: 20-minute internship readiness assessment for university students. The assessment is free. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks (fees from US$1,500 per month). Four tracks: Marketing & Growth, Data & Research, Strategy & Operations, Technology.
+**University Work Experience & Fellowship** [https://eduentry.ai/work-experience]: 20-minute internship readiness assessment for university students. The assessment is free. Top scorers are invited to a fee-paying 3-month hybrid fellowship with Magenta Networks (fees from US$1,500 per month). Four tracks: Marketing & Growth, Data & Research, Strategy & Operations, Technology.
 
 ### Eduentry.ai locale landing pages
 

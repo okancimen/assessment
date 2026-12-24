@@ -194,7 +194,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'What the fellowship costs',
-        body: `The Magenta Networks fellowship is a paid programme: students pay a fee, starting from US$1,500 per month, and there is no salary. In return, participants work on applied projects for three months and can receive a reference and a portfolio.\n\nThe OECD research describes work experience in general. It does not study this programme, and it does not show that paying for a programme leads to a better career. Compare the full cost with paid jobs and free placements before you decide.`,
+        body: `The Magenta Networks fellowship is a fee-paying programme: students pay a fee, starting from US$1,500 per month, and there is no salary. In return, participants work on applied projects for three months and can receive a reference and a portfolio.\n\nThe OECD research describes work experience in general. It does not study this programme, and it does not show that paying for a programme leads to a better career. Compare the full cost with paid jobs and free placements before you decide.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -220,7 +220,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'Why now matters',
-        body: `PISA tests 15-year-olds, so it does not measure university students or predict who gets hired. It is still a good reminder to practise reading critically and working with numbers.\n\nThe Magenta Networks fellowship is one way to gain applied experience: three months of project work, reviewed weekly. It is a paid programme, with fees from US$1,500 per month. Paid jobs, free placements and your own projects can build the same skills.`,
+        body: `PISA tests 15-year-olds, so it does not measure university students or predict who gets hired. It is still a good reminder to practise reading critically and working with numbers.\n\nThe Magenta Networks fellowship is one way to gain applied experience: three months of project work, reviewed weekly. It is a fee-paying programme, with fees from US$1,500 per month. Paid jobs, free placements and your own projects can build the same skills.`,
       },
     ],
     cta: { label: 'Take the fellowship assessment →', href: '/work-experience/apply' },
@@ -246,7 +246,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'When to apply and what to expect',
-        body: `The fellowship is selective — top 10% of assessment scores. The assessment takes 20 minutes and is free. The fellowship itself is a paid programme, with fees from US$1,500 per month. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials.`,
+        body: `The fellowship is selective — top 10% of assessment scores. The assessment takes 20 minutes and is free. The fellowship itself is a fee-paying programme, with fees from US$1,500 per month. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -254,13 +254,13 @@ export const INSIGHT_POSTS: InsightPost[] = [
   {
     slug: 'oecd-teenage-part-time-work-benefits',
     title: '3-Month Fellowship or Part-Time Job: How to Choose',
-    description: 'A part-time job pays you; a paid fellowship charges you. Here is what each one offers, what the OECD research says, and how to decide.',
+    description: 'A part-time job pays you; a fee-paying fellowship charges you. Here is what each one offers, what the OECD research says, and how to decide.',
     tag: 'University Fellowship',
     readTime: '4 min',
     sections: [
       {
         heading: 'What the OECD says about working while you study',
-        body: `The OECD’s work on [teenage career readiness](https://www.oecd.org/en/publications/indicators-of-teenage-career-readiness_cec854f8-en.html) looks at part-time work, work placements and volunteering among the experiences that can be linked with better employment outcomes later. It does not say that a paid programme is better than a part-time job.\n\nPart-time work builds financial independence, resilience, and an understanding of how organisations function at ground level. A project-based programme gives you a piece of work to describe. They teach different things.`,
+        body: `The OECD’s work on [teenage career readiness](https://www.oecd.org/en/publications/indicators-of-teenage-career-readiness_cec854f8-en.html) looks at part-time work, work placements and volunteering among the experiences that can be linked with better employment outcomes later. It does not say that a fee-paying programme is better than a part-time job.\n\nPart-time work builds financial independence, resilience, and an understanding of how organisations function at ground level. A project-based programme gives you a piece of work to describe. They teach different things.`,
       },
       {
         heading: 'How to describe a part-time job in an application',
