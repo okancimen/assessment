@@ -126,6 +126,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [Empresa](https://eduentry.ai/es/empresa): Evaluación pista Empresa — estrategia, finanzas, operaciones, liderazgo.
 - [Análisis de Datos](https://eduentry.ai/es/analisis-de-datos): Evaluación pista Análisis de Datos — gráficos, SQL, insights, estadística.
 - [Marketing Digital](https://eduentry.ai/es/marketing-digital): Evaluación pista Marketing Digital — SEO, redes sociales, campañas, contenido.
+- [Programa profesional global de Magenta Networks](https://eduentry.ai/es/work-experience): Programa híbrido de pago de Magenta Networks para jóvenes de 14 a 22 años. 1.500 USD al mes durante el curso, o 4.500 USD por 3 meses. Empieza con un test gratuito.
 - [Blog ES](https://eduentry.com/es/blog): Guías de prácticas y carrera en español.
 
 ### Eduentry.ai — French (Français)
@@ -135,6 +136,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [Entreprise FR](https://eduentry.ai/fr/entreprise): Évaluation stage en entreprise — stratégie, finance, opérations, leadership.
 - [Analyse de données FR](https://eduentry.ai/fr/analyse-de-donnees): Évaluation stage en analyse de données — graphiques, SQL, insights, statistiques.
 - [Marketing digital FR](https://eduentry.ai/fr/marketing-digital): Évaluation stage en marketing digital — SEO, réseaux sociaux, campagnes, contenu.
+- [Programme professionnel mondial de Magenta Networks](https://eduentry.ai/fr/work-experience): Programme hybride payant de Magenta Networks pour les 14–22 ans. 1 500 USD par mois pendant l’année scolaire, ou 4 500 USD pour 3 mois. Commencez par un test gratuit.
 - [Blog FR](https://eduentry.com/fr/blog): Articles sur les stages, l'expérience professionnelle et l'orientation en français.
 
 ### Eduentry.ai — Arabic (العربية)
@@ -144,6 +146,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [أعمال AR](https://eduentry.ai/ar/aamal): مسار الأعمال — الاستراتيجية، المالية، العمليات، القيادة.
 - [تحليل البيانات AR](https://eduentry.ai/ar/bayanat): مسار تحليل البيانات — الرسوم البيانية، SQL، الرؤى، الإحصاء.
 - [التسويق الرقمي AR](https://eduentry.ai/ar/tawiq): مسار التسويق الرقمي — SEO، وسائل التواصل الاجتماعي، الحملات، المحتوى.
+- [البرنامج المهني العالمي من Magenta Networks](https://eduentry.ai/ar/work-experience): برنامج هجين برسوم من Magenta Networks للأعمار من 14 إلى 22 عاماً. 1,500 دولار أمريكي شهرياً خلال العام الدراسي، أو 4,500 دولار أمريكي لمدة 3 أشهر. ابدأ باختبار مجاني مدته 20 دقيقة.
 - [Blog AR](https://eduentry.com/ar/blog): مقالات التدريب والمسار المهني باللغة العربية.
 
 ### Eduentry.ai — Chinese (中文)
@@ -153,6 +156,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [商业 ZH](https://eduentry.ai/zh/shangye): 商业方向评估 — 战略、财务、运营、领导力。
 - [数据分析 ZH](https://eduentry.ai/zh/shuju): 数据分析方向评估 — 图表、SQL、分析洞察、统计。
 - [数字营销 ZH](https://eduentry.ai/zh/yingxiao): 数字营销方向评估 — SEO、社交媒体、广告投放、内容创作。
+- [Magenta Networks全球职业实践项目](https://eduentry.ai/zh/work-experience): Magenta Networks面向14至22岁学生的付费混合式项目。学期内每月1,500美元，或3个月共4,500美元。先参加20分钟的免费测评。
 - [Blog ZH](https://eduentry.com/zh/blog): 实习与职业发展中文指南。
 
 ### Eduentry.ai — Russian (Русский)
@@ -162,6 +166,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [Бизнес RU](https://eduentry.ai/ru/biznes): Направление бизнеса — стратегия, финансы, операции, лидерство.
 - [Анализ данных RU](https://eduentry.ai/ru/analiz-dannykh): Направление анализа данных — графики, SQL, аналитика, статистика.
 - [Цифровой маркетинг RU](https://eduentry.ai/ru/tsifrovoy-marketing): Направление цифрового маркетинга — SEO, соцсети, кампании, контент.
+- [Международная карьерная программа Magenta Networks](https://eduentry.ai/ru/work-experience): Платная гибридная программа Magenta Networks для возраста 14–22 года. 1500 долларов США в месяц в учебном году или 4500 долларов США за 3 месяца. Начните с бесплатного теста.
 - [Blog RU](https://eduentry.com/ru/blog): Статьи о стажировках и карьере на русском языке.
 
 ### Eduentry.ai blog posts — English

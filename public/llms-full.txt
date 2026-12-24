@@ -348,6 +348,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 - [https://eduentry.ai/es/empresa] — Pista Empresa — estrategia, finanzas, operaciones, liderazgo.
 - [https://eduentry.ai/es/analisis-de-datos] — Pista Análisis de Datos — gráficos, SQL, insights, estadística.
 - [https://eduentry.ai/es/marketing-digital] — Pista Marketing Digital — SEO, redes sociales, campañas, contenido.
+- [https://eduentry.ai/es/work-experience] — Programa híbrido de pago de Magenta Networks para jóvenes de 14 a 22 años. 1.500 USD al mes durante el curso, o 4.500 USD por 3 meses. Empieza con un test gratuito.
 
 **French (Français)**
 - [https://eduentry.ai/fr] — Page d'accueil en français. Évaluation de préparation au stage pour lycéens 14–18 ans; quatre pistes, rapport immédiat.
@@ -355,6 +356,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 - [https://eduentry.ai/fr/entreprise] — Piste Entreprise — stratégie, finance, opérations, leadership.
 - [https://eduentry.ai/fr/analyse-de-donnees] — Piste Analyse de données — graphiques, SQL, insights, statistiques.
 - [https://eduentry.ai/fr/marketing-digital] — Piste Marketing digital — SEO, réseaux sociaux, campagnes, contenu.
+- [https://eduentry.ai/fr/work-experience] — Programme hybride payant de Magenta Networks pour les 14–22 ans. 1 500 USD par mois pendant l’année scolaire, ou 4 500 USD pour 3 mois. Commencez par un test gratuit.
 
 **Arabic (العربية)**
 - [https://eduentry.ai/ar] — الصفحة الرئيسية بالعربية. تقييم جاهزية التدريب لطلاب الثانوية 14–18 عاماً؛ أربعة مسارات، تقرير فوري.
@@ -362,6 +364,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 - [https://eduentry.ai/ar/aamal] — مسار الأعمال — الاستراتيجية، المالية، العمليات، القيادة.
 - [https://eduentry.ai/ar/bayanat] — مسار تحليل البيانات — الرسوم البيانية، SQL، الرؤى، الإحصاء.
 - [https://eduentry.ai/ar/tawiq] — مسار التسويق الرقمي — SEO، وسائل التواصل الاجتماعي، الحملات، المحتوى.
+- [https://eduentry.ai/ar/work-experience] — برنامج هجين برسوم من Magenta Networks للأعمار من 14 إلى 22 عاماً. 1,500 دولار أمريكي شهرياً خلال العام الدراسي، أو 4,500 دولار أمريكي لمدة 3 أشهر. ابدأ باختبار مجاني مدته 20 دقيقة.
 
 **Russian (Русский)**
 - [https://eduentry.ai/ru] — Главная страница на русском. Оценка готовности к стажировке для учащихся 14–18 лет; четыре направления, мгновенный отчёт.
@@ -369,6 +372,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 - [https://eduentry.ai/ru/biznes] — Направление бизнеса — стратегия, финансы, операции, лидерство.
 - [https://eduentry.ai/ru/analiz-dannykh] — Направление анализа данных — графики, SQL, аналитика, статистика.
 - [https://eduentry.ai/ru/tsifrovoy-marketing] — Направление цифрового маркетинга — SEO, соцсети, кампании, контент.
+- [https://eduentry.ai/ru/work-experience] — Платная гибридная программа Magenta Networks для возраста 14–22 года. 1500 долларов США в месяц в учебном году или 4500 долларов США за 3 месяца. Начните с бесплатного теста.
 
 **Chinese (中文)**
 - [https://eduentry.ai/zh] — 中文首页。面向14至18岁高中生的实习准备评估；四个方向，即时报告。
@@ -376,6 +380,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 - [https://eduentry.ai/zh/shangye] — 商业方向 — 战略、财务、运营、领导力。
 - [https://eduentry.ai/zh/shuju] — 数据分析方向 — 图表、SQL、分析洞察、统计。
 - [https://eduentry.ai/zh/yingxiao] — 数字营销方向 — SEO、社交媒体、广告投放、内容创作。
+- [https://eduentry.ai/zh/work-experience] — Magenta Networks面向14至22岁学生的付费混合式项目。学期内每月1,500美元，或3个月共4,500美元。先参加20分钟的免费测评。
 
 ---
 

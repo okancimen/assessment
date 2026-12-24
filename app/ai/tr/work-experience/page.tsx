@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { FELLOWSHIP_LANGUAGES } from '@/app/ai/_lib/fellowship-i18n'
 
 const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/tr/work-experience`
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title: { absolute: 'Global Kariyer Programı, 14–22 Yaş (Ücretli) — Eduentry.ai' },
   description:
     'Magenta Networks’ün 14–22 yaş için ücretli hibrit programı. Okul döneminde aylık 1.500 ABD doları, 3 aylık program toplam 4.500 ABD doları. Ücretsiz 20 dakikalık testle başla.',
-  alternates: { canonical: PAGE_URL },
+  alternates: { canonical: PAGE_URL, languages: FELLOWSHIP_LANGUAGES },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',

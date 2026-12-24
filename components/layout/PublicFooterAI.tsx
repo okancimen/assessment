@@ -116,7 +116,7 @@ const HOME: Record<Locale, string>       = { en: '/', tr: '/tr', es: '/es', fr: 
 const BLOG: Record<Locale, string>       = { en: 'https://eduentry.com/blog', tr: 'https://eduentry.com/tr/blog', es: 'https://eduentry.com/es/blog', fr: 'https://eduentry.com/fr/blog', ar: 'https://eduentry.com/ar/blog', ru: 'https://eduentry.com/ru/blog', zh: 'https://eduentry.com/zh/blog' }
 const HOW: Record<Locale, string>        = { en: '/#how-it-works', tr: '/tr#how-it-works', es: '/es#how-it-works', fr: '/fr#how-it-works', ar: '/ar#how-it-works', ru: '/ru#how-it-works', zh: '/zh#how-it-works' }
 const INSIGHTS: Record<Locale, string>   = { en: '/insights', tr: '/tr/insights', es: '/insights', fr: '/insights', ar: '/insights', ru: '/insights', zh: '/insights' }
-const FELLOWSHIP: Record<Locale, string> = { en: '/work-experience', tr: '/tr/work-experience', es: '/work-experience', fr: '/work-experience', ar: '/work-experience', ru: '/work-experience', zh: '/work-experience' }
+const FELLOWSHIP: Record<Locale, string> = { en: '/work-experience', tr: '/tr/work-experience', es: '/es/work-experience', fr: '/fr/work-experience', ar: '/ar/work-experience', ru: '/ru/work-experience', zh: '/zh/work-experience' }
 const APPLY: Record<Locale, string>      = { en: '/apply', tr: '/apply', es: '/apply', fr: '/apply', ar: '/apply', ru: '/apply', zh: '/apply' }
 
 export default function PublicFooterAI() {

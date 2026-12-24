@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { FELLOWSHIP_LANGUAGES } from '@/app/ai/_lib/fellowship-i18n'
 
 const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/work-experience`
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title: { absolute: 'Global Career Fellowship for Ages 14–22 — Eduentry.ai' },
   description:
     'A fee-paying hybrid fellowship for ages 14–22, run by Magenta Networks. US$1,500 a month in the school year, or US$4,500 for 3 months. Start with a free 20-minute test.',
-  alternates: { canonical: PAGE_URL },
+  alternates: { canonical: PAGE_URL, languages: FELLOWSHIP_LANGUAGES },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
