@@ -8,13 +8,13 @@ const PAGE_URL = `${BASE_URL}/work-experience`
 export const metadata: Metadata = {
   title: { absolute: 'University Work Experience & Global Fellowship — Eduentry.ai' },
   description:
-    'Take the 20-minute AI Internship Readiness Assessment. Top 10% of university students get selected for a 3-month hybrid fellowship working on live Singapore tech deliverables via Magenta Networks.',
+    'Take the 20-minute AI Internship Readiness Assessment. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks. Fees start from US$1,500.',
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
     title: 'University Work Experience & Global Fellowship — Eduentry.ai',
-    description: 'AI-powered career fellowship for university students. 20-min assessment → top 10% selected for 3-month hybrid fellowship with Singapore tech leads.',
+    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a paid 3-month programme for invited students. Fees from US$1,500.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai University Fellowship' }],
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     site: '@eduentrycom',
     creator: '@eduentrycom',
     title: 'University Work Experience & Global Fellowship — Eduentry.ai',
-    description: 'AI-powered career fellowship for university students. 20-min assessment → top 10% selected for 3-month fellowship with Singapore tech leads.',
+    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a paid 3-month programme for invited students. Fees from US$1,500.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -71,7 +71,7 @@ const TRACKS = [
 const FAQS = [
   {
     q: 'Who is eligible to apply?',
-    a: 'Any university student globally — Year 1 through Final Year and Placement Year — is eligible. There are no GPA requirements. The assessment is the only filter: top 10% of scorers are invited to the fellowship.',
+    a: 'Any university student globally — Year 1 through Final Year and Placement Year — is eligible. There are no GPA requirements. The assessment is the only filter: top 10% of scorers are invited to the fellowship, which is a paid programme.',
   },
   {
     q: 'How much time does the fellowship require?',
@@ -79,7 +79,7 @@ const FAQS = [
   },
   {
     q: 'Is there a cost to apply or participate?',
-    a: 'Cohort 1 is 100% free — both the AI assessment and the fellowship itself. Eduentry covers all participation costs. There is no fee at any stage.',
+    a: 'The AI assessment is free. The fellowship is a paid programme: students pay a fee, starting from US$1,500. It is not a salaried job. You decide whether to join after you are invited, and you should check the full price and terms before you pay.',
   },
   {
     q: 'What happens after the fellowship?',
@@ -99,12 +99,12 @@ const SERVICE_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Magenta Networks University Fellowship',
-  description: 'A 3-month hybrid fellowship for university students. AI assessment → top 10% selected for live Singapore tech deliverables, weekly mentorship, and a verified exit certificate.',
+  description: 'A paid 3-month hybrid fellowship for university students, with fees from US$1,500. Free AI assessment → top 10% invited to work on live Singapore tech deliverables, weekly mentorship, and a verified exit certificate.',
   url: `${PAGE_URL}`,
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.ai' },
   serviceType: 'Work Experience Fellowship',
   areaServed: 'Worldwide',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', availability: 'https://schema.org/InStock' },
+  offers: { '@type': 'AggregateOffer', lowPrice: '1500', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
 }
 
 const FAQ_JSON_LD = {
@@ -157,9 +157,9 @@ export default function WorkExperiencePage() {
 
           {/* Subheadline */}
           <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
-            Take the 20-minute AI Internship Readiness Assessment. Top 10% get selected for a
-            <strong className="text-white"> 3-Month Hybrid Fellowship</strong> working on live Singapore
-            tech deliverables via Magenta Networks.
+            Take the 20-minute AI Internship Readiness Assessment. Top 10% are invited to a
+            <strong className="text-white"> paid 3-month hybrid fellowship</strong> working on live Singapore
+            tech deliverables with Magenta Networks. The assessment is free; fellowship fees start from US$1,500.
           </p>
 
           {/* CTAs */}
@@ -242,7 +242,7 @@ export default function WorkExperiencePage() {
           <div className="text-center mb-14">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">THE PROGRAMME</p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white">3-Month Hybrid Fellowship</h2>
-            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Remote-first, globally mentored, outcome-driven.</p>
+            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Remote-first and mentored. This is a paid programme: fees start from US$1,500.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-6">

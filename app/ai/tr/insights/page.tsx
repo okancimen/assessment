@@ -5,14 +5,14 @@ const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/tr/insights`
 
 export const metadata: Metadata = {
-  title: { absolute: 'İçgörüler — Staj & Burs Araştırması | Eduentry.ai' },
+  title: { absolute: 'İçgörüler — Staj & Program Araştırması | Eduentry.ai' },
   description:
-    'Lise öğrencileri için staj hazırlığına ve üniversite burs adayları için kanıta dayalı araştırma ve pratik rehberler.',
+    'Lise öğrencileri için staj hazırlığına ve üniversite program adayları için kanıta dayalı araştırma ve pratik rehberler.',
   alternates: { canonical: PAGE_URL },
   robots: { index: false, follow: true },
   openGraph: {
     type: 'website',
-    title: 'İçgörüler — Staj & Burs Araştırması | Eduentry.ai',
+    title: 'İçgörüler — Staj & Program Araştırması | Eduentry.ai',
     description: 'Öğrenciler için staj hazırlığı ve iş deneyimi üzerine kanıta dayalı rehberler.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@eduentrycom',
     creator: '@eduentrycom',
-    title: 'İçgörüler — Staj & Burs Araştırması | Eduentry.ai',
-    description: 'Lise öğrencileri ve üniversite burs adayları için kanıta dayalı staj hazırlık araştırmaları ve pratik rehberler.',
+    title: 'İçgörüler — Staj & Program Araştırması | Eduentry.ai',
+    description: 'Lise öğrencileri ve üniversite program adayları için kanıta dayalı staj hazırlık araştırmaları ve pratik rehberler.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -74,12 +74,12 @@ const FELLOWSHIP_POSTS = [
   },
   {
     slug: 'how-to-find-internship-as-student',
-    title: 'Kariyerini Gerçekten İlerletecek Burs Programını Nasıl Bulursun?',
+    title: 'Kariyerini Gerçekten İlerletecek Programı Nasıl Bulursun?',
     desc: 'Başvurular, outreach ve staj yeri alan adayları diğerlerinden ayıran sinyalleri kapsayan pratik rehber.',
   },
   {
     slug: 'oecd-teenage-part-time-work-benefits',
-    title: 'Kariyer İçin 3 Aylık Bursun Yarı Zamanlı İşten Neden Daha İyi Olduğu',
+    title: 'Kariyer İçin 3 Aylık Programın Yarı Zamanlı İşten Neden Daha İyi Olduğu',
     desc: 'OECD araştırması yapılandırılmış ve yapılandırılmamış iş deneyimini ayırt ediyor. Kariyer sonuçlarındaki fark büyük.',
   },
 ]
@@ -120,7 +120,7 @@ export default function InsightsTRPage() {
           <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-4">İÇGÖRÜLER</p>
           <h1 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-6">Araştırma & Rehberler</h1>
           <p className="text-lg text-gray-400 max-w-xl mx-auto leading-relaxed">
-            Lise staj başvurucuları ve üniversite burs adayları için kanıta dayalı araştırma ve pratik rehberler.
+            Lise staj başvurucuları ve üniversite program adayları için kanıta dayalı araştırma ve pratik rehberler.
           </p>
         </div>
       </section>
@@ -157,17 +157,17 @@ export default function InsightsTRPage() {
         </div>
       </section>
 
-      {/* Bölüm 2: Üniversite Burs Programı */}
+      {/* Bölüm 2: Ücretli Üniversite Programı */}
       <section className="px-6 py-16 border-t border-white/[0.04] bg-[#050505]">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-2">BÖLÜM 2</p>
-              <h2 className="text-2xl font-bold text-white">Üniversite Burs Programı</h2>
-              <p className="mt-2 text-sm text-gray-400 max-w-lg">3 aylık Magenta Networks bursuna başvuran üniversite öğrencileri için araştırma ve strateji.</p>
+              <h2 className="text-2xl font-bold text-white">Ücretli Üniversite Programı</h2>
+              <p className="mt-2 text-sm text-gray-400 max-w-lg">3 aylık Magenta Networks programını düşünen üniversite öğrencileri için araştırma ve strateji. Program ücretlidir ve 1.500 ABD dolarından başlar.</p>
             </div>
             <Link href="/tr/work-experience/apply" className="shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold border border-[#A78BFA]/30 text-[#A78BFA] hover:bg-[#A78BFA]/10 transition-colors whitespace-nowrap">
-              Burs Başvurusu →
+              Program Başvurusu →
             </Link>
           </div>
 

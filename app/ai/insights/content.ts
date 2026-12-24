@@ -194,7 +194,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'The fellowship as a career investment',
-        body: `The Magenta Networks fellowship is unpaid in the conventional sense — there is no salary. But the OECD framework suggests this is the wrong way to think about it. The investment is three months of applied work, the return is a verified deliverable, a named reference from a Singapore tech organisation, and an accelerated position on the career trajectory the data describes.\n\nFor most candidates, the question is not whether to do a fellowship — it is whether they score in the top 10% of the assessment to get selected.`,
+        body: `The Magenta Networks fellowship is a paid programme: students pay a fee, starting from US$1,500, and there is no salary. In return, participants work on applied projects for three months and can receive a reference and a portfolio.\n\nThe OECD research describes work experience in general. It does not study this programme, and it does not show that paying for a programme leads to a better career. Compare the full cost with paid jobs and free placements before you decide.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -220,7 +220,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'Why now matters',
-        body: `The PISA decline creates a specific opportunity for students who close the gap proactively. In a cohort where reading and maths scores are lower on average, a candidate who has demonstrable applied experience stands out more sharply than they would have five years ago.\n\nThe fellowship is one of the fastest ways to close the gap — three months of real applied work, reviewed weekly by experienced practitioners, produces a more significant signal than any additional qualification.`,
+        body: `The PISA decline creates a specific opportunity for students who close the gap proactively. In a cohort where reading and maths scores are lower on average, a candidate who has demonstrable applied experience stands out more sharply than they would have five years ago.\n\nThe Magenta Networks fellowship is one way to gain applied experience: three months of project work, reviewed weekly. It is a paid programme, with fees from US$1,500. Paid jobs, free placements and your own projects can build the same skills.`,
       },
     ],
     cta: { label: 'Take the fellowship assessment →', href: '/work-experience/apply' },
@@ -246,7 +246,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'When to apply and what to expect',
-        body: `The fellowship is selective — top 10% of assessment scores. The assessment takes 20 minutes and is free to take. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials. Students with strong assessment scores but no prior experience have been selected. Students with impressive CVs but weak assessment scores have not.`,
+        body: `The fellowship is selective — top 10% of assessment scores. The assessment takes 20 minutes and is free. The fellowship itself is a paid programme, with fees from US$1,500. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -272,7 +272,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'The fellowship as a structured investment',
-        body: `The Magenta Networks fellowship is designed around exactly the model the OECD identifies as high-return: defined deliverables, weekly supervisor feedback, a final presentation to stakeholders, and a verified exit record.\n\nFor a university student weighing a part-time job against a fellowship, the OECD framing is useful: both require time. One produces transferable credentials and a specific reference. The other produces income and general professional experience. Neither is wrong — but they are not equivalent if your goal is to accelerate your career trajectory.`,
+        body: `The Magenta Networks fellowship is designed around exactly the model the OECD identifies as high-return: defined deliverables, weekly supervisor feedback, a final presentation to stakeholders, and a verified exit record.\n\nFor a university student weighing a part-time job against a fellowship, cost matters too. A part-time job pays you. The fellowship charges a fee, starting from US$1,500, and offers project work, feedback and a reference. Choose the option that fits your goals and your budget.`,
       },
     ],
     cta: { label: 'View the fellowship structure →', href: '/work-experience' },

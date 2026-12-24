@@ -7,7 +7,7 @@ export interface InsightPost {
   slug: string
   title: string
   description: string
-  tag: 'Lise Stajı' | 'Üniversite Burs Programı' | 'Kariyer Rehberi'
+  tag: 'Lise Stajı' | 'Ücretli Üniversite Programı' | 'Kariyer Rehberi'
   readTime: string
   sections: InsightSection[]
   cta: { label: string; href: string }
@@ -175,9 +175,9 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
   // ── ÜNİVERSİTE BURS PROGRAMI ────────────────────────────────────────────
   {
     slug: 'oecd-teenage-work-experience-career-outcomes',
-    title: 'OECD Kariyer Verileri Burs Başvuruna Ne Anlam Katıyor?',
+    title: 'OECD Kariyer Verileri Program Başvuruna Ne Anlam Katıyor?',
     description: 'On yıllık OECD araştırması, 25 yaşından önce yapılandırılmış iş deneyiminin yaşam boyu kariyer yolu üzerinde orantısız bir etki yarattığını gösteriyor. Üniversiteli biri için bu şu an ne anlama geliyor?',
-    tag: 'Üniversite Burs Programı',
+    tag: 'Ücretli Üniversite Programı',
     readTime: '6 dk',
     sections: [
       {
@@ -186,24 +186,24 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Neden "yapılandırılmış" anahtar kelime?',
-        body: `Her iş deneyimi bu sonuçları üretmiyor. Yarı zamanlı bar işi dayanıklılık ve zaman yönetimi oluşturuyor. Yapılandırılmamış ofis bağlantısı aşinalık oluşturuyor. İkisi de OECD çalışmalarının tanımladığı kariyer hızlanmasını üretmiyor.\n\nBunu üreten şey yapılandırılmış deneyim: tanımlanmış bir proje, adlandırılmış bir süpervizör, açık geri bildirim döngüleri ve ayrıldıktan sonra var olan bir teslimat. Magenta Networks bursu tam olarak bu model üzerine inşa edilmiş — gerçek müşteri teslimlarında %80 uygulama, Singapur merkezli teknoloji liderlerinden %20 mentorluk ve sonunda bir Capstone Demo Günü.`,
+        body: `Her iş deneyimi bu sonuçları üretmiyor. Yarı zamanlı bar işi dayanıklılık ve zaman yönetimi oluşturuyor. Yapılandırılmamış ofis bağlantısı aşinalık oluşturuyor. İkisi de OECD çalışmalarının tanımladığı kariyer hızlanmasını üretmiyor.\n\nBunu üreten şey yapılandırılmış deneyim: tanımlanmış bir proje, adlandırılmış bir süpervizör, açık geri bildirim döngüleri ve ayrıldıktan sonra var olan bir teslimat. Magenta Networks programı tam olarak bu model üzerine inşa edilmiş — gerçek müşteri teslimlarında %80 uygulama, Singapur merkezli teknoloji liderlerinden %20 mentorluk ve sonunda bir Capstone Demo Günü.`,
       },
       {
         heading: 'Üniversitede özellikle ne anlama geliyor?',
-        body: `OECD verileri, yapılandırılmış iş deneyimi için optimal pencerenin 19 ile 22 arasında olduğunu öne sürüyor — gerçek iş verilecek kadar güvenilir olduğun ama öğrenmenin kariyerinin geri kalanına bileşik hale gelmesi için hâlâ yeterince erken olduğun yıllar.\n\n2. veya yerleşim yılındaki bir burs tam olarak bu pencerenin ortasına denk geliyor. Akademik olarak yetiştirilmiş ama henüz deneyimli işe alımlarla rekabet etmiyorsun. Üç aylık bir bursta oluşturduğun beceriler ve referanslar, sonraki her başvurunun temeli haline geliyor.`,
+        body: `OECD verileri, yapılandırılmış iş deneyimi için optimal pencerenin 19 ile 22 arasında olduğunu öne sürüyor — gerçek iş verilecek kadar güvenilir olduğun ama öğrenmenin kariyerinin geri kalanına bileşik hale gelmesi için hâlâ yeterince erken olduğun yıllar.\n\n2. veya yerleşim yılındaki bir program tam olarak bu pencerenin ortasına denk geliyor. Akademik olarak yetiştirilmiş ama henüz deneyimli işe alımlarla rekabet etmiyorsun. Üç aylık bir programda oluşturduğun beceriler ve referanslar, sonraki her başvurunun temeli haline geliyor.`,
       },
       {
-        heading: 'Burs bir kariyer yatırımı olarak',
-        body: `Magenta Networks bursu geleneksel anlamda ücretli değil — maaş yok. Ancak OECD çerçevesi bunun hakkında düşünmenin yanlış yolu olduğunu öne sürüyor. Yatırım üç aylık uygulamalı çalışma, getiri ise doğrulanmış bir teslimat, Singapur teknoloji organizasyonundan adlandırılmış referans ve verinin tanımladığı kariyer yolundaki hızlandırılmış pozisyon.\n\nÇoğu aday için soru bursu yapıp yapmamak değil — değerlendirmenin ilk %10'una girip giremeyecekleri.`,
+        heading: 'Program bir kariyer yatırımı olarak',
+        body: `Magenta Networks programı ücretlidir: öğrenciler 1.500 ABD dolarından başlayan bir ücret öder ve maaş almaz. Karşılığında katılımcılar üç ay boyunca uygulamalı projelerde çalışır; referans ve çalışma dosyası alabilirler.\n\nOECD araştırması genel olarak iş deneyimini inceler. Bu programı incelemez ve ücretli bir programın daha iyi bir kariyer sağladığını göstermez. Karar vermeden önce toplam maliyeti maaşlı işlerle ve ücretsiz stajlarla karşılaştır.`,
       },
     ],
-    cta: { label: 'Bursa başvur →', href: '/work-experience/apply' },
+    cta: { label: 'Programa başvur →', href: '/work-experience/apply' },
   },
   {
     slug: 'pisa-2025-work-experience-student-readiness',
-    title: 'PISA 2025: Bir Bursun Kapatabileceği Beceri Açığı',
+    title: 'PISA 2025: Bir Programın Kapatabileceği Beceri Açığı',
     description: 'PISA 2025\'te OECD ortalamaları matematik ve okumada bugüne kadarki en düşük düzeyine indi. Üniversite öğrencileri için bu ne anlama geliyor — ve yapılandırılmış iş deneyimi bunu nasıl ele alıyor?',
-    tag: 'Üniversite Burs Programı',
+    tag: 'Ücretli Üniversite Programı',
     readTime: '5 dk',
     sections: [
       {
@@ -212,50 +212,50 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Uygulamalı akıl yürütme açığı',
-        body: `PISA'nın ölçtüğü şey işverenler için önemli: alışılmamış bir problemi ele alma, eldeki bilgilerden akıl yürütme ve savunulabilir bir sonuca varma becerisi. PISA, öğrencilerin müfredatın ne kadarını hatırladığını değil, bilgiyi nasıl uyguladığını ölçer.\n\nİşverenler yeni mezunları işe aldıklarında tam da bunu bildiriyor: içerik hatırlayabilen ama belirsizlik koşullarında harekete geçmekte zorlanan adaylar. Gerçek müşteri angajmanının içine koyan, gerçek bir brifingle ve gerçek bir son tarihle bir burs, bu açığa en doğrudan yanıttır.`,
+        body: `PISA'nın ölçtüğü şey işverenler için önemli: alışılmamış bir problemi ele alma, eldeki bilgilerden akıl yürütme ve savunulabilir bir sonuca varma becerisi. PISA, öğrencilerin müfredatın ne kadarını hatırladığını değil, bilgiyi nasıl uyguladığını ölçer.\n\nİşverenler yeni mezunları işe aldıklarında tam da bunu bildiriyor: içerik hatırlayabilen ama belirsizlik koşullarında harekete geçmekte zorlanan adaylar. Gerçek müşteri angajmanının içine koyan, gerçek bir brifingle ve gerçek bir son tarihle bir program, bu açığa en doğrudan yanıttır.`,
       },
       {
         heading: 'Eduentry fellowship değerlendirmesi neyi test ediyor?',
-        body: `Burs değerlendirmesi, lisansüstü düzeyde kalibre edilmiş — lise staj değerlendirmesinden daha zor ve kasıtlı olarak PISA verilerinin azaldığını belirlediği becerilere odaklanmış.\n\nSözel akıl yürütme bölümü eleştirel argüman analizini test ediyor, kelime analogilerini değil. Sayısal bölüm veri yorumlama ve finansal oran akıl yürütmesini test ediyor. Durumsal yargı bölümü belirsiz senaryolarda profesyonel karar vermeyi test ediyor. Alan bölümü, alana aşinalık beklentisiyle burs alanında uygulamalı bilgiyi test ediyor.\n\nGüçlü bir sonuç tam olarak PISA verilerinin kıt olduğunu söylediği şeyi işaret ediyor: gerçekçi koşullar altında uygulamalı akıl yürütme kapasitesi.`,
+        body: `Program değerlendirmesi, lisansüstü düzeyde kalibre edilmiş — lise staj değerlendirmesinden daha zor ve kasıtlı olarak PISA verilerinin azaldığını belirlediği becerilere odaklanmış.\n\nSözel akıl yürütme bölümü eleştirel argüman analizini test ediyor, kelime analogilerini değil. Sayısal bölüm veri yorumlama ve finansal oran akıl yürütmesini test ediyor. Durumsal yargı bölümü belirsiz senaryolarda profesyonel karar vermeyi test ediyor. Alan bölümü, alana aşinalık beklentisiyle program alanında uygulamalı bilgiyi test ediyor.\n\nGüçlü bir sonuç tam olarak PISA verilerinin kıt olduğunu söylediği şeyi işaret ediyor: gerçekçi koşullar altında uygulamalı akıl yürütme kapasitesi.`,
       },
       {
         heading: 'Neden şimdi önemli?',
-        body: `PISA düşüşü, açığı proaktif olarak kapatan öğrenciler için özel bir fırsat yaratıyor. Okuma ve matematik puanlarının ortalamada daha düşük olduğu bir kohortta, kanıtlanabilir uygulamalı deneyime sahip bir aday, beş yıl önce olduğundan çok daha belirgin öne çıkıyor.\n\nBurs, açığı kapatmanın en hızlı yollarından biri — her hafta deneyimli pratisyenler tarafından incelenen üç aylık gerçek uygulamalı çalışma, herhangi bir ek nitelikten çok daha önemli bir sinyal üretiyor.`,
+        body: `PISA düşüşü, açığı proaktif olarak kapatan öğrenciler için özel bir fırsat yaratıyor. Okuma ve matematik puanlarının ortalamada daha düşük olduğu bir kohortta, kanıtlanabilir uygulamalı deneyime sahip bir aday, beş yıl önce olduğundan çok daha belirgin öne çıkıyor.\n\nMagenta Networks programı uygulamalı deneyim kazanmanın bir yoludur: üç aylık proje çalışması her hafta incelenir. Program ücretlidir ve 1.500 ABD dolarından başlar. Maaşlı işler, ücretsiz stajlar ve kendi projelerin de aynı becerileri geliştirebilir.`,
       },
     ],
-    cta: { label: 'Burs değerlendirmesini tamamla →', href: '/work-experience/apply' },
+    cta: { label: 'Program değerlendirmesini tamamla →', href: '/work-experience/apply' },
   },
   {
     slug: 'how-to-find-internship-as-student',
-    title: 'Kariyerini Gerçekten İlerletecek Burs Programını Bulmak',
-    description: 'Tüm burslar ve stajlar eşit değil. Üç ayını boşa harcayan programlardan kariyerini bileşik büyüten programları ayıran şey nedir?',
-    tag: 'Üniversite Burs Programı',
+    title: 'Kariyerini Gerçekten İlerletecek Programı Bulmak',
+    description: 'Tüm programlar ve stajlar eşit değil. Üç ayını boşa harcayan programlardan kariyerini bileşik büyüten programları ayıran şey nedir?',
+    tag: 'Ücretli Üniversite Programı',
     readTime: '5 dk',
     sections: [
       {
         heading: 'İyi programları kötü olanlardan ayıran üç soru',
-        body: `Çoğu üniversite öğrencisi programları marka adına, burs miktarına ve konuma göre değerlendiriyor. Bunlar işe yaramaz kriterler değil, ama yanlış birincil filtreler.\n\nBir programın kariyerini gerçekten ilerletip ilerletmeyeceğini tahmin eden üç soru:\n\n1. **Bir teslimatın sahibi olacak mısın?** Üzerinde çalıştığın için var olan somut bir şeyi işaret edemiyorsan, deneyim mülakata katılmaya hayatta kalmayacak.\n\n2. **Spesifik referans verebilecek adlandırılmış bir süpervizörün olacak mı?** İK departmanlarından gelen genel referanslar hiçbir ağırlık taşımıyor. Çalışmayı tanımlayabilen kıdemli bir uygulayıcıdan spesifik referans taşıyor.\n\n3. **Beceriler bileşik büyüyecek mi?** Gerçek bir ekibin araçlarına, süreçlerine ve karar verme süreçlerine seni maruz bırakan program inşa edecek bir şey veriyor. Maruz kalmadan seni meşgul tutan program hiçbir şey vermiyor.`,
+        body: `Çoğu üniversite öğrencisi programları marka adına, ödenen desteğe ve konuma göre değerlendiriyor. Bunlar işe yaramaz kriterler değil, ama yanlış birincil filtreler.\n\nBir programın kariyerini gerçekten ilerletip ilerletmeyeceğini tahmin eden üç soru:\n\n1. **Bir teslimatın sahibi olacak mısın?** Üzerinde çalıştığın için var olan somut bir şeyi işaret edemiyorsan, deneyim mülakata katılmaya hayatta kalmayacak.\n\n2. **Spesifik referans verebilecek adlandırılmış bir süpervizörün olacak mı?** İK departmanlarından gelen genel referanslar hiçbir ağırlık taşımıyor. Çalışmayı tanımlayabilen kıdemli bir uygulayıcıdan spesifik referans taşıyor.\n\n3. **Beceriler bileşik büyüyecek mi?** Gerçek bir ekibin araçlarına, süreçlerine ve karar verme süreçlerine seni maruz bırakan program inşa edecek bir şey veriyor. Maruz kalmadan seni meşgul tutan program hiçbir şey vermiyor.`,
       },
       {
         heading: 'Program açıklamalarındaki kırmızı bayraklar',
         body: `Bir program açıklamasındaki bu ifadeler bileşik büyümeyen bir deneyimin işaretleri:\n\n- "Ekip üyelerini gölgelersin" — gözlem deneyim değil\n- "İş genelindeki projeleri destekleyeceksin" — sahiplik yok, teslimat yok\n- "Kültürümüz hakkında öğrenmek için harika bir fırsat" — kültür bir beceri değil\n- "Esnek ve çeşitli rol" — hesap verebilirlik olmayan tanımsız kapsam anlamına geliyor\n\nBununla karşılaştır: "[Ekip] içinde belirli bir projede görevlendirileceksiniz, Jira aracılığıyla yönetilecek, haftalık incelemeler ve sonunda sunum yapılacak." Bu iş tanımı.`,
       },
       {
-        heading: 'Magenta Networks bursu nasıl yapılandırılmış?',
-        body: `Burs, bileşik deneyim üretmek için tasarlanmış bir model üzerine çalışıyor:\n\n**%80 uygulama.** Gerçek Magenta Networks angajmanlarında canlı müşteri teslimları üzerinde çalışıyorsun. Kalıcı ekip tarafından kullanılan aynı yığın — Jira, Slack ve GitHub — aracılığıyla yönetiliyor. Çıktıların üretime giriyor, çekmeceye değil.\n\n**%20 mentorluk.** Singapur merkezli teknoloji ve strateji liderleriyle haftalık birebir görüşmeler. Çalışmanla ilgili açık geri bildirim. Teslimatlarını Magenta Networks paydaşlarına sunduğun son bir Capstone Demo Günü.\n\n**Çıkış teslimabı.** Doğrulanmış burs sertifikası, ayrıntılı beceri raporu ve Magenta Networks'teki adlandırılmış süpervizöründen referans.`,
+        heading: 'Magenta Networks programı nasıl yapılandırılmış?',
+        body: `Program, bileşik deneyim üretmek için tasarlanmış bir model üzerine çalışıyor:\n\n**%80 uygulama.** Gerçek Magenta Networks angajmanlarında canlı müşteri teslimları üzerinde çalışıyorsun. Kalıcı ekip tarafından kullanılan aynı yığın — Jira, Slack ve GitHub — aracılığıyla yönetiliyor. Çıktıların üretime giriyor, çekmeceye değil.\n\n**%20 mentorluk.** Singapur merkezli teknoloji ve strateji liderleriyle haftalık birebir görüşmeler. Çalışmanla ilgili açık geri bildirim. Teslimatlarını Magenta Networks paydaşlarına sunduğun son bir Capstone Demo Günü.\n\n**Çıkış teslimabı.** Doğrulanmış program sertifikası, ayrıntılı beceri raporu ve Magenta Networks'teki adlandırılmış süpervizöründen referans.`,
       },
       {
         heading: 'Ne zaman başvuracaksın ve ne bekliyorsun?',
-        body: `Burs seçici — değerlendirme puanlarının ilk %10'u. Değerlendirme 20 dakika sürüyor ve başvurulması ücretsiz. Başvurmak için CV veya önceki iş deneyimine ihtiyacın yok.\n\nGiriş süreci, kimlik bilgilerini değil uygulamalı akıl yürütme kapasitesini belirlemek için tasarlandı. Güçlü değerlendirme puanları ama önceki deneyimi olmayan öğrenciler seçildi. Etkileyici özgeçmişleri ama zayıf değerlendirme puanları olan öğrenciler seçilmedi.`,
+        body: `Program seçici — değerlendirme puanlarının ilk %10'u. Değerlendirme 20 dakika sürüyor ve ücretsiz. Programın kendisi ücretli; ücret 1.500 ABD dolarından başlıyor. Başvurmak için CV veya önceki iş deneyimine ihtiyacın yok.\n\nGiriş süreci, kimlik bilgilerini değil uygulamalı akıl yürütme kapasitesini belirlemek için tasarlandı.`,
       },
     ],
-    cta: { label: 'Bursa başvur →', href: '/work-experience/apply' },
+    cta: { label: 'Programa başvur →', href: '/work-experience/apply' },
   },
   {
     slug: 'oecd-teenage-part-time-work-benefits',
-    title: 'Kariyer İçin 3 Aylık Bursun Yarı Zamanlı İşten Neden Daha İyi Olduğu',
+    title: 'Kariyer İçin 3 Aylık Programın Yarı Zamanlı İşten Neden Daha İyi Olduğu',
     description: 'İş deneyimiyle ilgili OECD araştırması, yapılandırılmış ve yapılandırılmamış maruz kalma arasındaki farkı ortaya koyuyor. Kariyer sonuçlarındaki fark çoğu öğrencinin beklediğinden büyük.',
-    tag: 'Üniversite Burs Programı',
+    tag: 'Ücretli Üniversite Programı',
     readTime: '4 dk',
     sections: [
       {
@@ -267,15 +267,15 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Kafeteryada veya perakendede yarı zamanlı iş profesyonel başvuruda kullanmak zor. Teslimat işin her gün sıfırlanması nedeniyle kolayca tanımlanamıyor. Proje yok çünkü proje yok. Süpervizörünüzden spesifik bir sonuca katkınızı adlandıran referans isteyemiyorsunuz.\n\nBu yarı zamanlı çalışmanın eleştirisi değil — ne olduğunun ve ne olmadığının tanımı. Belirli kapasiteleri iyi oluşturuyor. Bir mezun işe alımcısının aradığı türde sinyal üretmiyor.`,
       },
       {
-        heading: 'Üç aylık yapılandırılmış burs ne üretiyor?',
+        heading: 'Üç aylık yapılandırılmış program ne üretiyor?',
         body: `OECD araştırması, tanımlanmış bir proje, açık geri bildirim ve adlandırılmış süpervizörle üç aylık yapılandırılmış yerleşimin on iki veya daha fazla aylık yapılandırılmamış maruz kalmaya eşdeğer kariyer sonuçları ürettiğini öne sürüyor.\n\nMekanizma yoğunluk: gerçek bir müşteri angajmanının içinde üç ayda yüzlerce profesyonel karar alıyorsun, bunların çoğu hakkında açık geri bildirim alıyorsun ve gittikten sonra var olan çalışmalar üretiyorsun. Bu uygulamalı deneyim yoğunluğu öğrenme eğrisini sıkıştıran şey.`,
       },
       {
-        heading: 'Yapılandırılmış yatırım olarak burs',
-        body: `Magenta Networks bursu tam olarak OECD'nin yüksek getirili olarak tanımladığı model etrafında tasarlandı: tanımlanmış teslimablar, haftalık süpervizör geri bildirimi, paydaşlara son sunum ve doğrulanmış çıkış kaydı.\n\nYarı zamanlı iş ile burs arasında seçim yapan bir üniversite öğrencisi için OECD çerçevesi kullanışlıdır: her ikisi de zaman gerektiriyor. Biri devredilebilir kimlik bilgileri ve spesifik referans üretiyor. Diğeri gelir ve genel profesyonel deneyim üretiyor. Hiçbiri yanlış değil — ama kariyer yolunu hızlandırmak hedeflerin buysa eşdeğer değiller.`,
+        heading: 'Yapılandırılmış yatırım olarak program',
+        body: `Magenta Networks programı tam olarak OECD'nin yüksek getirili olarak tanımladığı model etrafında tasarlandı: tanımlanmış teslimablar, haftalık süpervizör geri bildirimi, paydaşlara son sunum ve doğrulanmış çıkış kaydı.\n\nYarı zamanlı iş ile program arasında seçim yapan bir üniversite öğrencisi için maliyet de önemlidir. Yarı zamanlı iş sana para kazandırır. Program ise 1.500 ABD dolarından başlayan bir ücret alır; karşılığında proje çalışması, geri bildirim ve referans sunar. Hedeflerine ve bütçene uygun olanı seç.`,
       },
     ],
-    cta: { label: 'Burs yapısını gör →', href: '/work-experience' },
+    cta: { label: 'Program yapısını gör →', href: '/work-experience' },
   },
 
   // ── KARİYER REHBERİ ─────────────────────────────────────────────────────
@@ -300,23 +300,23 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Uluslararası Staj (Eduentry.ai): Sınır Ötesi Kariyer Fırsatı',
-        body: `Singapur merkezli MGN Networks teknoloji grubunun geliştirdiği [Eduentry.ai](/tr/work-experience), yapay zeka tabanlı değerlendirme ve eşleşme algoritmasıyla çalışan yeni nesil bir uluslararası staj platformudur. Hedefin sınırları aşmak ve uluslararası ölçekteki şirketlerin radarına girmekse bu platform tam sana göre.\n\n**Güçlü yönleri:**\n- Tamamen uzaktan staj imkânı — kampüsten ayrılmana gerek yok\n- Singapur, Asya-Pasifik ve Avrupa merkezli projeler\n- Slack, Jira, GitHub, Notion, Figma gibi küresel araçları gerçek iş ortamında öğrenme\n- Uluslararası İngilizce iş ortamı ve çok kültürlü ekip deneyimi\n- Yapay zeka destekli adaptif değerlendirme — torpilsiz, yetkinlik odaklı seçim\n- [20 dakikalık ücretsiz bir testle başvuru](/tr/work-experience/apply)\n\n**Dikkat edilmesi gerekenler:**\n- İngilizce iletişim becerisi gerektirir\n- Uzaktan çalışma disiplini ve öz motivasyon şart\n- Seçim rekabetli: en iyi %10 kabul edilir\n\nEduentry.ai sadece bir staj bulma aracı değil; uluslararası düzeyde işe hazır olup olmadığının nesnel bir aynası. MGN Networks'ün küresel ağı seni dünya standartlarında test ediyor.`,
+        body: `Singapur merkezli MGN Networks teknoloji grubunun geliştirdiği [Eduentry.ai](/tr/work-experience), yapay zeka tabanlı değerlendirme ve eşleşme algoritmasıyla çalışan yeni nesil bir uluslararası staj platformudur. Hedefin sınırları aşmak ve uluslararası ölçekteki şirketlerin radarına girmekse bu platform tam sana göre.\n\n**Güçlü yönleri:**\n- Tamamen uzaktan staj imkânı — kampüsten ayrılmana gerek yok\n- Singapur, Asya-Pasifik ve Avrupa merkezli projeler\n- Slack, Jira, GitHub, Notion, Figma gibi küresel araçları gerçek iş ortamında öğrenme\n- Uluslararası İngilizce iş ortamı ve çok kültürlü ekip deneyimi\n- Yapay zeka destekli adaptif değerlendirme — torpilsiz, yetkinlik odaklı seçim\n- [20 dakikalık ücretsiz bir testle başvuru](/tr/work-experience/apply)\n\n**Dikkat edilmesi gerekenler:**\n- Program ücretlidir: öğrenciler 1.500 ABD dolarından başlayan bir ücret öder ve maaş almaz\n- İngilizce iletişim becerisi gerektirir\n- Uzaktan çalışma disiplini ve öz motivasyon şart\n- Seçim rekabetli: en iyi %10 kabul edilir\n\nEduentry.ai sadece bir staj bulma aracı değil; uluslararası düzeyde işe hazır olup olmadığının nesnel bir aynası. MGN Networks'ün küresel ağı seni dünya standartlarında test ediyor.`,
       },
       {
         heading: 'Ulusal Staj Programı ile Uluslararası Staj: Detaylı Karşılaştırma',
-        body: `İki programın temel farkları aşağıda yan yana görülebilir.\n\n| Kriter | Ulusal Staj Programı | Uluslararası Staj (Eduentry.ai) |\n|--------|----------------------|---------------------------------|\n| Lokasyon | Türkiye içi, fiziksel ofis | Küresel, tam uzaktan veya hibrit |\n| İletişim Dili | Türkçe, kurumsal yerel | İleri düzey İngilizce |\n| Kullanılan Araçlar | MS Office, yerel ERP/CRM | Slack, Jira, GitHub, Notion, Figma, AI |\n| Değerlendirme | Not ortalaması + akademik başarı | Yapay zeka destekli yetkinlik testi |\n| Kazandırdığı Vizyon | Türkiye iş piyasası ve yerel network | Küresel teknoloji kültürü, uluslararası network |\n| CV'ye Katkısı | Yerli işverenlere güçlü referans | Hem yerli hem yabancıya doğrulanmış deneyim |`,
+        body: `İki programın temel farkları aşağıda yan yana görülebilir.\n\n| Kriter | Ulusal Staj Programı | Uluslararası Staj (Eduentry.ai) |\n|--------|----------------------|---------------------------------|\n| Lokasyon | Türkiye içi, fiziksel ofis | Küresel, tam uzaktan veya hibrit |\n| İletişim Dili | Türkçe, kurumsal yerel | İleri düzey İngilizce |\n| Kullanılan Araçlar | MS Office, yerel ERP/CRM | Slack, Jira, GitHub, Notion, Figma, AI |\n| Ücret | Öğrenciden ücret alınmaz, stajyere ödeme yapılır | Test ücretsiz; program 1.500 ABD dolarından başlar, maaş yok |\n| Değerlendirme | Not ortalaması + akademik başarı | Yapay zeka destekli yetkinlik testi |\n| Kazandırdığı Vizyon | Türkiye iş piyasası ve yerel network | Küresel teknoloji kültürü, uluslararası network |\n| CV'ye Katkısı | Yerli işverenlere güçlü referans | Hem yerli hem yabancıya doğrulanmış deneyim |`,
       },
       {
         heading: 'Uzaktan Staj İmkânları: Kampüsten Çıkmadan Dünyaya Açıl',
-        body: `"Yurt dışı staj yapmak istiyorum ama maddi imkânım yok" diyenlerin sayısı azımsanmaz. İşte tam burada uzaktan staj imkânları devreye giriyor.\n\nEduentry.ai modelinde stajın tamamen uzaktan yürütülüyor. Singapur ofisine uçman gerekmiyor. Yurt dışı vizesi, konaklama veya uçak bileti sorunu yok. Laptop'ın ve internet bağlantın varsa, uluslararası bir ekipte yer alabilirsin.\n\nBu ne anlama geliyor? Aynı anda üniversitede okurken, hatta dönem sonu sınavlarına hazırlanırken küresel bir projede çalışmak mümkün. Uzaktan staj imkânları, uluslararası deneyimi artık bir ayrıcalık olmaktan çıkarıp herkes için erişilebilir hale getiriyor.\n\nUzaktan çalışmanın getirdiği ek beceriler de CV'nde güçlü bir yer tutuyor: asenkron iletişim, zaman yönetimi, çok zaman dilimli takım koordinasyonu. Bunlar 2026 iş dünyasının en çok aradığı soft skills arasında.`,
+        body: `"Yurt dışı staj yapmak istiyorum ama maddi imkânım yok" diyenlerin sayısı azımsanmaz. İşte tam burada uzaktan staj imkânları devreye giriyor.\n\nEduentry.ai modelinde stajın tamamen uzaktan yürütülüyor. Singapur ofisine uçman gerekmiyor. Yurt dışı vizesi, konaklama veya uçak bileti sorunu yok. Ancak program ücretsiz değil: ücret 1.500 ABD dolarından başlıyor. Bütçen sınırlıysa önce Ulusal Staj Programı gibi ödeme yapılan stajlara bak.\n\nBu ne anlama geliyor? Aynı anda üniversitede okurken, hatta dönem sonu sınavlarına hazırlanırken küresel bir projede çalışmak mümkün.\n\nUzaktan çalışmanın getirdiği ek beceriler de CV'nde güçlü bir yer tutuyor: asenkron iletişim, zaman yönetimi, çok zaman dilimli takım koordinasyonu. Bunlar 2026 iş dünyasının en çok aradığı soft skills arasında.`,
       },
       {
         heading: 'Hangisini Seçmelisin? Koçun Karar Rehberi',
-        body: `Hangi programın daha uygun olduğu, hedeflere göre şu şekilde değerlendirilebilir.\n\n**"Hedefim Türkiye'de güçlü bir kurumda kariyer kurmak" diyenler için:**\nUlusal Staj Programı birinci tercih olmalıdır. Fiziksel sahada bulunmak, Türkçe kurumsal dili öğrenmek ve yerel piyasada güçlü referanslar edinmek sağlam bir zemin kuruyor.\n\n**"Yurt dışında veya uzaktan çalışmak, uluslararası araçları kullanmak istiyorum" diyenler için:**\nEduentry.ai doğru kulvardır. Küresel şirketlerin beklediği araçlara hakim olmak ve İngilizce iş ortamına girmek, rakiplerin fersah fersah önüne geçirir.\n\n**"İkisini de istiyorum" diyenler için:**\nÇift kanat stratejisi en akıllı hamledir.`,
+        body: `Hangi programın daha uygun olduğu, hedeflere göre şu şekilde değerlendirilebilir.\n\n**"Hedefim Türkiye'de güçlü bir kurumda kariyer kurmak" diyenler için:**\nUlusal Staj Programı birinci tercih olmalıdır. Fiziksel sahada bulunmak, Türkçe kurumsal dili öğrenmek ve yerel piyasada güçlü referanslar edinmek sağlam bir zemin kuruyor.\n\n**"Yurt dışında veya uzaktan çalışmak, uluslararası araçları kullanmak istiyorum" diyenler için:**\nEduentry.ai bir seçenektir. Program ücretli olduğu için (1.500 ABD dolarından başlar) önce toplam maliyeti ve koşulları kontrol et, maaşlı iş ve staj ilanlarıyla karşılaştır.\n\n**"İkisini de istiyorum" diyenler için:**\nBütçen uygunsa iki programı birlikte düşünebilirsin.`,
       },
       {
         heading: 'Çift Kanat Stratejisi: Hem Ulusal Hem Uluslararası',
-        body: `En akıllı kariyer hamlesi iki programı birden kullanmaktır. Ve bu, düşünüldüğünden çok daha mümkün.\n\nDönem içinde [Ulusal Staj Programı](/tr/insights/ulusal-staj-programi-rehberi) aracılığıyla Türkiye'deki köklü bir kurumda saha deneyimi edinilirken, yazın veya eş zamanlı olarak [Eduentry.ai](/tr/work-experience/apply) üzerinden MGN Networks ağıyla uluslararası bir projeye uzaktan katkı sunulabilir.\n\nSonuç? CV'de hem güçlü yerel referans hem doğrulanmış uluslararası deneyim yer alıyor. İşveren görüşmelerinde hem Türkçe kurumsal iletişim hem İngilizce profesyonel ortam deneyimi aktarılabiliyor.\n\n2026'da şirketler artık yalnızca diplomaya bakmıyor. Hangi araçların bilindiğine, hangi dilde problem çözülebildiğine ve nereden çalışılırsa çalışılsın verim üretilip üretilemediğine bakıyor. Çift kanat stratejisi bu üç soruya en güçlü yanıtı veriyor.`,
+        body: `Bütçen uygunsa iki programı birlikte kullanabilirsin. Ulusal Staj Programı stajyere ödeme yapar; Eduentry.ai üzerinden başvurulan program ise ücretlidir (1.500 ABD dolarından başlar).\n\nDönem içinde [Ulusal Staj Programı](/tr/insights/ulusal-staj-programi-rehberi) aracılığıyla Türkiye'deki köklü bir kurumda saha deneyimi edinilirken, yazın veya eş zamanlı olarak [Eduentry.ai](/tr/work-experience/apply) üzerinden MGN Networks ağıyla uluslararası bir projeye uzaktan katkı sunulabilir.\n\nSonuç? CV'de hem güçlü yerel referans hem doğrulanmış uluslararası deneyim yer alıyor. İşveren görüşmelerinde hem Türkçe kurumsal iletişim hem İngilizce profesyonel ortam deneyimi aktarılabiliyor.\n\n2026'da şirketler artık yalnızca diplomaya bakmıyor. Hangi araçların bilindiğine, hangi dilde problem çözülebildiğine ve nereden çalışılırsa çalışılsın verim üretilip üretilemediğine bakıyor. Çift kanat stratejisi bu üç soruya en güçlü yanıtı veriyor.`,
       },
     ],
     cta: { label: 'Uluslararası Staj için Başvur →', href: '/work-experience/apply' },
@@ -362,7 +362,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Uluslararası Staj Deneyimi İçin Farklı Bir Yol',
-        body: `Ulusal Staj Programı, Türkiye'deki kamu ve özel sektör kapılarını aralamaktadır. [Uluslararası staj](/tr/insights/uluslararasi-staj-programi-2026) arayanlar içinse farklı bir yol daha mevcut.\n\nEduentry'nin [Magenta Networks Fellowship](/tr/work-experience) programı; Singapur merkezli bir teknoloji şirketinde 3 aylık hibrit staj imkânı sunuyor. [20 dakikalık ücretsiz bir yapay zeka değerlendirmesi](/tr/work-experience/apply)yle başvuruluyor — torpil yok, tanıdık yok. Yalnızca yetkinlik.\n\nHem ulusal hem uluslararası deneyimi birleştirmek isteyenler için iki yolu birden takip etmek en akıllıca hamledir. Kariyer yolculuğunda her kapıyı açık tutmak seçenekleri çoğaltır.`,
+        body: `Ulusal Staj Programı, Türkiye'deki kamu ve özel sektör kapılarını aralamaktadır. [Uluslararası staj](/tr/insights/uluslararasi-staj-programi-2026) arayanlar içinse farklı bir yol daha mevcut.\n\nEduentry'nin [Magenta Networks Fellowship](/tr/work-experience) programı; Singapur merkezli bir teknoloji şirketinde 3 aylık, ücretli bir hibrit program sunuyor; ücret 1.500 ABD dolarından başlıyor. [20 dakikalık ücretsiz bir yapay zeka değerlendirmesi](/tr/work-experience/apply)yle başvuruluyor — torpil yok, tanıdık yok. Yalnızca yetkinlik.\n\nHem ulusal hem uluslararası deneyim isteyenler, bütçelerine göre iki yolu birlikte değerlendirebilir. Kariyer yolculuğunda her kapıyı açık tutmak seçenekleri çoğaltır.`,
       },
     ],
     cta: { label: 'Uluslararası Fellowship için Başvur →', href: '/work-experience/apply' },

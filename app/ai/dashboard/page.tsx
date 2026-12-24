@@ -112,7 +112,7 @@ export default async function DashboardPage() {
                 href="/work-experience/apply"
                 className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity shadow-[0_0_24px_rgba(99,102,241,0.3)]"
               >
-                Apply for the fellowship →
+                Apply for the paid fellowship →
               </Link>
             </div>
           ) : (

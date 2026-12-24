@@ -474,7 +474,7 @@ export default function BusinessTrackPage() {
           <div>
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-1">UNIVERSITY STUDENTS</p>
             <p className="text-white font-semibold">Ready for a 3-month fellowship on live Singapore business deliverables?</p>
-            <p className="text-sm text-white/40 mt-1">Top 10% of scorers get selected for a paid-equivalent, remote-first fellowship via Magenta Networks.</p>
+            <p className="text-sm text-white/40 mt-1">Top 10% of scorers are invited to a remote-first fellowship with Magenta Networks. It is a paid programme: fees start from US$1,500.</p>
           </div>
           <a href="/work-experience" className="shrink-0 px-6 py-3 rounded-xl text-sm font-semibold border border-[#A78BFA]/30 text-[#A78BFA] hover:bg-[#A78BFA]/10 transition-colors whitespace-nowrap">
             View Fellowship →

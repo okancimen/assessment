@@ -330,7 +330,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **About** [https://eduentry.ai/about]: About the Eduentry.ai platform — free adaptive internship readiness assessment for students aged 14–18, AI-generated report, and global fellowship pathway.
 
-**University Work Experience & Fellowship** [https://eduentry.ai/work-experience]: 20-minute internship readiness assessment for university students. Top 10% selected for a 3-month hybrid fellowship working on live Singapore tech deliverables via Magenta Networks. Four tracks: Marketing & Growth, Data & Research, Strategy & Operations, Technology.
+**University Work Experience & Fellowship** [https://eduentry.ai/work-experience]: 20-minute internship readiness assessment for university students. The assessment is free. Top scorers are invited to a paid 3-month hybrid fellowship with Magenta Networks (fees from US$1,500). Four tracks: Marketing & Growth, Data & Research, Strategy & Operations, Technology.
 
 ### Eduentry.ai locale landing pages
 
@@ -340,7 +340,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 - [https://eduentry.ai/tr/is-dunyasi] — İş Dünyası pisti — strateji, finans, operasyon, liderlik.
 - [https://eduentry.ai/tr/veri-analitigi] — Veri Analitiği pisti — grafikler, SQL, içgörüler, istatistik.
 - [https://eduentry.ai/tr/dijital-pazarlama] — Dijital Pazarlama pisti — SEO, sosyal medya, kampanyalar, içerik.
-- [https://eduentry.ai/tr/work-experience] — Üniversite öğrencileri için staj hazırlık testi. İlk %10, Singapur teknoloji ortakları ile 3 aylık hibrit burs programına seçilir.
+- [https://eduentry.ai/tr/work-experience] — Üniversite öğrencileri için staj hazırlık testi. Test ücretsizdir. İlk %10, 3 aylık ücretli programa davet edilir (1.500 ABD dolarından başlar).
 
 **Spanish (Español)**
 - [https://eduentry.ai/es] — Página de inicio en español. Evaluación de preparación para prácticas, estudiantes 14–18 años; cuatro pistas, informe inmediato.

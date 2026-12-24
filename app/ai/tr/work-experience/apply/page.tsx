@@ -137,7 +137,7 @@ export default function WorkExperienceApplyTRPage() {
       <div className="relative w-full max-w-md">
         <div className="mb-8">
           <Link href="/tr/work-experience" className="text-sm text-white/40 hover:text-white/70 transition-colors">
-            ← Bursa Dön
+            ← Programa Dön
           </Link>
         </div>
 
@@ -172,7 +172,7 @@ export default function WorkExperienceApplyTRPage() {
             <form onSubmit={handleAuth} className="space-y-5">
               <div>
                 <h1 className="text-xl font-bold text-white mb-1">Hesabını oluştur</h1>
-                <p className="text-sm text-gray-400">Burs başvuruna başla.</p>
+                <p className="text-sm text-gray-400">Program başvuruna başla. Test ücretsizdir. Program ücretlidir ve 1.500 ABD dolarından başlar.</p>
               </div>
 
               <div className="flex rounded-lg border border-white/[0.08] p-1 gap-1">
@@ -346,7 +346,7 @@ export default function WorkExperienceApplyTRPage() {
                   value={statement}
                   onChange={e => setStatement(e.target.value)}
                   rows={4}
-                  placeholder="Bu bursa neden ilgi duyuyorsun? Ne inşa etmeyi umuyorsun?"
+                  placeholder="Bu programa neden ilgi duyuyorsun? Ne inşa etmeyi umuyorsun?"
                   className="w-full px-4 py-3 rounded-lg bg-white/[0.04] border border-white/[0.08] text-white placeholder-white/20 text-sm focus:outline-none focus:border-[#A78BFA]/50 transition-colors resize-none"
                 />
               </div>
@@ -364,7 +364,7 @@ export default function WorkExperienceApplyTRPage() {
               </button>
 
               <p className="text-xs text-center text-white/25">
-                Ücretsiz · Ödeme gerekmez · 20 dakikada sonuçlar
+                Test ücretsizdir. Davet edilirsen program ücretlidir ve 1.500 ABD dolarından başlar.
               </p>
             </form>
           )}

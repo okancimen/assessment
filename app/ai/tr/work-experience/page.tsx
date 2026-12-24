@@ -6,25 +6,25 @@ const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/tr/work-experience`
 
 export const metadata: Metadata = {
-  title: { absolute: 'Üniversite Çalışma Deneyimi & Global Burs Programı — Eduentry.ai' },
+  title: { absolute: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai' },
   description:
-    '20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10’e giren üniversite öğrencileri Magenta Networks aracılığıyla Singapur teknoloji teslimları üzerinde çalıştıkları 3 aylık hibrit burs programına seçilir.',
+    '20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10’a giren üniversite öğrencileri Magenta Networks’ün 3 aylık ücretli hibrit programına davet edilir. Program ücreti 1.500 ABD dolarından başlar.',
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
-    title: 'Üniversite Çalışma Deneyimi & Global Burs Programı — Eduentry.ai',
-    description: 'AI destekli kariyer bursu. 20 dk test → ilk %10 Singapur teknoloji ekipleriyle 3 aylık hibrit burs programına seçilir.',
+    title: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai',
+    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret 1.500 ABD dolarından başlar.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
-    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai Üniversite Burs Programı' }],
+    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai Ücretli Üniversite Programı' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@eduentrycom',
     creator: '@eduentrycom',
-    title: 'Üniversite Çalışma Deneyimi & Global Burs Programı — Eduentry.ai',
-    description: 'AI destekli kariyer bursu. 20 dk test → ilk %10 Singapur teknoloji ekipleriyle 3 aylık hibrit burs programına seçilir.',
+    title: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai',
+    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret 1.500 ABD dolarından başlar.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -71,19 +71,19 @@ const TRACKS = [
 const FAQS = [
   {
     q: 'Başvuru için kim uygun?',
-    a: 'Dünya genelinde herhangi bir üniversite öğrencisi — 1. Yıldan Son Yıla ve Yerleşim Yılına kadar — uygundur. Not ortalaması şartı yoktur. Test tek filtredir: en yüksek puan alanların %10\'u bursa davet edilir.',
+    a: 'Dünya genelinde herhangi bir üniversite öğrencisi — 1. Yıldan Son Yıla ve Yerleşim Yılına kadar — uygundur. Not ortalaması şartı yoktur. Test tek filtredir: en yüksek puan alanların %10\'u ücretli programa davet edilir.',
   },
   {
-    q: 'Burs ne kadar zaman gerektiriyor?',
+    q: 'Program ne kadar zaman gerektiriyor?',
     a: '3 aylık program boyunca haftada 10–15 saat. %80\'i canlı müşteri teslimlarında uzaktan uygulama (Jira, Slack, GitHub). %20\'si haftalık mentorluk toplantıları ve Singapur teknoloji liderleriyle Capstone Demo Günü.',
   },
   {
     q: 'Başvurmanın veya katılmanın maliyeti var mı?',
-    a: 'Cohort 1 tamamen ücretsiz — hem AI testi hem de bursun kendisi. Eduentry tüm katılım masraflarını karşılıyor. Hiçbir aşamada ücret yok.',
+    a: 'AI testi ücretsizdir. Program ise ücretlidir: öğrenciler 1.500 ABD dolarından başlayan bir ücret öder. Maaşlı bir iş değildir. Katılıp katılmayacağına davet aldıktan sonra karar verirsin; ödemeden önce toplam ücreti ve koşulları kontrol et.',
   },
   {
-    q: 'Bursun ardından ne olur?',
-    a: 'Burs sahipleri doğrulanmış Eduentry.ai Burs Sertifikası, ayrıntılı beceri raporu ve Magenta Networks referansı alır. Yüksek performanslı burs sahipleri Magenta Networks\'ün İngiltere ve Singapur ekipleriyle doğrudan işe alım görüşmeleri için önceliklendirilir.',
+    q: 'Programın ardından ne olur?',
+    a: 'Katılımcılar doğrulanmış Eduentry.ai Program Sertifikası, ayrıntılı beceri raporu ve Magenta Networks referansı alır. Yüksek performanslı katılımcılar Magenta Networks\'ün İngiltere ve Singapur ekipleriyle doğrudan işe alım görüşmeleri için önceliklendirilir.',
   },
   {
     q: '48 saatlik mikro görev nedir?',
@@ -91,21 +91,21 @@ const FAQS = [
   },
   {
     q: 'Cohort 1 ne zaman başlıyor?',
-    a: 'Cohort 1, 10 Ocak 2027\'de başlıyor. Başvurular şu an açık. Bu cohort için sadece 10 burs yeri mevcut.',
+    a: 'Cohort 1, 10 Ocak 2027\'de başlıyor. Başvurular şu an açık. Bu cohort için sadece 10 kişilik yer var.',
   },
 ]
 
 const SERVICE_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Magenta Networks Üniversite Burs Programı',
-  description: 'Üniversite öğrencileri için 3 aylık hibrit burs. Yapay zeka testi → ilk %10, Singapur teknoloji projeleri, haftalık mentorluk ve doğrulanmış burs sertifikası.',
+  name: 'Magenta Networks Ücretli Üniversite Programı',
+  description: 'Üniversite öğrencileri için 3 aylık ücretli hibrit program (1.500 ABD dolarından başlar). Ücretsiz yapay zeka testi → ilk %10, Singapur teknoloji projeleri, haftalık mentorluk ve doğrulanmış program sertifikası.',
   url: `${PAGE_URL}`,
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.ai' },
-  serviceType: 'Çalışma Deneyimi Burs Programı',
+  serviceType: 'Çalışma Deneyimi Programı',
   areaServed: 'Worldwide',
   inLanguage: 'tr',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY', availability: 'https://schema.org/InStock' },
+  offers: { '@type': 'AggregateOffer', lowPrice: '1500', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
 }
 
 const FAQ_JSON_LD = {
@@ -142,7 +142,7 @@ export default function WorkExperienceTRPage() {
               boxShadow: '0 0 24px rgba(167,139,250,0.15)',
             }}>
             <span className="w-1.5 h-1.5 rounded-full bg-[#A78BFA] animate-pulse" />
-            COHORT 1 — 10 OCAK 2027'DE BAŞLIYOR &nbsp;·&nbsp; 10 ÖZEL BURS YERİ
+            COHORT 1 — 10 OCAK 2027'DE BAŞLIYOR &nbsp;·&nbsp; 10 KİŞİLİK ÜCRETLİ PROGRAM
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.08] mb-6">
@@ -154,7 +154,7 @@ export default function WorkExperienceTRPage() {
 
           <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
             20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10'e giren öğrenciler Magenta Networks aracılığıyla canlı Singapur teknoloji teslimları üzerinde çalıştıkları
-            <strong className="text-white"> 3 Aylık Hibrit Burs Programı'na</strong> seçilir.
+            <strong className="text-white"> 3 aylık ücretli hibrit programa</strong> davet edilir. Test ücretsizdir; program ücreti 1.500 ABD dolarından başlar.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
@@ -229,12 +229,12 @@ export default function WorkExperienceTRPage() {
         </div>
       </section>
 
-      {/* ── Burs Modeli ─────────────────────────────────────────────────── */}
+      {/* ── Program Modeli ─────────────────────────────────────────────────── */}
       <section id="cohort" className="px-6 py-24 bg-black">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">PROGRAM</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-white">3 Aylık Hibrit Burs</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-white">3 Aylık Ücretli Hibrit Program</h2>
             <p className="mt-4 text-gray-400 max-w-xl mx-auto">Uzaktan öncelikli, küresel mentorlu, sonuç odaklı.</p>
           </div>
 
@@ -258,10 +258,10 @@ export default function WorkExperienceTRPage() {
               <div className="text-5xl font-black text-[#818CF8] mb-4">20<span className="text-3xl">%</span></div>
               <h3 className="text-xl font-bold text-white mb-3">Global Mentorluk & Toplantılar</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Singapur teknoloji liderleriyle haftalık kod ve strateji incelemeleri. Burs sahiplerinin teslimlarını Magenta Networks paydaşlarına sunduğu Capstone Demo Günü ile tamamlanır.
+                Singapur teknoloji liderleriyle haftalık kod ve strateji incelemeleri. Katılımcıların teslimlarını Magenta Networks paydaşlarına sunduğu Capstone Demo Günü ile tamamlanır.
               </p>
               <ul className="space-y-2">
-                {['Haftalık mentor incelemeleri', 'Singapur teknoloji liderleri', 'Capstone Demo Günü', 'Doğrulanmış burs sertifikası'].map(item => (
+                {['Haftalık mentor incelemeleri', 'Singapur teknoloji liderleri', 'Capstone Demo Günü', 'Doğrulanmış program sertifikası'].map(item => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white/70">
                     <span className="w-1 h-1 rounded-full bg-[#818CF8]" />{item}
                   </li>
@@ -362,7 +362,7 @@ export default function WorkExperienceTRPage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">DAHA FAZLA OKU</p>
-            <h2 className="text-3xl font-bold text-white">Bursun Arkasındaki Araştırma</h2>
+            <h2 className="text-3xl font-bold text-white">Programın Arkasındaki Araştırma</h2>
             <p className="mt-4 text-gray-400 max-w-xl mx-auto text-sm">Gerçek iş deneyiminin neden önemli olduğuna dair kanıt ve rehberler.</p>
           </div>
           <div className="grid sm:grid-cols-2 gap-5">
@@ -382,15 +382,15 @@ export default function WorkExperienceTRPage() {
                 color: '#60A5FA',
               },
               {
-                title: 'Kariyer İçin 3 Aylık Bursun Yarı Zamanlı İşten Neden Daha İyi Olduğu',
+                title: 'Kariyer İçin 3 Aylık Programın Yarı Zamanlı İşten Neden Daha İyi Olduğu',
                 desc: 'OECD araştırması yapılandırılmış ve yapılandırılmamış iş deneyimini ayırt ediyor. Kariyer sonuçlarındaki fark büyük.',
                 href: '/tr/insights/oecd-teenage-part-time-work-benefits',
                 tag: 'Araştırma',
                 color: '#34D399',
               },
               {
-                title: 'Kariyerini Gerçekten İlerletecek Burs Programını Nasıl Bulursun?',
-                desc: 'Tüm burslar eşit değil. Üç ayını boşa harcayan programlardan bileşik büyüten programları ayıran şey nedir?',
+                title: 'Kariyerini Gerçekten İlerletecek Programı Nasıl Bulursun?',
+                desc: 'Tüm programlar eşit değil. Üç ayını boşa harcayan programlardan bileşik büyüten programları ayıran şey nedir?',
                 href: '/tr/insights/how-to-find-internship-as-student',
                 tag: 'Rehber',
                 color: '#F59E0B',
