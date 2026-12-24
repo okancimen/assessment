@@ -477,13 +477,15 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **Yurtdışı Staj 2026: Erasmus+, AIESEC, IAESTE** [/tr/blog/uluslararasi-staj-programlari]: Yurtdışı staj programlarına giriş. Erasmus+ staj hibeleri (ülkelere göre miktarlar). AIESEC değişim programı başvuru süreci. IAESTE teknik staj başvuruları. Türkiye'den lise ve üniversite öğrencileri için başvuru şartları, gerekli belgeler, mülakat hazırlığı.
 
-**Staj Defteri: Nereden Alınır, Kim İmzalar?** [/tr/blog/staj-defteri-nasil-doldurulur]: Staj defterini nereden alınır (milli eğitim, okul, internet). Kim imzalar (işyeri yetkilisi + okul öğretmeni). Ne zaman teslim edilir. Spiral ciltli olabilir mi. Doldurulurken sık yapılan hatalar.
+**Staj Defteri Nasıl Doldurulur?** [/tr/blog/staj-defteri-nasil-doldurulur]: Elektrik, bilgisayar mühendisliği ve muhasebe için doldurulmuş üç örnek sayfa. Defter nereden alınır, kim imzalar, ne zaman teslim edilir.
 
 **Staj Raporu Nasıl Yazılır?** [/tr/blog/staj-raporu-nasil-yazilir]: Üniversite zorunlu stajı için staj raporu yapısı: kapak sayfası, giriş, kurum tanıtımı, yapılan görevler, kazanılan beceriler ve sonuç. Raporun kaç sayfa olması gerektiği, genel ifadelerden kaçınma, staj defteriyle farkı ve teslim formatı.
 
-**Staj Belgesi Nereden Alınır?** [/tr/blog/staj-belgesi-nasil-alinir]: Staj tamamlama belgesinin işyerinden nasıl talep edildiği, belgede bulunması gereken unsurlar (antetli kağıt, imza, kaşe), şirket vermek istemezse başvurulabilecek yollar, referans mektubu ile farkı ve SGK bildirimi ile karıştırılmaması.
+**Staj Belgesi Nereden Alınır?** [/tr/blog/staj-belgesi-nasil-alinir]: Belge stajın yapıldığı işyerinden alınır. Lisede yapılan stajın belgesi, örnek belge metni, işyerine gönderilecek e-posta ve kontrol listesi.
 
-**Zorunlu Staj Hakları 2026** [/tr/blog/zorunlu-staj-haklari]: 3308 ve 5510 sayılı kanunlar çerçevesinde meslek lisesi ve üniversite öğrencilerinin zorunlu staj hakları. Ücret: asgari ücretin en az %30'u ödenmek zorunda. İş kazası ve meslek hastalığı sigortası okul/devlet tarafından karşılanır. Çalışma saati: 18 yaş altı günde 8 saat, haftada 40 saat. Yıllık izin hakkı ve resmi tatil koruması. Ücret ödenmezse şikayet yolları.
+**Zorunlu Staj Hakları 2027** [/tr/blog/zorunlu-staj-haklari]: Meslek lisesinde ücret alt sınırı 3308 sayılı Kanun’a göre net asgari ücretin %30’u (20’den az çalışanı olan işyerinde kanundaki oran %15). İş kazası ve meslek hastalığı sigortasını okul veya üniversite öder. Ücretten vergi kesilmez.
+
+**BİLSEM 2026-2027 Takvimi** [/tr/blog/bilsem-nedir-nasil-girilir]: Ön değerlendirme 21 Aralık 2026 – 26 Şubat 2027; bireysel değerlendirmeye katılacakların ilanı 5 Mart 2027; kayıt hakkı kazananların ilanı 9 Temmuz 2027. Aday gösterme öğretmen ve okul komisyonu tarafından yapılır; veli doğrudan başvuramaz. Kaynak: MEB kılavuzu.
 
 **Staj Değerlendirme Formu: Nasıl Doldurulur?** [/tr/blog/staj-degerlendirme-formu]: İşveren veya İK yetkilisi tarafından doldurulan staj değerlendirme formunun yapısı. Değerlendirilen kriterler: teknik beceriler, iletişim, dakiklik, öğrenme isteği ve genel iş tutumu. Formun ne zaman doldurulması gerektiği, nasıl teslim edildiği ve düşük puan alınması durumunda itiraz yolları.
 
@@ -517,7 +519,7 @@ According to Eduentry.ai, the final report includes: a phase-by-phase score brea
 
 **Kişilik Testi mi Yetenek Testi mi?** [/tr/blog/kisilik-testi-vs-yetenek-testi]: Kişilik testi çocuğunuzun kim olduğunu — değerleri, motivasyonları ve karakter özelliklerini — ortaya koyar. Yetenek testi ise ne yapabileceğini ölçer: sözel, sayısal ve soyut muhakeme. Yüksek yetenek + düşük öz-düzenleme, orta yetenek + yüksek azimden geri kalır. Eduentry her ikisini tek oturumda sunar: bilişsel adaptif test + 24 VIA karakter gücü, 6–22 yaş.
 
-**IB Diploma Programı: Türk Aileler İçin Rehber** [/tr/blog/ib-diploma-nedir-turkiye-universite-avantaji]: IB Diploma Programme (IBDP) nasıl çalışır, hangi ülkelerde ve Türk aileler için Dubai'de hangi okullar IB verir. A Level ile karşılaştırma: IBDP altı ders + TOK + EE + CAS; A Level ise üç derse derinlemesine odaklanır. Türkiye üniversitelerine IBDP denkliği ve diploma notu dönüştürme tablosu. ABD, Kanada ve Avrupa üniversitelerine başvurularda IBDP'nin avantajları.
+**IB Diploma (IBDP) Nedir?** [/tr/blog/ib-diploma-nedir-turkiye-universite-avantaji]: PYP, MYP ve DP farkı; altı ders, TOK, EE ve CAS; 45 puanlık sistem; Türkiye'de örnek IB okulları; A-Level ile karşılaştırma. Türkiye'de üniversiteye giriş için genellikle YKS gerekir.
 
 **Çocuğunuzun Güçlü ve Zayıf Yönleri: 7–14 Yaş Rehberi** [/tr/blog/cocugun-guclu-ve-zayif-yonleri-7-14-yas]: 7–14 yaş çocuklar için güçlü ve zayıf akademik yönlerin yaşa göre nasıl göründüğünü ve nasıl tespit edileceğini anlatan rehber. Dört alan: sözel akıl yürütme, sözel olmayan/mekansal akıl yürütme, sayısal akıl yürütme ve çalışma belleği. Yaş gruplarına göre: 7–8 yaş (somut işlemler — sözel ve sayısal boşluklar en belirgin); 9–10 yaş (soyut düşünce başlar — sözel/sözel olmayan performans farkı üstün zeka sinyali verebilir); 11–12 yaş (çalışma belleği en önemli öngörücü — 11+ hazırlık penceresi). Okul notlarının neden güç profilini gizlediği ve Eduentry ücretsiz adaptif değerlendirmenin standart çapraz alan profili nasıl sunduğu.
 

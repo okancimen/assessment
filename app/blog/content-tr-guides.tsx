@@ -731,4 +731,345 @@ export const TR_GUIDES: Record<string, ReactNode> = {
     </>
   ),
 
+  'bilsem-nedir-nasil-girilir': (
+    <>
+      <Intro>
+        BİLSEM (Bilim ve Sanat Merkezi), özel yetenekli öğrencilere okullarına ek olarak destek veren, Millî Eğitim Bakanlığına bağlı merkezlerdir. Veliler doğrudan başvuramaz: ilkokul 1, 2 ve 3. sınıf öğrencilerini sınıf öğretmeni önerir, okul komisyonu aday gösterir. 2026-2027 ön değerlendirmeleri 21 Aralık 2026’da başladı ve 26 Şubat 2027’de bitecek.
+      </Intro>
+      <P>
+        Bu rehberdeki tarih ve kuralları <Source href="https://orgm.meb.gov.tr/meb_iys_dosyalar/2026_11/6afc28ac34ffa584278392_2026-2027_Bilim_ve_Sanat_Merkezleri_Ogrenci_Tanilama_ve_Yerlestirme_Kilavuzu.pdf">MEB’in 2026-2027 kılavuzundan</Source> aldık.
+      </P>
+
+      <Section title="BİLSEM 2026-2027 takvimi">
+        <Table
+          head={['Tarih', 'Aşama']}
+          rows={[
+            ['30 Kasım – 4 Aralık 2026', 'Öğretmenlerin gözlem formlarını doldurması (bitti)'],
+            ['15 Aralık 2026', 'Ön değerlendirme giriş belgelerinin e-Okul’da yayımlanması'],
+            ['21 Aralık 2026 – 26 Şubat 2027', 'Ön değerlendirme uygulamaları'],
+            ['5 Mart 2027', 'Bireysel değerlendirmeye katılacakların ilanı'],
+            ['8 – 15 Mart 2027', 'Ön değerlendirme sonuçlarına itiraz'],
+            ['6 Nisan 2027', 'Bireysel değerlendirme giriş belgeleri'],
+            ['12 Nisan – 25 Haziran 2027', 'Bireysel değerlendirme uygulamaları'],
+            ['9 Temmuz 2027', 'Kayıt hakkı kazananların ilanı'],
+            ['12 – 16 Temmuz 2027', 'Bireysel değerlendirme sonuçlarına itiraz'],
+            ['9 – 27 Ağustos 2027', 'Kayıt'],
+          ]}
+        />
+        <P>Sonuçlar meb.gov.tr adresinden yayımlanır. Tarihler değişebilir; son durumu okulunuzdan veya <Source href="https://orgm.meb.gov.tr">orgm.meb.gov.tr</Source> adresinden kontrol edin.</P>
+      </Section>
+
+      <Section title="BİLSEM’e nasıl girilir? 4 adım">
+        <Steps
+          items={[
+            ['Aday gösterme', 'Sınıf öğretmeni gözlem formunu doldurur, okul yönlendirme komisyonu karar verir. Okul, her sınıf düzeyindeki öğrencilerin en fazla %20’sini aday gösterebilir.'],
+            ['Ön değerlendirme', 'Çocuk, randevu saatinde uygulama merkezinde tablet üzerinden değerlendirilir. Hafta içi günde beş oturum yapılır: 09.00, 10.15, 11.30, 13.30 ve 14.45.'],
+            ['Bireysel değerlendirme', 'Bakanlığın belirlediği puanı geçenler çağrılır. Genel zihinsel yetenek uygulamaları RAM’larda, resim ve müzik uygulamaları BİLSEM’lerde yapılır.'],
+            ['Kayıt', 'Özel yetenekli olarak tanılanan öğrenci, okulunun kayıt bölgesindeki BİLSEM’e kaydolabilir.'],
+          ]}
+        />
+        <Callout>
+          <strong>Üç yetenek alanı var:</strong> genel zihinsel, resim ve müzik. Bir çocuk en fazla iki alandan aday gösterilebilir.
+        </Callout>
+      </Section>
+
+      <Section title="Öğretmen neye bakıyor?">
+        <P>Genel zihinsel yetenek formunda öğretmen, çocuğu yaşıtlarıyla karşılaştırarak puanlar. Formda sorulan davranışlardan bazıları şunlardır:</P>
+        <List>
+          <Bullet>Sorulara hızlı yanıt vermesi ve sebep-sonuç ilişkisini hızlı kurması</Bullet>
+          <Bullet>Uzun zaman önce öğrendiklerini hatırlaması</Bullet>
+          <Bullet>Yeni bir konuyu öğrenmek için soru sorması</Bullet>
+          <Bullet>Bağlantısız görünen fikirler arasında alışılmadık bağlantılar kurması</Bullet>
+          <Bullet>Bir görevi tamamlamakta ısrarcı olması</Bullet>
+        </List>
+        <P>
+          Çocuğunuzda bu davranışları görüyorsanız öğretmeniyle aday gösterme döneminden önce konuşun. Evde gördüğünüz somut örnekler, örneğin kendi kurduğu bir oyun veya sorduğu bir soru, “çok zeki” demekten daha faydalıdır.
+        </P>
+      </Section>
+
+      <Section title="Uygulama günü nelere dikkat etmeli?">
+        <List>
+          <Check>Giriş belgesini okuldan imza karşılığında alın; saati ve yeri kontrol edin.</Check>
+          <Check>Merkeze erken gidin. Bireysel değerlendirmede 15 dakikadan fazla geciken çocuk alınmaz.</Check>
+          <Cross>Telefon, akıllı saat veya hesap makinesi götürmeyin. Çocuğun üzerinde bulunursa uygulaması geçersiz sayılır.</Cross>
+          <Check>Çocuğunuzun uykusunu almış ve tok olmasına özen gösterin; bunun bir yarış olmadığını söyleyin.</Check>
+        </List>
+      </Section>
+
+      <Section title="BİLSEM’e hazırlık gerekir mi?">
+        <P>
+          MEB, değerlendirmelerin içeriğine ilişkin belge yayımlamaz ve paylaşmaz. Bu nedenle “çıkmış BİLSEM soruları” diye satılan kaynaklara temkinli yaklaşın. Müzik alanı için MEB’in kendi sitesinde bir örnek uygulama videosu bulunur.
+        </P>
+        <P>
+          Soru ezberletmek yerine birlikte kitap okuyun, akıl oyunları oynayın ve çocuğunuzun sorularına zaman ayırın. Tablet kullanmaya alışık olmayan bir çocuk için basit bir alıştırma da rahatlatıcı olabilir.
+        </P>
+      </Section>
+
+      <Section title="Çocuğum seçilmezse ne anlama gelir?">
+        <P>
+          Yalnızca o yılki süreçte seçilmediği anlamına gelir. Aday gösterilebilecek öğrenci sayısı sınırlıdır ve tek bir uygulama, çocuğun bütün becerilerini göstermez. Çocuğunuz hâlâ 1. veya 2. sınıftaysa sonraki yıl yeniden aday gösterilmesini öğretmeniyle konuşabilirsiniz.
+        </P>
+        <P>
+          Zekâ testlerinin neyi ölçtüğünü merak ediyorsanız <A to="/tr/blog/wisc-v-puanlari-aciklandi">WISC-V puanları rehberimize</A>, notları yeteneğinin gerisinde kalan çocuklar için <A to="/tr/blog/zeki-cocuk-neden-basarisiz-olur">zeki çocuk neden başarısız olur</A> yazımıza bakın.
+        </P>
+        <Callout>
+          <strong>Eduentry ve BİLSEM:</strong> Eduentry’nin <A to="/tr/akademik-degerlendirme">ücretsiz akademik değerlendirmesi</A> matematik, okuma ve muhakemede güçlü ve gelişime açık alanları gösterir. MEB ile bağlantımız yoktur; değerlendirmemiz BİLSEM sınavı değildir ve sonucunu tahmin etmez.
+        </Callout>
+      </Section>
+    </>
+  ),
+
+  'stajyer-maasi-ne-kadar': (
+    <>
+      <Intro>
+        <strong>2027’de zorunlu staj yapan bir öğrencinin yasal en düşük maaşı, 20 ve üzeri çalışanı olan işyerlerinde ayda 10.956,33 TL’dir.</strong> Bu tutar, 1 Ocak 2027’de yürürlüğe girecek net asgari ücretin (36.521,10 TL) yüzde 30’udur. Aşağıda diğer durumları ve kimlerin bu haktan yararlandığını bulacaksın.
+      </Intro>
+
+      <Section title="2027 ve 2026 stajyer maaşı tablosu">
+        <Table
+          head={['Durum', 'Oran', '2026 (aylık)', '2027 (aylık)']}
+          rows={[
+            ['20 ve üzeri çalışanı olan işyeri', '%30', '8.422,65 TL', '10.956,33 TL'],
+            ['20’den az çalışanı olan işyeri*', '%15', '4.211,33 TL', '5.478,17 TL'],
+            ['Kalfalık yeterliğini kazanmış MESEM 12. sınıf öğrencisi', '%50', '14.037,75 TL', '18.260,55 TL'],
+          ]}
+        />
+        <P>
+          Oranlar <Source href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3308&MevzuatTur=1&MevzuatTertip=5">3308 sayılı Mesleki Eğitim Kanunu’nun</Source> 25. maddesinden gelir. Tutarları biz hesapladık. 2027 asgari ücretini <Source href="https://www.haberturk.com/bilgi/foto/2027-asgari-ucret-ne-kadar-oldu-yuzde-kac-zam-geldi-ocak-2027-net-ve-brut-asgari-ucret-zammi-aciklandi-3937117">22 Aralık 2026 tarihli açıklamadan</Source> aldık.
+        </P>
+        <Callout>
+          <strong>* Küçük işyerleri için önemli:</strong> Kanunun geçici 12. maddesi uygulandığı dönemlerde alt sınır, işyerinin büyüklüğüne bakılmadan %30’dur. Bu maddenin süresini uzatma yetkisi Aralık 2026’da yenilendi. Senin dönemin için hangi oranın geçerli olduğunu okulundaki koordinatöre sor.
+        </Callout>
+      </Section>
+
+      <Section title="Kimlere staj ücreti ödenir?">
+        <List>
+          <Bullet><strong>Meslek lisesi ve MESEM öğrencileri:</strong> Kanundaki alt sınırlar açıkça bu öğrenciler için yazılmıştır.</Bullet>
+          <Bullet><strong>Zorunlu staj yapan üniversite öğrencileri:</strong> Ücret, 3308 sayılı Kanun ve staj sözleşmesine göre belirlenir. Geçici 12. madde, programı gereği staj yapmak zorunda olmayan üniversite öğrencilerini kapsam dışında bırakır. Bölümünün zorunlu staj sayıp saymadığını ve işyerinin ödeyeceği tutarı başlamadan önce yazılı olarak öğren.</Bullet>
+          <Bullet><strong>Ulusal Staj Programı:</strong> Üniversite öğrencileri içindir. Ücreti işletme, staj bitiminde öder.</Bullet>
+          <Bullet><strong>Gönüllü staj:</strong> Bu alt sınırlar gönüllü staj için yazılmamıştır. Ücreti ve sigortayı işyeriyle baştan yazılı olarak netleştir.</Bullet>
+          <Bullet><strong>Okulda yapılan staj:</strong> İşletme bulunamadığı için stajını okulda yapan öğrenciler bu kuralın dışındadır.</Bullet>
+        </List>
+      </Section>
+
+      <Section title="Staj ücretinden vergi kesilir mi?">
+        <P>Hayır. 3308 sayılı Kanun, aday çırak, çırak ve öğrencilere ödenen ücretleri her türlü vergiden muaf tutar. Bu muafiyet yaşa bağlı değildir.</P>
+      </Section>
+
+      <Section title="Devlet katkısı nedir? Parayı kim öder?">
+        <P>
+          Ücreti öğrenciye işyeri öder. Geçici 12. madde uygulandığında devlet, özel işyerlerine bu ödemenin bir bölümünü geri verir: 20’den az çalışanı olanlara en az ücretin üçte ikisini, 20 ve üzeri çalışanı olanlara üçte birini. MESEM öğrencilerinde en az ücretin tamamı karşılanır.
+        </P>
+        <P>İşyerinin devlet katkısını beklemesi, senin ücret hakkını ortadan kaldırmaz.</P>
+      </Section>
+
+      <Section title="Staj ücretim ödenmezse ne yapmalıyım?">
+        <Steps
+          items={[
+            ['Sözleşmeni kontrol et', 'Ücret, tarih ve işyeri sözleşmede yazmalıdır.'],
+            ['Yazılı olarak sor', 'İşyerinden ödeme tarihini e-posta ile iste.'],
+            ['Okuluna haber ver', 'Staj koordinatörün işyeriyle resmî olarak görüşebilir.'],
+            ['ALO 170’i ara', 'Çalışma ve Sosyal Güvenlik Bakanlığının danışma hattıdır.'],
+          ]}
+        />
+        <P>
+          Diğer hakların için <A to="/tr/blog/zorunlu-staj-haklari">zorunlu staj hakları</A> ve <A to="/tr/blog/staj-sigortasi-nedir">staj sigortası</A> rehberlerimize bak.
+        </P>
+      </Section>
+    </>
+  ),
+
+  'staj-sigortasi-nedir': (
+    <>
+      <Intro>
+        Staj sigortası, zorunlu staj yapan öğrenciyi iş kazasına ve meslek hastalığına karşı korur. <strong>Primi öğrenci değil, okulu veya üniversitesi öder.</strong> Gönüllü stajda ise okul sigortası genellikle yoktur; durumu işyeriyle netleştirmen gerekir.
+      </Intro>
+
+      <Section title="Staj sigortasını kim öder?">
+        <Table
+          head={['Staj türü', 'Sigortayı kim yaptırır?', 'Neyi kapsar?']}
+          rows={[
+            ['Meslek lisesi / MESEM', 'Millî Eğitim Bakanlığı (okul üzerinden)', 'İş kazası ve meslek hastalığı'],
+            ['Üniversite zorunlu stajı', 'Üniversite', 'İş kazası ve meslek hastalığı'],
+            ['Ulusal Staj Programı', 'Öğrencinin üniversitesi', 'İş kazası ve meslek hastalığı'],
+            ['Gönüllü staj', 'Okul genellikle yaptırmaz; işyerine sor', 'Yapılan sigorta türüne bağlı'],
+          ]}
+        />
+        <P>
+          Dayanak, 5510 sayılı Kanun’un 5. ve 87. maddeleri ile <Source href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3308&MevzuatTur=1&MevzuatTertip=5">3308 sayılı Kanun’un</Source> 25. maddesidir. Ulusal Staj Programı kuralı <Source href="https://www.ab.gov.tr/siteimages/birimler/yhbb/staj/sanitized_sanitized_ulusal_staj_programi_uygulama_yonergesi_2026.pdf">2026 uygulama yönergesinde</Source> yazar.
+        </P>
+      </Section>
+
+      <Section title="Gönüllü stajda sigorta zorunlu mu?">
+        <P>
+          Okulunun zorunlu tutmadığı bir staj, öğrenci staj sigortasının kapsamına girmez. Uzman yorumlarına göre böyle bir durumda işyerinde fiilen çalışan kişi normal çalışan gibi sigortalanmalıdır. Kesin yanıt senin durumuna bağlıdır: işyerine başlamadan önce sor ve yanıtı yazılı al. Gerekirse ALO 170’e danış.
+        </P>
+        <Callout>
+          <strong>Sigortasız başlama.</strong> Bazı üniversiteler, isteğe bağlı stajı da onaylayıp sigorta yaptırabilir. Önce bölümünün staj birimine sor.
+        </Callout>
+      </Section>
+
+      <Section title="Staj sigortası emekliliği etkiler mi?">
+        <P>
+          Zorunlu stajda yalnızca iş kazası ve meslek hastalığı primi yatırılır; emeklilik primi yatırılmaz. Bu yüzden staj başlangıcın emeklilik için sigorta başlangıcı sayılmaz. Bunu değiştirmeyi öneren kanun teklifleri verildi, ancak bir teklif yasalaşmadıkça kural aynıdır.
+        </P>
+      </Section>
+
+      <Section title="Staj sigortası yapıldı mı? Nasıl kontrol edilir?">
+        <Steps
+          items={[
+            ['Okulundan belgeyi iste', 'Sigorta girişini gösteren belge genellikle “işe giriş bildirgesi”dir.'],
+            ['e-Devlet’e bak', 'SGK hizmetleri altındaki tescil ve hizmet kayıtlarını kontrol et.'],
+            ['Tarihleri karşılaştır', 'Sigorta, staja başladığın gün geçerli olmalıdır.'],
+          ]}
+        />
+      </Section>
+
+      <Section title="Stajda kaza geçirirsem ne yapmalıyım?">
+        <List>
+          <Check>Önce sağlık yardımı al ve kazanın iş yerinde olduğunu söyle.</Check>
+          <Check>İşyerindeki sorumluna ve okuluna aynı gün haber ver.</Check>
+          <Check>Kazanın SGK’ya bildirildiğini sor. Bildirimi stajını yaptığın işyeri yapar.</Check>
+          <Check>Hastane belgelerinin birer kopyasını sakla.</Check>
+        </List>
+        <P>
+          Ücret, çalışma saati ve izin için <A to="/tr/blog/zorunlu-staj-haklari">zorunlu staj hakları rehberimize</A>, güncel tutarlar için <A to="/tr/blog/stajyer-maasi-ne-kadar">2027 stajyer maaşı tablosuna</A> bak.
+        </P>
+      </Section>
+    </>
+  ),
+
+  'staj-belgesi-nasil-alinir': (
+    <>
+      <Intro>
+        <strong>Staj belgesi, stajını yaptığın işyerinden alınır.</strong> İnsan kaynaklarından veya yöneticinden iste; belge antetli kâğıda yazılmalı, kaşelenmeli ve imzalanmalıdır. Lisede yaptığın eski bir stajın belgesi için önce işyerine, sonra okulunun müdür yardımcılığına veya koordinatör öğretmenine başvur.
+      </Intro>
+
+      <Section title="Staj belgesi nereden alınır?">
+        <Table
+          head={['Durumun', 'Nereye başvurmalısın?']}
+          rows={[
+            ['Stajın yeni bitti', 'İşyerinin insan kaynakları birimi veya yöneticin'],
+            ['Lisede yaptığın stajın belgesi gerekiyor', 'Önce işyeri; olmazsa mezun olduğun lisenin idaresi'],
+            ['Üniversite zorunlu stajın', 'İşyeri belgesi için işyeri; stajının kabul edildiğini gösteren yazı için bölüm sekreterliği'],
+            ['Ulusal Staj Programı', 'Katılım belgesi, işletme değerlendirmeyi tamamladıktan sonra programın sisteminden alınır'],
+            ['İşyeri kapandı', 'Okulundaki staj dosyası ve e-Devlet’teki SGK kayıtların'],
+          ]}
+        />
+      </Section>
+
+      <Section title="Staj belgesi örneği">
+        <P>İşyerin hazır bir metin kullanmıyorsa aşağıdaki örneği gönderebilirsin:</P>
+        <div className="rounded-xl border border-gray-200 bg-gray-50 p-6 mb-4 text-gray-800 leading-relaxed">
+          <p className="text-center font-semibold mb-4">STAJ BELGESİ</p>
+          <p className="mb-4">
+            [Okul / üniversite] [bölüm] öğrencisi [ad soyad], [başlangıç tarihi] – [bitiş tarihi] tarihleri arasında kurumumuzun [birim] biriminde toplam [gün sayısı] iş günü staj yapmıştır.
+          </p>
+          <p className="mb-4">Staj süresince [yaptığı iş 1], [yaptığı iş 2] ve [yaptığı iş 3] çalışmalarında görev almıştır.</p>
+          <p className="mb-4">Bu belge, ilgilinin isteği üzerine düzenlenmiştir.</p>
+          <p>[Tarih] · [Yetkilinin adı ve unvanı] · [İmza ve kaşe]</p>
+        </div>
+        <P>Okulunun kendi formu varsa onu kullan. Bazı okullar başka biçimdeki belgeyi kabul etmez.</P>
+      </Section>
+
+      <Section title="İşyerine gönderebileceğin e-posta">
+        <div className="rounded-xl border border-gray-200 bg-gray-50 p-6 mb-4 text-gray-800 leading-relaxed">
+          <p className="mb-3"><strong>Konu:</strong> Staj belgesi talebi – [ad soyad]</p>
+          <p className="mb-3">Merhaba [ad],</p>
+          <p className="mb-3">[Tarihler] arasında [birim] biriminde staj yaptım. Okuluma teslim etmek için kaşeli ve imzalı bir staj belgesine ihtiyacım var. Belgeyi [tarih] tarihine kadar hazırlayabilir misiniz?</p>
+          <p>Teşekkür ederim, [ad soyad, telefon]</p>
+        </div>
+        <P>Bu isteği stajın bitmeden bir hafta önce gönder. İşyerinden ayrıldıktan sonra yanıt almak zorlaşır.</P>
+      </Section>
+
+      <Section title="Teslim etmeden önce kontrol et">
+        <List>
+          <Check>Adın ve soyadın kimliğindeki gibi yazılmış</Check>
+          <Check>Başlangıç ve bitiş tarihleri staj defterinle aynı</Check>
+          <Check>İş günü sayısı okulunun istediği süreye uyuyor</Check>
+          <Check>Yetkilinin adı, unvanı, imzası ve işyeri kaşesi var</Check>
+          <Check>Taranmış bir kopyası sende duruyor</Check>
+        </List>
+      </Section>
+
+      <Section title="Staj belgesi, staj defteri ve referans mektubu farkı">
+        <Table
+          head={['Belge', 'Kim hazırlar?', 'Ne işe yarar?']}
+          rows={[
+            ['Staj belgesi', 'İşyeri', 'Stajı yaptığını kanıtlar'],
+            ['Staj defteri', 'Sen; işyeri onaylar', 'Her gün ne yaptığını gösterir'],
+            ['Değerlendirme formu', 'İşyeri', 'Performansını okula bildirir'],
+            ['Referans mektubu', 'Yöneticin', 'İş ve okul başvurularında seni tanıtır'],
+          ]}
+        />
+        <P>
+          Diğer belgeler için <A to="/tr/blog/staj-defteri-nasil-doldurulur">staj defteri</A>, <A to="/tr/blog/staj-degerlendirme-formu">staj değerlendirme formu</A> ve <A to="/tr/blog/staj-raporu-nasil-yazilir">staj raporu</A> rehberlerimize bak.
+        </P>
+      </Section>
+    </>
+  ),
+
+  'zorunlu-staj-haklari': (
+    <>
+      <Intro>
+        Zorunlu staj yapan bir öğrencinin üç temel hakkı vardır: iş kazası ve meslek hastalığı sigortası, sözleşmede yazan ücret ve güvenli bir çalışma ortamı. Sigortanı okulun yaptırır, ücretini işyeri öder.
+      </Intro>
+
+      <Section title="Haklarına kısa bakış">
+        <Table
+          head={['Hak', 'Kural', 'Kim sorumlu?']}
+          rows={[
+            ['Ücret', 'Meslek lisesinde alt sınır net asgari ücretin %30’u; 20’den az çalışanı olan işyerinde kanundaki oran %15', 'İşyeri'],
+            ['Sigorta', 'İş kazası ve meslek hastalığı', 'Okul veya üniversite'],
+            ['Vergi', 'Öğrenciye ödenen ücretten vergi kesilmez', '–'],
+            ['İş güvenliği', 'İşyerinin kusuruyla olan kaza ve hastalıktan işveren sorumludur', 'İşyeri'],
+            ['İzin', 'İşletmede mesleki eğitim gören öğrenciye yılda bir ay ücretli izin', 'İşyeri'],
+          ]}
+        />
+        <P>Bu kurallar <Source href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3308&MevzuatTur=1&MevzuatTertip=5">3308 sayılı Mesleki Eğitim Kanunu’nun</Source> 25 ve 26. maddelerinde yer alır.</P>
+      </Section>
+
+      <Section title="Zorunlu stajda ücret var mı?">
+        <P>
+          <strong>Meslek lisesi ve MESEM:</strong> Evet. 2027’de alt sınır, 20 ve üzeri çalışanı olan işyerlerinde ayda 10.956,33 TL’dir. Kanunun geçici 12. maddesi uygulandığı dönemlerde %30 oranı küçük işyerleri için de geçerlidir.
+        </P>
+        <P>
+          <strong>Üniversite:</strong> Ücret, 3308 sayılı Kanun ve staj sözleşmesine göre belirlenir. Üniversitenin kendi içinde yapılan stajlar bu kuralın dışındadır. Bölümünün staj birimi, stajının kapsama girip girmediğini söyleyebilir.
+        </P>
+        <P>Bütün tutarlar için <A to="/tr/blog/stajyer-maasi-ne-kadar">2027 stajyer maaşı tablosuna</A> bak.</P>
+      </Section>
+
+      <Section title="Çalışma saatleri ve izin">
+        <List>
+          <Bullet><strong>18 yaşından küçüksen:</strong> 15 yaşını doldurmuş genç çalışanlar için İş Kanunu’ndaki üst sınır günde 8, haftada 40 saattir.</Bullet>
+          <Bullet><strong>18 yaş ve üzeri:</strong> İş Kanunu’ndaki genel haftalık üst sınır 45 saattir. Okulunun staj yönergesi daha kısa bir süre belirleyebilir.</Bullet>
+          <Bullet><strong>Mazeret izni:</strong> Meslek lisesinde okul müdürlüğünün görüşüyle bir aya kadar ücretsiz izin verilebilir.</Bullet>
+          <Bullet><strong>Devamsızlık:</strong> Eksik günler genellikle tamamlatılır. Hastalanırsan rapor al; işyerine ve okuluna aynı gün haber ver.</Bullet>
+        </List>
+      </Section>
+
+      <Section title="Başlamadan önce sorulacak 6 soru">
+        <Steps
+          items={[
+            ['Sözleşme', 'Okul, işyeri ve benim imzaladığım bir sözleşme var mı?'],
+            ['Sigorta', 'İşe giriş bildirgem hangi tarihte yapılacak?'],
+            ['Ücret', 'Ne kadar ve ne zaman ödenecek?'],
+            ['Saatler', 'Hangi günler, kaçtan kaça kadar çalışacağım?'],
+            ['Sorumlu kişi', 'Defterimi ve belgelerimi kim imzalayacak?'],
+            ['Yemek ve yol', 'İşyeri bunları karşılıyor mu?'],
+          ]}
+        />
+      </Section>
+
+      <Section title="Sorun yaşarsan">
+        <P>
+          Önce işyerindeki sorumlunla konuş ve konuyu e-postayla kayda geçir. Çözülmezse okulunun staj koordinatörüne git. Ücret ve sigorta soruları için ALO 170’i arayabilirsin. Kendini güvende hissetmediğin bir durumda bekleme; işyerinden ayrıl ve okuluna hemen haber ver.
+        </P>
+        <P>
+          Sigortanın ayrıntıları için <A to="/tr/blog/staj-sigortasi-nedir">staj sigortası rehberine</A>, bitişte alacağın belge için <A to="/tr/blog/staj-belgesi-nasil-alinir">staj belgesi rehberine</A> bak.
+        </P>
+        <Callout>Bu yazı genel bilgi verir, hukuki danışmanlık değildir.</Callout>
+      </Section>
+    </>
+  ),
 }

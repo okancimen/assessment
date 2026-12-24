@@ -223,7 +223,7 @@ export default function InsightsTRPage() {
                   Ulusal Staj Programı 2026: Nedir, Kimler Başvurabilir, Ne Zaman?
                 </h3>
                 <p className="text-xs text-gray-500 leading-relaxed">
-                  USP 2026 başvuru şartları, kimler başvurabilir, ne zaman başvurulur ve Kariyer Kapısı'nda nasıl öne çıkılır? Kariyer koçu bakış açısıyla adım adım rehber.
+                  USP 2026 başvuru şartları, kimler başvurabilir, ne zaman başvurulur ve başvuruda nasıl öne çıkılır? Kariyer koçu bakış açısıyla adım adım rehber.
                 </p>
               </div>
               <p className="mt-4 text-xs font-medium text-[#34D399] group-hover:underline">Oku →</p>

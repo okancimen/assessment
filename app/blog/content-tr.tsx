@@ -44,6 +44,12 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         </Callout>
       </section>
 
+      <p className="text-gray-700 leading-relaxed">
+        Türkiye’de özel yetenekli öğrenciler BİLSEM süreciyle belirlenir.{' '}
+        <Link href="/tr/blog/bilsem-nedir-nasil-girilir" className="text-indigo-600 hover:underline font-medium">BİLSEM 2026-2027 takvimi ve aşamaları →</Link>
+      </p>
+
+
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Tam Ölçek IQ (FSIQ) puan aralıkları</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
@@ -3515,100 +3521,66 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
-  'stajyer-maasi-ne-kadar': (
-    <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        "Staj ücreti alacak mıyım?" sorusu, pek çok lise ve üniversite öğrencisinin staj başvurusunda sorduğu ilk sorulardan biridir. Cevap basit değil — şirkete, sektöre ve stajın türüne göre önemli ölçüde farklılık gösteriyor. Bu rehber, Türkiye'deki güncel stajyer maaşı bilgilerini, sektörel örnekleri, Ulusal Staj Programı ödemelerini ve ücret almadan yapılan stajların değerini ele alıyor.
-      </p>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj Türüne Göre Ücret Tablosu</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye'de staj ücreti yasal bir zorunluluk olmakla birlikte uygulamada büyük farklılıklar görülüyor. Temel durum şu:
-        </p>
-        <ul className="space-y-3 mb-6">
-          <Bullet><strong>Üniversite zorunlu stajları:</strong> 5510 sayılı Kanun kapsamında, 10 veya daha fazla çalışana sahip işyerlerinde yapılan zorunlu stajlarda ücret ödenmesi zorunludur. Bu ücret asgari ücretin en az yüzde ellisi olmak zorundadır. 2026 itibarıyla bu rakam yaklaşık 10.000–11.000 TL aralığında seyretmektedir.</Bullet>
-          <Bullet><strong>Ulusal Staj Programı (USP):</strong> Devlet destekli bu program kapsamında alınan stajyerlere asgari ücretle orantılı ödeme yapılır ve staj sigortası işveren tarafından karşılanır.</Bullet>
-          <Bullet><strong>Gönüllü ve lise stajları:</strong> Yasal zorunluluk dışında kalan bu stajlar çoğunlukla ücretsizdir ya da sembolik bir "harcırah" ödenir. Büyük teknoloji ve finans şirketleri bu kurala istisna olup lise öğrencilerine de ücretli programlar sunabilir.</Bullet>
-          <Bullet><strong>Startup ve KOBİ'ler:</strong> Yasal minimumun üzerinde ödeme yapabilirler, ancak tutarlılık düşüktür. Başvuru sırasında ücret durumunu doğrudan sormak önerilir.</Bullet>
-        </ul>
-        <Callout>
-          <strong className="text-indigo-900">Vergi muafiyeti:</strong> 18 yaşını doldurmamış öğrencilere ödenen staj ücreti asgari ücretin yüzde seksenine kadar gelir vergisinden muaftır. Bu, lise stajyerlerinin net ücret açısından avantajlı olduğu anlamına gelir.
-        </Callout>
-      </section>
-
-      <section>
-      <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Daha iyi ücretli stajlara daha güçlü başvur</p>
-          <p className="text-sm text-gray-600">Ücretli pozisyonlar daha rekabetçidir. Doğrulanmış bir hazırlık skoru başvurunu kalabalıktan ayırır.</p>
-        </div>
-        <Link href="https://eduentry.ai/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
-          Hazırlık skorunu al
-        </Link>
-      </div>
-
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sektöre Göre Stajyer Maaşı: Türkiye Örnekleri</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Staj ücreti sektörden sektöre ciddi farklılık gösterir. Türkiye'deki üniversite zorunlu stajları için sektörel ortalamalara yakın örnekler:
-        </p>
-        <ul className="space-y-4 mb-6">
-          <Bullet>
-            <strong>Teknoloji ve yazılım (Turkcell, Arçelik, Insider, Trendyol vb.):</strong> Büyük teknoloji şirketleri genellikle asgari ücretin çok üzerinde ödeme yapar. Aylık 15.000–25.000 TL aralığı bu sektörde yaygındır. Stajyer programları yapılandırılmıştır ve mentorluk içerir.
-          </Bullet>
-          <Bullet>
-            <strong>Finans ve bankacılık (Garanti BBVA, Yapı Kredi, İş Bankası vb.):</strong> Büyük bankalar ve finans kuruluşları 12.000–20.000 TL aralığında ücret öder. Bazı kurumların yaz stajyeri programları son derece rekabetçidir ve erken başvuru gerektirir.
-          </Bullet>
-          <Bullet>
-            <strong>Üretim ve sanayi (Bosch, Ford Otosan, Vestel vb.):</strong> Büyük sanayi kuruluşları yasal minimuma yakın ücret öder; ancak yemek ve ulaşım gibi yan haklar toplam paketi anlamlı biçimde artırır.
-          </Bullet>
-          <Bullet>
-            <strong>Dijital ajanslar ve pazarlama:</strong> Küçük ve orta ölçekli dijital ajanslar genellikle yasal minimumda kalır (10.000–12.000 TL). Buna karşın yaratıcı sektördeki stajlar portföy geliştirme açısından yüksek değer taşır.
-          </Bullet>
-          <Bullet>
-            <strong>Kamu kurumları ve belediyeler:</strong> Ücret yasak ücretin alt sınırında tutulur. Ancak kariyer gelişimi ve CV değeri açısından anlamlı deneyimler sunulabilir.
-          </Bullet>
-        </ul>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Ücret Almadan Staj Değer mi?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bu soru sık sorulur ve cevap koşullara bağlıdır. Ücretsiz stajın kabul edilmesini mantıklı kılan durumlar:
-        </p>
-        <ul className="space-y-2 mb-6">
-          <Bullet>Staj, hedeflediğin kariyer için spesifik ve değerli bir deneyim sunuyorsa</Bullet>
-          <Bullet>2–4 haftayı geçmeyen, lise döneminde yapılan kısa bir deneyimse</Bullet>
-          <Bullet>İşveren referans mektubu veya resmi bir tamamlama belgesi sunuyorsa</Bullet>
-          <Bullet>Ulaşım ve öğle yemeği masrafları karşılanıyorsa</Bullet>
-        </ul>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Öte yandan uzun süreli, tam zamanlı bir ücretsiz staj — özellikle üniversitede — yasal ve etik açıdan sorgulanabilir bir durumdur. İş Kanunu kapsamındaki haklarını bilmek önemlidir.
-        </p>
-        <Callout>
-          <strong className="text-indigo-900">Uzun vadeli perspektif:</strong> NACE'nin araştırmasına göre, staj deneyimi olan öğrenciler mezuniyet öncesi iş teklifi alma oranında yüzde yetmiş daha yüksek performans gösteriyor. Bu fark, kısa dönemli ücret farkını çoğu durumda aşar.
-        </Callout>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Ulusal Staj Programı (USP) Hakkında</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Türkiye'de Cumhurbaşkanlığı İnsan Kaynakları Ofisi koordinasyonuyla yürütülen Ulusal Staj Programı, üniversite öğrencilerine büyük şirketlerde yapılandırılmış staj fırsatları sunuyor.
-        </p>
-        <ul className="space-y-3 mb-6">
-          <Bullet><strong>Kimler başvurabilir?</strong> Türkiye'deki üniversitelerde okuyan öğrenciler. Lise öğrencileri doğrudan USP'ye başvuramaz ancak USP kapsamındaki şirketlerin kendi gençlik programlarına başvurabilir.</Bullet>
-          <Bullet><strong>Ödeme:</strong> Asgari ücretle orantılı aylık ödeme yapılır ve staj sigortası işveren tarafından karşılanır.</Bullet>
-          <Bullet><strong>Başvuru:</strong> Staj.gov.tr platformu üzerinden yapılır. Başvuru dönemleri akademik takvime göre belirlenir.</Bullet>
-        </ul>
-      </section>
-    </>
-  ),
 
   'staj-defteri-nasil-doldurulur': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        Üniversitede zorunlu staj yapan her öğrencinin karşılaştığı pratik bir zorunluluk: staj defteri. Birçok öğrenci staj defterini nasıl dolduracağını, nereden alacağını ve hangi bilgileri kaydetmesi gerektiğini merak eder. Bu rehber, staj defteri hakkında bilmen gereken her şeyi açıklar — ve lise öğrencileri için gönüllü stajda nasıl kullanılacağını da ele alır.
+        Staj defterine her iş günü için tarihi, yaptığın işi, kullandığın araçları ve öğrendiğini yaz; sayfayı işyerindeki sorumluna imzalat. Aşağıda meslek lisesi ve üniversite için doldurulmuş örnek sayfalar bulacaksın.
       </p>
+      <p className="text-gray-700 leading-relaxed">
+        Stajı bitirdiğini gösteren belgeyi mi arıyorsun? O belge defterden farklıdır: <Link href="/tr/blog/staj-belgesi-nasil-alinir" className="text-indigo-600 hover:underline font-medium">Staj belgesi nereden ve nasıl alınır →</Link>
+      </p>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Doldurulmuş staj defteri örnekleri</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">Örnekleri olduğu gibi kopyalama; kendi yaptığın işe göre değiştir.</p>
+        <div className="space-y-4 mb-6">
+          {[
+            {
+              title: 'Meslek lisesi – elektrik (12. sınıf)',
+              rows: [
+                ['Tarih / saat', '8 Şubat 2027, 08.30–17.00'],
+                ['Yapılan iş', 'Ofis katındaki iki priz hattının sigortasını ustamla birlikte kapattık. Gerilim olmadığını kontrol kalemi ve ölçü aletiyle doğruladık. Arızalı iki prizi söküp yenisini taktım.'],
+                ['Araçlar', 'Dijital ölçü aleti, kontrol kalemi, yan keski, izole tornavida'],
+                ['Öğrendiğim', 'İşe başlamadan önce enerjinin kesildiğini iki ayrı aletle kontrol etmek gerekiyor.'],
+              ],
+            },
+            {
+              title: 'Üniversite – bilgisayar mühendisliği',
+              rows: [
+                ['Tarih / saat', '12 Temmuz 2027, 09.00–18.00'],
+                ['Yapılan iş', 'Müşteri kayıt formundaki telefon alanına doğrulama ekledim. Hatalı girişler için beş test yazdım. Kod incelemesinde gelen iki yorumu düzelttim.'],
+                ['Araçlar', 'TypeScript, Git, Jira'],
+                ['Öğrendiğim', 'Doğrulamanın hem formda hem sunucuda yapılması gerekiyor; yalnızca formdaki kontrol atlatılabiliyor.'],
+              ],
+            },
+            {
+              title: 'Üniversite – muhasebe / işletme',
+              rows: [
+                ['Tarih / saat', '14 Temmuz 2027, 09.00–17.30'],
+                ['Yapılan iş', 'Haziran ayına ait 40 alış faturasını tarih sırasına koydum ve kayıtlarla karşılaştırdım. Tutarı uyuşmayan iki faturayı sorumluma bildirdim.'],
+                ['Araçlar', 'Muhasebe programı, Excel'],
+                ['Öğrendiğim', 'Fatura tarihi ile kayıt tarihi farklı aylara düşerse kaydın dönemi kontrol edilmelidir.'],
+              ],
+            },
+          ].map((ex) => (
+            <div key={ex.title} className="rounded-xl border border-gray-200 p-5">
+              <h3 className="font-bold text-gray-900 mb-3">{ex.title}</h3>
+              <dl className="space-y-2 text-sm">
+                {ex.rows.map(([label, text]) => (
+                  <div key={label} className="sm:flex gap-3">
+                    <dt className="font-semibold text-gray-700 sm:w-32 shrink-0">{label}</dt>
+                    <dd className="text-gray-700 leading-relaxed">{text}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          ))}
+        </div>
+        <Callout>
+          <strong className="text-indigo-900">Kısa kural:</strong> “Toplantıya katıldım” yazma. Ne yaptığını, neyle yaptığını ve ne öğrendiğini yaz. Müşteri adı ve şifre gibi gizli bilgileri deftere geçirme.
+        </Callout>
+      </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj Defteri Nedir?</h2>
@@ -3739,75 +3711,6 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
-  'staj-sigortasi-nedir': (
-    <>
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj Sigortası Nedir?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Staj sigortası, Türkiye'de 5510 sayılı Kanun kapsamında stajyeri iş kazası ve meslek hastalığına karşı güvence altına alan kısa vadeli bir sigorta koludur. Stajyer, staj süresi boyunca iş yerinde ya da iş yolunda geçirdiği kaza ya da mesleğe bağlı hastalık durumunda tedavi giderlerini ve gerekirse iş göremezlik ödeneğini bu sigorta kapsamında alır. Prim ödemeleri okul aracılığıyla yürütülen zorunlu stajlarda devlete aittir.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Staj sigortası, birçok öğrencinin yeterince bilmeden başladığı ama bir kaza ya da sorun yaşayınca öğrenmek zorunda kaldığı bir konudur. Bu rehber kimin ödemesini yaptığını, neyi kapsadığını ve emekliliğe etkisini açıklar.
-        </p>
-        <Callout>
-          <strong className="text-indigo-900">Önemli ayrım:</strong> Staj sigortası yalnızca <em>kısa vadeli sigorta kollarını</em> (iş kazası, meslek hastalığı) kapsar. Emeklilik, hastalık yardımı ve işsizlik sigortasını kapsayan uzun vadeli sigorta kollarına staj döneminde prim yatırılmaz.
-        </Callout>
-      </section>
-
-      <section>
-      <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Staj hakkını bilen öğrenci daha güçlü başvurur</p>
-          <p className="text-sm text-gray-600">Staj sigortasını öğrendin — şimdi stajı kazan. Hazırlık değerlendirmesi ile başvuruna somut güç katmanı ekle.</p>
-        </div>
-        <Link href="https://eduentry.ai/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
-          Ücretsiz başla
-        </Link>
-      </div>
-
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj Sigortasını Kim Öder?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Stajın türüne göre sigorta yükümlülüğü farklılaşır:
-        </p>
-        <ul className="space-y-3 mb-6">
-          <Bullet>
-            <strong>Üniversite zorunlu stajı:</strong> Sigorta yükümlülüğü okula aittir. Üniversite, staj süresince öğrencinin primini SGK'ya öder. Öğrencinin herhangi bir ödeme yapması gerekmez.
-          </Bullet>
-          <Bullet>
-            <strong>Ulusal Staj Programı (USP) kapsamındaki stajlar:</strong> Sigorta işveren tarafından karşılanır. USP'nin avantajlarından biri de budur.
-          </Bullet>
-          <Bullet>
-            <strong>Gönüllü ve lise stajları:</strong> Yasal zorunluluk olmadığından sigorta yükümlülüğü belirsizdir. Bazı firmalar gönüllü olarak sigorta yaptırır; bazıları yaptırmaz. Staj başlamadan önce bu durumu yazılı olarak netleştirmek — bir e-posta bile yeterlidir — olası sorunların önüne geçer.
-          </Bullet>
-        </ul>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj Sigortası Emekliliği Etkiliyor mu?</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Bu soru özellikle uzun vadeli hesaplar yapanlar için önemlidir. Kısa cevap: staj sigortası sigorta başlangıç tarihi olarak sayılmaz — çünkü emekliliği belirleyen uzun vadeli sigorta kollarına prim yatırılmaz.
-        </p>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Ancak bir istisna mevcuttur: <strong>Kadınlar için emeklilik koşulları</strong> bağlamında, bazı hesaplamalarda staj süresinin dolaylı bir etkisi olabileceğine dair yorumlar mevcuttur. Bu konu bireysel koşullara bağlı olduğundan, spesifik bir soru varsa SGK danışma hattını veya mali müşaviri aramak en doğru bilgiye ulaştırır.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj Başlamadan Önce: Kontrol Listesi</h2>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Herhangi bir staja başlamadan önce aşağıdaki noktaları netleştirmek, olası sorunları önler:
-        </p>
-        <ul className="space-y-2 mb-6">
-          <Bullet>Sigorta kimin tarafından yapılıyor? (Okul mu, işveren mi?)</Bullet>
-          <Bullet>Sigorta başlangıç tarihi staj başlangıcınla örtüşüyor mu?</Bullet>
-          <Bullet>Staj ücreti ödenecek mi, ödenecekse ne zaman?</Bullet>
-          <Bullet>Staj defteri zorunlu mu ve kim onaylayacak?</Bullet>
-          <Bullet>Staj süresi ve çalışma saatleri yazılı olarak belirlendi mi?</Bullet>
-        </ul>
-        <Check>Bu sorular e-posta yoluyla sormak ve cevapları kayıt altına almak, ilerleyen dönemde yaşanabilecek anlaşmazlıklarda seni korur.</Check>
-      </section>
-    </>
-  ),
 
   'staj-nasil-bulunur': (
     <>
@@ -5154,6 +5057,12 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </Bullet>
         </ul>
       </section>
+
+      <p className="text-gray-700 leading-relaxed">
+        Çocuğunuz ilkokul 1, 2 veya 3. sınıftaysa BİLSEM sürecine de bakabilirsiniz:{' '}
+        <Link href="/tr/blog/bilsem-nedir-nasil-girilir" className="text-indigo-600 hover:underline font-medium">BİLSEM 2026-2027 takvimi ve aşamaları →</Link>
+      </p>
+
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Akıcı ve Kristalize Zekâ: Temel Ayrım</h2>
@@ -6867,6 +6776,12 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </div>
         </div>
       </section>
+
+      <p className="text-gray-700 leading-relaxed">
+        Bu yazı ABD’deki testleri anlatır. Türkiye’deki süreç farklıdır:{' '}
+        <Link href="/tr/blog/bilsem-nedir-nasil-girilir" className="text-indigo-600 hover:underline font-medium">BİLSEM 2026-2027 takvimi ve aşamaları →</Link>
+      </p>
+
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">1. Adım: Başka Hiçbir Şeyden Önce Taban Değerlendirmesi Yapın</h2>
@@ -9147,27 +9062,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
     </>
   ),
 
-  'staj-belgesi-nasil-alinir': (
-    <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        Zorunlu stajı tamamladıktan sonra iki temel belgeyi okula teslim etmeniz gerekir: <strong>staj defteri</strong> (süreç boyunca tuttuğunuz günlük kayıt) ve <strong>staj tamamlama belgesi</strong> (işyerinin stajın başarıyla bittiğini onaylayan resmi yazısı). Bu rehber ikincisine odaklanmaktadır: nereden alınır, neler içermeli ve şirket vermek istemezse ne yapılır.
-      </p>
-      <p className="text-gray-700 leading-relaxed">
-        Yurt dışında staj yaptıysanız — Erasmus+, IAESTE veya özel bir uzaktan program aracılığıyla — belge gereksinimleri farklılık gösterebilir; üniversitenizin uluslararası ofisi veya program koordinatörü hangi belgelerin kabul edileceğini belirler. <Link href="/tr/blog/uluslararasi-staj-programlari" className="text-indigo-600 hover:underline font-medium">Yurtdışı staj programları ve şartları →</Link>
-      </p>
-    </>
-  ),
 
-  'zorunlu-staj-haklari': (
-    <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        Türkiye'de zorunlu stajlar iki temel kanun çerçevesinde yürütülür: <strong>3308 sayılı Mesleki Eğitim Kanunu</strong> (meslek lisesi öğrencileri ve çıraklar için) ve <strong>5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu</strong> (tüm stajyerler için sigorta hakları). Bu rehber her iki kanunun stajyere sağladığı hakları — ücret, sigorta, çalışma saati ve izin — pratik düzeyde ele almaktadır.
-      </p>
-      <p className="text-gray-700 leading-relaxed">
-        Yurt dışında staj yapmayı değerlendiriyorsanız, Erasmus+ ve IAESTE gibi programların hak ve yükümlülükleri Türk iş hukukundan farklıdır; bu programlarda üniversiteniz ile ev sahibi kurum arasındaki Learning Agreement belirleyicidir. <Link href="/tr/blog/uluslararasi-staj-programlari" className="text-indigo-600 hover:underline font-medium">Yurtdışı staj programları — Erasmus+, AIESEC, IAESTE →</Link>
-      </p>
-    </>
-  ),
 
   'pisa-2025-turkiye-sonuclari-kacinci-sirada': (
     <>
@@ -9530,7 +9425,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </div>
           <div>
             <p className="font-semibold text-gray-900 mb-1">Türkiye&apos;deki Seçici Üniversiteler</p>
-            <p className="text-gray-700 text-sm leading-relaxed">Boğaziçi Üniversitesi, ODTÜ ve Bilkent bazı programlarında IB öğrencilerini özel yoldan değerlendirir. Yurt dışında okuyup ileride Türkiye&apos;ye dönmeyi planlayan aileler için bu önemli bir güvencedir.</p>
+            <p className="text-gray-700 text-sm leading-relaxed">IB Diploması tek başına Türkiye&apos;de üniversiteye giriş sağlamaz. Türkiye&apos;de liseyi bitiren Türk vatandaşları genellikle YKS&apos;ye girer. Bazı üniversiteler IB derslerini muafiyet veya burs için dikkate alabilir; koşulları üniversitenin kendisine sorun.</p>
           </div>
         </div>
       </section>
@@ -9548,38 +9443,34 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Türkiye&apos;de IB Okulları: Kimler Kabul Ediyor?</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          Türkiye&apos;de IBO tarafından akredite edilmiş 20&apos;den fazla okul bulunmaktadır. Aşağıda en tanınmış olanlar yer almaktadır.
+          <a href="https://www.ibyb.org/ib-world-schools-in-turkey" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">IB World Schools Yearbook</a>&apos;a göre Türkiye&apos;de 128 IB okulu var: 85&apos;i DP, 17&apos;si MYP, 72&apos;si PYP sunuyor. Aşağıda beş örnek yer alıyor.
         </p>
 
         <div className="space-y-3 mb-6">
           <div className="border-l-4 border-indigo-200 pl-4 py-1">
-            <p className="font-semibold text-gray-900">Robert Kolej — İstanbul</p>
-            <p className="text-sm text-gray-600 mt-0.5">Türkiye&apos;nin en seçici liselerinden biri; MYP ve DP sunar. Giriş sınavla olur, güçlü burs programı vardır. Mezunlarının büyük çoğunluğu uluslararası üniversitelere yerleşir.</p>
-          </div>
-          <div className="border-l-4 border-indigo-200 pl-4 py-1">
-            <p className="font-semibold text-gray-900">Hisar School — İstanbul</p>
-            <p className="text-sm text-gray-600 mt-0.5">PYP, MYP ve DP&apos;nin tamamını sunan tam IB okulu. İngilizce ağırlıklı eğitim, kapsamlı uluslararası üniversite yönlendirmesi.</p>
-          </div>
-          <div className="border-l-4 border-indigo-200 pl-4 py-1">
-            <p className="font-semibold text-gray-900">Enka Schools — İstanbul</p>
-            <p className="text-sm text-gray-600 mt-0.5">İlkokuldan liseye tam IB müfredatı. Yabancı uyruklu aile çocukları da dahil geniş uluslararası öğrenci profili.</p>
-          </div>
-          <div className="border-l-4 border-indigo-200 pl-4 py-1">
             <p className="font-semibold text-gray-900">TED Ankara Koleji — Ankara</p>
-            <p className="text-sm text-gray-600 mt-0.5">IB DP sunan köklü Ankara okulu. Güçlü akademik kadro ve üniversite yönlendirme desteği.</p>
+            <p className="text-sm text-gray-600 mt-0.5">IB DP yetkisini 1999’da aldı.</p>
           </div>
           <div className="border-l-4 border-indigo-200 pl-4 py-1">
-            <p className="font-semibold text-gray-900">Bilkent Laboratory School (BLIS) — Ankara</p>
-            <p className="text-sm text-gray-600 mt-0.5">Bilkent Üniversitesi bünyesindeki bu okul IB programı sunmakta ve üniversiteye geçiş açısından güçlü bir köprü oluşturmaktadır.</p>
+            <p className="font-semibold text-gray-900">Eyüboğlu Okulları — İstanbul</p>
+            <p className="text-sm text-gray-600 mt-0.5">PYP, MYP ve DP sunar; 1996’dan beri IB okulu.</p>
           </div>
           <div className="border-l-4 border-indigo-200 pl-4 py-1">
             <p className="font-semibold text-gray-900">Istanbul International Community School (IICS) — İstanbul</p>
-            <p className="text-sm text-gray-600 mt-0.5">Yabancı uyruklu ve Türk öğrencilere açık tam IB okulu. Yoğun uluslararası sınıf ortamı.</p>
+            <p className="text-sm text-gray-600 mt-0.5">PYP, MYP ve DP sunan uluslararası okul.</p>
+          </div>
+          <div className="border-l-4 border-indigo-200 pl-4 py-1">
+            <p className="font-semibold text-gray-900">British International School Istanbul — İstanbul</p>
+            <p className="text-sm text-gray-600 mt-0.5">1995’ten beri IB okulu; sunduğu programları okula sorun.</p>
+          </div>
+          <div className="border-l-4 border-indigo-200 pl-4 py-1">
+            <p className="font-semibold text-gray-900">Prof. Dr. Mümtaz Turhan Sosyal Bilimler Lisesi — İstanbul</p>
+            <p className="text-sm text-gray-600 mt-0.5">DP sunan bir devlet lisesi.</p>
           </div>
         </div>
 
         <Callout color="indigo">
-          <strong>Not:</strong> Yukarıdaki liste örnektir; Türkiye&apos;deki tüm IB okullarını kapsamaz. Güncel akredite okul listesi için <strong>ibo.org/find-an-ib-school</strong> adresini ziyaret edin, okulun sunduğu programlar (PYP/MYP/DP) ve burs imkânları için doğrudan kurumla iletişime geçin.
+          <strong>Not:</strong> Yukarıdaki liste örnektir; Türkiye&apos;deki tüm IB okullarını kapsamaz. Tanınmış her özel okul IB sunmaz; bazıları Amerikan AP programını uygular. Güncel akredite okul listesi için <strong>ibo.org/find-an-ib-school</strong> adresini ziyaret edin, okulun sunduğu programlar (PYP/MYP/DP) ve burs imkânları için doğrudan kurumla iletişime geçin.
         </Callout>
       </section>
 
@@ -9588,13 +9479,13 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <p className="text-gray-700 leading-relaxed mb-4">
           Türkiye&apos;deki IB okullarının büyük çoğunluğu özel okuldur ve yıllık ücretler okula göre önemli ölçüde farklılık gösterir.
         </p>
+        <p className="text-gray-700 leading-relaxed mb-4">Okuldan yazılı fiyat isterken şu kalemleri ayrı ayrı sorun:</p>
         <ul className="space-y-3 mb-4">
-          <Bullet>Türkiye&apos;deki özel IB okulları: Yıllık yaklaşık 20.000–60.000 USD aralığında (okula ve kura göre değişir)</Bullet>
-          <Bullet>Robert Kolej sınav performansına ve ihtiyaca göre kapsamlı burs sağlar; benzer programlar diğer kurumlarda da mevcuttur</Bullet>
-          <Bullet>IBO&apos;ya ödenen sınav ücretleri: Yaklaşık 1.000–1.500 USD ek maliyet</Bullet>
-          <Bullet>Yurt dışı boarding school: Yıllık 40.000–100.000 USD ve üzeri — Türkiye&apos;deki IB okullarına kıyasla genellikle çok daha pahalı</Bullet>
+          <Bullet>Yıllık okul ücreti ve DP yılları için ek ücret</Bullet>
+          <Bullet>IB sınav ücretleri: okul ücretine dahil mi?</Bullet>
+          <Bullet>Kitap, yemek ve servis</Bullet>
+          <Bullet>Başarı veya ihtiyaç bursu ve başvuru tarihi</Bullet>
         </ul>
-        <p className="text-sm text-gray-500">* Ücretler kura ve yıla göre hızlı değişebilir; yukarıdaki rakamlar yönlendiricidir, başvuru öncesi okulla teyit edilmelidir.</p>
       </section>
 
       <section>
