@@ -640,8 +640,8 @@ export default function FrenchHomePage() {
               <p className="text-xs font-semibold text-[#D97706] uppercase tracking-widest mb-3">Ce qu&apos;inclut le rapport</p>
               <ul className="space-y-2">
                 {[
-                  'Les 5 forces de caractère les plus marquées avec explications détaillées',
-                  'Axes de développement — les 5 traits avec le plus grand potentiel',
+                  'Les 3 forces de caractère les plus marquées avec explications détaillées',
+                  'Axes de développement — les 2 traits avec le plus grand potentiel',
                   'Activités personnalisées avec IA pour chaque force',
                   'Profil de vertus dans les 6 catégories',
                   'Base de comparaison pour suivre les progrès dans le temps',
@@ -707,8 +707,8 @@ export default function FrenchHomePage() {
               <p className="text-[10px] text-[#D97706] font-semibold uppercase tracking-wider mb-5">Évaluation de Personnalité</p>
               <ul className="space-y-3">
                 {[
-                  'Les 5 forces de caractère les plus marquées',
-                  'Axes de développement — les 5 traits avec le plus grand potentiel',
+                  'Les 3 forces de caractère les plus marquées',
+                  'Axes de développement — les 2 traits avec le plus grand potentiel',
                   'Activités de développement personnalisées avec IA',
                   'Profil de vertus dans les 6 catégories',
                   'Basé sur le cadre VIA des Forces du Caractère',

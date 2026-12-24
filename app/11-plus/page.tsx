@@ -539,7 +539,7 @@ export default function ElevenPlusPage() {
           <div className="max-w-xl">
             <h2 className="text-3xl font-bold text-white mb-3">Start your child&rsquo;s free 11+ practice test</h2>
             <p className="text-indigo-200 mb-8 text-lg leading-relaxed">
-              Verbal reasoning, non-verbal reasoning, English and maths. Get a standardised score and percentile ranking in under 45 minutes — free, no subscription.
+              Verbal reasoning, non-verbal reasoning, English and maths. Get a standardised score and percentile ranking in about 30–45 minutes — free, no subscription.
             </p>
             <div className="flex flex-wrap gap-3">
               <CtaLink href="/academic-assessment" label="11plus_bottom_cta" className="bg-white text-indigo-600 px-7 py-3.5 rounded-xl font-semibold hover:bg-indigo-50 transition-colors">

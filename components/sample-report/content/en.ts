@@ -137,7 +137,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'How long does the assessment take to complete?',
-      a: 'The full assessment consists of 60 questions across four subjects and typically takes between 40 and 60 minutes. Children can pause and return to the assessment if needed. The report is generated automatically once all questions are submitted, and results are usually ready within 90 minutes.',
+      a: 'The full assessment consists of 60 questions across four subjects and typically takes about 30–45 minutes. Children can pause and return to the assessment if needed. The report is generated automatically once all questions are submitted, usually within a few minutes.',
     },
     {
       q: 'Is the assessment really free?',

@@ -39,14 +39,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/tr/akademik-degerlendirme`,
     siteName: 'Eduentry',
     title: 'Ücretsiz Çocuk Akademik Değerlendirmesi — Eduentry',
-    description: 'Çocuğunuzun akademik seviyesini 4 alanda ölçün. 6–20 yaş. Kayıt gerekmez.',
+    description: 'Çocuğunuzun akademik seviyesini 4 alanda ölçün. 6–17 yaş. Kayıt gerekmez.',
     locale: 'tr_TR',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Çocuk Akademik Değerlendirmesi — Eduentry' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Ücretsiz Çocuk Akademik Değerlendirmesi — Eduentry',
-    description: 'Çocuğunuzun akademik seviyesini 4 alanda ölçün. 6–20 yaş. Kayıt gerekmez.',
+    description: 'Çocuğunuzun akademik seviyesini 4 alanda ölçün. 6–17 yaş. Kayıt gerekmez.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -66,11 +66,15 @@ const FAQS = [
   },
   {
     q: 'Test ne kadar sürer?',
-    a: 'Her konuda 15 soru olmak üzere toplamda 60 soru bulunur. Çoğu çocuk 25–35 dakikada tamamlar.',
+    a: 'Her konuda 15 soru olmak üzere toplamda 60 soru bulunur. Çoğu çocuk 30–45 dakikada tamamlar.',
   },
   {
     q: 'Başlamak için hesap açmam gerekiyor mu?',
     a: "Hayır. Yalnızca çocuğunuzun adı ve yaşıyla hemen başlayabilirsiniz. Değerlendirme sonrasında özet bir skor görürsünüz. Tam konu analizi ve YZ önerileri için ücretsiz hesap oluşturabilirsiniz.",
+  },
+  {
+    q: "Bu resmî bir test mi? Neyi göstermez?",
+    a: "Hayır. Bu, resmî bir sınav değil, ücretsiz bir ön değerlendirmedir. Puanlar ortalaması 100 olan bir ölçekte verilir; ancak tahminîdir ve ulusal bir öğrenci örneklemine dayanmaz. IQ testi değildir, disleksi veya DEHB gibi durumlara tanı koyamaz ve okul karnesinin ya da resmî sınavların yerini tutmaz. Çocuğunuzla ilgili bir endişeniz varsa okuluyla veya bir psikologla görüşün.",
   },
 ]
 
@@ -80,7 +84,7 @@ export default function TrAkademikDegerlendirmePage() {
       <section className="bg-gradient-to-b from-[#eef2ff] to-white pt-20 pb-16 px-6 text-center">
         <div className="max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 rounded-full px-4 py-1.5 mb-6">
-            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">Yapay Zeka · 4 Konu · 6–20 Yaş</span>
+            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">Yapay Zeka · 4 Konu · 6–17 Yaş</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#1d1d1f] leading-tight mb-4">
             Çocuğunuzun Akademik<br />
@@ -90,7 +94,7 @@ export default function TrAkademikDegerlendirmePage() {
             Türkçe, Matematik, Sözel ve Sözel Olmayan Muhakemeyi kapsayan uyarlanabilir bir değerlendirme — İngiltere&apos;deki seçici okullarla aynı standart ölçekte puanlanır. Hesap gerekmez ve ilerlemeniz otomatik kaydedilir.
           </p>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-[#6e6e73] mb-5">
-            {['Ücretsiz · kayıt gerekmez', 'Anında standardize skor', 'İstediğiniz zaman duraklatın', '6–20 yaş'].map((t) => (
+            {['Ücretsiz · kayıt gerekmez', 'Anında standardize skor', 'İstediğiniz zaman duraklatın', '6–17 yaş'].map((t) => (
               <span key={t} className="flex items-center gap-1">
                 <svg className="w-3 h-3 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7"/></svg>
                 {t}

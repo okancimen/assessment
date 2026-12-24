@@ -34,7 +34,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: 'Test Anxiety in Children: A Strengths-Based Way to Help',
     description:
       'Test anxiety is managed, not studied away. Learn how five character strengths — perseverance, bravery, hope, zest and social intelligence — help your child.',
-    tldr: 'If your child freezes, procrastinates, or melts down before exams, the answer is rarely "study more." Test anxiety is managed, not studied away — and the most effective lever is your child\'s existing character strengths. This guide covers the signs, why it happens, and how five strengths — perseverance, bravery, hope, zest and social intelligence — each defuse anxiety, with practical tactics you can use at home. Eduentry\'s free personality assessment identifies all 24 strengths in under 15 minutes.',
+    tldr: 'If your child freezes, procrastinates, or melts down before exams, the answer is rarely "study more." Test anxiety is managed, not studied away — and the most effective lever is your child\'s existing character strengths. This guide covers the signs, why it happens, and how five strengths — perseverance, bravery, hope, zest and social intelligence — each defuse anxiety, with practical tactics you can use at home. Eduentry\'s free personality assessment shows your child\'s top strengths in about 5 minutes.',
     date: '2026-10-14',
     dateModified: '2026-10-14',
     readTime: '8 min read',
@@ -319,7 +319,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: "Find out where your child stands before the placement",
-      body: "A free adaptive assessment gives your child a verified score across Verbal Reasoning, Maths, and Non-Verbal Reasoning — the same domains employers screen for. Takes 35 minutes. No account needed. Share the report with the host employer to show your child is serious.",
+      body: "A free adaptive assessment gives your child a verified score across Verbal Reasoning, Maths, and Non-Verbal Reasoning — the same domains employers screen for. Takes 30–45 minutes. No account needed. Share the report with the host employer to show your child is serious.",
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -814,7 +814,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Find your child\'s RIT level before you start prep',
-      body: 'Eduentry\'s free adaptive assessment uses the same IRT technology as MAP Growth — adapted to your child\'s level in real time, scored on the same standardised scale. 45 minutes. No registration.',
+      body: 'Eduentry\'s free adaptive assessment uses the same IRT technology as MAP Growth — adapted to your child\'s level in real time, scored on the same standardised scale. 30–45 minutes. No registration.',
       label: 'Start free adaptive assessment',
       href: '/academic-assessment',
     },
@@ -850,7 +850,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'See how your child scores on the same reasoning skills GEP tests',
-      body: 'Eduentry\'s free adaptive assessment covers verbal reasoning, quantitative reasoning, and non-verbal (spatial) reasoning — the three domains of the GEP General Ability Test. 45 minutes. Benchmarked against international norms.',
+      body: 'Eduentry\'s free adaptive assessment covers verbal reasoning, quantitative reasoning, and non-verbal (spatial) reasoning — the three domains of the GEP General Ability Test. 30–45 minutes. Benchmarked against international norms.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -926,7 +926,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'See exactly where your child\'s reading stands',
-      body: 'Eduentry\'s free adaptive assessment covers verbal reasoning and reading comprehension — adapted to your child\'s level in real time. 45 minutes. No registration needed.',
+      body: 'Eduentry\'s free adaptive assessment covers verbal reasoning and reading comprehension — adapted to your child\'s level in real time. 30–45 minutes. No registration needed.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1165,7 +1165,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     faqs: [
       {
         q: 'How do I find out if my child is on grade level?',
-        a: 'The most direct method is a standardised adaptive assessment. If your child\'s school uses NWEA MAP Growth, request the most recent Family Report — it shows the RIT score, national percentile, and grade-level comparison. If you want an independent check, Eduentry offers a free 25–35 minute adaptive assessment covering Math, English, Verbal Reasoning, and Non-Verbal Reasoning with an immediate standardised score. School grades alone are not reliable — a child can receive A grades while scoring below the 50th national percentile.',
+        a: 'The most direct method is a standardised adaptive assessment. If your child\'s school uses NWEA MAP Growth, request the most recent Family Report — it shows the RIT score, national percentile, and grade-level comparison. If you want an independent check, Eduentry offers a free 30–45 minute adaptive assessment covering Math, English, Verbal Reasoning, and Non-Verbal Reasoning with an immediate standardised score. School grades alone are not reliable — a child can receive A grades while scoring below the 50th national percentile.',
       },
       {
         q: 'What MAP RIT score is considered on grade level?',
@@ -1182,7 +1182,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Know exactly where your child stands — nationally and globally',
-      body: 'Eduentry\'s free adaptive assessment benchmarks your child across Math, English, Verbal and Non-Verbal Reasoning against an international peer group. 25–35 minutes. Instant standardised score and percentile. No registration required.',
+      body: 'Eduentry\'s free adaptive assessment benchmarks your child across Math, English, Verbal and Non-Verbal Reasoning against an international peer group. 30–45 minutes. Instant standardised score and percentile. No registration required.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1214,7 +1214,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'See where your child stands globally — not just in the US',
-      body: 'Eduentry\'s free adaptive assessment benchmarks your child against an international peer group — calibrated against PISA, UK National Curriculum, and IB standards. 25–35 minutes. No registration.',
+      body: 'Eduentry\'s free adaptive assessment benchmarks your child against an international peer group — calibrated against PISA, UK National Curriculum, and IB standards. 30–45 minutes. No registration.',
       label: 'Get the global benchmark',
       href: '/academic-assessment',
     },
@@ -1233,7 +1233,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     faqs: [
       {
         q: 'What is the best free online academic assessment for children?',
-        a: 'A strong free assessment covers at least four domains (Math, English, Verbal Reasoning, Non-Verbal Reasoning), uses IRT adaptive testing, and reports a standardised score against a nationally or internationally normed reference group. Eduentry offers a free adaptive assessment across all four domains for ages 6–20, with an international percentile, taking 25–35 minutes, with no account required.',
+        a: 'A strong free assessment covers at least four domains (Math, English, Verbal Reasoning, Non-Verbal Reasoning), uses IRT adaptive testing, and reports a standardised score against a nationally or internationally normed reference group. Eduentry offers a free adaptive assessment across all four domains for ages 6–17, with an international percentile, taking 30–45 minutes, with no account required.',
       },
       {
         q: 'Can a free online assessment replace a formal evaluation?',
@@ -1250,7 +1250,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Free adaptive academic assessment — four subjects, 25 minutes, instant results',
-      body: 'Eduentry uses IRT adaptive testing across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–20. Standardised score (mean 100, SD 15) and international percentile. No account, no purchase, no signup.',
+      body: 'Eduentry uses IRT adaptive testing across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score (mean 100, SD 15) and international percentile. No account, no purchase, no signup.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1281,12 +1281,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'Is there a free online verbal and non-verbal reasoning test for children?',
-        a: 'Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–20, takes 25–35 minutes, produces standardised scores (mean 100, SD 15) with international percentiles, and requires no registration. The verbal and non-verbal components are scored separately so you can see your child\'s profile across both domains.',
+        a: 'Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–17, takes 30–45 minutes, produces standardised scores (mean 100, SD 15) with international percentiles, and requires no registration. The verbal and non-verbal components are scored separately so you can see your child\'s profile across both domains.',
       },
     ],
     cta: {
       heading: 'Test verbal and non-verbal reasoning free — 25 minutes, international percentile',
-      body: 'Eduentry\'s adaptive assessment covers all four domains: English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–20. Standardised score and international percentile. No account required.',
+      body: 'Eduentry\'s adaptive assessment covers all four domains: English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score and international percentile. No account required.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1322,7 +1322,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Academic achievement + reasoning — both, in one free assessment',
-      body: 'Eduentry\'s adaptive assessment covers Math and English (achievement) alongside Verbal and Non-Verbal Reasoning — giving you a complete picture of your child\'s academic profile. Free, 25–35 minutes, ages 6–20. No registration required.',
+      body: 'Eduentry\'s adaptive assessment covers Math and English (achievement) alongside Verbal and Non-Verbal Reasoning — giving you a complete picture of your child\'s academic profile. Free, 30–45 minutes, ages 6–17. No registration required.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1359,7 +1359,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Know exactly where your 9-year-old stands — nationally and internationally',
-      body: 'Eduentry\'s free adaptive assessment gives you standardised scores across Math, English, Verbal and Non-Verbal Reasoning — with an international percentile. 25–35 minutes. No registration required. Ages 6–20.',
+      body: 'Eduentry\'s free adaptive assessment gives you standardised scores across Math, English, Verbal and Non-Verbal Reasoning — with an international percentile. 30–45 minutes. No registration required. Ages 6–17.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -2581,7 +2581,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: "See your child's full character strengths profile",
-      body: "Free VIA-backed personality assessment for ages 6–20. Identifies top 5 Signature Strengths and 3 Growth Areas with AI-generated activities. Takes about 5 minutes.",
+      body: "Free VIA-backed personality assessment for ages 6–20. Identifies top 3 Signature Strengths and 2 Growth Areas with AI-generated activities. Takes about 5 minutes.",
       label: 'Start free personality assessment',
       href: '/personality-assessment',
     },
@@ -3273,7 +3273,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: "Find your child's Signature Strengths — free",
-      body: "Free VIA-backed personality assessment for ages 6–20. Identifies your child's top character strengths, growth areas, and personalised development activities in under 5 minutes.",
+      body: "Free VIA-backed personality assessment for ages 6–20. Identifies your child's top character strengths, growth areas, and personalised development activities in about 5 minutes.",
       label: 'Start free character strengths assessment',
       href: '/personality-assessment',
     },
@@ -3285,7 +3285,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: 'Character Strengths That Predict Academic Success',
     description:
       'Curiosity, love of learning, perseverance, self-regulation and zest outpredict IQ for school grades. Research-backed guide + free VIA character assessment to identify your child\'s profile.',
-    tldr: "School grades measure performance relative to a class average — not the underlying character traits that determine whether a child will sustain effort, remain curious, and grow from setbacks. Five VIA character strengths — love of learning, curiosity, perseverance, self-regulation, and zest — consistently emerge in longitudinal research as the most predictive of academic outcomes. These strengths are not fixed: they are developable. Eduentry's free personality assessment identifies all 24 VIA character strengths in your child in under 15 minutes.",
+    tldr: "School grades measure performance relative to a class average — not the underlying character traits that determine whether a child will sustain effort, remain curious, and grow from setbacks. Five VIA character strengths — love of learning, curiosity, perseverance, self-regulation, and zest — consistently emerge in longitudinal research as the most predictive of academic outcomes. These strengths are not fixed: they are developable. Eduentry's free personality assessment measures 12 to 24 VIA character strengths, depending on your child's age, in about 5 minutes.",
     date: '2026-10-10',
     dateModified: '2026-10-28',
     readTime: '9 min read',
@@ -3313,7 +3313,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     howToSteps: [
-      { name: 'Complete a character strengths assessment for a baseline profile', text: 'Take a VIA-backed personality assessment to identify your child\'s Signature Strengths (top five) and Growth Pillars (bottom three). A parent-rated format provides the most stable baseline for children under 13.' },
+      { name: 'Complete a character strengths assessment for a baseline profile', text: 'Take a VIA-backed personality assessment to identify your child\'s Signature Strengths (top three) and Growth Areas (bottom two). A parent-rated format provides the most stable baseline for children under 13.' },
       { name: 'Address Self-Regulation gaps with structured routines', text: 'For children low in self-regulation, reduce decision-making friction: set a fixed homework time and location, remove phones from the study space, and break tasks into 20-minute segments with a short defined break. The goal is to remove the decision to start, not to force willpower.' },
       { name: 'Develop Love of Learning through adjacent interests', text: 'Expose your child to topics adjacent to their school subjects in low-pressure contexts — podcasts, documentaries, non-fiction books in areas of natural curiosity. A child who finds something genuinely interesting outside school transfers that habit of engagement inward.' },
       { name: 'Build Perseverance through graduated challenge', text: 'Introduce tasks at the edge of your child\'s current ability — slightly hard but completable. Emphasise effort and strategy in your feedback ("you worked through that systematically") rather than outcome ("you got it right"). This reframes difficulty as process rather than failure.' },
@@ -3322,7 +3322,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: "Discover your child's character strengths — free",
-      body: "Free VIA-backed personality assessment for ages 6–20. Identifies your child's Signature Strengths, Growth Pillars, and personalised development activities in under 15 minutes.",
+      body: "Free VIA-backed personality assessment for ages 6–20. Identifies your child's Signature Strengths, Growth Pillars, and personalised development activities in about 5 minutes.",
       label: 'Start free personality assessment',
       href: '/personality-assessment',
     },
@@ -3332,15 +3332,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "What Is a Child Personality Assessment? The VIA Character Strengths Test Explained",
     shortTitle: 'Child Personality Assessment: VIA Strengths Explained',
     description: "What is a VIA character strengths assessment for children? How it works, what it measures, the 24 traits across 6 virtues, age tiers, and how to use the results.",
-    tldr: "According to Eduentry, the free VIA-backed personality assessment (ages 6–20) takes under 5 minutes, identifies your child's top 5 Signature Strengths and 3 Growth Areas, and generates AI-personalised development activities. No account needed to start.",
+    tldr: "According to Eduentry, the free VIA-backed personality assessment (ages 6–20) takes about 5 minutes, and shows your child's top 3 Signature Strengths without an account. A free account adds the 2 Growth Areas, the score for every trait measured at their age (12 to 24) and AI-generated activities. You answer as the parent. It is not a diagnosis or an IQ test.",
     date: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-24',
     readTime: '9 min read',
     tags: ['Character Strengths', 'Personality Assessment', 'VIA Strengths', 'Parent Guide', 'Child Development'],
     faqs: [
       {
         q: 'Is the child personality assessment free?',
-        a: 'Yes — the full assessment is free. You enter your child\'s age, answer the trait rating questions (about 5 minutes), and receive an instant report showing the top 3 Signature Strengths. Creating a free account unlocks the full 24-trait profile, the 3 Growth Areas, AI-generated development activities, and peer benchmarking.',
+        a: 'Yes — the full assessment is free. You enter your child\'s age, answer the trait rating questions (about 5 minutes), and receive an instant report showing the top 3 Signature Strengths. Creating a free account unlocks the full profile of every trait measured at their age, the 2 Growth Areas, AI-generated development activities, and peer benchmarking.',
       },
       {
         q: 'What age is the VIA character strengths test suitable for?',
@@ -3348,7 +3348,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How long does the child personality assessment take?',
-        a: 'Approximately 5 minutes for younger children (ages 6–9) and up to 10–12 minutes for older teens (ages 18–20). The assessment is parent-rated — you answer on behalf of your child based on what you observe — so there is no reading burden on the child.',
+        a: 'About 5 minutes for most parents, a little longer for older teens because there are more questions (24 at ages 6–9, 48 at ages 18–20). The assessment is parent-rated — you answer on behalf of your child based on what you observe — so there is no reading burden on the child.',
       },
       {
         q: 'What are the 24 VIA character strengths?',
@@ -3361,14 +3361,14 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     howToSteps: [
       { name: 'Go to the personality assessment and enter your child\'s age', text: 'No account is required. You only need to enter your child\'s name (optional) and age (6–20). The system automatically selects the right question tier for their developmental stage.' },
-      { name: 'Rate your child\'s character traits (parent-rated, ~5 minutes)', text: 'Answer each question on a 1–5 star scale based on what you observe in your child\'s everyday behaviour — for example, "My child asks lots of questions about how things work." The parent-rating format ensures stability and does not require your child to be present.' },
-      { name: 'Review the top 5 Signature Strengths and 3 Growth Areas', text: 'Your instant report shows the top 5 character strengths your child demonstrates most naturally (Signature Strengths) and the 3 areas with the most room for development (Growth Areas). Each trait includes a description and virtue category.' },
+      { name: 'Rate your child\'s character traits (parent-rated, ~5 minutes)', text: 'Answer each question on a 1–5 star scale based on what you observe in your child\'s everyday behaviour — for example, "My child asks lots of questions about how things work." Your child does not need to be present.' },
+      { name: 'Review the top 3 Signature Strengths and 2 Growth Areas', text: 'Your instant report shows the 3 strengths you rated highest (Signature Strengths). A free account adds the 2 lowest-rated traits (Growth Areas). Each trait includes a description and virtue category.' },
       { name: 'Read the AI-generated development activities', text: 'For each Signature Strength and Growth Area, the report generates age-appropriate activities — for example, for a child whose top strength is Curiosity: "Ask one open-ended follow-up question after reading together each evening." Activities are tailored to the child\'s age tier and strength profile.' },
-      { name: 'Create a free account to unlock the full 24-trait profile', text: 'The free guest report shows 3 Signature Strengths. Creating a free account reveals all 24 trait scores, peer benchmarking (how your child compares to their age group), and the full AI-generated development plan — all at no cost.' },
+      { name: 'Create a free account to unlock the full profile of every trait measured at their age', text: 'The free guest report shows 3 Signature Strengths. Creating a free account shows the score for every trait measured at their age (12 to 24, depending on age), peer benchmarking (how your child compares to their age group), and the full AI-generated development plan — all at no cost.' },
     ],
     cta: {
       heading: "Find your child's Signature Strengths — free",
-      body: "VIA-backed personality assessment for ages 6–20. Identifies 5 Signature Strengths, 3 Growth Areas, and AI-personalised development activities in under 5 minutes. No account needed.",
+      body: "VIA-backed personality assessment for ages 6–20. Identifies 3 Signature Strengths, 2 Growth Areas, and AI-personalised development activities in about 5 minutes. No account needed.",
       label: 'Start free personality assessment',
       href: '/personality-assessment',
     },
@@ -3409,13 +3409,13 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     howToSteps: [
       { name: 'Identify your child\'s top Signature Strength', text: 'The first Signature Strength listed is the trait your child scores highest on. Read its description and virtue category. Think of one time in the past two weeks when you observed this strength in action — it confirms the finding and gives you a concrete anchor for the conversation.' },
       { name: 'Connect each Signature Strength to a specific activity', text: 'For each of the top 3 Signature Strengths, identify one activity that actively uses it. Example: if Creativity is a top strength, introduce an open-ended project once a week with no "correct" answer. If Leadership is prominent, give your child age-appropriate responsibility for organising a family activity.' },
-      { name: 'Pick one Growth Area to focus on for the next 30 days', text: 'Do not try to address all 3 Growth Areas simultaneously. Choose the one most relevant to your child\'s current challenges or goals. Identify one concrete, small behaviour to practise — for example, for self-regulation: a 3-minute wind-down routine before homework. Small, consistent practice beats intensive short bursts.' },
+      { name: 'Pick one Growth Area to focus on for the next 30 days', text: 'Do not try to work on both Growth Areas at once. Choose the one most relevant to your child\'s current challenges or goals. Identify one concrete, small behaviour to practise — for example, for self-regulation: a 3-minute wind-down routine before homework. Small, consistent practice beats intensive short bursts.' },
       { name: 'Use the peer benchmarking to set realistic expectations', text: 'The peer percentile shows how your child\'s trait score compares to other children of the same age. A score at the 40th percentile for self-regulation is not a crisis — it means roughly 60% of children that age score higher, which is a meaningful development target. Use it to calibrate your expectations, not to create pressure.' },
       { name: 'Re-assess in 6–12 months to track development', text: 'Character strengths change with deliberate practice and developmental milestones. Re-running the assessment 6–12 months later shows concrete movement in Growth Areas and often surfaces new Signature Strengths. The comparison between two reports is the most motivating feedback both parent and child can receive.' },
     ],
     cta: {
       heading: "Get your child's character strengths report — free",
-      body: "VIA-backed personality assessment for ages 6–20. Identifies 5 Signature Strengths, 3 Growth Areas, and AI-personalised development activities. Takes about 5 minutes, no account needed.",
+      body: "VIA-backed personality assessment for ages 6–20. Identifies 3 Signature Strengths, 2 Growth Areas, and AI-personalised development activities. Takes about 5 minutes, no account needed.",
       label: 'Start free personality assessment',
       href: '/personality-assessment',
     },
@@ -3425,16 +3425,16 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'WISC-V Scores Explained: Full Scale IQ, Index Scores, and Gifted Cut-Offs',
     shortTitle: 'WISC-V Scores Explained: What an IQ of 130 Means',
     description:
-      'FSIQ 130 = 98th percentile = standard gifted threshold in most US programs. Plain-language guide to your child\'s WISC-V Full Scale IQ, five index scores (VCI, VSI, FRI, WMI, PSI), and what the report means for school placement.',
-    tldr: 'A WISC-V Full Scale IQ (FSIQ) of 130 or above places a child at the 98th percentile and is the standard threshold for gifted identification in most US districts. An FSIQ of 120–129 is Superior range (91st–97th percentile). The test has five index scores: Verbal Comprehension (VCI), Visual Spatial (VSI), Fluid Reasoning (FRI), Working Memory (WMI), and Processing Speed (PSI). Most programmes use the FSIQ as the primary criterion — a child does not need to score in the gifted range on every index.',
+      'An FSIQ of 130 is at the 98th percentile, a common gifted cut-off in the US. Plain-language guide to your child\'s WISC-V Full Scale IQ, five index scores (VCI, VSI, FRI, WMI, PSI), and what the report means for school placement.',
+    tldr: 'A WISC-V Full Scale IQ (FSIQ) of 130 or above places a child at the 98th percentile and is a common cut-off for US gifted programmes, though each district sets its own. An FSIQ of 120–129 is in the Very High range (91st–97th percentile). The test has five index scores: Verbal Comprehension (VCI), Visual Spatial (VSI), Fluid Reasoning (FRI), Working Memory (WMI), and Processing Speed (PSI). A child does not need a high score on every index, and a psychologist should explain what the pattern means.',
     date: '2026-10-26',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     readTime: '11 min read',
     tags: ['WISC-V', 'IQ Test', 'Gifted Testing', 'US Education', 'Gifted Programs', 'Assessment'],
     faqs: [
       {
         q: 'What is a gifted score on the WISC-V?',
-        a: 'The standard gifted threshold on the WISC-V is a Full Scale IQ (FSIQ) of 130 or above, which corresponds to the 98th percentile. Some selective magnet programmes require 135+ (99th percentile). Many districts also accept a 125+ (95th percentile) combined with high MAP or CogAT scores. A few programmes qualify students through high index scores (e.g., VCI or FRI ≥ 130) even when the overall FSIQ falls below the threshold.',
+        a: 'There is no single national rule. A common cut-off on the WISC-V is a Full Scale IQ (FSIQ) of 130 or above, which corresponds to the 98th percentile. Some programmes ask for more, and some accept a lower score with other evidence such as MAP or CogAT results. A few programmes qualify students through high index scores (e.g., VCI or FRI ≥ 130) even when the overall FSIQ falls below the threshold.',
       },
       {
         q: 'What are the five WISC-V index scores?',
@@ -3442,15 +3442,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What does a WISC-V score of 120 mean?',
-        a: 'An FSIQ of 120 on the WISC-V falls in the High Average to Superior range (typically 91st–97th percentile depending on the precise score). A score of 120 is strong — well above average — but falls below the 130 threshold required by most gifted programmes. Some districts that use a composite criterion (MAP + CogAT + teacher rating) may still qualify a child with an FSIQ of 120–124 if other measures are exceptionally high.',
+        a: 'An FSIQ of 120 on the WISC-V is at about the 91st percentile, the start of the Very High range (120–129). It is well above average but below the cut-off of about 130 that many gifted programmes use. Some districts that use a composite criterion (MAP + CogAT + teacher rating) may still qualify a child with an FSIQ of 120–124 if other measures are exceptionally high.',
       },
       {
         q: 'How long does a WISC-V assessment take?',
-        a: 'A full WISC-V administration takes approximately 65–80 minutes with a licensed psychologist, not counting scoring, interpretation, and the parent feedback session. The test uses 10 primary subtests (plus 5 ancillary/substitution subtests). Younger children (ages 6–7) may complete it faster as they are given a shorter subtest battery. The full process — scheduling, testing, and written report — often spans 4–8 weeks depending on the provider.',
+        a: 'A full WISC-V administration takes approximately 65–80 minutes with a licensed psychologist, not counting scoring, interpretation, and the parent feedback session. The test uses 10 primary subtests, with others the psychologist can add. The full process — scheduling, testing, and written report — often spans 4–8 weeks depending on the provider.',
       },
       {
         q: 'Can you prepare for the WISC-V?',
-        a: 'The WISC-V is a cognitive ability test, not an achievement test — it measures underlying reasoning ability, not learned curriculum content. Familiarity coaching (showing a child what block design tasks look like) has minimal effect on FSIQ and can invalidate results if a psychologist suspects coaching. The most defensible preparation is ensuring the child is well-rested, not anxious, and tested under standard conditions. Academic enrichment over years does support cognitive development broadly, but targeted test prep for the WISC-V is not recommended.',
+        a: 'The WISC-V is a cognitive ability test, not an achievement test — it measures underlying reasoning ability, not learned curriculum content. Familiarity coaching (showing a child what block design tasks look like) is not recommended and can make the results less trustworthy. The most defensible preparation is ensuring the child is well-rested, not anxious, and tested under standard conditions. Academic enrichment over years does support cognitive development broadly, but targeted test prep for the WISC-V is not recommended.',
       },
       {
         q: 'What is the difference between the WISC-V and CogAT?',
@@ -3458,7 +3458,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What does a discrepant WISC-V profile mean?',
-        a: 'A discrepant profile is when there is a large gap (typically 23+ points) between two index scores — for example, very high VCI (verbal) but significantly lower PSI (processing speed). This pattern is common in twice-exceptional (2e) students who are gifted in some areas but have a learning or processing difference (such as ADHD or dyslexia) in others. A discrepant profile does not disqualify a child from gifted identification but requires careful interpretation by a licensed psychologist.',
+        a: 'A discrepant profile is when some index scores are clearly higher than others — for example, high VCI (verbal) and lower PSI (processing speed). No fixed number of points makes a gap important: the psychologist checks whether it is statistically significant and how common it is among children of similar ability. Uneven scores are common and do not show a learning difference on their own. A discrepant profile does not disqualify a child from gifted identification but requires careful interpretation by a licensed psychologist.',
       },
       {
         q: 'Is the WISC-V the only test used for gifted identification?',
@@ -3466,15 +3466,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     howToSteps: [
-      { name: 'Request a psychoeducational evaluation referral', text: 'Start by asking your child\'s school counsellor or district gifted coordinator whether your child qualifies for a WISC-V referral based on MAP or CogAT scores. Many districts will fund the assessment if screening scores are at the 90th percentile or above. If the district declines, independent evaluations with a licensed psychologist typically cost $1,500–$3,000.' },
+      { name: 'Request a psychoeducational evaluation referral', text: 'Start by asking your child\'s school counsellor or district gifted coordinator whether your child qualifies for a WISC-V referral based on MAP or CogAT scores. Ask whether the district pays for the assessment and what screening score it needs. If the district declines, independent evaluations with a licensed psychologist typically cost $1,500–$3,000.' },
       { name: 'Prepare your child without coaching', text: 'Explain that the appointment is a chance to solve some interesting puzzles — not a pass/fail test. Ensure good sleep and a normal breakfast. Bring any previous assessment records (MAP reports, CogAT scores) for the psychologist. Do not show sample test items.' },
       { name: 'Review the full report with the psychologist', text: 'Ask for a feedback session where the psychologist walks through each index score, flags any discrepancies, and explains what the profile means for your child\'s learning. The report should include confidence intervals, not just point scores.' },
-      { name: 'Use the index score profile for educational planning', text: 'A high VCI with average PSI suggests a child who thinks deeply but works slowly — extended time accommodations and open-ended projects suit this profile. A high FRI with average WMI suggests strong reasoning but limited working memory — reduce extraneous cognitive load in maths and writing tasks.' },
+      { name: 'Use the index score profile for educational planning', text: 'Ask the psychologist what the pattern of scores means for school, and for two or three changes the teacher can make, such as extra time or written instructions. Avoid drawing conclusions from one index score alone.' },
       { name: 'Submit results to the gifted programme with all supporting materials', text: 'Most gifted programmes require a portfolio: WISC-V report, MAP or CogAT scores, teacher ratings, and a parent nomination form. Submit everything together. Follow up with the gifted coordinator to confirm receipt and ask about the decision timeline.' },
     ],
     cta: {
       heading: 'See where your child stands before the WISC-V appointment',
-      body: 'Eduentry\'s free academic assessment benchmarks verbal, quantitative, and reasoning skills against an international peer group in under an hour. Use it to understand your child\'s profile before committing to a full psychoeducational evaluation.',
+      body: 'Eduentry\'s free academic assessment gives scores for English, maths and reasoning in about 30–45 minutes. It is not an IQ test and does not replace a WISC-V, but it can show which areas to ask about.',
       label: 'Start free academic assessment',
       href: '/your-childs-potential',
     },
@@ -3613,7 +3613,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     howToSteps: [
-      { name: 'Complete an Eduentry psychometric assessment', text: 'Before applying anywhere, complete an Eduentry assessment (30 minutes). This gives an objective baseline of your student\'s aptitude across four domains and produces the score required for selective programmes like the MGN Fellowship.' },
+      { name: 'Complete an Eduentry psychometric assessment', text: 'Before applying anywhere, complete an Eduentry assessment (30–45 minutes). This gives an objective baseline of your student\'s aptitude across four domains and produces the score required for selective programmes like the MGN Fellowship.' },
       { name: 'Identify the right type of placement', text: 'Choose between local in-person work experience (good for sector exploration), remote project-based programmes (better credentials, no relocation), and large-company insight weeks (highly competitive, best suited to students aged 16+).' },
       { name: 'Prepare the application materials', text: 'Write a one-page CV and a three-paragraph covering letter. Name one specific department or project type the student wants to work on — generic applications are filtered out first.' },
       { name: 'Apply to the MGN Global Career Fellowship', text: 'Submit the application at mgnnetworks.com/en/fellowship.html. Cohorts start on the 1st of each month; the review takes five business days. Spots are limited to five per cohort.' },
@@ -3655,13 +3655,13 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How does Eduentry combine personality and aptitude testing?',
-        a: 'Eduentry\'s free assessment covers both dimensions in one sitting. The cognitive (aptitude) section is an adaptive test measuring verbal reasoning, numerical reasoning, and abstract reasoning — approximately 35 minutes. The personality section (VIA character strengths) is parent-rated and covers 12–24 traits depending on the child\'s age (6–22), taking 5–12 minutes. The combined report shows a cognitive percentile profile alongside the top 5 Signature Strengths and 3 Growth Areas, allowing parents and educators to see both dimensions side by side.',
+        a: 'Eduentry\'s free assessment covers both dimensions in one sitting. The cognitive (aptitude) section is an adaptive test measuring verbal reasoning, numerical reasoning, and abstract reasoning — approximately 30–45 minutes. The personality section (VIA character strengths) is parent-rated and covers 12–24 traits depending on the child\'s age (6–20), taking about 5 minutes. The combined report shows a cognitive percentile profile alongside the top 3 Signature Strengths and 2 Growth Areas, allowing parents and educators to see both dimensions side by side.',
       },
     ],
     howToSteps: [
-      { name: 'Take the cognitive aptitude assessment (~35 minutes)', text: 'Complete the adaptive test covering verbal reasoning, numerical reasoning, and abstract/nonverbal reasoning. Each question adjusts based on your previous answer, producing a precise percentile score benchmarked against an international peer group. No account needed to start.' },
+      { name: 'Take the cognitive aptitude assessment (~30–45 minutes)', text: 'Complete the adaptive test covering verbal reasoning, numerical reasoning, and abstract/nonverbal reasoning. Each question adjusts based on your previous answer, producing a precise percentile score benchmarked against an international peer group. No account needed to start.' },
       { name: 'Complete the character strengths assessment (~5–12 minutes)', text: 'Answer the parent-rated VIA character strengths questions for your child. The system selects the right age tier automatically (6–9, 10–13, 14–17, or 18–20). You rate observed behaviours on a 1–5 scale — no specialist knowledge required.' },
-      { name: 'Read the combined report and identify which quadrant your child is in', text: 'The report shows the cognitive percentile profile (verbal, numerical, abstract) alongside the top 5 Signature Strengths and 3 Growth Areas side by side. Use the four-quadrant framework — high aptitude + strong strengths, high aptitude + low self-regulation, average aptitude + high perseverance, or average aptitude + low engagement — to identify the right next steps.' },
+      { name: 'Read the combined report and identify which quadrant your child is in', text: 'The report shows the cognitive percentile profile (verbal, numerical, abstract) alongside the top 3 Signature Strengths and 2 Growth Areas side by side. Use the four-quadrant framework — high aptitude + strong strengths, high aptitude + low self-regulation, average aptitude + high perseverance, or average aptitude + low engagement — to identify the right next steps.' },
     ],
     cta: {
       heading: 'Get your child\'s full profile — aptitude + personality, free',

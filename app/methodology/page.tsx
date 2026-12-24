@@ -412,11 +412,11 @@ export default function MethodologyPage() {
             <ul className="space-y-3 mb-4">
               <li className="flex gap-3">
                 <span className="w-2 h-2 rounded-full bg-indigo-400 mt-2 flex-shrink-0" />
-                <span className="text-gray-600"><strong className="text-gray-800">Top 5 Signature Strengths</strong> — the traits where the child scores highest, representing their natural areas of excellence.</span>
+                <span className="text-gray-600"><strong className="text-gray-800">Top 3 Signature Strengths</strong> — the traits where the child scores highest, representing their natural areas of excellence.</span>
               </li>
               <li className="flex gap-3">
                 <span className="w-2 h-2 rounded-full bg-indigo-400 mt-2 flex-shrink-0" />
-                <span className="text-gray-600"><strong className="text-gray-800">Bottom 3 Growth Areas</strong> — traits with the most room to develop, presented with gentle framing rather than a deficit label.</span>
+                <span className="text-gray-600"><strong className="text-gray-800">Bottom 2 Growth Areas</strong> — traits with the most room to develop, presented with gentle framing rather than a deficit label.</span>
               </li>
               <li className="flex gap-3">
                 <span className="w-2 h-2 rounded-full bg-indigo-400 mt-2 flex-shrink-0" />

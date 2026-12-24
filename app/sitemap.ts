@@ -151,7 +151,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/terms`,           lastModified: '2026-06-14', changeFrequency: 'yearly',  priority: 0.3 },
     {
       url: `${BASE}/your-childs-potential`,
-      lastModified: '2026-10-02',
+      lastModified: '2026-12-24',
       changeFrequency: 'monthly',
       priority: 0.9,
       alternates: { languages: POTENTIAL_LANGUAGES },
@@ -165,7 +165,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE}/academic-assessment`,
-      lastModified: '2026-10-11',
+      lastModified: '2026-12-24',
       changeFrequency: 'monthly',
       priority: 0.9,
       alternates: ACADEMIC_ALTERNATES,
@@ -174,7 +174,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const subjectPages: MetadataRoute.Sitemap = SUBJECTS.map((slug) => ({
     url: `${BASE}/subjects/${slug}`,
-    lastModified: '2026-09-23',
+    lastModified: '2026-12-24',
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }))
@@ -251,7 +251,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/es/evaluacion-de-personalidad`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
-    { url: `${BASE}/es/evaluacion-academica`, lastModified: '2026-12-23', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
+    { url: `${BASE}/es/evaluacion-academica`, lastModified: '2026-12-24', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
     { url: `${BASE}/es/informe-de-ejemplo-personalidad`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.es}`,
@@ -300,7 +300,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/tr/kisilik-degerlendirmesi`, lastModified: '2026-12-23', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
-    { url: `${BASE}/tr/akademik-degerlendirme`, lastModified: '2026-12-23', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
+    { url: `${BASE}/tr/akademik-degerlendirme`, lastModified: '2026-12-24', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
     { url: `${BASE}/tr/kisilik-ornek-rapor`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     { url: `${BASE}/tr/staj`, lastModified: '2026-11-10', changeFrequency: 'monthly' as const, priority: 0.8 },
     {
@@ -350,7 +350,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/fr/evaluation-de-personnalite`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
-    { url: `${BASE}/fr/evaluation-academique`, lastModified: '2026-12-23', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
+    { url: `${BASE}/fr/evaluation-academique`, lastModified: '2026-12-24', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
     { url: `${BASE}/fr/exemple-rapport-personnalite`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.fr}`,
@@ -399,7 +399,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/ar/taqyim-al-shakhsiya`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
-    { url: `${BASE}/ar/taqyim-acadimi`, lastModified: '2026-12-23', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
+    { url: `${BASE}/ar/taqyim-acadimi`, lastModified: '2026-12-24', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
     { url: `${BASE}/ar/namudhaj-taqrir-shakhsiya`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.ar}`,
@@ -448,7 +448,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/ru/otsenka-lichnosti`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
-    { url: `${BASE}/ru/akademicheskaya-otsenka`, lastModified: '2026-12-23', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
+    { url: `${BASE}/ru/akademicheskaya-otsenka`, lastModified: '2026-12-24', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
     { url: `${BASE}/ru/primer-otcheta-lichnosti`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.ru}`,
@@ -497,7 +497,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: POTENTIAL_LANGUAGES },
     },
     { url: `${BASE}/zh/xingge-pinggu`, lastModified: '2026-10-10', changeFrequency: 'monthly' as const, priority: 0.9, alternates: PERSONALITY_ALTERNATES },
-    { url: `${BASE}/zh/xueshu-pinggu`, lastModified: '2026-12-23', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
+    { url: `${BASE}/zh/xueshu-pinggu`, lastModified: '2026-12-24', changeFrequency: 'monthly' as const, priority: 0.9, alternates: ACADEMIC_ALTERNATES },
     { url: `${BASE}/zh/xingge-yangben-baogao`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.zh}`,

@@ -73,7 +73,7 @@ export default function WebMCPTools() {
     ctx.registerTool({
       name: 'complete_personality_assessment',
       description:
-        'Finalise the assessment after all questions are answered. Computes VIA trait scores and triggers AI-generated report. Returns the top 5 strengths, 3 growth areas, and a link to the full results page.',
+        'Finalise the assessment after all questions are answered. Computes VIA trait scores and triggers AI-generated report. Returns the top 3 strengths, 2 growth areas, and a link to the full results page.',
       inputSchema: {
         type: 'object',
         properties: {

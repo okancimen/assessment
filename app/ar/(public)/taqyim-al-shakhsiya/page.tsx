@@ -248,8 +248,8 @@ export default function TaqyimAlShakhsiyaPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-10 text-center">ما الذي ستحصل عليه</h2>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              { icon: '🎯', title: 'أفضل 5 نقاط قوة جوهرية', desc: 'المجالات التي يتألق فيها طفلك بشكل طبيعي.' },
-              { icon: '🌱', title: 'أدنى 3 محاور للنمو', desc: 'رؤى لطيفة حول نقاط عمائهم أو ضعفهم الحالي.' },
+              { icon: '🎯', title: 'أفضل 3 نقاط قوة جوهرية', desc: 'المجالات التي يتألق فيها طفلك بشكل طبيعي.' },
+              { icon: '🌱', title: 'مجالان للنمو', desc: 'رؤى لطيفة حول نقاط عمائهم أو ضعفهم الحالي.' },
               { icon: '🤖', title: 'مجموعة أدوات ذكاء اصطناعي قابلة للتطبيق', desc: 'تمارين واقعية ومخصصة يمكنك ممارستها في المنزل لمساعدتهم على الازدهار.' },
             ].map((item) => (
               <div key={item.title} className="bg-[#f5f5f7] rounded-3xl border border-[#d2d2d7] p-6 sm:p-8">

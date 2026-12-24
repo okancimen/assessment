@@ -239,8 +239,8 @@ export default function FangfalunPage() {
           </p>
           <ul className="space-y-3 mb-4">
             {([
-              { title: '前5项标志性优势', desc: '孩子得分最高的特征，代表其天然的卓越领域。' },
-              { title: '3个成长领域', desc: '最具发展潜力的特征，以建设性方式呈现，而非聚焦于不足。' },
+              { title: '前3项标志性优势', desc: '孩子得分最高的特征，代表其天然的卓越领域。' },
+              { title: '2个成长领域', desc: '最具发展潜力的特征，以建设性方式呈现，而非聚焦于不足。' },
               { title: 'AI生成练习计划', desc: '针对孩子独特优势档案量身定制的实用活动，可在家中进行。' },
             ] as const).map(({ title, desc }) => (
               <li key={title} className="flex items-start gap-3">

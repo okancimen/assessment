@@ -7,7 +7,7 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: 'Evaluación Académica Gratuita para Niños | Eduentry' },
   description:
-    'Mide las habilidades académicas de tu hijo en lengua, matemáticas, razonamiento verbal y no verbal. 6–20 años. Sin registro. Resultados instantáneos.',
+    'Mide las habilidades académicas de tu hijo en lengua, matemáticas, razonamiento verbal y no verbal. 6–17 años. Sin registro. Resultados instantáneos.',
   keywords: [
     'evaluación académica niños',
     'test académico gratuito niños',
@@ -39,14 +39,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/es/evaluacion-academica`,
     siteName: 'Eduentry',
     title: 'Evaluación Académica Gratuita para Niños — Eduentry',
-    description: 'Mide las habilidades académicas de tu hijo en 4 materias. 6–20 años. Sin registro.',
+    description: 'Mide las habilidades académicas de tu hijo en 4 materias. 6–17 años. Sin registro.',
     locale: 'es_ES',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Evaluación Académica Niños — Eduentry' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Evaluación Académica Gratuita para Niños — Eduentry',
-    description: 'Mide las habilidades académicas de tu hijo en 4 materias. 6–20 años. Sin registro.',
+    description: 'Mide las habilidades académicas de tu hijo en 4 materias. 6–17 años. Sin registro.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -66,11 +66,15 @@ const FAQS = [
   },
   {
     q: '¿Cuánto tiempo dura la evaluación?',
-    a: 'Cada materia tiene 15 preguntas, 60 en total. La mayoría de los niños la completan en 25–35 minutos.',
+    a: 'Cada materia tiene 15 preguntas, 60 en total. La mayoría de los niños la completan en 30–45 minutos.',
   },
   {
     q: '¿Necesito crear una cuenta para empezar?',
     a: 'No. Comienza de inmediato con solo el nombre y la edad de tu hijo. Después de la evaluación verás una puntuación resumen. Crea una cuenta gratuita para desbloquear el análisis completo y las recomendaciones de IA.',
+  },
+  {
+    q: "¿Es una prueba oficial? ¿Qué no puede decirme?",
+    a: "No. Es una evaluación orientativa, no un examen oficial. Las puntuaciones usan una escala con media 100, pero son estimaciones: no se basan en una muestra nacional de niños. No es un test de CI, no puede diagnosticar dificultades como la dislexia o el TDAH y no sustituye las notas del colegio ni un examen de acceso oficial. Si algo te preocupa, habla con el colegio o con un psicólogo.",
   },
 ]
 
@@ -80,7 +84,7 @@ export default function EsEvaluacionAcademicaPage() {
       <section className="bg-gradient-to-b from-[#eef2ff] to-white pt-20 pb-16 px-6 text-center">
         <div className="max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 rounded-full px-4 py-1.5 mb-6">
-            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">IA Adaptativa · 4 Materias · 6–20 Años</span>
+            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">IA Adaptativa · 4 Materias · 6–17 Años</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#1d1d1f] leading-tight mb-4">
             Conoce el Nivel Académico<br />

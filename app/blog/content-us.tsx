@@ -1423,8 +1423,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
         <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
           <div className="flex-1">
-            <p className="font-bold text-white text-lg mb-1">Find exactly where your child is on the RIT scale — before you start prep</p>
-            <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment uses the same IRT technology as MAP Growth, benchmarked against NWEA norms. It gives you a Reading and Math score on the standard scale in under 45 minutes — so you know precisely which content band to target.</p>
+            <p className="font-bold text-white text-lg mb-1">See which subject needs work first — before you start prep</p>
+            <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free assessment is adaptive, like MAP Growth. It gives you separate English and Math scores (mean 100) in about 30–45 minutes. It does not give a RIT score, but it shows which area to work on first.</p>
           </div>
           <CtaLink href="/academic-assessment" label="map_prep_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
             Start free assessment →
@@ -1557,8 +1557,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">Know your child&apos;s RIT level before buying a single workbook</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">A free 45-minute adaptive assessment — same IRT technology as MAP Growth — tells you exactly which RIT band your child is in for Reading and Maths. No guesswork. No wasted practice time. Start with a clear baseline.</p>
+          <p className="font-bold text-white text-lg mb-1">See where your child stands before buying a single workbook</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive assessment of about 30–45 minutes gives separate scores for English, Maths and reasoning. It is not a MAP test and does not give a RIT score, but it is a clear starting point.</p>
         </div>
         <CtaLink href="/academic-assessment" label="map_prep_end_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -1693,7 +1693,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">See how your child measures up on the skills GEP tests</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free assessment covers verbal reasoning, numerical reasoning, and non-verbal (spatial) reasoning — the same three domains as the GEP General Ability Test. Takes 45 minutes. No registration needed. Results benchmarked against international norms.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free assessment covers verbal reasoning, numerical reasoning, and non-verbal (spatial) reasoning — the same three domains as the GEP General Ability Test. Takes 30–45 minutes. No registration needed. Results benchmarked against international norms.</p>
         </div>
         <CtaLink href="/academic-assessment" label="singapore_gep_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -2404,17 +2404,17 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Research consistently links five of these strengths to academic outcomes: <strong>Curiosity</strong> and <strong>Love of Learning</strong> predict depth of engagement; <strong>Perseverance</strong> predicts performance under difficulty; <strong>Self-Regulation</strong> predicts study habits; and <strong>Zest</strong> predicts motivation and attendance. But all 24 matter — social intelligence drives peer collaboration, fairness shapes classroom behaviour, and hope predicts resilience after failure.
+          Studies have linked some of these strengths to how children do at school, most often <strong>perseverance</strong>, <strong>self-regulation</strong>, <strong>love of learning</strong>, <strong>curiosity</strong> and <strong>zest</strong>. These are links seen across groups of children. They do not predict how one child will do.
         </p>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Why Character Strengths Matter for Children</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A 2019 meta-analysis of 38 studies found that character strengths interventions in school settings produced significant improvements in academic performance, wellbeing, and engagement — independent of cognitive ability. A child with average cognitive scores but high perseverance and self-regulation consistently outperforms a child with higher cognitive scores but low self-regulation.
+          Test scores show what a child can do on the day. Character strengths describe how they tend to go about things: whether they keep trying, how they treat others, what they enjoy. Knowing this helps you choose activities that suit your child and gives you a positive way to talk about them.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The practical implication: identifying and developing character strengths is not a soft alternative to academic work. It is a direct lever on academic outcomes, particularly as curriculum demands increase through secondary school and beyond.
+          It has limits. The result reflects one parent&apos;s view at one moment, and another adult may answer differently. It is not a diagnosis, it is not an IQ test, and it should not be used to decide a school place.
         </p>
       </section>
 
@@ -2435,10 +2435,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody>
               {[
-                ['6–9', '12 core traits', '24 questions', '~5 min'],
-                ['10–13', '15 traits', '30 questions', '~7 min'],
-                ['14–17', '20 traits', '40 questions', '~9 min'],
-                ['18–20', 'All 24 traits', '48 questions', '~11 min'],
+                ['6–9', '12 core traits', '24 questions', 'Usually 3–8 min'],
+                ['10–13', '15 traits', '30 questions', 'Usually 3–8 min'],
+                ['14–17', '20 traits', '40 questions', 'Usually 3–8 min'],
+                ['18–20', 'All 24 traits', '48 questions', 'Usually 3–8 min'],
               ].map(([age, traits, qs, time]) => (
                 <tr key={age} className="even:bg-gray-50">
                   <td className="border border-gray-200 px-4 py-2 font-medium">{age}</td>
@@ -2451,7 +2451,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Each question uses a 1–5 star rating scale. You rate how strongly the statement applies to your child&apos;s everyday behaviour — for example: <em>&quot;My child sticks with difficult tasks until they are finished.&quot;</em> The parent-rating format is intentional: it captures observed behaviour rather than self-reported intentions, which produces more stable and actionable results for younger children.
+          Each question uses a 1–5 star rating scale. You rate how strongly the statement applies to your child&apos;s everyday behaviour — for example: <em>&quot;My child sticks with difficult tasks until they are finished.&quot;</em> The parent-rating format is intentional: it captures observed behaviour rather than self-reported intentions, which suits younger children who may find it hard to rate themselves.
         </p>
       </section>
 
@@ -2463,15 +2463,15 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <ul className="list-none space-y-3 mb-6">
           <li className="flex gap-3">
             <span className="text-amber-500 font-bold mt-0.5">★</span>
-            <div><strong>Signature Strengths (top 5):</strong> The traits your child demonstrates most naturally and consistently. VIA research shows that building on Signature Strengths produces faster development than targeting weaknesses directly.</div>
+            <div><strong>Signature Strengths (top 3, no account needed):</strong> The traits you rated highest, based on what you see day to day.</div>
           </li>
           <li className="flex gap-3">
             <span className="text-blue-500 font-bold mt-0.5">↑</span>
-            <div><strong>Growth Areas (bottom 3):</strong> The traits with the most development potential. These are not deficits — every child has all 24 strengths to some degree. One focused Growth Area at a time, with a concrete activity, is the most effective approach.</div>
+            <div><strong>Growth Areas (lowest 2, free account):</strong> The traits you rated lowest. These are not deficits — every child has all 24 strengths to some degree. Work on one at a time, with a concrete activity.</div>
           </li>
           <li className="flex gap-3">
             <span className="text-gray-500 font-bold mt-0.5">≡</span>
-            <div><strong>Full 24-trait profile (account required, free):</strong> Shows scores for all 24 character strengths, peer benchmarking against your child&apos;s age group, and AI-generated development activities for each Signature Strength and Growth Area.</div>
+            <div><strong>Full profile (free account):</strong> Shows the score for every trait measured at your child&apos;s age (12 to 24), a comparison with the average of other children on Eduentry, and AI-generated development activities for each Signature Strength and Growth Area.</div>
           </li>
         </ul>
         <p className="text-gray-700 leading-relaxed mb-4">
@@ -2497,7 +2497,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
               {[
                 ['What it measures', 'Character traits and values', 'Cognitive ability and reasoning skills'],
                 ['Who answers', 'Parent (observed behaviour)', 'Child (interactive questions)'],
-                ['Output', 'Signature Strengths + Growth Areas', 'Standardised score + percentile by subject'],
+                ['Output', 'Signature Strengths + Growth Areas', 'Standard score + estimated percentile by subject'],
                 ['Best for', 'Motivation, resilience, social skills', 'Subject readiness, 11+ prep, gifted screening'],
                 ['Ages', '6–20', '6–17'],
               ].map(([row, a, b]) => (
@@ -2674,7 +2674,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Haven&apos;t Taken the Assessment Yet?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The free VIA-backed personality assessment takes under 5 minutes, covers ages 6–20, and requires no account. You can also read our{' '}
+          The free VIA-backed personality assessment takes about 5 minutes, covers ages 6–20, and requires no account. You can also read our{' '}
           <Link href="/blog/child-personality-assessment-guide" className="text-indigo-600 hover:underline">
             complete guide to child personality assessments
           </Link>{' '}
@@ -2704,7 +2704,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'wisc-v-scores-explained': (
     <>
       <Callout>
-        According to Eduentry, WISC-V uses a mean of 100 and SD of 15 for the Full Scale IQ (FSIQ) and all five index scores (VCI, VSI, FRI, WMI, PSI). The gifted threshold is FSIQ ≥ 130 for most district GT programmes and ≥ 132–135 for the most selective gifted magnet schools. A discrepancy of 23+ points between any two index scores is considered clinically significant and should prompt further evaluation — the most common pattern is high VCI with low PSI, typical in twice-exceptional (gifted + dyslexia or ADHD-PI) profiles.
+        The WISC-V reports a Full Scale IQ (FSIQ) and five index scores (VCI, VSI, FRI, WMI, PSI), each with a mean of 100 and a standard deviation of 15. Many US gifted programmes look for an FSIQ of about 130, but each district sets its own rule. This page explains the numbers. Only the psychologist who tested your child can say what they mean for your child.
       </Callout>
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is the WISC-V?</h2>
@@ -2712,7 +2712,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           The Wechsler Intelligence Scale for Children, Fifth Edition (WISC-V) is the most widely used individually administered IQ test for children ages 6 through 16 years 11 months. It is administered one-on-one by a licensed psychologist or school psychologist and produces a Full Scale IQ (FSIQ) plus five index scores covering different cognitive domains.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Unlike group-administered tests such as the CogAT or NWEA MAP, the WISC-V is a clinical instrument. Its scores are used for gifted programme identification, learning disability diagnosis, educational planning, and special education eligibility decisions. A WISC-V report carries significant legal and diagnostic weight in US school systems.
+          Unlike group-administered tests such as the CogAT or NWEA MAP, the WISC-V is a clinical instrument. Its scores are used for gifted programme identification, learning disability diagnosis, educational planning, and special education eligibility decisions. It is one part of an evaluation: a diagnosis is never based on WISC-V scores alone.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           The test was last updated in 2014 (WISC-V replaced WISC-IV), with a standardisation sample of over 2,200 children stratified to match US Census demographics. Scores are norm-referenced against children of the same age, reported on a scale with a mean of 100 and standard deviation of 15.
@@ -2722,7 +2722,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Full Scale IQ (FSIQ): What the Score Ranges Mean</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The FSIQ is derived from 7 of the 10 primary subtests and represents the best single-score summary of a child&apos;s overall cognitive ability. It uses the standard score scale: mean 100, standard deviation 15. Every 15 points up or down corresponds to one standard deviation — roughly the difference between the average and the 84th percentile.
+          The FSIQ is derived from 7 of the 10 primary subtests and represents the best single-score summary of a child&apos;s overall cognitive ability. It uses the standard score scale: mean 100, standard deviation 15. Every 15 points up or down corresponds to one standard deviation — so a score of 115 is at about the 84th percentile.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
           <table className="min-w-full text-sm">
@@ -2736,14 +2736,13 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-100">
               {[
-                ['145–160', 'Extremely High', '99.9th', 'Profoundly gifted — highly selective programmes, Davidson Academy'],
-                ['135–144', 'Extremely High', '99th–99.8th', 'Highly gifted — most magnet GT programmes; MENSA eligible'],
-                ['130–134', 'Very High / Gifted', '98th–99th', 'Standard gifted threshold in most US districts'],
-                ['120–129', 'Superior', '91st–97th', 'High Average to Superior — borderline gifted consideration'],
-                ['110–119', 'High Average', '75th–90th', 'Above average — enrichment programmes, but below GT threshold'],
-                ['90–109', 'Average', '25th–74th', 'Typical range for general population'],
-                ['80–89', 'Low Average', '9th–24th', 'Below average'],
-                ['Below 80', 'Below Average', 'Below 9th', 'May indicate learning or cognitive differences'],
+                ['130 and above', 'Extremely High', '98th and above', 'Around the usual cut-off for many US gifted programmes'],
+                ['120–129', 'Very High', '91st–97th', 'Well above average; some programmes consider this range with other evidence'],
+                ['110–119', 'High Average', '75th–90th', 'Above average'],
+                ['90–109', 'Average', '25th–73rd', 'Where about half of children score'],
+                ['80–89', 'Low Average', '9th–23rd', 'Below average'],
+                ['70–79', 'Very Low', '2nd–8th', 'Ask the psychologist what support may help'],
+                ['69 and below', 'Extremely Low', '2nd and below', 'Ask the psychologist what support may help'],
               ].map(([range, label, pct, note]) => (
                 <tr key={range} className="hover:bg-gray-50">
                   <td className="px-4 py-3 font-mono text-gray-800">{range}</td>
@@ -2756,7 +2755,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <Callout>
-          The 130 threshold for gifted identification is not arbitrary — it represents two standard deviations above the mean, encompassing approximately the top 2.3% of the population. Most US gifted programmes are designed to serve roughly this proportion of students.
+          A score of 130 is two standard deviations above the mean, which is about the top 2% of children the same age. Older reports and websites use labels such as &quot;Superior&quot; and &quot;Very Superior&quot;. Those come from earlier editions of the test.
         </Callout>
       </section>
 
@@ -2794,14 +2793,14 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Among these, the <strong>Fluid Reasoning Index (FRI)</strong> is considered the strongest single predictor of academic and occupational achievement in the research literature, and the most direct measure of <em>g</em> (general cognitive ability). Many gifted coordinators pay close attention to FRI even when the FSIQ is slightly below the 130 threshold.
+          No single index tells the whole story. Some gifted programmes look at one index, such as verbal comprehension or fluid reasoning, when the FSIQ is just below their cut-off. Ask yours whether it does.
         </p>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">WISC-V Gifted Cut-Offs by Programme Type</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Gifted cut-offs vary significantly by programme selectivity. There is no single national standard — each state and district sets its own criteria. The table below reflects the most common patterns across US programmes.
+          Gifted cut-offs vary significantly by programme selectivity. There is no single national standard — each state and district sets its own criteria. The table gives rough examples only.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
           <table className="min-w-full text-sm">
@@ -2818,7 +2817,6 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
                 ['Self-contained GT classroom', '128–132+', '97th–98th'],
                 ['Gifted magnet school (public)', '130–135+', '98th–99th'],
                 ['Private gifted school admission', '130–140+', '98th–99.6th'],
-                ['Talent search programmes (CTY, Duke TIP)', '125+ (plus SAT/ACT above-level)', '95th+'],
                 ['Highly gifted / twice-exceptional support', '145+ (or discrepant profile)', '99.9th+'],
               ].map(([prog, fsiq, pct]) => (
                 <tr key={prog} className="hover:bg-gray-50">
@@ -2867,7 +2865,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           </table>
         </div>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The typical pathway is: high MAP scores trigger a CogAT referral; strong CogAT scores lead to a WISC-V evaluation; the WISC-V FSIQ determines formal gifted eligibility. Each step narrows the population and increases the precision of the assessment. For more on how CogAT and MAP compare in the gifted identification process, see our{' '}
+          In some districts, high MAP scores lead to a CogAT, and strong CogAT scores lead to an individual test such as the WISC-V. Many districts stop at the CogAT and never ask for a WISC-V. For more on how CogAT and MAP compare in the gifted identification process, see our{' '}
           <Link href="/blog/cogat-vs-nwea-map-gifted" className="text-indigo-600 hover:underline">
             CogAT vs. NWEA MAP comparison guide
           </Link>.
@@ -2906,17 +2904,17 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Interpret a Discrepant WISC-V Profile</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A &quot;discrepant profile&quot; means there is a statistically significant gap between two index scores — typically defined as 23 or more points (1.5 standard deviations). The WISC-V technical manual identifies discrepancies of this magnitude as occurring in fewer than 10% of the general population, making them clinically meaningful.
+          A &quot;discrepant profile&quot; means some index scores are clearly higher than others. There is no single number of points that makes a gap important. The psychologist checks two things: whether the gap is statistically significant (unlikely to be measurement error) and how common a gap that size is among children of similar ability, which the report calls the base rate. Many children have uneven scores, and a gap alone is not a sign of a problem.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The most common clinically significant discrepancy patterns and what they suggest:
+          These are some patterns parents ask about, with questions to raise. None of them points to a diagnosis on its own:
         </p>
         <ul className="list-none space-y-3 mb-6">
           {[
-            ['High VCI, Low PSI', 'Strong language and reasoning with slow processing speed. Common in gifted children with dyslexia or ADHD-PI (predominantly inattentive). Qualifies for extended time. FSIQ may be artificially suppressed — ask psychologist about GAI (General Ability Index) which excludes WMI and PSI.'],
-            ['High FRI, Low WMI', 'Strong fluid reasoning with limited working memory. Characteristic of gifted students with ADHD. Excels at novel problems but struggles with multi-step procedures and rote memorisation.'],
-            ['High VCI, Low FRI', 'Strong crystallised verbal knowledge with relatively weaker abstract reasoning. More common in children with rich language environments but less exposure to spatial-visual problem-solving.'],
-            ['High FRI/VSI, Low VCI', 'Strong nonverbal reasoning with lower verbal scores. Common in English language learners and students with language processing differences. Often underlies underidentification of gifted ELL students.'],
+            ['High VCI, Low PSI', 'Your child may reason well with words but work slowly on timed paper tasks. Ask whether extra time would help, and whether the General Ability Index (GAI) adds anything to the picture.'],
+            ['High FRI, Low WMI', 'Your child may solve new problems well but lose track of long instructions. Ask whether written steps or shorter tasks would help in class.'],
+            ['High VCI, Low FRI', 'Your child may know and explain a lot but find unfamiliar puzzles harder. Ask how this fits with what teachers see in maths and science.'],
+            ['High FRI/VSI, Low VCI', 'Your child may reason better with pictures than with words. If the test was not in their strongest language, ask how much that affected the verbal scores.'],
           ].map(([pattern, meaning]) => (
             <li key={pattern} className="flex gap-3">
               <span className="text-amber-500 font-bold mt-0.5 flex-shrink-0">!</span>
@@ -2925,7 +2923,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           ))}
         </ul>
         <Callout>
-          When a large discrepancy exists, the FSIQ may not be the most meaningful score. Ask your psychologist about the General Ability Index (GAI), which is calculated from VCI and FRI only and is less affected by working memory or processing speed differences.
+          If the index scores are far apart, ask the psychologist about the General Ability Index (GAI). It uses five subtests from the verbal comprehension, visual spatial and fluid reasoning areas, so it relies less on working memory and processing speed. It is read alongside the FSIQ and does not replace it.
         </Callout>
       </section>
 
@@ -2936,10 +2934,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="list-none space-y-3 mb-4">
           {[
-            ['Submit the full report to the gifted coordinator', 'Include the complete report, not just the summary page. Coordinators reviewing borderline FSIQ scores (e.g., 128–129) often make favourable decisions when the index score pattern shows strong FRI and VCI.'],
-            ['Request a school psychologist meeting', 'If the WISC-V reveals a learning difference alongside giftedness (twice-exceptional profile), initiate an IEP or 504 process immediately. Gifted identification and special education services are not mutually exclusive.'],
-            ['Use index scores to guide teachers', 'A child with high VCI but low PSI benefits from oral rather than written assessments, and should not be penalised for slow written output. A child with high FRI benefits from open-ended problem sets, not drill practice.'],
-            ['Plan for reassessment', 'WISC-V scores are most valid for 3 years. If a child was tested in Grade 2 and scores were borderline, reassessment in Grade 4 or 5 may show higher scores reflecting developmental gains.'],
+            ['Submit the full report to the gifted coordinator', 'Include the complete report, not just the summary page. If the FSIQ is just below the cut-off, ask whether the programme also considers index scores or other evidence.'],
+            ['Request a school psychologist meeting', 'If the evaluation finds a learning difference, ask the school in writing about an IEP or 504 plan. Gifted identification and special education services are not mutually exclusive.'],
+            ['Use index scores to guide teachers', 'Ask the psychologist for two or three practical suggestions the teacher can use, such as extra time or instructions in writing.'],
+            ['Plan for reassessment', 'Scores can change as a child grows, and programmes often want recent results. Ask how old a report can be. Psychologists usually avoid repeating the same test within a year or so, because practice can raise the scores.'],
           ].map(([action, detail]) => (
             <li key={action} className="flex gap-3">
               <span className="text-green-500 font-bold mt-0.5 flex-shrink-0">✓</span>
@@ -3280,7 +3278,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <Bullet><strong>Professional vocabulary and frameworks</strong> transferred through real project cycles.</Bullet>
 
         <Callout>
-          The Fellowship requires completion of an Eduentry psychometric assessment as part of the application process. The assessment (30 minutes) provides the aptitude data used to match each student to the right department track.
+          The Fellowship requires completion of an Eduentry psychometric assessment as part of the application process. The assessment (30–45 minutes) provides the aptitude data used to match each student to the right department track.
         </Callout>
       </section>
 
@@ -3292,7 +3290,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">Step 1: Complete the Eduentry Psychometric Assessment</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Before any application, complete the Eduentry academic assessment. It takes 30 minutes and covers verbal reasoning, quantitative reasoning, English, and mathematics — the four domains most predictive of professional performance. The score is a required component of the MGN Fellowship application and provides objective evidence of aptitude that a blank CV cannot supply.
+          Before any application, complete the Eduentry academic assessment. It takes 30–45 minutes and covers verbal reasoning, quantitative reasoning, English, and mathematics — the four domains most predictive of professional performance. The score is a required component of the MGN Fellowship application and provides objective evidence of aptitude that a blank CV cannot supply.
         </p>
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">Step 2: Build a One-Page CV</h3>
@@ -3657,8 +3655,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <div className="space-y-4 mb-6">
           {[
-            { step: '1', title: 'Cognitive aptitude assessment (~35 minutes)', detail: 'An adaptive test covering verbal reasoning, numerical reasoning, and abstract/nonverbal reasoning. The adaptive format means each question adjusts based on the previous answer, producing a precise percentile estimate with fewer questions than fixed-format tests. Results are benchmarked against an international peer group.' },
-            { step: '2', title: 'Character strengths assessment (~5–12 minutes)', detail: 'Parent-rated VIA character strengths covering 12–24 traits depending on the child\'s age (6–22). Four age-calibrated tiers (6–9, 10–13, 14–17, 18–20) use age-appropriate question language. The report identifies the top 5 Signature Strengths, 3 Growth Areas, and AI-generated development activities for each.' },
+            { step: '1', title: 'Cognitive aptitude assessment (~30–45 minutes)', detail: 'An adaptive test covering verbal reasoning, numerical reasoning, and abstract/nonverbal reasoning. The adaptive format means each question adjusts based on the previous answer, producing a precise percentile estimate with fewer questions than fixed-format tests. Results are benchmarked against an international peer group.' },
+            { step: '2', title: 'Character strengths assessment (~5–12 minutes)', detail: 'Parent-rated VIA character strengths covering 12–24 traits depending on the child\'s age (6–22). Four age-calibrated tiers (6–9, 10–13, 14–17, 18–20) use age-appropriate question language. The report identifies the top 3 Signature Strengths, 2 Growth Areas, and AI-generated development activities for each.' },
             { step: '3', title: 'Combined report', detail: 'Both profiles appear in the same report. Cognitive percentile (verbal, numerical, abstract) alongside personality Signature Strengths and Growth Areas. This makes it straightforward to identify which of the four quadrant positions above your child sits in and what the right next steps are.' },
           ].map(({ step, title, detail }) => (
             <div key={step} className="flex gap-4 p-5 rounded-xl border border-gray-100">
@@ -3789,7 +3787,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Know exactly where your child stands — not just nationally, but globally</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment benchmarks your child across Math, English, Verbal and Non-Verbal Reasoning against an international peer group. 25–35 minutes. Instant standardised score and percentile. No registration required.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment benchmarks your child across Math, English, Verbal and Non-Verbal Reasoning against an international peer group. 30–45 minutes. Instant standardised score and percentile. No registration required.</p>
         </div>
         <CtaLink href="/academic-assessment" label="grade_level_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -3835,7 +3833,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'What is the fastest way to find out if my child is on grade level?',
-              a: "The fastest method is a standardised adaptive assessment. If your child's school administers NWEA MAP, request the most recent score report. If you want an independent check at home, Eduentry offers a free 25–35 minute adaptive assessment covering Math, English, Verbal Reasoning, and Non-Verbal Reasoning — it provides a standardised score and international percentile immediately after completion, with no registration.",
+              a: "The fastest method is a standardised adaptive assessment. If your child's school administers NWEA MAP, request the most recent score report. If you want an independent check at home, Eduentry offers a free 30–45 minute adaptive assessment covering Math, English, Verbal Reasoning, and Non-Verbal Reasoning — it provides a standardised score and international percentile immediately after completion, with no registration.",
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -3938,7 +3936,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">See where your child stands globally — not just in the US</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment benchmarks your child against an international peer group — calibrated against PISA, UK National Curriculum, and IB standards. 25–35 minutes. No registration required.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment benchmarks your child against an international peer group — calibrated against PISA, UK National Curriculum, and IB standards. 30–45 minutes. No registration required.</p>
         </div>
         <CtaLink href="/academic-assessment" label="map_global_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Get the global benchmark →
@@ -4052,7 +4050,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Free adaptive academic assessment — four subjects, 25 minutes, instant results</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry uses IRT adaptive testing across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–20. Standardised score (mean 100, SD 15) and international percentile. No account, no purchase, no signup.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry uses IRT adaptive testing across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score (mean 100, SD 15) and international percentile. No account, no purchase, no signup.</p>
         </div>
         <CtaLink href="/academic-assessment" label="free_assessment_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -4188,7 +4186,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Test verbal and non-verbal reasoning free — 25 minutes, international percentile</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s adaptive assessment covers all four domains: English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–20. Standardised score and international percentile. No account required.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s adaptive assessment covers all four domains: English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score and international percentile. No account required.</p>
         </div>
         <CtaLink href="/academic-assessment" label="reasoning_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -4242,7 +4240,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'Is there a free online verbal and non-verbal reasoning test for children?',
-              a: "Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–20, takes 25–35 minutes, produces standardised scores (mean 100, SD 15) with international percentiles, and requires no registration. The verbal and non-verbal components are scored separately so you can see your child's profile across both domains.",
+              a: "Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–17, takes 30–45 minutes, produces standardised scores (mean 100, SD 15) with international percentiles, and requires no registration. The verbal and non-verbal components are scored separately so you can see your child's profile across both domains.",
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -4365,7 +4363,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Academic achievement + reasoning — both, in one free assessment</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s adaptive assessment covers Math and English (achievement) alongside Verbal and Non-Verbal Reasoning — giving you a complete picture of your child&apos;s academic profile. Free, 25–35 minutes, ages 6–20. No registration required.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s adaptive assessment covers Math and English (achievement) alongside Verbal and Non-Verbal Reasoning — giving you a complete picture of your child&apos;s academic profile. Free, 30–45 minutes, ages 6–17. No registration required.</p>
         </div>
         <CtaLink href="/academic-assessment" label="cogat_vs_achievement_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -4529,7 +4527,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Know exactly where your 9-year-old stands — nationally and internationally</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment gives you standardised scores across Math, English, Verbal and Non-Verbal Reasoning — with an international percentile. 25–35 minutes. No registration required. Ages 6–20.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment gives you standardised scores across Math, English, Verbal and Non-Verbal Reasoning — with an international percentile. 30–45 minutes. No registration required. Ages 6–17.</p>
         </div>
         <CtaLink href="/academic-assessment" label="age_9_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →

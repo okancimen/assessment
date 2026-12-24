@@ -376,8 +376,8 @@ export default function KisilikDegerlendirmesiPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-10 text-center">Elinizde Ne Olacak</h2>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              { dot: 'bg-indigo-500', title: 'En Güçlü 5 Yön', desc: "Çocuğunuzun doğal olarak parladığı alanlar." },
-              { dot: 'bg-emerald-500', title: 'Geliştirilebilecek 3 Alan', desc: "Kör noktaları veya mevcut zayıflıkları hakkında nazik bilgiler." },
+              { dot: 'bg-indigo-500', title: 'En Güçlü 3 Yön', desc: "Çocuğunuzun doğal olarak parladığı alanlar." },
+              { dot: 'bg-emerald-500', title: 'Geliştirilebilecek 2 Alan', desc: "Kör noktaları veya mevcut zayıflıkları hakkında nazik bilgiler." },
               { dot: 'bg-violet-500', title: 'Uygulanabilir Yapay Zeka Planı', desc: "Evde uygulayabileceğiniz, çocuğunuzun profiline özel gerçek dünya egzersizleri." },
             ].map((item) => (
               <div key={item.title} className="bg-[#f5f5f7] rounded-3xl border border-[#d2d2d7] p-6 sm:p-8">

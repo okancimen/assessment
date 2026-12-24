@@ -659,7 +659,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun düzeyini ücretsiz görün',
-      body: 'Matematik, İngilizce ve muhakeme alanlarında uyarlanabilir değerlendirme: standart puan ve yüzdelik, kayıt gerekmez. Sorular İngilizcedir; İngilizce eğitim alan veya iki dilli çocuklar için uygundur.',
+      body: 'Matematik, Türkçe ve muhakeme alanlarında uyarlanabilir değerlendirme: standart puan ve yüzdelik, kayıt gerekmez. Sorular Türkçedir.',
       label: 'Değerlendirmeyi incele',
       href: '/tr/akademik-degerlendirme',
     },
@@ -685,7 +685,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun düzeyini ücretsiz görün',
-      body: 'Matematik, İngilizce ve muhakeme alanlarında uyarlanabilir değerlendirme: standart puan ve yüzdelik, kayıt gerekmez. Sorular İngilizcedir; İngilizce eğitim alan veya iki dilli çocuklar için uygundur.',
+      body: 'Matematik, Türkçe ve muhakeme alanlarında uyarlanabilir değerlendirme: standart puan ve yüzdelik, kayıt gerekmez. Sorular Türkçedir.',
       label: 'Değerlendirmeyi incele',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1602,7 +1602,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun okuma düzeyini tam olarak görün',
-      body: 'Eduentry\'nin ücretsiz adaptif değerlendirmesi sözel akıl yürütme ve okuma kavrayışını gerçek zamanlı olarak çocuğunuzun düzeyine göre uyarlar. 45 dakika. Kayıt gerekmez.',
+      body: 'Eduentry\'nin ücretsiz adaptif değerlendirmesi sözel akıl yürütme ve okuma kavrayışını gerçek zamanlı olarak çocuğunuzun düzeyine göre uyarlar. 30–45 dakika. Kayıt gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2024,7 +2024,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Çocuğumun güçlü yönlerini nasıl anlayabilirim?',
-        a: "Çocuğunuzun baskın karakter özelliklerini anlamanın en güvenilir yolu, günlük davranışları sistematik biçimde değerlendiren bir ebeveyn anketidir. Eduentry'nin ücretsiz VIA karakter güçleri testi, 6–17 yaş arası çocuklar için ebeveyn gözlemine dayalı 24 kişilik özelliğini ölçer ve yapay zeka destekli kişisel gelişim raporu oluşturur. Çocuğunuzun katılımına gerek yoktur; test yaklaşık 5–10 dakika sürer.",
+        a: "Çocuğunuzun baskın karakter özelliklerini anlamanın en güvenilir yolu, günlük davranışları sistematik biçimde değerlendiren bir ebeveyn anketidir. Eduentry'nin ücretsiz VIA karakter güçleri testi, 6–17 yaş arası çocuklar için ebeveyn gözlemine dayalı 24 kişilik özelliğini ölçer ve yapay zeka destekli kişisel gelişim raporu oluşturur. Çocuğunuzun katılımına gerek yoktur; test yaklaşık 5 dakika sürer.",
       },
       {
         q: '6–17 yaş çocuklar için Türkçe ücretsiz karakter ve kişilik testi var mı?',
@@ -2032,12 +2032,12 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'VIA karakter güçleri testi nedir, nasıl çalışır?',
-        a: "VIA (Values in Action) karakter güçleri testi, pozitif psikolog Martin Seligman ve Christopher Peterson tarafından geliştirilen, 24 karakter özelliğini 6 erdem kategorisinde ölçen bilimsel temelli bir değerlendirmedir. Altı erdem: Bilgelik, Cesaret, İnsanlık, Adalet, Ölçülülük ve Aşkınlık. Her özellik gözlemlenebilir davranışlara dayanır; IQ veya kişilik tipini değil, geliştirilmeye açık güçlü yönleri ölçer. Eduentry'nin çocuk versiyonu ebeveyn gözlem formatında uygulanır; yaklaşık 5–15 dakika sürer.",
+        a: "VIA (Values in Action) karakter güçleri testi, pozitif psikolog Martin Seligman ve Christopher Peterson tarafından geliştirilen, 24 karakter özelliğini 6 erdem kategorisinde ölçen bilimsel temelli bir değerlendirmedir. Altı erdem: Bilgelik, Cesaret, İnsanlık, Adalet, Ölçülülük ve Aşkınlık. Her özellik gözlemlenebilir davranışlara dayanır; IQ veya kişilik tipini değil, geliştirilmeye açık güçlü yönleri ölçer. Eduentry'nin çocuk versiyonu ebeveyn gözlem formatında uygulanır; yaklaşık 5 dakika sürer.",
       },
     ],
     cta: {
       heading: "Çocuğunuzun kişilik özelliklerini keşfedin — ücretsiz",
-      body: "6–20 yaş için ücretsiz VIA destekli kişilik değerlendirmesi. Çocuğunuzun İmza Güçlerini, Gelişim Sütunlarını ve kişiselleştirilmiş gelişim aktivitelerini 15 dakika içinde belirler.",
+      body: "6–20 yaş için ücretsiz VIA destekli kişilik değerlendirmesi. Çocuğunuzun İmza Güçlerini, Gelişim Sütunlarını ve kişiselleştirilmiş gelişim aktivitelerini yaklaşık 5 dakikada belirler.",
       label: 'Ücretsiz kişilik değerlendirmesini başlat',
       href: '/tr/kisilik-degerlendirmesi',
     },
@@ -2186,7 +2186,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Henüz değerlendirmeyi yapmadınız mı?',
-      body: 'VIA destekli kişilik değerlendirmesi — 6–20 yaş, 5 dakika, hesap gerekmez. 5 İmza Güç, 3 Gelişim Alanı ve yapay zeka aktiviteleri.',
+      body: 'VIA destekli kişilik değerlendirmesi — 6–20 yaş, 5 dakika, hesap gerekmez. 3 İmza Güç, 2 Gelişim Alanı ve yapay zeka aktiviteleri.',
       label: 'Ücretsiz kişilik değerlendirmesini başlat',
       href: '/tr/kisilik-degerlendirmesi',
     },
@@ -2211,7 +2211,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'WISC-V randevusundan önce çocuğunuzun nerede durduğunu görün',
-      body: 'Sorular İngilizcedir; İngilizce eğitim alan veya iki dilli çocuklar için uygundur. Eduentry\'nin ücretsiz akademik değerlendirmesi sözel, sayısal ve akıl yürütme becerilerini uluslararası akran grubuyla karşılaştırır. Tam bir psikoeğitimsel değerlendirme talep etmeden önce çocuğunuzun profilini anlayın.',
+      body: 'Sorular Türkçedir. Eduentry\'nin ücretsiz akademik değerlendirmesi sözel, sayısal ve akıl yürütme becerilerini uluslararası akran grubuyla karşılaştırır. Tam bir psikoeğitimsel değerlendirme talep etmeden önce çocuğunuzun profilini anlayın.',
       label: 'Ücretsiz akademik değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2282,7 +2282,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       { q: 'Çocuğuma yer bulmak için profesyonel ağımı nasıl kullanabilirim?', a: 'Bir ebeveynden tanıdıkları bir meslektaşa yapılan doğrudan, profesyonel bir mesaj, çevrimiçi bir forma yapılan öğrenci soğuk başvurusundan dramatik biçimde daha yüksek dönüşüm sağlar. Mesaj kısa olmalı: çocuğunuzun sınıfı, ilgi alanları ve somut bir istek (belirli bir ayda bir haftalık iş deneyimi).' },
       { q: 'İyi bir yerleştirmeyi kötüsünden nasıl ayırt edebilirim?', a: 'Herhangi bir potansiyel ev sahibi işverene sorulacak en önemli soru: "Çocuğum hafta boyunca gerçekte ne üretecek veya teslim edecek?" Cevap belirsizse, yerleştirme geliştirici olmaktan çok gözlemsel olacak demektir.' },
     ],
-    cta: { heading: 'Yerleştirmeden önce çocuğunuzun nerede durduğunu öğrenin', body: 'Ücretsiz uyarlanabilir değerlendirme, Sözel Muhakeme, Matematik ve Sözel Olmayan Muhakeme\'de doğrulanmış bir puan verir. 35 dakika sürer. Hesap gerekmez.', label: 'Ücretsiz değerlendirmeyi başlat', href: '/academic-assessment' },
+    cta: { heading: 'Yerleştirmeden önce çocuğunuzun nerede durduğunu öğrenin', body: 'Ücretsiz uyarlanabilir değerlendirme, Sözel Muhakeme, Matematik ve Sözel Olmayan Muhakeme\'de doğrulanmış bir puan verir. 30–45 dakika sürer. Hesap gerekmez.', label: 'Ücretsiz değerlendirmeyi başlat', href: '/academic-assessment' },
   },
   {
     slug: 'kisilik-testi-vs-yetenek-testi',
@@ -2329,7 +2329,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     faqs: [
       {
         q: 'Çocuğumun sınıf düzeyinde olup olmadığını nasıl öğrenirim?',
-        a: 'En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir. Okulunuz NWEA MAP Growth kullanıyorsa en son Aile Raporu\'nu isteyin — RIT puanı, ulusal yüzdelik dilim ve sınıf düzeyi karşılaştırmasını gösterir. Bağımsız bir kontrol istiyorsanız Eduentry, Matematik, İngilizce, Sözel Muhakeme ve Sözel Olmayan Muhakeme\'de anlık standartlaştırılmış puan veren ücretsiz 25–35 dakikalık uyarlanabilir bir değerlendirme sunar. Okul notları tek başına güvenilir değildir — bir çocuk A alırken ulusal 50. yüzdelik dilimin altında olabilir.',
+        a: 'En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir. Okulunuz NWEA MAP Growth kullanıyorsa en son Aile Raporu\'nu isteyin — RIT puanı, ulusal yüzdelik dilim ve sınıf düzeyi karşılaştırmasını gösterir. Bağımsız bir kontrol istiyorsanız Eduentry, Matematik, İngilizce, Sözel Muhakeme ve Sözel Olmayan Muhakeme\'de anlık standartlaştırılmış puan veren ücretsiz 30–45 dakikalık uyarlanabilir bir değerlendirme sunar. Okul notları tek başına güvenilir değildir — bir çocuk A alırken ulusal 50. yüzdelik dilimin altında olabilir.',
       },
       {
         q: 'Sınıf düzeyi için hangi MAP RIT puanı gerekir?',
@@ -2346,7 +2346,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun tam olarak nerede durduğunu öğrenin — ulusal ve küresel düzeyde',
-      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi çocuğunuzu Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme\'de uluslararası bir akran grubuyla karşılaştırır. 25–35 dakika. Anında standartlaştırılmış puan ve yüzdelik dilim. Hesap gerekmez.',
+      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi çocuğunuzu Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme\'de uluslararası bir akran grubuyla karşılaştırır. 30–45 dakika. Anında standartlaştırılmış puan ve yüzdelik dilim. Hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2378,7 +2378,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun küresel sıralamadaki yerini öğrenin — sadece ABD\'de değil',
-      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi çocuğunuzu uluslararası bir akran grubuyla karşılaştırır — PISA, İngiltere Ulusal Müfredatı ve IB standartlarına göre kalibre edilmiştir. 25–35 dakika. Hesap gerekmez.',
+      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi çocuğunuzu uluslararası bir akran grubuyla karşılaştırır — PISA, İngiltere Ulusal Müfredatı ve IB standartlarına göre kalibre edilmiştir. 30–45 dakika. Hesap gerekmez.',
       label: 'Küresel kıyaslamayı başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2396,7 +2396,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     faqs: [
       {
         q: 'Çocuklar için en iyi ücretsiz çevrimiçi akademik değerlendirme hangisidir?',
-        a: 'Güçlü bir ücretsiz değerlendirme en az dört alanı (Matematik, İngilizce, Sözel Muhakeme, Sözel Olmayan Muhakeme) kapsar, IRT uyarlanabilir test kullanır ve ulusal ya da uluslararası normlara dayalı bir referans grubuna göre standartlaştırılmış puan bildirir. Eduentry, 6–20 yaş için tüm dört alanda ücretsiz uyarlanabilir değerlendirme sunar; uluslararası yüzdelik dilim verir, 25–35 dakika sürer ve hesap gerektirmez.',
+        a: 'Güçlü bir ücretsiz değerlendirme en az dört alanı (Matematik, İngilizce, Sözel Muhakeme, Sözel Olmayan Muhakeme) kapsar, IRT uyarlanabilir test kullanır ve ulusal ya da uluslararası normlara dayalı bir referans grubuna göre standartlaştırılmış puan bildirir. Eduentry, 6–17 yaş için tüm dört alanda ücretsiz uyarlanabilir değerlendirme sunar; uluslararası yüzdelik dilim verir, 30–45 dakika sürer ve hesap gerektirmez.',
       },
       {
         q: 'Ücretsiz bir çevrimiçi değerlendirme resmi bir değerlendirmenin yerini tutabilir mi?',
@@ -2413,7 +2413,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Ücretsiz uyarlanabilir akademik değerlendirme — dört alan, 25 dakika, anlık sonuçlar',
-      body: 'Eduentry, İngilizce, Matematik, Sözel Muhakeme ve Sözel Olmayan Muhakeme\'de IRT uyarlanabilir test kullanır. 6–20 yaş. Standartlaştırılmış puan (ortalama 100, SD 15) ve uluslararası yüzdelik dilim. Hesap, satın alma, kayıt gerekmez.',
+      body: 'Eduentry, İngilizce, Matematik, Sözel Muhakeme ve Sözel Olmayan Muhakeme\'de IRT uyarlanabilir test kullanır. 6–17 yaş. Standartlaştırılmış puan (ortalama 100, SD 15) ve uluslararası yüzdelik dilim. Hesap, satın alma, kayıt gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2444,12 +2444,12 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Çocuklar için ücretsiz çevrimiçi sözel ve sözel olmayan muhakeme testi var mı?',
-        a: 'Eduentry, Matematik ve İngilizce\'nin yanı sıra hem Sözel Muhakeme hem de Sözel Olmayan Muhakeme içeren ücretsiz uyarlanabilir değerlendirme sunar. 6–20 yaşı kapsar, 25–35 dakika sürer, uluslararası yüzdelik dilimleriyle standartlaştırılmış puanlar (ortalama 100, SD 15) üretir ve kayıt gerektirmez. Sorular İngilizcedir. Sözel ve sözel olmayan bileşenler ayrı ayrı puanlandırılır.',
+        a: 'Eduentry, Matematik ve İngilizce\'nin yanı sıra hem Sözel Muhakeme hem de Sözel Olmayan Muhakeme içeren ücretsiz uyarlanabilir değerlendirme sunar. 6–17 yaşı kapsar, 30–45 dakika sürer, uluslararası yüzdelik dilimleriyle standartlaştırılmış puanlar (ortalama 100, SD 15) üretir ve kayıt gerektirmez. Sorular Türkçedir; İngilizce sürümü de vardır. Sözel ve sözel olmayan bileşenler ayrı ayrı puanlandırılır.',
       },
     ],
     cta: {
       heading: 'Sözel ve sözel olmayan muhakemeyi ücretsiz test edin — 25 dakika, uluslararası yüzdelik dilim',
-      body: 'Eduentry\'nin uyarlanabilir değerlendirmesi tüm dört alanı kapsar: İngilizce, Matematik, Sözel Muhakeme ve Sözel Olmayan Muhakeme. 6–20 yaş. Hesap gerekmez. Sorular İngilizcedir; İngilizce eğitim alan veya iki dilli çocuklar için uygundur.',
+      body: 'Eduentry\'nin uyarlanabilir değerlendirmesi tüm dört alanı kapsar: Türkçe, Matematik, Sözel Muhakeme ve Sözel Olmayan Muhakeme. 6–17 yaş. Hesap gerekmez. Sorular Türkçedir.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2484,7 +2484,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Akademik başarı + muhakeme — ikisi birden, tek ücretsiz değerlendirmede',
-      body: 'Eduentry\'nin uyarlanabilir değerlendirmesi Sözel ve Sözel Olmayan Muhakeme\'nin yanı sıra Matematik ve İngilizce\'yi (başarı) kapsar — çocuğunuzun akademik profilinin tam resmini sunar. Ücretsiz, 25–35 dakika, 6–20 yaş. Hesap gerekmez.',
+      body: 'Eduentry\'nin uyarlanabilir değerlendirmesi Sözel ve Sözel Olmayan Muhakeme\'nin yanı sıra Matematik ve İngilizce\'yi (başarı) kapsar — çocuğunuzun akademik profilinin tam resmini sunar. Ücretsiz, 30–45 dakika, 6–17 yaş. Hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2520,7 +2520,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: '9 yaşındaki çocuğunuzun tam olarak nerede durduğunu öğrenin — ulusal ve uluslararası düzeyde',
-      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme\'de standartlaştırılmış puanlar verir — uluslararası yüzdelik dilimle birlikte. 25–35 dakika. Hesap gerekmez. 6–20 yaş.',
+      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme\'de standartlaştırılmış puanlar verir — uluslararası yüzdelik dilimle birlikte. 30–45 dakika. Hesap gerekmez. 6–17 yaş.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },

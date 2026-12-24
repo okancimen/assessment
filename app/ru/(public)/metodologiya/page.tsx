@@ -327,11 +327,11 @@ export default function MetodologiyaPage() {
           <ul className="space-y-3 mb-4">
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">Топ 5 сильных сторон</strong> — черты с наивысшими баллами, представляющие естественные области превосходства ребёнка.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">Топ 3 сильных сторон</strong> — черты с наивысшими баллами, представляющие естественные области превосходства ребёнка.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">3 области роста</strong> — черты с наибольшим потенциалом развития, представленные конструктивно, без акцента на дефицитах.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">2 области роста</strong> — черты с наибольшим потенциалом развития, представленные конструктивно, без акцента на дефицитах.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />

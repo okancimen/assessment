@@ -1388,7 +1388,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Cómo puedo entender las fortalezas de mi hijo?',
-        a: 'La forma más fiable de descubrir las fortalezas dominantes y el potencial de tu hijo es una encuesta de evaluación parental sistemática. El test gratuito de fortalezas de carácter VIA de Eduentry mide 24 rasgos de personalidad para niños de 6 a 17 años a partir de la observación del padre o la madre, y genera un informe de desarrollo personalizado con IA. No se requiere la participación del niño; el test dura unos 5–10 minutos.',
+        a: 'La forma más fiable de descubrir las fortalezas dominantes y el potencial de tu hijo es una encuesta de evaluación parental sistemática. El test gratuito de fortalezas de carácter VIA de Eduentry mide 24 rasgos de personalidad para niños de 6 a 17 años a partir de la observación del padre o la madre, y genera un informe de desarrollo personalizado con IA. No se requiere la participación del niño; el test dura unos 5 minutos.',
       },
       {
         q: '¿Existe un test de personalidad infantil gratuito en español para niños de 6 a 17 años?',
@@ -1397,7 +1397,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Descubre las fortalezas de carácter de tu hijo — gratis',
-      body: 'Evaluación de personalidad gratuita basada en VIA para edades de 6 a 20 años. Identifica las Fortalezas Insignia, los Pilares de Crecimiento y actividades de desarrollo personalizadas en menos de 15 minutos.',
+      body: 'Evaluación de personalidad gratuita basada en VIA para edades de 6 a 20 años. Identifica las Fortalezas Insignia, los Pilares de Crecimiento y actividades de desarrollo personalizadas en unos 5 minutos.',
       label: 'Iniciar evaluación de personalidad gratuita',
       href: '/es/evaluacion-de-personalidad',
     },
@@ -1408,7 +1408,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     title: '¿Qué es una Evaluación de Personalidad Infantil? Guía del Test VIA de Fortalezas de Carácter',
     shortTitle: 'Test de Personalidad Gratis para Niños: 24 Rasgos VIA',
     description: 'Test de personalidad gratuito para niños de 6–20 años: qué es el VIA, cómo funciona, las 24 fortalezas de carácter en 6 virtudes, niveles por edad y cómo usar los resultados.',
-    tldr: 'Según Eduentry, la evaluación de personalidad gratuita basada en VIA (6–20 años) se completa en menos de 5 minutos, identifica las 5 Fortalezas Insignia y 3 Áreas de Crecimiento de tu hijo, y genera actividades de desarrollo personalizadas con IA. Sin cuenta necesaria.',
+    tldr: 'Según Eduentry, la evaluación de personalidad gratuita basada en VIA (6–20 años) se completa en unos 5 minutos, identifica las 3 Fortalezas Insignia y 2 Áreas de Crecimiento de tu hijo, y genera actividades de desarrollo personalizadas con IA. Sin cuenta necesaria.',
     date: '2026-10-23',
     dateModified: '2026-10-23',
     readTime: '9 min de lectura',
@@ -1416,7 +1416,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     faqs: [
       {
         q: '¿Es gratuita la evaluación de personalidad infantil?',
-        a: 'Sí. La evaluación completa es gratuita. Solo introduces la edad de tu hijo y respondes las preguntas de observación (~5 minutos). El informe instantáneo muestra las 3 principales Fortalezas Insignia. Crear una cuenta gratuita desbloquea el perfil completo de 24 rasgos, las 3 Áreas de Crecimiento y las actividades generadas por IA.',
+        a: 'Sí. La evaluación completa es gratuita. Solo introduces la edad de tu hijo y respondes las preguntas de observación (~5 minutos). El informe instantáneo muestra las 3 principales Fortalezas Insignia. Crear una cuenta gratuita desbloquea el perfil completo de los rasgos medidos a su edad, las 2 Áreas de Crecimiento y las actividades generadas por IA.',
       },
       {
         q: '¿Para qué edades es adecuada la evaluación VIA?',
@@ -1425,7 +1425,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Descubre las Fortalezas Insignia de tu hijo — gratis',
-      body: 'Evaluación de personalidad VIA para 6–20 años. 5 Fortalezas Insignia, 3 Áreas de Crecimiento y actividades personalizadas con IA en menos de 5 minutos. Sin cuenta.',
+      body: 'Evaluación de personalidad VIA para 6–20 años. 3 Fortalezas Insignia, 2 Áreas de Crecimiento y actividades personalizadas con IA en unos 5 minutos. Sin cuenta.',
       label: 'Iniciar evaluación de personalidad gratuita',
       href: '/es/evaluacion-de-personalidad',
     },
@@ -1453,7 +1453,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Obtén el informe de fortalezas de carácter de tu hijo — gratis',
-      body: 'Evaluación de personalidad VIA para 6–20 años. 5 Fortalezas Insignia, 3 Áreas de Crecimiento y actividades con IA. Unos 5 minutos, sin cuenta.',
+      body: 'Evaluación de personalidad VIA para 6–20 años. 3 Fortalezas Insignia, 2 Áreas de Crecimiento y actividades con IA. Unos 5 minutos, sin cuenta.',
       label: 'Iniciar evaluación de personalidad gratuita',
       href: '/es/evaluacion-de-personalidad',
     },
@@ -1534,7 +1534,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       { q: '¿Cómo puedo usar mi red profesional para ayudar a mi hijo?', a: 'Un mensaje directo de un padre a un colega que conoce personalmente tiene una tasa de conversión mucho mayor que una solicitud en frío de un estudiante. El mensaje debe ser breve: el curso de tu hijo, sus intereses específicos y una solicitud concreta (una semana en determinado mes).' },
       { q: '¿Qué distingue una buena práctica de una mala?', a: 'La pregunta más importante para cualquier empleador potencial es: "¿Qué producirá o entregará mi hijo durante la semana?" Si la respuesta es vaga, la colocación será probablemente observacional en lugar de formativa.' },
     ],
-    cta: { heading: 'Descubre dónde está tu hijo antes de la práctica', body: 'Una evaluación adaptativa gratuita da a tu hijo una puntuación verificada en Razonamiento Verbal, Matemáticas y Razonamiento No Verbal. 35 minutos. Sin cuenta necesaria.', label: 'Iniciar evaluación gratuita', href: '/academic-assessment' },
+    cta: { heading: 'Descubre dónde está tu hijo antes de la práctica', body: 'Una evaluación adaptativa gratuita da a tu hijo una puntuación verificada en Razonamiento Verbal, Matemáticas y Razonamiento No Verbal. 30–45 minutos. Sin cuenta necesaria.', label: 'Iniciar evaluación gratuita', href: '/academic-assessment' },
   },
   {
     slug: 'test-personalidad-vs-test-aptitud',

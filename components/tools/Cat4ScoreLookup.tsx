@@ -89,7 +89,7 @@ export default function Cat4ScoreLookup() {
         <div className="rounded-2xl bg-indigo-600 p-5 flex flex-col sm:flex-row items-center gap-4 justify-between">
           <div>
             <p className="text-white font-bold text-sm mb-0.5">Find out what your child needs to work on</p>
-            <p className="text-indigo-200 text-xs leading-relaxed">Free adaptive assessment · Verbal, Quantitative & Non-Verbal Reasoning · results in ~10 min</p>
+            <p className="text-indigo-200 text-xs leading-relaxed">Free adaptive assessment · Verbal, Quantitative & Non-Verbal Reasoning · first score in ~10 min</p>
           </div>
           <Link
             href="/academic-assessment"

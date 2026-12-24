@@ -137,7 +137,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Değerlendirmeyi tamamlamak ne kadar sürer?',
-      a: 'Tam değerlendirme dört derste 60 sorudan oluşur ve genellikle 40–60 dakika sürer. Çocuklar gerektiğinde ara verip sonra devam edebilir. Tüm sorular gönderildiğinde rapor otomatik olarak oluşturulur ve sonuçlar genellikle 90 dakika içinde hazır olur.',
+      a: 'Tam değerlendirme dört derste 60 sorudan oluşur ve genellikle 30–45 dakika sürer. Çocuklar gerektiğinde ara verip sonra devam edebilir. Tüm sorular gönderildiğinde rapor otomatik olarak oluşturulur ve sonuçlar genellikle birkaç dakika içinde hazır olur.',
     },
     {
       q: 'Değerlendirme gerçekten ücretsiz mi?',

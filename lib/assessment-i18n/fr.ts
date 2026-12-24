@@ -26,7 +26,7 @@ const fr: AssessmentStrings = {
 
   start: {
     title: 'Prêt à commencer ?',
-    promise: '15 questions, environ 8 minutes, puis votre premier score.',
+    promise: '15 questions, environ 10 minutes, puis votre premier score.',
     cta: 'C’est parti →',
     preparing: 'Préparation de la première question…',
     resumeTitle: 'Bon retour',
@@ -178,7 +178,7 @@ const fr: AssessmentStrings = {
     title: 'Évaluation de {name}',
     subtitle: '{age} ans · Difficulté adaptative',
     how: 'Comment ça marche',
-    howBullets: ['**~8 min par matière** : un résultat après chacune, le rapport complet à la fin', 'Les questions **s’adaptent à chaque réponse** : ni trop difficiles, ni trop faciles', 'La progression est **enregistrée automatiquement** : reprenez quand vous voulez, sur n’importe quel appareil', '**Un score après chaque matière** ; le rapport complet s’ouvre à la fin'],
+    howBullets: ['**~10 min par matière** : un résultat après chacune, le rapport complet à la fin', 'Les questions **s’adaptent à chaque réponse** : ni trop difficiles, ni trop faciles', 'La progression est **enregistrée automatiquement** : reprenez quand vous voulez, sur n’importe quel appareil', '**Un score après chaque matière** ; le rapport complet s’ouvre à la fin'],
     subjects: 'Matières évaluées',
     start: 'Commencer : première question →',
   },

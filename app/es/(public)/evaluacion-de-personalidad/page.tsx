@@ -250,8 +250,8 @@ export default function EvaluacionDePersonalidadPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-10 text-center">Lo que obtienes</h2>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              { icon: '🎯', title: 'Top 5 Fortalezas Firma', desc: 'Las áreas donde tu hijo brilla naturalmente.' },
-              { icon: '🌱', title: 'Bottom 3 Pilares de Crecimiento', desc: 'Perspectivas suaves sobre sus puntos ciegos o debilidades actuales.' },
+              { icon: '🎯', title: 'Top 3 Fortalezas Firma', desc: 'Las áreas donde tu hijo brilla naturalmente.' },
+              { icon: '🌱', title: '2 Áreas de Crecimiento', desc: 'Perspectivas suaves sobre sus puntos ciegos o debilidades actuales.' },
               { icon: '🤖', title: 'Kit de herramientas IA accionable', desc: 'Ejercicios reales y personalizados que puedes practicar en casa para ayudarlos a prosperar.' },
             ].map((item) => (
               <div key={item.title} className="bg-[#f5f5f7] rounded-3xl border border-[#d2d2d7] p-6 sm:p-8">

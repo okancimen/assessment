@@ -133,7 +133,7 @@ export default function ElevenPlusSasChecker() {
         <div className="rounded-2xl bg-indigo-600 p-5 flex flex-col sm:flex-row items-center gap-4 justify-between">
           <div>
             <p className="text-white font-bold text-sm mb-0.5">Measure your child&apos;s 11+ readiness</p>
-            <p className="text-indigo-200 text-xs leading-relaxed">Free adaptive assessment · Verbal Reasoning, Non-Verbal Reasoning & Maths · ~10 min</p>
+            <p className="text-indigo-200 text-xs leading-relaxed">Free adaptive assessment · Verbal Reasoning, Non-Verbal Reasoning & Maths · first score in ~10 min</p>
           </div>
           <Link
             href="/academic-assessment"

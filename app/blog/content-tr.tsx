@@ -352,10 +352,10 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
               {[
                 ['Ne ölçer?', 'Karakter özellikleri', 'Akademik ve akıl yürütme becerileri'],
                 ['Kim yanıtlar?', 'Ebeveyn', 'Çocuk'],
-                ['Soruların dili', 'Türkçe', 'İngilizce'],
+                ['Soruların dili', 'Türkçe', 'Türkçe (İngilizce sürümü de var)'],
                 ['Sonuç', 'Öne çıkan güçler ve gelişim alanları', 'Alan bazında standart puan ve yüzdelik'],
-                ['Kimler için?', 'Tüm aileler', 'İngilizce eğitim alan veya iki dilli çocuklar'],
-                ['Yaş', '6–20', '6–20'],
+                ['Kimler için?', 'Tüm aileler', '6–17 yaş arası çocuklar'],
+                ['Yaş', '6–20', '6–17'],
               ].map(([row, a, b]) => (
                 <tr key={row} className="even:bg-gray-50">
                   <td className="border border-gray-200 px-4 py-2 font-medium text-gray-700">{row}</td>
@@ -472,7 +472,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Muhakeme becerilerini ücretsiz ölçün</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">İngilizce, Matematik, Sözel ve Sözel Olmayan Muhakeme. 25–35 dakika, kayıt gerekmez. Sorular İngilizcedir; İngilizce eğitim alan veya iki dilli çocuklar için uygundur.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Türkçe, Matematik, Sözel ve Sözel Olmayan Muhakeme. 30–45 dakika, kayıt gerekmez. Sorular Türkçedir.</p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="reasoning_post_cta_tr" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Değerlendirmeyi başlat →
@@ -3317,11 +3317,11 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <p className="text-gray-700 leading-relaxed mb-4">
           PISA bireysel puan vermez, dolayısıyla hiçbir ticari test çocuğunuzun “resmî PISA puanını” söyleyemez. Bunun yerine çocuğunuzu yaşıtlarıyla karşılaştıran standart bir değerlendirme kullanabilirsiniz. Eduentry&apos;nin ücretsiz{' '}
           <Link href="/tr/akademik-degerlendirme" className="text-indigo-600 hover:underline">akademik değerlendirmesi</Link>{' '}
-          6–20 yaş için dört alanda standart puan (ortalama 100) ve yüzdelik verir; kayıt gerekmez.
+          6–17 yaş için dört alanda standart puan (ortalama 100) ve yüzdelik verir; kayıt gerekmez.
         </p>
         <Callout color="amber">
-          <strong>Sorular İngilizcedir.</strong> Akademik değerlendirme, İngilizce eğitim alan veya iki dilli çocuklar içindir. Çocuğunuzun İngilizcesi yeterli değilse, soruları Türkçe olan ve ebeveynin yanıtladığı{' '}
-          <Link href="/tr/kisilik-degerlendirmesi" className="text-indigo-600 hover:underline">kişilik değerlendirmesiyle</Link> başlayın.
+          <strong>Sorular Türkçedir.</strong> İngilizce eğitim alan çocuklar testi İngilizce de çözebilir. Çocuğunuzun karakter güçlerini merak ediyorsanız, soruları ebeveynin yanıtladığı{' '}
+          <Link href="/tr/kisilik-degerlendirmesi" className="text-indigo-600 hover:underline">kişilik değerlendirmesine</Link> de bakabilirsiniz.
         </Callout>
       </section>
 
@@ -7264,7 +7264,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           İnsanları sabit kategorilere ayıran kişilik tipolojisi sistemlerinin aksine, VIA güçleri tüm insanlarda değişen derecelerde bulunur ve — son derece önemli bir şekilde — kasıtlı gelişime yanıt verir. 9 yaşında azim puanı düşük olan bir çocuk, önceden belirlenmiş bir yolda değildir. Bu puan bir başlangıç noktasıdır; bir karar değil.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          <Link href="/tr/kisilik-degerlendirmesi" className="text-indigo-600 hover:underline font-medium">Eduentry&apos;nin ücretsiz çocuk kişilik testi</Link>, ebeveyn değerlendirmeli yapısıyla 6–17 yaş arası çocukların tüm 24 kişilik özelliğini ölçer. Dört gelişim kademesine göre kalibre edilmiş bu online test; çocuğunuzun potansiyelini keşfetmek için İmza Güçleri profilini (en yüksek 5 özellik), Gelişim Sütunlarını (en düşük 3) ve yapay zeka destekli çocuk gelişim raporunu 15 dakika içinde sunar. Tamamen ücretsizdir.
+          <Link href="/tr/kisilik-degerlendirmesi" className="text-indigo-600 hover:underline font-medium">Eduentry&apos;nin ücretsiz çocuk kişilik testi</Link>, ebeveyn değerlendirmeli yapısıyla 6–20 yaş arası çocukların, yaşa göre 12 ile 24 arasında karakter özelliğini ölçer. Dört gelişim kademesine göre kalibre edilmiş bu online test; çocuğunuzun potansiyelini keşfetmek için İmza Güçleri profilini (en yüksek 3 özellik), Gelişim Sütunlarını (en düşük 2) ve yapay zeka destekli çocuk gelişim raporunu yaklaşık 5 dakikada sunar. Tamamen ücretsizdir.
         </p>
       </section>
 
@@ -8153,7 +8153,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <p className="font-bold text-white text-lg mb-1">Çocuğunuz ulusal kıyaslamada nerede duruyor?</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
             Ücretsiz uyarlanabilir değerlendirmemiz Matematik, İngilizce, Sözel ve Sözel Olmayan
-            Muhakeme&apos;yi kapsar. 25–35 dakika. Anında uluslararası yüzdelik dilim. Hesap gerekmez.
+            Muhakeme&apos;yi kapsar. 30–45 dakika. Anında uluslararası yüzdelik dilim. Hesap gerekmez.
           </p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="grade_level_tr_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
@@ -8333,7 +8333,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <p className="font-bold text-white text-lg mb-1">Çocuğunuz küresel ölçekte nerede duruyor?</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
             Ücretsiz değerlendirmemiz PISA, İngiltere Ulusal Müfredatı ve IB standartlarına göre
-            kalibre edilmiştir. 25–35 dakika. Hesap gerekmez.
+            kalibre edilmiştir. 30–45 dakika. Hesap gerekmez.
           </p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="map_global_tr_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
@@ -8487,7 +8487,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Dört alanda IRT uyarlanabilir değerlendirme — ücretsiz</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
-            Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme. 6–20 yaş. Uluslararası
+            Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme. 6–17 yaş. Uluslararası
             yüzdelik dilim. Hesap gerekmez.
           </p>
         </div>
@@ -8633,7 +8633,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Çocuğunuzun sözel ve sözel olmayan muhakeme profilini ücretsiz görün</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
-            Dört alan birden: Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme. 6–20 yaş.
+            Dört alan birden: Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme. 6–17 yaş.
             Ayrı ayrı puanlar ve uluslararası yüzdelik dilim.
           </p>
         </div>
@@ -8674,7 +8674,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="space-y-4">
           {[
             ['Sözel ve sözel olmayan muhakeme arasındaki temel fark nedir?', 'Sözel muhakeme dil aracılığıyla mantıksal düşünmeyi ölçer — benzetmeler, kelime ilişkileri, diziler. Sözel olmayan muhakeme dil gerektirmeksizin şekil ve örüntülerle soyut düşünmeyi ölçer. İkisi farklı bilişsel süreçleri yansıtır.'],
-            ['Ücretsiz sözel/sözel olmayan muhakeme testi var mı?', 'Eduentry, hem Sözel hem Sözel Olmayan Muhakeme içeren dört alanlı ücretsiz uyarlanabilir değerlendirme sunar. 6–20 yaş, 25–35 dakika, hesap gerekmez, ayrı ayrı puanlar verir.'],
+            ['Ücretsiz sözel/sözel olmayan muhakeme testi var mı?', 'Eduentry, hem Sözel hem Sözel Olmayan Muhakeme içeren dört alanlı ücretsiz uyarlanabilir değerlendirme sunar. 6–17 yaş, 30–45 dakika, hesap gerekmez, ayrı ayrı puanlar verir.'],
             ['Sözel olmayan muhakeme dil bariyeri olan çocuklar için adil midir?', 'Evet — sözel olmayan muhakeme testleri okuma gerektirmez. Bu nedenle ikinci dili İngilizce olan ya da yeni bir ülkeye göç etmiş çocuklar için en kültür bağımsız alan olarak kabul edilir.'],
           ].map(([q, a]) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -8779,7 +8779,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <p className="font-bold text-white text-lg mb-1">Başarı + muhakeme: tam profil, ücretsiz</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
             Matematik ve İngilizce (başarı) + Sözel ve Sözel Olmayan Muhakeme tek oturumda.
-            6–20 yaş. Hesap gerekmez. 25–35 dakika.
+            6–17 yaş. Hesap gerekmez. 30–45 dakika.
           </p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="cogat_vs_achievement_tr_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
@@ -8935,7 +8935,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <p className="font-bold text-white text-lg mb-1">9 yaşındaki çocuğunuz tam olarak nerede duruyor?</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
             Ücretsiz uyarlanabilir değerlendirmemiz Matematik, İngilizce, Sözel ve Sözel Olmayan
-            Muhakeme&apos;yi kapsar. Uluslararası yüzdelik dilim. Hesap gerekmez. 25–35 dakika.
+            Muhakeme&apos;yi kapsar. Uluslararası yüzdelik dilim. Hesap gerekmez. 30–45 dakika.
           </p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="age9_tr_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">

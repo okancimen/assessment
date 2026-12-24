@@ -695,12 +695,12 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'Comment savoir où se situerait mon enfant au classement mondial s\'il avait passé le PISA ?',
-        a: 'Le PISA n\'évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs. Pour situer votre enfant individuellement, l\'évaluation adaptative d\'Eduentry, basée sur la même méthodologie (Théorie de Réponse à l\'Item), génère un score standardisé (moyenne 100) et un percentile ; ce n\'est pas un score PISA. Vous pouvez voir dans quel percentile mondial se situe votre enfant en mathématiques, compréhension de lecture et raisonnement, en 20-30 minutes et gratuitement.',
+        a: 'Le PISA n\'évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs. Pour situer votre enfant individuellement, l\'évaluation adaptative d\'Eduentry, basée sur la même méthodologie (Théorie de Réponse à l\'Item), génère un score standardisé (moyenne 100) et un percentile ; ce n\'est pas un score PISA. Vous pouvez voir dans quel percentile mondial se situe votre enfant en mathématiques, compréhension de lecture et raisonnement, en 30–45 minutes et gratuitement.',
       },
     ],
     cta: {
       heading: 'Découvrez où se situe votre enfant à l\'échelle mondiale — gratuitement',
-      body: 'L\'évaluation adaptative d\'Eduentry génère un score standardisé aligné sur le PISA pour les enfants de 6 à 17 ans : mathématiques, compréhension de lecture et raisonnement. 20-30 minutes, sans inscription préalable.',
+      body: 'L\'évaluation adaptative d\'Eduentry génère un score standardisé aligné sur le PISA pour les enfants de 6 à 17 ans : mathématiques, compréhension de lecture et raisonnement. 30–45 minutes, sans inscription préalable.',
       label: 'Commencer l\'évaluation gratuite',
       href: '/fr/evaluation-academique',
     },
@@ -810,7 +810,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez exactement le niveau de lecture de votre enfant',
-      body: 'L\'évaluation adaptative gratuite d\'Eduentry couvre le raisonnement verbal et la compréhension de lecture — adaptée en temps réel au niveau de votre enfant. 45 minutes. Sans inscription.',
+      body: 'L\'évaluation adaptative gratuite d\'Eduentry couvre le raisonnement verbal et la compréhension de lecture — adaptée en temps réel au niveau de votre enfant. 30–45 minutes. Sans inscription.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -1655,7 +1655,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'Comment comprendre les points forts de mon enfant ?',
-        a: 'Le moyen le plus fiable de découvrir les forces dominantes et le potentiel de votre enfant est un questionnaire d\'évaluation parentale systématique. Le test gratuit VIA des forces de caractère d\'Eduentry mesure 24 traits de personnalité pour les enfants de 6 à 17 ans à partir des observations du parent, et génère un rapport de développement personnalisé par IA. La participation de l\'enfant n\'est pas nécessaire ; le test dure environ 5 à 10 minutes.',
+        a: 'Le moyen le plus fiable de découvrir les forces dominantes et le potentiel de votre enfant est un questionnaire d\'évaluation parentale systématique. Le test gratuit VIA des forces de caractère d\'Eduentry mesure 24 traits de personnalité pour les enfants de 6 à 17 ans à partir des observations du parent, et génère un rapport de développement personnalisé par IA. La participation de l\'enfant n\'est pas nécessaire ; le test dure environ 5 minutes.',
       },
       {
         q: 'Existe-t-il un test de personnalité enfant gratuit en français pour les 6–17 ans ?',
@@ -1664,7 +1664,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez les forces de caractère de votre enfant — gratuitement',
-      body: 'Évaluation de personnalité gratuite basée sur VIA pour les 6–20 ans. Identifie les Forces Signature, les Piliers de croissance et des activités de développement personnalisées en moins de 15 minutes.',
+      body: 'Évaluation de personnalité gratuite basée sur VIA pour les 6–20 ans. Identifie les Forces Signature, les Piliers de croissance et des activités de développement personnalisées en environ 5 minutes.',
       label: 'Commencer l\'évaluation de personnalité gratuite',
       href: '/fr/evaluation-de-personnalite',
     },
@@ -1675,7 +1675,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     title: "Qu'est-ce qu'une Évaluation de Personnalité Enfant ? Le Test VIA Expliqué",
     shortTitle: 'Test de Personnalité Gratuit pour Enfants : 24 Traits VIA',
     description: "Test de personnalité gratuit pour enfants de 6–20 ans : qu'est-ce que le VIA, comment fonctionne-t-il, les 24 forces de caractère en 6 vertus, niveaux par âge et comment utiliser les résultats.",
-    tldr: "Selon Eduentry, l'évaluation de personnalité gratuite basée sur VIA (6–20 ans) se complète en moins de 5 minutes, identifie les 5 Forces Signature et 3 Domaines de croissance, et génère des activités personnalisées par IA. Aucun compte nécessaire.",
+    tldr: "Selon Eduentry, l'évaluation de personnalité gratuite basée sur VIA (6–20 ans) se complète en environ 5 minutes, identifie les 3 Forces Signature et 2 Domaines de croissance, et génère des activités personnalisées par IA. Aucun compte nécessaire.",
     date: '2026-10-23',
     dateModified: '2026-10-23',
     readTime: '9 min de lecture',
@@ -1692,7 +1692,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: "Découvrez les Forces Signature de votre enfant — gratuitement",
-      body: "Évaluation de personnalité VIA pour les 6–20 ans. 5 Forces Signature, 3 Domaines de croissance et activités par IA en moins de 5 minutes. Sans compte.",
+      body: "Évaluation de personnalité VIA pour les 6–20 ans. 3 Forces Signature, 2 Domaines de croissance et activités par IA en environ 5 minutes. Sans compte.",
       label: "Commencer l'évaluation de personnalité gratuite",
       href: '/fr/evaluation-de-personnalite',
     },
@@ -1720,7 +1720,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: "Obtenez le rapport des forces de caractère — gratuitement",
-      body: "Évaluation de personnalité VIA pour les 6–20 ans. 5 Forces Signature, 3 Domaines de croissance et activités par IA. Environ 5 minutes, sans compte.",
+      body: "Évaluation de personnalité VIA pour les 6–20 ans. 3 Forces Signature, 2 Domaines de croissance et activités par IA. Environ 5 minutes, sans compte.",
       label: "Commencer l'évaluation de personnalité gratuite",
       href: '/fr/evaluation-de-personnalite',
     },
@@ -1800,7 +1800,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       { q: 'Comment utiliser mon réseau professionnel pour aider mon enfant ?', a: 'Un message direct d\'un parent à un collègue qu\'il connaît personnellement a un taux de conversion bien supérieur à une candidature à froid. Le message doit être bref : l\'année de scolarité de votre enfant, ses intérêts spécifiques et une demande concrète (une semaine en tel mois).' },
       { q: 'Qu\'est-ce qui distingue un bon stage d\'un mauvais ?', a: 'La question la plus importante à poser à tout employeur potentiel est : "Qu\'est-ce que mon enfant produira ou livrera pendant la semaine ?" Si la réponse est vague, le stage sera probablement davantage observationnel que formateur.' },
     ],
-    cta: { heading: 'Découvre où en est ton enfant avant le stage', body: 'Une évaluation adaptive gratuite donne à votre enfant un score vérifié en Raisonnement Verbal, Mathématiques et Raisonnement Non-Verbal. 35 minutes. Sans compte nécessaire.', label: 'Démarrer l\'évaluation gratuite', href: '/academic-assessment' },
+    cta: { heading: 'Découvre où en est ton enfant avant le stage', body: 'Une évaluation adaptive gratuite donne à votre enfant un score vérifié en Raisonnement Verbal, Mathématiques et Raisonnement Non-Verbal. 30–45 minutes. Sans compte nécessaire.', label: 'Démarrer l\'évaluation gratuite', href: '/academic-assessment' },
   },
   {
     slug: 'test-personnalite-vs-test-aptitude',

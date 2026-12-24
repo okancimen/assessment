@@ -230,7 +230,7 @@ export default async function DashboardPage({ locale }: { locale?: string } = {}
                 Start {(children as Child[])[0].name}&apos;s assessment
               </p>
               <p className="text-xs mt-0.5" style={{ color: '#4F46E5' }}>
-                Free · no time pressure · results in ~10 min
+                Free · no time pressure · first score in ~10 min
               </p>
             </div>
             <Link

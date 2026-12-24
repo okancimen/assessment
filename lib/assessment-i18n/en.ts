@@ -24,7 +24,7 @@ const en: AssessmentStrings = {
 
   start: {
     title: 'Ready to start?',
-    promise: '15 questions, about 8 minutes, then your first score.',
+    promise: '15 questions, about 10 minutes, then your first score.',
     cta: "I'm ready, let's go →",
     preparing: 'Preparing first question…',
     resumeTitle: 'Welcome back',
@@ -254,7 +254,7 @@ const en: AssessmentStrings = {
     subtitle: 'Age {age} · Adaptive difficulty',
     how: 'How it works',
     howBullets: [
-      '**~8 min per subject** — see a result after each one, full report at the end',
+      '**~10 min per subject** — see a result after each one, full report at the end',
       "Questions **adapt to each answer**, so it's never too hard or too easy",
       'Progress **saves automatically** — pause and pick up anytime, on any device',
       'See a **score after each subject** — your full report unlocks when you finish',

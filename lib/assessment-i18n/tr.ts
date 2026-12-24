@@ -26,7 +26,7 @@ const tr: AssessmentStrings = {
 
   start: {
     title: 'Başlamaya hazır mısınız?',
-    promise: '15 soru, yaklaşık 8 dakika, ardından ilk puanınız.',
+    promise: '15 soru, yaklaşık 10 dakika, ardından ilk puanınız.',
     cta: 'Hazırım, başlayalım →',
     preparing: 'İlk soru hazırlanıyor…',
     resumeTitle: 'Tekrar hoş geldiniz',
@@ -178,7 +178,7 @@ const tr: AssessmentStrings = {
     title: '{name}: Değerlendirme',
     subtitle: '{age} yaş · Uyarlanır zorluk',
     how: 'Nasıl işler?',
-    howBullets: ['**Ders başına ~8 dk**: her dersten sonra bir sonuç, sonunda tam rapor', 'Sorular **her yanıta göre uyarlanır**; ne çok zor ne çok kolay', 'İlerleme **otomatik kaydedilir**; ara verip dilediğiniz cihazdan devam edin', '**Her dersten sonra bir puan** görün; bitirdiğinizde tam rapor açılır'],
+    howBullets: ['**Ders başına ~10 dk**: her dersten sonra bir sonuç, sonunda tam rapor', 'Sorular **her yanıta göre uyarlanır**; ne çok zor ne çok kolay', 'İlerleme **otomatik kaydedilir**; ara verip dilediğiniz cihazdan devam edin', '**Her dersten sonra bir puan** görün; bitirdiğinizde tam rapor açılır'],
     subjects: 'Kapsanan dersler',
     start: 'Başla: ilk soru →',
   },

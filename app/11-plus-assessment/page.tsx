@@ -80,7 +80,7 @@ const FAQ_SCHEMA = {
       name: 'What does Eduentry\'s 11+ assessment include?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Eduentry\'s 11+ assessment covers all four subjects: Verbal Reasoning (analogies, word codes, sequences, classifications), Non-Verbal Reasoning (pattern completion, matrix puzzles, spatial rotation), English (comprehension, grammar, spelling, punctuation), and Mathematics (arithmetic, fractions, algebra, geometry). Each subject uses 15 adaptive questions powered by Item Response Theory (IRT). The assessment takes approximately 40–60 minutes and produces an instant standardised score (mean 100, SD 15) for each subject, plus a percentile ranking.',
+        text: 'Eduentry\'s 11+ assessment covers all four subjects: Verbal Reasoning (analogies, word codes, sequences, classifications), Non-Verbal Reasoning (pattern completion, matrix puzzles, spatial rotation), English (comprehension, grammar, spelling, punctuation), and Mathematics (arithmetic, fractions, algebra, geometry). Each subject uses 15 adaptive questions powered by Item Response Theory (IRT). The assessment takes approximately 30–45 minutes and produces an instant standardised score (mean 100, SD 15) for each subject, plus a percentile ranking.',
       },
     },
     {
@@ -228,7 +228,7 @@ export default function ElevenPlusAssessmentPage() {
             <span className="hidden sm:inline">·</span>
             <span>15 adaptive questions per subject</span>
             <span className="hidden sm:inline">·</span>
-            <span>Under 60 minutes</span>
+            <span>About 30–45 minutes</span>
             <span className="hidden sm:inline">·</span>
             <span>Instant SAS score</span>
           </div>
@@ -389,7 +389,7 @@ export default function ElevenPlusAssessmentPage() {
                   ['Difficulty', 'Fixed for all children', 'Adapts in real time (IRT)'],
                   ['National context', 'None', 'UK percentile rank'],
                   ['Subjects covered', '1 or 2 subjects', 'VR, NVR, English, Maths'],
-                  ['Time required', '45–90 min', '~40–60 min total'],
+                  ['Time required', '45–90 min', '~30–45 min total'],
                   ['Cost', 'Free to £15/month', 'Always free'],
                 ].map(([feature, generic, ours]) => (
                   <tr key={feature} className="hover:bg-gray-50/50">

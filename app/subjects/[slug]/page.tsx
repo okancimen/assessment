@@ -8,30 +8,39 @@ import CtaLink from '@/components/ui/CtaLink'
 import { SUBJECTS, type Slug } from '../data'
 import { BLOG_POSTS } from '@/app/blog/posts'
 
+const LIMITS_FAQ = {
+  q: 'What can this test not tell me?',
+  a: 'It is a practice benchmark, not an official exam. The score is an estimate and is not based on a national sample of children. It is not an IQ test, it cannot diagnose a learning difference, and it does not replace a school report or a real entrance exam.',
+}
+
 const SUBJECT_FAQS: Record<string, Array<{ q: string; a: string }>> = {
   english: [
     { q: 'Is the English assessment free?', a: 'Yes, completely free for all families — no subscriptions, hidden charges, or premium tiers. Every family receives the full adaptive assessment and standardised score report at no cost.' },
     { q: 'What English skills does the assessment cover?', a: 'The assessment covers reading comprehension, grammar, spelling, punctuation, and vocabulary. Questions are adaptively calibrated to your child\'s age and level using Item Response Theory.' },
-    { q: 'How long does the English assessment take?', a: 'The English section contains 15 adaptive questions with a 30-minute total section time limit (2 minutes per question). Most children complete the section in 20–25 minutes.' },
+    { q: 'How long does the English assessment take?', a: 'The English section contains 15 adaptive questions and usually takes about 10 minutes. There is no time limit, and your child can pause and continue later.' },
     { q: 'What score will my child receive?', a: 'Your child receives a standardised score with a mean of 100 and standard deviation of 15 — the same scale used by NFER, GL Assessment, and CAT4. A score of 115 places your child in the top 16%; 130 in the top 2%.' },
+    LIMITS_FAQ,
   ],
   maths: [
     { q: 'Is the Maths assessment free?', a: 'Yes, completely free for all families. Every family receives the full adaptive Maths assessment and standardised score report at no cost.' },
     { q: 'What maths topics does the assessment cover?', a: 'The assessment covers number operations, algebra, geometry, fractions and percentages, and data handling. Questions span KS1 to GCSE level and are adaptively calibrated to your child\'s age and current ability.' },
-    { q: 'How long does the Maths assessment take?', a: 'The Maths section contains 15 adaptive questions with a 30-minute total section time limit. Most children complete it in 20–25 minutes.' },
-    { q: 'How does the Maths score relate to the 11+?', a: 'Eduentry\'s standardised score (mean 100, SD 15) is directly comparable to GL Assessment SAS scores used in the 11+. A score of 111+ is broadly equivalent to the selective register threshold in most 11+ areas.' },
+    { q: 'How long does the Maths assessment take?', a: 'The Maths section contains 15 adaptive questions and usually takes about 10 minutes. There is no time limit, and your child can pause and continue later.' },
+    { q: 'How does the Maths score relate to the 11+?', a: 'Eduentry\'s standardised score (mean 100, SD 15) uses the same scale as 11+ scores, but it is an estimate and not an official 11+ result. Each area sets its own pass mark, so check the figure for the schools you are applying to.' },
+    LIMITS_FAQ,
   ],
   'verbal-reasoning': [
     { q: 'Is the Verbal Reasoning assessment free?', a: 'Yes, completely free. The full adaptive test and standardised score report with topic-level breakdown are included at no cost.' },
     { q: 'Is verbal reasoning the same as English?', a: 'No. Verbal reasoning tests logical thinking using words — not reading comprehension or writing. Questions involve analogies, word codes, sequencing, and classification. Strong English helps, but verbal reasoning requires separate practice.' },
-    { q: 'How long does the Verbal Reasoning assessment take?', a: 'The Verbal Reasoning section contains 15 adaptive questions with a 30-minute total section time limit. Most children complete it in 20–25 minutes.' },
+    { q: 'How long does the Verbal Reasoning assessment take?', a: 'The Verbal Reasoning section contains 15 adaptive questions and usually takes about 10 minutes. There is no time limit, and your child can pause and continue later.' },
     { q: 'Can verbal reasoning be improved with practice?', a: 'Yes — verbal reasoning is highly practice-responsive. The question types are finite (analogies, codes, classification, sequences, logic), and systematic practice produces genuine improvement. Wide reading to build vocabulary provides the strongest foundation.' },
+    LIMITS_FAQ,
   ],
   'non-verbal-reasoning': [
     { q: 'Is the Non-Verbal Reasoning assessment free?', a: 'Yes, completely free for all families. The full adaptive test and standardised score report are included at no cost.' },
     { q: 'What is non-verbal reasoning and why does it matter?', a: 'Non-verbal reasoning tests pattern recognition and abstract thinking using shapes — no reading required. It is included in most 11+ exams, the CAT4, and gifted identification tests because it measures cognitive ability independently of language background, making it fair for multilingual children.' },
-    { q: 'How long does the Non-Verbal Reasoning assessment take?', a: 'The Non-Verbal Reasoning section contains 15 adaptive questions with a 30-minute total section time limit. Most children complete it in 15–25 minutes.' },
+    { q: 'How long does the Non-Verbal Reasoning assessment take?', a: 'The Non-Verbal Reasoning section contains 15 adaptive questions and usually takes about 10 minutes. There is no time limit, and your child can pause and continue later.' },
     { q: 'Which exams test non-verbal reasoning?', a: 'Non-verbal reasoning appears in GL Assessment 11+ papers, the CEM 11+, CAT4, ISEB Common Pre-Test, and US gifted tests including the NNAT and CogAT Nonverbal battery. It is also a significant component of independent school entrance exams.' },
+    LIMITS_FAQ,
   ],
 }
 
@@ -377,7 +386,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
         {/* CTA */}
         <section className="text-center bg-indigo-600 rounded-2xl p-12 text-white">
           <h2 className="text-3xl font-bold mb-4">Try the free {subject.headline} assessment</h2>
-          <p className="text-indigo-100 mb-8">Takes 5–8 minutes per subject. Instant standardised score and percentile ranking.</p>
+          <p className="text-indigo-100 mb-8">Takes about 10 minutes per subject. Instant standardised score and percentile ranking.</p>
           <CtaLink href="/academic-assessment" label="subject_detail_cta" className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-indigo-50 transition-colors text-lg">
             Start free assessment
           </CtaLink>

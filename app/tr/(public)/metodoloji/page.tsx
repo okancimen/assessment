@@ -329,7 +329,7 @@ export default function MetodolojiPage() {
           <ul className="space-y-3 mb-4">
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">En Güçlü 5 Yön</strong> — çocuğun en yüksek puan aldığı özellikler; doğal mükemmellik alanları ve üzerine inşa edilecek temel.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">En Güçlü 3 Yön</strong> — çocuğun en yüksek puan aldığı özellikler; doğal mükemmellik alanları ve üzerine inşa edilecek temel.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />

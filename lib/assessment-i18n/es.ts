@@ -26,7 +26,7 @@ const es: AssessmentStrings = {
 
   start: {
     title: '¿Todo listo para empezar?',
-    promise: '15 preguntas, unos 8 minutos y tu primera puntuación.',
+    promise: '15 preguntas, unos 10 minutos y tu primera puntuación.',
     cta: '¡Vamos allá! →',
     preparing: 'Preparando la primera pregunta…',
     resumeTitle: 'Qué bueno verte de nuevo',
@@ -178,7 +178,7 @@ const es: AssessmentStrings = {
     title: 'Evaluación de {name}',
     subtitle: '{age} años · Dificultad adaptativa',
     how: 'Cómo funciona',
-    howBullets: ['**~8 min por materia**: un resultado después de cada una y el informe completo al final', 'Las preguntas **se adaptan a cada respuesta**: ni demasiado difíciles ni demasiado fáciles', 'El progreso **se guarda automáticamente**: continúa cuando quieras, en cualquier dispositivo', '**Una puntuación después de cada materia**; el informe completo se abre al terminar'],
+    howBullets: ['**~10 min por materia**: un resultado después de cada una y el informe completo al final', 'Las preguntas **se adaptan a cada respuesta**: ni demasiado difíciles ni demasiado fáciles', 'El progreso **se guarda automáticamente**: continúa cuando quieras, en cualquier dispositivo', '**Una puntuación después de cada materia**; el informe completo se abre al terminar'],
     subjects: 'Materias incluidas',
     start: 'Empezar: primera pregunta →',
   },

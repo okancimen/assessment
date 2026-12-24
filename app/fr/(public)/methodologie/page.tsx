@@ -330,11 +330,11 @@ export default function MethodologiePage() {
           <ul className="space-y-3 mb-4">
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">Top 5 des forces signature</strong> — les traits où l&apos;enfant obtient les meilleurs scores, représentant ses domaines d&apos;excellence naturels.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">Top 3 des forces signature</strong> — les traits où l&apos;enfant obtient les meilleurs scores, représentant ses domaines d&apos;excellence naturels.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">3 axes de développement</strong> — les traits avec le plus de potentiel de développement, présentés avec bienveillance plutôt que comme des déficits.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">2 axes de développement</strong> — les traits avec le plus de potentiel de développement, présentés avec bienveillance plutôt que comme des déficits.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />

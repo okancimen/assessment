@@ -234,7 +234,7 @@ export default function NweaRitCalculatorPage() {
             <h2 className="text-base font-bold text-[#1d1d1f]">See how your child compares internationally</h2>
             <p className="text-sm text-[#6e6e73] mt-1">
               A free adaptive benchmark across English, Maths, Verbal &amp; Non-Verbal Reasoning — standardised
-              score and percentile in about 45 minutes. No account needed.
+              score and percentile in about 30–45 minutes. No account needed.
             </p>
           </div>
           <Link href="/academic-assessment" className="shrink-0 bg-[#4F46E5] hover:bg-indigo-700 text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors text-center">

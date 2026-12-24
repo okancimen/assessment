@@ -4158,14 +4158,14 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           A diferencia de los sistemas de tipología de personalidad que clasifican a las personas en categorías fijas, las fortalezas VIA están presentes en distintos grados en todas las personas — y, fundamentalmente, responden al desarrollo deliberado. Un niño con poca perseverancia a los 9 años no está en una trayectoria predeterminada. Esa puntuación es un punto de partida, no una sentencia.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          El <Link href="/es/evaluacion-de-personalidad" className="text-indigo-600 hover:underline font-medium">test de personalidad infantil gratuito de Eduentry</Link> mide los 24 rasgos de carácter en niños de 6 a 17 años mediante observación parental, calibrado para cuatro niveles de edad. Genera un perfil de Fortalezas Insignia (las 5 más altas), Pilares de Crecimiento y actividades de desarrollo personalizadas con un informe de desarrollo impulsado por IA. Tarda menos de 15 minutos y es completamente gratuito.
+          El <Link href="/es/evaluacion-de-personalidad" className="text-indigo-600 hover:underline font-medium">test de personalidad infantil gratuito de Eduentry</Link> mide entre 12 y 24 rasgos de carácter (según la edad) de los 6 a los 20 años mediante observación parental, calibrado para cuatro niveles de edad. Genera un perfil de Fortalezas Insignia (las 5 más altas), Pilares de Crecimiento y actividades de desarrollo personalizadas con un informe de desarrollo impulsado por IA. Tarda unos 5 minutos y es completamente gratuito.
         </p>
       </section>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
         <div className="flex-1">
           <p className="font-semibold text-gray-900 mb-1">Descubre las fortalezas de carácter de tu hijo — gratis</p>
-          <p className="text-sm text-gray-600">Evaluación de personalidad basada en VIA para edades de 6 a 20 años. Identifica Fortalezas Insignia, Pilares de Crecimiento y actividades personalizadas en menos de 15 minutos.</p>
+          <p className="text-sm text-gray-600">Evaluación de personalidad basada en VIA para edades de 6 a 20 años. Identifica Fortalezas Insignia, Pilares de Crecimiento y actividades personalizadas en unos 5 minutos.</p>
         </div>
         <Link href="/es/evaluacion-de-personalidad" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
           Iniciar evaluación gratuita

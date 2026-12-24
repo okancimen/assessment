@@ -323,11 +323,11 @@ export default function ManhajiyyaPage() {
           <ul className="space-y-3 mb-4">
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">أعلى 5 قوى مميزة</strong> — السمات التي يحصل فيها الطفل على أعلى الدرجات، وتمثّل مجالات التميز الطبيعي لديه.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">أعلى 3 قوى مميزة</strong> — السمات التي يحصل فيها الطفل على أعلى الدرجات، وتمثّل مجالات التميز الطبيعي لديه.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">3 مجالات للنمو</strong> — السمات ذات أعلى إمكانية للتطوير، مُقدَّمة برفق دون تصوير سلبي.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">مجالان للنمو</strong> — السمات ذات أعلى إمكانية للتطوير، مُقدَّمة برفق دون تصوير سلبي.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />

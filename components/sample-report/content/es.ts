@@ -137,7 +137,7 @@ const content: SampleReportContent = {
     },
     {
       q: '¿Cuánto se tarda en completar la evaluación?',
-      a: 'La evaluación completa consta de 60 preguntas en cuatro materias y suele durar entre 40 y 60 minutos. Los niños pueden hacer una pausa y continuar más tarde. El informe se genera automáticamente al enviar todas las preguntas y los resultados suelen estar listos en 90 minutos.',
+      a: 'La evaluación completa consta de 60 preguntas en cuatro materias y suele durar entre 30 y 45 minutos. Los niños pueden hacer una pausa y continuar más tarde. El informe se genera automáticamente al enviar todas las preguntas y los resultados suelen estar listos en unos minutos.',
     },
     {
       q: '¿La evaluación es realmente gratuita?',

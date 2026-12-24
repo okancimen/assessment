@@ -13,7 +13,7 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: 'Free Character Strengths Test for Children | Eduentry' },
   description:
-    "Free character strengths test for ages 6–20. You answer, your child doesn't sit a test. See 5 top strengths and 3 growth areas in about 5 minutes.",
+    "Free character strengths test for ages 6–20. You answer, your child doesn't sit a test. See the top 3 strengths in about 5 minutes, free.",
   keywords: [
     'child personality assessment',
     'VIA character strengths test',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     siteName: 'Eduentry',
     title: 'Free Character Strengths Test for Children — 24 VIA Traits, Ages 6–20 | Eduentry',
     description:
-      'Free character strengths test for children aged 6–20. You rate — your child doesn\'t sit a test. Top 5 Signature Strengths, 3 Growth Areas, AI-personalised report in 5 minutes.',
+      'Free character strengths test for children aged 6–20. You rate — your child doesn\'t sit a test. Top 3 Signature Strengths, 2 Growth Areas, AI-personalised report in 5 minutes.',
     locale: 'en_GB',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Child Personality Assessment — Eduentry' }],
   },
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Free Character Strengths Test for Children — 24 VIA Traits, Ages 6–20 | Eduentry',
     description:
-      'Free character strengths test for children aged 6–20. You rate — your child doesn\'t sit a test. Top 5 Signature Strengths, 3 Growth Areas, AI-personalised report in 5 minutes.',
+      'Free character strengths test for children aged 6–20. You rate — your child doesn\'t sit a test. Top 3 Signature Strengths, 2 Growth Areas, AI-personalised report in 5 minutes.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -101,7 +101,7 @@ const PAGE_SCHEMA = {
   '@id': `${BASE_URL}/personality-assessment#webpage`,
   url: `${BASE_URL}/personality-assessment`,
   name: 'Free Character Strengths Test for Children — 24 VIA Traits, Ages 6–20 | Eduentry',
-  description: "Free character strengths test for children aged 6–20. Identifies top 5 Signature Strengths, 3 Growth Areas, and AI-personalised development activities.",
+  description: "Free character strengths test for children aged 6–20. Identifies top 3 Signature Strengths, 2 Growth Areas, and AI-personalised development activities.",
   inLanguage: 'en',
   isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
@@ -114,7 +114,7 @@ const APP_SCHEMA = {
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Web',
   url: `${BASE_URL}/personality-assessment`,
-  description: 'Free VIA-backed character strengths personality assessment for children aged 6–20. Parent-rated survey (~5 min). Identifies top 5 Signature Strengths, 3 Growth Areas, and AI-generated development activities.',
+  description: 'Free VIA-backed character strengths personality assessment for children aged 6–20. Parent-rated survey (~5 min). Identifies top 3 Signature Strengths, 2 Growth Areas, and AI-generated development activities.',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', availability: 'https://schema.org/InStock' },
   audience: { '@type': 'EducationalAudience', educationalRole: 'parent' },
   provider: { '@id': `${BASE_URL}/#organization` },
@@ -124,16 +124,16 @@ const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
   name: 'How to Take the Eduentry Child Personality Assessment',
-  description: 'Free VIA-backed character strengths test for children aged 6–20. Takes under 5 minutes.',
+  description: 'Free VIA-backed character strengths test for children aged 6–20. Takes about 5 minutes.',
   totalTime: 'PT5M',
   supply: [],
   tool: [],
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Enter your child\'s age', text: 'Go to /personality-assessment and enter your child\'s age to load the right question set for their developmental bracket.' },
-    { '@type': 'HowToStep', position: 2, name: 'Rate trait statements', text: 'As a parent, rate 24 trait statements on a 5-point scale based on what you observe in your child\'s everyday behaviour. Takes around 5 minutes.' },
-    { '@type': 'HowToStep', position: 3, name: 'View Signature Strengths and Growth Areas', text: 'See your child\'s top 5 Signature Strengths and 3 Growth Areas instantly — no account required.' },
+    { '@type': 'HowToStep', position: 2, name: 'Rate trait statements', text: 'As a parent, rate 24 to 48 trait statements (depending on age) on a 5-point scale based on what you observe in your child\'s everyday behaviour. Takes around 5 minutes.' },
+    { '@type': 'HowToStep', position: 3, name: 'View the top Signature Strengths', text: 'See your child\'s top 3 Signature Strengths instantly, no account required. A free account adds the 2 Growth Areas.' },
     { '@type': 'HowToStep', position: 4, name: 'Read AI-generated development activities', text: 'Each Signature Strength comes with AI-personalised development activities tailored to your child\'s age and strength profile.' },
-    { '@type': 'HowToStep', position: 5, name: 'Create a free account to unlock the full profile', text: 'Register to access the complete 24-strength profile, save results, and track changes over time.' },
+    { '@type': 'HowToStep', position: 5, name: 'Create a free account to unlock the full profile', text: 'Register to access the complete profile of every strength measured at that age, save results, and track changes over time.' },
   ],
 }
 
@@ -382,12 +382,12 @@ export default async function PersonalityAssessmentPage({
             {[
               {
                 icon: '🎯',
-                title: 'Top 5 Signature Strengths',
+                title: 'Top 3 Signature Strengths',
                 desc: 'The areas where your child naturally shines.',
               },
               {
                 icon: '🌱',
-                title: 'Bottom 3 Growth Pillars',
+                title: '2 Growth Areas (free account)',
                 desc: 'Gentle insights into their blind spots or current weaknesses.',
               },
               {

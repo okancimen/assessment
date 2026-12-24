@@ -112,7 +112,7 @@ const SCIENCE_POINTS = [
   },
   {
     title: 'International benchmark scale',
-    body: 'Mean 100, SD 15 — the same scale used by GL Assessment, NFER, and most UK standardised tests. A score of 115 means your child is in the top 16% internationally.',
+    body: 'Mean 100, SD 15 — the same scale used by GL Assessment, NFER, and most UK standardised tests. On this scale, 115 is where the top 16% begins. Eduentry scores are estimates and are not based on a national sample.',
   },
 ]
 
@@ -127,11 +127,15 @@ const FAQS = [
   },
   {
     q: 'Is the assessment free?',
-    a: 'Yes, completely free. Registration is required but there is no fee, subscription, or hidden cost. Upon test completion, an instant four-domain cognitive profile report is generated.',
+    a: 'Yes, completely free. There is no fee or subscription, and you can start without an account. A free account unlocks the full report.',
   },
   {
     q: 'How long does the test take?',
-    a: 'Around 10 minutes per subject — your child sees a score after each one. The full report unlocks after all four subjects (~40 min total). The adaptive format makes fewer but more accurate measurements than standard multiple-choice tests, and the test can be saved and resumed across multiple sessions.',
+    a: 'Around 10 minutes per subject — your child sees a score after each one. The full report unlocks after all four subjects (30–45 minutes in total). The adaptive format makes fewer but more accurate measurements than standard multiple-choice tests, and the test can be saved and resumed across multiple sessions.',
+  },
+  {
+    q: 'What can this assessment not tell me?',
+    a: 'It is a practice benchmark, not an official exam or an IQ test. It cannot diagnose a learning difference, and it does not replace a school report. Scores are estimates and are not based on a national sample of children. If you are worried about your child, speak to their school or a psychologist.',
   },
   {
     q: 'What age group is it suitable for?',

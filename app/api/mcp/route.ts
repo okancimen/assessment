@@ -620,7 +620,7 @@ const TOOLS = [
   },
   {
     name: 'get_personality_results',
-    description: 'Retrieve the full results after completion: top 5 strengths, 3 growth areas, and AI-generated summary. If aiSummary is null the report is still generating — wait a few seconds and retry.',
+    description: 'Retrieve the full results after completion: top 3 strengths, 2 growth areas, and AI-generated summary. If aiSummary is null the report is still generating — wait a few seconds and retry.',
     inputSchema: {
       type: 'object',
       properties: {

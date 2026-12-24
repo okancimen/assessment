@@ -41,7 +41,7 @@ export default function SampleReportPage() {
           <div className="lg:grid lg:grid-cols-[1fr_auto] lg:gap-10 lg:items-end mb-8">
             <div>
               <p className="text-sm text-indigo-600 font-semibold mb-2">Eduentry — free adaptive assessment for ages 6–17</p>
-              <h1 className="text-2xl font-bold text-gray-900 mb-3">This is the report your child gets — from a free, 45-minute online assessment</h1>
+              <h1 className="text-2xl font-bold text-gray-900 mb-3">This is the report your child gets — from a free online assessment of about 30–45 minutes</h1>
               <p className="text-gray-500 leading-relaxed max-w-xl">
                 Eduentry measures English, Maths, Verbal Reasoning, and Non-Verbal Reasoning, then produces a standardised score benchmarked against international peers. Below is a sample — Alex is fictional, but the format and depth are exactly what you receive after the real test.
               </p>

@@ -7,7 +7,7 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: 'تقييم أكاديمي مجاني للأطفال | Eduentry' },
   description:
-    'قيّم مستوى طفلك الأكاديمي في اللغة العربية والرياضيات والاستدلال اللفظي وغير اللفظي. أعمار 6–20. بدون تسجيل. نتائج فورية.',
+    'قيّم مستوى طفلك الأكاديمي في اللغة العربية والرياضيات والاستدلال اللفظي وغير اللفظي. أعمار 6–17. بدون تسجيل. نتائج فورية.',
   keywords: [
     'تقييم أكاديمي أطفال',
     'اختبار أكاديمي مجاني للأطفال',
@@ -39,14 +39,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/ar/taqyim-acadimi`,
     siteName: 'Eduentry',
     title: 'تقييم أكاديمي مجاني للأطفال | ذكاء اصطناعي — Eduentry',
-    description: 'قيّم مستوى طفلك الأكاديمي في 4 مواد. أعمار 6–20. بدون تسجيل.',
+    description: 'قيّم مستوى طفلك الأكاديمي في 4 مواد. أعمار 6–17. بدون تسجيل.',
     locale: 'ar_SA',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'تقييم أكاديمي للأطفال — Eduentry' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'تقييم أكاديمي مجاني للأطفال | ذكاء اصطناعي — Eduentry',
-    description: 'قيّم مستوى طفلك الأكاديمي في 4 مواد. أعمار 6–20. بدون تسجيل.',
+    description: 'قيّم مستوى طفلك الأكاديمي في 4 مواد. أعمار 6–17. بدون تسجيل.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -66,11 +66,15 @@ const FAQS = [
   },
   {
     q: 'كم من الوقت يستغرق التقييم؟',
-    a: 'يتضمن كل موضوع 15 سؤالاً، أي 60 سؤالاً في المجموع. يُكمل معظم الأطفال التقييم في 25–35 دقيقة.',
+    a: 'يتضمن كل موضوع 15 سؤالاً، أي 60 سؤالاً في المجموع. يُكمل معظم الأطفال التقييم في 30–45 دقيقة.',
   },
   {
     q: 'هل أحتاج إلى إنشاء حساب للبدء؟',
     a: 'لا. ابدأ فوراً باسم طفلك وعمره فقط. بعد التقييم ستظهر لك درجة ملخصة. أنشئ حساباً مجانياً لفتح التحليل الكامل وتوصيات الذكاء الاصطناعي.',
+  },
+  {
+    q: "هل هذا اختبار رسمي؟ وما الذي لا يستطيع إخباري به؟",
+    a: "لا. هذا تقييم استرشادي وليس اختباراً رسمياً. تُعرض الدرجات على مقياس متوسطه 100، لكنها تقديرية ولا تستند إلى عينة وطنية من الأطفال. وهو ليس اختبار ذكاء، ولا يمكنه تشخيص صعوبات مثل عسر القراءة أو اضطراب فرط الحركة ونقص الانتباه، ولا يغني عن التقرير المدرسي أو اختبار القبول الرسمي. إذا كان لديك قلق بشأن طفلك فتحدث إلى مدرسته أو إلى أخصائي نفسي.",
   },
 ]
 
@@ -80,7 +84,7 @@ export default function ArTaqyimAcadimiPage() {
       <section className="bg-gradient-to-b from-[#eef2ff] to-white pt-20 pb-16 px-6 text-center">
         <div className="max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 rounded-full px-4 py-1.5 mb-6">
-            <span className="text-xs font-semibold text-indigo-700 tracking-wider">ذكاء اصطناعي تكيفي · 4 مواد · 6–20 سنة</span>
+            <span className="text-xs font-semibold text-indigo-700 tracking-wider">ذكاء اصطناعي تكيفي · 4 مواد · 6–17 سنة</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#1d1d1f] leading-tight mb-4">
             اعرف المستوى الأكاديمي<br />

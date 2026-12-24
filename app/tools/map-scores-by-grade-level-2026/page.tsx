@@ -248,7 +248,7 @@ export default function MapGradeLevelPage() {
           <div>
             <p className="text-white font-bold text-lg mb-1">MAP shows where your child stands — this shows why</p>
             <p className="text-indigo-200 text-sm leading-relaxed">
-              Adaptive assessment across English, Maths, Verbal & Non-Verbal Reasoning. Free, no account needed, results in ~10 min.
+              Adaptive assessment across English, Maths, Verbal & Non-Verbal Reasoning. Free, no account needed, first score in ~10 min.
             </p>
           </div>
           <CtaLink

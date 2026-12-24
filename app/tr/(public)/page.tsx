@@ -662,8 +662,8 @@ export default function TurkishHomePage() {
               <p className="text-xs font-semibold text-[#D97706] uppercase tracking-widest mb-3">Rapor neler içerir</p>
               <ul className="space-y-2">
                 {[
-                  'En güçlü 5 karakter özelliği ve ayrıntılı açıklamaları',
-                  'Gelişim alanları — en fazla potansiyel taşıyan 5 özellik',
+                  'En güçlü 3 karakter özelliği ve ayrıntılı açıklamaları',
+                  'Gelişim alanları — en fazla potansiyel taşıyan 2 özellik',
                   'Her güç için yapay zeka destekli kişiselleştirilmiş aktiviteler',
                   'Tüm 6 kategoride erdem profili',
                   'Zaman içindeki değişimi izlemek için karşılaştırma temeli',
@@ -729,8 +729,8 @@ export default function TurkishHomePage() {
               <p className="text-[10px] text-[#D97706] font-semibold uppercase tracking-wider mb-5">Kişilik Değerlendirmesi</p>
               <ul className="space-y-3">
                 {[
-                  'En güçlü 5 güçlü karakter özelliği',
-                  'Gelişim alanları — en fazla potansiyel taşıyan 5 özellik',
+                  'En güçlü 3 güçlü karakter özelliği',
+                  'Gelişim alanları — en fazla potansiyel taşıyan 2 özellik',
                   'Yapay zeka destekli kişiselleştirilmiş gelişim aktiviteleri',
                   'Tüm 6 kategoride erdem profili',
                   'VIA Kişilik Özellikleri çerçevesine dayalı',
@@ -852,7 +852,7 @@ export default function TurkishHomePage() {
           <div className="text-center bg-[#fffbeb] rounded-3xl border border-[#fde68a] p-10 flex flex-col items-center">
             <p className="text-[10px] text-[#D97706] font-semibold uppercase tracking-widest mb-4">Kişilik Değerlendirmesi</p>
             <h2 className="text-2xl font-bold text-[#1d1d1f] mb-3">Çocuğunuzun karakter güçlerini keşfedin.</h2>
-            <p className="text-[#92400e] text-sm mb-8">15 dakikada yapay zeka destekli VIA güçleri raporu.</p>
+            <p className="text-[#92400e] text-sm mb-8">yaklaşık 5 dakikada yapay zeka destekli VIA güçleri raporu.</p>
             <Link
               href="/tr/kisilik-degerlendirmesi"
               className="bg-[#D97706] text-white px-8 py-3.5 rounded-full text-sm font-semibold hover:bg-[#B45309] transition-colors"

@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: 'Eduentry',
     title: 'Free Child Academic Assessment | AI-Powered — Eduentry',
     description:
-      "Measure your child's academic ability across English, Maths, Verbal & Non-Verbal Reasoning. Ages 6–20. No registration needed.",
+      "Measure your child's academic ability across English, Maths, Verbal & Non-Verbal Reasoning. Ages 6–17. No registration needed.",
     locale: 'en_GB',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Child Academic Assessment — Eduentry' }],
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Free Child Academic Assessment | AI-Powered — Eduentry',
     description:
-      "Measure your child's academic ability across English, Maths, Verbal & Non-Verbal Reasoning. Ages 6–20. No registration needed.",
+      "Measure your child's academic ability across English, Maths, Verbal & Non-Verbal Reasoning. Ages 6–17. No registration needed.",
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -66,7 +66,7 @@ const FAQS = [
   },
   {
     q: 'How long does the assessment take?',
-    a: 'Each subject has 15 questions, giving 60 questions in total. Most children complete the full assessment in 25–35 minutes. You can pause between subjects and continue from where you left off.',
+    a: 'Each subject has 15 questions, giving 60 questions in total. Most children need 30–45 minutes in total, about 10 minutes per subject. There is no time limit. You can pause between subjects and continue from where you left off.',
   },
   {
     q: 'Do I need to create an account to start?',
@@ -74,7 +74,11 @@ const FAQS = [
   },
   {
     q: 'How accurate is the score?',
-    a: 'Our standardised score (mean 100, SD 15) places your child on the same scale used by many UK selective schools and educational psychologists. The adaptive algorithm typically achieves clinically reliable precision in 15 questions per subject.',
+    a: 'Each subject score comes from 15 adaptive questions, reported on a scale with an average of 100 (SD 15). Treat it as an estimate: a tired or distracted child can score lower, and the scores are not based on a national sample of children.',
+  },
+  {
+    q: 'Is this an official test, and what can it not tell me?',
+    a: 'No. It is a practice benchmark, not an official test. Scores use a scale with an average of 100, but they are estimates: they are not based on a national sample of children. It is not an IQ test, it cannot diagnose a learning difference such as dyslexia or ADHD, and it does not replace a school report or an official entrance exam. If you are worried about your child, speak to their school or a psychologist.',
   },
   {
     q: 'Can I retake the assessment?',
@@ -110,7 +114,7 @@ const APP_SCHEMA = {
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Web',
   url: `${BASE_URL}/academic-assessment`,
-  description: 'Free adaptive academic assessment for children aged 6–20 across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Standardised scores benchmarked against PISA, UK National Curriculum, and IB standards.',
+  description: 'Free adaptive academic assessment for children aged 6–17 across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Standard scores (average 100) for each subject. Not an official or diagnostic test.',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', availability: 'https://schema.org/InStock' },
   audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
   provider: { '@id': `${BASE_URL}/#organization` },
@@ -120,8 +124,8 @@ const HOWTO_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
   name: 'How to Take the Eduentry Child Academic Assessment',
-  description: 'Free adaptive academic assessment for children aged 6–20. Takes 25–35 minutes across four subjects.',
-  totalTime: 'PT35M',
+  description: 'Free adaptive academic assessment for children aged 6–17. Takes 30–45 minutes across four subjects.',
+  totalTime: 'PT45M',
   supply: [],
   tool: [],
   step: [
@@ -195,7 +199,7 @@ export default function AcademicAssessmentPage() {
       <section className="bg-gradient-to-b from-[#eef2ff] to-white pt-20 pb-16 px-6 text-center">
         <div className="max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 rounded-full px-4 py-1.5 mb-6">
-            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">Adaptive AI · 4 Subjects · Ages 6–20</span>
+            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">Adaptive AI · 4 Subjects · Ages 6–17</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#1d1d1f] leading-tight mb-4">
             Know Exactly Where Your Child<br />
@@ -205,7 +209,7 @@ export default function AcademicAssessmentPage() {
             Start with one subject — takes about 8 minutes. English, Maths, Verbal &amp; Non-Verbal Reasoning, each scored on the same standardised scale used by UK selective schools. No account needed, and your progress saves as you go.
           </p>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-[#6e6e73] mb-5">
-            {['Free · no account needed', 'Instant standardised score', 'Pause & resume anytime', 'Ages 6–20'].map((t) => (
+            {['Free · no account needed', 'Instant standardised score', 'Pause & resume anytime', 'Ages 6–17'].map((t) => (
               <span key={t} className="flex items-center gap-1">
                 <svg className="w-3 h-3 text-emerald-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7"/></svg>
                 {t}
@@ -358,7 +362,7 @@ export default function AcademicAssessmentPage() {
       <section className="py-16 px-6 bg-[#4F46E5] text-white text-center">
         <div className="max-w-2xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold mb-3">Ready to find your child&apos;s academic baseline?</h2>
-          <p className="text-indigo-200 mb-6 text-sm">Enter a name and age above — results in under 35 minutes.</p>
+          <p className="text-indigo-200 mb-6 text-sm">Enter a name and age above — first score in about 10 minutes, full report in 30–45.</p>
           <a
             href="#guest-name"
             className="inline-block bg-white text-[#4F46E5] hover:bg-indigo-50 font-bold text-base px-8 py-4 rounded-xl transition-colors"

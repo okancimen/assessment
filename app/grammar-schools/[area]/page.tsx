@@ -140,7 +140,7 @@ export default async function GrammarAreaPage({ params }: { params: Promise<{ ar
             <p className="font-semibold text-gray-900 mb-1">Is your child on track for SAS {area.targetSAS}?</p>
             <p className="text-sm text-gray-600 leading-relaxed">
               Eduentry uses the same standardised scale as {area.examBoard.split('(')[0].trim()} — mean 100, SD 15.
-              Free adaptive assessment gives a score and percentile in under 35 minutes. No account needed.
+              Free adaptive assessment gives a score and percentile in about 30–45 minutes. No account needed.
             </p>
           </div>
           <Link

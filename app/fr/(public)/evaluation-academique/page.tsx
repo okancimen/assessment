@@ -39,14 +39,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/fr/evaluation-academique`,
     siteName: 'Eduentry',
     title: "Évaluation Académique Gratuite pour Enfants — Eduentry",
-    description: "Mesurez les capacités académiques de votre enfant en 4 matières. 6–20 ans. Sans inscription.",
+    description: "Mesurez les capacités académiques de votre enfant en 4 matières. 6–17 ans. Sans inscription.",
     locale: 'fr_FR',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: "Évaluation Académique Enfant — Eduentry" }],
   },
   twitter: {
     card: 'summary_large_image',
     title: "Évaluation Académique Gratuite pour Enfants — Eduentry",
-    description: "Mesurez les capacités académiques de votre enfant en 4 matières. 6–20 ans. Sans inscription.",
+    description: "Mesurez les capacités académiques de votre enfant en 4 matières. 6–17 ans. Sans inscription.",
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -66,11 +66,15 @@ const FAQS = [
   },
   {
     q: "Combien de temps dure l'évaluation ?",
-    a: "Chaque matière comprend 15 questions, soit 60 questions au total. La plupart des enfants terminent en 25–35 minutes.",
+    a: "Chaque matière comprend 15 questions, soit 60 questions au total. La plupart des enfants terminent en 30–45 minutes.",
   },
   {
     q: "Faut-il créer un compte pour commencer ?",
     a: "Non. Commencez immédiatement avec seulement le prénom et l'âge de votre enfant. Après l'évaluation, vous verrez un score résumé. Créez un compte gratuit pour débloquer l'analyse complète et les recommandations IA.",
+  },
+  {
+    q: "Est-ce un test officiel ? Que ne dit-il pas ?",
+    a: "Non. C'est une évaluation indicative, pas un examen officiel. Les scores utilisent une échelle de moyenne 100, mais ce sont des estimations : ils ne reposent pas sur un échantillon national d'enfants. Ce n'est pas un test de QI, il ne peut pas diagnostiquer un trouble comme la dyslexie ou le TDAH, et il ne remplace ni le bulletin scolaire ni un examen d'entrée officiel. En cas d'inquiétude, parlez-en à l'école ou à un psychologue.",
   },
 ]
 
@@ -80,7 +84,7 @@ export default function FrEvaluationAcademiquePage() {
       <section className="bg-gradient-to-b from-[#eef2ff] to-white pt-20 pb-16 px-6 text-center">
         <div className="max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 rounded-full px-4 py-1.5 mb-6">
-            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">IA Adaptative · 4 Matières · 6–20 Ans</span>
+            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">IA Adaptative · 4 Matières · 6–17 Ans</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#1d1d1f] leading-tight mb-4">
             Connaissez le Vrai Niveau<br />

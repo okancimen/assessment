@@ -248,8 +248,8 @@ export default function OtsenkaLichnostiPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-10 text-center">Что вы получаете</h2>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              { icon: '🎯', title: 'Топ-5 Ключевых Сильных Сторон', desc: 'Области, где ваш ребёнок естественно блистает.' },
-              { icon: '🌱', title: 'Нижние 3 Столпа Роста', desc: 'Мягкие insights о их слепых зонах или текущих слабостях.' },
+              { icon: '🎯', title: 'Топ-3 Ключевых Сильных Сторон', desc: 'Области, где ваш ребёнок естественно блистает.' },
+              { icon: '🌱', title: '2 Зоны Роста', desc: 'Мягкие insights о их слепых зонах или текущих слабостях.' },
               { icon: '🤖', title: 'Практический Инструментарий ИИ', desc: 'Индивидуальные, реальные упражнения, которые вы можете практиковать дома, чтобы помочь им процветать.' },
             ].map((item) => (
               <div key={item.title} className="bg-[#f5f5f7] rounded-3xl border border-[#d2d2d7] p-6 sm:p-8">

@@ -4088,14 +4088,14 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Contrairement aux systèmes de typologies de personnalité qui classent les personnes dans des catégories fixes, les forces VIA sont présentes à des degrés variables chez toutes les personnes — et, surtout, elles répondent au développement délibéré. Un enfant qui manque de persévérance à 9 ans n&apos;est pas sur une trajectoire prédéterminée. Ce score est un point de départ, pas une sentence.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Le <Link href="/fr/evaluation-de-personnalite" className="text-indigo-600 hover:underline font-medium">test de personnalité enfant gratuit d&apos;Eduentry</Link> mesure les 24 traits de caractère chez les enfants de 6 à 17 ans par observation parentale, calibré pour quatre niveaux d&apos;âge. Il génère un profil de Forces Signature, des Piliers de Croissance et des activités personnalisées avec un rapport de développement alimenté par IA. Cela prend moins de 15 minutes et est entièrement gratuit.
+          Le <Link href="/fr/evaluation-de-personnalite" className="text-indigo-600 hover:underline font-medium">test de personnalité enfant gratuit d&apos;Eduentry</Link> mesure 12 à 24 traits de caractère (selon l&apos;âge) chez les 6–20 ans par observation parentale, calibré pour quatre niveaux d&apos;âge. Il génère un profil de Forces Signature, des Piliers de Croissance et des activités personnalisées avec un rapport de développement alimenté par IA. Cela prend environ 5 minutes et est entièrement gratuit.
         </p>
       </section>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
         <div className="flex-1">
           <p className="font-semibold text-gray-900 mb-1">Découvrez les forces de caractère de votre enfant — gratuitement</p>
-          <p className="text-sm text-gray-600">Évaluation de personnalité basée sur VIA pour les 6–20 ans. Identifie les Forces Signature, les Piliers de Croissance et des activités personnalisées en moins de 15 minutes.</p>
+          <p className="text-sm text-gray-600">Évaluation de personnalité basée sur VIA pour les 6–20 ans. Identifie les Forces Signature, les Piliers de Croissance et des activités personnalisées en environ 5 minutes.</p>
         </div>
         <Link href="/fr/evaluation-de-personnalite" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
           Commencer l&apos;évaluation gratuite

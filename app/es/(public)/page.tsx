@@ -643,8 +643,8 @@ export default function SpanishHomePage() {
               <p className="text-xs font-semibold text-[#D97706] uppercase tracking-widest mb-3">Qué incluye el informe</p>
               <ul className="space-y-2">
                 {[
-                  'Las 5 fortalezas de carácter más destacadas con explicaciones detalladas',
-                  'Áreas de desarrollo — los 5 rasgos con mayor potencial',
+                  'Las 3 fortalezas de carácter más destacadas con explicaciones detalladas',
+                  'Áreas de desarrollo — los 2 rasgos con mayor potencial',
                   'Actividades personalizadas con IA para cada fortaleza',
                   'Perfil de virtudes en las 6 categorías',
                   'Base de comparación para seguir el progreso a lo largo del tiempo',
@@ -710,8 +710,8 @@ export default function SpanishHomePage() {
               <p className="text-[10px] text-[#D97706] font-semibold uppercase tracking-wider mb-5">Evaluación de Personalidad</p>
               <ul className="space-y-3">
                 {[
-                  'Las 5 fortalezas de carácter más destacadas',
-                  'Áreas de desarrollo — los 5 rasgos con mayor potencial',
+                  'Las 3 fortalezas de carácter más destacadas',
+                  'Áreas de desarrollo — los 2 rasgos con mayor potencial',
                   'Actividades de desarrollo personalizadas con IA',
                   'Perfil de virtudes en las 6 categorías',
                   'Basado en el marco VIA de Fortalezas del Carácter',

@@ -759,8 +759,8 @@ export default function LandingPage() {
               <p className="text-xs font-semibold text-[#D97706] uppercase tracking-widest mb-3">What the report includes</p>
               <ul className="space-y-2">
                 {[
-                  'Top 5 signature character strengths with detailed descriptions',
-                  'Growth areas — the 5 traits with most development potential',
+                  'Top 3 signature character strengths with detailed descriptions',
+                  'Growth areas — the 2 traits with most development potential',
                   'AI-generated personalised activities for each strength',
                   'Virtue profile breakdown across all 6 categories',
                   'Comparison baseline for tracking change over time',
@@ -828,8 +828,8 @@ export default function LandingPage() {
               <p className="text-[10px] text-[#D97706] font-semibold uppercase tracking-wider mb-5">Personality Assessment</p>
               <ul className="space-y-3">
                 {[
-                  'Top 5 signature character strengths',
-                  'Growth areas — 5 traits with most development potential',
+                  'Top 3 signature character strengths',
+                  'Growth areas — 2 traits with most development potential',
                   'AI-generated personalised development activities',
                   'Virtue profile across all 6 categories',
                   'Based on the VIA Character Strengths framework',

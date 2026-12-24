@@ -225,7 +225,7 @@ export default function GlVsCemPage() {
           <h2 className="text-2xl font-bold mb-3">Test your child&rsquo;s reasoning ability now</h2>
           <p className="text-indigo-100 mb-6 text-sm leading-relaxed max-w-md mx-auto">
             Eduentry&rsquo;s adaptive assessment covers Verbal Reasoning, Non-Verbal Reasoning, English and Maths —
-            the four subjects tested in both GL and CEM 11+ papers. Get a standardised score and percentile in under 45 minutes.
+            the four subjects tested in both GL and CEM 11+ papers. Get a standardised score and percentile in about 30–45 minutes.
           </p>
           <Link href="/academic-assessment" className="inline-block bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-indigo-50 transition-colors">
             Start free 11+ practice test →

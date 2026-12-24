@@ -1342,7 +1342,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
           <p className="font-bold text-white text-lg mb-1">Every child has strengths the 11+ doesn&apos;t measure</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Curiosity, creativity, perseverance, social intelligence — these character strengths predict academic success and wellbeing regardless of selective school entry. Eduentry&apos;s free 10-minute VIA-based assessment gives your child a personalised strengths profile.</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">Curiosity, creativity, perseverance, social intelligence — these character strengths predict academic success and wellbeing regardless of selective school entry. Eduentry&apos;s free 5-minute VIA-based assessment gives your child a personalised strengths profile.</p>
         </div>
         <CtaLink href="/personality-assessment" label="grammar_school_personality_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Discover strengths →
@@ -6535,14 +6535,14 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           Unlike personality typing systems that sort people into fixed categories, VIA strengths are present to varying degrees in all people — and, crucially, responsive to deliberate development. A child who is low in perseverance at age 9 is not set on a predetermined trajectory. That score is a starting point, not a sentence.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          As the <Link href="/personality-assessment" className="text-indigo-600 hover:underline font-medium">Eduentry personality assessment</Link> puts it: academic scores only tell part of the story. The assessment identifies all 24 character strengths through a parent-rated survey calibrated to four age tiers — producing a Signature Strengths profile (top 5), Growth Pillars (bottom 3), and personalised development activities. It takes under 15 minutes and is free.
+          As the <Link href="/personality-assessment" className="text-indigo-600 hover:underline font-medium">Eduentry personality assessment</Link> puts it: academic scores only tell part of the story. The assessment measures 12 to 24 character strengths, depending on age, through a parent-rated survey calibrated to four age tiers — producing a Signature Strengths profile (top 3), Growth Areas (bottom 2), and personalised development activities. It takes about 5 minutes and is free.
         </p>
       </section>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
         <div className="flex-1">
           <p className="font-semibold text-gray-900 mb-1">Discover your child&apos;s character strengths — free</p>
-          <p className="text-sm text-gray-600">VIA-backed personality assessment for ages 6–20. Identifies Signature Strengths, Growth Pillars, and personalised development activities in under 15 minutes.</p>
+          <p className="text-sm text-gray-600">VIA-backed personality assessment for ages 6–20. Identifies Signature Strengths, Growth Pillars, and personalised development activities in about 5 minutes.</p>
         </div>
         <CtaLink href="/personality-assessment" label="character_strengths_cta_mid" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
           Start free assessment

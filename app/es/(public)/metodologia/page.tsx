@@ -330,11 +330,11 @@ export default function MetodologiaPage() {
           <ul className="space-y-3 mb-4">
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">Top 5 de fortalezas principales</strong> — los rasgos donde el niño obtiene las puntuaciones más altas, sus áreas de excelencia natural.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">Top 3 de fortalezas principales</strong> — los rasgos donde el niño obtiene las puntuaciones más altas, sus áreas de excelencia natural.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />
-              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">3 áreas de crecimiento</strong> — los rasgos con mayor potencial de desarrollo, presentados con enfoque constructivo en lugar de déficit.</span>
+              <span className="text-[#6e6e73]"><strong className="text-[#1d1d1f]">2 áreas de crecimiento</strong> — los rasgos con mayor potencial de desarrollo, presentados con enfoque constructivo en lugar de déficit.</span>
             </li>
             <li className="flex gap-3">
               <span className="w-2 h-2 rounded-full bg-[#4F46E5] mt-2 flex-shrink-0" />

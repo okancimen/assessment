@@ -248,8 +248,8 @@ export default function XinggePingguPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-10 text-center">您将获得什么</h2>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              { icon: '🎯', title: '前5大标志性优势', desc: '您的孩子天生闪耀的领域。' },
-              { icon: '🌱', title: '后3大成长支柱', desc: '对他们盲点或当前弱点的温和洞察。' },
+              { icon: '🎯', title: '前3大标志性优势', desc: '您的孩子天生闪耀的领域。' },
+              { icon: '🌱', title: '2个成长领域', desc: '对他们盲点或当前弱点的温和洞察。' },
               { icon: '🤖', title: '可操作的AI工具包', desc: '您可以在家中练习的量身定制、真实世界练习，帮助他们茁壮成长。' },
             ].map((item) => (
               <div key={item.title} className="bg-[#f5f5f7] rounded-3xl border border-[#d2d2d7] p-6 sm:p-8">

@@ -48,7 +48,7 @@ const APP_SCHEMA = {
   operatingSystem: 'Web',
   url: CANONICAL,
   description:
-    'Free VIA-backed character strengths survey for children aged 6–20. Parent-rated (5 minutes). Identifies top 5 Signature Strengths, 3 Growth Areas, and provides AI-personalised development activities. Based on the 24 universal VIA Character Strengths framework.',
+    'Free VIA-backed character strengths survey for children aged 6–20. Parent-rated (5 minutes). Identifies top 3 Signature Strengths, 2 Growth Areas, and provides AI-personalised development activities. Based on the 24 universal VIA Character Strengths framework.',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', availability: 'https://schema.org/InStock' },
   audience: { '@type': 'EducationalAudience', educationalRole: 'parent' },
   provider: { '@id': `${BASE}/#organization` },
@@ -87,7 +87,7 @@ const FAQ_SCHEMA = {
       name: 'What does the character strengths report show?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The Eduentry character strengths report shows: (1) Top 5 Signature Strengths — the traits where your child scores highest, representing their natural areas of excellence; (2) Bottom 3 Growth Areas — the traits with the most room to develop, presented constructively rather than as deficits; (3) AI-personalised development activities — specific, age-appropriate activities tailored to your child\'s unique strength profile that can be woven into daily family routines; (4) Full trait ranking — after creating a free account, you can see all 24 traits ranked from highest to lowest.',
+        text: 'The Eduentry character strengths report shows: (1) Top 3 Signature Strengths — the traits where your child scores highest, representing their natural areas of excellence; (2) Bottom 2 Growth Areas — the traits with the most room to develop, presented constructively rather than as deficits; (3) AI-personalised development activities — specific, age-appropriate activities tailored to your child\'s unique strength profile that can be woven into daily family routines; (4) Full trait ranking — after creating a free account, you can see every trait measured at their age (12 to 24) ranked from highest to lowest.',
       },
     },
     {
@@ -194,7 +194,7 @@ export default function CharacterStrengthsSurveyPage() {
             Discover your child&rsquo;s natural personality strengths using the world&rsquo;s most validated
             positive psychology framework. <strong className="text-gray-700">You rate behaviours you observe
             every day</strong> — your child doesn&rsquo;t sit a test. The result is an instant profile
-            showing their top 5 Signature Strengths, 3 Growth Areas, and AI-personalised development activities.
+            showing their top 3 Signature Strengths, 2 Growth Areas, and AI-personalised development activities.
           </p>
           <div className="mb-6">
             <AuthorByline />
@@ -300,7 +300,7 @@ export default function CharacterStrengthsSurveyPage() {
               {
                 step: '3',
                 title: 'Receive your instant character profile',
-                desc: 'Your child\'s Top 5 Signature Strengths and 3 Growth Areas appear immediately — no account required. The full 24-trait ranking and AI activities are unlocked with a free account.',
+                desc: 'Your child\'s Top 3 Signature Strengths appear immediately, no account required. The 2 Growth Areas, full trait ranking and AI activities are unlocked with a free account.',
                 color: 'bg-violet-100 text-violet-700',
               },
             ].map(({ step, title, desc, color }) => (
@@ -342,13 +342,13 @@ export default function CharacterStrengthsSurveyPage() {
             {[
               {
                 icon: '🎯',
-                title: 'Top 5 Signature Strengths',
+                title: 'Top 3 Signature Strengths',
                 desc: 'The character strengths where your child scores highest — the traits that come naturally and represent their core positive personality.',
                 accent: 'bg-violet-50 border-violet-100',
               },
               {
                 icon: '🌱',
-                title: '3 Growth Areas',
+                title: '2 Growth Areas',
                 desc: 'The traits with the most room to develop. Framed constructively — not as weaknesses, but as opportunities for growth through simple, positive parenting activities.',
                 accent: 'bg-green-50 border-green-100',
               },

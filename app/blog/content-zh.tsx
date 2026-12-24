@@ -3191,7 +3191,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           与将人划入固定类别的人格类型系统不同，VIA优势在所有人身上以不同程度存在，且——至关重要的是——能够通过有目的的培养加以发展。9岁时坚毅得分低的孩子，并不是走在一条预定的轨道上。那个分数是起点，不是判决。
         </p>
         <p className="text-gray-700 leading-relaxed">
-          <Link href="/zh/xingge-pinggu" className="text-indigo-600 hover:underline font-medium">Eduentry免费儿童性格测试</Link>通过家长观察测量6–17岁儿童的全部24项性格特质，针对四个年龄段校准。生成标志性优势档案、成长支柱和个性化发展活动，并附带AI驱动的发展报告。耗时不到15分钟，完全免费。
+          <Link href="/zh/xingge-pinggu" className="text-indigo-600 hover:underline font-medium">Eduentry免费儿童性格测试</Link>通过家长观察测量6–20岁孩子的12至24项（视年龄而定）性格特质，针对四个年龄段校准。生成标志性优势档案、成长支柱和个性化发展活动，并附带AI驱动的发展报告。耗时约5分钟，完全免费。
         </p>
       </section>
 

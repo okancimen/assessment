@@ -184,7 +184,7 @@ export default function CogAtScoreLookupPage() {
             <h2 className="text-base font-bold text-[#1d1d1f]">How does your child compare internationally?</h2>
             <p className="text-sm text-[#6e6e73] mt-1">
               Free adaptive benchmark across English, Maths, Verbal &amp; Non-Verbal Reasoning — standardised
-              score and percentile in about 45 minutes. No account needed to start.
+              score and percentile in about 30–45 minutes. No account needed to start.
             </p>
           </div>
           <Link

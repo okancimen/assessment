@@ -137,7 +137,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Combien de temps dure l\'évaluation ?',
-      a: 'L\'évaluation complète comprend 60 questions réparties sur quatre matières et dure généralement entre 40 et 60 minutes. Les enfants peuvent faire une pause et reprendre plus tard. Le rapport est généré automatiquement une fois toutes les réponses envoyées, et les résultats sont généralement prêts en 90 minutes.',
+      a: 'L\'évaluation complète comprend 60 questions réparties sur quatre matières et dure généralement entre 30 et 45 minutes. Les enfants peuvent faire une pause et reprendre plus tard. Le rapport est généré automatiquement une fois toutes les réponses envoyées, et les résultats sont généralement prêts en quelques minutes.',
     },
     {
       q: 'L\'évaluation est-elle vraiment gratuite ?',

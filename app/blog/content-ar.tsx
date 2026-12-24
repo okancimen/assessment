@@ -3400,14 +3400,14 @@ export const AR_CONTENT: Record<string, React.ReactNode> = {
           على خلاف أنظمة تصنيف الشخصية التي تُصنّف الناس في فئات ثابتة، تتوافر نقاط قوة VIA بدرجات متفاوتة لدى جميع الناس، وهي قابلة للتطوير من خلال الممارسة المقصودة. فالطفل الذي يُظهر ضعفاً في المثابرة في التاسعة من عمره ليس على مسار محدد سلفاً؛ ذلك الرقم نقطة بداية لا حكم نهائي.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          يقيس <Link href="/ar/taqyim-al-shakhsiya" className="text-indigo-600 hover:underline font-medium">اختبار الشخصية المجاني للأطفال من Eduentry</Link> الأربع والعشرين سمة شخصية للأطفال من 6 إلى 17 سنة عبر ملاحظة الوالدَين، مُعاير وفق أربع مراحل عمرية. يُولّد ملف النقاط المميزة وركائز النمو والأنشطة الشخصية مع تقرير تطوير بالذكاء الاصطناعي. يستغرق أقل من 15 دقيقة ومجاني تماماً.
+          يقيس <Link href="/ar/taqyim-al-shakhsiya" className="text-indigo-600 hover:underline font-medium">اختبار الشخصية المجاني للأطفال من Eduentry</Link> الأربع والعشرين سمة شخصية للأطفال من 6 إلى 17 سنة عبر ملاحظة الوالدَين، مُعاير وفق أربع مراحل عمرية. يُولّد ملف النقاط المميزة وركائز النمو والأنشطة الشخصية مع تقرير تطوير بالذكاء الاصطناعي. يستغرق حوالي 5 دقائق ومجاني تماماً.
         </p>
       </section>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
         <div className="flex-1">
           <p className="font-semibold text-gray-900 mb-1">اكتشف نقاط قوة شخصية طفلك — مجاناً</p>
-          <p className="text-sm text-gray-600">تقييم شخصية مبني على VIA للأعمار 6–20. يُحدّد النقاط المميزة وركائز النمو والأنشطة الشخصية في أقل من 15 دقيقة.</p>
+          <p className="text-sm text-gray-600">تقييم شخصية مبني على VIA للأعمار 6–20. يُحدّد النقاط المميزة وركائز النمو والأنشطة الشخصية في حوالي 5 دقائق.</p>
         </div>
         <Link href="/ar/taqyim-al-shakhsiya" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
           ابدأ التقييم المجاني

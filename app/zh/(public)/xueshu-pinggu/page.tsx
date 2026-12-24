@@ -7,7 +7,7 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: '免费儿童学业测评：AI自适应测试 | Eduentry' },
   description:
-    '通过语文、数学、语言推理和非语言推理四大科目全面评估孩子的学业能力。适合6–20岁。无需注册。即时出结果。',
+    '通过语文、数学、语言推理和非语言推理四大科目全面评估孩子的学业能力。适合6–17岁。无需注册。即时出结果。',
   keywords: [
     '儿童学业测评',
     '免费儿童学业测试',
@@ -39,14 +39,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/zh/xueshu-pinggu`,
     siteName: 'Eduentry',
     title: '免费儿童学业测评 | AI自适应测试 — Eduentry',
-    description: '4大科目全面评估孩子的学业能力。6–20岁。无需注册。',
+    description: '4大科目全面评估孩子的学业能力。6–17岁。无需注册。',
     locale: 'zh_CN',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: '儿童学业测评 — Eduentry' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: '免费儿童学业测评 | AI自适应测试 — Eduentry',
-    description: '4大科目全面评估孩子的学业能力。6–20岁。无需注册。',
+    description: '4大科目全面评估孩子的学业能力。6–17岁。无需注册。',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -66,11 +66,15 @@ const FAQS = [
   },
   {
     q: '测评需要多长时间？',
-    a: '每个科目15道题，共60道题。大多数孩子可在25–35分钟内完成。',
+    a: '每个科目15道题，共60道题。大多数孩子可在30–45分钟内完成。',
   },
   {
     q: '开始测评需要注册账号吗？',
     a: '不需要。只需填写孩子的姓名和年龄即可立即开始。测评结束后可查看综合分数摘要。注册免费账号可解锁完整的科目分析和AI个性化建议。',
+  },
+  {
+    q: "这是官方考试吗？它不能说明什么？",
+    a: "不是。这是一项参考性测评，并非官方考试。分数采用平均分为100的量表，但属于估算值，并非基于全国儿童样本。它不是智商测试，不能诊断阅读障碍或多动症等情况，也不能代替学校成绩或正式入学考试。如果您对孩子有所担心，请咨询学校或心理专业人士。",
   },
 ]
 
@@ -80,7 +84,7 @@ export default function ZhXueshuPingguPage() {
       <section className="bg-gradient-to-b from-[#eef2ff] to-white pt-20 pb-16 px-6 text-center">
         <div className="max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-indigo-50 border border-indigo-100 rounded-full px-4 py-1.5 mb-6">
-            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">AI自适应 · 4大科目 · 6–20岁</span>
+            <span className="text-xs font-semibold text-indigo-700 uppercase tracking-wider">AI自适应 · 4大科目 · 6–17岁</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-[#1d1d1f] leading-tight mb-4">
             了解孩子真实的<br />
