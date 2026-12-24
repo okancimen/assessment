@@ -196,7 +196,7 @@ export default function InsightsTRPage() {
             <div>
               <p className="text-xs font-mono tracking-widest text-[#34D399] mb-2">KARİYER REHBERİ</p>
               <h2 className="text-2xl font-bold text-white">Kariyer Rehberi</h2>
-              <p className="mt-2 text-sm text-gray-400 max-w-lg">Ulusal Staj Programı, Kariyer Kapısı ve kariyer planlaması üzerine pratik rehberler.</p>
+              <p className="mt-2 text-sm text-gray-400 max-w-lg">Ulusal Staj Programı, staj başvuruları ve kariyer planlaması üzerine pratik rehberler.</p>
             </div>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
