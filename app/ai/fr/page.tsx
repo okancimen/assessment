@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: PAGE_URL,
-    languages: { 'en-GB': BASE_URL, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: PAGE_URL, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
+    languages: { 'en-GB': `${BASE_URL}/en`, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: PAGE_URL, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
@@ -214,7 +214,7 @@ export default function FrenchHomePage() {
 
           <div className="flex items-center justify-center gap-3 flex-wrap mb-12">
             <Link
-              href="/apply"
+              href="/fr/apply"
               className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-7 py-3.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity shadow-[0_0_24px_rgba(99,102,241,0.3)]"
             >
               Commencer l&apos;évaluation — 20 min
@@ -282,7 +282,7 @@ export default function FrenchHomePage() {
               Quatre voies.<br />
               <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Une évaluation.</span>
             </h2>
-            <Link href="/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
+            <Link href="/fr/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
               Comparer toutes les filières →
             </Link>
           </div>
@@ -384,7 +384,7 @@ export default function FrenchHomePage() {
               <p className="text-white/40 text-sm leading-relaxed mb-8">
                 Dès que vous terminez votre dernière question, le score IA se calcule. Votre rapport complet apparaît ensuite dans votre compte.
               </p>
-              <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
+              <Link href="/fr/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Commencer l&apos;évaluation
                 <svg className="w-4 h-4 text-[#7C3AED]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -497,7 +497,7 @@ export default function FrenchHomePage() {
             34 questions. 20 minutes. Un rapport IA personnalisé et une idée claire de ce qu&apos;il faut travailler avant de candidater.
           </p>
           <Link
-            href="/apply"
+            href="/fr/apply"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-10 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity shadow-[0_0_40px_rgba(99,102,241,0.25)]"
           >
             Commencer l&apos;évaluation gratuitement →

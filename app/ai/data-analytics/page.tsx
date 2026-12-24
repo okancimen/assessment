@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { seoTitle } from '@/app/ai/_lib/seo-title'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
 import { BLOG_POSTS } from '@/app/blog/posts'
@@ -12,7 +13,7 @@ const BASE_URL = 'https://eduentry.ai'
 const TRACK_URL = `${BASE_URL}/data-analytics`
 
 export const metadata: Metadata = {
-  title: 'Data Analytics Internship Assessment — Get Your Data Readiness Report',
+  title: seoTitle('Data Analytics Internship Assessment — Get Your Data Readiness Report'),
   description:
     'Free AI-powered assessment for students aged 14–18 pursuing data analytics internships in the UK. Tests chart reading, statistics, spreadsheet logic, SQL basics, and data storytelling.',
   keywords: [

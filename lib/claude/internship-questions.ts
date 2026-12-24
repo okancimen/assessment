@@ -1,6 +1,10 @@
 import { anthropic } from './client'
 import { jsonrepair } from 'jsonrepair'
 import { withOverloadRetry } from './questions'
+import { LANGUAGE_NAMES, isInLanguage, isTranslated } from './language'
+import { QUESTION_FORMAT, QUOTES, readQuestion } from './question-format'
+import { ageOf, INTEREST_ORDER } from './internship-shared'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 import {
   InternshipTrack,
   InternshipSubject,
@@ -243,15 +247,146 @@ Respond with ONLY valid JSON, no markdown fences:
   }
 }
 
+// ── Other languages ───────────────────────────────────────────────────────────
+// Questions are written directly in the test's language, not translated. The reply has a
+// guaranteed shape and is checked in lib/claude/question-format.ts. English is unchanged.
+
+function languageRules(locale: AssessmentLocale): string {
+  const language = LANGUAGE_NAMES[locale]
+  return `
+
+OUTPUT LANGUAGE — this overrides everything above:
+- Write everything the student reads in ${language}, in natural wording. Do not translate word for word from English.
+- Word puzzles must use the words and characters of ${language}. Never rely on English wordplay, and never test English.
+- Technical terms that professionals who speak ${language} use in English (such as SQL, API, SEO, CTR) and code may stay in their original form.
+- Use names, places and currencies that feel familiar to readers of ${language}. Write numbers with the digits 0-9, with the decimal separator used in that language.
+- Address the student in a friendly, respectful way that suits a workplace test.`
+}
+
+const avoid = (texts: string[]) => texts.length > 0
+  ? `\nDo NOT write any of these again (already used in this test):\n${texts.map((t, i) => `${i + 1}. ${t}`).join('\n')}\n`
+  : ''
+
+/** Tries again after a faulty reply. The last error is passed on. */
+async function withAttempts<T>(run: () => Promise<T>): Promise<T> {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await run()
+    } catch (err) {
+      if (attempt === 3) throw err
+      await new Promise((r) => setTimeout(r, 500 * (attempt + 1)))
+    }
+  }
+}
+
+async function generateTranslated(opts: {
+  subject: InternshipSubject; difficulty: number; usedTexts: string[]; isUniversity: boolean
+  locale: AssessmentLocale; systemPrompt: string; topicHint: string
+}): Promise<InternshipQuestion> {
+  const { subject, difficulty, usedTexts, locale } = opts
+  const prompt = `Difficulty: ${difficulty}/10 (1=very easy, 10=very challenging)
+Topic area: ${opts.topicHint}
+${avoid(usedTexts)}
+Write ONE multiple-choice question in ${LANGUAGE_NAMES[locale]} for ${ageOf(opts.isUniversity)}, with one right answer and three clearly wrong ones. All four answers must be different.
+
+Before answering, verify:
+- Exactly one answer is correct, and no wrong answer can reasonably be argued as right.
+- For numerical questions: recheck the arithmetic from start to end.
+- For workplace situations: the correct answer is what every experienced HR professional would call best practice.
+- For domain questions: the correct fact is verifiable and uncontroversial.
+
+Fields:
+- question_text: the complete question, ending in a question mark, full stop, colon or blank (___). Never list the answers in it.
+- working: solve your own question in one or two short sentences and confirm that only one answer is right.
+- correct_answer, wrong_answer_1 to wrong_answer_3: the answer text only, with no letters, notes or hints.
+- explanation: 2-3 sentences. Why the correct answer is right and what is wrong with the others. The student sees the answers in a random order, so never mention an answer's letter or number.
+Inside any field, write every quotation with ${QUOTES[locale]} and never with the straight double quote character (U+0022).`
+
+  // Questions about code or marketing tools can contain more Latin letters than local ones.
+  const mentionsLanguage = (text: string) => isInLanguage(text.replace(/[A-Za-z][\w.()*='-]*/g, ' '), locale)
+
+  return withAttempts(async () => {
+    const message = await withOverloadRetry(() =>
+      anthropic.messages.create({
+        model: 'claude-haiku-4-5-20251001',
+        max_tokens: 2048,
+        system: opts.systemPrompt + languageRules(locale),
+        messages: [{ role: 'user', content: prompt }],
+        output_config: { format: QUESTION_FORMAT },
+      })
+    )
+    const isDomain = subject.startsWith('domain_')
+    const hasOwnScript = locale === 'ar' || locale === 'ru' || locale === 'zh'
+    const question = readQuestion(message, locale, isDomain && hasOwnScript ? mentionsLanguage : undefined)
+    if (usedTexts.includes(question.question_text)) throw new Error('Question was already used')
+    return { ...question, topic: subject, subject, difficulty }
+  })
+}
+
+const INTEREST_FORMAT = {
+  type: 'json_schema' as const,
+  schema: {
+    type: 'object',
+    properties: Object.fromEntries(['question_text', ...INTEREST_ORDER].map((k) => [k, { type: 'string' }])),
+    required: ['question_text', ...INTEREST_ORDER],
+    additionalProperties: false,
+  },
+}
+
+async function generateTranslatedInterest(
+  locale: AssessmentLocale, usedTexts: string[], usedOptions: string[][], isUniversity: boolean
+): Promise<InternshipQuestion> {
+  const language = LANGUAGE_NAMES[locale]
+  const prompt = `${avoid(usedTexts)}${avoid(usedOptions.flat())}
+Write ONE question in ${language} that asks which of four work activities the student would enjoy most, for ${ageOf(isUniversity)}.
+This is about preferences. No activity may look better, easier or more correct than the others.
+
+Fields:
+- question_text: the question, ending in a question mark. Never list the activities in it.
+- tech: a technology activity.
+- business: a business activity.
+- data_analytics: a data analytics activity.
+- digital_marketing: a digital marketing activity.
+Each activity is one short phrase of similar length, with no letters and without naming the career area.
+Inside any field, write every quotation with ${QUOTES[locale]} and never with the straight double quote character (U+0022).`
+
+  return withAttempts(async () => {
+    const message = await withOverloadRetry(() =>
+      anthropic.messages.create({
+        model: 'claude-haiku-4-5-20251001',
+        max_tokens: 1024,
+        system: `You are an expert careers assessor writing interest-mapping questions for students.${languageRules(locale)}`,
+        messages: [{ role: 'user', content: prompt }],
+        output_config: { format: INTEREST_FORMAT },
+      })
+    )
+    const content = message.content[0]
+    if (content?.type !== 'text' || message.stop_reason !== 'end_turn') throw new Error('Interest question is incomplete')
+    const raw = JSON.parse(content.text) as Record<string, string>
+    const options = INTEREST_ORDER.map((t, i): QuestionOption => ({ id: 'ABCD'[i] as QuestionOption['id'], text: raw[t].trim() }))
+    const question_text = raw.question_text.trim()
+    if (!question_text || options.some((o) => !o.text) || new Set(options.map((o) => o.text)).size < 4) throw new Error('Interest question has empty or repeated text')
+    if (!isInLanguage([question_text, ...options.map((o) => o.text)].join('\n'), locale)) throw new Error(`Question is not in the requested language (${locale})`)
+    // The order is fixed: the answer letter decides which career area is counted.
+    const track_map = Object.fromEntries(INTEREST_ORDER.map((t, i) => ['ABCD'[i], t]))
+    return {
+      question_text, options, correct_answer: 'C', explanation: JSON.stringify({ track_map, text: '' }),
+      topic: 'work_preferences', subject: 'interest_profile' as const, difficulty: 5, track_map,
+    }
+  })
+}
+
 export async function generateInternshipQuestion(
   subject: InternshipSubject,
   track: InternshipTrack,
   difficulty: number,
   usedTexts: string[] = [],
   usedInterestOptions: string[][] = [],
-  isUniversity = false
+  isUniversity = false,
+  locale: AssessmentLocale = 'en'
 ): Promise<InternshipQuestion> {
   if (subject === 'interest_profile') {
+    if (isTranslated(locale)) return generateTranslatedInterest(locale, usedTexts, usedInterestOptions, isUniversity)
     return generateInterestQuestion(usedTexts, usedInterestOptions, isUniversity)
   }
 
@@ -278,6 +413,10 @@ export async function generateInternshipQuestion(
     topicHint = isUniversity
       ? `advanced domain knowledge for ${track.replace('_', ' ')} fellowship`
       : `domain knowledge for ${track.replace('_', ' ')} internship`
+  }
+
+  if (isTranslated(locale)) {
+    return generateTranslated({ subject, difficulty, usedTexts, isUniversity, locale, systemPrompt, topicHint })
   }
 
   const avoidSection = usedTexts.length > 0

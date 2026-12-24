@@ -1,6 +1,7 @@
 import 'server-only'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { fetchAll, one } from '@/lib/admin-data'
+import { ageFromDob } from '@/lib/guardian'
 import { INTERNSHIP_QUESTIONS_PER_SUBJECT, INTERNSHIP_TOTAL_QUESTIONS, type InternshipScores, type InternshipSubject, type InternshipTrack } from '@/types'
 
 export type CandidateKind = 'school' | 'university'
@@ -37,7 +38,7 @@ interface ProfileRow {
 
 function normalise(kind: CandidateKind, p: ProfileRow) {
   const assessment = one<{ status: string; created_at: string }>(p.assessments)
-  const child = one<{ name: string; student_email: string | null }>(p.children)
+  const child = one<{ name: string; student_email: string | null; date_of_birth: string | null }>(p.children)
   const preferences = (kind === 'school' ? p.track_preferences ?? [] : [p.track_preference]).filter(Boolean) as InternshipTrack[]
   const assignedTrack = (p.admin_assigned_track ?? null) as InternshipTrack | null
   return {
@@ -45,6 +46,7 @@ function normalise(kind: CandidateKind, p: ProfileRow) {
     assessmentId: p.assessment_id,
     name: child?.name ?? '—',
     email: child?.student_email ?? null,
+    age: ageFromDob(child?.date_of_birth),
     school: (kind === 'school' ? p.school_name : p.university_name) ?? '—',
     yearGroup: p.year_group,
     statement: p.personal_statement,
@@ -62,7 +64,7 @@ function normalise(kind: CandidateKind, p: ProfileRow) {
 
 export type Candidate = ReturnType<typeof normalise>
 
-const SELECT = '*, assessments(status, created_at), children(name, student_email), cohorts(name)'
+const SELECT = '*, assessments(status, created_at), children(name, student_email, date_of_birth), cohorts(name)'
 
 type SessionRow = { completed_subjects: string[] | null; question_index: number | null }
 

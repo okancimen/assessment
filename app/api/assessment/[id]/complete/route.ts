@@ -12,6 +12,10 @@ import { getAssessmentStrings } from '@/lib/assessment-i18n'
 import { bandIndex } from '@/lib/assessment-i18n/format'
 import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { anthropic } from '@/lib/claude/client'
+import { LANGUAGE_NAMES, isInLanguage, isTranslated } from '@/lib/claude/language'
+import { INTERNSHIP_STRINGS } from '@/lib/internship-i18n/test'
+import { FORMS } from '@/lib/internship-i18n/forms'
+import { fmt } from '@/lib/assessment-i18n/format'
 
 function thetaToInternship(theta: number): number {
   return Math.max(0, Math.min(100, Math.round(50 + theta * 12.5)))
@@ -152,6 +156,9 @@ async function handleInternshipComplete(id: string, supabase: any, assessment: a
   const track = (profile?.admin_assigned_track ?? profile?.track_preferences?.[0] ?? 'general') as InternshipTrack
   const trackLabel = track.replace('_', ' ')
 
+  const locale = toAssessmentLocale(assessment.locale)
+  const fallback = fmt(INTERNSHIP_STRINGS[locale].summaryFallback, { track: FORMS[locale].school.trackNames[track] ?? trackLabel })
+
   // The privacy policy says names, schools and personal statements never go to the AI.
   const summaryPrompt = `You are writing a personalised assessment summary for a ${isUniversity ? 'university' : 'high school'} student's internship application report.
 
@@ -162,16 +169,17 @@ Domain knowledge score: ${domainScore}/100
 Workplace skills score: ${softSkillsScore}/100
 Overall score: ${overall}/100
 
-Write a warm, encouraging, and professional 2-3 sentence summary appropriate for ${isUniversity ? 'the student' : 'both the student and their parent'} to read. Focus on strengths and potential. Do not mention specific numeric scores — only describe qualities and readiness level. You do not know the student's name: write "the student", and never use a placeholder. End with one forward-looking sentence about the student's potential.`
+Write a warm, encouraging, and professional 2-3 sentence summary appropriate for ${isUniversity ? 'the student' : 'both the student and their parent'} to read. Focus on strengths and potential. Do not mention specific numeric scores — only describe qualities and readiness level. You do not know the student's name: write "the student", and never use a placeholder. End with one forward-looking sentence about the student's potential.${isTranslated(locale) ? ` Write the whole summary in ${LANGUAGE_NAMES[locale]}, in natural wording, and refer to "the student" in that language. Do not add a title or any English text.` : ''}`
 
   let aiSummary = ''
   try {
     const msg = await withOverloadRetry(() =>
-      anthropic.messages.create({ model: 'claude-sonnet-4-6', max_tokens: 300, messages: [{ role: 'user', content: summaryPrompt }] })
+      anthropic.messages.create({ model: 'claude-sonnet-4-6', max_tokens: isTranslated(locale) ? 800 : 300, messages: [{ role: 'user', content: summaryPrompt }] })
     )
     aiSummary = msg.content[0].type === 'text' ? msg.content[0].text.trim() : ''
+    if (!aiSummary || msg.stop_reason === 'max_tokens' || !isInLanguage(aiSummary, locale)) aiSummary = fallback
   } catch {
-    aiSummary = `${child.name} has completed the internship assessment and demonstrated genuine potential in the ${trackLabel} track. Their results reflect a solid foundation for an internship experience.`
+    aiSummary = fallback
   }
 
   const internshipScores = { aptitude: aptitudeScore, domain: domainScore, soft_skills: softSkillsScore, overall, tier, track_fit: trackFit }

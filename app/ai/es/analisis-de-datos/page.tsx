@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { seoTitle } from '@/app/ai/_lib/seo-title'
 import TrackPageTemplate from '@/app/ai/_lib/TrackPageTemplate'
 import { TRACK_I18N } from '@/app/ai/_lib/track-i18n'
 
@@ -7,7 +8,7 @@ const BASE_URL = 'https://eduentry.ai'
 const TRACK_URL = `${BASE_URL}/es/analisis-de-datos`
 
 export const metadata: Metadata = {
-  title: d.meta.title,
+  title: seoTitle(d.meta.title),
   description: d.meta.description,
   keywords: ['prácticas análisis de datos', 'evaluación datos instituto', 'prácticas ciencia de datos estudiantes', 'test SQL bachillerato', 'prácticas estadística estudiantes', 'experiencia laboral datos', 'evaluación análisis datos'],
   alternates: {

@@ -5,18 +5,10 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import LanguagePicker from '@/components/ui/LanguagePicker'
+import { detectLocale, fellowshipApplyPath, fellowshipPath, schoolApplyPath } from '@/app/ai/_lib/paths'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 
-type Locale = 'en' | 'tr' | 'es' | 'fr' | 'ar' | 'ru' | 'zh'
-
-function detectLocale(pathname: string): Locale {
-  if (pathname === '/tr' || pathname.startsWith('/tr/')) return 'tr'
-  if (pathname === '/es' || pathname.startsWith('/es/')) return 'es'
-  if (pathname === '/fr' || pathname.startsWith('/fr/')) return 'fr'
-  if (pathname === '/ar' || pathname.startsWith('/ar/')) return 'ar'
-  if (pathname === '/ru' || pathname.startsWith('/ru/')) return 'ru'
-  if (pathname === '/zh' || pathname.startsWith('/zh/')) return 'zh'
-  return 'en'
-}
+type Locale = AssessmentLocale
 
 const TRACKS: Record<Locale, { href: string; label: string; desc: string }[]> = {
   en: [
@@ -66,11 +58,11 @@ const TRACKS: Record<Locale, { href: string; label: string; desc: string }[]> = 
 const NAV: Record<Locale, { howItWorks: string; tracks: string; signIn: string; applyFree: string; insights: string; fellowship: string }> = {
   en: { howItWorks: 'How it works',        tracks: 'Tracks',       signIn: 'Sign in',         applyFree: 'Start free',                insights: 'Insights',    fellowship: 'Fellowship' },
   tr: { howItWorks: 'Nasıl çalışır',       tracks: 'Alanlar',      signIn: 'Giriş yap',       applyFree: 'Ücretsiz başlat',           insights: 'Görüşler',   fellowship: 'İş Tecrübesi' },
-  es: { howItWorks: 'Cómo funciona',       tracks: 'Áreas',        signIn: 'Iniciar sesión',   applyFree: 'Empezar gratis',            insights: 'Insights',    fellowship: 'Fellowship' },
-  fr: { howItWorks: 'Comment ça marche',   tracks: 'Filières',     signIn: 'Se connecter',     applyFree: 'Commencer gratuitement',    insights: 'Insights',    fellowship: 'Fellowship' },
-  ar: { howItWorks: 'كيف يعمل',            tracks: 'المسارات',     signIn: 'تسجيل الدخول',    applyFree: 'ابدأ مجاناً',               insights: 'Insights',    fellowship: 'Fellowship' },
-  ru: { howItWorks: 'Как это работает',    tracks: 'Направления',  signIn: 'Войти',            applyFree: 'Начать бесплатно',          insights: 'Insights',    fellowship: 'Fellowship' },
-  zh: { howItWorks: '工作原理',             tracks: '方向',          signIn: '登录',             applyFree: '免费开始',                   insights: '洞察',        fellowship: 'Fellowship' },
+  es: { howItWorks: 'Cómo funciona',       tracks: 'Áreas',        signIn: 'Iniciar sesión',   applyFree: 'Empezar gratis',            insights: 'Insights',    fellowship: 'Programa' },
+  fr: { howItWorks: 'Comment ça marche',   tracks: 'Filières',     signIn: 'Se connecter',     applyFree: 'Commencer gratuitement',    insights: 'Insights',    fellowship: 'Programme' },
+  ar: { howItWorks: 'كيف يعمل',            tracks: 'المسارات',     signIn: 'تسجيل الدخول',    applyFree: 'ابدأ مجاناً',               insights: 'Insights',    fellowship: 'البرنامج المهني' },
+  ru: { howItWorks: 'Как это работает',    tracks: 'Направления',  signIn: 'Войти',            applyFree: 'Начать бесплатно',          insights: 'Insights',    fellowship: 'Программа' },
+  zh: { howItWorks: '工作原理',             tracks: '方向',          signIn: '登录',             applyFree: '免费开始',                   insights: '洞察',        fellowship: '实践项目' },
 }
 
 const MENU_LABEL: Record<Locale, string> = { en: 'Menu', tr: 'Menü', es: 'Menú', fr: 'Menu', ar: 'القائمة', ru: 'Меню', zh: '菜单' }
@@ -78,13 +70,24 @@ const HOME: Record<Locale, string>       = { en: '/', tr: '/tr', es: '/es', fr: 
 const BLOG: Record<Locale, string>       = { en: 'https://eduentry.com/blog', tr: 'https://eduentry.com/tr/blog', es: 'https://eduentry.com/es/blog', fr: 'https://eduentry.com/fr/blog', ar: 'https://eduentry.com/ar/blog', ru: 'https://eduentry.com/ru/blog', zh: 'https://eduentry.com/zh/blog' }
 const HOW: Record<Locale, string>        = { en: '/#how-it-works', tr: '/tr#how-it-works', es: '/es#how-it-works', fr: '/fr#how-it-works', ar: '/ar#how-it-works', ru: '/ru#how-it-works', zh: '/zh#how-it-works' }
 const INSIGHTS: Record<Locale, string>   = { en: '/insights', tr: '/tr/insights', es: '/insights', fr: '/insights', ar: '/insights', ru: '/insights', zh: '/insights' }
-const FELLOWSHIP: Record<Locale, string> = { en: '/work-experience', tr: '/tr/work-experience', es: '/es/work-experience', fr: '/fr/work-experience', ar: '/ar/work-experience', ru: '/ru/work-experience', zh: '/zh/work-experience' }
+
+/** The two choices under "Start free": the school student test, and the fellowship form for university students. */
+const START: Record<Locale, { school: [string, string]; university: [string, string] }> = {
+  en: { school: ['Internship test', 'High school · ages 14–18'], university: ['Fellowship', 'University · Magenta Networks'] },
+  tr: { school: ['Staj testi', 'Lise · 14–18 yaş'], university: ['Kariyer programı', 'Üniversite · Magenta Networks'] },
+  es: { school: ['Test de prácticas', 'Secundaria · 14–18 años'], university: ['Programa profesional', 'Universidad · Magenta Networks'] },
+  fr: { school: ['Test de stage', 'Collège et lycée · 14–18 ans'], university: ['Programme professionnel', 'Université · Magenta Networks'] },
+  ar: { school: ['اختبار التدريب المهني', 'المدرسة · 14–18 عاماً'], university: ['البرنامج المهني', 'الجامعة · Magenta Networks'] },
+  ru: { school: ['Тест для стажировки', 'Школа · 14–18 лет'], university: ['Карьерная программа', 'Вуз · Magenta Networks'] },
+  zh: { school: ['实习测评', '中学生 · 14–18岁'], university: ['职业实践项目', '大学生 · Magenta Networks'] },
+}
 
 export default function PublicNavAI() {
   const pathname = usePathname()
   const locale = detectLocale(pathname)
   const nav = NAV[locale]
   const tracks = TRACKS[locale]
+  const start = START[locale]
   const isRTL = locale === 'ar'
   // Remember the page the menu was opened on, so that going to another page closes it.
   const [menuPath, setMenuPath] = useState<string | null>(null)
@@ -135,7 +138,7 @@ export default function PublicNavAI() {
           <Link href={INSIGHTS[locale]} className="hover:text-white transition-colors">
             {nav.insights}
           </Link>
-          <Link href={FELLOWSHIP[locale]} className="hover:text-white transition-colors text-[#A78BFA]/80 hover:text-[#A78BFA]">
+          <Link href={fellowshipPath(locale)} className="hover:text-white transition-colors text-[#A78BFA]/80 hover:text-[#A78BFA]">
             {nav.fellowship}
           </Link>
         </div>
@@ -155,20 +158,20 @@ export default function PublicNavAI() {
             <div className="invisible opacity-0 group-hover/apply:visible group-hover/apply:opacity-100 transition-all duration-150 absolute top-full right-0 pt-3 z-50 pointer-events-none group-hover/apply:pointer-events-auto">
               <div className="bg-[#111] rounded-2xl border border-white/[0.08] shadow-xl shadow-black/50 p-2 w-52">
                 <Link
-                  href="/apply"
+                  href={schoolApplyPath(locale)}
                   prefetch={false}
                   className="block px-3 py-2.5 rounded-xl hover:bg-white/[0.06] transition-colors"
                 >
-                  <div className="font-semibold text-white/80 text-xs mb-0.5">Internship</div>
-                  <div className="text-[10px] text-white/30">High school · ages 14–18</div>
+                  <div className="font-semibold text-white/80 text-xs mb-0.5">{start.school[0]}</div>
+                  <div className="text-[10px] text-white/30">{start.school[1]}</div>
                 </Link>
                 <Link
-                  href="/work-experience/apply"
+                  href={fellowshipApplyPath(locale)}
                   prefetch={false}
                   className="block px-3 py-2.5 rounded-xl hover:bg-white/[0.06] transition-colors"
                 >
-                  <div className="font-semibold text-[#A78BFA]/90 text-xs mb-0.5">Fellowship</div>
-                  <div className="text-[10px] text-white/30">University · Magenta Networks</div>
+                  <div className="font-semibold text-[#A78BFA]/90 text-xs mb-0.5">{start.university[0]}</div>
+                  <div className="text-[10px] text-white/30">{start.university[1]}</div>
                 </Link>
               </div>
             </div>
@@ -203,7 +206,7 @@ export default function PublicNavAI() {
           <div className="border-t border-white/[0.07] my-3" />
           <Link href={HOW[locale]} onClick={closeMenu} className={menuLink}>{nav.howItWorks}</Link>
           <Link href={INSIGHTS[locale]} onClick={closeMenu} className={menuLink}>{nav.insights}</Link>
-          <Link href={FELLOWSHIP[locale]} onClick={closeMenu} className={menuLink}>{nav.fellowship}</Link>
+          <Link href={fellowshipPath(locale)} onClick={closeMenu} className={menuLink}>{nav.fellowship}</Link>
           <a href={BLOG[locale]} className={menuLink}>Blog</a>
           <div className="border-t border-white/[0.07] my-3" />
           <Link href="/auth/login" onClick={closeMenu} className={menuLink}>{nav.signIn}</Link>

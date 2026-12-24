@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { cohortText } from '@/app/ai/_lib/cohorts'
 import { FELLOWSHIP_LANGUAGES } from '@/app/ai/_lib/fellowship-i18n'
 
 const BASE_URL = 'https://eduentry.ai'
@@ -69,7 +70,7 @@ const TRACKS = [
   },
 ]
 
-const FAQS = [
+const faqList = (cohort: ReturnType<typeof cohortText>) => [
   {
     q: 'Başvuru için kim uygun?',
     a: 'Dünyanın her yerinden 14–22 yaş arası öğrenciler başvurabilir. Üniversite öğrencileri program formunu doldurur. Lise öğrencileri bunun yerine staj hazırlık testimizi çözer. Not ortalaması şartı yoktur. En yüksek puan alan %10, 48 saatlik pratik göreve davet edilir; kime yer verileceğini bu görev belirler. 18 yaşından küçüksen, katılmadan önce anne, baba veya velinin onayı gerekir.',
@@ -96,7 +97,7 @@ const FAQS = [
   },
   {
     q: 'Bir sonraki dönem ne zaman başlıyor, son başvuru ne zaman?',
-    a: 'Cohort 1, 10 Ocak 2027\'de başlıyor. Başvurular her dönemin başlangıcından 7 gün önce kapanır; Cohort 1 için son gün 3 Ocak 2027. Her ay en fazla 5 öğrenci alıyoruz.',
+    a: cohort.faq,
   },
 ]
 
@@ -116,21 +117,23 @@ const SERVICE_JSON_LD = {
   ],
 }
 
-const FAQ_JSON_LD = {
+const faqJsonLd = (faqs: ReturnType<typeof faqList>) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: FAQS.map(f => ({
+  mainEntity: faqs.map(f => ({
     '@type': 'Question',
     name: f.q,
     acceptedAnswer: { '@type': 'Answer', text: f.a },
   })),
-}
+})
 
 export default function WorkExperienceTRPage() {
+  const cohort = cohortText('tr')
+  const faqs = faqList(cohort)
   return (
     <main className="flex-1 bg-black text-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(SERVICE_JSON_LD) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)) }} />
 
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden min-h-screen flex flex-col justify-center px-6 pt-24 pb-20">
@@ -150,7 +153,7 @@ export default function WorkExperienceTRPage() {
               boxShadow: '0 0 24px rgba(167,139,250,0.15)',
             }}>
             <span className="w-1.5 h-1.5 rounded-full bg-[#A78BFA] animate-pulse" />
-            COHORT 1 — 10 OCAK 2027’DE BAŞLIYOR &nbsp;·&nbsp; EN FAZLA 5 KİŞİ
+            {cohort.badge} &nbsp;·&nbsp; EN FAZLA 5 KİŞİ
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.08] mb-6">
@@ -184,11 +187,11 @@ export default function WorkExperienceTRPage() {
               href="#cohort"
               className="px-8 py-4 rounded-xl font-semibold text-white text-base border border-white/20 hover:bg-white/[0.06] transition-all"
             >
-              Cohort 1 Yapısını Gör
+              Program Yapısını Gör
             </a>
           </div>
           <p className="-mt-8 mb-14 text-sm text-gray-400">
-            Lisede misin? Bunun yerine <Link href="/apply" className="text-[#A78BFA] hover:underline">lise öğrencileri için testi çöz</Link>. Son başvuru: 3 Ocak 2027.
+            Lisede misin? Bunun yerine <Link href="/tr/apply" className="text-[#A78BFA] hover:underline">lise öğrencileri için testi çöz</Link>. {cohort.deadline}
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
@@ -407,7 +410,7 @@ export default function WorkExperienceTRPage() {
             <h2 className="text-3xl font-bold text-white">Sık Sorulan Sorular</h2>
           </div>
           <div className="space-y-3">
-            {FAQS.map((faq) => (
+            {faqs.map((faq) => (
               <details key={faq.q} className="group border border-white/[0.08] rounded-xl overflow-hidden">
                 <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none select-none text-white font-medium hover:bg-white/[0.03] transition-colors">
                   {faq.q}

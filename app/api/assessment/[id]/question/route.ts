@@ -316,9 +316,10 @@ async function handleInternshipQuestion(id: string, supabase: any, assessment: a
         .map((q: any) => (q.questions.options as { text: string }[]).map((o) => o.text))
     : []
 
+  const locale = toAssessmentLocale(assessment.locale)
   const isFirst = session.subject_index === 0 && session.question_index === 0
-  const questionData = (isFirst ? pickInternshipFirstQuestion(session.difficulty_level, isUniversity) : null)
-    ?? await generateInternshipQuestion(currentSubject, track, session.difficulty_level, usedTexts, usedInterestOptions, isUniversity)
+  const questionData = (isFirst ? pickInternshipFirstQuestion(session.difficulty_level, isUniversity, locale) : null)
+    ?? await generateInternshipQuestion(currentSubject, track, session.difficulty_level, usedTexts, usedInterestOptions, isUniversity, locale)
 
   const { data: question, error: qError } = await supabase.from('questions').insert({
     subject: currentSubject, topic: questionData.topic, difficulty: questionData.difficulty,

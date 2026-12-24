@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: PAGE_URL,
-    languages: { 'en-GB': BASE_URL, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: PAGE_URL, 'x-default': BASE_URL },
+    languages: { 'en-GB': `${BASE_URL}/en`, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: PAGE_URL, 'x-default': BASE_URL },
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
@@ -212,7 +212,7 @@ export default function ChineseHomePage() {
 
           <div className="flex items-center justify-center gap-3 flex-wrap mb-12">
             <Link
-              href="/apply"
+              href="/zh/apply"
               className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-7 py-3.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity shadow-[0_0_24px_rgba(99,102,241,0.3)]"
             >
               免费开始评估 — 20分钟
@@ -277,7 +277,7 @@ export default function ChineseHomePage() {
               四条赛道。<br />
               <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">一次评估。</span>
             </h2>
-            <Link href="/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
+            <Link href="/zh/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
               比较所有方向 →
             </Link>
           </div>
@@ -379,7 +379,7 @@ export default function ChineseHomePage() {
               <p className="text-white/40 text-sm leading-relaxed mb-8">
                 完成最后一道题的瞬间，AI评分立即运行。随后完整报告会出现在你的账户中。
               </p>
-              <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
+              <Link href="/zh/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 开始评估
                 <svg className="w-4 h-4 text-[#7C3AED]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -492,7 +492,7 @@ export default function ChineseHomePage() {
             34道题。20分钟。一份个性化AI报告，让你在申请实习前清楚需要提升哪些方面。
           </p>
           <Link
-            href="/apply"
+            href="/zh/apply"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-10 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity shadow-[0_0_40px_rgba(99,102,241,0.25)]"
           >
             免费开始评估 →

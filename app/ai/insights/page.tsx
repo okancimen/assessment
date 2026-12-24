@@ -59,6 +59,31 @@ const HIGH_SCHOOL_POSTS = [
     title: 'Grades Are No Longer Enough: How Students Differentiate Themselves at 15',
     desc: 'A data-backed look at what separates students who build early career advantage from those who wait.',
   },
+  {
+    slug: 'how-to-pass-internship-aptitude-test',
+    title: 'How to Pass an Internship Aptitude Test: What the Questions Actually Measure',
+    desc: 'Aptitude tests do not measure what you know — they measure how you think. Here is what each section is really testing and how to prepare for it.',
+  },
+  {
+    slug: 'best-work-experience-year-10-uk',
+    title: 'The Best Work Experience for Year 10 Students in the UK: What Actually Counts',
+    desc: 'The type of placement matters more than the brand name. Here is what makes work experience genuinely useful at 15 — and how to get it when you have no contacts.',
+  },
+  {
+    slug: 'data-analytics-internship-students-uk',
+    title: 'Data Analytics Internships for Students Under 18: What They Test and How to Get One',
+    desc: 'Data analytics internships at school age are rare but accessible. Here is what they actually involve, what skills are tested, and how to demonstrate data literacy before you have a degree.',
+  },
+  {
+    slug: 'ucas-personal-statement-work-experience',
+    title: 'How to Write About Work Experience in Your UCAS Personal Statement',
+    desc: 'Admissions teams look for context, contribution, and reflection — not a list of placements. Here is the structure that works, with example sentences.',
+  },
+  {
+    slug: 'digital-marketing-internship-no-experience',
+    title: 'Getting a Digital Marketing Internship with No Experience: From Assessment to Placement',
+    desc: 'You do not need a portfolio to get a digital marketing placement at 16. You need to understand what marketing actually is — and be able to show it.',
+  },
 ]
 
 const FELLOWSHIP_POSTS = [

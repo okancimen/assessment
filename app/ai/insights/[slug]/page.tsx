@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { seoTitle } from '@/app/ai/_lib/seo-title'
+import { insightDates } from '@/app/ai/insights/dates'
 import { INSIGHT_POSTS, INSIGHT_SLUGS } from '../content'
 import { INSIGHT_SLUGS_TR } from '../../tr/insights/content'
 
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const url = `https://eduentry.ai/insights/${slug}`
   const hasTR = INSIGHT_SLUGS_TR.includes(slug)
   return {
-    title: { absolute: `${post.title} | Eduentry.ai` },
+    title: seoTitle(post.title),
     description: post.description,
     alternates: {
       canonical: url,
@@ -69,6 +71,8 @@ export default async function InsightPostPage({ params }: Props) {
   const color = TAG_COLOR[post.tag] ?? '#fff'
   const url = `https://eduentry.ai/insights/${slug}`
 
+  const dates = insightDates(slug, 'en')
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -76,8 +80,8 @@ export default async function InsightPostPage({ params }: Props) {
     headline: post.title,
     description: post.description,
     url,
-    datePublished: '2026-10-15',
-    dateModified: '2026-10-15',
+    datePublished: dates.published,
+    dateModified: dates.modified,
     inLanguage: 'en',
     image: { '@type': 'ImageObject', url: 'https://eduentry.ai/opengraph-image', width: 1200, height: 630 },
     keywords: post.tag,
@@ -210,7 +214,10 @@ export default async function InsightPostPage({ params }: Props) {
 }
 
 function RelatedPosts({ currentSlug, tag }: { currentSlug: string; tag: string }) {
-  const related = INSIGHT_POSTS.filter(p => p.slug !== currentSlug && p.tag === tag).slice(0, 3)
+  // The next three with the same tag, so that every article is linked from others
+  const sameTag = INSIGHT_POSTS.filter(p => p.tag === tag)
+  const at = sameTag.findIndex(p => p.slug === currentSlug)
+  const related = [...sameTag.slice(at + 1), ...sameTag.slice(0, at)].slice(0, 3)
   if (related.length === 0) return null
   const color = TAG_COLOR[tag] ?? '#fff'
 

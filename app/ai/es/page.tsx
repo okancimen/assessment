@@ -8,7 +8,7 @@ const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/es`
 
 export const metadata: Metadata = {
-  title: { absolute: 'Evaluación de prácticas Reino Unido — Informe de IA gratuito | Eduentry.ai' },
+  title: { absolute: 'Evaluación de prácticas — Informe de IA gratuito | Eduentry.ai' },
   description:
     'Evaluación de prácticas gratuita con IA para estudiantes de 14 a 18 años. 34 preguntas adaptativas en Tecnología, Empresa, Datos y Marketing. Informe personalizado al instante.',
   keywords: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: PAGE_URL,
-    languages: { 'en-GB': BASE_URL, tr: `${BASE_URL}/tr`, es: PAGE_URL, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
+    languages: { 'en-GB': `${BASE_URL}/en`, tr: `${BASE_URL}/tr`, es: PAGE_URL, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
@@ -38,13 +38,13 @@ export const metadata: Metadata = {
     siteName: 'Eduentry.ai',
     locale: 'es_ES',
     alternateLocale: ['en_GB', 'tr_TR', 'fr_FR', 'ar_AE', 'ru_RU', 'zh_CN'],
-    title: 'Evaluación de prácticas Reino Unido — Informe de IA gratuito | Eduentry.ai',
+    title: 'Evaluación de prácticas — Informe de IA gratuito | Eduentry.ai',
     description: 'Evaluación de preparación para prácticas gratuita con IA para estudiantes de 14 a 18 años. 34 preguntas adaptativas en 4 áreas. Informe personalizado al instante.',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai — Evaluación de preparación para prácticas' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Evaluación de prácticas Reino Unido — Informe de IA gratuito | Eduentry.ai',
+    title: 'Evaluación de prácticas — Informe de IA gratuito | Eduentry.ai',
     description: 'Evaluación de prácticas gratuita con IA para estudiantes de 14 a 18 años. 34 preguntas, informe personalizado al instante.',
     images: [`${BASE_URL}/opengraph-image`],
   },
@@ -129,7 +129,7 @@ const WEBPAGE_SCHEMA = {
   '@type': 'WebPage',
   '@id': `${PAGE_URL}/#webpage`,
   url: PAGE_URL,
-  name: 'Evaluación de prácticas Reino Unido — Informe de IA gratuito | Eduentry.ai',
+  name: 'Evaluación de prácticas — Informe de IA gratuito | Eduentry.ai',
   description: 'Evaluación de preparación para prácticas gratuita con IA para estudiantes de 14 a 18 años. 34 preguntas adaptativas en 4 áreas. Informe personalizado al instante.',
   inLanguage: 'es',
   isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
@@ -215,7 +215,7 @@ export default function SpanishHomePage() {
 
           <div className="flex items-center justify-center gap-3 flex-wrap mb-12">
             <Link
-              href="/apply"
+              href="/es/apply"
               className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-7 py-3.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity shadow-[0_0_24px_rgba(99,102,241,0.3)]"
             >
               Comenzar evaluación gratis — 20 min
@@ -283,7 +283,7 @@ export default function SpanishHomePage() {
               Cuatro caminos.<br />
               <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Una evaluación.</span>
             </h2>
-            <Link href="/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
+            <Link href="/es/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
               Comparar todas las áreas →
             </Link>
           </div>
@@ -385,7 +385,7 @@ export default function SpanishHomePage() {
               <p className="text-white/40 text-sm leading-relaxed mb-8">
                 En el momento en que terminas tu última pregunta, la puntuación con IA se ejecuta. Después, tu informe completo aparece en tu cuenta.
               </p>
-              <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
+              <Link href="/es/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Comenzar la evaluación
                 <svg className="w-4 h-4 text-[#7C3AED]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -498,7 +498,7 @@ export default function SpanishHomePage() {
             34 preguntas. 20 minutos. Un informe personalizado con IA y una idea clara de qué mejorar antes de solicitar prácticas.
           </p>
           <Link
-            href="/apply"
+            href="/es/apply"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-10 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity shadow-[0_0_40px_rgba(99,102,241,0.25)]"
           >
             Comenzar evaluación gratis →

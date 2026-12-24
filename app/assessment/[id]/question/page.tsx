@@ -3,6 +3,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { redirect, notFound } from 'next/navigation'
 import AssessmentClient from './AssessmentClient'
 import InternshipClient from './InternshipClient'
+import { INTERNSHIP_STRINGS } from '@/lib/internship-i18n/test'
 import { getAssessmentStrings } from '@/lib/assessment-i18n'
 import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
@@ -43,7 +44,7 @@ export default async function QuestionPage({
     // No server-side token check — guest auth is validated per-request in API routes
     // via X-Guest-Token header read from localStorage by AssessmentClient
     if (assessment.status === 'completed') redirect(`/assessment/${id}/results`)
-    if (isInternship) return <InternshipClient assessmentId={id} />
+    if (isInternship) return <InternshipClient assessmentId={id} t={test.t} s={INTERNSHIP_STRINGS[locale]} />
     return <AssessmentClient assessmentId={id} urlGuestToken={urlToken} {...test} />
   }
 
@@ -57,6 +58,6 @@ export default async function QuestionPage({
 
   if (assessment.status === 'completed') redirect(`/assessment/${id}/results`)
 
-  if (isInternship) return <InternshipClient assessmentId={id} />
+  if (isInternship) return <InternshipClient assessmentId={id} t={test.t} s={INTERNSHIP_STRINGS[locale]} />
   return <AssessmentClient assessmentId={id} loggedIn {...test} />
 }

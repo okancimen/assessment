@@ -1,9 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
+import { readGuardian, saveGuardian } from '@/lib/guardian-server'
+import { isMissingLocaleColumn, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { getInternshipSubjects, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
 
-// The database stores the English names; the Turkish form sends Turkish ones.
+// The database stores the English names. Pages opened before the forms were merged may send Turkish ones.
 const YEAR_GROUPS: Record<string, string> = {
   'Year 1': 'Year 1', 'Year 2': 'Year 2', 'Placement Year': 'Placement Year', 'Final Year': 'Final Year',
   '1. Yıl': 'Year 1', '2. Yıl': 'Year 2', 'Staj Yılı': 'Placement Year', 'Son Yıl': 'Final Year',
@@ -15,14 +17,17 @@ export async function POST(request: NextRequest) {
     const { data: { user } } = await supabase.auth.getUser()
     if (!user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
 
+    const body = await request.json()
     const {
       full_name,
+      date_of_birth,
       university_name,
       year_group,
       track_preference,
       personal_statement,
       cv_url,
-    } = await request.json()
+    } = body
+    const locale = toAssessmentLocale(body.locale)
 
     if (!full_name || !university_name || !year_group || !track_preference) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 })
@@ -33,6 +38,9 @@ export async function POST(request: NextRequest) {
     }
     const yearGroup = YEAR_GROUPS[year_group]
     if (!yearGroup) return NextResponse.json({ error: 'Invalid year group' }, { status: 400 })
+
+    const checked = readGuardian(body, date_of_birth, user.email)
+    if ('error' in checked) return NextResponse.json({ error: checked.error }, { status: 400 })
 
     // The CV is a path in the private bucket, and must be in the student's own folder.
     const cvPath = typeof cv_url === 'string' && cv_url ? cv_url : null
@@ -55,11 +63,13 @@ export async function POST(request: NextRequest) {
 
     if (existingSelf) {
       childId = existingSelf.id
+      await db.from('children').update({ date_of_birth }).eq('id', childId)
     } else {
       const { data: child, error: childError } = await db
         .from('children')
         .insert({
           name: full_name,
+          date_of_birth,
           student_user_id: user.id,
           student_email: user.email,
         })
@@ -85,13 +95,15 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ assessment_id: existing.id })
     }
 
-    const { data: assessment, error: assessmentError } = await db
-      .from('assessments')
-      .insert({ child_id: childId, assessment_type: 'internship_university', status: 'pending' })
-      .select('id')
-      .single()
+    const row = { child_id: childId, assessment_type: 'internship_university', status: 'pending' }
+    const insert = (values: object) => db.from('assessments').insert(values).select('id').single()
+    let { data: assessment, error: assessmentError } = await insert({ ...row, locale })
+    if (isMissingLocaleColumn(assessmentError)) {
+      console.error('[work-experience/apply] assessments.locale is missing: run supabase/migration_assessment_locale.sql. Starting in English.')
+      ;({ data: assessment, error: assessmentError } = await insert(row))
+    }
 
-    if (assessmentError) return NextResponse.json({ error: assessmentError.message }, { status: 500 })
+    if (assessmentError || !assessment) return NextResponse.json({ error: assessmentError?.message ?? 'Not saved' }, { status: 500 })
 
     const { error: profileError } = await db
       .from('university_profiles')
@@ -123,6 +135,10 @@ export async function POST(request: NextRequest) {
       await db.from('assessments').delete().eq('id', assessment.id)
       console.error('[work-experience/apply]', setupError.message)
       return NextResponse.json({ error: 'We could not save your application. Please try again.' }, { status: 500 })
+    }
+
+    if (checked.guardian) {
+      await saveGuardian(db, { assessmentId: assessment.id, studentName: full_name, guardian: checked.guardian, locale })
     }
 
     return NextResponse.json({ assessment_id: assessment.id })

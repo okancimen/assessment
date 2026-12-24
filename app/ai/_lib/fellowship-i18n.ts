@@ -1,6 +1,9 @@
 // Text of the fellowship page in es, fr, ar, ru and zh.
 // English and Turkish have their own page files; keep prices, dates and rules the same in all seven.
 
+/** Replaced on the page with the current dates from cohorts.ts. */
+export const COHORT_ANSWER = '{cohort}'
+
 export type FellowshipLocale = 'es' | 'fr' | 'ar' | 'ru' | 'zh'
 
 const BASE_URL = 'https://eduentry.ai'
@@ -24,14 +27,16 @@ export interface FellowshipText {
   ogLocale: string
   meta: { title: string; description: string }
   hero: {
-    badge: [string, string]
+    /** Shown after the group's start date. */
+    places: string
     h1: [string, string]
     /** The middle part is shown in bold. */
     intro: [string, string, string]
     owner: string
     cta: string
     ctaSecondary: string
-    english: string
+    /** Language of the form, test and report. */
+    language: string
     /** The middle part is the link to the school student test. */
     school: [string, string, string]
     trust: { runBy: string; engine: string; tools: string; gdpr: string }
@@ -63,7 +68,7 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       description: 'Programa híbrido de pago de Magenta Networks para jóvenes de 14 a 22 años. 1.500 USD al mes durante el curso, o 4.500 USD por 3 meses. Empieza con un test gratuito.',
     },
     hero: {
-      badge: ['PRIMER GRUPO: EMPIEZA EL 10 DE ENERO DE 2027', 'HASTA 5 PLAZAS'],
+      places: 'HASTA 5 PLAZAS',
       h1: ['Conecta tus estudios', 'con proyectos tecnológicos reales'],
       intro: [
         'Haz el test de preparación para prácticas con IA, de 20 minutos. El 10 % con mejor puntuación pasa a una tarea práctica para optar a una plaza en nuestro ',
@@ -73,8 +78,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       owner: 'Magenta Networks es propietaria de Eduentry. Los proyectos son para empresas que ella misma dirige, no para empleadores externos.',
       cta: 'Hacer el test gratuito (20 min)',
       ctaSecondary: 'Ver cómo funciona el programa',
-      english: 'El formulario, el test y el informe están en inglés.',
-      school: ['¿Estás en el instituto? Haz mejor ', 'el test para estudiantes de secundaria', '. Las solicitudes se cierran el 3 de enero de 2027.'],
+      language: 'El formulario, el test y el informe están en español.',
+      school: ['¿Estás en el instituto? Haz mejor ', 'el test para estudiantes de secundaria', '.'],
       trust: { runBy: 'Organizado por', engine: 'Test adaptativo con Claude AI', tools: 'Trabajo con Jira y Slack', gdpr: 'Conforme al RGPD' },
     },
     tracks: {
@@ -128,8 +133,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
         { q: '¿Me devuelven el dinero si cancelo?', a: 'Sí, si cancelas antes de tu fecha de inicio: te devolvemos el importe completo. Después de la fecha de inicio no hacemos reembolsos. Esto no afecta a tus derechos legales como consumidor.' },
         { q: '¿Qué recibo al terminar el programa?', a: 'Un certificado verificado del programa de Eduentry.ai, un informe detallado de habilidades y una referencia de Magenta Networks.' },
         { q: '¿En qué consiste la tarea de 48 horas?', a: 'Los candidatos preseleccionados (el 10 % con mejor puntuación en el test) reciben una tarea real en Jira o GitHub del área que han elegido. Es un ejercicio práctico con tiempo limitado, no un examen. Se tarda entre 2 y 4 horas en completarla.' },
-        { q: '¿Cuándo empieza el próximo grupo y cuál es la fecha límite?', a: 'El primer grupo empieza el 10 de enero de 2027. Las solicitudes se cierran 7 días antes del inicio de cada grupo, así que la fecha límite para el primero es el 3 de enero de 2027. Admitimos hasta 5 estudiantes al mes.' },
-        { q: '¿En qué idioma están el test y el formulario?', a: 'El formulario de solicitud, el test y el informe están en inglés.' },
+        { q: '¿Cuándo empieza el próximo grupo y cuál es la fecha límite?', a: COHORT_ANSWER },
+        { q: '¿En qué idioma están el test y el formulario?', a: 'El formulario de solicitud, el test y el informe están en español. También están en inglés, turco, francés, árabe, ruso y chino.' },
       ],
     },
     reading: {
@@ -161,7 +166,7 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       description: 'Programme hybride payant de Magenta Networks pour les 14–22 ans. 1 500 USD par mois pendant l’année scolaire, ou 4 500 USD pour 3 mois. Commencez par un test gratuit.',
     },
     hero: {
-      badge: ['PREMIER GROUPE : DÉBUT LE 10 JANVIER 2027', '5 PLACES MAXIMUM'],
+      places: '5 PLACES MAXIMUM',
       h1: ['Reliez vos études', 'à de vrais projets technologiques'],
       intro: [
         'Passez le test de préparation au stage par IA, en 20 minutes. Les 10 % ayant obtenu les meilleurs scores passent à une épreuve pratique pour obtenir une place dans notre ',
@@ -171,8 +176,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       owner: 'Magenta Networks est propriétaire d’Eduentry. Les projets sont destinés aux entreprises qu’elle dirige, et non à des employeurs extérieurs.',
       cta: 'Passer le test gratuit (20 min)',
       ctaSecondary: 'Voir le déroulement du programme',
-      english: 'Le formulaire, le test et le rapport sont en anglais.',
-      school: ['Vous êtes au collège ou au lycée ? Passez plutôt ', 'le test destiné aux élèves', '. Clôture des candidatures : 3 janvier 2027.'],
+      language: 'Le formulaire, le test et le rapport sont en français.',
+      school: ['Vous êtes au collège ou au lycée ? Passez plutôt ', 'le test destiné aux élèves', '.'],
       trust: { runBy: 'Organisé par', engine: 'Test adaptatif avec Claude AI', tools: 'Travail avec Jira et Slack', gdpr: 'Conforme au RGPD' },
     },
     tracks: {
@@ -226,8 +231,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
         { q: 'Puis-je être remboursé si j’annule ?', a: 'Oui, si vous annulez avant votre date de début : le remboursement est intégral. Après la date de début, nous n’accordons aucun remboursement. Cela n’affecte pas vos droits légaux en tant que consommateur.' },
         { q: 'Que reçoit-on à la fin du programme ?', a: 'Un certificat vérifié du programme Eduentry.ai, un rapport de compétences détaillé et une lettre de recommandation de Magenta Networks.' },
         { q: 'En quoi consiste l’épreuve de 48 heures ?', a: 'Les candidats présélectionnés (les 10 % ayant obtenu les meilleurs scores au test) reçoivent une vraie tâche Jira ou GitHub correspondant au domaine choisi. C’est un exercice pratique limité dans le temps, pas un examen. Il faut environ 2 à 4 heures pour le terminer.' },
-        { q: 'Quand commence le prochain groupe et quelle est la date limite ?', a: 'Le premier groupe commence le 10 janvier 2027. Les candidatures sont closes 7 jours avant le début de chaque groupe : la date limite pour le premier est donc le 3 janvier 2027. Nous acceptons 5 participants maximum par mois.' },
-        { q: 'Dans quelle langue sont le test et le formulaire ?', a: 'Le formulaire de candidature, le test et le rapport sont en anglais.' },
+        { q: 'Quand commence le prochain groupe et quelle est la date limite ?', a: COHORT_ANSWER },
+        { q: 'Dans quelle langue sont le test et le formulaire ?', a: 'Le formulaire de candidature, le test et le rapport sont en français. Ils existent aussi en anglais, turc, espagnol, arabe, russe et chinois.' },
       ],
     },
     reading: {
@@ -259,7 +264,7 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       description: 'برنامج هجين برسوم من Magenta Networks للأعمار من 14 إلى 22 عاماً. 1,500 دولار أمريكي شهرياً خلال العام الدراسي، أو 4,500 دولار أمريكي لمدة 3 أشهر. ابدأ باختبار مجاني مدته 20 دقيقة.',
     },
     hero: {
-      badge: ['المجموعة الأولى: تبدأ في 10 يناير 2027', '5 أماكن كحد أقصى'],
+      places: '5 أماكن كحد أقصى',
       h1: ['اربط دراستك', 'بمشاريع تقنية حقيقية'],
       intro: [
         'أجرِ اختبار الجاهزية للتدريب بالذكاء الاصطناعي خلال 20 دقيقة. ينتقل أصحاب أعلى 10% من الدرجات إلى مهمة عملية للحصول على مكان في ',
@@ -269,8 +274,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       owner: 'شركة Magenta Networks هي المالكة لـ Eduentry. المشاريع مخصصة لشركات تديرها بنفسها، وليست لجهات عمل خارجية.',
       cta: 'ابدأ الاختبار المجاني (20 دقيقة)',
       ctaSecondary: 'اطّلع على تفاصيل البرنامج',
-      english: 'استمارة التقديم والاختبار والتقرير باللغة الإنجليزية.',
-      school: ['هل أنت طالب في المدرسة؟ أجرِ بدلاً من ذلك ', 'الاختبار المخصص لطلاب المدارس', '. يُغلق باب التقديم في 3 يناير 2027.'],
+      language: 'استمارة التقديم والاختبار والتقرير باللغة العربية.',
+      school: ['هل أنت طالب في المدرسة؟ أجرِ بدلاً من ذلك ', 'الاختبار المخصص لطلاب المدارس', '.'],
       trust: { runBy: 'تنظيم', engine: 'اختبار تكيّفي بتقنية Claude AI', tools: 'العمل باستخدام Jira وSlack', gdpr: 'متوافق مع اللائحة الأوروبية GDPR' },
     },
     tracks: {
@@ -324,8 +329,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
         { q: 'هل أسترد المبلغ إذا ألغيت؟', a: 'نعم، إذا ألغيت قبل تاريخ البدء تسترد المبلغ كاملاً. بعد تاريخ البدء لا نرد الرسوم. لا يؤثر ذلك على حقوقك القانونية كمستهلك.' },
         { q: 'ماذا أحصل عليه بعد انتهاء البرنامج؟', a: 'شهادة موثّقة من برنامج Eduentry.ai، وتقرير مفصّل عن المهارات، وخطاب توصية من Magenta Networks.' },
         { q: 'ما هي مهمة الـ 48 ساعة؟', a: 'يتلقى المرشحون في القائمة المختصرة (أعلى 10% من الدرجات في الاختبار) مهمة حقيقية على Jira أو GitHub تناسب المسار الذي اختاروه. إنها تمرين عملي محدد الوقت وليست امتحاناً، ويستغرق إكمالها من ساعتين إلى 4 ساعات تقريباً.' },
-        { q: 'متى تبدأ المجموعة القادمة وما الموعد النهائي للتقديم؟', a: 'تبدأ المجموعة الأولى في 10 يناير 2027. يُغلق باب التقديم قبل 7 أيام من بدء كل مجموعة، لذا فإن الموعد النهائي للمجموعة الأولى هو 3 يناير 2027. نقبل 5 طلاب كحد أقصى شهرياً.' },
-        { q: 'بأي لغة الاختبار واستمارة التقديم؟', a: 'استمارة التقديم والاختبار والتقرير باللغة الإنجليزية.' },
+        { q: 'متى تبدأ المجموعة القادمة وما الموعد النهائي للتقديم؟', a: COHORT_ANSWER },
+        { q: 'بأي لغة الاختبار واستمارة التقديم؟', a: 'استمارة التقديم والاختبار والتقرير باللغة العربية. وهي متاحة أيضاً بالإنجليزية والتركية والإسبانية والفرنسية والروسية والصينية.' },
       ],
     },
     reading: {
@@ -357,7 +362,7 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       description: 'Платная гибридная программа Magenta Networks для возраста 14–22 года. 1500 долларов США в месяц в учебном году или 4500 долларов США за 3 месяца. Начните с бесплатного теста.',
     },
     hero: {
-      badge: ['ПЕРВАЯ ГРУППА: СТАРТ 10 ЯНВАРЯ 2027 ГОДА', 'НЕ БОЛЕЕ 5 МЕСТ'],
+      places: 'НЕ БОЛЕЕ 5 МЕСТ',
       h1: ['Свяжите учёбу', 'с реальными технологическими проектами'],
       intro: [
         'Пройдите 20-минутный ИИ-тест на готовность к стажировке. 10% участников с лучшими результатами переходят к практическому заданию, по которому отбирают в нашу ',
@@ -367,8 +372,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       owner: 'Eduentry принадлежит компании Magenta Networks. Проекты выполняются для компаний, которыми она управляет, а не для сторонних работодателей.',
       cta: 'Пройти бесплатный тест (20 мин)',
       ctaSecondary: 'Как устроена программа',
-      english: 'Анкета, тест и отчёт — на английском языке.',
-      school: ['Учитесь в школе? Вместо этого пройдите ', 'тест для школьников', '. Приём заявок заканчивается 3 января 2027 года.'],
+      language: 'Анкета, тест и отчёт — на русском языке.',
+      school: ['Учитесь в школе? Вместо этого пройдите ', 'тест для школьников', '.'],
       trust: { runBy: 'Организатор', engine: 'Адаптивный тест на базе Claude AI', tools: 'Работа в Jira и Slack', gdpr: 'Соответствует GDPR' },
     },
     tracks: {
@@ -422,8 +427,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
         { q: 'Вернут ли деньги, если я откажусь?', a: 'Да, если вы откажетесь до даты начала: мы вернём всю сумму. После даты начала возврата нет. Это не влияет на ваши законные права потребителя.' },
         { q: 'Что я получу после программы?', a: 'Подтверждённый сертификат программы Eduentry.ai, подробный отчёт о навыках и рекомендацию от Magenta Networks.' },
         { q: 'Что такое 48-часовое задание?', a: 'Участники, прошедшие первый этап отбора (10% с лучшими результатами теста), получают реальную задачу в Jira или GitHub по выбранному направлению. Это практическое упражнение с ограниченным сроком, а не экзамен. На него нужно примерно 2–4 часа.' },
-        { q: 'Когда стартует следующая группа и до какого числа подавать заявку?', a: 'Первая группа стартует 10 января 2027 года. Приём заявок закрывается за 7 дней до старта каждой группы, поэтому крайний срок для первой группы — 3 января 2027 года. Мы принимаем не более 5 участников в месяц.' },
-        { q: 'На каком языке тест и анкета?', a: 'Анкета, тест и отчёт — на английском языке.' },
+        { q: 'Когда стартует следующая группа и до какого числа подавать заявку?', a: COHORT_ANSWER },
+        { q: 'На каком языке тест и анкета?', a: 'Анкета, тест и отчёт — на русском языке. Они доступны также на английском, турецком, испанском, французском, арабском и китайском.' },
       ],
     },
     reading: {
@@ -455,7 +460,7 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       description: 'Magenta Networks面向14至22岁学生的付费混合式项目。学期内每月1,500美元，或3个月共4,500美元。先参加20分钟的免费测评。',
     },
     hero: {
-      badge: ['第一期：2027年1月10日开始', '最多5个名额'],
+      places: '最多5个名额',
       h1: ['让学业', '与真实科技项目接轨'],
       intro: [
         '参加20分钟的AI实习准备测评。得分最高的10%将进入实践任务环节，争取我们',
@@ -465,8 +470,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
       owner: 'Eduentry归Magenta Networks所有。项目来自该公司自己管理的企业，而非外部雇主。',
       cta: '参加免费测评（20分钟）',
       ctaSecondary: '查看项目安排',
-      english: '申请表、测评和报告均为英文。',
-      school: ['还在上中学？请改为参加', '中学生测评', '。申请截止日期：2027年1月3日。'],
+      language: '申请表、测评和报告均为中文。',
+      school: ['还在上中学？请改为参加', '中学生测评', '。'],
       trust: { runBy: '主办方', engine: '基于Claude AI的自适应测评', tools: '使用Jira和Slack协作', gdpr: '符合GDPR' },
     },
     tracks: {
@@ -520,8 +525,8 @@ export const FELLOWSHIP_I18N: Record<FellowshipLocale, FellowshipText> = {
         { q: '取消后可以退款吗？', a: '可以。在开始日期之前取消，我们全额退款；开始日期之后不予退款。这不影响你作为消费者的法定权利。' },
         { q: '项目结束后能得到什么？', a: '经核实的Eduentry.ai项目证书、一份详细的能力报告，以及Magenta Networks出具的推荐信。' },
         { q: '48小时任务是什么？', a: '入围者（测评得分最高的10%）会收到一项与所选方向对应的真实Jira或GitHub任务。这是有时间限制的实践练习，不是考试，大约需要2至4小时完成。' },
-        { q: '下一期什么时候开始？申请截止日期是哪天？', a: '第一期于2027年1月10日开始。每期开始前7天截止申请，因此第一期的截止日期为2027年1月3日。我们每月最多录取5名学生。' },
-        { q: '测评和申请表使用什么语言？', a: '申请表、测评和报告均为英文。' },
+        { q: '下一期什么时候开始？申请截止日期是哪天？', a: COHORT_ANSWER },
+        { q: '测评和申请表使用什么语言？', a: '申请表、测评和报告均为中文，也提供英语、土耳其语、西班牙语、法语、阿拉伯语和俄语版本。' },
       ],
     },
     reading: {

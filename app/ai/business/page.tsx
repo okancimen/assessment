@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { seoTitle } from '@/app/ai/_lib/seo-title'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
 import { BLOG_POSTS } from '@/app/blog/posts'
@@ -12,7 +13,7 @@ const BASE_URL = 'https://eduentry.ai'
 const TRACK_URL = `${BASE_URL}/business`
 
 export const metadata: Metadata = {
-  title: 'Business Internship Assessment — Get Your Business Readiness Report',
+  title: seoTitle('Business Internship Assessment — Get Your Business Readiness Report'),
   description:
     'Free AI-powered assessment for students aged 14–18 pursuing business internships in the UK. Tests market analysis, financial literacy, business case reasoning, and strategy.',
   keywords: [

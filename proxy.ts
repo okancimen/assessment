@@ -178,6 +178,7 @@ export async function proxy(request: NextRequest) {
     request.nextUrl.pathname.startsWith('/terms') ||
     request.nextUrl.pathname.startsWith('/search') ||
     request.nextUrl.pathname.startsWith('/internship') ||
+    request.nextUrl.pathname.startsWith('/guardian/') ||
     request.nextUrl.pathname.startsWith('/sample-report') ||
     request.nextUrl.pathname.startsWith('/your-childs-potential') ||
     request.nextUrl.pathname.startsWith('/personality-assessment') ||

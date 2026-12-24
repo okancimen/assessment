@@ -1,6 +1,6 @@
 import type { AssessmentStrings } from './types'
 
-/** Separate file: QuestionCard also serves the English-only internship test and needs these as defaults. */
+/** Separate file: defaults for QuestionCard when no dictionary is passed. */
 export const CARD_EN: AssessmentStrings['card'] & { question: string } = {
   back: 'Back',
   milestone5: 'A third of the way through — solid focus!',

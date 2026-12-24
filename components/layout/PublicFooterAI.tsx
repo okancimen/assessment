@@ -4,18 +4,10 @@ import CookieSettingsButton from '@/components/CookieSettingsButton'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
+import { detectLocale, fellowshipPath, schoolApplyPath } from '@/app/ai/_lib/paths'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 
-type Locale = 'en' | 'tr' | 'es' | 'fr' | 'ar' | 'ru' | 'zh'
-
-function detectLocale(pathname: string): Locale {
-  if (pathname === '/tr' || pathname.startsWith('/tr/')) return 'tr'
-  if (pathname === '/es' || pathname.startsWith('/es/')) return 'es'
-  if (pathname === '/fr' || pathname.startsWith('/fr/')) return 'fr'
-  if (pathname === '/ar' || pathname.startsWith('/ar/')) return 'ar'
-  if (pathname === '/ru' || pathname.startsWith('/ru/')) return 'ru'
-  if (pathname === '/zh' || pathname.startsWith('/zh/')) return 'zh'
-  return 'en'
-}
+type Locale = AssessmentLocale
 
 const TRACKS: Record<Locale, { href: string; label: string }[]> = {
   en: [
@@ -82,31 +74,31 @@ const LABELS: Record<Locale, {
   },
   es: {
     tracks: 'Áreas', learn: 'Explorar', account: 'Cuenta', legal: 'Legal',
-    howItWorks: 'Cómo funciona', blog: 'Blog', insights: 'Insights', fellowship: 'Fellowship',
+    howItWorks: 'Cómo funciona', blog: 'Blog', insights: 'Insights', fellowship: 'Programa',
     signIn: 'Iniciar sesión', applyFree: 'Solicitar gratis',
     cookies: 'Configurar cookies', privacy: 'Privacidad', terms: 'Términos de uso', copyright: '© 2026 Eduentry. Todos los derechos reservados.',
   },
   fr: {
     tracks: 'Filières', learn: 'Apprendre', account: 'Compte', legal: 'Mentions légales',
-    howItWorks: 'Comment ça marche', blog: 'Blog', insights: 'Insights', fellowship: 'Fellowship',
+    howItWorks: 'Comment ça marche', blog: 'Blog', insights: 'Insights', fellowship: 'Programme',
     signIn: 'Se connecter', applyFree: 'Postuler gratuitement',
     cookies: 'Gérer les cookies', privacy: 'Confidentialité', terms: "Conditions d'utilisation", copyright: '© 2026 Eduentry. Tous droits réservés.',
   },
   ar: {
     tracks: 'المسارات', learn: 'تعلم', account: 'الحساب', legal: 'قانوني',
-    howItWorks: 'كيف يعمل', blog: 'المدونة', insights: 'Insights', fellowship: 'Fellowship',
+    howItWorks: 'كيف يعمل', blog: 'المدونة', insights: 'Insights', fellowship: 'البرنامج المهني',
     signIn: 'تسجيل الدخول', applyFree: 'التقديم مجاناً',
     cookies: 'إعدادات ملفات الارتباط', privacy: 'الخصوصية', terms: 'الشروط والأحكام', copyright: '© 2026 Eduentry. جميع الحقوق محفوظة.',
   },
   ru: {
     tracks: 'Направления', learn: 'Узнать больше', account: 'Аккаунт', legal: 'Правовые',
-    howItWorks: 'Как это работает', blog: 'Блог', insights: 'Insights', fellowship: 'Fellowship',
+    howItWorks: 'Как это работает', blog: 'Блог', insights: 'Insights', fellowship: 'Программа',
     signIn: 'Войти', applyFree: 'Подать заявку',
     cookies: 'Настройки cookie', privacy: 'Конфиденциальность', terms: 'Условия использования', copyright: '© 2026 Eduentry. Все права защищены.',
   },
   zh: {
     tracks: '方向', learn: '了解更多', account: '账户', legal: '法律',
-    howItWorks: '工作原理', blog: '博客', insights: '洞察', fellowship: 'Fellowship',
+    howItWorks: '工作原理', blog: '博客', insights: '洞察', fellowship: '实践项目',
     signIn: '登录', applyFree: '免费申请',
     cookies: 'Cookie 设置', privacy: '隐私政策', terms: '使用条款', copyright: '© 2026 Eduentry. 版权所有。',
   },
@@ -116,8 +108,6 @@ const HOME: Record<Locale, string>       = { en: '/', tr: '/tr', es: '/es', fr: 
 const BLOG: Record<Locale, string>       = { en: 'https://eduentry.com/blog', tr: 'https://eduentry.com/tr/blog', es: 'https://eduentry.com/es/blog', fr: 'https://eduentry.com/fr/blog', ar: 'https://eduentry.com/ar/blog', ru: 'https://eduentry.com/ru/blog', zh: 'https://eduentry.com/zh/blog' }
 const HOW: Record<Locale, string>        = { en: '/#how-it-works', tr: '/tr#how-it-works', es: '/es#how-it-works', fr: '/fr#how-it-works', ar: '/ar#how-it-works', ru: '/ru#how-it-works', zh: '/zh#how-it-works' }
 const INSIGHTS: Record<Locale, string>   = { en: '/insights', tr: '/tr/insights', es: '/insights', fr: '/insights', ar: '/insights', ru: '/insights', zh: '/insights' }
-const FELLOWSHIP: Record<Locale, string> = { en: '/work-experience', tr: '/tr/work-experience', es: '/es/work-experience', fr: '/fr/work-experience', ar: '/ar/work-experience', ru: '/ru/work-experience', zh: '/zh/work-experience' }
-const APPLY: Record<Locale, string>      = { en: '/apply', tr: '/apply', es: '/apply', fr: '/apply', ar: '/apply', ru: '/apply', zh: '/apply' }
 
 export default function PublicFooterAI() {
   const pathname = usePathname()
@@ -150,7 +140,7 @@ export default function PublicFooterAI() {
               <li><Link href={HOW[locale]}        className="text-xs text-white/70 hover:text-white transition-colors">{L.howItWorks}</Link></li>
               <li><Link href={BLOG[locale]}        className="text-xs text-white/70 hover:text-white transition-colors">{L.blog}</Link></li>
               <li><Link href={INSIGHTS[locale]}   className="text-xs text-white/70 hover:text-white transition-colors">{L.insights}</Link></li>
-              <li><Link href={FELLOWSHIP[locale]} className="text-xs text-[#A78BFA]/70 hover:text-[#A78BFA] transition-colors">{L.fellowship}</Link></li>
+              <li><Link href={fellowshipPath(locale)} className="text-xs text-[#A78BFA]/70 hover:text-[#A78BFA] transition-colors">{L.fellowship}</Link></li>
             </ul>
           </div>
 
@@ -158,7 +148,7 @@ export default function PublicFooterAI() {
             <p className="font-mono text-[10px] font-semibold text-white/25 uppercase tracking-[0.15em] mb-3">{L.account}</p>
             <ul className="space-y-2">
               <li><Link href="/auth/login"   className="text-xs text-white/70 hover:text-white transition-colors">{L.signIn}</Link></li>
-              <li><Link href={APPLY[locale]} className="text-xs text-white/70 hover:text-white transition-colors">{L.applyFree}</Link></li>
+              <li><Link href={schoolApplyPath(locale)} className="text-xs text-white/70 hover:text-white transition-colors">{L.applyFree}</Link></li>
             </ul>
           </div>
 

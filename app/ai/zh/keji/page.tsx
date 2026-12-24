@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { seoTitle } from '@/app/ai/_lib/seo-title'
 import TrackPageTemplate from '@/app/ai/_lib/TrackPageTemplate'
 import { TRACK_I18N } from '@/app/ai/_lib/track-i18n'
 
@@ -7,7 +8,7 @@ const BASE_URL = 'https://eduentry.ai'
 const TRACK_URL = `${BASE_URL}/zh/keji`
 
 export const metadata: Metadata = {
-  title: d.meta.title,
+  title: seoTitle(d.meta.title),
   description: d.meta.description,
   keywords: ['高中生科技实习', '科技实习评估', '编程实习学生', '网络安全实习学生', 'UX设计实习学生', '软件开发实习高中生'],
   alternates: {

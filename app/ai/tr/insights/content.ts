@@ -39,7 +39,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Eduentry değerlendirmesi dört aşamada 34 uyarlanabilir sorudan oluşur: genel yetenek (sözel ve sayısal), seçtiğin alandaki alan bilgisi (Teknoloji, İş, Veri Analitiği veya Dijital Pazarlama), iş yeri becerileri ve ilgi profili.\n\nHer aşama 0 ile 100 arasında puanlanır. Puanlar kendi testimizden gelir ve seni diğer öğrencilerle sıralamaz. Rapor nerede güçlü olduğunu, neyi geliştirebileceğini ve hangi alanın profiline en çok uyduğunu söyler. Eduentry staj yerleştirmesi yapmaz; raporu kendi başvurularına hazırlanmak için kullan.`,
       },
     ],
-    cta: { label: 'Ücretsiz değerlendirmeye başla →', href: '/apply' },
+    cta: { label: 'Ücretsiz değerlendirmeye başla →', href: '/tr/apply' },
   },
   {
     slug: 'how-to-get-tech-internship-before-university',
@@ -65,7 +65,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Güçlü bir sonuç temelin hazır olduğunu gösterir; artık zamanını başvurulara ayırabilirsin. Eduentry staj yerleştirmesi yapmaz. İlgini çeken şirketlerin kariyer sayfalarına bak, okulundaki rehber öğretmene danış ve yakınındaki teknoloji ekiplerine doğrudan yaz.\n\nRaporun sana anlatacak somut bir şey de verir: 100 üzerinden alan puanın, zorlandığın konular ve bunun için ne yaptığın.`,
       },
     ],
-    cta: { label: 'Teknoloji değerlendirmesine başla →', href: '/apply' },
+    cta: { label: 'Teknoloji değerlendirmesine başla →', href: '/tr/apply' },
   },
   {
     slug: 'business-work-experience-high-school-uk',
@@ -91,7 +91,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Değerlendirme puanın yanında bir profil de verir. Hangi ticari rolleri, araştırma projelerini veya müşteriyle ilgili görevleri isteyeceğine karar verirken bunu kullan. Eduentry staj yerleştirmesi yapmaz; işverenlerle sen iletişime geçersin.\n\nYaptığın her stajın sonunda somut sonuçlardan söz eden bir referans iste.`,
       },
     ],
-    cta: { label: 'İş hazırlığını değerlendir →', href: '/apply' },
+    cta: { label: 'İş hazırlığını değerlendir →', href: '/tr/apply' },
   },
   {
     slug: 'digital-marketing-work-experience-student-reviews',
@@ -117,7 +117,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Yerleşiminin sonunda, süpervizöründen üzerinde çalıştığın görevi ve sonucu adlandıran yazılı bir referans isteyin. Tek bir cümle bile — "Rakip analizi, Q4 planlama oturumumuzda kullanıldı" — genel "ekibimizde harika biriydik" cümlesinden çok daha değerlidir.\n\nSüpervizörün izin verirse yaptığın işin bir kopyasını da sakla. Adı belli bir görev, bir sonuç ve bir referans, herhangi bir test puanından daha güçlüdür.`,
       },
     ],
-    cta: { label: 'Pazarlama değerlendirmesine başla →', href: '/apply' },
+    cta: { label: 'Pazarlama değerlendirmesine başla →', href: '/tr/apply' },
   },
   {
     slug: 'how-to-get-internship-no-experience-high-school',
@@ -143,7 +143,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `İlk yerleşim en zoru. Ondan sonra sana kefil olabilecek bir süpervizörün, katkıda bulunduğun bir çalışman ve sonraki her başvuruda anlatabileceğin bir hikayene olacak.\n\n10. sınıfta başlarsan üniversite başvurularından önce bunu birden fazla kez yapmaya zamanın olur. Her deneyim yeni bir örnek, belki yeni bir referans kazandırır.`,
       },
     ],
-    cta: { label: 'Deneyimsiz başvur →', href: '/apply' },
+    cta: { label: 'Deneyimsiz başvur →', href: '/tr/apply' },
   },
   {
     slug: 'how-to-differentiate-yourself-at-15',
@@ -169,7 +169,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Gelecek yıl seninle aynı yerleşimler için başvuranlar arasında zaten bir tane yapmış olanlar olacak. Bu mülakata kapatmak zor bir fark.\n\nŞimdi — 15 veya 16 yaşında — başlamanın avantajı, hâlâ ilk yapan kişi olacak kadar erken olman.`,
       },
     ],
-    cta: { label: 'Eduentry profilini al →', href: '/apply' },
+    cta: { label: 'Eduentry profilini al →', href: '/tr/apply' },
   },
 
   // ── ÜNİVERSİTE BURS PROGRAMI ────────────────────────────────────────────
@@ -397,7 +397,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Tutarlı biçimde en iyi sonuçları veren hazırlık yapısı; aralıklı uzun seanslar değil, kısa günlük pratiktir. Her gün otuz dakika dört hafta boyunca, haftada dört saat arada sırada yapmaktan daha iyidir — çünkü yetenek testleri bilişsel alışkanlıkları ödüllendiriyordur ve alışkanlıklar tekrarla, zaman zaman yapılan çabayla değil oluşur.\n\nBirinci hafta: zamansız sözel akıl yürütme pratiğiyle başla. Her metni iki kez oku, temel iddiaları işaretle ve her ifadeyi yalnızca metne karşı değerlendir. Her hatayı gözden geçir.\n\nİkinci hafta: sayısal akıl yürütme ekle. Hesaplamadan önce verileri dikkatle okumayı pratik et. Her yanlış cevaptaki başarısızlık modunu belirle — okuma hatası mıydı yoksa aritmetik hatası mıydı?\n\nÜçüncü hafta: her iki bölümü de zamanlı pratiğe getir. Kronometre kullan ve testin gerektirdiği yaklaşık tempoda çalış. Kendini aceleci hissettiğin yerleri belirle ve tam o adımları yavaşlat.\n\nDördüncü hafta: Eduentry değerlendirmesini bir deneme olarak çöz. Gerçek işveren testleri farklıdır, bu yüzden işverenin veya test yayıncısının verdiği örnek soruları da dene. Sonuçlarını bölüm bölüm gözden geçir ve akıl yürütmeni nerede sağlam yürüttüğünü, nerede metnin desteklemediği varsayımlar yaptığını not et. Bu özdeğerlendirme herhangi bir ek tekrar oturumundan daha değerlidir.`,
       },
     ],
-    cta: { label: 'Eduentry değerlendirmesini al →', href: '/apply' },
+    cta: { label: 'Eduentry değerlendirmesini al →', href: '/tr/apply' },
   },
   {
     slug: 'best-work-experience-year-10-uk',
@@ -423,7 +423,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Yerleşimden önce süpervizöründe beklentiler hakkında bir konuşma yap. Sor: sahip olacağım belirli bir görev var mı? O görev için başarı neye benziyor? Geri bildirimi nasıl alacağım? Bu sorular küstahça değildir — profesyonelcedir. Yapılandırılmış iş deneyiminin nasıl göründüğünü anladığını gösterir ki bu on beş yaşında başlı başına etkileyicidir.\n\nYerleşim sırasında kısa bir günlük tut: ne üzerinde çalıştın, hangi kararları verdin, seni ne şaşırttı? Bu günlük sonraki her başvurunun ve mülakatın ham materyali olur. Olmadan, en önemli ayrıntılar — belirli zorluk, belirli karar, belirli sonuç — yerleşim bittikten haftalar sonra silinip gider.\n\nYerleşim sonrasında binadan ayrılmadan önce yazılı referans iste. Özellikle üzerinde çalıştığın görevi ve bir sonucu — ne kadar mütevazı olursa olsun — adlandıran bir referans iste. Ardından kısa bir yansıma yaz — iki ya da üç paragraf — ne yaptığını, ne öğrendiğini ve bunun sonraki çalışma ya da kariyer yönünle nasıl bağlantılı olduğunu açıkla. Bu yansıma, iş deneyimine ilişkin kişisel ifade bölümünün önceden yazılmış hâlidir.\n\nBu yapıyı izleyen bir 10. sınıf yerleşimi, ünlü bir marka adıyla yapılan 12. sınıf boşluk haftasından çok daha değerlidir. Üzerine inşa etmek için iki ek yıl verir — ve rekabetçi üniversite ve staj başvurularında bu bileşik zaman avantajını abartmak zordur.`,
       },
     ],
-    cta: { label: 'Staj hazırlık raporunu al →', href: '/apply' },
+    cta: { label: 'Staj hazırlık raporunu al →', href: '/tr/apply' },
   },
   {
     slug: 'data-analytics-internship-students-uk',
@@ -449,7 +449,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `On sekiz yaşın altındaki öğrenciler için veri analitiği stajları diğer iş deneyimi türlerine göre daha az duyuruluyor; ama çoğu öğrencinin fark ettiğinden çok daha geniş bir kuruluş yelpazesinde mevcut.\n\nEn erişilebilir yol hastaneler, kamu kurumları, perakendeciler, bankalar ve sigorta şirketleri gibi veri yoğun kuruluşların resmi programlarıdır. Hepsi lise öğrencisi kabul etmez ve kurallar her yıl değişir, bu yüzden her kurumun kariyer sayfasına bak. Başvuru süreci varsa somut bir kişisel ifade ve kendi yaptığın küçük bir veri projesi, genel bir ilgiden daha çok şey gösterir.\n\nİkinci yol küçük veri danışmanlık şirketleri ve analitik ajanslar aracılığıyla. Bu kuruluşlar genellikle kurumsal bir programın ölçeğini sunamazlar; ama bir öğrenci onlarla yerleştirildiğinde gerçek müşteri çalışmasına fiilen katkıda bulunabildiğinden çoğu zaman daha gerçekten yapılandırılmış çalışma sağlarlar. Belirli bir ilgi alanını adlandıran — perakende verisi, sağlık verisi, spor analitiği — ve yaptığın küçük bir analizi paylaşan bir e-posta, genel bir ilgi ifadesinden çok daha etkili bir yaklaşımdır.\n\nÜçüncü yol sivil toplum kuruluşları ve topluluk örgütleri için gönüllü veri çalışmasıdır. Pek çok sivil toplum kuruluşu — bağış kayıtları, program sonuçları, yararlananların verileri — iç kaynaktan yoksun oldukları için düzgünce analiz edemedikleri veri setlerine sahiptir. Basit bir analiz raporu üretmeyi teklif etmek gerçek bir hizmettir ve sonraki başvurularda referans verilebilecek gerçek bir çıktı üretir.`,
       },
     ],
-    cta: { label: 'Veri Analitiği değerlendirmesini al →', href: '/apply' },
+    cta: { label: 'Veri Analitiği değerlendirmesini al →', href: '/tr/apply' },
   },
   {
     slug: 'ucas-personal-statement-work-experience',
@@ -475,7 +475,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Eduentry hazırlık raporun varsa onu bir yeterlilik belgesi olarak değil, hazırlık aracı olarak gör. Bu, kendi testimizin sonucudur. Kabul ekipleri onu tanımaz ve istemez; bu yüzden tek başına bir puan kişisel ifadeye pek bir şey katmaz.\n\nDeğer katabilecek şey, sonrasında ne yaptığındır. Yaptığın işe odaklan ve yalnızca senin için doğru olanı yaz.\n\nÖrneğin: "Bir deneme testi piyasa sorularında zorlandığımı gösterdi. Bunun üzerine her hafta bir iş haberi okuyup kısa bir özet yazdım. Fiyatlandırmaya ilgim böyle başladı."\n\nÖnemli olan yansımadır: neyi fark ettin, ne yaptın ve ne öğrendin. Kişisel ifadede yer sınırlı, bu yüzden önceliği deneyimlerine ve okumalarına ver.`,
       },
     ],
-    cta: { label: 'Değerlendirme raporunu al →', href: '/apply' },
+    cta: { label: 'Değerlendirme raporunu al →', href: '/tr/apply' },
   },
   {
     slug: 'digital-marketing-internship-no-experience',
@@ -501,7 +501,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Eduentry Dijital Pazarlama değerlendirmesi SEO akıl yürütmesi, analitik yorumlama, kampanya planlaması, içerik stratejisi, ücretli medya mantığı ve uyumluluk konularını kapsar. Her aşama için 0–100 arası bir puan alırsın. Bu, kendi testimizin sonucudur; diğer öğrencilerle bir sıralama değildir.\n\nSonucu hazırlanmak için kullan. Bir konuda zorlandıysan üzerine çalış ve ne yaptığını anlat: "Kampanya metrikleri başta zor geldi, bu yüzden okul kulübümüzün hesabı için basit bir tablo hazırladım." Bu, bir puandan daha iyi bir cümledir.\n\nKendi hazırladığın marka analizi ve Google tamamlama belgen, önceki iş deneyimi olmayan bir öğrenci için güvenilir bir başvuru paketidir. İkisi birlikte, pazarlamaya yönelik genel coşku yerine spesifik, kasıtlı bir hazırlık yaptığını gösteriyor.\n\nSon adım takiptir. Çoğu öğrenci tek başvuru gönderip bekler. On başvuru gönder, bir hafta sonra bir kez takip et ve aldığın geri bildirime göre yaklaşımını uyarla. Okul çağında dijital pazarlama yerleşimleri için piyasa doymuş değil — kanıtlanmış analitik yeteneğin, net bir ilginin ve doğrudan, spesifik ulaşımın kombinasyonu olması gerekenden daha nadir ve seçiciler buna yanıt veriyor.`,
       },
     ],
-    cta: { label: 'Dijital Pazarlama değerlendirmesini başlat →', href: '/apply' },
+    cta: { label: 'Dijital Pazarlama değerlendirmesini başlat →', href: '/tr/apply' },
   },
 ]
 

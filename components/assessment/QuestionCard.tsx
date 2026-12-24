@@ -128,13 +128,14 @@ interface QuestionCardProps {
   onBack?: () => void
   questionNumber: number
   totalQuestions: number
-  /** Omitted by the internship test, which is in English. */
   t?: AssessmentStrings
+  /** Replaces the topic name. The internship test has too many topics to translate. */
+  badge?: string
 }
 
 // ── Component ─────────────────────────────────────────────────────────────────
 
-export default function QuestionCard({ question, onAnswer, onNext, onBack, questionNumber, totalQuestions, t }: QuestionCardProps) {
+export default function QuestionCard({ question, onAnswer, onNext, onBack, questionNumber, totalQuestions, t, badge }: QuestionCardProps) {
   const card = t?.card ?? CARD_EN
   const counter = t?.progress.question ?? CARD_EN.question
   const rtl = t?.dir === 'rtl'
@@ -164,7 +165,8 @@ export default function QuestionCard({ question, onAnswer, onNext, onBack, quest
   }
 
   const colors  = SUBJECT_COLORS[question.subject] ?? SUBJECT_COLORS.english
-  const milestone = feedback ? null : questionNumber === 5 ? card.milestone5 : questionNumber === 10 ? card.milestone10 : null
+  // The messages count down from 15 questions, so shorter sections show none
+  const milestone = feedback || totalQuestions !== 15 ? null : questionNumber === 5 ? card.milestone5 : questionNumber === 10 ? card.milestone10 : null
 
   function optionBtnClass(optionId: string): string {
     if (feedback) {
@@ -223,7 +225,7 @@ export default function QuestionCard({ question, onAnswer, onNext, onBack, quest
         </div>
         <span className={cn('inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full', colors.badge)}>
           <span className={cn('w-1.5 h-1.5 rounded-full flex-shrink-0', colors.dot)} />
-          {topicName(t ?? { topics: TOPICS_EN }, question.topic)}
+          {badge ?? topicName(t ?? { topics: TOPICS_EN }, question.topic)}
         </span>
       </div>
 

@@ -6,6 +6,7 @@ import { BLOG_POSTS_FR } from '@/app/blog/posts-fr'
 import { BLOG_POSTS_AR } from '@/app/blog/posts-ar'
 import { BLOG_POSTS_ZH } from '@/app/blog/posts-zh'
 import { BLOG_POSTS_RU } from '@/app/blog/posts-ru'
+import { schoolApplyPath } from './paths'
 import { TRACK_I18N, type TrackId, type Locale } from './track-i18n'
 
 interface Props {
@@ -64,7 +65,7 @@ const FACT_LABELS: Record<Locale, [string, string, string, string]> = {
 const testFacts = (locale: Locale) =>
   ['34', '4', '~20', '£0'].map((stat, i) => ({ stat, label: FACT_LABELS[locale][i] }))
 
-// The Magenta Networks fellowship. Its page exists in English and Turkish only.
+// The Magenta Networks fellowship.
 const FELLOWSHIP: Record<Locale, { eyebrow: string; heading: string; body: string; cta: string; href: string }> = {
   tr: {
     eyebrow: '14–22 YAŞ',
@@ -226,7 +227,7 @@ export default function TrackPageTemplate({ track, locale }: Props) {
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <CtaLink
-              href="/apply"
+              href={schoolApplyPath(locale)}
               label={ctaLabel}
               className="inline-flex items-center justify-center bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-8 py-4 rounded-xl font-semibold hover:opacity-90 transition-opacity text-lg shadow-[0_0_24px_rgba(99,102,241,0.3)]"
             >
@@ -301,7 +302,7 @@ export default function TrackPageTemplate({ track, locale }: Props) {
 
           <div className="mt-10 text-center">
             <CtaLink
-              href="/apply"
+              href={schoolApplyPath(locale)}
               label={`${ctaLabel}_roles`}
               className="inline-block bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-8 py-4 rounded-xl font-semibold hover:opacity-90 transition-opacity text-lg shadow-[0_0_24px_rgba(99,102,241,0.3)]"
             >
@@ -367,7 +368,7 @@ export default function TrackPageTemplate({ track, locale }: Props) {
 
           <div className="mt-10">
             <CtaLink
-              href="/apply"
+              href={schoolApplyPath(locale)}
               label={`${ctaLabel}_phases`}
               className="inline-block bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-8 py-4 rounded-xl font-semibold hover:opacity-90 transition-opacity text-lg shadow-[0_0_24px_rgba(99,102,241,0.3)]"
             >
@@ -496,7 +497,7 @@ export default function TrackPageTemplate({ track, locale }: Props) {
             {d.finalCta.p}
           </p>
           <CtaLink
-            href="/apply"
+            href={schoolApplyPath(locale)}
             label={`${ctaLabel}_final`}
             className="inline-block bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-10 py-5 rounded-xl font-semibold hover:opacity-90 transition-opacity text-xl shadow-[0_0_24px_rgba(99,102,241,0.3)]"
           >

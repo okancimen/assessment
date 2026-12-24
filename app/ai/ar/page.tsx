@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: PAGE_URL,
-    languages: { 'en-GB': BASE_URL, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: PAGE_URL, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
+    languages: { 'en-GB': `${BASE_URL}/en`, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: PAGE_URL, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
@@ -213,7 +213,7 @@ export default function ArabicHomePage() {
 
           <div className="flex items-center justify-center gap-3 flex-wrap mb-12">
             <Link
-              href="/apply"
+              href="/ar/apply"
               className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-7 py-3.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity shadow-[0_0_24px_rgba(99,102,241,0.3)]"
             >
               ابدأ التقييم مجاناً — 20 دقيقة
@@ -282,7 +282,7 @@ export default function ArabicHomePage() {
               أربعة مسارات.<br />
               <span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">تقييم واحد.</span>
             </h2>
-            <Link href="/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
+            <Link href="/ar/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">
               ← مقارنة كل المسارات
             </Link>
           </div>
@@ -384,7 +384,7 @@ export default function ArabicHomePage() {
               <p className="text-white/40 text-sm leading-relaxed mb-8">
                 بمجرد الانتهاء من آخر سؤال، تُحسب درجة الذكاء الاصطناعي على الفور. ثم يظهر تقريرك الكامل في حسابك.
               </p>
-              <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
+              <Link href="/ar/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 ابدأ التقييم
                 <svg className="w-4 h-4 text-[#7C3AED] rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -497,7 +497,7 @@ export default function ArabicHomePage() {
             34 سؤالاً. 20 دقيقة. تقرير ذكاء اصطناعي شخصي وفكرة واضحة عما تحتاج إلى تطويره قبل التقديم على التدريب.
           </p>
           <Link
-            href="/apply"
+            href="/ar/apply"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-10 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity shadow-[0_0_40px_rgba(99,102,241,0.25)]"
           >
             ابدأ التقييم مجاناً →

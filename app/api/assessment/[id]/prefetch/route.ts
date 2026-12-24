@@ -53,7 +53,7 @@ export async function POST(
     if (!authorized) return NextResponse.json({ ok: false })
 
     if (isInternship) {
-      return await handleInternshipPrefetch(id, db, session, isUniversity)
+      return await handleInternshipPrefetch(id, db, session, isUniversity, toAssessmentLocale(assessment.locale))
     }
     return await handleAcademicPrefetch(id, db, session, child, toAssessmentLocale(assessment.locale))
   } catch {
@@ -108,7 +108,7 @@ async function handleAcademicPrefetch(id: string, supabase: any, session: any, c
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-async function handleInternshipPrefetch(id: string, supabase: any, session: any, isUniversity: boolean) {
+async function handleInternshipPrefetch(id: string, supabase: any, session: any, isUniversity: boolean, locale: AssessmentLocale) {
   const { data: profile } = await supabase
     .from(isUniversity ? 'university_profiles' : 'internship_profiles')
     .select(isUniversity ? 'track_preference' : 'track_preferences, admin_assigned_track')
@@ -153,7 +153,7 @@ async function handleInternshipPrefetch(id: string, supabase: any, session: any,
         .map((q: any) => (q.questions.options as { text: string }[]).map((o) => o.text))
     : []
 
-  const questionData = await generateInternshipQuestion(targetSubject, track, targetDifficulty, usedTexts, usedInterestOptions, isUniversity)
+  const questionData = await generateInternshipQuestion(targetSubject, track, targetDifficulty, usedTexts, usedInterestOptions, isUniversity, locale)
 
   const { data: question } = await supabase.from('questions').insert({
     subject: targetSubject, topic: questionData.topic, difficulty: questionData.difficulty,

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { cohortText } from '@/app/ai/_lib/cohorts'
 import { FELLOWSHIP_LANGUAGES } from '@/app/ai/_lib/fellowship-i18n'
 
 const BASE_URL = 'https://eduentry.ai'
@@ -69,7 +70,7 @@ const TRACKS = [
   },
 ]
 
-const FAQS = [
+const faqList = (cohort: ReturnType<typeof cohortText>) => [
   {
     q: 'Who is eligible to apply?',
     a: 'Students aged 14–22, anywhere in the world. University students apply with the fellowship form. School students take our internship readiness test instead. There are no GPA requirements. The top 10% of scorers are invited to a 48-hour practical task, and that task decides who is offered a place. If you are under 18, a parent or guardian must agree before you join.',
@@ -96,7 +97,7 @@ const FAQS = [
   },
   {
     q: 'When does the next cohort start, and what is the deadline?',
-    a: 'Cohort 1 starts on 10 January 2027. Applications close 7 days before each cohort starts, so the deadline for Cohort 1 is 3 January 2027. We take up to 5 students a month.',
+    a: cohort.faq,
   },
 ]
 
@@ -115,21 +116,23 @@ const SERVICE_JSON_LD = {
   ],
 }
 
-const FAQ_JSON_LD = {
+const faqJsonLd = (faqs: ReturnType<typeof faqList>) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: FAQS.map(f => ({
+  mainEntity: faqs.map(f => ({
     '@type': 'Question',
     name: f.q,
     acceptedAnswer: { '@type': 'Answer', text: f.a },
   })),
-}
+})
 
 export default function WorkExperiencePage() {
+  const cohort = cohortText('en')
+  const faqs = faqList(cohort)
   return (
     <main className="flex-1 bg-black text-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(SERVICE_JSON_LD) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(faqs)) }} />
 
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden min-h-screen flex flex-col justify-center px-6 pt-24 pb-20">
@@ -152,7 +155,7 @@ export default function WorkExperiencePage() {
               boxShadow: '0 0 24px rgba(167,139,250,0.15)',
             }}>
             <span className="w-1.5 h-1.5 rounded-full bg-[#A78BFA] animate-pulse" />
-            COHORT 1 — LAUNCHING JAN 10, 2027 &nbsp;·&nbsp; UP TO 5 PLACES
+            {cohort.badge} &nbsp;·&nbsp; UP TO 5 PLACES
           </div>
 
           {/* Headline */}
@@ -190,11 +193,11 @@ export default function WorkExperiencePage() {
               href="#cohort"
               className="px-8 py-4 rounded-xl font-semibold text-white text-base border border-white/20 hover:bg-white/[0.06] transition-all"
             >
-              View Cohort 1 Structure
+              See How It Works
             </a>
           </div>
           <p className="-mt-8 mb-14 text-sm text-gray-400">
-            At school? <Link href="/apply" className="text-[#A78BFA] hover:underline">Take the school student test</Link> instead. Applications close 3 January 2027.
+            At school? <Link href="/apply" className="text-[#A78BFA] hover:underline">Take the school student test</Link> instead. {cohort.deadline}
           </p>
 
           {/* Trust bar */}
@@ -421,7 +424,7 @@ export default function WorkExperiencePage() {
           </div>
 
           <div className="space-y-3">
-            {FAQS.map((faq) => (
+            {faqs.map((faq) => (
               <details
                 key={faq.q}
                 className="group border border-white/[0.08] rounded-xl overflow-hidden"

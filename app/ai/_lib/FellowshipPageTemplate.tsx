@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { FELLOWSHIP_I18N, FELLOWSHIP_LANGUAGES, type FellowshipLocale } from './fellowship-i18n'
+import { cohortText } from './cohorts'
+import { COHORT_ANSWER, FELLOWSHIP_I18N, FELLOWSHIP_LANGUAGES, type FellowshipLocale } from './fellowship-i18n'
+import { fellowshipApplyPath, schoolApplyPath } from './paths'
 
 const BASE_URL = 'https://eduentry.ai'
 const BUTTON = { background: 'linear-gradient(135deg, #A78BFA 0%, #7C3AED 100%)', boxShadow: '0 0 32px rgba(167,139,250,0.35)' }
@@ -45,6 +47,9 @@ export function fellowshipMetadata(locale: FellowshipLocale): Metadata {
 export default function FellowshipPageTemplate({ locale }: { locale: FellowshipLocale }) {
   const t = FELLOWSHIP_I18N[locale]
   const url = FELLOWSHIP_LANGUAGES[locale]
+  const cohort = cohortText(locale)
+  const faqs = t.faq.list.map(({ q, a }) => ({ q, a: a === COHORT_ANSWER ? cohort.faq : a }))
+  const applyPath = fellowshipApplyPath(locale)
   const isRTL = locale === 'ar'
   // Letter spacing and monospace fonts break the joins between Arabic letters
   const wide = isRTL ? '' : 'font-mono tracking-widest'
@@ -69,7 +74,7 @@ export default function FellowshipPageTemplate({ locale }: { locale: FellowshipL
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     inLanguage: locale,
-    mainEntity: t.faq.list.map(({ q, a }) => ({
+    mainEntity: faqs.map(({ q, a }) => ({
       '@type': 'Question',
       name: q,
       acceptedAnswer: { '@type': 'Answer', text: a },
@@ -94,7 +99,7 @@ export default function FellowshipPageTemplate({ locale }: { locale: FellowshipL
         <div className="max-w-4xl mx-auto relative z-10 text-center">
           <div className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold ${wide} mb-10 border border-[#A78BFA]/50 bg-[#A78BFA]/[0.08] text-[#A78BFA]`}>
             <span className="w-1.5 h-1.5 rounded-full bg-[#A78BFA] animate-pulse shrink-0" />
-            <span>{t.hero.badge[0]} &nbsp;·&nbsp; {t.hero.badge[1]}</span>
+            <span>{cohort.badge} &nbsp;·&nbsp; {t.hero.places}</span>
           </div>
 
           <h1 className={`text-4xl sm:text-6xl font-bold mb-6 ${isRTL ? 'leading-[1.3]' : 'tracking-tight leading-[1.12]'}`}>
@@ -110,16 +115,16 @@ export default function FellowshipPageTemplate({ locale }: { locale: FellowshipL
           <p className="text-sm text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">{t.hero.owner}</p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
-            <Link href="/work-experience/apply" className="px-8 py-4 rounded-xl font-semibold text-black text-base transition-all hover:opacity-90 active:scale-[0.98]" style={BUTTON}>
+            <Link href={applyPath} className="px-8 py-4 rounded-xl font-semibold text-black text-base transition-all hover:opacity-90 active:scale-[0.98]" style={BUTTON}>
               {t.hero.cta}
             </Link>
             <a href="#cohort" className="px-8 py-4 rounded-xl font-semibold text-white text-base border border-white/20 hover:bg-white/[0.06] transition-all">
               {t.hero.ctaSecondary}
             </a>
           </div>
-          <p className="text-sm text-gray-400 mb-2">{t.hero.english}</p>
+          <p className="text-sm text-gray-400 mb-2">{t.hero.language}</p>
           <p className="mb-14 text-sm text-gray-400">
-            {t.hero.school[0]}<Link href="/apply" className="text-[#A78BFA] hover:underline">{t.hero.school[1]}</Link>{t.hero.school[2]}
+            {t.hero.school[0]}<Link href={schoolApplyPath(locale)} className="text-[#A78BFA] hover:underline">{t.hero.school[1]}</Link>{t.hero.school[2]} {cohort.deadline}
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm text-white/60">
@@ -232,7 +237,7 @@ export default function FellowshipPageTemplate({ locale }: { locale: FellowshipL
             ))}
           </ol>
           <div className="mt-14 text-center">
-            <Link href="/work-experience/apply" className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-black text-base transition-all hover:opacity-90" style={BUTTON}>
+            <Link href={applyPath} className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-semibold text-black text-base transition-all hover:opacity-90" style={BUTTON}>
               {t.selection.cta}
             </Link>
           </div>
@@ -247,7 +252,7 @@ export default function FellowshipPageTemplate({ locale }: { locale: FellowshipL
             <h2 className="text-3xl font-bold text-white">{t.faq.heading}</h2>
           </div>
           <div className="space-y-3">
-            {t.faq.list.map(({ q, a }) => (
+            {faqs.map(({ q, a }) => (
               <details key={q} className="group border border-white/[0.08] rounded-xl overflow-hidden">
                 <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none text-white font-medium hover:bg-white/[0.02] transition-colors">
                   <span>{q}</span>

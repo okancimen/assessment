@@ -4,6 +4,8 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { isAdminEmail } from '@/lib/admin'
 import { withOverloadRetry } from '@/lib/claude/questions'
 import { INTERNSHIP_PHASE_LABELS } from '@/types'
+import { LANGUAGE_NAMES, isInLanguage, isTranslated } from '@/lib/claude/language'
+import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { anthropic } from '@/lib/claude/client'
 
 export async function POST(
@@ -60,11 +62,13 @@ export async function POST(
       ? Object.entries(scores.track_fit).map(([t, v]) => `${t.replace('_', ' ')}: ${v}%`).join(', ')
       : 'not available'
 
+    const locale = toAssessmentLocale(assessment.locale)
+
     const prompt = `You are writing personalised phase insight cards for a ${assessment.assessment_type === 'internship_university' ? 'university' : 'high school'} student's internship assessment report.
 
 Overall readiness tier: ${scores.tier ?? 'Developing'}
 
-For each phase below, write exactly 2-3 bullet points: 1-2 strength observations and exactly 1 growth area. Keep each bullet under 20 words. Tone: encouraging, honest, professional. Suitable for both student and parent. You do not know the student's name, so do not use a name or a placeholder.
+For each phase below, write exactly 2-3 bullet points: 1-2 strength observations and exactly 1 growth area. Keep each bullet under 20 words. Tone: encouraging, honest, professional. Suitable for both student and parent. You do not know the student's name, so do not use a name or a placeholder.${isTranslated(locale) ? `\nWrite every bullet in ${LANGUAGE_NAMES[locale]}, in natural wording. Keep the JSON keys and titles exactly as shown. Never use straight double quotes inside a bullet.` : ''}
 
 Phases:
 - ${INTERNSHIP_PHASE_LABELS.aptitude}: score ${scores.aptitude ?? 0}/100
@@ -83,7 +87,7 @@ Respond with ONLY valid JSON:
     const msg = await withOverloadRetry(() =>
       anthropic.messages.create({
         model: 'claude-sonnet-4-6',
-        max_tokens: 800,
+        max_tokens: isTranslated(locale) ? 2000 : 800,
         messages: [{ role: 'user', content: prompt }],
       })
     )
@@ -95,6 +99,13 @@ Respond with ONLY valid JSON:
       insights = JSON.parse(match ? match[0] : '{}')
     } catch {
       insights = {}
+    }
+
+    // Not saved when faulty, so that the student can try again
+    const complete = ['aptitude', 'domain', 'soft_skills', 'interest'].every((p) => Array.isArray(insights[p]?.bullets) && insights[p].bullets.length > 0)
+    if (!complete || !isInLanguage(Object.values(insights).flatMap((i) => i.bullets).join('\n'), locale)) {
+      console.error('[internship/insights] faulty reply', msg.stop_reason)
+      return NextResponse.json({ error: 'Insights could not be created' }, { status: 502 })
     }
 
     await db

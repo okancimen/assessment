@@ -2,31 +2,22 @@
 
 import { useState, useRef, useEffect } from 'react'
 import { usePathname } from 'next/navigation'
+import { detectLocale, pathInLocale } from '@/app/ai/_lib/paths'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 
-const LANGUAGES = [
-  { code: 'EN', label: 'English',   flag: '🇬🇧', href: '/en' },
-  { code: 'FR', label: 'Français',  flag: '🇫🇷', href: '/fr' },
-  { code: 'ES', label: 'Español',   flag: '🇪🇸', href: '/es' },
-  { code: 'TR', label: 'Türkçe',    flag: '🇹🇷', href: '/tr' },
-  { code: 'AR', label: 'العربية',   flag: '🇸🇦', href: '/ar' },
-  { code: 'RU', label: 'Русский',   flag: '🇷🇺', href: '/ru' },
-  { code: 'ZH', label: '中文',      flag: '🇨🇳', href: '/zh' },
+const LANGUAGES: { code: AssessmentLocale; label: string; flag: string }[] = [
+  { code: 'en', label: 'English',  flag: '🇬🇧' },
+  { code: 'fr', label: 'Français', flag: '🇫🇷' },
+  { code: 'es', label: 'Español',  flag: '🇪🇸' },
+  { code: 'tr', label: 'Türkçe',   flag: '🇹🇷' },
+  { code: 'ar', label: 'العربية',  flag: '🇸🇦' },
+  { code: 'ru', label: 'Русский',  flag: '🇷🇺' },
+  { code: 'zh', label: '中文',     flag: '🇨🇳' },
 ]
-
-const PATH_TO_CODE: Record<string, string> = {
-  '/tr': 'TR', '/fr': 'FR', '/es': 'ES', '/ar': 'AR', '/ru': 'RU', '/zh': 'ZH', '/en': 'EN',
-}
-
-function detectLang(pathname: string): string {
-  for (const [prefix, code] of Object.entries(PATH_TO_CODE)) {
-    if (pathname === prefix || pathname.startsWith(prefix + '/')) return code
-  }
-  return 'EN'
-}
 
 export default function LanguagePicker() {
   const pathname = usePathname()
-  const current = detectLang(pathname)
+  const current = detectLocale(pathname)
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
 
@@ -48,7 +39,7 @@ export default function LanguagePicker() {
         aria-label="Select language"
       >
         <span>{active.flag}</span>
-        <span className="font-medium">{active.code}</span>
+        <span className="font-medium">{active.code.toUpperCase()}</span>
         <svg
           className={`w-2 h-2 mt-px transition-transform ${open ? 'rotate-180' : ''}`}
           viewBox="0 0 8 5" fill="currentColor" aria-hidden="true"
@@ -60,12 +51,13 @@ export default function LanguagePicker() {
       {open && (
         <div className="absolute top-full right-0 pt-3 z-50">
           <div className="bg-[#111] rounded-2xl border border-white/[0.08] shadow-xl shadow-black/50 p-1.5 w-40">
-            {LANGUAGES.map(({ code, label, flag, href }) => (
+            {LANGUAGES.map(({ code, label, flag }) => (
               <a
                 key={code}
-                href={href}
+                href={pathInLocale(pathname, code)}
+                hrefLang={code}
                 onClick={() => {
-                  document.cookie = `lang_pref=${code.toLowerCase()}; path=/; max-age=31536000; SameSite=Lax`
+                  document.cookie = `lang_pref=${code}; path=/; max-age=31536000; SameSite=Lax`
                   setOpen(false)
                 }}
                 className="flex items-center justify-between px-3 py-2 rounded-xl hover:bg-white/[0.06] transition-colors"

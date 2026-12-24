@@ -8,7 +8,7 @@ const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/tr`
 
 export const metadata: Metadata = {
-  title: { absolute: 'İngiltere Staj Değerlendirmesi — Ücretsiz Yapay Zeka Raporu | Eduentry.ai' },
+  title: { absolute: 'Staj Değerlendirmesi — Ücretsiz Yapay Zekâ Raporu | Eduentry.ai' },
   description:
     '14–18 yaş lise öğrencileri için ücretsiz yapay zeka destekli staj hazırlık değerlendirmesi. 34 uyarlanabilir soru, 20 dakika. Teknoloji, İş, Veri ve Pazarlama alanları. Anında kişiselleştirilmiş rapor.',
   keywords: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: PAGE_URL,
-    languages: { 'en-GB': BASE_URL, tr: PAGE_URL, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
+    languages: { 'en-GB': `${BASE_URL}/en`, tr: PAGE_URL, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
@@ -38,13 +38,13 @@ export const metadata: Metadata = {
     siteName: 'Eduentry.ai',
     locale: 'tr_TR',
     alternateLocale: ['en_GB', 'es_ES', 'fr_FR', 'ar_AE', 'ru_RU', 'zh_CN'],
-    title: 'İngiltere Staj Değerlendirmesi — Ücretsiz Yapay Zeka Raporu | Eduentry.ai',
+    title: 'Staj Değerlendirmesi — Ücretsiz Yapay Zekâ Raporu | Eduentry.ai',
     description: '14–18 yaş lise öğrencileri için ücretsiz yapay zeka destekli staj hazırlık değerlendirmesi. 34 soru, 4 aşama. Anında kişiselleştirilmiş hazırlık raporu.',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai — Staj Hazırlık Değerlendirmesi' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'İngiltere Staj Değerlendirmesi — Ücretsiz Yapay Zeka Raporu | Eduentry.ai',
+    title: 'Staj Değerlendirmesi — Ücretsiz Yapay Zekâ Raporu | Eduentry.ai',
     description: '14–18 yaş öğrenciler için ücretsiz staj hazırlık değerlendirmesi. 34 soru, anında kişiselleştirilmiş rapor.',
     images: [`${BASE_URL}/opengraph-image`],
   },
@@ -96,7 +96,7 @@ const FAQS = [
   { q: 'Hangi alanı seçmeliyim?',             a: 'Başvururken en fazla üç alan tercihini sıralarsın. İlgi Profili aşaması da en uygun olduğun yeri belirlemeye yardımcı olur — raporun bunu yansıtır.' },
   { q: 'Hazırlık raporum ne zaman gelir?',    a: 'Değerlendirmeyi tamamladıktan hemen sonra. 34 sorunun tamamını bitirdiğinde yapay zeka puanlama anında çalışır ve raporun hesabında hazır olur.' },
   { q: 'Değerlendirmemi özgeçmişimde kullanabilir miyim?', a: 'Evet. Hazırlık raporun, başvurularında doğrudan referans gösterebileceğin ölçülebilir bir puan ve alan bazlı beceri dökümü içerir.' },
-  { q: 'İngilizcem yeterli olmasa da başvurabilir miyim?', a: 'Değerlendirme İngilizce olarak sunulmaktadır. Sorular sade ve anlaşılır bir dille yazılmıştır. Günlük konuşma seviyesinde İngilizce yeterlidir.' },
+  { q: 'Değerlendirme hangi dilde?', a: 'Başvuru formu, sorular ve rapor Türkçedir. Değerlendirmeyi İngilizce, İspanyolca, Fransızca, Arapça, Rusça ve Çince olarak da çözebilirsin.' },
 ]
 
 const ORGANIZATION_SCHEMA = {
@@ -124,7 +124,7 @@ const WEBPAGE_SCHEMA = {
   '@type': 'WebPage',
   '@id': `${PAGE_URL}/#webpage`,
   url: PAGE_URL,
-  name: 'İngiltere Staj Değerlendirmesi — Ücretsiz Yapay Zeka Raporu | Eduentry.ai',
+  name: 'Staj Değerlendirmesi — Ücretsiz Yapay Zekâ Raporu | Eduentry.ai',
   description: '14–18 yaş lise öğrencileri için ücretsiz yapay zeka destekli staj hazırlık değerlendirmesi. 34 soru, 4 aşama. Anında kişiselleştirilmiş hazırlık raporu.',
   inLanguage: 'tr',
   isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
@@ -202,7 +202,7 @@ export default function TurkishHomePage() {
             Erken atılan her adım, gelecekte seni birkaç adım öne taşır. Peki, sen profesyonel dünyaya adım atmaya ne kadar hazırsın? Lise ve üniversite öğrencileri için tasarlanan 34 soruluk akıllı staj analizi ile tanış! 4 kritik profesyonel kulvardaki yetkinliklerini ölç, sana özel gelişim raporunu al ve iş dünyasına hazır olduğunu şimdiden göster.
           </p>
           <div className="flex items-center justify-center gap-3 flex-wrap mb-12">
-            <Link href="/apply" className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-7 py-3.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity shadow-[0_0_24px_rgba(99,102,241,0.3)]">
+            <Link href="/tr/apply" className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-7 py-3.5 rounded-lg font-semibold text-sm hover:opacity-90 transition-opacity shadow-[0_0_24px_rgba(99,102,241,0.3)]">
               Ücretsiz değerlendirmeyi başlat — 20 dk
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
@@ -242,7 +242,7 @@ export default function TurkishHomePage() {
           <p className="font-mono text-[11px] text-[#818CF8] uppercase tracking-[0.2em] mb-4">// Mevcut alanlar</p>
           <div className="flex items-end justify-between mb-12 gap-6 flex-wrap">
             <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight leading-tight">Dört yol.<br /><span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Tek değerlendirme.</span></h2>
-            <Link href="/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">Tüm alanları karşılaştır →</Link>
+            <Link href="/tr/apply" className="text-sm font-medium text-white/40 hover:text-white/80 transition-colors whitespace-nowrap">Tüm alanları karşılaştır →</Link>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             {INTERNSHIP_TRACKS.map((track) => {
@@ -321,7 +321,7 @@ export default function TurkishHomePage() {
             <div>
               <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight mb-6 leading-tight">Raporun.<br /><span className="bg-gradient-to-r from-[#818CF8] to-[#A78BFA] bg-clip-text text-transparent">Anında.</span></h2>
               <p className="text-white/40 text-sm leading-relaxed mb-8">Son soruyu tamamladığın anda puanlama başlar. Raporun ardından hesabında görünür.</p>
-              <Link href="/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
+              <Link href="/tr/apply" className="inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] bg-clip-text text-transparent hover:opacity-80 transition-opacity">
                 Değerlendirmeyi başlat
                 <svg className="w-4 h-4 text-[#7C3AED]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
               </Link>
@@ -409,7 +409,7 @@ export default function TurkishHomePage() {
             Hemen başvur.<br /><span className="bg-gradient-to-r from-[#818CF8] via-[#6366F1] to-[#A78BFA] bg-clip-text text-transparent">Ücretsiz.</span>
           </h2>
           <p className="text-white/40 mb-10 text-lg">34 soru. 20 dakika. Kişiselleştirilmiş rapor ve gerçek bir iş tecrübesine doğru ilk adım.</p>
-          <Link href="/apply" className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-10 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity shadow-[0_0_40px_rgba(99,102,241,0.25)]">
+          <Link href="/tr/apply" className="inline-flex items-center gap-2 bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white px-10 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity shadow-[0_0_40px_rgba(99,102,241,0.25)]">
             Başvuruyu başlat
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
           </Link>

@@ -41,7 +41,7 @@ export default function TermsPage() {
 
       <main className="max-w-3xl mx-auto px-6 py-16">
         <h1 className="text-4xl font-bold text-gray-900 mb-3">Terms of Service</h1>
-        <p className="text-sm text-gray-500 mb-10">Last updated: 24 December 2026</p>
+        <p className="text-sm text-gray-500 mb-10">Last updated: 25 December 2026</p>
 
         <div className="space-y-10">
 
@@ -68,10 +68,9 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">3. Eligibility</h2>
             <ul className="list-disc list-inside text-gray-600 space-y-2 leading-relaxed">
-              <li>You must be at least 18 years old to create an account.</li>
-              <li>Accounts may only be created by parents or legal guardians on behalf of children.</li>
-              <li>Children must not create their own accounts without parental consent and supervision.</li>
-              <li>By registering, you confirm that you are a parent or guardian of the child profiles you create.</li>
+              <li><strong className="text-gray-800">Academic assessment:</strong> accounts are created by a parent or legal guardian aged 18 or over, on behalf of the child.</li>
+              <li><strong className="text-gray-800">Internship assessment and fellowship:</strong> students aged 14 or over may create their own account. Under-18s must give us the name and email address of a parent or guardian, whom we ask to agree. We do not offer a fellowship place to anyone under 18 without that agreement.</li>
+              <li>By registering, you confirm that you are the parent or guardian of any child profiles you create.</li>
             </ul>
           </section>
 

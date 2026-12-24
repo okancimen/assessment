@@ -1,6 +1,8 @@
 import { EMAIL_STRINGS } from '@/lib/assessment-email-i18n'
 import { fmt } from '@/lib/assessment-i18n/format'
 import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { INTERNSHIP_STRINGS } from '@/lib/internship-i18n/test'
+import { GUARDIAN_MESSAGES } from '@/lib/internship-i18n/guardian'
 
 async function sendEmail(to: string, subject: string, html: string): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY
@@ -15,27 +17,6 @@ async function sendEmail(to: string, subject: string, html: string): Promise<voi
     const body = await res.text().catch(() => '')
     throw new Error(`Resend error ${res.status}: ${body}`)
   }
-}
-
-export async function sendInternshipConfirmationEmail(opts: {
-  to: string
-  name: string
-  track: string
-}): Promise<void> {
-  await sendEmail(
-    opts.to,
-    'Your internship application is received',
-    `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-      <h1 style="font-size:22px;font-weight:700;margin:0 0 6px">Application Received</h1>
-      <p style="color:#6b7280;margin:0 0 20px;font-size:14px">Hi ${opts.name}, your internship application for the <strong>${opts.track}</strong> track has been received.</p>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 28px">Your assessment is ready. Log in to Eduentry to start when you're ready — you can pause and resume at any time.</p>
-      <a href="${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://eduentry.com'}/dashboard"
-         style="display:block;background:#4f46e5;color:#fff;text-decoration:none;text-align:center;padding:15px;border-radius:10px;font-weight:600;font-size:15px;margin-bottom:28px">
-        Go to dashboard →
-      </a>
-      <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry · Internship Assessment Platform</p>
-    </div>`
-  )
 }
 
 // Applicants type these themselves
@@ -238,6 +219,41 @@ export async function sendGuestResumeReminderEmail(opts: {
     P(e.resume.accountText),
     LINK(opts.claimUrl, e.accountBtn),
   ], e.resume.footer))
+}
+
+export async function sendInternshipConfirmationEmail(opts: {
+  to: string
+  name: string
+  track: string
+  locale: AssessmentLocale
+}): Promise<void> {
+  const m = INTERNSHIP_STRINGS[opts.locale].email
+  await sendEmail(opts.to, m.subject, testEmail(opts.locale, [
+    H1(m.heading),
+    P(fmt(m.text, { name: opts.name, track: opts.track })),
+    P(m.ready),
+    LINK(`${SITE}/dashboard`, m.button),
+  ], m.footer))
+}
+
+/** Asks the parent of an applicant under 18 to agree. */
+export async function sendGuardianEmail(opts: {
+  to: string
+  guardianName: string
+  studentName: string
+  token: string
+  locale: AssessmentLocale
+}): Promise<void> {
+  const m = GUARDIAN_MESSAGES[opts.locale]
+  const v = { name: opts.studentName.slice(0, 80), guardian: opts.guardianName.slice(0, 80) }
+  await sendEmail(opts.to, fmt(m.subject, v), testEmail(opts.locale, [
+    H1(fmt(m.heading, v)),
+    P(fmt(m.hello, v)),
+    P(fmt(m.intro, v)),
+    ...m.terms.map((t) => P(fmt(t, v))),
+    LINK(`${SITE}/guardian/${opts.token}`, m.button),
+    P(m.notYou),
+  ], m.footer))
 }
 
 export async function sendParentLinkNotificationEmail(opts: {

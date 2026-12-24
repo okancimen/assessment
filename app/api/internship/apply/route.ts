@@ -1,8 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { getInternshipSubjects, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
+import { FORMS } from '@/lib/internship-i18n/forms'
 import { sendInternshipConfirmationEmail, sendParentLinkNotificationEmail } from '@/lib/email'
 import { createAdminClient } from '@/lib/supabase/admin'
+import { readGuardian, saveGuardian } from '@/lib/guardian-server'
+import { isMissingLocaleColumn, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 export async function POST(request: NextRequest) {
   try {
@@ -10,6 +13,7 @@ export async function POST(request: NextRequest) {
     const { data: { user } } = await supabase.auth.getUser()
     if (!user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
 
+    const body = await request.json()
     const {
       full_name,
       date_of_birth,
@@ -19,9 +23,8 @@ export async function POST(request: NextRequest) {
       cv_url,
       track_preferences,
       cohort_id,
-      parent_email,
-      gdpr_consent,
-    } = await request.json()
+    } = body
+    const locale = toAssessmentLocale(body.locale)
 
     if (!full_name || !date_of_birth || !school_name || !year_group || !track_preferences?.length) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 })
@@ -35,13 +38,9 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Invalid CV' }, { status: 400 })
     }
 
-    // Calculate age for GDPR consent check
-    const age = Math.floor(
-      (Date.now() - new Date(date_of_birth).getTime()) / (365.25 * 24 * 60 * 60 * 1000)
-    )
-    if (age < 16 && !gdpr_consent) {
-      return NextResponse.json({ error: 'Parental consent required for under-16s' }, { status: 400 })
-    }
+    const checked = readGuardian(body, date_of_birth, user.email)
+    if ('error' in checked) return NextResponse.json({ error: checked.error }, { status: 400 })
+    const { guardian } = checked
 
     const primaryTrack = track_preferences[0] as InternshipTrack
 
@@ -85,15 +84,14 @@ export async function POST(request: NextRequest) {
       if (existingSelf) {
         childId = existingSelf.id
       } else {
-        // Try to link to parent if parent_email provided
+        // Link the student to their parent if the parent has an account
         let parentId: string | null = null
-        if (parent_email) {
+        if (guardian) {
           const { data: parentUsers } = await db.auth.admin.listUsers()
-          const parentUser = parentUsers?.users?.find((u) => u.email === parent_email)
+          const parentUser = parentUsers?.users?.find((u) => u.email?.toLowerCase() === guardian.email.toLowerCase())
           if (parentUser) {
             parentId = parentUser.id
-            // Notify parent
-            sendParentLinkNotificationEmail({ to: parent_email, studentName: full_name }).catch(() => {})
+            sendParentLinkNotificationEmail({ to: guardian.email, studentName: full_name }).catch(() => {})
           }
         }
 
@@ -145,13 +143,15 @@ export async function POST(request: NextRequest) {
     }
 
     // Create assessment
-    const { data: assessment, error: assessmentError } = await db
-      .from('assessments')
-      .insert({ child_id: childId, status: 'pending', assessment_type: 'internship' })
-      .select()
-      .single()
+    const row = { child_id: childId, status: 'pending', assessment_type: 'internship' }
+    const insert = (values: object) => db.from('assessments').insert(values).select().single()
+    let { data: assessment, error: assessmentError } = await insert({ ...row, locale })
+    if (isMissingLocaleColumn(assessmentError)) {
+      console.error('[internship/apply] assessments.locale is missing: run supabase/migration_assessment_locale.sql. Starting in English.')
+      ;({ data: assessment, error: assessmentError } = await insert(row))
+    }
 
-    if (assessmentError) return NextResponse.json({ error: assessmentError.message }, { status: 500 })
+    if (assessmentError || !assessment) return NextResponse.json({ error: assessmentError?.message ?? 'Not saved' }, { status: 500 })
 
     // Create assessment session
     const subjects = getInternshipSubjects(primaryTrack)
@@ -179,12 +179,15 @@ export async function POST(request: NextRequest) {
 
     if (profileError) return NextResponse.json({ error: profileError.message }, { status: 500 })
 
+    if (guardian) await saveGuardian(db, { assessmentId: assessment.id, studentName: full_name, guardian, locale })
+
     // Confirmation email (fire-and-forget)
     if (user.email) {
       sendInternshipConfirmationEmail({
         to: user.email,
         name: full_name,
-        track: primaryTrack.replace('_', ' '),
+        track: FORMS[locale].school.trackNames[primaryTrack],
+        locale,
       }).catch(() => {})
     }
 

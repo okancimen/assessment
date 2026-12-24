@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     'Lise öğrencileri için staj hazırlığına ve üniversite program adayları için kanıta dayalı araştırma ve pratik rehberler.',
   alternates: { canonical: PAGE_URL },
-  robots: { index: false, follow: true },
+  robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
     title: 'İçgörüler — Staj & Program Araştırması | Eduentry.ai',
@@ -58,6 +58,31 @@ const HIGH_SCHOOL_POSTS = [
     slug: 'how-to-differentiate-yourself-at-15',
     title: 'Notlar Artık Yeterli Değil: 16 Yaşında Nasıl Farklılaşırsın?',
     desc: 'Erken kariyer avantajı inşa eden öğrencileri bekleyenlerden ayıran şeyin verilere dayalı bir incelemesi.',
+  },
+  {
+    slug: 'how-to-pass-internship-aptitude-test',
+    title: 'Staj Yetenek Testini Nasıl Geçersin: Sorular Gerçekte Neyi Ölçüyor?',
+    desc: 'Yetenek testleri ne bildiğini değil, nasıl düşündüğünü ölçüyor. Her bölümün gerçekte test ettiği şey ve nasıl hazırlanacağın.',
+  },
+  {
+    slug: 'best-work-experience-year-10-uk',
+    title: '10. Sınıfta İş Deneyimi: Gerçekten Neyin Önemi Var?',
+    desc: 'Yerleşim türü marka adından daha önemlidir. 15 yaşında iş deneyimini gerçekten değerli kılan şey nedir — ve hiç tanıdığın yokken bunu nasıl elde edersin?',
+  },
+  {
+    slug: 'data-analytics-internship-students-uk',
+    title: '18 Yaş Altı Öğrenciler İçin Veri Analitiği Stajı: Ne Test Edilir ve Nasıl Alınır?',
+    desc: 'Okul çağında veri analitiği stajları nadirdir ama erişilebilirdir. Gerçekte ne içerdiğini, hangi becerilerin test edildiğini ve lisans olmadan veri okuryazarlığını nasıl kanıtlayacağını anlat.',
+  },
+  {
+    slug: 'ucas-personal-statement-work-experience',
+    title: 'UCAS Kişisel İfadesinde İş Deneyimi Nasıl Yazılır?',
+    desc: 'Kabul ekipleri bağlam, katkı ve yansıma arıyor — yerleşim listesi değil. İşe yarayan yapı ve örnek cümleler.',
+  },
+  {
+    slug: 'digital-marketing-internship-no-experience',
+    title: 'Hiç Deneyim Olmadan Dijital Pazarlama Stajı Almak: Değerlendirmeden Yerleşime',
+    desc: '16 yaşında dijital pazarlama yerleşimi almak için portföy gerekmez. Pazarlamanın gerçekte ne olduğunu anlamak — ve bunu gösterebilmek gerekir.',
   },
 ]
 
@@ -134,7 +159,7 @@ export default function InsightsTRPage() {
               <h2 className="text-2xl font-bold text-white">Lise Stajı</h2>
               <p className="mt-2 text-sm text-gray-400 max-w-lg">14–18 yaş arası gerçek iş deneyimi edinmek isteyen öğrenciler için rehberler ve araştırmalar.</p>
             </div>
-            <Link href="/apply" className="shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold text-white border border-white/20 hover:bg-white/[0.06] transition-colors whitespace-nowrap">
+            <Link href="/tr/apply" className="shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold text-white border border-white/20 hover:bg-white/[0.06] transition-colors whitespace-nowrap">
               Staj Başvurusu →
             </Link>
           </div>

@@ -42,7 +42,7 @@ export default function PrivacyPage() {
 
       <main className="max-w-3xl mx-auto px-6 py-16">
         <h1 className="text-4xl font-bold text-gray-900 mb-3">Privacy Policy</h1>
-        <p className="text-sm text-gray-500 mb-10">Last updated: 24 December 2026</p>
+        <p className="text-sm text-gray-500 mb-10">Last updated: 25 December 2026</p>
 
         <div className="prose prose-gray max-w-none space-y-10">
 
@@ -83,7 +83,8 @@ export default function PrivacyPage() {
                   <li>School name and year group</li>
                   <li>Track choices (Technology, Business, Data Analytics, or Digital Marketing)</li>
                   <li>Personal statement and CV file, if you choose to add them</li>
-                  <li>A parent&rsquo;s or guardian&rsquo;s email address, if you give one, and confirmation of parental consent for under-16s</li>
+                  <li>If you are under 18: your parent&rsquo;s or guardian&rsquo;s name and email address, and whether and when they agreed</li>
+                  <li>For under-16s: confirmation of parental consent when the account is created</li>
                   <li>Assessment responses across four phases</li>
                   <li>Readiness tier, phase scores, and AI-generated report text</li>
                 </ul>
@@ -91,7 +92,8 @@ export default function PrivacyPage() {
               <div>
                 <h3 className="font-medium text-gray-800 mb-1">University fellowship &mdash; applicant data</h3>
                 <ul className="list-disc list-inside text-gray-600 space-y-1">
-                  <li>Full name, email address, university and year of study</li>
+                  <li>Full name, date of birth, email address, university and year of study</li>
+                  <li>If you are under 18: your parent&rsquo;s or guardian&rsquo;s name and email address, and whether and when they agreed</li>
                   <li>Track choice, and a personal statement and CV if you add them</li>
                   <li>Assessment answers, scores and report</li>
                 </ul>
@@ -126,7 +128,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-3">4. Children&rsquo;s data and minimum age</h2>
             <div className="space-y-3 text-gray-600">
               <p><strong className="text-gray-800">Academic assessment (ages 6–17):</strong> This product is designed for use by parents and guardians on behalf of their children. All child profiles must be created and managed by a verified parent or guardian aged 18 or over. Children do not create their own accounts for this product.</p>
-              <p><strong className="text-gray-800">Internship readiness assessment (ages 14+):</strong> Students aged 14 and above may register and use this product directly. Users under 18 are encouraged to inform a parent or guardian before registering. We do not knowingly allow anyone under 14 to register for any Eduentry product.</p>
+              <p><strong className="text-gray-800">Internship readiness assessment (ages 14+):</strong> Students aged 14 and above may register and use this product directly. Applicants under 18 must tell a parent or guardian and give us their name and email address. We email the parent or guardian once to ask them to agree. They can agree or ask us to delete their details at any time. We do not knowingly allow anyone under 14 to register for any Eduentry product.</p>
               <p><strong className="text-gray-800">Users under 13 (COPPA):</strong> Eduentry does not knowingly collect personal data from children under 13. If we become aware that a user under 13 has registered, we will delete their account and all associated data promptly. If you believe a child under 13 has registered, please contact us at <a href="mailto:privacy@eduentry.com" className="text-indigo-600 hover:underline">privacy@eduentry.com</a>.</p>
               <p>Assessment responses and scores can be seen by the account holder, by our staff when they need them to run the service, and by anyone you share a report link with. If a student gives a parent&rsquo;s email address and that parent has an Eduentry account, the parent can see the student&rsquo;s record. We retain this data for as long as the account is active, or for 3 years after the last login — whichever comes first.</p>
             </div>

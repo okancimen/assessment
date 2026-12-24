@@ -1,4 +1,6 @@
 import type { InternshipQuestion } from '@/lib/claude/internship-questions'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { FIRST_QUESTIONS_I18N } from './internship-first-questions-i18n'
 
 interface ReadyQuestion {
   topic: string
@@ -135,9 +137,12 @@ const UNIVERSITY: ReadyQuestion[] = [
  * A ready-made question 1, so the test starts at once and does not depend on the AI.
  * Null when the test does not open at the expected level.
  */
-export function pickInternshipFirstQuestion(difficulty: number, isUniversity: boolean): InternshipQuestion | null {
+export function pickInternshipFirstQuestion(difficulty: number, isUniversity: boolean, locale: AssessmentLocale = 'en'): InternshipQuestion | null {
   if (difficulty !== FIRST_QUESTION_DIFFICULTY) return null
-  const choices = isUniversity ? UNIVERSITY : SCHOOL
+  const choices: ReadyQuestion[] = locale === 'en'
+    ? (isUniversity ? UNIVERSITY : SCHOOL)
+    : FIRST_QUESTIONS_I18N[locale][isUniversity ? 'university' : 'school']
+        .map(([topic, question, answers, explanation]) => ({ topic, question, answers, explanation }))
   const picked = choices[Math.floor(Math.random() * choices.length)]
 
   const answers: string[] = [...picked.answers]

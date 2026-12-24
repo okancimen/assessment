@@ -12,6 +12,8 @@ interface CandidateDetail {
   kind: 'school' | 'university'
   name: string
   email: string | null
+  age: number | null
+  guardian: { name: string; email: string; confirmedAt: string | null } | null
   school: string
   yearGroup: string
   statement: string | null
@@ -111,6 +113,21 @@ export default function AdminCandidateDetailPage() {
           <Card title="Application">
             <div className="space-y-5">
               {data.email && <p className="text-sm"><a href={`mailto:${data.email}`} className="text-[#4F46E5] hover:underline break-all">{data.email}</a></p>}
+              {(data.guardian || (data.age !== null && data.age < 18)) && (
+                <div>
+                  <p className={LABEL}>Parent or guardian{data.age !== null && ` (student is ${data.age})`}</p>
+                  {data.guardian ? (
+                    <p className="mt-2 text-sm text-[#0F172A]">
+                      {data.guardian.name} · <a href={`mailto:${data.guardian.email}`} className="text-[#4F46E5] hover:underline break-all">{data.guardian.email}</a>
+                      <span className={`block mt-1 font-medium ${data.guardian.confirmedAt ? 'text-emerald-700' : 'text-amber-700'}`}>
+                        {data.guardian.confirmedAt
+                          ? `Agreed on ${new Date(data.guardian.confirmedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`
+                          : 'Has not agreed yet'}
+                      </span>
+                    </p>
+                  ) : <p className="mt-2 text-sm font-medium text-amber-700">No record. Get a parent&apos;s agreement before offering a place.</p>}
+                </div>
+              )}
               <div>
                 <p className={LABEL}>{data.kind === 'university' ? 'Track' : 'Track preferences'}</p>
                 <ol className="flex flex-wrap gap-2 mt-2">
