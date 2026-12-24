@@ -64,8 +64,55 @@ const FACT_LABELS: Record<Locale, [string, string, string, string]> = {
 const testFacts = (locale: Locale) =>
   ['34', '4', '~20', '£0'].map((stat, i) => ({ stat, label: FACT_LABELS[locale][i] }))
 
+// The Magenta Networks fellowship. Its page exists in English and Turkish only.
+const FELLOWSHIP: Record<Locale, { eyebrow: string; heading: string; body: string; cta: string; href: string }> = {
+  tr: {
+    eyebrow: '14–22 YAŞ',
+    heading: 'Gerçek şirket projelerinde çalışmaya hazır mısın?',
+    body: 'En yüksek puan alan %10, Eduentry’nin de sahibi olan Magenta Networks’ün hibrit programında yer almak için pratik bir göreve davet edilir. Program ücretlidir: okul döneminde aylık 1.500 ABD doları, 3 aylık seçenekte toplam 4.500 ABD doları.',
+    cta: 'Programı incele →',
+    href: 'https://eduentry.ai/tr/work-experience',
+  },
+  es: {
+    eyebrow: 'DE 14 A 22 AÑOS',
+    heading: '¿Listo para trabajar en proyectos reales de empresa?',
+    body: 'El 10 % con mejor puntuación pasa a una tarea práctica para optar a una plaza en el programa híbrido de Magenta Networks, empresa propietaria de Eduentry. Es un programa de pago: 1.500 USD al mes durante el curso escolar, o 4.500 USD por 3 meses.',
+    cta: 'Ver el programa (en inglés) →',
+    href: 'https://eduentry.ai/work-experience',
+  },
+  fr: {
+    eyebrow: 'DE 14 À 22 ANS',
+    heading: 'Prêt à travailler sur de vrais projets d’entreprise ?',
+    body: 'Les 10 % ayant obtenu les meilleurs scores passent à une épreuve pratique pour obtenir une place dans le programme hybride de Magenta Networks, propriétaire d’Eduentry. Ce programme est payant : 1 500 USD par mois pendant l’année scolaire, ou 4 500 USD pour 3 mois.',
+    cta: 'Voir le programme (en anglais) →',
+    href: 'https://eduentry.ai/work-experience',
+  },
+  ar: {
+    eyebrow: 'من 14 إلى 22 عاماً',
+    heading: 'هل أنت مستعد للعمل على مشاريع شركات حقيقية؟',
+    body: 'ينتقل أصحاب أعلى 10% من الدرجات إلى مهمة عملية للحصول على مكان في البرنامج الهجين لشركة Magenta Networks، المالكة لـ Eduentry. البرنامج برسوم يدفعها الطالب: 1,500 دولار أمريكي شهرياً خلال العام الدراسي، أو 4,500 دولار أمريكي لمدة 3 أشهر.',
+    cta: 'عرض البرنامج (بالإنجليزية) ←',
+    href: 'https://eduentry.ai/work-experience',
+  },
+  zh: {
+    eyebrow: '14至22岁',
+    heading: '准备好参与真实企业项目了吗？',
+    body: '得分最高的10%将进入实践任务环节，争取Magenta Networks混合式项目的名额，该公司也是Eduentry的所有者。项目需要学生付费：学期内每月1,500美元，或3个月共4,500美元。',
+    cta: '查看项目（英文页面）→',
+    href: 'https://eduentry.ai/work-experience',
+  },
+  ru: {
+    eyebrow: '14–22 ГОДА',
+    heading: 'Готовы работать над реальными проектами компаний?',
+    body: '10% участников с лучшими результатами переходят к практическому заданию, по которому отбирают в гибридную программу компании Magenta Networks, которой принадлежит Eduentry. Участие платное: 1500 долларов США в месяц в течение учебного года или 4500 долларов США за 3 месяца.',
+    cta: 'Смотреть программу (на английском) →',
+    href: 'https://eduentry.ai/work-experience',
+  },
+}
+
 export default function TrackPageTemplate({ track, locale }: Props) {
   const d = TRACK_I18N[locale][track]
+  const fellowship = FELLOWSHIP[locale]
   const BASE_URL = 'https://eduentry.ai'
   const TRACK_URL = `${BASE_URL}/${locale}/${LOCALE_SLUGS[locale][track]}`
   const EN_URL = `${BASE_URL}/${track}`
@@ -425,16 +472,16 @@ export default function TrackPageTemplate({ track, locale }: Props) {
         </div>
       </section>
 
-      {/* University Fellowship backlink */}
+      {/* Fellowship */}
       <section className="py-12 px-6 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-1">UNIVERSITY STUDENTS</p>
-            <p className="text-white font-semibold">Ready for a 3-month fellowship on real company projects?</p>
-            <p className="text-sm text-white/40 mt-1">Top 10% of scorers are invited to a remote-first fellowship with Magenta Networks, which owns Eduentry. It is a fee-paying programme: fees start from US$1,500 per month.</p>
+            <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-1">{fellowship.eyebrow}</p>
+            <p className="text-white font-semibold">{fellowship.heading}</p>
+            <p className="text-sm text-white/40 mt-1">{fellowship.body}</p>
           </div>
-          <a href="https://eduentry.ai/work-experience" className="shrink-0 px-6 py-3 rounded-xl text-sm font-semibold border border-[#A78BFA]/30 text-[#A78BFA] hover:bg-[#A78BFA]/10 transition-colors whitespace-nowrap">
-            View Fellowship →
+          <a href={fellowship.href} className="shrink-0 px-6 py-3 rounded-xl text-sm font-semibold border border-[#A78BFA]/30 text-[#A78BFA] hover:bg-[#A78BFA]/10 transition-colors sm:whitespace-nowrap text-center">
+            {fellowship.cta}
           </a>
         </div>
       </section>

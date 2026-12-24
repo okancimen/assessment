@@ -6,25 +6,25 @@ const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/tr/work-experience`
 
 export const metadata: Metadata = {
-  title: { absolute: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai' },
+  title: { absolute: 'Global Kariyer Programı, 14–22 Yaş (Ücretli) — Eduentry.ai' },
   description:
-    '20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10’a giren üniversite öğrencileri Magenta Networks’ün 3 aylık ücretli hibrit programına davet edilir. Program ücreti aylık 1.500 ABD dolarından başlar.',
+    'Magenta Networks’ün 14–22 yaş için ücretli hibrit programı. Okul döneminde aylık 1.500 ABD doları, 3 aylık program toplam 4.500 ABD doları. Ücretsiz 20 dakikalık testle başla.',
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
-    title: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai',
-    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret aylık 1.500 ABD dolarından başlar.',
+    title: 'Global Kariyer Programı, 14–22 Yaş (Ücretli) — Eduentry.ai',
+    description: 'Magenta Networks’ün 14–22 yaş için ücretli hibrit programı. Okul döneminde aylık 1.500 ABD doları, 3 aylık program toplam 4.500 ABD doları. Ücretsiz 20 dakikalık testle başla.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
-    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai Ücretli Üniversite Programı' }],
+    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai Global Kariyer Programı' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@eduentrycom',
     creator: '@eduentrycom',
-    title: 'Üniversite Çalışma Deneyimi & Ücretli Global Program — Eduentry.ai',
-    description: '20 dakikalık ücretsiz test, ardından davet edilenler için 3 aylık ücretli program. Ücret aylık 1.500 ABD dolarından başlar.',
+    title: 'Global Kariyer Programı, 14–22 Yaş (Ücretli) — Eduentry.ai',
+    description: 'Magenta Networks’ün 14–22 yaş için ücretli hibrit programı. Okul döneminde aylık 1.500 ABD doları, 3 aylık program toplam 4.500 ABD doları. Ücretsiz 20 dakikalık testle başla.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -71,45 +71,48 @@ const TRACKS = [
 const FAQS = [
   {
     q: 'Başvuru için kim uygun?',
-    a: 'Dünya genelinde herhangi bir üniversite öğrencisi — 1. Yıldan Son Yıla ve Yerleşim Yılına kadar — uygundur. Not ortalaması şartı yoktur. Test tek filtredir: en yüksek puan alanların %10\'u ücretli programa davet edilir.',
+    a: 'Dünyanın her yerinden 14–22 yaş arası öğrenciler başvurabilir. Üniversite öğrencileri program formunu doldurur. Lise öğrencileri bunun yerine staj hazırlık testimizi çözer. Not ortalaması şartı yoktur. En yüksek puan alan %10, 48 saatlik pratik göreve davet edilir; kime yer verileceğini bu görev belirler. 18 yaşından küçüksen, katılmadan önce anne, baba veya velinin onayı gerekir.',
   },
   {
     q: 'Program ne kadar zaman gerektiriyor?',
-    a: '3 aylık program boyunca haftada 10–15 saat. %80\'i Magenta Networks\'ün yönettiği şirketlerde gerçek projeler üzerinde uzaktan çalışma (Jira, Slack, GitHub). %20\'si haftalık mentorluk toplantıları ve Singapur teknoloji liderleriyle Capstone Demo Günü.',
+    a: 'Okul döneminde lise öğrencileri için haftada 2–3 saat. Üniversite öğrencileri ve yaz programına katılan herkes için 3 ay boyunca haftada 10–15 saat. %80\'i Magenta Networks\'ün yönettiği şirketlerde gerçek projeler üzerinde uzaktan çalışma (Jira, Slack, GitHub). %20\'si Magenta Networks mentorlarıyla haftalık toplantılar ve Capstone Demo Günü.',
   },
   {
     q: 'Başvurmanın veya katılmanın maliyeti var mı?',
-    a: 'AI testi ücretsizdir. Program ise ücretlidir: öğrenciler aylık 1.500 ABD dolarından başlayan bir ücret öder. Maaşlı bir iş değildir. Katılıp katılmayacağına davet aldıktan sonra karar verirsin; ödemeden önce toplam ücreti ve koşulları kontrol et.',
+    a: 'AI testi ücretsizdir. Program ise ücretlidir. Lise öğrencileri okul döneminde aydan aya, aylık 1.500 ABD doları öder. Üniversite öğrencileri ve yaz programına katılan herkes 3 ay için toplam 4.500 ABD doları öder. Bu maaşlı bir iş değildir; katılıp katılmayacağına ancak sana yer teklif edildikten sonra karar verirsin.',
+  },
+  {
+    q: 'İptal edersem ücret iadesi alabilir miyim?',
+    a: 'Başlangıç tarihinden önce iptal edersen ücretin tamamını iade ederiz. Başlangıç tarihinden sonra iade yapılmaz. Bu, tüketici olarak yasal haklarını etkilemez.',
   },
   {
     q: 'Programın ardından ne olur?',
-    a: 'Katılımcılar doğrulanmış Eduentry.ai Program Sertifikası, ayrıntılı beceri raporu ve Magenta Networks referansı alır. Yüksek performanslı katılımcılar Magenta Networks\'ün İngiltere ve Singapur ekipleriyle doğrudan işe alım görüşmeleri için önceliklendirilir.',
+    a: 'Katılımcılar doğrulanmış Eduentry.ai Program Sertifikası, ayrıntılı beceri raporu ve Magenta Networks referansı alır. ',
   },
   {
     q: '48 saatlik mikro görev nedir?',
     a: 'Kısa listeye alınan adaylar (AI testinin ilk %10\'u) seçilen alana uygun gerçek bir Jira/GitHub görevi alır. Bu pratik, zaman sınırlı bir alıştırmadır — test değil. Tamamlanması yaklaşık 2–4 saat sürer.',
   },
   {
-    q: 'Cohort 1 ne zaman başlıyor?',
-    a: 'Cohort 1, 10 Ocak 2027\'de başlıyor. Başvurular şu an açık. Bu cohort için sadece 10 kişilik yer var.',
+    q: 'Bir sonraki dönem ne zaman başlıyor, son başvuru ne zaman?',
+    a: 'Cohort 1, 10 Ocak 2027\'de başlıyor. Başvurular her dönemin başlangıcından 7 gün önce kapanır; Cohort 1 için son gün 3 Ocak 2027. Her ay en fazla 5 öğrenci alıyoruz.',
   },
 ]
 
 const SERVICE_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Magenta Networks Ücretli Üniversite Programı',
-  description: 'Üniversite öğrencileri için 3 aylık ücretli hibrit program (aylık 1.500 ABD dolarından başlar). Ücretsiz yapay zeka testi → ilk %10, Magenta Networks’ün yönettiği şirketlerde gerçek projeler, haftalık mentorluk ve doğrulanmış program sertifikası.',
+  name: 'Magenta Networks Global Kariyer Programı',
+  description: '14–22 yaş arası öğrenciler için ücretli hibrit program: Magenta Networks’ün yönettiği şirketlerde gerçek projeler, haftalık mentorluk ve sertifika. Önce ücretsiz test, ardından ilk %10 için pratik görev.',
   url: `${PAGE_URL}`,
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.ai' },
   serviceType: 'Çalışma Deneyimi Programı',
   areaServed: 'Worldwide',
   inLanguage: 'tr',
-  offers: {
-    '@type': 'Offer',
-    availability: 'https://schema.org/InStock',
-    priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: '1500', priceCurrency: 'USD', unitCode: 'MON' },
-  },
+  offers: [
+    { '@type': 'Offer', name: 'Okul dönemi, aylık', availability: 'https://schema.org/InStock', priceSpecification: { '@type': 'UnitPriceSpecification', price: '1500', priceCurrency: 'USD', unitCode: 'MON' } },
+    { '@type': 'Offer', name: 'Yaz ve üniversite, 3 ay', availability: 'https://schema.org/InStock', price: '4500', priceCurrency: 'USD' },
+  ],
 }
 
 const FAQ_JSON_LD = {
@@ -146,19 +149,19 @@ export default function WorkExperienceTRPage() {
               boxShadow: '0 0 24px rgba(167,139,250,0.15)',
             }}>
             <span className="w-1.5 h-1.5 rounded-full bg-[#A78BFA] animate-pulse" />
-            COHORT 1 — 10 OCAK 2027'DE BAŞLIYOR &nbsp;·&nbsp; 10 KİŞİLİK ÜCRETLİ PROGRAM
+            COHORT 1 — 10 OCAK 2027’DE BAŞLIYOR &nbsp;·&nbsp; EN FAZLA 5 KİŞİ
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.08] mb-6">
-            Üniversite Kariyerini<br />
+            Eğitimini<br />
             <span style={{ background: 'linear-gradient(135deg, #A78BFA 0%, #4141DD 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
               Global Teknoloji Merkezlerine Bağla
             </span>
           </h1>
 
           <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-4">
-            20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10'e giren öğrenciler Magenta Networks’ün yönettiği şirketlerde gerçek projeler üzerinde çalıştıkları
-            <strong className="text-white"> 3 aylık ücretli hibrit programa</strong> davet edilir. Test ücretsizdir; program ücreti aylık 1.500 ABD dolarından başlar.
+            20 dakikalık AI Staj Hazırlık Testini tamamla. İlk %10, 14–22 yaş için
+            <strong className="text-white"> ücretli hibrit programda</strong> yer almak üzere pratik bir göreve davet edilir. Test ücretsizdir. Program okul döneminde aylık 1.500 ABD doları, 3 aylık seçenekte toplam 4.500 ABD dolarıdır.
           </p>
 
           <p className="text-sm text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
@@ -183,6 +186,9 @@ export default function WorkExperienceTRPage() {
               Cohort 1 Yapısını Gör
             </a>
           </div>
+          <p className="-mt-8 mb-14 text-sm text-gray-400">
+            Lisede misin? Bunun yerine <Link href="/apply" className="text-[#A78BFA] hover:underline">lise öğrencileri için testi çöz</Link>. Son başvuru: 3 Ocak 2027.
+          </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
             <span className="text-xs text-white/30 uppercase tracking-widest font-mono">Programı yürüten</span>
@@ -242,9 +248,57 @@ export default function WorkExperienceTRPage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">PROGRAM</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-white">3 Aylık Ücretli Hibrit Program</h2>
-            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Uzaktan öncelikli, küresel mentorlu, sonuç odaklı.</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-white">14–22 Yaş İçin Ücretli Hibrit Program</h2>
+            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Gerçek projeler ve haftalık mentorluk. Katılım ücretlidir.</p>
           </div>
+
+          <div className="grid sm:grid-cols-2 gap-6 mb-6">
+            <div className="rounded-2xl p-8 border border-white/[0.1] bg-white/[0.02]">
+              <h3 className="text-xl font-bold text-white mb-4">Okul dönemi</h3>
+              <dl className="text-sm">
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Kimler</dt>
+                  <dd className="text-white text-right">Lise öğrencileri</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Süre</dt>
+                  <dd className="text-white text-right">Haftada 2–3 saat</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Dönem</dt>
+                  <dd className="text-white text-right">Aydan aya</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Ücret</dt>
+                  <dd className="text-white text-right">Aylık 1.500 ABD doları</dd>
+                </div>
+              </dl>
+            </div>
+            <div className="rounded-2xl p-8 border border-white/[0.1] bg-white/[0.02]">
+              <h3 className="text-xl font-bold text-white mb-4">Yaz ve üniversite</h3>
+              <dl className="text-sm">
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Kimler</dt>
+                  <dd className="text-white text-right">Üniversite öğrencileri, yazın herkes</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Süre</dt>
+                  <dd className="text-white text-right">Haftada 10–15 saat</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Dönem</dt>
+                  <dd className="text-white text-right">3 ay</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Ücret</dt>
+                  <dd className="text-white text-right">Toplam 4.500 ABD doları</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <p className="text-sm text-gray-400 text-center max-w-2xl mx-auto mb-14">
+            Her ay en fazla 5 öğrenci alınır. Başvurular her dönemin başlangıcından 7 gün önce kapanır. Başlangıç tarihinden önce iptal edersen ücretin tamamı iade edilir; sonrasında iade yapılmaz. 18 yaşından küçükler için önce velinin onayı gerekir.
+          </p>
 
           <div className="grid sm:grid-cols-2 gap-6">
             <div className="rounded-2xl p-8 border border-[#A78BFA]/20 bg-[#A78BFA]/[0.04]">
@@ -266,10 +320,10 @@ export default function WorkExperienceTRPage() {
               <div className="text-5xl font-black text-[#818CF8] mb-4">20<span className="text-3xl">%</span></div>
               <h3 className="text-xl font-bold text-white mb-3">Global Mentorluk & Toplantılar</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Singapur teknoloji liderleriyle haftalık kod ve strateji incelemeleri. Katılımcıların çalışmalarını Magenta Networks ekibine sunduğu Capstone Demo Günü ile tamamlanır.
+                Magenta Networks mentorlarıyla haftalık kod ve strateji incelemeleri. Katılımcıların çalışmalarını Magenta Networks ekibine sunduğu Capstone Demo Günü ile tamamlanır.
               </p>
               <ul className="space-y-2">
-                {['Haftalık mentor incelemeleri', 'Singapur teknoloji liderleri', 'Capstone Demo Günü', 'Doğrulanmış program sertifikası'].map(item => (
+                {['Haftalık mentor incelemeleri', 'Magenta Networks mentorları', 'Capstone Demo Günü', 'Doğrulanmış program sertifikası'].map(item => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white/70">
                     <span className="w-1 h-1 rounded-full bg-[#818CF8]" />{item}
                   </li>
@@ -326,7 +380,7 @@ export default function WorkExperienceTRPage() {
                   <p className="text-gray-400 text-sm leading-relaxed">
                     Seçtiğin alana atanmış gerçek Jira/GitHub görevi. Yalnızca kısa listeye alınan adaylar için. 2–4 saat sürer. Değerlendiriciler Magenta Networks mühendisleri ve stratejistleridir.
                   </p>
-                  <p className="mt-3 text-xs text-white/40">Sonuç → Cohort Seçim Uygunluğu</p>
+                  <p className="mt-3 text-xs text-white/40">Sana yer verilip verilmeyeceğini sonucun belirler</p>
                 </div>
               </div>
             </div>

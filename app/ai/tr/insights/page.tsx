@@ -157,14 +157,14 @@ export default function InsightsTRPage() {
         </div>
       </section>
 
-      {/* Bölüm 2: Ücretli Üniversite Programı */}
+      {/* Bölüm 2: Ücretli Global Program */}
       <section className="px-6 py-16 border-t border-white/[0.04] bg-[#050505]">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-2">BÖLÜM 2</p>
-              <h2 className="text-2xl font-bold text-white">Ücretli Üniversite Programı</h2>
-              <p className="mt-2 text-sm text-gray-400 max-w-lg">3 aylık Magenta Networks programını düşünen üniversite öğrencileri için araştırma ve strateji. Program ücretlidir ve aylık 1.500 ABD dolarından başlar.</p>
+              <h2 className="text-2xl font-bold text-white">Ücretli Global Program</h2>
+              <p className="mt-2 text-sm text-gray-400 max-w-lg">Magenta Networks’ün 14–22 yaş için ücretli programını düşünen öğrenciler için. Okul döneminde aylık 1.500 ABD doları, 3 aylık seçenekte toplam 4.500 ABD doları.</p>
             </div>
             <Link href="/tr/work-experience/apply" className="shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold border border-[#A78BFA]/30 text-[#A78BFA] hover:bg-[#A78BFA]/10 transition-colors whitespace-nowrap">
               Program Başvurusu →

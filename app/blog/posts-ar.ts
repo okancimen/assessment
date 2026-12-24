@@ -1643,7 +1643,7 @@ export const BLOG_POSTS_AR: BlogPostMeta[] = [
     dateModified: '2026-12-24',
     readTime: '10 دقائق قراءة',
     tags: ['تدريب', 'خبرة عمل', 'مسيرة الطالب', 'دليل الآباء', 'التحضير للجامعة'],
-    cta: { heading: 'MGN Global Career Fellowship: برنامج مدفوع عن بُعد للأعمار 14–22', body: 'برنامج مشاريع مدفوع تديره Magenta Networks، الشركة المالكة لـ Eduentry. راجعوا السعر والشروط قبل التقديم.', label: 'عرض البرنامج والأسعار', href: 'https://mgnnetworks.com/en/fellowship.html' },
+    cta: { heading: 'MGN Global Career Fellowship: برنامج هجين برسوم للأعمار 14–22', body: 'برنامج مشاريع برسوم يدفعها الطالب تديره Magenta Networks، الشركة المالكة لـ Eduentry. راجعوا السعر والشروط قبل التقديم.', label: 'عرض البرنامج والأسعار', href: 'https://eduentry.ai/work-experience' },
   },
   {
     slug: 'tajrubat-amal-maliyya-sadat-uk',

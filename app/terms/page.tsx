@@ -41,7 +41,7 @@ export default function TermsPage() {
 
       <main className="max-w-3xl mx-auto px-6 py-16">
         <h1 className="text-4xl font-bold text-gray-900 mb-3">Terms of Service</h1>
-        <p className="text-sm text-gray-500 mb-10">Last updated: 13 June 2026</p>
+        <p className="text-sm text-gray-500 mb-10">Last updated: 24 December 2026</p>
 
         <div className="space-y-10">
 
@@ -59,6 +59,9 @@ export default function TermsPage() {
             </p>
             <p className="text-gray-600 leading-relaxed mt-3">
               Assessment results are provided for informational and educational purposes only. They do not constitute a formal educational report, diagnosis, or professional recommendation.
+            </p>
+            <p className="text-gray-600 leading-relaxed mt-3">
+              <strong className="text-gray-800">Global Career Fellowship.</strong> This is a separate, fee-paying programme run by Magenta Networks, which owns Eduentry. It costs US$1,500 per month for school students during the school year, or US$4,500 in total for the 3-month programme. If you cancel before your start date, you get a full refund. There are no refunds after the start date. Anyone under 18 needs the agreement of a parent or guardian to join. This does not affect your legal rights as a consumer.
             </p>
           </section>
 

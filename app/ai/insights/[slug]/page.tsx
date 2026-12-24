@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const TAG_COLOR: Record<string, string> = {
   'High School Internship': '#60A5FA',
-  'University Fellowship': '#A78BFA',
+  'Global Fellowship': '#A78BFA',
 }
 
 export default async function InsightPostPage({ params }: Props) {

@@ -3593,7 +3593,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'Is the MGN Global Career Fellowship right for my child?',
-        a: 'It is a paid remote programme for ages 14–22, run by Magenta Networks, the company that owns Eduentry. In December 2026 the price was US$1,500 per month for 2–3 hours a week, or US$2,000 for a six-week summer programme at 8–10 hours a week. Compare it with free options first and check the current price and terms.',
+        a: 'It is a fee-paying hybrid programme for ages 14–22, run by Magenta Networks, the company that owns Eduentry. In December 2026 the price was US$1,500 per month for 2–3 hours a week in the school year, or US$4,500 in total for the 3-month programme for summer and university students at 10–15 hours a week. Compare it with free options first and check the current price and terms.',
       },
     ],
     howToSteps: [
@@ -3604,10 +3604,10 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       { name: 'Follow up and keep notes', text: 'Send one polite reminder after a week. During the placement, note what your child did and learned.' },
     ],
     cta: {
-      heading: 'MGN Global Career Fellowship: a paid remote programme, ages 14–22',
-      body: 'Paid project programme run by Magenta Networks, the owner of Eduentry. Check the price and terms before applying.',
+      heading: 'MGN Global Career Fellowship: a fee-paying hybrid programme, ages 14–22',
+      body: 'Fee-paying project programme run by Magenta Networks, the owner of Eduentry. Check the price and terms before applying.',
       label: 'See the programme and prices',
-      href: 'https://mgnnetworks.com/en/fellowship.html',
+      href: 'https://eduentry.ai/work-experience',
     },
   },
   {

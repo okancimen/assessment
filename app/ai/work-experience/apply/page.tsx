@@ -179,7 +179,7 @@ export default function WorkExperienceApplyPage() {
             <form onSubmit={handleAuth} className="space-y-5">
               <div>
                 <h1 className="text-xl font-bold text-white mb-1">Create your account</h1>
-                <p className="text-sm text-gray-400">Start your fellowship application. The assessment is free. The fellowship is a fee-paying programme, from US$1,500 per month.</p>
+                <p className="text-sm text-gray-400">Start your fellowship application. The assessment is free. The fellowship is fee-paying: US$4,500 in total for 3 months. This form is for university students. At school? <Link href="/apply" className="text-[#A78BFA] hover:underline">Take the school student test</Link>.</p>
               </div>
 
               {/* Toggle */}
@@ -383,7 +383,7 @@ export default function WorkExperienceApplyPage() {
               </button>
 
               <p className="text-xs text-center text-white/25">
-                The assessment is free. If you are invited, the fellowship is a fee-paying programme with fees from US$1,500 per month.
+                The assessment is free. If you are offered a place, the fellowship costs US$4,500 in total for 3 months.
               </p>
             </form>
           )}

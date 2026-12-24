@@ -3031,17 +3031,17 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           <strong>Please note:</strong> this is a <strong>paid programme</strong>: families pay a fee. It is run by Magenta Networks, the company that also owns Eduentry. Compare it with the free routes above before you decide.
         </Callout>
         <p className="text-gray-700 leading-relaxed mt-4 mb-4">
-          Students aged 14–22 work remotely on projects for Magenta Networks&apos; companies. The{' '}
-          <a href="https://mgnnetworks.com/en/fellowship.html" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">programme page</a>{' '}
-          listed the following in December 2026:
+          Students aged 14–22 work on projects for Magenta Networks&apos; companies in a hybrid programme that is mostly remote. These are the terms in December 2026, also listed on the{' '}
+          <a href="https://eduentry.ai/work-experience" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">programme page</a>:
         </p>
         <ul className="space-y-4 mb-4">
-          <Bullet><strong>Monthly programme:</strong> US$1,500 per month for 2–3 hours a week.</Bullet>
-          <Bullet><strong>Summer programme:</strong> US$2,000 for six weeks at 8–10 hours a week.</Bullet>
+          <Bullet><strong>School year:</strong> US$1,500 per month for 2–3 hours a week, month by month.</Bullet>
+          <Bullet><strong>Summer and university students:</strong> US$4,500 in total for 3 months at 10–15 hours a week.</Bullet>
           <Bullet><strong>Departments:</strong> marketing, data and research, strategy and operations, technology.</Bullet>
-          <Bullet><strong>Support:</strong> up to 5 students in a monthly cohort, with feedback on submitted work within 48 hours.</Bullet>
+          <Bullet><strong>Support:</strong> up to 5 students a month, with feedback on submitted work within 48 hours.</Bullet>
           <Bullet><strong>At the end:</strong> a reference letter and a portfolio for students whose work meets the standard.</Bullet>
-          <Bullet><strong>Application:</strong> a form and an Eduentry assessment.</Bullet>
+          <Bullet><strong>Application:</strong> a free Eduentry test, then a practical task for the top 10%. Applications close 7 days before each cohort starts.</Bullet>
+          <Bullet><strong>Cancellation:</strong> a full refund before the start date, and no refund after it.</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed">
           It is not an employment or formal internship contract. Prices and terms can change, so check the page before applying.

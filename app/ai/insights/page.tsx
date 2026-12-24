@@ -7,7 +7,7 @@ const PAGE_URL = `${BASE_URL}/insights`
 export const metadata: Metadata = {
   title: { absolute: 'Insights — Internship & Fellowship Research | Eduentry.ai' },
   description:
-    'Evidence-based research, data, and practical guides on internship readiness for high school students aged 14–18 and university fellowship applicants.',
+    'Evidence-based research, data, and practical guides on internship readiness for high school students aged 14–18 and fellowship applicants.',
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     site: '@eduentrycom',
     creator: '@eduentrycom',
     title: 'Insights — Internship & Fellowship Research | Eduentry.ai',
-    description: 'Evidence-based research and practical guides on internship readiness for high school students and university fellowship applicants.',
+    description: 'Evidence-based research and practical guides on internship readiness for high school students and fellowship applicants.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -123,7 +123,7 @@ export default function InsightsPage() {
             Research & Guides
           </h1>
           <p className="text-lg text-gray-400 max-w-xl mx-auto leading-relaxed">
-            Evidence-based research and practical guides for high school internship applicants and university fellowship candidates.
+            Evidence-based research and practical guides for high school internship applicants and fellowship applicants.
           </p>
         </div>
       </section>
@@ -160,14 +160,14 @@ export default function InsightsPage() {
         </div>
       </section>
 
-      {/* ── Section 2: University Fellowship ─────────────────────────────── */}
+      {/* ── Section 2: Global Fellowship ─────────────────────────────── */}
       <section className="px-6 py-16 border-t border-white/[0.04] bg-[#050505]">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-2">SECTION 2</p>
-              <h2 className="text-2xl font-bold text-white">University Fellowship</h2>
-              <p className="mt-2 text-sm text-gray-400 max-w-lg">Research and strategy for university students considering the 3-month Magenta Networks fellowship, a fee-paying programme with fees from US$1,500 per month.</p>
+              <h2 className="text-2xl font-bold text-white">Global Fellowship</h2>
+              <p className="mt-2 text-sm text-gray-400 max-w-lg">For students considering the Magenta Networks fellowship, a fee-paying programme for ages 14–22: US$1,500 per month in the school year, or US$4,500 for 3 months.</p>
             </div>
             <Link href="/work-experience/apply" className="shrink-0 px-5 py-2.5 rounded-xl text-sm font-semibold border border-[#A78BFA]/30 text-[#A78BFA] hover:bg-[#A78BFA]/10 transition-colors whitespace-nowrap">
               Apply for Fellowship →

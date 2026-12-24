@@ -1709,7 +1709,7 @@ export const BLOG_POSTS_ZH: BlogPostMeta[] = [
     dateModified: '2026-12-24',
     readTime: '10分钟阅读',
     tags: ['实习', '工作经验', '学生职业', '家长指南', '大学准备'],
-    cta: { heading: 'MGN Global Career Fellowship：面向14–22岁的付费远程项目', body: '由Eduentry的母公司Magenta Networks运营的付费项目，并非奖学金。申请前请核实价格和条款。', label: '查看项目和价格', href: 'https://mgnnetworks.com/en/fellowship.html' },
+    cta: { heading: 'MGN Global Career Fellowship：面向14–22岁的付费混合式项目', body: '由Eduentry的母公司Magenta Networks运营的付费项目，并非奖学金。申请前请核实价格和条款。', label: '查看项目和价格', href: 'https://eduentry.ai/work-experience' },
   },
   {
     slug: 'uk-caiwu-shixi-liuzhong',

@@ -7,7 +7,7 @@ export interface InsightPost {
   slug: string
   title: string
   description: string
-  tag: 'High School Internship' | 'University Fellowship'
+  tag: 'High School Internship' | 'Global Fellowship'
   readTime: string
   sections: InsightSection[]
   cta: { label: string; href: string }
@@ -24,7 +24,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
     sections: [
       {
         heading: 'Grades alone stopped being enough',
-        body: `Admissions teams at competitive universities see thousands of predicted A students. The candidates who stand out are not the ones with the highest predicted grades — they are the ones who can point to something real: a project, a placement, a measurable output. A structured internship in Year 10 or Year 11 gives you exactly that.\n\nThe evidence is consistent. Students with documented, relevant work experience are better prepared for the academic demands of university, more confident in seminars, and statistically more likely to complete their degree. That is not an accident — it is because internships force you to apply knowledge under real constraints.`,
+        body: `Admissions teams at competitive universities see thousands of predicted A students. The candidates who stand out are not the ones with the highest predicted grades — they are the ones who can point to something real: a project, a placement, a measurable output. A structured internship in Year 10 or Year 11 gives you exactly that.\n\nBe careful with big promises. Work experience cannot guarantee a place or a degree. What it can do is give you practice in applying knowledge under real constraints, and something specific to write about.`,
       },
       {
         heading: 'What universities actually look for',
@@ -177,7 +177,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
     slug: 'oecd-teenage-work-experience-career-outcomes',
     title: 'What OECD Career Data Means for Your Fellowship Application',
     description: 'The OECD links early experience of work with better job outcomes in adult life. Here is what the research says, what it does not say, and how to use it when you compare programmes.',
-    tag: 'University Fellowship',
+    tag: 'Global Fellowship',
     readTime: '6 min',
     sections: [
       {
@@ -186,7 +186,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'What makes experience useful to you',
-        body: `Any job can teach you something. Part-time bar work builds resilience and time management. An office attachment builds familiarity with a workplace.\n\nFor later applications it helps to have a defined project, a named supervisor, regular feedback, and a piece of work you can describe. The Magenta Networks fellowship is organised this way: 80% execution on real projects at companies run by Magenta Networks (which also owns Eduentry), 20% mentorship from Singapore-based tech leads, with a Capstone Demo Day at the end.`,
+        body: `Any job can teach you something. Part-time bar work builds resilience and time management. An office attachment builds familiarity with a workplace.\n\nFor later applications it helps to have a defined project, a named supervisor, regular feedback, and a piece of work you can describe. The Magenta Networks fellowship is organised this way: 80% execution on real projects at companies run by Magenta Networks (which also owns Eduentry), 20% mentorship from Magenta Networks mentors, with a Capstone Demo Day at the end.`,
       },
       {
         heading: 'What this means at university specifically',
@@ -194,7 +194,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'What the fellowship costs',
-        body: `The Magenta Networks fellowship is a fee-paying programme: students pay a fee, starting from US$1,500 per month, and there is no salary. In return, participants work on applied projects for three months and can receive a reference and a portfolio.\n\nThe OECD research describes work experience in general. It does not study this programme, and it does not show that paying for a programme leads to a better career. Compare the full cost with paid jobs and free placements before you decide.`,
+        body: `The Magenta Networks fellowship is a fee-paying programme: university students pay US$4,500 in total for three months, and there is no salary. School students pay US$1,500 per month during the school year. In return, participants work on applied projects for three months and can receive a reference and a portfolio.\n\nThe OECD research describes work experience in general. It does not study this programme, and it does not show that paying for a programme leads to a better career. Compare the full cost with paid jobs and free placements before you decide.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -203,7 +203,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
     slug: 'pisa-2025-work-experience-student-readiness',
     title: 'PISA 2025: The Skills Gap a Fellowship Can Close',
     description: 'PISA 2025 put OECD averages in maths and reading at their lowest levels so far. Here is what that means for university students — and what structured work experience does about it.',
-    tag: 'University Fellowship',
+    tag: 'Global Fellowship',
     readTime: '5 min',
     sections: [
       {
@@ -212,7 +212,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'The applied reasoning gap',
-        body: `What PISA measures matters to employers: the ability to take an unfamiliar problem, reason from the available information and reach a defensible conclusion. It tests how students apply knowledge, not how much of the curriculum they remember.\n\nThis is exactly what employers report when they interview new graduates: candidates who can recall content but struggle to act on it in conditions of ambiguity. A fellowship that puts you on a real company project, with a real brief and a real deadline, is the most direct response to this gap.`,
+        body: `What PISA measures matters to employers: the ability to take an unfamiliar problem, reason from the available information and reach a defensible conclusion. It tests how students apply knowledge, not how much of the curriculum they remember.\n\nWorking on a real project, with a real brief and a real deadline, is one way to practise this. So are a part-time job, a university society or a project of your own.`,
       },
       {
         heading: 'What the Eduentry fellowship assessment tests',
@@ -220,7 +220,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'Why now matters',
-        body: `PISA tests 15-year-olds, so it does not measure university students or predict who gets hired. It is still a good reminder to practise reading critically and working with numbers.\n\nThe Magenta Networks fellowship is one way to gain applied experience: three months of project work, reviewed weekly. It is a fee-paying programme, with fees from US$1,500 per month. Paid jobs, free placements and your own projects can build the same skills.`,
+        body: `PISA tests 15-year-olds, so it does not measure university students or predict who gets hired. It is still a good reminder to practise reading critically and working with numbers.\n\nThe Magenta Networks fellowship is one way to gain applied experience: three months of project work, reviewed weekly. It is a fee-paying programme: US$4,500 in total for university students. Paid jobs, free placements and your own projects can build the same skills.`,
       },
     ],
     cta: { label: 'Take the fellowship assessment →', href: '/work-experience/apply' },
@@ -229,7 +229,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
     slug: 'how-to-find-internship-as-student',
     title: 'Finding a Fellowship That Actually Advances Your Career',
     description: 'Not all fellowships and internships are equal. Here is what separates the programmes that compound your career from the ones that waste three months.',
-    tag: 'University Fellowship',
+    tag: 'Global Fellowship',
     readTime: '5 min',
     sections: [
       {
@@ -242,11 +242,11 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'How the Magenta Networks fellowship is structured',
-        body: `The fellowship runs on a model designed to produce compounding experience:\n\n**80% execution.** You work on real projects at companies run by Magenta Networks, which also owns Eduentry. They are managed through Jira, GitHub, and Slack — the same stack used by the permanent team. Your outputs go into production, not into a drawer.\n\n**20% mentorship.** Weekly one-to-ones with Singapore-based tech and strategy leads. Explicit feedback on your work. A final Capstone Demo Day where you present your work to the Magenta Networks team.\n\n**Exit deliverable.** A verified fellowship certificate, a detailed skills report, and a reference from your named supervisor at Magenta Networks.`,
+        body: `The fellowship runs on a model designed to produce compounding experience:\n\n**80% execution.** You work on real projects at companies run by Magenta Networks, which also owns Eduentry. They are managed through Jira, GitHub, and Slack — tools that many technology teams use.\n\n**20% mentorship.** Weekly sessions with Magenta Networks mentors. Explicit feedback on your work. A final Capstone Demo Day where you present your work to the Magenta Networks team.\n\n**Exit deliverable.** A verified fellowship certificate, a detailed skills report, and a reference from your named supervisor at Magenta Networks.`,
       },
       {
         heading: 'When to apply and what to expect',
-        body: `The fellowship is selective — top 10% of assessment scores. The assessment takes 20 minutes and is free. The fellowship itself is a fee-paying programme, with fees from US$1,500 per month. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials.`,
+        body: `The assessment takes 20 minutes and is free. The top 10% of scorers are invited to a 48-hour practical task, which decides who is offered a place. Applications close 7 days before each cohort starts. The fellowship itself is a fee-paying programme: US$4,500 in total for three months for university students, with a full refund if you cancel before your start date. You do not need a CV or prior work experience to apply.\n\nThe intake process is designed to identify applied reasoning capacity, not credentials.`,
       },
     ],
     cta: { label: 'Apply for the fellowship →', href: '/work-experience/apply' },
@@ -255,7 +255,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
     slug: 'oecd-teenage-part-time-work-benefits',
     title: '3-Month Fellowship or Part-Time Job: How to Choose',
     description: 'A part-time job pays you; a fee-paying fellowship charges you. Here is what each one offers, what the OECD research says, and how to decide.',
-    tag: 'University Fellowship',
+    tag: 'Global Fellowship',
     readTime: '4 min',
     sections: [
       {
@@ -272,7 +272,7 @@ export const INSIGHT_POSTS: InsightPost[] = [
       },
       {
         heading: 'Comparing the two',
-        body: `The Magenta Networks fellowship includes defined deliverables, weekly supervisor feedback, a final presentation, and a certificate at the end.\n\nFor a university student weighing a part-time job against a fellowship, cost matters too. A part-time job pays you. The fellowship charges a fee, starting from US$1,500 per month, and offers project work, feedback and a reference. Choose the option that fits your goals and your budget.`,
+        body: `The Magenta Networks fellowship includes defined deliverables, weekly supervisor feedback, a final presentation, and a certificate at the end.\n\nFor a university student weighing a part-time job against a fellowship, cost matters too. A part-time job pays you. The fellowship charges university students US$4,500 in total for three months, and offers project work, feedback and a reference. Choose the option that fits your goals and your budget.`,
       },
     ],
     cta: { label: 'View the fellowship structure →', href: '/work-experience' },

@@ -457,14 +457,15 @@ export const TR_GUIDES: Record<string, ReactNode> = {
         <P>
           <strong>Açıklama:</strong> Bu programı, Eduentry’nin de sahibi olan Singapur merkezli Magenta Networks yürütür. Adındaki “fellowship” sözcüğü burs anlamına gelmez: <strong>program ücretlidir</strong>.
         </P>
-        <P>14–22 yaş arası öğrenciler, Magenta Networks’ün şirketlerinde uzaktan proje çalışması yapar. Aralık 2026’da <Source href="https://mgnnetworks.com/en/fellowship.html">programın sayfasında</Source> yer alan bilgiler:</P>
+        <P>14–22 yaş arası öğrenciler, Magenta Networks’ün şirketlerinde ağırlıklı olarak uzaktan yürütülen hibrit bir programda proje çalışması yapar. Aralık 2026 itibarıyla koşullar (<Source href="https://eduentry.ai/tr/work-experience">programın sayfasında</Source> da yer alır):</P>
         <List>
           <Bullet><strong>Alanlar:</strong> pazarlama, veri ve araştırma, strateji ve operasyon, teknoloji.</Bullet>
-          <Bullet><strong>Aylık program:</strong> ayda 1.500 ABD doları, haftada 2–3 saat.</Bullet>
-          <Bullet><strong>Yaz programı:</strong> 6 hafta için 2.000 ABD doları, haftada 8–10 saat.</Bullet>
-          <Bullet><strong>Grup:</strong> aylık programda en fazla 5 öğrenci; teslim edilen işlere 48 saat içinde geri bildirim.</Bullet>
+          <Bullet><strong>Okul dönemi:</strong> ayda 1.500 ABD doları, haftada 2–3 saat, aydan aya.</Bullet>
+          <Bullet><strong>Yaz programı ve üniversite öğrencileri:</strong> 3 ay için toplam 4.500 ABD doları, haftada 10–15 saat.</Bullet>
+          <Bullet><strong>Grup:</strong> ayda en fazla 5 öğrenci; teslim edilen işlere 48 saat içinde geri bildirim.</Bullet>
           <Bullet><strong>Sonunda:</strong> koşulları karşılayanlara referans mektubu ve çalışma dosyası.</Bullet>
-          <Bullet><strong>Başvuru:</strong> form ve Eduentry değerlendirmesi.</Bullet>
+          <Bullet><strong>Başvuru:</strong> ücretsiz Eduentry testi, ardından ilk %10 için pratik görev. Başvurular her dönemin başlangıcından 7 gün önce kapanır.</Bullet>
+          <Bullet><strong>İptal:</strong> başlangıç tarihinden önce ücretin tamamı iade edilir, sonrasında iade yapılmaz.</Bullet>
         </List>
         <P>Program resmî bir iş veya staj sözleşmesi değildir. Ücret ve koşullar değişebilir; başvurmadan önce güncel sayfayı kontrol edin.</P>
       </Section>

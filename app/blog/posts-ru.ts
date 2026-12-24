@@ -1517,7 +1517,7 @@ export const BLOG_POSTS_RU: BlogPostMeta[] = [
     dateModified: '2026-12-24',
     readTime: '10 минут чтения',
     tags: ['Стажировка', 'Опыт работы', 'Карьера студента', 'Руководство для родителей', 'Подготовка к университету'],
-    cta: { heading: 'MGN Global Career Fellowship: платная удалённая программа для 14–22 лет', body: 'Платная проектная программа компании Magenta Networks, которой принадлежит Eduentry. Проверьте цену и условия до подачи заявки.', label: 'Посмотреть программу и цены', href: 'https://mgnnetworks.com/en/fellowship.html' },
+    cta: { heading: 'MGN Global Career Fellowship: платная гибридная программа для 14–22 лет', body: 'Платная проектная программа компании Magenta Networks, которой принадлежит Eduentry. Проверьте цену и условия до подачи заявки.', label: 'Посмотреть программу и цены', href: 'https://eduentry.ai/work-experience' },
   },
   {
     slug: 'finansovaya-praktika-shestoy-klass-uk',

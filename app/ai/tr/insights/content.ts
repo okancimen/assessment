@@ -7,7 +7,7 @@ export interface InsightPost {
   slug: string
   title: string
   description: string
-  tag: 'Lise Stajı' | 'Ücretli Üniversite Programı' | 'Kariyer Rehberi'
+  tag: 'Lise Stajı' | 'Ücretli Global Program' | 'Kariyer Rehberi'
   readTime: string
   sections: InsightSection[]
   cta: { label: string; href: string }
@@ -24,7 +24,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
     sections: [
       {
         heading: 'Notlar artık tek başına yeterli değil',
-        body: `Rekabetçi üniversitelerdeki kabul ekipleri, binlerce "tahmin edilen A" öğrencisi görüyor. Öne çıkan adaylar en yüksek tahmin edilen notlara sahip olanlar değil; gerçek bir şeye işaret edebilenler: bir proje, bir staj, ölçülebilir bir çıktı. 10. veya 11. sınıfta yapılan yapılandırılmış bir staj tam da bunu sağlıyor.\n\nKanıtlar tutarlı. Belgelenmiş ve ilgili iş deneyimine sahip öğrenciler, üniversitenin akademik gerekliliklerine daha iyi hazırlanmış, seminerlerde daha özgüvenli ve istatistiksel olarak mezuniyetlerini tamamlama olasılıkları daha yüksek. Bu bir tesadüf değil — stajlar bilgiyi gerçek kısıtlamalar altında uygulamaya zorluyor.`,
+        body: `Rekabetçi üniversitelerdeki kabul ekipleri, binlerce "tahmin edilen A" öğrencisi görüyor. Öne çıkan adaylar en yüksek tahmin edilen notlara sahip olanlar değil; gerçek bir şeye işaret edebilenler: bir proje, bir staj, ölçülebilir bir çıktı. 10. veya 11. sınıfta yapılan yapılandırılmış bir staj tam da bunu sağlıyor.\n\nBüyük vaatlere dikkat et. İş deneyimi kabul veya mezuniyet garantisi vermez. Ama bilgiyi gerçek koşullarda uygulama pratiği ve başvurunda anlatabileceğin somut bir şey kazandırabilir.`,
       },
       {
         heading: 'Üniversiteler gerçekte neye bakıyor?',
@@ -177,7 +177,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
     slug: 'oecd-teenage-work-experience-career-outcomes',
     title: 'OECD Kariyer Verileri Program Başvuruna Ne Anlam Katıyor?',
     description: 'OECD, erken iş deneyimi ile yetişkinlikteki daha iyi iş sonuçları arasında bir ilişki buluyor. Araştırma ne söylüyor, ne söylemiyor ve programları karşılaştırırken nasıl kullanabilirsin?',
-    tag: 'Ücretli Üniversite Programı',
+    tag: 'Ücretli Global Program',
     readTime: '6 dk',
     sections: [
       {
@@ -186,7 +186,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Bir deneyimi senin için yararlı yapan nedir?',
-        body: `Her iş bir şey öğretebilir. Yarı zamanlı bar işi dayanıklılık ve zaman yönetimi kazandırır. Bir ofiste geçirilen süre iş ortamını tanımanı sağlar.\n\nSonraki başvurular için tanımlı bir proje, adı belli bir süpervizör, düzenli geri bildirim ve anlatabileceğin bir iş yararlıdır. Magenta Networks programı bu şekilde düzenlenmiştir: Magenta Networks’ün (Eduentry’nin de sahibi) yönettiği şirketlerdeki gerçek projelerde %80 uygulama, Singapur merkezli teknoloji liderlerinden %20 mentorluk ve sonunda bir Capstone Demo Günü.`,
+        body: `Her iş bir şey öğretebilir. Yarı zamanlı bar işi dayanıklılık ve zaman yönetimi kazandırır. Bir ofiste geçirilen süre iş ortamını tanımanı sağlar.\n\nSonraki başvurular için tanımlı bir proje, adı belli bir süpervizör, düzenli geri bildirim ve anlatabileceğin bir iş yararlıdır. Magenta Networks programı bu şekilde düzenlenmiştir: Magenta Networks’ün (Eduentry’nin de sahibi) yönettiği şirketlerdeki gerçek projelerde %80 uygulama, Magenta Networks mentorlarından %20 mentorluk ve sonunda bir Capstone Demo Günü.`,
       },
       {
         heading: 'Üniversitede özellikle ne anlama geliyor?',
@@ -194,16 +194,16 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Programın maliyeti',
-        body: `Magenta Networks programı ücretlidir: öğrenciler aylık 1.500 ABD dolarından başlayan bir ücret öder ve maaş almaz. Karşılığında katılımcılar üç ay boyunca uygulamalı projelerde çalışır; referans ve çalışma dosyası alabilirler.\n\nOECD araştırması genel olarak iş deneyimini inceler. Bu programı incelemez ve ücretli bir programın daha iyi bir kariyer sağladığını göstermez. Karar vermeden önce toplam maliyeti maaşlı işlerle ve ücretsiz stajlarla karşılaştır.`,
+        body: `Magenta Networks programı ücretlidir: üniversite öğrencileri üç ay için toplam 4.500 ABD doları öder ve maaş almaz. Lise öğrencileri okul döneminde aylık 1.500 ABD doları öder. Karşılığında katılımcılar üç ay boyunca uygulamalı projelerde çalışır; referans ve çalışma dosyası alabilirler.\n\nOECD araştırması genel olarak iş deneyimini inceler. Bu programı incelemez ve ücretli bir programın daha iyi bir kariyer sağladığını göstermez. Karar vermeden önce toplam maliyeti maaşlı işlerle ve ücretsiz stajlarla karşılaştır.`,
       },
     ],
-    cta: { label: 'Programa başvur →', href: '/work-experience/apply' },
+    cta: { label: 'Programa başvur →', href: '/tr/work-experience/apply' },
   },
   {
     slug: 'pisa-2025-work-experience-student-readiness',
     title: 'PISA 2025: Bir Programın Kapatabileceği Beceri Açığı',
     description: 'PISA 2025\'te OECD ortalamaları matematik ve okumada bugüne kadarki en düşük düzeyine indi. Üniversite öğrencileri için bu ne anlama geliyor — ve yapılandırılmış iş deneyimi bunu nasıl ele alıyor?',
-    tag: 'Ücretli Üniversite Programı',
+    tag: 'Ücretli Global Program',
     readTime: '5 dk',
     sections: [
       {
@@ -212,7 +212,7 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Uygulamalı akıl yürütme açığı',
-        body: `PISA'nın ölçtüğü şey işverenler için önemli: alışılmamış bir problemi ele alma, eldeki bilgilerden akıl yürütme ve savunulabilir bir sonuca varma becerisi. PISA, öğrencilerin müfredatın ne kadarını hatırladığını değil, bilgiyi nasıl uyguladığını ölçer.\n\nİşverenler yeni mezunları işe aldıklarında tam da bunu bildiriyor: içerik hatırlayabilen ama belirsizlik koşullarında harekete geçmekte zorlanan adaylar. Seni gerçek bir şirket projesine dahil eden, gerçek bir brifingle ve gerçek bir son tarihle bir program, bu açığa en doğrudan yanıttır.`,
+        body: `PISA'nın ölçtüğü şey işverenler için önemli: alışılmamış bir problemi ele alma, eldeki bilgilerden akıl yürütme ve savunulabilir bir sonuca varma becerisi. PISA, öğrencilerin müfredatın ne kadarını hatırladığını değil, bilgiyi nasıl uyguladığını ölçer.\n\nGerçek bir brifingi ve son tarihi olan gerçek bir projede çalışmak, bu beceriyi geliştirmenin yollarından biridir. Yarı zamanlı iş, öğrenci kulübü veya kendi projen de aynı işi görebilir.`,
       },
       {
         heading: 'Eduentry fellowship değerlendirmesi neyi test ediyor?',
@@ -220,16 +220,16 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Neden şimdi önemli?',
-        body: `PISA 15 yaşındaki öğrencileri ölçer; üniversite öğrencilerini ölçmez ve kimin işe alınacağını öngörmez. Yine de eleştirel okuma ve sayılarla çalışma pratiği yapmak için iyi bir hatırlatmadır.\n\nMagenta Networks programı uygulamalı deneyim kazanmanın bir yoludur: üç aylık proje çalışması her hafta incelenir. Program ücretlidir ve aylık 1.500 ABD dolarından başlar. Maaşlı işler, ücretsiz stajlar ve kendi projelerin de aynı becerileri geliştirebilir.`,
+        body: `PISA 15 yaşındaki öğrencileri ölçer; üniversite öğrencilerini ölçmez ve kimin işe alınacağını öngörmez. Yine de eleştirel okuma ve sayılarla çalışma pratiği yapmak için iyi bir hatırlatmadır.\n\nMagenta Networks programı uygulamalı deneyim kazanmanın bir yoludur: üç aylık proje çalışması her hafta incelenir. Program ücretlidir: üniversite öğrencileri için toplam 4.500 ABD doları. Maaşlı işler, ücretsiz stajlar ve kendi projelerin de aynı becerileri geliştirebilir.`,
       },
     ],
-    cta: { label: 'Program değerlendirmesini tamamla →', href: '/work-experience/apply' },
+    cta: { label: 'Program değerlendirmesini tamamla →', href: '/tr/work-experience/apply' },
   },
   {
     slug: 'how-to-find-internship-as-student',
     title: 'Kariyerini Gerçekten İlerletecek Programı Bulmak',
     description: 'Tüm programlar ve stajlar eşit değil. Üç ayını boşa harcayan programlardan kariyerini bileşik büyüten programları ayıran şey nedir?',
-    tag: 'Ücretli Üniversite Programı',
+    tag: 'Ücretli Global Program',
     readTime: '5 dk',
     sections: [
       {
@@ -242,20 +242,20 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Magenta Networks programı nasıl yapılandırılmış?',
-        body: `Program, bileşik deneyim üretmek için tasarlanmış bir model üzerine çalışıyor:\n\n**%80 uygulama.** Eduentry’nin de sahibi olan Magenta Networks’ün yönettiği şirketlerde gerçek projeler üzerinde çalışıyorsun. Kalıcı ekip tarafından kullanılan aynı yığın — Jira, Slack ve GitHub — aracılığıyla yönetiliyor. Çıktıların üretime giriyor, çekmeceye değil.\n\n**%20 mentorluk.** Singapur merkezli teknoloji ve strateji liderleriyle haftalık birebir görüşmeler. Çalışmanla ilgili açık geri bildirim. Çalışmalarını Magenta Networks ekibine sunduğun son bir Capstone Demo Günü.\n\n**Çıkış teslimabı.** Doğrulanmış program sertifikası, ayrıntılı beceri raporu ve Magenta Networks'teki adlandırılmış süpervizöründen referans.`,
+        body: `Program, bileşik deneyim üretmek için tasarlanmış bir model üzerine çalışıyor:\n\n**%80 uygulama.** Eduentry’nin de sahibi olan Magenta Networks’ün yönettiği şirketlerde gerçek projeler üzerinde çalışıyorsun. Projeler, birçok teknoloji ekibinin de kullandığı Jira, Slack ve GitHub ile yönetiliyor.\n\n**%20 mentorluk.** Magenta Networks mentorlarıyla haftalık görüşmeler. Çalışmanla ilgili açık geri bildirim. Çalışmalarını Magenta Networks ekibine sunduğun son bir Capstone Demo Günü.\n\n**Çıkış teslimabı.** Doğrulanmış program sertifikası, ayrıntılı beceri raporu ve Magenta Networks'teki adlandırılmış süpervizöründen referans.`,
       },
       {
         heading: 'Ne zaman başvuracaksın ve ne bekliyorsun?',
-        body: `Program seçici — değerlendirme puanlarının ilk %10'u. Değerlendirme 20 dakika sürüyor ve ücretsiz. Programın kendisi ücretli; ücret aylık 1.500 ABD dolarından başlıyor. Başvurmak için CV veya önceki iş deneyimine ihtiyacın yok.\n\nGiriş süreci, kimlik bilgilerini değil uygulamalı akıl yürütme kapasitesini belirlemek için tasarlandı.`,
+        body: `Değerlendirme 20 dakika sürüyor ve ücretsiz. En yüksek puan alan %10, 48 saatlik pratik göreve davet ediliyor; kime yer verileceğini bu görev belirliyor. Başvurular her dönemin başlangıcından 7 gün önce kapanıyor. Programın kendisi ücretli: üniversite öğrencileri için üç aylık toplam ücret 4.500 ABD doları. Başlangıç tarihinden önce iptal edersen ücretin tamamı iade ediliyor. Başvurmak için CV veya önceki iş deneyimine ihtiyacın yok.\n\nGiriş süreci, kimlik bilgilerini değil uygulamalı akıl yürütme kapasitesini belirlemek için tasarlandı.`,
       },
     ],
-    cta: { label: 'Programa başvur →', href: '/work-experience/apply' },
+    cta: { label: 'Programa başvur →', href: '/tr/work-experience/apply' },
   },
   {
     slug: 'oecd-teenage-part-time-work-benefits',
     title: '3 Aylık Program mı, Yarı Zamanlı İş mi? Nasıl Seçersin?',
     description: 'Yarı zamanlı iş sana para kazandırır, ücretli program ise senden ücret alır. Her birinin ne sunduğu, OECD araştırmasının ne söylediği ve nasıl karar vereceğin.',
-    tag: 'Ücretli Üniversite Programı',
+    tag: 'Ücretli Global Program',
     readTime: '4 dk',
     sections: [
       {
@@ -272,23 +272,23 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'İkisini karşılaştırmak',
-        body: `Magenta Networks programı tanımlı görevler, haftalık süpervizör geri bildirimi, bir final sunumu ve sonunda bir sertifika içerir.\n\nYarı zamanlı iş ile program arasında seçim yapan bir üniversite öğrencisi için maliyet de önemlidir. Yarı zamanlı iş sana para kazandırır. Program ise aylık 1.500 ABD dolarından başlayan bir ücret alır; karşılığında proje çalışması, geri bildirim ve referans sunar. Hedeflerine ve bütçene uygun olanı seç.`,
+        body: `Magenta Networks programı tanımlı görevler, haftalık süpervizör geri bildirimi, bir final sunumu ve sonunda bir sertifika içerir.\n\nYarı zamanlı iş ile program arasında seçim yapan bir üniversite öğrencisi için maliyet de önemlidir. Yarı zamanlı iş sana para kazandırır. Program ise üniversite öğrencilerinden üç ay için toplam 4.500 ABD doları alır; karşılığında proje çalışması, geri bildirim ve referans sunar. Hedeflerine ve bütçene uygun olanı seç.`,
       },
     ],
-    cta: { label: 'Program yapısını gör →', href: '/work-experience' },
+    cta: { label: 'Program yapısını gör →', href: '/tr/work-experience' },
   },
 
   // ── KARİYER REHBERİ ─────────────────────────────────────────────────────
   {
     slug: 'uluslararasi-staj-programi-2026',
     title: 'Uluslararası Staj 2026: Yurt Dışı ve Uzaktan Staj mı, Ulusal Staj mı?',
-    description: 'Uluslararası staj programı 2026 rehberi: yurt dışı staj ile Ulusal Staj Programı arasındaki farklar, uzaktan staj imkânları ve hangisini seçmen gerektiği. Kariyer koçundan karşılaştırmalı rehber.',
+    description: 'Uluslararası staj programı 2026 rehberi: yurt dışı staj ile Ulusal Staj Programı arasındaki farklar, uzaktan staj imkânları ve hangisini seçmen gerektiği. Karşılaştırmalı rehber.',
     tag: 'Kariyer Rehberi',
     readTime: '9 dk',
     sections: [
       {
         heading: 'Mezun olmadan önce fark yaratmak isteyenler için',
-        body: `Kariyer koçları, üniversite öğrencilerine düzenli olarak aynı soruyla karşılaşıyor: "Mezun olmadan önce nasıl fark yaratabilirim?"\n\nCevap her seferinde aynı noktaya geliyor: Doğru staj tecrübesi.\n\nAma 2026'da "herhangi bir staj" artık yetmiyor. Üniversite öğrencilerinin önünde iki farklı kulvarda iki büyük fırsat bulunuyor: Bir tarafta devletin sunduğu [Ulusal Staj Programı](/tr/insights/ulusal-staj-programi-rehberi), diğer tarafta Singapur merkezli teknoloji grubu MGN Networks bünyesinde geliştirilen, yapay zeka destekli uluslararası staj platformu [Eduentry.ai](/tr/work-experience).\n\nBu yazıda lokasyon, dil, kullanılan araçlar ve kariyer hedefleri açısından iki yol karşılaştırılıyor — ve net bir karar çerçevesi sunuluyor.`,
+        body: `Kariyer koçları, üniversite öğrencilerine düzenli olarak aynı soruyla karşılaşıyor: "Mezun olmadan önce nasıl fark yaratabilirim?"\n\nCevap her seferinde aynı noktaya geliyor: Doğru staj tecrübesi.\n\nAma 2026'da "herhangi bir staj" artık yetmiyor. Üniversite öğrencilerinin önünde iki farklı kulvarda iki büyük fırsat bulunuyor: Bir tarafta devletin sunduğu [Ulusal Staj Programı](/tr/insights/ulusal-staj-programi-rehberi), diğer tarafta Singapur merkezli Magenta Networks’ün yürüttüğü ve [Eduentry.ai](/tr/work-experience) üzerinden başvurulan ücretli proje programı.\n\nBu yazıda lokasyon, dil, kullanılan araçlar ve kariyer hedefleri açısından iki yol karşılaştırılıyor — ve net bir karar çerçevesi sunuluyor.`,
       },
       {
         heading: "Uluslararası Staj Nedir ve 2026'da Neden Bu Kadar Önemli?",
@@ -299,27 +299,27 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
         body: `Ulusal Staj Programı, İŞKUR tarafından yürütülen, liyakat esaslı ve objektif bir eşleşme sunan millî kariyer platformudur. Türkiye'de kariyerine güçlü bir zemin kurmak isteyenler için doğru adrestir.\n\n**Güçlü yönleri:**\n- Türkiye'deki kamu ve özel sektörün kapılarını açar\n- Torpilsiz, yetkinlik esaslı sistem\n- Yasal güvence: iş kazası sigortası ve stajyer ödemesi dahil\n- Türkçe kurumsal iletişim ve yerel iş hukuku deneyimi\n- [İŞKUR'un program sitesi](https://ulusalstajprogrami.iskur.gov.tr) üzerinden başvuru\n\n**Dikkat edilmesi gerekenler:**\n- Çalışma modeli fiziksel ofis varlığı gerektirir\n- Kullanılan araçlar genellikle MS Office ve yerel kurumsal sistemler\n- Uluslararası network oluşturma fırsatı sınırlı\n\nTürkiye piyasasında kariyer kurmak, yerel kurumsal yapıları öğrenmek ve güçlü bir CV referansı edinmek isteyenler için Ulusal Staj Programı mükemmel bir ilk adımdır.`,
       },
       {
-        heading: 'Uluslararası Staj (Eduentry.ai): Sınır Ötesi Kariyer Fırsatı',
-        body: `Singapur merkezli MGN Networks teknoloji grubunun geliştirdiği [Eduentry.ai](/tr/work-experience), ücretsiz bir yapay zeka değerlendirmesi ve ardından davet edilenler için üç aylık ücretli bir program sunar.\n\n**Güçlü yönleri:**\n- Tamamen uzaktan staj imkânı — kampüsten ayrılmana gerek yok\n- Singapur, Asya-Pasifik ve Avrupa merkezli projeler\n- Slack, Jira, GitHub, Notion, Figma gibi küresel araçları gerçek iş ortamında öğrenme\n- Uluslararası İngilizce iş ortamı ve çok kültürlü ekip deneyimi\n- Yapay zeka destekli adaptif değerlendirme — torpilsiz, yetkinlik odaklı seçim\n- [20 dakikalık ücretsiz bir testle başvuru](/tr/work-experience/apply)\n\n**Dikkat edilmesi gerekenler:**\n- Program ücretlidir: öğrenciler aylık 1.500 ABD dolarından başlayan bir ücret öder ve maaş almaz\n- İngilizce iletişim becerisi gerektirir\n- Uzaktan çalışma disiplini ve öz motivasyon şart\n- Seçim rekabetli: en iyi %10 kabul edilir\n\nEduentry.ai genel bir staj bulma sitesi değildir; başvurduğun yer MGN Networks'ün kendi ücretli programıdır.`,
+        heading: 'Eduentry.ai: Ücretli Uluslararası Proje Programı',
+        body: `Singapur merkezli Magenta Networks’ün sahibi olduğu [Eduentry.ai](/tr/work-experience), ücretsiz bir yapay zeka değerlendirmesi ve ardından seçilenler için ücretli bir proje programı sunar. Bu program resmî bir iş veya staj sözleşmesi değildir.\n\n**Güçlü yönleri:**\n- Hibrit program: %80 uzaktan proje çalışması, %20 mentorluk ve toplantılar\n- Magenta Networks’ün yönettiği şirketlerde gerçek projeler\n- Slack, Jira, GitHub, Notion, Figma gibi küresel araçları gerçek iş ortamında öğrenme\n- Uluslararası İngilizce iş ortamı ve çok kültürlü ekip deneyimi\n- Yapay zeka destekli adaptif değerlendirme — torpilsiz, yetkinlik odaklı seçim\n- [20 dakikalık ücretsiz bir testle başvuru](/tr/work-experience/apply)\n\n**Dikkat edilmesi gerekenler:**\n- Program ücretlidir: üniversite öğrencileri 3 ay için toplam 4.500 ABD doları öder ve maaş almaz\n- İngilizce iletişim becerisi gerektirir\n- Uzaktan çalışma disiplini ve öz motivasyon şart\n- Seçim rekabetli: ilk %10 pratik göreve davet edilir, yerler bu göreve göre verilir\n\nEduentry.ai genel bir staj bulma sitesi değildir; başvurduğun yer Magenta Networks’ün kendi ücretli programıdır.`,
       },
       {
-        heading: 'Ulusal Staj Programı ile Uluslararası Staj: Detaylı Karşılaştırma',
-        body: `İki programın temel farkları aşağıda yan yana görülebilir.\n\n| Kriter | Ulusal Staj Programı | Uluslararası Staj (Eduentry.ai) |\n|--------|----------------------|---------------------------------|\n| Lokasyon | Türkiye içi, fiziksel ofis | Küresel, tam uzaktan veya hibrit |\n| İletişim Dili | Türkçe, kurumsal yerel | İleri düzey İngilizce |\n| Kullanılan Araçlar | MS Office, yerel ERP/CRM | Slack, Jira, GitHub, Notion, Figma, AI |\n| Ücret | Öğrenciden ücret alınmaz, stajyere ödeme yapılır | Test ücretsiz; program aylık 1.500 ABD dolarından başlar, maaş yok |\n| Değerlendirme | Not ortalaması + akademik başarı | Yapay zeka destekli yetkinlik testi |\n| Kazandırdığı Vizyon | Türkiye iş piyasası ve yerel network | Küresel teknoloji kültürü, uluslararası network |\n| CV'ye Katkısı | Yerli işverenlere güçlü referans | Hem yerli hem yabancıya doğrulanmış deneyim |`,
+        heading: 'Ulusal Staj Programı ile Eduentry.ai Programı: Detaylı Karşılaştırma',
+        body: `İki programın temel farkları aşağıda yan yana görülebilir.\n\n| Kriter | Ulusal Staj Programı | Ücretli Proje Programı (Eduentry.ai) |\n|--------|----------------------|---------------------------------|\n| Lokasyon | Türkiye içi, fiziksel ofis | Küresel, hibrit (ağırlıklı olarak uzaktan) |\n| İletişim Dili | Türkçe, kurumsal yerel | İleri düzey İngilizce |\n| Kullanılan Araçlar | MS Office, yerel ERP/CRM | Slack, Jira, GitHub, Notion, Figma, AI |\n| Ücret | Öğrenciden ücret alınmaz, stajyere ödeme yapılır | Test ücretsiz; program 3 ay için toplam 4.500 ABD doları, maaş yok |\n| Değerlendirme | Not ortalaması + akademik başarı | Yapay zeka destekli yetkinlik testi |\n| Kazandırdığı Vizyon | Türkiye iş piyasası ve yerel network | Küresel teknoloji kültürü, uluslararası network |\n| CV'ye Katkısı | Yerli işverenlere güçlü referans | Hem yerli hem yabancıya doğrulanmış deneyim |`,
       },
       {
         heading: 'Uzaktan Staj İmkânları: Kampüsten Çıkmadan Dünyaya Açıl',
-        body: `"Yurt dışı staj yapmak istiyorum ama maddi imkânım yok" diyenlerin sayısı azımsanmaz. İşte tam burada uzaktan staj imkânları devreye giriyor.\n\nEduentry.ai modelinde stajın tamamen uzaktan yürütülüyor. Singapur ofisine uçman gerekmiyor. Yurt dışı vizesi, konaklama veya uçak bileti sorunu yok. Ancak program ücretsiz değil: ücret aylık 1.500 ABD dolarından başlıyor. Bütçen sınırlıysa önce Ulusal Staj Programı gibi ödeme yapılan stajlara bak.\n\nBu ne anlama geliyor? Aynı anda üniversitede okurken, hatta dönem sonu sınavlarına hazırlanırken küresel bir projede çalışmak mümkün.\n\nUzaktan çalışmanın getirdiği ek beceriler de CV'nde güçlü bir yer tutuyor: asenkron iletişim, zaman yönetimi, çok zaman dilimli takım koordinasyonu. Bunlar 2026 iş dünyasının en çok aradığı soft skills arasında.`,
+        body: `"Yurt dışı staj yapmak istiyorum ama maddi imkânım yok" diyenlerin sayısı azımsanmaz. İşte tam burada uzaktan staj imkânları devreye giriyor.\n\nEduentry.ai programı hibrittir: %80 uzaktan proje çalışması, %20 mentorluk ve toplantılardan oluşur. Program ücretsiz değil: 3 ay için toplam 4.500 ABD doları. Bütçen sınırlıysa önce Ulusal Staj Programı gibi ödeme yapılan stajlara bak.\n\nBu ne anlama geliyor? Aynı anda üniversitede okurken, hatta dönem sonu sınavlarına hazırlanırken küresel bir projede çalışmak mümkün.\n\nUzaktan çalışmanın getirdiği ek beceriler de CV'nde güçlü bir yer tutuyor: asenkron iletişim, zaman yönetimi, çok zaman dilimli takım koordinasyonu. Bunlar 2026 iş dünyasının en çok aradığı soft skills arasında.`,
       },
       {
-        heading: 'Hangisini Seçmelisin? Koçun Karar Rehberi',
-        body: `Hangi programın daha uygun olduğu, hedeflere göre şu şekilde değerlendirilebilir.\n\n**"Hedefim Türkiye'de güçlü bir kurumda kariyer kurmak" diyenler için:**\nUlusal Staj Programı birinci tercih olmalıdır. Fiziksel sahada bulunmak, Türkçe kurumsal dili öğrenmek ve yerel piyasada güçlü referanslar edinmek sağlam bir zemin kuruyor.\n\n**"Yurt dışında veya uzaktan çalışmak, uluslararası araçları kullanmak istiyorum" diyenler için:**\nEduentry.ai bir seçenektir. Program ücretli olduğu için (aylık 1.500 ABD dolarından başlar) önce toplam maliyeti ve koşulları kontrol et, maaşlı iş ve staj ilanlarıyla karşılaştır.\n\n**"İkisini de istiyorum" diyenler için:**\nBütçen uygunsa iki programı birlikte düşünebilirsin.`,
+        heading: 'Hangisini Seçmelisin? Karar Rehberi',
+        body: `Hangi programın daha uygun olduğu, hedeflere göre şu şekilde değerlendirilebilir.\n\n**"Hedefim Türkiye'de güçlü bir kurumda kariyer kurmak" diyenler için:**\nUlusal Staj Programı birinci tercih olmalıdır. Fiziksel sahada bulunmak, Türkçe kurumsal dili öğrenmek ve yerel piyasada güçlü referanslar edinmek sağlam bir zemin kuruyor.\n\n**"Yurt dışında veya uzaktan çalışmak, uluslararası araçları kullanmak istiyorum" diyenler için:**\nEduentry.ai bir seçenektir. Program ücretli olduğu için (3 ay için toplam 4.500 ABD doları) önce maliyeti ve koşulları kontrol et, maaşlı iş ve staj ilanlarıyla karşılaştır.\n\n**"İkisini de istiyorum" diyenler için:**\nBütçen uygunsa iki programı birlikte düşünebilirsin.`,
       },
       {
         heading: 'Çift Kanat Stratejisi: Hem Ulusal Hem Uluslararası',
-        body: `Bütçen uygunsa iki programı birlikte kullanabilirsin. Ulusal Staj Programı stajyere ödeme yapar; Eduentry.ai üzerinden başvurulan program ise ücretlidir (aylık 1.500 ABD dolarından başlar).\n\nDönem içinde [Ulusal Staj Programı](/tr/insights/ulusal-staj-programi-rehberi) aracılığıyla Türkiye'deki köklü bir kurumda saha deneyimi edinilirken, yazın veya eş zamanlı olarak [Eduentry.ai](/tr/work-experience/apply) üzerinden MGN Networks ağıyla uluslararası bir projeye uzaktan katkı sunulabilir.\n\nSonuç? CV'de hem güçlü yerel referans hem doğrulanmış uluslararası deneyim yer alıyor. İşveren görüşmelerinde hem Türkçe kurumsal iletişim hem İngilizce profesyonel ortam deneyimi aktarılabiliyor.\n\n2026'da şirketler artık yalnızca diplomaya bakmıyor. Hangi araçların bilindiğine, hangi dilde problem çözülebildiğine ve nereden çalışılırsa çalışılsın verim üretilip üretilemediğine bakıyor. Çift kanat stratejisi bu üç soruya en güçlü yanıtı veriyor.`,
+        body: `Bütçen uygunsa iki programı birlikte kullanabilirsin. Ulusal Staj Programı stajyere ödeme yapar; Eduentry.ai üzerinden başvurulan program ise ücretlidir (3 ay için toplam 4.500 ABD doları).\n\nDönem içinde [Ulusal Staj Programı](/tr/insights/ulusal-staj-programi-rehberi) aracılığıyla Türkiye'deki köklü bir kurumda saha deneyimi edinilirken, yazın veya eş zamanlı olarak [Eduentry.ai](/tr/work-experience/apply) üzerinden Magenta Networks’ün bir projesine uzaktan katkı sunulabilir.\n\nSonuç? CV'de hem güçlü yerel referans hem doğrulanmış uluslararası deneyim yer alıyor. İşveren görüşmelerinde hem Türkçe kurumsal iletişim hem İngilizce profesyonel ortam deneyimi aktarılabiliyor.\n\n2026'da şirketler artık yalnızca diplomaya bakmıyor. Hangi araçların bilindiğine, hangi dilde problem çözülebildiğine ve nereden çalışılırsa çalışılsın verim üretilip üretilemediğine bakıyor. Çift kanat stratejisi bu üç soruya en güçlü yanıtı veriyor.`,
       },
     ],
-    cta: { label: 'Uluslararası Staj için Başvur →', href: '/work-experience/apply' },
+    cta: { label: 'Ücretli Programa Başvur →', href: '/tr/work-experience/apply' },
   },
   {
     slug: 'ulusal-staj-programi-rehberi',
@@ -362,10 +362,10 @@ export const INSIGHT_POSTS_TR: InsightPost[] = [
       },
       {
         heading: 'Uluslararası Staj Deneyimi İçin Farklı Bir Yol',
-        body: `Ulusal Staj Programı, Türkiye'deki kamu ve özel sektör kapılarını aralamaktadır. [Uluslararası staj](/tr/insights/uluslararasi-staj-programi-2026) arayanlar içinse farklı bir yol daha mevcut.\n\nEduentry'nin [Magenta Networks Fellowship](/tr/work-experience) programı; Singapur merkezli bir teknoloji şirketinde 3 aylık, ücretli bir hibrit program sunuyor; ücret aylık 1.500 ABD dolarından başlıyor. [20 dakikalık ücretsiz bir yapay zeka değerlendirmesi](/tr/work-experience/apply)yle başvuruluyor — torpil yok, tanıdık yok. Yalnızca yetkinlik.\n\nHem ulusal hem uluslararası deneyim isteyenler, bütçelerine göre iki yolu birlikte değerlendirebilir. Kariyer yolculuğunda her kapıyı açık tutmak seçenekleri çoğaltır.`,
+        body: `Ulusal Staj Programı, Türkiye'deki kamu ve özel sektör kapılarını aralamaktadır. [Uluslararası staj](/tr/insights/uluslararasi-staj-programi-2026) arayanlar içinse farklı bir yol daha mevcut.\n\nEduentry'nin [Magenta Networks Fellowship](/tr/work-experience) programı; Singapur merkezli bir teknoloji şirketinde 3 aylık, ücretli bir hibrit program sunuyor; üniversite öğrencileri için toplam ücret 4.500 ABD doları. [20 dakikalık ücretsiz bir yapay zeka değerlendirmesi](/tr/work-experience/apply)yle başvuruluyor — torpil yok, tanıdık yok. Yalnızca yetkinlik.\n\nHem ulusal hem uluslararası deneyim isteyenler, bütçelerine göre iki yolu birlikte değerlendirebilir. Kariyer yolculuğunda her kapıyı açık tutmak seçenekleri çoğaltır.`,
       },
     ],
-    cta: { label: 'Uluslararası Fellowship için Başvur →', href: '/work-experience/apply' },
+    cta: { label: 'Ücretli Programa Başvur →', href: '/tr/work-experience/apply' },
   },
 
   // ── YENİ: 5 ek Lise Stajı yazısı ────────────────────────────────────────

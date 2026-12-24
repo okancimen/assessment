@@ -2294,7 +2294,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     dateModified: '2026-12-24',
     readTime: '3 dk okuma',
     tags: ['Staj', 'İş Deneyimi', 'Öğrenci Kariyer', 'Ebeveyn Rehberi', 'Üniversite Hazırlık'],
-    cta: { heading: 'MGN Global Career Fellowship: ücretli uzaktan proje programı', body: '14–22 yaş için, Eduentry’nin sahibi Magenta Networks’ün yürüttüğü ücretli program. Başvurmadan önce ücret ve koşulları inceleyin.', label: 'Programı incele', href: 'https://mgnnetworks.com/en/fellowship.html' },
+    cta: { heading: 'MGN Global Career Fellowship: ücretli hibrit proje programı', body: '14–22 yaş için, Eduentry’nin sahibi Magenta Networks’ün yürüttüğü ücretli program. Başvurmadan önce ücret ve koşulları inceleyin.', label: 'Programı incele', href: 'https://eduentry.ai/tr/work-experience' },
   },
   {
     slug: 'finans-is-deneyimi-lise-ingiltere',

@@ -141,7 +141,7 @@ const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        tag: { type: 'string', description: 'Optional filter: "university fellowship", "high school", "data analytics", etc.' },
+        tag: { type: 'string', description: 'Optional filter: "global fellowship", "high school", "data analytics", etc.' },
       },
     },
   },

@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const TAG_COLOR: Record<string, string> = {
   'Lise Stajı': '#60A5FA',
-  'Ücretli Üniversite Programı': '#A78BFA',
+  'Ücretli Global Program': '#A78BFA',
   'Kariyer Rehberi': '#34D399',
 }
 

@@ -6,25 +6,25 @@ const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/work-experience`
 
 export const metadata: Metadata = {
-  title: { absolute: 'University Work Experience & Global Fellowship — Eduentry.ai' },
+  title: { absolute: 'Global Career Fellowship for Ages 14–22 — Eduentry.ai' },
   description:
-    'Take the 20-minute AI Internship Readiness Assessment. Top scorers are invited to a fee-paying 3-month hybrid fellowship with Magenta Networks. Fees start from US$1,500 per month.',
+    'A fee-paying hybrid fellowship for ages 14–22, run by Magenta Networks. US$1,500 a month in the school year, or US$4,500 for 3 months. Start with a free 20-minute test.',
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
   openGraph: {
     type: 'website',
-    title: 'University Work Experience & Global Fellowship — Eduentry.ai',
-    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a fee-paying 3-month programme for invited students. Fees from US$1,500 per month.',
+    title: 'Global Career Fellowship for Ages 14–22 — Eduentry.ai',
+    description: 'A fee-paying hybrid fellowship for ages 14–22, run by Magenta Networks. US$1,500 a month in the school year, or US$4,500 for 3 months. Start with a free 20-minute test.',
     url: PAGE_URL,
     siteName: 'Eduentry.ai',
-    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai University Fellowship' }],
+    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry.ai Global Career Fellowship' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@eduentrycom',
     creator: '@eduentrycom',
-    title: 'University Work Experience & Global Fellowship — Eduentry.ai',
-    description: 'AI-powered career fellowship for university students. Free 20-min assessment, then a fee-paying 3-month programme for invited students. Fees from US$1,500 per month.',
+    title: 'Global Career Fellowship for Ages 14–22 — Eduentry.ai',
+    description: 'A fee-paying hybrid fellowship for ages 14–22, run by Magenta Networks. US$1,500 a month in the school year, or US$4,500 for 3 months. Start with a free 20-minute test.',
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -71,44 +71,47 @@ const TRACKS = [
 const FAQS = [
   {
     q: 'Who is eligible to apply?',
-    a: 'Any university student globally — Year 1 through Final Year and Placement Year — is eligible. There are no GPA requirements. The assessment is the only filter: top 10% of scorers are invited to the fellowship, which is a fee-paying programme.',
+    a: 'Students aged 14–22, anywhere in the world. University students apply with the fellowship form. School students take our internship readiness test instead. There are no GPA requirements. The top 10% of scorers are invited to a 48-hour practical task, and that task decides who is offered a place. If you are under 18, a parent or guardian must agree before you join.',
   },
   {
     q: 'How much time does the fellowship require?',
-    a: '10–15 hours per week across the 3-month programme. 80% is remote work on real projects at companies run by Magenta Networks (Jira, Slack, GitHub). 20% is weekly mentorship syncs and the Capstone Demo Day with Singapore tech leads.',
+    a: 'School students during the school year: 2–3 hours a week. University students, and everyone in the summer programme: 10–15 hours a week for 3 months. 80% is remote work on real projects at companies run by Magenta Networks (Jira, Slack, GitHub). 20% is weekly mentorship syncs with Magenta Networks mentors and the Capstone Demo Day.',
   },
   {
     q: 'Is there a cost to apply or participate?',
-    a: 'The AI assessment is free. The fellowship is a fee-paying programme: students pay a fee, starting from US$1,500 per month. It is not a salaried job. You decide whether to join after you are invited, and you should check the full price and terms before you pay.',
+    a: 'The AI assessment is free. The fellowship is a fee-paying programme. School students pay US$1,500 per month during the school year, month by month. University students, and everyone in the summer programme, pay US$4,500 in total for 3 months. It is not a salaried job, and you decide whether to join only after you are offered a place.',
+  },
+  {
+    q: 'Can I get a refund if I cancel?',
+    a: 'Yes, if you cancel before your start date: you get a full refund. After the start date we do not give refunds. This does not affect your legal rights as a consumer.',
   },
   {
     q: 'What happens after the fellowship?',
-    a: 'Fellows receive a verified Eduentry.ai Fellowship Certificate, a detailed skills report, and a Magenta Networks reference. High-performing fellows are prioritised for direct hiring conversations with Magenta Networks UK and Singapore teams.',
+    a: 'Fellows receive a verified Eduentry.ai Fellowship Certificate, a detailed skills report, and a Magenta Networks reference.',
   },
   {
     q: 'What is the 48-hour micro-task?',
     a: 'Shortlisted candidates (top 10% of the AI assessment) receive a real Jira/GitHub task matching their chosen track. This is a practical, time-boxed exercise — not a test. It takes approximately 2–4 hours to complete.',
   },
   {
-    q: 'When does Cohort 1 start?',
-    a: 'Cohort 1 launches January 10, 2027. Applications are open now. Only 10 fellowship places are available for this cohort.',
+    q: 'When does the next cohort start, and what is the deadline?',
+    a: 'Cohort 1 starts on 10 January 2027. Applications close 7 days before each cohort starts, so the deadline for Cohort 1 is 3 January 2027. We take up to 5 students a month.',
   },
 ]
 
 const SERVICE_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Magenta Networks University Fellowship',
-  description: 'A fee-paying 3-month hybrid fellowship for university students, with fees from US$1,500 per month. Free AI assessment → top 10% invited to work on real projects at companies run by Magenta Networks, weekly mentorship, and a verified exit certificate.',
+  name: 'Magenta Networks Global Career Fellowship',
+  description: 'A fee-paying hybrid fellowship for students aged 14–22, with real projects at companies run by Magenta Networks, weekly mentorship and a certificate. Free assessment, then a practical task for the top 10%.',
   url: `${PAGE_URL}`,
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.ai' },
   serviceType: 'Work Experience Fellowship',
   areaServed: 'Worldwide',
-  offers: {
-    '@type': 'Offer',
-    availability: 'https://schema.org/InStock',
-    priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: '1500', priceCurrency: 'USD', unitCode: 'MON' },
-  },
+  offers: [
+    { '@type': 'Offer', name: 'School year, month by month', availability: 'https://schema.org/InStock', priceSpecification: { '@type': 'UnitPriceSpecification', price: '1500', priceCurrency: 'USD', unitCode: 'MON' } },
+    { '@type': 'Offer', name: 'Summer and university, 3 months', availability: 'https://schema.org/InStock', price: '4500', priceCurrency: 'USD' },
+  ],
 }
 
 const FAQ_JSON_LD = {
@@ -148,12 +151,12 @@ export default function WorkExperiencePage() {
               boxShadow: '0 0 24px rgba(167,139,250,0.15)',
             }}>
             <span className="w-1.5 h-1.5 rounded-full bg-[#A78BFA] animate-pulse" />
-            COHORT 1 — LAUNCHING JAN 10, 2027 &nbsp;·&nbsp; 10 EXCLUSIVE FELLOWSHIPS
+            COHORT 1 — LAUNCHING JAN 10, 2027 &nbsp;·&nbsp; UP TO 5 PLACES
           </div>
 
           {/* Headline */}
           <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.08] mb-6">
-            Bridge Your University Career<br />
+            Bridge Your Studies<br />
             <span style={{ background: 'linear-gradient(135deg, #A78BFA 0%, #4141DD 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
               to Global Tech Hubs
             </span>
@@ -161,9 +164,9 @@ export default function WorkExperiencePage() {
 
           {/* Subheadline */}
           <p className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-4">
-            Take the 20-minute AI Internship Readiness Assessment. Top 10% are invited to a
-            <strong className="text-white"> fee-paying 3-month hybrid fellowship</strong> working on real projects
-            at companies run by Magenta Networks. The assessment is free; fellowship fees start from US$1,500 per month.
+            Take the 20-minute AI Internship Readiness Assessment. The top 10% go on to a practical task
+            for a place in our <strong className="text-white">fee-paying hybrid fellowship</strong> for ages 14–22. The assessment is free. The fellowship
+            costs US$1,500 per month in the school year, or US$4,500 for 3 months.
           </p>
 
           <p className="text-sm text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
@@ -189,6 +192,9 @@ export default function WorkExperiencePage() {
               View Cohort 1 Structure
             </a>
           </div>
+          <p className="-mt-8 mb-14 text-sm text-gray-400">
+            At school? <Link href="/apply" className="text-[#A78BFA] hover:underline">Take the school student test</Link> instead. Applications close 3 January 2027.
+          </p>
 
           {/* Trust bar */}
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
@@ -249,9 +255,57 @@ export default function WorkExperiencePage() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
             <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-3">THE PROGRAMME</p>
-            <h2 className="text-3xl sm:text-4xl font-bold text-white">3-Month Hybrid Fellowship</h2>
-            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Remote-first and mentored. This is a fee-paying programme: fees start from US$1,500 per month.</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-white">Hybrid Fellowship, Ages 14–22</h2>
+            <p className="mt-4 text-gray-400 max-w-xl mx-auto">Real projects and weekly mentoring. This is a fee-paying programme.</p>
           </div>
+
+          <div className="grid sm:grid-cols-2 gap-6 mb-6">
+            <div className="rounded-2xl p-8 border border-white/[0.1] bg-white/[0.02]">
+              <h3 className="text-xl font-bold text-white mb-4">School year</h3>
+              <dl className="text-sm">
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Who</dt>
+                  <dd className="text-white text-right">School students</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Hours</dt>
+                  <dd className="text-white text-right">2–3 a week</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Length</dt>
+                  <dd className="text-white text-right">Month by month</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Price</dt>
+                  <dd className="text-white text-right">US$1,500 per month</dd>
+                </div>
+              </dl>
+            </div>
+            <div className="rounded-2xl p-8 border border-white/[0.1] bg-white/[0.02]">
+              <h3 className="text-xl font-bold text-white mb-4">Summer and university</h3>
+              <dl className="text-sm">
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Who</dt>
+                  <dd className="text-white text-right">University students, and anyone in summer</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Hours</dt>
+                  <dd className="text-white text-right">10–15 a week</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Length</dt>
+                  <dd className="text-white text-right">3 months</dd>
+                </div>
+                <div className="flex justify-between gap-4 border-t border-white/[0.06] py-2">
+                  <dt className="text-gray-400">Price</dt>
+                  <dd className="text-white text-right">US$4,500 in total</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <p className="text-sm text-gray-400 text-center max-w-2xl mx-auto mb-14">
+            Up to 5 students a month. Applications close 7 days before each cohort starts. Full refund if you cancel before your start date; no refunds after it. Under 18? A parent or guardian must agree first.
+          </p>
 
           <div className="grid sm:grid-cols-2 gap-6">
             {/* 80% card */}
@@ -275,10 +329,10 @@ export default function WorkExperiencePage() {
               <div className="text-5xl font-black text-[#818CF8] mb-4">20<span className="text-3xl">%</span></div>
               <h3 className="text-xl font-bold text-white mb-3">Global Mentorship & Syncs</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Weekly code and strategy reviews with Singapore tech leads. Culminates in a Capstone Demo Day where fellows present their work to the Magenta Networks team.
+                Weekly code and strategy reviews with Magenta Networks mentors. Culminates in a Capstone Demo Day where fellows present their work to the Magenta Networks team.
               </p>
               <ul className="space-y-2">
-                {['Weekly mentor reviews', 'Singapore tech leads', 'Capstone Demo Day', 'Verified fellowship certificate'].map(item => (
+                {['Weekly mentor reviews', 'Magenta Networks mentors', 'Capstone Demo Day', 'Verified fellowship certificate'].map(item => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white/70">
                     <span className="w-1 h-1 rounded-full bg-[#818CF8]" />{item}
                   </li>
@@ -339,7 +393,7 @@ export default function WorkExperiencePage() {
                   <p className="text-gray-400 text-sm leading-relaxed">
                     Real Jira/GitHub task assigned to your track. Shortlisted candidates only. Takes 2–4 hours. Evaluators are Magenta Networks engineers and strategists.
                   </p>
-                  <p className="mt-3 text-xs text-white/40">Result → Cohort Selection Eligibility</p>
+                  <p className="mt-3 text-xs text-white/40">Your result decides whether you are offered a place</p>
                 </div>
               </div>
             </div>

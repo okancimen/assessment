@@ -114,7 +114,7 @@ export default function PrivacyPage() {
               <li>To calculate standardised scores, percentile rankings, and readiness tiers</li>
               <li>To improve the accuracy of our assessment models</li>
               <li>To send service emails (password reset, application confirmation, test reminders, results)</li>
-              <li>To review fellowship applications</li>
+              <li>To review fellowship applications, and to invite top scorers in the internship test to the fellowship</li>
               <li>To analyse aggregate usage patterns and improve the platform, if you accept analytics cookies</li>
             </ul>
             <p className="text-gray-600 leading-relaxed mt-3">
@@ -142,7 +142,7 @@ export default function PrivacyPage() {
               <p><strong className="text-gray-800">Cloudflare</strong> — delivers and protects our websites. Your requests, including your IP address, pass through its network. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Cloudflare Privacy Policy</a>.</p>
               <p><strong className="text-gray-800">Resend</strong> — sends our emails. It receives the email address and the content of the message, which can include a name. <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Resend Privacy Policy</a>.</p>
               <p><strong className="text-gray-800">ipapi.co</strong> — receives an IP address and returns a country and city. <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">ipapi Privacy Policy</a>.</p>
-              <p><strong className="text-gray-800">Magenta Networks</strong> — owns Eduentry and runs the university fellowship. It sees the applications of people who apply for the fellowship.</p>
+              <p><strong className="text-gray-800">Magenta Networks</strong> — owns Eduentry and runs the fellowship. It sees the applications of people who apply for the fellowship, and the details and results of internship test students who may be invited to it.</p>
               <p><strong className="text-gray-800">Web hosting</strong> — our websites run on servers rented from a hosting company.</p>
             </div>
           </section>

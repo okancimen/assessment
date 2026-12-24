@@ -466,13 +466,13 @@ export default function DigitalMarketingTrackPage() {
         </div>
       </section>
 
-      {/* University Fellowship backlink */}
+      {/* Fellowship */}
       <section className="py-12 px-6 border-t border-white/[0.04] bg-[#080808]">
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-1">UNIVERSITY STUDENTS</p>
-            <p className="text-white font-semibold">Ready for a 3-month fellowship on real company projects?</p>
-            <p className="text-sm text-white/40 mt-1">Top 10% of scorers are invited to a remote-first fellowship with Magenta Networks, which owns Eduentry. It is a fee-paying programme: fees start from US$1,500 per month.</p>
+            <p className="text-xs font-mono tracking-widest text-[#A78BFA] mb-1">AGES 14–22</p>
+            <p className="text-white font-semibold">Ready to work on real company projects?</p>
+            <p className="text-sm text-white/40 mt-1">The top 10% of scorers go on to a practical task for a place in the hybrid fellowship run by Magenta Networks, which owns Eduentry. It is a fee-paying programme: US$1,500 per month in the school year, or US$4,500 for 3 months.</p>
           </div>
           <a href="/work-experience" className="shrink-0 px-6 py-3 rounded-xl text-sm font-semibold border border-[#A78BFA]/30 text-[#A78BFA] hover:bg-[#A78BFA]/10 transition-colors whitespace-nowrap">
             View Fellowship →
