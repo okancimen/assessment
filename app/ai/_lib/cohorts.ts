@@ -1,20 +1,20 @@
 import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 
 /**
- * Start dates of the fellowship groups, oldest first (YYYY-MM-DD).
- * This is the only place to add one: all seven fellowship pages follow it.
- * Applications close DEADLINE_DAYS before each start. After the last deadline
- * the pages say that the next date has not been announced yet.
+ * Start dates of the fellowship groups. The first group starts on FIRST_START and
+ * each following group GAP_DAYS later. All seven fellowship pages follow this file.
+ * Applications close DEADLINE_DAYS before each start; then the next group is shown.
  */
-const COHORT_STARTS = ['2027-01-10']
+const FIRST_START = Date.parse('2027-01-10')
+const GAP_DAYS = 40
 const DEADLINE_DAYS = 7
 const DAY = 24 * 60 * 60 * 1000
 
 /** The first group that still accepts applications. The deadline day itself counts, in UTC. */
 function openCohort(now: number) {
-  const index = COHORT_STARTS.findIndex((s) => now < Date.parse(s) - (DEADLINE_DAYS - 1) * DAY)
-  if (index === -1) return null
-  const start = Date.parse(COHORT_STARTS[index])
+  const firstClosed = FIRST_START - (DEADLINE_DAYS - 1) * DAY
+  const index = now < firstClosed ? 0 : Math.floor((now - firstClosed) / (GAP_DAYS * DAY)) + 1
+  const start = FIRST_START + index * GAP_DAYS * DAY
   return { number: index + 1, start, deadline: start - DEADLINE_DAYS * DAY }
 }
 
@@ -36,7 +36,7 @@ interface CohortText {
   faq: string
 }
 
-const OPEN: Record<AssessmentLocale, (n: number, start: string, deadline: string) => CohortText> = {
+const TEXT: Record<AssessmentLocale, (n: number, start: string, deadline: string) => CohortText> = {
   en: (n, start, deadline) => ({
     badge: `Cohort ${n}: starts ${start}`,
     deadline: `Applications close ${deadline}.`,
@@ -74,49 +74,9 @@ const OPEN: Record<AssessmentLocale, (n: number, start: string, deadline: string
   }),
 }
 
-const NOT_ANNOUNCED: Record<AssessmentLocale, CohortText> = {
-  en: {
-    badge: 'Next cohort: date to be announced',
-    deadline: 'The next start date has not been announced yet.',
-    faq: `The next start date has not been announced yet. We will publish it on this page. Applications close ${DEADLINE_DAYS} days before each cohort starts, and we take up to 5 students a month. You can take the free test now.`,
-  },
-  tr: {
-    badge: 'Sonraki grup: tarih duyurulacak',
-    deadline: 'Bir sonraki başlangıç tarihi henüz duyurulmadı.',
-    faq: `Bir sonraki başlangıç tarihi henüz duyurulmadı. Tarihi bu sayfada yayımlayacağız. Başvurular her grubun başlangıcından ${DEADLINE_DAYS} gün önce kapanır ve her ay en fazla 5 öğrenci alıyoruz. Ücretsiz testi şimdi çözebilirsin.`,
-  },
-  es: {
-    badge: 'Próximo grupo: fecha por anunciar',
-    deadline: 'La próxima fecha de inicio aún no se ha anunciado.',
-    faq: `La próxima fecha de inicio aún no se ha anunciado. La publicaremos en esta página. Las solicitudes se cierran ${DEADLINE_DAYS} días antes del inicio de cada grupo y admitimos hasta 5 estudiantes al mes. Ya puedes hacer el test gratuito.`,
-  },
-  fr: {
-    badge: 'Prochain groupe : date à venir',
-    deadline: 'La prochaine date de début n’a pas encore été annoncée.',
-    faq: `La prochaine date de début n’a pas encore été annoncée. Nous la publierons sur cette page. Les candidatures sont closes ${DEADLINE_DAYS} jours avant le début de chaque groupe et nous acceptons 5 participants maximum par mois. Vous pouvez déjà passer le test gratuit.`,
-  },
-  ar: {
-    badge: 'المجموعة القادمة: سيُعلن عن الموعد لاحقاً',
-    deadline: 'لم يُعلن بعد عن موعد البدء القادم.',
-    faq: `لم يُعلن بعد عن موعد البدء القادم، وسننشره في هذه الصفحة. يُغلق باب التقديم قبل ${DEADLINE_DAYS} أيام من بدء كل مجموعة، ونقبل 5 طلاب كحد أقصى شهرياً. يمكنك إجراء الاختبار المجاني الآن.`,
-  },
-  ru: {
-    badge: 'Следующая группа: дата будет объявлена',
-    deadline: 'Дата старта следующей группы пока не объявлена.',
-    faq: `Дата старта следующей группы пока не объявлена. Мы опубликуем её на этой странице. Приём заявок закрывается за ${DEADLINE_DAYS} дней до старта каждой группы, мы принимаем не более 5 участников в месяц. Бесплатный тест можно пройти уже сейчас.`,
-  },
-  zh: {
-    badge: '下一期：日期待公布',
-    deadline: '下一期的开始日期尚未公布。',
-    faq: `下一期的开始日期尚未公布，我们会在本页面发布。每期开始前${DEADLINE_DAYS}天截止申请，每月最多录取5名学生。您现在就可以参加免费测评。`,
-  },
-}
-
 /** Call while rendering, not at module level, so the text changes on the day. */
 export function cohortText(locale: AssessmentLocale, now = Date.now()): CohortText {
   const cohort = openCohort(now)
-  const text = cohort
-    ? OPEN[locale](cohort.number, formatDate(cohort.start, locale), formatDate(cohort.deadline, locale))
-    : NOT_ANNOUNCED[locale]
+  const text = TEXT[locale](cohort.number, formatDate(cohort.start, locale), formatDate(cohort.deadline, locale))
   return { ...text, badge: text.badge.toLocaleUpperCase(DATE_LOCALE[locale]) }
 }
