@@ -3379,15 +3379,15 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: "How to Read Your Child's Character Strengths Report: A Parent's Guide",
     shortTitle: "How to Read Your Child's Character Strengths Report",
     description: "How to interpret your child's VIA character strengths report — what Signature Strengths and Growth Areas mean, how to use the 6 virtues, and practical next steps by age.",
-    tldr: "According to Eduentry's VIA-backed report, Signature Strengths are the character traits your child demonstrates most naturally and consistently. Growth Areas are not weaknesses — they are traits with the most development potential. The most effective approach is to double down on Signature Strengths first, then address one Growth Area at a time with specific, age-appropriate activities.",
+    tldr: "According to Eduentry's VIA-backed report, Signature Strengths are the character traits your child demonstrates most naturally and consistently. Growth Areas are not weaknesses — they are the traits you rated lowest. Start with the strengths, then work on one Growth Area at a time with a small, specific activity. The report sums up a parent's own answers. It is not a diagnosis.",
     date: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-24',
     readTime: '8 min read',
     tags: ['Character Strengths', 'VIA Strengths', 'Personality Assessment', 'Parent Guide', 'Wellbeing'],
     faqs: [
       {
         q: 'What are Signature Strengths in a VIA report?',
-        a: 'Signature Strengths are the character traits your child scores highest on — the ones they demonstrate most naturally, consistently, and energetically. VIA research shows that children (and adults) who use their Signature Strengths regularly experience higher engagement, better performance, and greater wellbeing. The key is not to treat them as fixed labels but as a starting point for intentional development.',
+        a: 'Signature Strengths are the character traits your child scores highest on — the ones they demonstrate most naturally, consistently, and energetically. Treat them as a starting point for choosing activities, not as fixed labels.',
       },
       {
         q: 'What are Growth Areas in a child\'s character strengths report?',
@@ -3399,7 +3399,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How often should I retake the assessment?',
-        a: 'VIA research recommends reassessing every 6–12 months. Character strengths are responsive to environment, practice, and developmental stage — the profile of a 9-year-old will differ meaningfully from the same child at 13. A follow-up assessment after 6 months of intentional practice typically shows measurable movement in Growth Areas and sometimes reveals emergent Signature Strengths that were not prominent at the first assessment.',
+        a: 'Once every 6–12 months is plenty. Children change as they grow, so the profile may look different later. Small changes in score may only reflect how you answered on the day, so do not treat them as proof of progress.',
       },
       {
         q: 'What do the 6 virtues mean in the VIA framework?',
@@ -3409,9 +3409,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     howToSteps: [
       { name: 'Identify your child\'s top Signature Strength', text: 'The first Signature Strength listed is the trait your child scores highest on. Read its description and virtue category. Think of one time in the past two weeks when you observed this strength in action — it confirms the finding and gives you a concrete anchor for the conversation.' },
       { name: 'Connect each Signature Strength to a specific activity', text: 'For each of the top 3 Signature Strengths, identify one activity that actively uses it. Example: if Creativity is a top strength, introduce an open-ended project once a week with no "correct" answer. If Leadership is prominent, give your child age-appropriate responsibility for organising a family activity.' },
-      { name: 'Pick one Growth Area to focus on for the next 30 days', text: 'Do not try to work on both Growth Areas at once. Choose the one most relevant to your child\'s current challenges or goals. Identify one concrete, small behaviour to practise — for example, for self-regulation: a 3-minute wind-down routine before homework. Small, consistent practice beats intensive short bursts.' },
-      { name: 'Use the peer benchmarking to set realistic expectations', text: 'The peer percentile shows how your child\'s trait score compares to other children of the same age. A score at the 40th percentile for self-regulation is not a crisis — it means roughly 60% of children that age score higher, which is a meaningful development target. Use it to calibrate your expectations, not to create pressure.' },
-      { name: 'Re-assess in 6–12 months to track development', text: 'Character strengths change with deliberate practice and developmental milestones. Re-running the assessment 6–12 months later shows concrete movement in Growth Areas and often surfaces new Signature Strengths. The comparison between two reports is the most motivating feedback both parent and child can receive.' },
+      { name: 'Pick one Growth Area to focus on for the next 30 days', text: 'Do not try to work on both Growth Areas at once. Choose the one most relevant to your child\'s current challenges or goals. Identify one concrete, small behaviour to practise — for example, for self-regulation: a 3-minute wind-down routine before homework. A small habit is easier to keep up.' },
+      { name: 'Read the comparison with other children carefully', text: 'With a free account, the report can compare each trait with the average for other children in the same age group on Eduentry. It is an average, not a percentile or a national ranking. The report shows how many children are included; if the number is small, treat it as a rough guide only.' },
+      { name: 'Repeat it in 6–12 months if you wish', text: 'You can repeat the assessment after 6–12 months to see whether your view of your child has changed. Small differences between two reports are normal and may not mean anything.' },
     ],
     cta: {
       heading: "Get your child's character strengths report — free",

@@ -1703,19 +1703,19 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     title: "Comment Lire le Rapport des Forces de Caractère de Votre Enfant",
     shortTitle: 'Comment Lire le Rapport des Forces de Caractère',
     description: "Comment interpréter le rapport VIA des forces de caractère : Forces Signature, Domaines de croissance, les 6 vertus et les prochaines étapes pratiques par âge.",
-    tldr: "Les Forces Signature sont les traits que votre enfant démontre le plus naturellement. Les Domaines de croissance ne sont pas des faiblesses — ce sont les traits avec le plus grand potentiel. Renforcez d'abord les Forces Signature, puis travaillez un Domaine de croissance à la fois.",
+    tldr: "Les Forces Signature sont les traits que votre enfant démontre le plus naturellement. Les Domaines de croissance ne sont pas des faiblesses — ce sont les traits que vous avez notés le plus bas. Commencez par les Forces Signature, puis travaillez un Domaine de croissance à la fois. Le rapport résume les réponses d'un parent ; ce n'est pas un diagnostic.",
     date: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-24',
     readTime: '8 min de lecture',
     tags: ['Forces de Caractère', 'VIA', 'Évaluation de Personnalité', 'Guide Parents', 'Bien-être'],
     faqs: [
       {
         q: 'Que sont les Forces Signature dans un rapport VIA ?',
-        a: "Les Forces Signature sont les traits de caractère où votre enfant obtient les scores les plus élevés — ceux qu'il démontre de façon la plus naturelle et constante. Utiliser régulièrement ses Forces Signature améliore l'engagement, les performances et le bien-être.",
+        a: "Les Forces Signature sont les traits de caractère où votre enfant obtient les scores les plus élevés — ceux qu'il démontre de façon la plus naturelle et constante. Voyez-les comme un point de départ pour choisir des activités, pas comme une étiquette fixe.",
       },
       {
         q: 'À quelle fréquence dois-je refaire l\'évaluation ?',
-        a: "Tous les 6 à 12 mois. Les forces de caractère répondent à l'environnement et à la pratique. Un suivi montre généralement des progrès mesurables dans les Domaines de croissance.",
+        a: "Une fois tous les 6 à 12 mois suffit. Les enfants changent en grandissant. De petites différences de score peuvent simplement refléter vos réponses du jour ; elles ne prouvent pas un progrès.",
       },
     ],
     cta: {

@@ -1436,19 +1436,19 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     title: 'Cómo Leer el Informe de Fortalezas de Carácter de tu Hijo',
     shortTitle: 'Cómo Leer el Informe de Fortalezas de Carácter',
     description: 'Cómo interpretar el informe VIA de fortalezas de carácter: qué significan las Fortalezas Insignia y las Áreas de Crecimiento, las 6 virtudes y los próximos pasos por edad.',
-    tldr: 'Según el informe VIA de Eduentry, las Fortalezas Insignia son los rasgos que tu hijo demuestra más natural y consistentemente. Las Áreas de Crecimiento no son debilidades — son los rasgos con mayor potencial de desarrollo. El enfoque más efectivo: primero refuerza las Fortalezas Insignia, luego trabaja un Área de Crecimiento a la vez con actividades concretas.',
+    tldr: 'Según el informe VIA de Eduentry, las Fortalezas Insignia son los rasgos que tu hijo demuestra más natural y consistentemente. Las Áreas de Crecimiento no son debilidades — son los rasgos que puntuaste más bajo. Empieza por las Fortalezas Insignia y luego trabaja un Área de Crecimiento a la vez con actividades concretas. El informe resume las respuestas de un padre o una madre; no es un diagnóstico.',
     date: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-24',
     readTime: '8 min de lectura',
     tags: ['Fortalezas de Carácter', 'VIA', 'Evaluación de Personalidad', 'Guía para Padres', 'Bienestar'],
     faqs: [
       {
         q: '¿Qué son las Fortalezas Insignia en un informe VIA?',
-        a: 'Las Fortalezas Insignia son los rasgos de carácter que tu hijo puntúa más alto — los que demuestra de forma más natural, consistente y enérgica. La investigación VIA muestra que los niños que usan sus Fortalezas Insignia regularmente experimentan mayor compromiso, mejor rendimiento y mayor bienestar.',
+        a: 'Las Fortalezas Insignia son los rasgos de carácter que tu hijo puntúa más alto — los que demuestra de forma más natural, consistente y enérgica. Tómalas como punto de partida para elegir actividades, no como una etiqueta fija.',
       },
       {
         q: '¿Con qué frecuencia debo repetir la evaluación?',
-        a: 'La investigación VIA recomienda reevaluar cada 6–12 meses. Las fortalezas de carácter responden al entorno y a la práctica deliberada. Una evaluación de seguimiento suele mostrar avances medibles en las Áreas de Crecimiento.',
+        a: 'Una vez cada 6–12 meses es suficiente. Los niños cambian al crecer. Las pequeñas diferencias de puntuación pueden deberse solo a cómo respondiste ese día; no demuestran un avance.',
       },
     ],
     cta: {

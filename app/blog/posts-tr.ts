@@ -2169,19 +2169,19 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     title: 'Çocuğunuzun Karakter Güçleri Raporu Nasıl Okunur?',
     shortTitle: 'Karakter Güçleri Raporu Nasıl Okunur?',
     description: 'VIA karakter güçleri raporunu nasıl yorumlarsınız? İmza Güçler ve Gelişim Alanları ne anlama gelir, 6 erdemi nasıl kullanırsınız ve yaşa göre pratik adımlar.',
-    tldr: 'Eduentry\'nin VIA destekli raporunda İmza Güçler, çocuğunuzun en doğal ve tutarlı biçimde sergilediği özelliklerdir. Gelişim Alanları zayıflık değil — en fazla gelişim potansiyeli olan özelliklerdir. En etkili yaklaşım: önce İmza Güçlere odaklan, sonra tek bir Gelişim Alanı üzerinde somut aktivitelerle çalış.',
+    tldr: 'Eduentry\'nin VIA destekli raporunda İmza Güçler, çocuğunuzun en doğal ve tutarlı biçimde sergilediği özelliklerdir. Gelişim Alanları zayıflık değil, en düşük puan verdiğiniz özelliklerdir. Önce İmza Güçlerden başlayın, sonra tek bir Gelişim Alanı üzerinde küçük ve somut adımlarla çalışın. Rapor, ebeveynin kendi yanıtlarını özetler; tanı koymaz.',
     date: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-24',
     readTime: '8 dk okuma',
     tags: ['Karakter Güçleri', 'VIA Karakter Güçleri', 'Kişilik Değerlendirmesi', 'Ebeveyn Rehberi', 'Çocuk Refahı'],
     faqs: [
       {
         q: 'İmza Güçler ne anlama gelir?',
-        a: 'İmza Güçler, çocuğunuzun en yüksek puan aldığı — yani en doğal ve tutarlı biçimde sergilediği — karakter özellikleridir. VIA araştırmaları, İmza Güçlerin düzenli kullanımının akademik bağlılığı, refahı ve performansı artırdığını göstermektedir.',
+        a: 'İmza Güçler, çocuğunuzun en yüksek puan aldığı — yani en doğal ve tutarlı biçimde sergilediği — karakter özellikleridir. Bunları sabit bir etiket olarak değil, etkinlik seçerken bir başlangıç noktası olarak görün.',
       },
       {
         q: 'Gelişim Alanları zayıflık mı?',
-        a: 'Hayır. Gelişim Alanları, rapordaki en düşük puanlı özelliklerdir; ancak her çocuk tüm 24 özelliğe bir ölçüde sahiptir. Bunlar gelişim potansiyeli en yüksek alanlardır. Aynı anda birkaçıyla uğraşmak yerine, bir seferde bir Gelişim Alanı üzerine somut küçük bir alışkanlık geliştirmek çok daha etkilidir.',
+        a: 'Hayır. Gelişim Alanları, rapordaki en düşük puanlı özelliklerdir; ancak her çocuk tüm 24 özelliğe bir ölçüde sahiptir.  Aynı anda birkaçıyla uğraşmak yerine, bir seferde bir Gelişim Alanı üzerine somut küçük bir alışkanlık geliştirmek daha kolaydır.',
       },
     ],
     cta: {

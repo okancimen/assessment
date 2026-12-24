@@ -2554,10 +2554,10 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">You Have the Report — Now What?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          You&apos;ve completed the VIA character strengths assessment and you&apos;re looking at the results. The most common mistake parents make at this point is to focus immediately on the Growth Areas — the traits at the bottom of the list. This instinct is understandable but counterproductive. VIA research consistently shows that building on Signature Strengths produces faster, more sustained development than targeting weaknesses directly.
+          You&apos;ve completed the VIA character strengths assessment and you&apos;re looking at the results. The most common mistake parents make at this point is to focus immediately on the Growth Areas — the traits at the bottom of the list. That is understandable, but it is easier to start with what is already going well. Your child is more likely to join in, and you learn what motivates them.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Start with the top. Understand what each Signature Strength means in practice. Find it in your child&apos;s everyday behaviour. Only then consider which Growth Area to work on — and focus on one at a time.
+          Keep in mind what the report is: a summary of your own answers about your child at one moment. It is not a diagnosis, and another adult might answer differently. Start with the top. Understand what each Signature Strength means in practice. Find it in your child&apos;s everyday behaviour. Only then consider which Growth Area to work on — and focus on one at a time.
         </p>
       </section>
 
@@ -2620,13 +2620,13 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Work on a Growth Area</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Growth Areas are not character flaws — they are the traits with the most development runway. The most effective approach:
+          Growth Areas are not character flaws — they are the traits you rated lowest. A simple way to work on one:
         </p>
         <ol className="list-none space-y-3 mb-6">
           {[
             ['Choose one', 'Pick the Growth Area most relevant to your child\'s current biggest challenge (not the lowest score overall).'],
             ['Find a micro-behaviour', 'Identify the smallest possible action that exercises that trait. For self-regulation: a 2-minute calm routine before a frustrating task. For humility: asking "what could I have done better?" after any competitive activity.'],
-            ['Practise daily for 30 days', 'Character strengths develop through repeated activation, not occasional big efforts. One small habit practised consistently outperforms an intensive weekend focus.'],
+            ['Practise daily for 30 days', 'A small habit you can keep up is easier to stick to than one big effort at the weekend.'],
             ['Use Signature Strengths as scaffolding', 'If your child\'s top strength is Creativity but their Growth Area is Prudence, introduce prudence through creative planning — designing a project timeline as a creative exercise rather than a chore.'],
           ].map(([title, desc], i) => (
             <li key={i} className="flex gap-3">
@@ -2640,16 +2640,16 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Use the Peer Benchmarking</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The peer percentile in your report shows how your child&apos;s score for each trait compares to other children the same age who have taken the assessment. A few principles for interpreting it:
+          If you have a free account and enough other families have used the assessment, your report compares each trait with the average for other children in the same age group on Eduentry (6–9, 10–13, 14–17 or 18–20). It shows the traits that are clearly above or below that average, using the same 1–5 scale. It is not a percentile or a national ranking.
         </p>
-        <ul className="list-disc list-inside space-y-2 mb-4 text-gray-700">
-          <li><strong>50th percentile is average</strong> — not a problem. Half of all children score below this, half above.</li>
-          <li><strong>Below 30th percentile</strong> in a Growth Area is worth a targeted activity, not concern.</li>
-          <li><strong>Above 80th percentile</strong> in a Signature Strength confirms a genuinely prominent trait — lean into it.</li>
-          <li><strong>Avoid comparing siblings</strong> using percentiles — different children, different profiles, different development paths.</li>
+        <ul className="space-y-3 text-gray-700 list-disc pl-5 mb-4">
+          <li><strong>Check how many children are in the comparison.</strong> The report shows the number. If it is small, treat the average as a rough guide only.</li>
+          <li><strong>Expect some traits below average.</strong> Every child has them. A lower score is not a problem in itself.</li>
+          <li><strong>Remember who answered.</strong> Other parents rated their own children, and some rate more generously than others.</li>
+          <li><strong>Avoid comparing siblings.</strong> Different children have different profiles.</li>
         </ul>
-        <p className="text-gray-700 leading-relaxed mb-4">
-          Peer benchmarking is most useful for calibrating parental expectations. A child at the 35th percentile for self-regulation is not abnormal — it&apos;s a development target with a realistic improvement path.
+        <p className="text-gray-700 leading-relaxed">
+          If a low score matches something that worries you day to day, talk to your child&apos;s teacher or doctor. Do not rely on the report alone.
         </p>
       </section>
 
@@ -2657,11 +2657,11 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Common Mistakes When Reading the Report</h2>
         <ul className="list-none space-y-3 mb-4">
           {[
-            ['Focusing only on Growth Areas', 'Strengths-first development consistently outperforms deficit-focused approaches in VIA research. Lead with what your child does well.'],
-            ['Treating the results as fixed', 'Character strengths are not personality types. They respond to environment and deliberate practice. A low score today is a development opportunity, not a permanent label.'],
-            ['Trying to fix everything at once', 'One Growth Area, one habit, 30 days. Scattered effort across multiple traits produces no measurable change.'],
-            ['Not involving the child (for ages 10+)', 'Children who understand their own Signature Strengths are significantly more likely to use them intentionally. Frame the conversation around what they\'re already good at.'],
-            ['Not retaking after 6–12 months', 'Without a follow-up assessment, you have no way to measure whether development activities are producing results. The comparison between two reports is the most motivating data point in the process.'],
+            ['Focusing only on Growth Areas', 'It is easy to miss what is going well. Lead with what your child does well.'],
+            ['Treating the results as fixed', 'Character strengths are not personality types. Children change as they grow, and your view of them changes too. A low score today is not a permanent label.'],
+            ['Trying to fix everything at once', 'One Growth Area, one habit, 30 days. Working on several traits at once is hard to keep up.'],
+            ['Not involving the child (for ages 10+)', 'Older children often have their own view of what they are good at. Ask whether they agree with the report, and frame the conversation around what they\'re already good at.'],
+            ['Reading too much into a second report', 'You can repeat the assessment after 6–12 months, but small changes in score may only reflect how you answered that day. What you see at home matters more.'],
           ].map(([mistake, fix]) => (
             <li key={mistake} className="flex gap-3">
               <span className="text-red-400 font-bold mt-0.5 flex-shrink-0">✗</span>
