@@ -1,12 +1,11 @@
 import Link from 'next/link'
-import { Trait } from '@/lib/personality-questions'
 import { getPersonalityI18n } from '@/lib/personality-i18n'
-import StrengthsRadarChart from '@/app/strengths/[assessmentId]/results/StrengthsRadarChart'
+import StrengthCards from '@/components/personality/StrengthCards'
+import StrengthsProfile from '@/components/personality/StrengthsProfile'
 import ExpandableAISummary from '@/app/strengths/[assessmentId]/results/ExpandableAISummary'
-import ExpandableTraitsTable, { type TraitRow } from '@/app/strengths/[assessmentId]/results/ExpandableTraitsTable'
 import PeerComparison from '@/app/strengths/[assessmentId]/results/PeerComparison'
 import {
-  SAMPLE_CHILD_NAME, SAMPLE_CHILD_AGE, SAMPLE_AGE_RANGE, SAMPLE_PEER_COUNT,
+  SAMPLE_CHILD_NAME, SAMPLE_CHILD_AGE,
   SAMPLE_TRAIT_SCORES, SAMPLE_TOP_STRENGTHS, SAMPLE_GROWTH_AREAS, SAMPLE_PEER_AVG,
 } from '@/lib/sample-personality'
 import {
@@ -15,26 +14,6 @@ import {
 } from '@/lib/sample-personality-i18n'
 
 const BASE = 'https://eduentry.com'
-
-const VIRTUE_COLORS: Record<string, string> = {
-  Wisdom: 'bg-blue-100 text-blue-700',
-  Courage: 'bg-orange-100 text-orange-700',
-  Humanity: 'bg-pink-100 text-pink-700',
-  Justice: 'bg-teal-100 text-teal-700',
-  Temperance: 'bg-purple-100 text-purple-700',
-  Transcendence: 'bg-amber-100 text-amber-700',
-}
-
-const TRAIT_VIRTUE: Record<Trait, string> = {
-  curiosity: 'Wisdom', creativity: 'Wisdom', love_of_learning: 'Wisdom',
-  perspective: 'Wisdom', judgment: 'Wisdom',
-  bravery: 'Courage', perseverance: 'Courage', honesty: 'Courage', zest: 'Courage',
-  love: 'Humanity', kindness: 'Humanity', social_intelligence: 'Humanity',
-  teamwork: 'Justice', fairness: 'Justice', leadership: 'Justice',
-  forgiveness: 'Temperance', humility: 'Temperance', prudence: 'Temperance', self_regulation: 'Temperance',
-  appreciation_of_beauty: 'Transcendence', gratitude: 'Transcendence',
-  hope: 'Transcendence', humor: 'Transcendence', spirituality: 'Transcendence',
-}
 
 export function buildSamplePersonalityMetadata(locale: SampleLocale) {
   const c = SAMPLE_PERSONALITY_I18N[locale]
@@ -64,30 +43,6 @@ export default function SamplePersonalityReport({ locale }: { locale: SampleLoca
   const traitScores = SAMPLE_TRAIT_SCORES
   const assessmentHref = PERSONALITY_ASSESSMENT_PATHS[locale]
   const academicSampleHref = ACADEMIC_SAMPLE_PATHS[locale]
-
-  const sortedTraits = (Object.entries(traitScores) as [Trait, number][]).sort((a, b) => b[1] - a[1])
-
-  const traitRows: TraitRow[] = sortedTraits.map(([trait, score]) => {
-    const virtue = TRAIT_VIRTUE[trait]
-    return {
-      trait,
-      label: t.traitLabels[trait],
-      score,
-      virtueLabel: t.virtueNames[virtue] ?? virtue,
-      virtueColor: VIRTUE_COLORS[virtue] ?? 'bg-[#eef2ff] text-[#4F46E5]',
-    }
-  })
-
-  // Radar keeps traits in their fixed (virtue-grouped) order rather than sorted
-  // by score — sorting collapses the shape into a smooth spiral and hides the
-  // spread. Fixed order lets the score polygon read as scattered/wide.
-  const radarData = (Object.entries(traitScores) as [Trait, number][]).map(([trait, score]) => ({
-    trait: t.traitLabels[trait],
-    score,
-    avg: null,
-    peerAvg: SAMPLE_PEER_AVG[trait] ?? null,
-    fullMark: 5,
-  }))
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -133,70 +88,11 @@ export default function SamplePersonalityReport({ locale }: { locale: SampleLoca
           <p className="text-sm text-[#6e6e73] mt-0.5">{t.ageLabel(SAMPLE_CHILD_AGE)} · {c.profileSubLabel}</p>
         </div>
 
-        {/* Top strengths */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-4">
-          <h2 className="text-sm font-semibold text-[#1d1d1f]">{t.topStrengthsTitle}</h2>
-          <div className="grid sm:grid-cols-3 gap-4">
-            {SAMPLE_TOP_STRENGTHS.map((trait, i) => {
-              const virtue = TRAIT_VIRTUE[trait]
-              const colorClass = VIRTUE_COLORS[virtue] ?? 'bg-[#eef2ff] text-[#4F46E5]'
-              return (
-                <div key={trait} className="rounded-2xl bg-[#f5f5f7] border border-[#d2d2d7] p-5 space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${colorClass}`}>{t.virtueNames[virtue] ?? virtue}</span>
-                    <span className="text-xs font-semibold text-[#4F46E5]">#{i + 1}</span>
-                  </div>
-                  <p className="font-bold text-[#1d1d1f]">{t.traitLabels[trait]}</p>
-                  <p className="text-xs text-[#6e6e73] leading-relaxed">{t.traitDescriptions[trait]}</p>
-                  <div className="flex items-center gap-1.5 mt-1">
-                    {[1, 2, 3, 4, 5].map((n) => (
-                      <div
-                        key={n}
-                        className={`w-5 h-5 rounded-full border text-[10px] flex items-center justify-center font-bold ${
-                          n <= Math.round(traitScores[trait])
-                            ? 'bg-[#4F46E5] border-[#4F46E5] text-white'
-                            : 'border-[#d2d2d7] text-[#d2d2d7]'
-                        }`}
-                      />
-                    ))}
-                    <span className="text-xs text-[#6e6e73] ml-1">{traitScores[trait].toFixed(1)}/5</span>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-        </div>
+        <StrengthCards title={t.topStrengthsTitle} traits={SAMPLE_TOP_STRENGTHS} scores={traitScores} t={t} />
 
-        {/* Radar chart */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6">
-          <h2 className="text-sm font-semibold text-[#1d1d1f] mb-4">{t.strengthsSection}</h2>
-          <StrengthsRadarChart
-            data={radarData}
-            showAvg={false}
-            showPeerAvg={true}
-            scoreLabel={t.traitScore}
-            avgLabel={t.avgLabel}
-            peerAvgLabel={t.peerAvgLabel}
-          />
-        </div>
+        <StrengthsProfile scores={traitScores} avg={SAMPLE_PEER_AVG} avgLabel={c.exampleAvgLabel} t={t} />
 
-        {/* Growth areas */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-4">
-          <h2 className="text-sm font-semibold text-[#1d1d1f]">{t.growthAreasTitle}</h2>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {SAMPLE_GROWTH_AREAS.map((trait) => {
-              const virtue = TRAIT_VIRTUE[trait]
-              const colorClass = VIRTUE_COLORS[virtue] ?? 'bg-[#eef2ff] text-[#4F46E5]'
-              return (
-                <div key={trait} className="rounded-2xl bg-[#f5f5f7] border border-[#d2d2d7] p-5 space-y-2">
-                  <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${colorClass}`}>{t.virtueNames[virtue] ?? virtue}</span>
-                  <p className="font-semibold text-[#1d1d1f]">{t.traitLabels[trait]}</p>
-                  <p className="text-xs text-[#6e6e73] leading-relaxed">{t.traitDescriptions[trait]}</p>
-                </div>
-              )
-            })}
-          </div>
-        </div>
+        <StrengthCards title={t.growthAreasTitle} traits={SAMPLE_GROWTH_AREAS} scores={traitScores} t={t} />
 
         {/* AI Summary */}
         <ExpandableAISummary summary={c.aiSummary} assessmentId="sample" title={t.aiSummaryTitle} showMoreLabel={t.showMore} />
@@ -206,28 +102,15 @@ export default function SamplePersonalityReport({ locale }: { locale: SampleLoca
           childName={SAMPLE_CHILD_NAME}
           traitScores={traitScores}
           peerAvgScores={SAMPLE_PEER_AVG}
-          peerCount={SAMPLE_PEER_COUNT}
-          ageRange={SAMPLE_AGE_RANGE}
+          subtitle={c.examplePeerNote}
           traitLabels={t.traitLabels}
           dir={t.dir}
           t={{
             peerTitle: t.peerTitle,
-            peerSubtitle: t.peerSubtitle,
             peerAbove: t.peerAbove,
             peerBelow: t.peerBelow,
-            peerAvgLabel: t.peerAvgLabel,
+            peerAvgLabel: c.exampleAvgLabel,
           }}
-        />
-
-        {/* All traits table */}
-        <ExpandableTraitsTable
-          rows={traitRows}
-          assessmentId="sample"
-          title={t.strengthsSection}
-          traitHeader={t.traitHeader}
-          virtueHeader={t.virtueHeader}
-          traitScore={t.traitScore}
-          showMoreLabel={t.showMore}
         />
 
         {/* Closing CTA */}

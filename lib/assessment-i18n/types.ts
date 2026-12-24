@@ -54,7 +54,7 @@ export interface AssessmentStrings {
     strengthsKicker: string; strengthsTitle: string; strengthsText: string; strengthsCta: string
   }
   report: {
-    title: string; completed: string; overall: string; curveTitle: string; curveBands: Five; percentile: string
+    title: string; completed: string; overall: string;
     intlTitle: string; systems: { uk: string; us: string; pisa: string; ib: string }
     intl: Record<'uk' | 'us' | 'pisa' | 'ib', Five>
     footnote: string; subjectScores: string; correctOf: string; topics: string; avgDifficulty: string

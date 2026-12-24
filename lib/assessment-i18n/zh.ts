@@ -144,9 +144,6 @@ const zh: AssessmentStrings = {
     title: '{name}的结果',
     completed: '完成于{date}',
     overall: '总分',
-    curveTitle: '分数分布 · 百分位排名',
-    curveBands: ['需要帮助', '低于平均', '平均水平', '高于平均', '卓越表现'],
-    percentile: '第{n}%',
     intlTitle: '国际参照',
     systems: { uk: '英国国家课程', us: '美国年级水平', pisa: 'PISA（经合组织）', ib: 'IB 课程' },
     intl: {

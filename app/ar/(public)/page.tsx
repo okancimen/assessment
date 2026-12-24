@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BellCurve from '@/components/landing/BellCurve'
+import SampleResultCard from '@/components/landing/SampleResultCard'
 import CtaLink from '@/components/ui/CtaLink'
 import { SUBJECTS } from '@/types'
 import { BLOG_POSTS_AR } from '@/app/blog/posts-ar'
@@ -70,13 +71,6 @@ const subjectColors: Record<string, { border: string; accent: string; bg: string
   verbal_reasoning:    { border: '#ddd6fe', accent: '#7C3AED', bg: '#f5f3ff' },
   nonverbal_reasoning: { border: '#fbcfe8', accent: '#BE185D', bg: '#fce7f3' },
 }
-
-const BELL_SUBJECTS_AR = [
-  { score: 103, label: 'العربية',   color: '#4F46E5', dotColor: '#4F46E5' },
-  { score: 119, label: 'رياضيات',   color: '#0D9488', dotColor: '#0D9488' },
-  { score: 113, label: 'لفظي',      color: '#7C3AED', dotColor: '#7C3AED' },
-  { score:  91, label: 'غير لفظي',  color: '#DB2777', dotColor: '#DB2777' },
-]
 
 const FAQ_AR = [
   { q: 'هل Eduentry مجاني؟', a: 'نعم، مجاني بالكامل. لا اشتراكات، لا رسوم خفية، لا مستويات مدفوعة. أنشئ حساباً مجانياً، أضف ملف طفلك وابدأ التقييم دون أي تكلفة.' },
@@ -392,44 +386,11 @@ export default function ArabicHomePage() {
             </div>
 
             {/* Sample result visual */}
-            <div className="flex-shrink-0 lg:flex-shrink min-w-0 w-full lg:w-auto grid grid-cols-1 sm:grid-cols-[300px_minmax(0,1fr)] lg:grid-cols-1 xl:grid-cols-[300px_minmax(0,1fr)] gap-4">
-              <div className="bg-[#1d1d1f] rounded-3xl border border-[#424245] p-6 w-full lg:w-[300px]">
-                <div className="flex items-center justify-between mb-5">
-                  <div>
-                    <p className="text-[10px] text-[#a1a1a7] font-semibold uppercase tracking-wider">مثال على النتيجة</p>
-                    <p className="font-bold text-white mt-1">أحمد · 11 عاماً</p>
-                  </div>
-                  <div className="text-right">
-                    <div className="text-3xl font-bold text-[#818CF8]">109</div>
-                    <div className="text-[11px] text-[#2DD4BF] font-semibold">أعلى من المتوسط</div>
-                  </div>
-                </div>
-                <div className="space-y-3">
-                  {[
-                    { label: 'العربية',    score: 103, color: '#4F46E5', pct: 58 },
-                    { label: 'رياضيات',   score: 119, color: '#0D9488', pct: 90 },
-                    { label: 'لفظي',      score: 113, color: '#7C3AED', pct: 79 },
-                    { label: 'غير لفظي', score:  91, color: '#DB2777', pct: 27 },
-                  ].map((s) => (
-                    <div key={s.label}>
-                      <div className="flex justify-between text-xs text-[#a1a1a7] mb-1">
-                        <span>{s.label}</span>
-                        <span className="font-semibold text-white">{s.score}</span>
-                      </div>
-                      <div className="h-1.5 bg-[#424245] rounded-full overflow-hidden">
-                        <div className="h-full rounded-full" style={{ width: `${s.pct}%`, background: s.color }} />
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-5 pt-4 border-t border-[#424245] flex items-center gap-2">
-                  <span className="text-[10px] text-[#a1a1a7]">مدعوم من</span>
-                  <span className="text-[10px] font-semibold text-[#a1a1a7]">Claude AI · Anthropic</span>
-                </div>
-              </div>
+            <div className="flex-shrink-0 lg:flex-shrink min-w-0 w-full lg:w-auto grid grid-cols-1 md:grid-cols-[300px_minmax(0,1fr)] lg:grid-cols-[300px] xl:grid-cols-[380px] items-start gap-4">
+              <SampleResultCard locale="ar" label="مثال على النتيجة" person="أحمد · 11 عاماً" poweredBy="مدعوم من Claude AI · Anthropic" />
 
-              <div className="bg-[#1d1d1f] rounded-3xl border border-[#424245] overflow-hidden w-full lg:w-[300px] xl:w-auto min-h-[200px]">
-                <BellCurve subjects={BELL_SUBJECTS_AR} hideScores />
+              <div className="w-full min-w-0">
+                <BellCurve locale="ar" dark />
               </div>
             </div>
 

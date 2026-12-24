@@ -40,11 +40,8 @@ export interface SampleReportContent {
 
   subjects: Record<SubjectKey, { label: string; shortLabel: string; topics: [string, string, string] }>
   bands: [string, string, string, string, string]  // Needs Support → Exceptional
-  bellBands: [string, string, string, string, string]
-  percentileFormat: string   // {n}
 
   insights: [{ label: string; text: string }, { label: string; text: string }, { label: string; text: string }]
-  bellTitle: string
 
   intlHeading: string
   intl: { uk: [string, string]; us: [string, string]; pisa: [string, string]; ib: [string, string] }

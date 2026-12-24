@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SUBJECT_LABELS, SUBJECT_DESCRIPTIONS, SUBJECTS } from '@/types'
 import BellCurve from '@/components/landing/BellCurve'
+import SampleResultCard from '@/components/landing/SampleResultCard'
 import { LazyTestimonialsCarousel as TestimonialsCarousel } from '@/components/landing/TestimonialsCarouselLazy'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
@@ -415,46 +416,13 @@ export default function LandingPage() {
             </div>
 
             {/* Sample result visual */}
-            <div className="flex-shrink-0 lg:flex-shrink min-w-0 w-full lg:w-auto grid grid-cols-1 sm:grid-cols-[300px_minmax(0,1fr)] lg:grid-cols-1 xl:grid-cols-[300px_minmax(0,1fr)] gap-4">
+            <div className="flex-shrink-0 lg:flex-shrink min-w-0 w-full lg:w-auto grid grid-cols-1 md:grid-cols-[300px_minmax(0,1fr)] lg:grid-cols-[300px] xl:grid-cols-[380px] items-start gap-4">
               {/* Score card */}
-              <div className="bg-[#1d1d1f] rounded-3xl border border-[#424245] p-6 w-full lg:w-[300px]">
-                <div className="flex items-center justify-between mb-5">
-                  <div>
-                    <p className="text-[10px] text-[#a1a1a7] font-semibold uppercase tracking-wider">Sample result</p>
-                    <p className="font-bold text-white mt-1">Emma · Age 11</p>
-                  </div>
-                  <div className="text-right">
-                    <div className="text-3xl font-bold text-[#818CF8]">109</div>
-                    <div className="text-[11px] text-[#2DD4BF] font-semibold">Above Average</div>
-                  </div>
-                </div>
-                <div className="space-y-3">
-                  {[
-                    { label: 'English',              score: 103, color: '#4F46E5', pct: 58 },
-                    { label: 'Mathematics',          score: 119, color: '#0D9488', pct: 90 },
-                    { label: 'Verbal Reasoning',     score: 113, color: '#7C3AED', pct: 79 },
-                    { label: 'Non-Verbal Reasoning', score:  91, color: '#DB2777', pct: 27 },
-                  ].map((s) => (
-                    <div key={s.label}>
-                      <div className="flex justify-between text-xs text-[#a1a1a7] mb-1">
-                        <span>{s.label}</span>
-                        <span className="font-semibold text-white">{s.score}</span>
-                      </div>
-                      <div className="h-1.5 bg-[#424245] rounded-full overflow-hidden">
-                        <div className="h-full rounded-full" style={{ width: `${s.pct}%`, background: s.color }} />
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-5 pt-4 border-t border-[#424245] flex items-center gap-2">
-                  <span className="text-[10px] text-[#a1a1a7]">Powered by</span>
-                  <span className="text-[10px] font-semibold text-[#a1a1a7]">Claude AI · Anthropic</span>
-                </div>
-              </div>
+              <SampleResultCard label="Sample result" person="Emma · Age 11" poweredBy="Powered by Claude AI · Anthropic" />
 
               {/* Bell curve */}
-              <div className="bg-[#1d1d1f] rounded-3xl border border-[#424245] overflow-hidden w-full lg:w-[300px] xl:w-auto min-h-[200px]">
-                <BellCurve hideScores />
+              <div className="w-full min-w-0">
+                <BellCurve dark />
               </div>
             </div>
 

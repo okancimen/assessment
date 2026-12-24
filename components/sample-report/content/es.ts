@@ -33,15 +33,12 @@ const content: SampleReportContent = {
     nonverbal_reasoning: { label: 'Razonamiento No Verbal',   shortLabel: 'No verbal',    topics: ['Matrices de figuras', 'Series y secuencias', 'Analogías de figuras'] },
   },
   bands: ['Necesita apoyo', 'Por debajo de la media', 'Media', 'Por encima de la media', 'Excepcional'],
-  bellBands: ['Apoyo', 'Bajo media', 'Media', 'Sobre media', 'Excepcional'],
-  percentileFormat: 'P{n}',
 
   insights: [
     { label: 'Perfil mixto', text: 'Un Razonamiento Verbal fuerte (122) eleva la puntuación global, pero Matemáticas (84) la baja: el perfil muestra altibajos claros.' },
     { label: 'Fortaleza clara: Verbal', text: 'Un SAS de 122 en Razonamiento Verbal sitúa a Alex en el 8% superior para su edad de 10 años.' },
     { label: 'Matemáticas requiere atención', text: 'Un SAS de 84 en Matemáticas está en la banda Necesita apoyo. Fracciones y problemas verbales obtuvieron un 40%: la práctica diaria y enfocada puede cerrar esta brecha.' },
   ],
-  bellTitle: 'Distribución de puntuaciones · Percentil',
 
   intlHeading: 'Contexto internacional',
   intl: {
@@ -88,7 +85,7 @@ const content: SampleReportContent = {
       priority: 'Mejora rápida',
       scorePotential: '+5–8 SAS',
       headline: 'Corregir las analogías de figuras: un punto débil, gran impacto',
-      rationale: 'Las analogías de figuras obtuvieron un 60%, mientras que matrices y series lograron un 70–80%. Este tipo de pregunta es el cuello de botella. Trabajarlo de forma específica puede llevar el Razonamiento No Verbal a la banda Excepcional.',
+      rationale: 'Las analogías de figuras obtuvieron un 60%, mientras que matrices y series lograron un 80%. Este tipo de pregunta es el cuello de botella. Trabajarlo de forma específica puede llevar el Razonamiento No Verbal a la banda Excepcional.',
       actions: [
         'Practicar solo analogías de figuras durante 10 minutos al día, no ejercicios mixtos',
         'En cada pregunta, describir la transformación con palabras antes de mirar las opciones ("ha girado 90° y ha ganado un punto")',
@@ -121,7 +118,7 @@ const content: SampleReportContent = {
     },
     {
       q: '¿Qué significa el percentil del informe?',
-      a: 'El percentil indica qué proporción de niños de la misma edad obtuvo una puntuación inferior a la de tu hijo. Por ejemplo, el percentil 68 significa que tu hijo superó al 68% de sus compañeros. Los percentiles se basan en los datos de baremación internacional de Eduentry y ofrecen una imagen más clara que un simple porcentaje de aciertos.',
+      a: 'El percentil indica qué proporción de niños de la misma edad obtuvo una puntuación inferior a la de tu hijo. Por ejemplo, el percentil 68 significa que tu hijo superó al 68% de sus compañeros. Los percentiles se estiman a partir de una curva normal estándar (media 100, desviación estándar 15), no de una muestra real de alumnos, y ofrecen una imagen más clara que un simple porcentaje de aciertos.',
     },
     {
       q: '¿Cómo interpreto las puntuaciones por materia de mi hijo?',
@@ -129,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: '¿Para qué edades está diseñada la evaluación?',
-      a: 'La evaluación de Eduentry está diseñada para niños de 7 a 14 años, abarcando primaria y los primeros cursos de secundaria. Las preguntas, la calibración de la dificultad y los baremos se ajustan por edad, de modo que la puntuación estandarizada refleja con justicia el rendimiento según la edad exacta de tu hijo en años y meses.',
+      a: 'La evaluación de Eduentry está diseñada para niños de 7 a 14 años, abarcando primaria y los primeros cursos de secundaria. Las preguntas y la dificultad inicial se eligen según la edad de tu hijo, y después la dificultad se adapta a sus respuestas.',
     },
     {
       q: '¿Puedo compartir el informe con el profesor o el colegio de mi hijo?',

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import BellCurve from '@/components/landing/BellCurve'
+import ScoreHeader from '@/components/landing/ScoreHeader'
 import CtaLink from '@/components/ui/CtaLink'
 import type { Locale, SampleReportContent, SubjectKey } from './types'
 import { SAMPLE_REPORT_PATHS } from './paths'
@@ -78,43 +79,33 @@ const SUBJECTS: {
   scoreColor: string
   borderColor: string
   dotColor: string
-  bellColor: string
   avgDifficulty: string
   topics: { correct: number; total: number; pct: number }[]
 }[] = [
   {
-    key: 'english', sas: 109, raw: 21, total: 30, pct: 70, band: 2,
-    scoreColor: 'text-yellow-600', borderColor: 'border-t-indigo-400', dotColor: 'bg-indigo-400', bellColor: '#4F46E5',
+    key: 'english', sas: 109, raw: 11, total: 15, pct: 73, band: 2,
+    scoreColor: 'text-yellow-600', borderColor: 'border-t-indigo-400', dotColor: 'bg-indigo-400',
     avgDifficulty: '5.8',
-    topics: [{ correct: 8, total: 10, pct: 80 }, { correct: 7, total: 10, pct: 70 }, { correct: 6, total: 10, pct: 60 }],
+    topics: [{ correct: 4, total: 5, pct: 80 }, { correct: 4, total: 5, pct: 80 }, { correct: 3, total: 5, pct: 60 }],
   },
   {
-    key: 'mathematics', sas: 84, raw: 14, total: 30, pct: 47, band: 0,
-    scoreColor: 'text-red-600', borderColor: 'border-t-teal-400', dotColor: 'bg-teal-400', bellColor: '#0D9488',
+    key: 'mathematics', sas: 84, raw: 6, total: 15, pct: 40, band: 0,
+    scoreColor: 'text-red-600', borderColor: 'border-t-teal-400', dotColor: 'bg-teal-400',
     avgDifficulty: '5.2',
-    topics: [{ correct: 6, total: 10, pct: 60 }, { correct: 4, total: 10, pct: 40 }, { correct: 4, total: 10, pct: 40 }],
+    topics: [{ correct: 2, total: 5, pct: 40 }, { correct: 2, total: 5, pct: 40 }, { correct: 2, total: 5, pct: 40 }],
   },
   {
-    key: 'verbal_reasoning', sas: 122, raw: 23, total: 30, pct: 77, band: 4,
-    scoreColor: 'text-violet-600', borderColor: 'border-t-violet-400', dotColor: 'bg-violet-400', bellColor: '#7C3AED',
+    key: 'verbal_reasoning', sas: 122, raw: 12, total: 15, pct: 80, band: 4,
+    scoreColor: 'text-violet-600', borderColor: 'border-t-violet-400', dotColor: 'bg-violet-400',
     avgDifficulty: '7.1',
-    topics: [{ correct: 8, total: 10, pct: 80 }, { correct: 7, total: 10, pct: 70 }, { correct: 8, total: 10, pct: 80 }],
+    topics: [{ correct: 4, total: 5, pct: 80 }, { correct: 4, total: 5, pct: 80 }, { correct: 4, total: 5, pct: 80 }],
   },
   {
-    key: 'nonverbal_reasoning', sas: 114, raw: 21, total: 30, pct: 70, band: 3,
-    scoreColor: 'text-emerald-600', borderColor: 'border-t-pink-400', dotColor: 'bg-pink-400', bellColor: '#DB2777',
+    key: 'nonverbal_reasoning', sas: 114, raw: 11, total: 15, pct: 73, band: 3,
+    scoreColor: 'text-emerald-600', borderColor: 'border-t-pink-400', dotColor: 'bg-pink-400',
     avgDifficulty: '6.2',
-    topics: [{ correct: 7, total: 10, pct: 70 }, { correct: 8, total: 10, pct: 80 }, { correct: 6, total: 10, pct: 60 }],
+    topics: [{ correct: 4, total: 5, pct: 80 }, { correct: 4, total: 5, pct: 80 }, { correct: 3, total: 5, pct: 60 }],
   },
-]
-
-const SUBJECT_BY_KEY = Object.fromEntries(SUBJECTS.map((s) => [s.key, s])) as Record<SubjectKey, (typeof SUBJECTS)[number]>
-
-const QUICK_STATS: { key: SubjectKey; color: string }[] = [
-  { key: 'verbal_reasoning',    color: 'text-violet-600' },
-  { key: 'mathematics',         color: 'text-red-600' },
-  { key: 'nonverbal_reasoning', color: 'text-emerald-600' },
-  { key: 'english',             color: 'text-indigo-600' },
 ]
 
 const RECOMMENDATIONS: {
@@ -174,13 +165,6 @@ export default function SampleReport({ content: c }: { content: SampleReportCont
     mainEntity: c.faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
   }
 
-  const bellSubjects = (['english', 'mathematics', 'verbal_reasoning', 'nonverbal_reasoning'] as SubjectKey[]).map((k) => ({
-    score: SUBJECT_BY_KEY[k].sas,
-    label: c.subjects[k].shortLabel,
-    color: SUBJECT_BY_KEY[k].bellColor,
-    dotColor: SUBJECT_BY_KEY[k].bellColor,
-  }))
-
   const insightStyles = [
     { dot: 'bg-blue-400',   bg: 'bg-blue-50 border-blue-100'     },
     { dot: 'bg-violet-400', bg: 'bg-violet-50 border-violet-100' },
@@ -217,52 +201,16 @@ export default function SampleReport({ content: c }: { content: SampleReportCont
         </nav>
 
         {/* ── Hero header ── */}
-        <div className="bg-white rounded-3xl border border-gray-100 overflow-hidden shadow-sm">
-          <div className="h-1.5 bg-gradient-to-r from-indigo-500 via-violet-500 to-pink-500" />
-          <div className="p-6 sm:p-8">
-            <div className="flex items-start justify-between flex-wrap gap-6">
-              <div>
-                <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-600 bg-amber-50 border border-amber-100 rounded-full px-3 py-1 mb-4">
-                  {fill(c.sampleBadge, { name, age: CHILD_AGE })}
-                </div>
-                <h2 className="text-3xl font-bold text-gray-900 tracking-tight">{fill(c.heading, { name })}</h2>
-                <p className="text-gray-500 text-sm mt-1.5">{fill(c.completedLine, { date: c.completedDate })}</p>
-
-                {/* Quick stats row */}
-                <div className="flex flex-wrap gap-4 mt-6">
-                  {QUICK_STATS.map(({ key, color }) => (
-                    <div key={key} className="text-center">
-                      <div className={`text-xl font-bold ${color}`}>{SUBJECT_BY_KEY[key].sas}</div>
-                      <div className="text-xs text-gray-500 mt-0.5">{c.subjects[key].label}</div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Overall score circle */}
-              <div className="flex flex-col items-center gap-2">
-                <div className="relative w-28 h-28">
-                  <svg className="w-28 h-28 -rotate-90" viewBox="0 0 112 112">
-                    <circle cx="56" cy="56" r="48" fill="none" stroke="#fefce8" strokeWidth="8" />
-                    <circle cx="56" cy="56" r="48" fill="none" stroke="#eab308" strokeWidth="8"
-                      strokeDasharray={`${2 * Math.PI * 48}`}
-                      strokeDashoffset={`${2 * Math.PI * 48 * (1 - (OVERALL_SAS - 70) / 60)}`}
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                  <div className="absolute inset-0 flex flex-col items-center justify-center">
-                    <span className="text-3xl font-bold text-gray-900">{OVERALL_SAS}</span>
-                    <span className="text-xs text-gray-500 mt-0.5">{c.overall}</span>
-                  </div>
-                </div>
-                <div className="text-center">
-                  <div className="text-sm font-semibold text-yellow-600">{c.bands[2]}</div>
-                  <div className="text-xs text-gray-500">{fill(c.topPercent, { pct: 100 - PERCENTILE, age: CHILD_AGE })}</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <ScoreHeader
+          eyebrow={fill(c.sampleBadge, { name, age: CHILD_AGE })}
+          heading={fill(c.heading, { name })}
+          subline={fill(c.completedLine, { date: c.completedDate })}
+          overallLabel={c.overall}
+          overallScore={OVERALL_SAS}
+          band={c.bands[2]}
+          note={fill(c.topPercent, { pct: 100 - PERCENTILE, age: CHILD_AGE })}
+          rows={SUBJECTS.map((s) => ({ label: c.subjects[s.key].label, score: s.sas }))}
+        />
 
         {/* ── Key insights ── */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -276,17 +224,11 @@ export default function SampleReport({ content: c }: { content: SampleReportCont
         </div>
 
         {/* ── Bell curve ── */}
-        <div className="bg-white rounded-3xl border border-gray-100 shadow-sm overflow-hidden">
-          <div className="p-6" dir="ltr">
-            <BellCurve
-              subjects={bellSubjects}
-              title={c.bellTitle}
-              overallScore={OVERALL_SAS}
-              zoneLabels={c.bellBands}
-              percentileFormat={c.percentileFormat}
-            />
-          </div>
-        </div>
+        <BellCurve
+          locale={c.locale}
+          scores={Object.fromEntries(SUBJECTS.map((s) => [s.key, s.sas]))}
+          overallScore={OVERALL_SAS}
+        />
 
         {/* ── International context ── */}
         <section>

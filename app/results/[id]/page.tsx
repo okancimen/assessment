@@ -5,15 +5,16 @@ import { redirect, notFound } from 'next/navigation'
 import Link from 'next/link'
 import Navbar from '@/components/dashboard/Navbar'
 import PrintButton from './PrintButton'
-import { SUBJECTS, type Subject } from '@/types'
-import { getScoreColor, getScoreBgColor } from '@/lib/assessment/adaptive'
+import { SUBJECTS } from '@/types'
+import { getScoreColor } from '@/lib/assessment/adaptive'
 import { getAssessmentStrings } from '@/lib/assessment-i18n'
 import { bandIndex, fmt, topicName } from '@/lib/assessment-i18n/format'
 import { assessmentPaths, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { RichText } from '@/components/assessment/TestText'
 import RegenRecommendations from './RegenRecommendations'
 import Confetti from './Confetti'
-import BellCurve, { type BellCurveSubject } from '@/components/landing/BellCurve'
+import BellCurve from '@/components/landing/BellCurve'
+import ScoreHeader from '@/components/landing/ScoreHeader'
 import TrackResultsView from './TrackResultsView'
 
 export default async function ResultsPage({
@@ -86,21 +87,9 @@ export default async function ResultsPage({
   const recommendations = result.recommendations as { subject: string; tip: string }[] | null
   const band = bandIndex(result.standardized_score)
 
-  const SUBJECT_CURVE_COLORS: Record<Subject, string> = {
-    english: '#4F46E5',
-    mathematics: '#0D9488',
-    verbal_reasoning: '#7C3AED',
-    nonverbal_reasoning: '#DB2777',
-  }
-
-  const bellCurveSubjects: BellCurveSubject[] = SUBJECTS
-    .filter((s) => subjectScores[s]?.standardized_score)
-    .map((s) => ({
-      score:    subjectScores[s].standardized_score,
-      label:    t.subjectsShort[s],
-      color:    SUBJECT_CURVE_COLORS[s],
-      dotColor: SUBJECT_CURVE_COLORS[s],
-    }))
+  const curveScores: Record<string, number> = Object.fromEntries(
+    SUBJECTS.filter((s) => subjectScores[s]?.standardized_score).map((s) => [s, subjectScores[s].standardized_score]),
+  )
 
   return (
     <div lang={t.lang} dir={t.dir} className="min-h-screen bg-gray-50">
@@ -126,30 +115,19 @@ export default async function ResultsPage({
           </Link>
         </div>
 
-        <div className="bg-white rounded-2xl border border-gray-100 p-6">
-          <div className="flex items-start justify-between flex-wrap gap-4">
-            <div>
-              <h1 className="text-2xl font-bold text-gray-900">{fmt(r.title, { name: child.name })}</h1>
-              <p className="text-gray-500 text-sm mt-1">
-                {fmt(r.completed, { date: completedOn })}
-              </p>
-            </div>
-            <div className={`rounded-2xl border px-6 py-4 text-center ${getScoreBgColor(result.standardized_score)}`}>
-              <div className={`text-3xl font-bold ${getScoreColor(result.standardized_score)}`}>
-                {result.standardized_score}
-              </div>
-              <div className="text-xs font-medium text-gray-500 mt-0.5">{r.overall}</div>
-              <div className={`text-sm font-semibold mt-1 ${getScoreColor(result.standardized_score)}`}>
-                {t.bands[band]}
-              </div>
-            </div>
-          </div>
-
-        </div>
+        <ScoreHeader
+          as="h1"
+          heading={fmt(r.title, { name: child.name })}
+          subline={fmt(r.completed, { date: completedOn })}
+          overallLabel={r.overall}
+          overallScore={result.standardized_score}
+          band={t.bands[band]}
+          rows={SUBJECTS.filter((s) => curveScores[s]).map((s) => ({ label: t.subjects[s], score: curveScores[s] }))}
+        />
 
         {/* Percentile bell curve */}
-        {bellCurveSubjects.length > 0 && (
-          <BellCurve subjects={bellCurveSubjects} title={r.curveTitle} zoneLabels={r.curveBands} percentileFormat={r.percentile} hideScores />
+        {Object.keys(curveScores).length > 0 && (
+          <BellCurve locale={locale} scores={curveScores} overallScore={result.standardized_score} />
         )}
 
         {/* International context */}

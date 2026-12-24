@@ -33,15 +33,12 @@ const content: SampleReportContent = {
     nonverbal_reasoning: { label: 'Non-Verbal Reasoning', shortLabel: 'Non-Verbal', topics: ['Figure matrices', 'Series & sequences', 'Figure analogies'] },
   },
   bands: ['Needs Support', 'Below Average', 'Average', 'Above Average', 'Exceptional'],
-  bellBands: ['Needs Support', 'Below Avg', 'Average', 'Above Avg', 'Exceptional'],
-  percentileFormat: '{n}th%',
 
   insights: [
     { label: 'Mixed profile', text: 'Strong Verbal Reasoning (122) lifts the overall score, but Maths (84) is pulling it down — the profile shows clear highs and lows.' },
     { label: 'Clear strength: Verbal', text: 'SAS 122 in Verbal Reasoning places Alex in the top 8% nationally for age 10.' },
     { label: 'Maths needs attention', text: 'SAS 84 in Mathematics is in the Needs Support band. Fractions and word problems scored 40% — focused daily practice can close this gap.' },
   ],
-  bellTitle: 'Score distribution · Percentile ranking',
 
   intlHeading: 'International context',
   intl: {
@@ -88,7 +85,7 @@ const content: SampleReportContent = {
       priority: 'Quick Win',
       scorePotential: '+5–8 SAS',
       headline: 'Fix figure analogies — one weak spot, big impact',
-      rationale: 'Figure analogies scored 60% while matrices and series scored 70–80%. This single question type is the bottleneck. Targeting it specifically can push Non-Verbal Reasoning into the Exceptional band.',
+      rationale: 'Figure analogies scored 60% while matrices and series scored 80%. This single question type is the bottleneck. Targeting it specifically can push Non-Verbal Reasoning into the Exceptional band.',
       actions: [
         'Practise figure analogy questions in isolation for 10 minutes daily — not mixed NVR drills',
         'For each question, describe the transformation in words before looking at the options ("it rotated 90° and gained a dot")',
@@ -113,7 +110,7 @@ const content: SampleReportContent = {
   faq: [
     {
       q: 'What does the Eduentry assessment report show?',
-      a: "The Eduentry assessment report shows your child's standardised score (mean 100, SD 15), percentile ranking against international peers, individual subject scores across English, Maths, Verbal Reasoning and Non-Verbal Reasoning, topic-level breakdowns, and personalised AI-generated recommendations for improvement.",
+      a: "The Eduentry assessment report shows your child's standardised score (mean 100, SD 15), an estimated percentile ranking, individual subject scores across English, Maths, Verbal Reasoning and Non-Verbal Reasoning, topic-level breakdowns, and personalised AI-generated recommendations for improvement.",
     },
     {
       q: 'What is a standardised score?',
@@ -121,7 +118,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'What does the percentile ranking mean in the report?',
-      a: "The percentile ranking tells you what proportion of children the same age scored below your child. For example, a 68th percentile means your child scored higher than 68% of peers. Percentiles are derived from Eduentry's international norming data and give a clearer picture of relative performance than a raw percentage score alone.",
+      a: "The percentile ranking tells you what proportion of children the same age scored below your child. For example, a 68th percentile means your child scored higher than 68% of peers. Percentiles are estimated from a standard bell curve (average 100, standard deviation 15), not from a sample of real test-takers, and give a clearer picture of relative performance than a raw percentage score alone.",
     },
     {
       q: "How do I interpret my child's subject scores?",
@@ -129,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'What age range is the assessment designed for?',
-      a: "Eduentry's assessment is designed for children aged 7 to 14, covering primary and early secondary school years. The questions, difficulty calibration, and norming data are all age-adjusted so the standardised score fairly reflects performance for your child's specific age in years and months.",
+      a: "Eduentry's assessment is designed for children aged 7 to 14, covering primary and early secondary school years. The questions and the starting difficulty are chosen for your child's age, and the difficulty then adapts to their answers.",
     },
     {
       q: "Can I share the report with my child's teacher or school?",

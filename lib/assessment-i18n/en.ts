@@ -195,9 +195,6 @@ const en: AssessmentStrings = {
     title: "{name}'s Results",
     completed: 'Completed {date}',
     overall: 'Overall score',
-    curveTitle: 'Score distribution · Percentile ranking',
-    curveBands: ['Needs Support', 'Below Avg', 'Average', 'Above Avg', 'Exceptional'],
-    percentile: '{n}th%',
     intlTitle: 'International context',
     systems: { uk: 'UK National Curriculum', us: 'US Grade Level', pisa: 'PISA (OECD)', ib: 'IB Programme' },
     intl: {

@@ -144,9 +144,6 @@ const ar: AssessmentStrings = {
     title: 'النتائج: {name}',
     completed: 'اكتمل في {date}',
     overall: 'الدرجة الإجمالية',
-    curveTitle: 'توزيع الدرجات · الترتيب المئيني',
-    curveBands: ['يحتاج دعماً', 'دون المتوسط', 'المتوسط', 'فوق المتوسط', 'استثنائي'],
-    percentile: '{n}%',
     intlTitle: 'السياق الدولي',
     systems: { uk: 'المنهج الوطني البريطاني', us: 'مستوى الصف (الولايات المتحدة)', pisa: 'PISA (منظمة OECD)', ib: 'برنامج البكالوريا الدولية IB' },
     intl: {

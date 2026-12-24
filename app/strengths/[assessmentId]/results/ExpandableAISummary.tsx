@@ -27,8 +27,8 @@ export default function ExpandableAISummary({
   const needsGate = summary.length > 250
 
   return (
-    <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-3">
-      <h2 className="text-sm font-semibold text-[#1d1d1f]">{title}</h2>
+    <div className="bg-white rounded-3xl border border-gray-100 p-5 sm:p-8 space-y-3">
+      <h2 className="text-base font-semibold text-gray-900">{title}</h2>
       {expanded || !needsGate ? (
         <div className="text-sm text-[#3d3d3f] leading-relaxed space-y-3">
           {summary.split('\n\n').map((para, i) => (

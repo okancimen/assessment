@@ -47,8 +47,6 @@ export interface PersonalityI18n {
   printBtn: string
   backToDashboard: string
   strengthsSection: string
-  traitHeader: string
-  virtueHeader: string
   traitScore: string
   avgLabel: string
   peerTitle: (name: string) => string
@@ -154,8 +152,6 @@ const EN: PersonalityI18n = {
   printBtn: 'Download / Print report',
   backToDashboard: 'Back to dashboard',
   strengthsSection: 'All traits',
-  traitHeader: 'Trait',
-  virtueHeader: 'Virtue',
   traitScore: 'Score',
   avgLabel: 'Other children avg.',
   peerTitle: (n) => `How ${n} compares to peers`,
@@ -264,8 +260,6 @@ const FR: PersonalityI18n = {
   printBtn: 'Télécharger / Imprimer',
   backToDashboard: 'Retour au tableau de bord',
   strengthsSection: 'Tous les traits',
-  traitHeader: 'Trait',
-  virtueHeader: 'Vertu',
   traitScore: 'Score',
   avgLabel: 'Moy. autres enfants',
   peerTitle: (n) => `Comment ${n} se compare aux autres enfants`,
@@ -374,8 +368,6 @@ const ES: PersonalityI18n = {
   printBtn: 'Descargar / Imprimir informe',
   backToDashboard: 'Volver al panel',
   strengthsSection: 'Todos los rasgos',
-  traitHeader: 'Rasgo',
-  virtueHeader: 'Virtud',
   traitScore: 'Puntuación',
   avgLabel: 'Prom. otros hijos',
   peerTitle: (n) => `Cómo se compara ${n} con sus pares`,
@@ -484,8 +476,6 @@ const AR: PersonalityI18n = {
   printBtn: 'تنزيل / طباعة التقرير',
   backToDashboard: 'العودة إلى لوحة التحكم',
   strengthsSection: 'جميع السمات',
-  traitHeader: 'السمة',
-  virtueHeader: 'الفضيلة',
   traitScore: 'النتيجة',
   avgLabel: 'متوسط الأطفال الآخرين',
   peerTitle: (n) => `كيف يقارن ${n} بأقرانه`,
@@ -594,8 +584,6 @@ const TR: PersonalityI18n = {
   printBtn: 'İndir / Yazdır',
   backToDashboard: 'Panele dön',
   strengthsSection: 'Tüm özellikler',
-  traitHeader: 'Özellik',
-  virtueHeader: 'Erdem',
   traitScore: 'Puan',
   avgLabel: 'Diğer çocukların ort.',
   peerTitle: (n) => `${n}'in yaşıtlarıyla karşılaştırması`,
@@ -704,8 +692,6 @@ const RU: PersonalityI18n = {
   printBtn: 'Скачать / Распечатать',
   backToDashboard: 'Вернуться на панель',
   strengthsSection: 'Все черты',
-  traitHeader: 'Черта',
-  virtueHeader: 'Добродетель',
   traitScore: 'Балл',
   avgLabel: 'Среднее др. детей',
   peerTitle: (n) => `Как ${n} сравнивается со сверстниками`,
@@ -814,8 +800,6 @@ const ZH: PersonalityI18n = {
   printBtn: '下载 / 打印报告',
   backToDashboard: '返回主页',
   strengthsSection: '所有特质',
-  traitHeader: '特质',
-  virtueHeader: '美德',
   traitScore: '得分',
   avgLabel: '其他孩子均值',
   peerTitle: (n) => `${n}与同龄人的比较`,

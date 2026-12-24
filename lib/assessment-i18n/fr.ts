@@ -144,9 +144,6 @@ const fr: AssessmentStrings = {
     title: 'Résultats de {name}',
     completed: 'Terminé le {date}',
     overall: 'Score global',
-    curveTitle: 'Distribution des scores · Rang percentile',
-    curveBands: ['Soutien', 'Sous moy.', 'Moyenne', 'Sur moy.', 'Exceptionnel'],
-    percentile: '{n}e %',
     intlTitle: 'Contexte international',
     systems: { uk: 'Programme national britannique', us: 'Niveau scolaire (États-Unis)', pisa: 'PISA (OCDE)', ib: 'Programme IB' },
     intl: {

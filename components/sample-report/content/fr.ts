@@ -33,15 +33,12 @@ const content: SampleReportContent = {
     nonverbal_reasoning: { label: 'Raisonnement Non Verbal',  shortLabel: 'Non verbal', topics: ['Matrices de figures', 'Séries et suites', 'Analogies de figures'] },
   },
   bands: ['Nécessite un soutien', 'En dessous de la moyenne', 'Dans la moyenne', 'Au-dessus de la moyenne', 'Exceptionnel'],
-  bellBands: ['Soutien', 'Sous moy.', 'Moyenne', 'Sur moy.', 'Exceptionnel'],
-  percentileFormat: '{n}e %',
 
   insights: [
     { label: 'Profil contrasté', text: 'Un Raisonnement Verbal solide (122) tire le score global vers le haut, mais les Mathématiques (84) le font baisser — le profil présente des points forts et faibles nets.' },
     { label: 'Point fort : Verbal', text: 'Un SAS de 122 en Raisonnement Verbal place Alex dans les 8 % supérieurs pour son âge de 10 ans.' },
     { label: 'Les maths demandent de l\'attention', text: 'Un SAS de 84 en Mathématiques se situe dans la bande Nécessite un soutien. Fractions et problèmes à 40 % — une pratique quotidienne ciblée peut combler cet écart.' },
   ],
-  bellTitle: 'Distribution des scores · Rang percentile',
 
   intlHeading: 'Contexte international',
   intl: {
@@ -88,7 +85,7 @@ const content: SampleReportContent = {
       priority: 'Gain rapide',
       scorePotential: '+5–8 SAS',
       headline: 'Corriger les analogies de figures — un point faible, un grand impact',
-      rationale: 'Les analogies de figures sont à 60 % alors que matrices et séries atteignent 70–80 %. Ce seul type de question constitue le goulot d\'étranglement. Le cibler peut faire passer le Raisonnement Non Verbal dans la bande Exceptionnel.',
+      rationale: 'Les analogies de figures sont à 60 % alors que matrices et séries atteignent 80 %. Ce seul type de question constitue le goulot d\'étranglement. Le cibler peut faire passer le Raisonnement Non Verbal dans la bande Exceptionnel.',
       actions: [
         'S\'entraîner uniquement aux analogies de figures 10 minutes par jour — pas d\'exercices mélangés',
         'Pour chaque question, décrire la transformation avec des mots avant de regarder les réponses (« elle a pivoté de 90° et gagné un point »)',
@@ -121,7 +118,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Que signifie le rang percentile dans le rapport ?',
-      a: 'Le rang percentile indique la proportion d\'enfants du même âge ayant obtenu un score inférieur à celui de votre enfant. Par exemple, le 68e percentile signifie que votre enfant a fait mieux que 68 % de ses pairs. Les percentiles proviennent des données d\'étalonnage internationales d\'Eduentry et donnent une image plus claire qu\'un simple pourcentage de réussite.',
+      a: 'Le rang percentile indique la proportion d\'enfants du même âge ayant obtenu un score inférieur à celui de votre enfant. Par exemple, le 68e percentile signifie que votre enfant a fait mieux que 68 % de ses pairs. Les percentiles sont estimés à partir d\'une courbe normale standard (moyenne 100, écart-type 15), et non d\'un échantillon réel d\'élèves, et donnent une image plus claire qu\'un simple pourcentage de réussite.',
     },
     {
       q: 'Comment interpréter les scores par matière de mon enfant ?',
@@ -129,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'À quelle tranche d\'âge l\'évaluation s\'adresse-t-elle ?',
-      a: 'L\'évaluation Eduentry s\'adresse aux enfants de 7 à 14 ans, du primaire au début du secondaire. Les questions, le calibrage de la difficulté et l\'étalonnage sont ajustés à l\'âge, de sorte que le score standardisé reflète équitablement la performance selon l\'âge exact de votre enfant en années et en mois.',
+      a: 'L\'évaluation Eduentry s\'adresse aux enfants de 7 à 14 ans, du primaire au début du secondaire. Les questions et la difficulté de départ sont choisies selon l\'âge de votre enfant, puis la difficulté s\'adapte à ses réponses.',
     },
     {
       q: 'Puis-je partager le rapport avec l\'enseignant ou l\'école de mon enfant ?',

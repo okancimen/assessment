@@ -1,57 +1,40 @@
-// Server component — all maths run at render time, pure static SVG
-
-export interface BellCurveSubject {
-  score: number
-  label: string
-  color: string
-  dotColor: string
-}
+// Server component: all maths run at render time, no client JavaScript.
+import { SUBJECTS, type Subject } from '@/types'
+import { bandIndex } from '@/lib/assessment-i18n/format'
+import { getAssessmentStrings } from '@/lib/assessment-i18n'
+import { BELL_CURVE_STRINGS } from '@/lib/bell-curve-i18n'
 
 interface BellCurveProps {
-  subjects?: BellCurveSubject[]
-  title?: string
+  locale?: keyof typeof BELL_CURVE_STRINGS
+  scores?: Partial<Record<Subject, number>>
   overallScore?: number
-  hideScores?: boolean
-  zoneLabels?: string[]      // 5 labels, Needs Support → Exceptional
-  percentileFormat?: string  // e.g. '{n}th%'
+  /** Dark card, for the home pages. */
+  dark?: boolean
 }
 
-const SAMPLE_SUBJECTS: BellCurveSubject[] = [
-  { score: 103, label: 'English',    color: '#4F46E5', dotColor: '#4F46E5' },
-  { score: 119, label: 'Maths',      color: '#0D9488', dotColor: '#0D9488' },
-  { score: 113, label: 'Verbal',     color: '#7C3AED', dotColor: '#7C3AED' },
-  { score:  91, label: 'Non-Verbal', color: '#DB2777', dotColor: '#DB2777' },
-]
-
-const ZONE_LABELS = [
-  { from: 70,  to: 85,  label: 'Needs Support', clr: '#EF4444' },
-  { from: 85,  to: 95,  label: 'Below Avg',     clr: '#F97316' },
-  { from: 95,  to: 110, label: 'Average',        clr: '#EAB308' },
-  { from: 110, to: 120, label: 'Above Avg',      clr: '#22C55E' },
-  { from: 120, to: 130, label: 'Exceptional',    clr: '#3B82F6' },
-]
+export const SAMPLE_SCORES: Record<Subject, number> = {
+  english: 103, mathematics: 119, verbal_reasoning: 113, nonverbal_reasoning: 91,
+}
+export const SAMPLE_OVERALL = 107
 
 const MEAN = 100, SD = 15
-const X_MIN = 55, X_MAX = 145
-const W = 420
-const PAD_L = 10, PAD_R = 10, PAD_T = 44, CH = 136
-const CW = W - PAD_L - PAD_R
-const baseY = PAD_T + CH
+// Scores are clamped to 70–130, so this leaves a short tail on each side.
+const X_MIN = 65, X_MAX = 135
+const PLOT_H = 190
+const CURVE_H = 142
+export const MARKER = 20
 
-// Label geometry
-const LINE_H = 8
-const ROW_GAP = 6
-const ROW0_Y1 = baseY + 14
-
-// Minimum pixel gap between adjacent label centers to avoid overlap
-const MIN_LABEL_GAP = 58
+// The same cut-offs as bandIndex(); the outer bands are open-ended.
+const BOUNDS = [85, 95, 110, 120]
+export const EDGES = [X_MIN, ...BOUNDS, X_MAX]
+export const BAND_OPACITY = [0.1, 0.18, 0.28, 0.42, 0.6]
 
 function pdf(x: number) {
   return Math.exp(-0.5 * ((x - MEAN) / SD) ** 2)
 }
 
-function cdf(x: number) {
-  const z = (x - MEAN) / SD
+function percentile(score: number) {
+  const z = (score - MEAN) / SD
   const t = 1 / (1 + 0.2316419 * Math.abs(z))
   const poly =
     t * (0.319381530 +
@@ -59,242 +42,148 @@ function cdf(x: number) {
     t * (1.781477937 +
     t * (-1.821255978 +
     t * 1.330274429))))
-  const phi = Math.exp(-0.5 * z * z) / Math.sqrt(2 * Math.PI)
-  const p = 1 - phi * poly
-  return z >= 0 ? p : 1 - p
+  const upper = 1 - (Math.exp(-0.5 * z * z) / Math.sqrt(2 * Math.PI)) * poly
+  const p = z >= 0 ? upper : 1 - upper
+  return Math.round(Math.max(1, Math.min(99, p * 100)))
 }
 
-function sx(x: number) {
-  return PAD_L + ((x - X_MIN) / (X_MAX - X_MIN)) * CW
-}
-function sy(ratio: number) {
-  return PAD_T + CH - ratio * CH
-}
+export const left = (x: number) => ((x - X_MIN) / (X_MAX - X_MIN)) * 100
+const curveY = (x: number) => PLOT_H - pdf(x) * CURVE_H
 
-const BAR_L = `${(sx(70)  / W * 100).toFixed(3)}%`
-const BAR_R = `${((W - sx(130)) / W * 100).toFixed(3)}%`
-
-const STEP = 0.4
-
-const curvePoints = (() => {
-  const pts: string[] = []
-  for (let x = X_MIN; x <= X_MAX; x += STEP) {
-    pts.push(`${sx(x).toFixed(1)},${sy(pdf(x)).toFixed(1)}`)
-  }
-  return pts.join(' ')
-})()
-
-const ZONES = [
-  { from: 70,  to: 85,  fill: '#EF4444', opacity: 0.12 },
-  { from: 85,  to: 95,  fill: '#F97316', opacity: 0.12 },
-  { from: 95,  to: 110, fill: '#EAB308', opacity: 0.10 },
-  { from: 110, to: 120, fill: '#22C55E', opacity: 0.13 },
-  { from: 120, to: 130, fill: '#3B82F6', opacity: 0.13 },
-]
-
-// X-axis reference ticks
-const X_TICKS = [70, 85, 100, 115, 130]
-
-function zonePath(from: number, to: number) {
-  const pts: string[] = [`${sx(from).toFixed(1)},${sy(0).toFixed(1)}`]
-  for (let x = from; x <= to + STEP; x += STEP) {
-    const cx = Math.min(x, to)
-    pts.push(`${sx(cx).toFixed(1)},${sy(pdf(cx)).toFixed(1)}`)
-  }
-  pts.push(`${sx(to).toFixed(1)},${sy(0).toFixed(1)}`)
-  return `M ${pts.join(' L ')} Z`
+function curvePoints(from: number, to: number) {
+  const steps = Math.ceil((to - from) * 2)
+  return Array.from({ length: steps + 1 }, (_, i) => {
+    const x = from + ((to - from) * i) / steps
+    return `${(left(x) * 10).toFixed(2)},${curveY(x).toFixed(2)}`
+  })
 }
 
-function assignRows(subjects: BellCurveSubject[]): number[] {
-  const rows = new Array<number>(subjects.length).fill(0)
-  const lastX: number[] = []
+const CURVE_LINE = `M ${curvePoints(X_MIN, X_MAX).join(' L ')}`
+const BAND_AREAS = BAND_OPACITY.map((_, i) => {
+  const [from, to] = [EDGES[i], EDGES[i + 1]]
+  return `M ${left(from) * 10},${PLOT_H} L ${curvePoints(from, to).join(' L ')} L ${left(to) * 10},${PLOT_H} Z`
+})
 
-  const order = subjects
-    .map((s, i) => ({ i, x: sx(s.score) }))
-    .sort((a, b) => a.x - b.x)
-
-  for (const { i, x } of order) {
-    let placed = false
-    for (let r = 0; r < lastX.length; r++) {
-      if (x - lastX[r] >= MIN_LABEL_GAP) {
-        rows[i] = r
-        lastX[r] = x
-        placed = true
-        break
-      }
-    }
-    if (!placed) {
-      rows[i] = lastX.length
-      lastX.push(x)
-    }
-  }
-  return rows
+// Markers sit on the curve. Ones that would cover each other are stacked at their own
+// score: downwards under the peak, upwards near the tails where there is no room below.
+// Distances assume the narrowest plot (about 240px).
+function placeMarkers(scores: number[]): number[] {
+  const placed: { x: number; y: number }[] = []
+  return scores.map((score) => {
+    const x = left(score) * 2.4
+    const step = pdf(score) > 0.6 ? 1 : -1
+    let y = curveY(score)
+    while (placed.some((p) => Math.hypot(p.x - x, p.y - y) < MARKER + 2)) y += step
+    placed.push({ x, y })
+    return y
+  })
 }
 
-const centerX = sx(MEAN)
+export default function BellCurve({ locale = 'en', scores, overallScore, dark = false }: BellCurveProps) {
+  const s = BELL_CURVE_STRINGS[locale]
+  const t = getAssessmentStrings(locale)
+  const isSample = scores === undefined
+  const values = scores ?? SAMPLE_SCORES
+  const overall = isSample ? SAMPLE_OVERALL : overallScore
 
-export default function BellCurve({ subjects, title, overallScore, hideScores, zoneLabels, percentileFormat = '{n}th%' }: BellCurveProps) {
-  const zoneNames = zoneLabels ?? ZONE_LABELS.map((z) => z.label)
-  const displaySubjects = subjects ?? SAMPLE_SUBJECTS
-  const cardTitle = title ?? 'Score distribution · Sample'
+  const items = SUBJECTS.flatMap((subject) => {
+    const score = values[subject]
+    return score ? [{ subject, score }] : []
+  })
+  const ys = placeMarkers(items.map((i) => i.score))
 
-  const rows = assignRows(displaySubjects)
-  const numRows = displaySubjects.length > 0 ? Math.max(...rows) + 1 : 1
-  const PAD_B = numRows * 2 * LINE_H + (numRows - 1) * ROW_GAP + 20
-  const H = PAD_T + CH + PAD_B
-
-  // Overall score bar marker position (0–100%)
-  const overallPct = overallScore !== undefined
-    ? ((overallScore - 70) / 60) * 100
-    : null
+  const c = dark
+    ? { card: 'bg-[#1d1d1f] border-[#424245]', title: 'text-white', muted: 'text-[#a1a1a7]', rule: 'border-[#424245]',
+        accent: '#818cf8', marker: 'bg-[#a5b4fc] text-[#1d1d1f] ring-[#1d1d1f]', pill: 'bg-white text-[#1d1d1f]', line: 'border-white/50' }
+    : { card: 'bg-white border-gray-100', title: 'text-gray-900', muted: 'text-gray-500', rule: 'border-gray-100',
+        accent: '#4f46e5', marker: 'bg-indigo-600 text-white ring-white', pill: 'bg-gray-900 text-white', line: 'border-gray-400' }
 
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-xl p-5">
-      <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-3">
-        {cardTitle}
-      </p>
+    <figure
+      data-bell-curve
+      className={`rounded-3xl border p-5 @container break-inside-avoid ${c.card}`}
+      style={{ printColorAdjust: 'exact', WebkitPrintColorAdjust: 'exact' }}
+    >
+      <figcaption className="flex items-baseline justify-between gap-3 mb-4">
+        <span className={`text-base font-semibold ${c.title}`}>{s.title}</span>
+        {isSample && <span className={`text-xs ${c.muted}`}>{s.sample}</span>}
+      </figcaption>
 
-      {overallScore !== undefined && (
-        <div className="mb-5" style={{ paddingLeft: BAR_L, paddingRight: BAR_R }}>
-          {/* Score value callout */}
-          <div className="relative mb-1.5" style={{ height: '20px' }}>
-            <div
-              className="absolute -translate-x-1/2"
-              style={{ left: `${overallPct}%` }}
-            >
-              <span className="inline-block bg-gray-800 text-white text-[10px] font-bold px-2 py-0.5 rounded-full whitespace-nowrap">
-                {overallScore}
+      <div className="grid gap-6 @2xl:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] @2xl:items-center @2xl:gap-8">
+        {/* The scale always runs low to high from left to right, in Arabic too.
+            Everything shown here is also in the list, so screen readers skip it. */}
+        <div dir="ltr" aria-hidden="true">
+          <div className="relative" style={{ height: PLOT_H }}>
+            <svg viewBox={`0 0 1000 ${PLOT_H}`} preserveAspectRatio="none" className="absolute inset-0 w-full h-full">
+              {BAND_AREAS.map((d, i) => (
+                <path key={d} d={d} fill={c.accent} fillOpacity={BAND_OPACITY[i] * 0.6} />
+              ))}
+              <path d={CURVE_LINE} fill="none" stroke={c.accent} strokeWidth="2" vectorEffect="non-scaling-stroke" />
+            </svg>
+
+            {overall !== undefined && (
+              <>
+                <div className={`absolute top-6 bottom-0 border-l border-dashed ${c.line}`} style={{ left: `${left(overall)}%` }} />
+                <span
+                  dir={t.dir}
+                  className={`absolute top-0 rounded-full px-2.5 py-1 text-xs leading-none font-semibold whitespace-nowrap ${c.pill}`}
+                  style={{ left: `${left(overall)}%`, transform: `translateX(-${left(overall)}%)` }}
+                >
+                  {s.overall} {overall}
+                </span>
+              </>
+            )}
+
+            {items.map(({ subject, score }, i) => (
+              <span
+                key={subject}
+                title={`${t.subjectsShort[subject]}: ${s.percentile(percentile(score))}`}
+                className={`absolute flex items-center justify-center rounded-full ring-2 text-[11px] font-bold ${c.marker}`}
+                style={{ width: MARKER, height: MARKER, left: `${left(score)}%`, top: ys[i], transform: 'translate(-50%, -50%)' }}
+              >
+                {i + 1}
               </span>
-            </div>
+            ))}
           </div>
-          {/* Bar */}
-          <div className="relative h-3.5 rounded-full overflow-hidden flex">
-            <div style={{ width: '25%' }}    className="bg-red-200" />
-            <div style={{ width: '16.67%' }} className="bg-orange-200" />
-            <div style={{ width: '25%' }}    className="bg-yellow-200" />
-            <div style={{ width: '16.67%' }} className="bg-green-200" />
-            <div style={{ width: '16.66%' }} className="bg-blue-200" />
-            <div
-              className="absolute top-0 h-full w-2 bg-gray-800 rounded-full -translate-x-1/2 shadow"
-              style={{ left: `${overallPct}%` }}
-            />
+
+          <div className="flex gap-0.5 mt-1">
+            {BAND_OPACITY.map((opacity, i) => (
+              <div key={opacity} className="h-1.5 rounded-full" style={{ width: `${left(EDGES[i + 1]) - left(EDGES[i])}%`, background: c.accent, opacity }} />
+            ))}
           </div>
-          {/* Zone name ticks */}
-          <div className="flex justify-between mt-1">
-            {zoneNames.map((l, i) => (
-              <span key={l} style={{ width: i === 0 ? '25%' : i === 2 ? '25%' : '16.67%' }}
-                className="text-[9px] text-gray-500 text-center leading-tight">
-                {l}
+          <div className={`relative h-4 mt-1 text-[10px] tabular-nums ${c.muted}`}>
+            {BOUNDS.map((v) => (
+              <span key={v} className="absolute -translate-x-1/2" style={{ left: `${left(v)}%` }}>{v}</span>
+            ))}
+          </div>
+          <div className="flex">
+            {s.bands.map((name, i) => (
+              <span key={name} dir={t.dir} className={`text-[9px] @sm:text-[10px] leading-tight text-center ${c.muted}`}
+                style={{ width: `${left(EDGES[i + 1]) - left(EDGES[i])}%` }}>
+                {name}
               </span>
             ))}
           </div>
         </div>
-      )}
 
-      <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Bell curve showing score distribution">
+        <ol>
+          {items.map(({ subject, score }, i) => (
+            <li key={subject} className={`flex items-center gap-2.5 py-2.5 ${i > 0 ? `border-t ${c.rule}` : ''}`}>
+              <span aria-hidden="true" className={`flex shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${c.marker}`}
+                style={{ width: MARKER, height: MARKER }}>
+                {i + 1}
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className={`block text-sm font-semibold ${c.title}`}>{t.subjectsShort[subject]}</span>
+                <span className={`block text-xs ${c.muted}`}>{t.bands[bandIndex(score)]}</span>
+              </span>
+              <span className={`text-[13px] font-medium text-end ${c.title}`}>{s.percentile(percentile(score))}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
 
-        {/* Gradient defs */}
-        <defs>
-          <linearGradient id="curveGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%"   stopColor="#818cf8" />
-            <stop offset="50%"  stopColor="#6366f1" />
-            <stop offset="100%" stopColor="#818cf8" />
-          </linearGradient>
-          <filter id="dotShadow" x="-50%" y="-50%" width="200%" height="200%">
-            <feDropShadow dx="0" dy="1" stdDeviation="1.5" floodOpacity="0.25" />
-          </filter>
-        </defs>
-
-        {/* Zone fills */}
-        {ZONES.map((z) => (
-          <path key={z.from} d={zonePath(z.from, z.to)} fill={z.fill} fillOpacity={z.opacity} />
-        ))}
-
-        {/* Subtle vertical grid lines at zone boundaries */}
-        {[85, 95, 110, 120].map((v) => (
-          <line key={v}
-            x1={sx(v)} y1={PAD_T + 8} x2={sx(v)} y2={baseY}
-            stroke="#e5e7eb" strokeWidth="0.75" strokeDasharray="3 3" />
-        ))}
-
-        {/* Bell curve with gradient stroke */}
-        <polyline points={curvePoints} fill="none" stroke="url(#curveGrad)" strokeWidth="2.5" strokeLinejoin="round" />
-
-        {/* Baseline */}
-        <line x1={sx(X_MIN)} y1={baseY} x2={sx(X_MAX)} y2={baseY} stroke="#e5e7eb" strokeWidth="1" />
-
-        {/* Mean dashed centre line */}
-        <line x1={centerX} y1={PAD_T + 4} x2={centerX} y2={baseY}
-          stroke="#c7d2fe" strokeWidth="1.2" strokeDasharray="4 3" />
-
-        {/* Zone labels — staggered, only when no score bar (score bar already lists them) */}
-        {overallScore === undefined && ZONE_LABELS.map(({ from, to, clr }, idx) => (
-          <text key={from} x={sx((from + to) / 2)} y={idx % 2 === 0 ? 13 : 25}
-            textAnchor="middle" fontSize="7.5" fill={clr} fontWeight="700" letterSpacing="0.2">
-            {zoneNames[idx]}
-          </text>
-        ))}
-
-        {/* X-axis scale ticks */}
-        {X_TICKS.map((v) => (
-          <g key={v}>
-            <line x1={sx(v)} y1={baseY} x2={sx(v)} y2={baseY + 4} stroke="#d1d5db" strokeWidth="1" />
-            <text x={sx(v)} y={baseY + 11} textAnchor="middle" fontSize="7.5" fill="#9ca3af">{v}</text>
-          </g>
-        ))}
-
-        {/* Subject markers */}
-        {displaySubjects.map(({ score, label, color, dotColor }, i) => {
-          const mx  = sx(score)
-          const my  = sy(pdf(score))
-          const pct = Math.round(cdf(score) * 100)
-          const row = rows[i]
-          const y1  = ROW0_Y1 + row * (2 * LINE_H + ROW_GAP) + 14
-
-          // Background pill for label group
-          const pillH = 2 * LINE_H + 6
-          const pillW = 50
-
-          return (
-            <g key={label}>
-              {/* Dashed drop line from dot to baseline */}
-              <line x1={mx} y1={my + 7} x2={mx} y2={baseY}
-                stroke={color} strokeWidth="1.5" strokeDasharray="3 2" strokeOpacity="0.6" />
-
-              {/* Extension below baseline to pill */}
-              {row >= 1 && (
-                <line x1={mx} y1={baseY + 1} x2={mx} y2={y1 - 8}
-                  stroke={color} strokeWidth="0.8" strokeOpacity="0.3" />
-              )}
-
-              {/* Dot on curve — filled with color, white ring */}
-              <circle cx={mx} cy={my} r="5.5" fill="white" />
-              <circle cx={mx} cy={my} r="5.5" fill={dotColor} fillOpacity="0.15" />
-              <circle cx={mx} cy={my} r="4" fill={dotColor} filter="url(#dotShadow)" />
-              <circle cx={mx} cy={my} r="1.8" fill="white" />
-
-              {/* Label pill background */}
-              <rect
-                x={mx - pillW / 2} y={y1 - LINE_H - 1}
-                width={pillW} height={pillH}
-                rx="5" ry="5"
-                fill={dotColor} fillOpacity="0.08"
-                stroke={dotColor} strokeOpacity="0.2" strokeWidth="0.8"
-              />
-
-              {/* Subject name */}
-              <text x={mx} y={y1} textAnchor="middle" fontSize="9" fill={color} fontWeight="700">
-                {label}
-              </text>
-              {/* Percentile */}
-              <text x={mx} y={y1 + LINE_H} textAnchor="middle" fontSize="8" fill={dotColor} fontWeight="700">
-                {percentileFormat.replace('{n}', String(pct))}
-              </text>
-            </g>
-          )
-        })}
-
-      </svg>
-    </div>
+      <p className={`mt-4 text-xs leading-relaxed ${c.muted}`}>{s.note}</p>
+    </figure>
   )
 }

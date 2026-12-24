@@ -144,9 +144,6 @@ const tr: AssessmentStrings = {
     title: '{name}: Sonuçlar',
     completed: 'Tamamlanma: {date}',
     overall: 'Genel puan',
-    curveTitle: 'Puan dağılımı · Yüzdelik dilim',
-    curveBands: ['Destek', 'Ort. altı', 'Ortalama', 'Ort. üstü', 'Olağanüstü'],
-    percentile: '%{n}',
     intlTitle: 'Uluslararası bağlam',
     systems: { uk: 'İngiltere Ulusal Müfredatı', us: 'ABD Sınıf Seviyesi', pisa: 'PISA (OECD)', ib: 'IB Programı' },
     intl: {

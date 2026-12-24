@@ -7,33 +7,13 @@ import PublicFooter from '@/components/layout/PublicFooter'
 import { Trait } from '@/lib/personality-questions'
 import { getPersonalityI18n } from '@/lib/personality-i18n'
 import { getAge } from '@/lib/utils'
-import StrengthsRadarChart from './StrengthsRadarChart'
+import StrengthCards from '@/components/personality/StrengthCards'
+import StrengthsProfile from '@/components/personality/StrengthsProfile'
 import PrintButton from './PrintButton'
 import SummaryPoller from './SummaryPoller'
 import PeerComparison from './PeerComparison'
 import ExpandableAISummary from './ExpandableAISummary'
-import ExpandableTraitsTable, { type TraitRow } from './ExpandableTraitsTable'
 import Link from 'next/link'
-
-const VIRTUE_COLORS: Record<string, string> = {
-  Wisdom:        'bg-blue-100 text-blue-700',
-  Courage:       'bg-orange-100 text-orange-700',
-  Humanity:      'bg-pink-100 text-pink-700',
-  Justice:       'bg-teal-100 text-teal-700',
-  Temperance:    'bg-purple-100 text-purple-700',
-  Transcendence: 'bg-amber-100 text-amber-700',
-}
-
-const TRAIT_VIRTUE: Record<Trait, string> = {
-  curiosity: 'Wisdom', creativity: 'Wisdom', love_of_learning: 'Wisdom',
-  perspective: 'Wisdom', judgment: 'Wisdom',
-  bravery: 'Courage', perseverance: 'Courage', honesty: 'Courage', zest: 'Courage',
-  love: 'Humanity', kindness: 'Humanity', social_intelligence: 'Humanity',
-  teamwork: 'Justice', fairness: 'Justice', leadership: 'Justice',
-  forgiveness: 'Temperance', humility: 'Temperance', prudence: 'Temperance', self_regulation: 'Temperance',
-  appreciation_of_beauty: 'Transcendence', gratitude: 'Transcendence',
-  hope: 'Transcendence', humor: 'Transcendence', spirituality: 'Transcendence',
-}
 
 export default async function StrengthsResultsPage({
   params,
@@ -54,7 +34,7 @@ export default async function StrengthsResultsPage({
   const admin = createAdminClient()
   const { data: result } = await admin
     .from('personality_results')
-    .select('*, personality_assessments(parent_id, age_tier, children(name, date_of_birth))')
+    .select('*, personality_assessments(parent_id, child_id, age_tier, children(name, date_of_birth))')
     .eq('assessment_id', assessmentId)
     .single()
 
@@ -62,6 +42,7 @@ export default async function StrengthsResultsPage({
 
   const pa = result.personality_assessments as unknown as {
     parent_id: string
+    child_id: string
     age_tier: number
     children: { name: string; date_of_birth: string } | null
   } | null
@@ -76,16 +57,13 @@ export default async function StrengthsResultsPage({
   const topStrengths = result.top_strengths as Trait[]
   const growthAreas = result.growth_areas as Trait[]
 
-  const sortedTraits = (Object.entries(traitScores) as [Trait, number][])
-    .sort((a, b) => b[1] - a[1])
-
-  // Compute average scores across all this parent's completed assessments
+  // Average of this parent's other children. The child's own earlier tests don't count.
   const { data: siblingAssessments } = await admin
     .from('personality_assessments')
     .select('id')
     .eq('parent_id', pa.parent_id)
     .eq('status', 'completed')
-    .neq('id', assessmentId)
+    .neq('child_id', pa.child_id)
 
   let avgScores: Record<string, number> | null = null
   if (siblingAssessments && siblingAssessments.length > 0) {
@@ -122,7 +100,8 @@ export default async function StrengthsResultsPage({
     .select('id')
     .eq('age_tier', pa.age_tier)
     .eq('status', 'completed')
-    .neq('id', assessmentId)
+    // Guest tests have no child, and a plain "not equal" would drop them.
+    .or(`child_id.is.null,child_id.neq.${pa.child_id}`)
 
   let peerAvgScores: Record<string, number> | null = null
   let peerCount = 0
@@ -150,27 +129,6 @@ export default async function StrengthsResultsPage({
     }
   }
 
-  const traitRows: TraitRow[] = sortedTraits.map(([trait, score]) => {
-    const virtue = TRAIT_VIRTUE[trait]
-    return {
-      trait,
-      label: t.traitLabels[trait],
-      score,
-      virtueLabel: t.virtueNames[virtue] ?? virtue,
-      virtueColor: VIRTUE_COLORS[virtue] ?? 'bg-[#eef2ff] text-[#4F46E5]',
-    }
-  })
-
-  const radarData = sortedTraits.map(([trait, score]) => ({
-    trait: t.traitLabels[trait],
-    score,
-    avg: avgScores?.[trait] ?? null,
-    peerAvg: peerAvgScores?.[trait] ?? null,
-    fullMark: 5,
-  }))
-
-
-
   return (
     <div className="min-h-screen bg-[#f5f5f7] flex flex-col" dir={t.dir}>
       <Navbar locale={locale} />
@@ -190,70 +148,11 @@ export default async function StrengthsResultsPage({
           </div>
         </div>
 
-        {/* Top strengths */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-4">
-          <h2 className="text-sm font-semibold text-[#1d1d1f]">{t.topStrengthsTitle}</h2>
-          <div className="grid sm:grid-cols-3 gap-4">
-            {topStrengths.map((trait, i) => {
-              const virtue = TRAIT_VIRTUE[trait]
-              const colorClass = VIRTUE_COLORS[virtue] ?? 'bg-[#eef2ff] text-[#4F46E5]'
-              return (
-                <div key={trait} className="rounded-2xl bg-[#f5f5f7] border border-[#d2d2d7] p-5 space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${colorClass}`}>{t.virtueNames[virtue] ?? virtue}</span>
-                    <span className="text-xs font-semibold text-[#4F46E5]">#{i + 1}</span>
-                  </div>
-                  <p className="font-bold text-[#1d1d1f]">{t.traitLabels[trait]}</p>
-                  <p className="text-xs text-[#6e6e73] leading-relaxed">{t.traitDescriptions[trait]}</p>
-                  <div className="flex items-center gap-1.5 mt-1">
-                    {[1, 2, 3, 4, 5].map((n) => (
-                      <div
-                        key={n}
-                        className={`w-5 h-5 rounded-full border text-[10px] flex items-center justify-center font-bold ${
-                          n <= Math.round(traitScores[trait])
-                            ? 'bg-[#4F46E5] border-[#4F46E5] text-white'
-                            : 'border-[#d2d2d7] text-[#d2d2d7]'
-                        }`}
-                      />
-                    ))}
-                    <span className="text-xs text-[#6e6e73] ml-1">{traitScores[trait].toFixed(1)}/5</span>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-        </div>
+        <StrengthCards title={t.topStrengthsTitle} traits={topStrengths} scores={traitScores} t={t} />
 
-        {/* Radar chart */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6">
-          <h2 className="text-sm font-semibold text-[#1d1d1f] mb-4">{t.strengthsSection}</h2>
-          <StrengthsRadarChart
-            data={radarData}
-            showAvg={!!avgScores}
-            showPeerAvg={!!peerAvgScores}
-            scoreLabel={t.traitScore}
-            avgLabel={t.avgLabel}
-            peerAvgLabel={t.peerAvgLabel}
-          />
-        </div>
+        <StrengthsProfile scores={traitScores} avg={peerAvgScores} siblingAvg={avgScores} avgLabel={t.peerAvgLabel} t={t} />
 
-        {/* Growth areas */}
-        <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-4">
-          <h2 className="text-sm font-semibold text-[#1d1d1f]">{t.growthAreasTitle}</h2>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {growthAreas.map((trait) => {
-              const virtue = TRAIT_VIRTUE[trait]
-              const colorClass = VIRTUE_COLORS[virtue] ?? 'bg-[#eef2ff] text-[#4F46E5]'
-              return (
-                <div key={trait} className="rounded-2xl bg-[#f5f5f7] border border-[#d2d2d7] p-5 space-y-2">
-                  <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${colorClass}`}>{t.virtueNames[virtue] ?? virtue}</span>
-                  <p className="font-semibold text-[#1d1d1f]">{t.traitLabels[trait]}</p>
-                  <p className="text-xs text-[#6e6e73] leading-relaxed">{t.traitDescriptions[trait]}</p>
-                </div>
-              )
-            })}
-          </div>
-        </div>
+        <StrengthCards title={t.growthAreasTitle} traits={growthAreas} scores={traitScores} t={t} />
 
         {/* AI Summary */}
         <SummaryPoller hasSummary={!!result.ai_summary} />
@@ -265,8 +164,8 @@ export default async function StrengthsResultsPage({
             showMoreLabel={t.showMore}
           />
         ) : (
-          <div className="bg-white rounded-3xl border border-[#d2d2d7] p-6 space-y-3">
-            <h2 className="text-sm font-semibold text-[#1d1d1f]">{t.aiSummaryTitle}</h2>
+          <div className="bg-white rounded-3xl border border-gray-100 p-5 sm:p-8 space-y-3">
+            <h2 className="text-base font-semibold text-gray-900">{t.aiSummaryTitle}</h2>
             <div className="space-y-2 animate-pulse">
               <div className="h-3 bg-[#f0f0f0] rounded-full w-full" />
               <div className="h-3 bg-[#f0f0f0] rounded-full w-5/6" />
@@ -283,30 +182,17 @@ export default async function StrengthsResultsPage({
             childName={child.name}
             traitScores={traitScores}
             peerAvgScores={peerAvgScores}
-            peerCount={peerCount}
-            ageRange={ageRange}
+            subtitle={t.peerSubtitle(peerCount, ageRange)}
             traitLabels={t.traitLabels}
             dir={t.dir}
             t={{
               peerTitle:    t.peerTitle,
-              peerSubtitle: t.peerSubtitle,
               peerAbove:    t.peerAbove,
               peerBelow:    t.peerBelow,
               peerAvgLabel: t.peerAvgLabel,
             }}
           />
         )}
-
-        {/* All traits table */}
-        <ExpandableTraitsTable
-          rows={traitRows}
-          assessmentId={assessmentId}
-          title={t.strengthsSection}
-          traitHeader={t.traitHeader}
-          virtueHeader={t.virtueHeader}
-          traitScore={t.traitScore}
-          showMoreLabel={t.showMore}
-        />
 
       </main>
       <PublicFooter locale={locale} />

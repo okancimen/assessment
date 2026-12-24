@@ -33,15 +33,12 @@ const content: SampleReportContent = {
     nonverbal_reasoning: { label: 'Sözel Olmayan Akıl Yürütme', shortLabel: 'Sözel Olmayan', topics: ['Şekil matrisleri', 'Seriler ve diziler', 'Şekil analojileri'] },
   },
   bands: ['Destek gerekiyor', 'Ortalamanın altında', 'Ortalama', 'Ortalamanın üstünde', 'Olağanüstü'],
-  bellBands: ['Destek', 'Ort. altı', 'Ortalama', 'Ort. üstü', 'Olağanüstü'],
-  percentileFormat: '%{n}',
 
   insights: [
     { label: 'Karma profil', text: 'Güçlü Sözel Akıl Yürütme (122) genel puanı yukarı çekiyor, ancak Matematik (84) aşağı çekiyor — profilde belirgin güçlü ve zayıf alanlar var.' },
     { label: 'Belirgin güç: Sözel', text: 'Sözel Akıl Yürütmede SAS 122, Alex\'i 10 yaş grubunda ilk %8\'e yerleştiriyor.' },
     { label: 'Matematik ilgi bekliyor', text: 'Matematikte SAS 84, Destek gerekiyor bandında. Kesirler ve sözel problemlerde başarı %40 — düzenli günlük çalışmayla bu açık kapanabilir.' },
   ],
-  bellTitle: 'Puan dağılımı · Yüzdelik dilim',
 
   intlHeading: 'Uluslararası bağlam',
   intl: {
@@ -88,7 +85,7 @@ const content: SampleReportContent = {
       priority: 'Hızlı Kazanım',
       scorePotential: '+5–8 SAS',
       headline: 'Şekil analojilerini düzeltin — tek zayıf nokta, büyük etki',
-      rationale: 'Şekil analojileri %60, matrisler ve seriler ise %70–80. Bu tek soru tipi darboğaz. Özellikle bunu hedeflemek Sözel Olmayan Akıl Yürütmeyi Olağanüstü bandına taşıyabilir.',
+      rationale: 'Şekil analojileri %60, matrisler ve seriler ise %80. Bu tek soru tipi darboğaz. Özellikle bunu hedeflemek Sözel Olmayan Akıl Yürütmeyi Olağanüstü bandına taşıyabilir.',
       actions: [
         'Her gün 10 dakika yalnızca şekil analojisi soruları çalışın — karışık deneme setleri değil',
         'Her soruda seçeneklere bakmadan önce dönüşümü kelimelerle anlatın ("90° döndü ve bir nokta eklendi")',
@@ -113,7 +110,7 @@ const content: SampleReportContent = {
   faq: [
     {
       q: 'Eduentry değerlendirme raporu neleri gösteriyor?',
-      a: 'Rapor; çocuğunuzun standart puanını (ortalama 100, standart sapma 15), uluslararası akranlara göre yüzdelik dilimini, Türkçe, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme ders puanlarını, konu bazında dökümleri ve yapay zekâ ile oluşturulan kişiselleştirilmiş gelişim önerilerini gösterir.',
+      a: 'Rapor; çocuğunuzun standart puanını (ortalama 100, standart sapma 15), tahmini yüzdelik dilimini, Türkçe, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme ders puanlarını, konu bazında dökümleri ve yapay zekâ ile oluşturulan kişiselleştirilmiş gelişim önerilerini gösterir.',
     },
     {
       q: 'Standart puan nedir?',
@@ -121,7 +118,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Rapordaki yüzdelik dilim ne anlama geliyor?',
-      a: 'Yüzdelik dilim, aynı yaştaki çocukların ne kadarının çocuğunuzdan düşük puan aldığını gösterir. Örneğin 68. yüzdelik dilim, çocuğunuzun akranlarının %68\'inden yüksek puan aldığı anlamına gelir. Yüzdelikler Eduentry\'nin uluslararası norm verilerinden türetilir ve ham yüzde puanından daha net bir tablo sunar.',
+      a: 'Yüzdelik dilim, aynı yaştaki çocukların ne kadarının çocuğunuzdan düşük puan aldığını gösterir. Örneğin 68. yüzdelik dilim, çocuğunuzun akranlarının %68\'inden yüksek puan aldığı anlamına gelir. Yüzdelikler gerçek bir öğrenci örnekleminden değil, standart çan eğrisinden (ortalama 100, standart sapma 15) tahmin edilir ve ham yüzde puanından daha net bir tablo sunar.',
     },
     {
       q: 'Çocuğumun ders puanlarını nasıl yorumlamalıyım?',
@@ -129,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Değerlendirme hangi yaş aralığı için tasarlandı?',
-      a: 'Eduentry değerlendirmesi 7–14 yaş arası çocuklar için tasarlanmıştır ve ilkokul ile ortaokulun ilk yıllarını kapsar. Sorular, zorluk kalibrasyonu ve norm verileri yaşa göre ayarlanır; böylece standart puan çocuğunuzun yıl ve ay olarak yaşına göre performansını adil biçimde yansıtır.',
+      a: 'Eduentry değerlendirmesi 7–14 yaş arası çocuklar için tasarlanmıştır ve ilkokul ile ortaokulun ilk yıllarını kapsar. Sorular ve başlangıç zorluğu çocuğunuzun yaşına göre seçilir; zorluk daha sonra verdiği yanıtlara göre uyarlanır.',
     },
     {
       q: 'Raporu çocuğumun öğretmeni veya okuluyla paylaşabilir miyim?',
