@@ -2,17 +2,18 @@
 
 import Script from 'next/script'
 import { useEffect, useState, useSyncExternalStore } from 'react'
-import { readConsent, subscribeConsent } from '@/lib/consent'
+import { analyticsAllowed, readConsent, subscribeConsent, type Consent } from '@/lib/consent'
 
 type Site = 'com' | 'ai' | null
 
-/** Google Analytics and Clarity. Nothing loads until the visitor accepts analytics cookies. */
+/** Google Analytics and Clarity. ASK_FIRST in lib/consent.ts decides whether they wait for the visitor to accept. */
 export default function ConditionalAnalytics() {
-  const consent = useSyncExternalStore(subscribeConsent, readConsent, () => null)
+  // 'denied' until the browser takes over, so a saved refusal is read before anything loads.
+  const allowed = analyticsAllowed(useSyncExternalStore<Consent>(subscribeConsent, readConsent, () => 'denied'))
   const [site, setSite] = useState<Site>(null)
 
   useEffect(() => {
-    if (consent !== 'granted') return
+    if (!allowed) return
     const isAI = window.location.hostname.includes('eduentry.ai')
     const load = () => setSite(isAI ? 'ai' : 'com')
 
@@ -24,9 +25,9 @@ export default function ConditionalAnalytics() {
       events.forEach(e => window.removeEventListener(e, load))
       clearTimeout(timer)
     }
-  }, [consent])
+  }, [allowed])
 
-  if (consent !== 'granted' || !site) return null
+  if (!allowed || !site) return null
 
   if (site === 'ai') {
     return (

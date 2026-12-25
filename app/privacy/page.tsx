@@ -99,7 +99,7 @@ export default function PrivacyPage() {
                 </ul>
               </div>
               <div>
-                <h3 className="font-medium text-gray-800 mb-1">Usage data (only if you accept analytics cookies)</h3>
+                <h3 className="font-medium text-gray-800 mb-1">Usage data (unless you turn analytics off)</h3>
                 <ul className="list-disc list-inside text-gray-600 space-y-1">
                   <li>Pages visited and session duration (via Google Analytics 4)</li>
                   <li>Heatmaps and session replays (via Microsoft Clarity)</li>
@@ -117,7 +117,7 @@ export default function PrivacyPage() {
               <li>To improve the accuracy of our assessment models</li>
               <li>To send service emails (password reset, application confirmation, test reminders, results)</li>
               <li>To review fellowship applications, and to invite top scorers in the internship test to the fellowship</li>
-              <li>To analyse aggregate usage patterns and improve the platform, if you accept analytics cookies</li>
+              <li>To analyse aggregate usage patterns and improve the platform, unless you turn analytics off</li>
             </ul>
             <p className="text-gray-600 leading-relaxed mt-3">
               We do <strong>not</strong> sell your data to third parties, use it for advertising, or share individual-level data with any third party except as described in Section 5.
@@ -139,8 +139,8 @@ export default function PrivacyPage() {
             <div className="space-y-3 text-gray-600">
               <p><strong className="text-gray-800">Supabase</strong> — our database and authentication provider. Data is stored on EU-region servers. <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Supabase Privacy Policy</a>.</p>
               <p><strong className="text-gray-800">Anthropic Claude API</strong> — used to write assessment reports and recommendations, and to write test questions. We send the student&rsquo;s age or level, chosen track, scores, and the test questions and answers. We do not send names, email addresses, school names, personal statements or CVs. Please do not type personal details into written answers. <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Anthropic Privacy Policy</a>.</p>
-              <p><strong className="text-gray-800">Google Analytics 4</strong> — usage statistics. It loads only after you accept analytics cookies. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Google Privacy Policy</a>.</p>
-              <p><strong className="text-gray-800">Microsoft Clarity</strong> — heatmaps and session replays. It loads only after you accept analytics cookies. <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Microsoft Privacy Statement</a>.</p>
+              <p><strong className="text-gray-800">Google Analytics 4</strong> — usage statistics. It runs unless you turn it off in the cookie settings. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Google Privacy Policy</a>.</p>
+              <p><strong className="text-gray-800">Microsoft Clarity</strong> — heatmaps and session replays. It runs unless you turn it off in the cookie settings. <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Microsoft Privacy Statement</a>.</p>
               <p><strong className="text-gray-800">Cloudflare</strong> — delivers and protects our websites. Your requests, including your IP address, pass through its network. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Cloudflare Privacy Policy</a>.</p>
               <p><strong className="text-gray-800">Resend</strong> — sends our emails. It receives the email address and the content of the message, which can include a name. <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">Resend Privacy Policy</a>.</p>
               <p><strong className="text-gray-800">ipapi.co</strong> — receives an IP address and returns a country and city. <a href="https://ipapi.co/privacy/" target="_blank" rel="noopener noreferrer" className="text-indigo-600 hover:underline">ipapi Privacy Policy</a>.</p>
@@ -153,7 +153,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-3">6. Cookies</h2>
             <div className="space-y-3 text-gray-600">
               <p><strong className="text-gray-800">Needed for the site to work:</strong> sign-in cookies, a cookie that keeps your place in a test taken without an account, and storage in your browser that remembers your cookie choice. These do not need consent.</p>
-              <p><strong className="text-gray-800">Analytics:</strong> Google Analytics and Microsoft Clarity. They stay off unless you accept them. If you change your mind, they are switched off and their cookies are removed.</p>
+              <p><strong className="text-gray-800">Analytics:</strong> Google Analytics and Microsoft Clarity. They are on when you visit and set cookies. To turn them off, open the cookie settings below or at the bottom of our main pages and choose Reject. They are then switched off in that browser and their cookies are removed.</p>
               <p><CookieSettingsButton label="Change my cookie choice" className="text-indigo-600 hover:underline" /></p>
             </div>
           </section>
@@ -162,8 +162,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-gray-900 mb-3">7. Legal basis (UK / EU GDPR)</h2>
             <ul className="list-disc list-inside text-gray-600 space-y-2">
               <li><strong>Contract performance</strong> — to provide the assessment service you signed up for</li>
-              <li><strong>Legitimate interests</strong> — improving our platform and preventing fraud</li>
-              <li><strong>Consent</strong> — analytics cookies (you can withdraw consent at any time in the cookie settings)</li>
+              <li><strong>Legitimate interests</strong> — improving our platform, including measuring how it is used, and preventing fraud</li>
             </ul>
           </section>
 

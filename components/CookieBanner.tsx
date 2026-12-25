@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { usePathname } from 'next/navigation'
-import { CONSENT_OPEN_EVENT, readConsent, subscribeConsent, writeConsent, type Consent } from '@/lib/consent'
+import { ASK_FIRST, CONSENT_OPEN_EVENT, readConsent, subscribeConsent, writeConsent, type Consent } from '@/lib/consent'
 
 const TEXT = {
   en: { label: 'Cookie choices', body: 'May we use analytics cookies? Google Analytics and Microsoft Clarity show us how the site is used. The site works the same if you say no.', accept: 'Accept', reject: 'Reject', more: 'Privacy policy' },
@@ -39,7 +39,8 @@ export default function CookieBanner() {
     return () => window.removeEventListener(CONSENT_OPEN_EVENT, open)
   }, [])
 
-  if (consent === 'server' || (consent !== null && !reopened)) return null
+  const ask = ASK_FIRST && consent === null
+  if (consent === 'server' || (!ask && !reopened)) return null
 
   const lang = detectLang(pathname)
   const t = TEXT[lang]
