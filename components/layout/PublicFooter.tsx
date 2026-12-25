@@ -28,7 +28,7 @@ export default function PublicFooter({ locale }: { locale?: string }) {
               Know your child beyond the grade.
             </p>
             <Link
-              href="/auth/register"
+              href="/academic-assessment"
               className="mt-4 inline-block bg-[#4F46E5] text-white text-xs font-semibold px-4 py-2.5 rounded-lg hover:bg-indigo-700 transition-colors"
             >
               Start Free Assessment →

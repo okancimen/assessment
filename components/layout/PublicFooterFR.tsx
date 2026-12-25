@@ -16,7 +16,7 @@ export default function PublicFooterFR() {
               Connaissez votre enfant au-delà des notes.
             </p>
             <Link
-              href="/fr/auth/register"
+              href="/fr/evaluation-academique"
               className="mt-4 inline-block bg-[#4F46E5] text-white text-xs font-semibold px-4 py-2.5 rounded-lg hover:bg-indigo-700 transition-colors"
             >
               Commencer l&apos;évaluation gratuite →

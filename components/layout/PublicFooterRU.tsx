@@ -16,7 +16,7 @@ export default function PublicFooterRU() {
               Узнайте своего ребёнка за пределами оценок.
             </p>
             <Link
-              href="/ru/auth/register"
+              href="/ru/akademicheskaya-otsenka"
               className="mt-4 inline-block bg-[#4F46E5] text-white text-xs font-semibold px-4 py-2.5 rounded-lg hover:bg-indigo-700 transition-colors"
             >
               Начать бесплатную оценку →

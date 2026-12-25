@@ -16,7 +16,7 @@ export default function PublicFooterTR() {
               Notların ötesinde çocuğunuzu tanıyın.
             </p>
             <Link
-              href="/tr/auth/register"
+              href="/tr/akademik-degerlendirme"
               className="mt-4 inline-block bg-[#4F46E5] text-white text-xs font-semibold px-4 py-2.5 rounded-lg hover:bg-indigo-700 transition-colors"
             >
               Ücretsiz Değerlendirmeyi Başlat →

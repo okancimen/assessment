@@ -16,7 +16,7 @@ export default function PublicFooterAR() {
               تعرّف على طفلك أبعد من الدرجات.
             </p>
             <Link
-              href="/ar/auth/register"
+              href="/ar/taqyim-acadimi"
               className="mt-4 inline-block bg-[#4F46E5] text-white text-xs font-semibold px-4 py-2.5 rounded-lg hover:bg-indigo-700 transition-colors"
             >
               ← ابدأ التقييم المجاني
