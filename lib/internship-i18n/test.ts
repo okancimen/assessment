@@ -20,6 +20,8 @@ export interface InternshipStrings {
   summaryFallback: string
   /** {name} is the student and {track} the career track. */
   email: { subject: string; heading: string; text: string; ready: string; button: string; footer: string }
+  /** Used in place of the texts above for the university fellowship. */
+  fellowshipEmail: { subject: string; text: string; footer: string }
 }
 
 export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
@@ -60,6 +62,10 @@ export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
       subject: 'Your internship application is received', heading: 'Application received', text: 'Hi {name}, we have received your internship application for the {track} track.',
       ready: "Your assessment is ready. Log in to Eduentry when you're ready to start. You can pause and resume at any time.", button: 'Go to dashboard', footer: 'Eduentry · Internship Assessment',
     },
+    fellowshipEmail: {
+      subject: 'We have received your fellowship application', text: 'Hi {name}, we have received your application for the Global Career Fellowship. Your track: {track}.',
+      footer: 'Eduentry · Global Career Fellowship',
+    },
   },
   tr: {
     lang: 'tr', dir: 'ltr',
@@ -97,6 +103,10 @@ export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
     email: {
       subject: 'Staj başvurunu aldık', heading: 'Başvurunu aldık', text: 'Merhaba {name}, {track} alanındaki staj başvurunu aldık.',
       ready: 'Testin hazır. Başlamak istediğinde Eduentry hesabına giriş yap. İstediğin zaman ara verip devam edebilirsin.', button: 'Panele git', footer: 'Eduentry · Staj Değerlendirmesi',
+    },
+    fellowshipEmail: {
+      subject: 'Program başvurunu aldık', text: 'Merhaba {name}, Global Kariyer Programı başvurunu aldık. Seçtiğin alan: {track}.',
+      footer: 'Eduentry · Global Kariyer Programı',
     },
   },
   es: {
@@ -136,6 +146,10 @@ export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
       subject: 'Hemos recibido tu solicitud de prácticas', heading: 'Solicitud recibida', text: 'Hola, {name}: hemos recibido tu solicitud de prácticas para el área de {track}.',
       ready: 'Tu test está listo. Inicia sesión en Eduentry cuando quieras empezar. Puedes hacer una pausa y continuar en cualquier momento.', button: 'Ir al panel', footer: 'Eduentry · Test de prácticas',
     },
+    fellowshipEmail: {
+      subject: 'Hemos recibido tu solicitud para el programa', text: 'Hola, {name}: hemos recibido tu solicitud para el Programa profesional global. Área elegida: {track}.',
+      footer: 'Eduentry · Programa profesional global',
+    },
   },
   fr: {
     lang: 'fr', dir: 'ltr',
@@ -173,6 +187,10 @@ export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
     email: {
       subject: 'Nous avons reçu votre candidature de stage', heading: 'Candidature reçue', text: 'Bonjour {name}, nous avons bien reçu votre candidature de stage pour la filière {track}.',
       ready: 'Votre test est prêt. Connectez-vous à Eduentry quand vous voulez commencer. Vous pouvez faire une pause et reprendre à tout moment.', button: 'Aller au tableau de bord', footer: 'Eduentry · Test de stage',
+    },
+    fellowshipEmail: {
+      subject: 'Nous avons reçu votre candidature au programme', text: 'Bonjour {name}, nous avons bien reçu votre candidature au Programme professionnel mondial. Filière choisie : {track}.',
+      footer: 'Eduentry · Programme professionnel mondial',
     },
   },
   ar: {
@@ -212,6 +230,10 @@ export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
       subject: 'استلمنا طلبك للتدريب المهني', heading: 'تم استلام الطلب', text: 'مرحباً {name}، استلمنا طلبك للتدريب المهني في مسار {track}.',
       ready: 'اختبارك جاهز. سجّل الدخول إلى Eduentry عندما تكون مستعداً للبدء. يمكنك التوقف والمتابعة في أي وقت.', button: 'الانتقال إلى لوحة التحكم', footer: 'Eduentry · اختبار التدريب المهني',
     },
+    fellowshipEmail: {
+      subject: 'استلمنا طلبك للانضمام إلى البرنامج', text: 'مرحباً {name}، استلمنا طلبك للانضمام إلى البرنامج المهني العالمي. المسار الذي اخترته: {track}.',
+      footer: 'Eduentry · البرنامج المهني العالمي',
+    },
   },
   ru: {
     lang: 'ru', dir: 'ltr',
@@ -250,6 +272,10 @@ export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
       subject: 'Мы получили вашу заявку на стажировку', heading: 'Заявка получена', text: 'Здравствуйте, {name}! Мы получили вашу заявку на стажировку по направлению «{track}».',
       ready: 'Тест готов. Войдите в Eduentry, когда захотите начать. Можно сделать паузу и продолжить в любое время.', button: 'Перейти в личный кабинет', footer: 'Eduentry · Тест для стажировки',
     },
+    fellowshipEmail: {
+      subject: 'Мы получили вашу заявку на программу', text: 'Здравствуйте, {name}! Мы получили вашу заявку на Международную карьерную программу. Выбранное направление: {track}.',
+      footer: 'Eduentry · Международная карьерная программа',
+    },
   },
   zh: {
     lang: 'zh', dir: 'ltr',
@@ -287,6 +313,10 @@ export const INTERNSHIP_STRINGS: Record<AssessmentLocale, InternshipStrings> = {
     email: {
       subject: '我们已收到您的实习申请', heading: '已收到申请', text: '{name}，您好！我们已收到您申请{track}方向实习的资料。',
       ready: '测评已准备好。您可以随时登录Eduentry开始，中途也可以暂停后再继续。', button: '前往控制面板', footer: 'Eduentry · 实习测评',
+    },
+    fellowshipEmail: {
+      subject: '我们已收到您的项目申请', text: '{name}，您好！我们已收到您的全球职业实践项目申请。您选择的方向：{track}。',
+      footer: 'Eduentry · 全球职业实践项目',
     },
   },
 }

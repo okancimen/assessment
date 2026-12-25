@@ -63,7 +63,7 @@ export default function FellowshipApplyForm({ locale, t, fellowshipPath, schoolP
         const { error: signUpError } = await supabase.auth.signUp({
           email,
           password,
-          options: { data: { full_name: fullName } },
+          options: { data: { full_name: fullName, account_type: 'student' } },
         })
         if (signUpError) { setError(authErrorText(t, signUpError)); setLoading(false); return }
       } else {

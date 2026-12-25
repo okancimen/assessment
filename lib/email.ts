@@ -24,33 +24,39 @@ function esc(s: string) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
+/** Tells the admins that someone applied, or finished the test. Never throws. */
 export async function sendInternshipAdminAlertEmail(opts: {
   adminEmails: string[]
+  event: 'applied' | 'completed'
+  kind: 'school' | 'university'
   applicantName: string
   track: string
   school: string
   assessmentId: string
+  /** Under 18, so a parent has to agree. Only for new applications. */
+  needsParent?: boolean
+  /** Only for finished tests. */
+  score?: number
 }): Promise<void> {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://eduentry.com'
-  for (const email of opts.adminEmails) {
-    sendEmail(
-      email,
-      `New internship applicant: ${opts.applicantName}`,
-      `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-        <h1 style="font-size:20px;font-weight:700;margin:0 0 16px">New Internship Application</h1>
-        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-bottom:24px">
-          <tr><td style="padding:6px 0;color:#6b7280;width:120px">Name</td><td style="padding:6px 0;font-weight:600">${esc(opts.applicantName)}</td></tr>
-          <tr><td style="padding:6px 0;color:#6b7280">Track</td><td style="padding:6px 0;font-weight:600">${esc(opts.track)}</td></tr>
-          <tr><td style="padding:6px 0;color:#6b7280">School</td><td style="padding:6px 0">${esc(opts.school)}</td></tr>
-        </table>
-        <a href="${siteUrl}/admin/internship/${opts.assessmentId}"
-           style="display:block;background:#4f46e5;color:#fff;text-decoration:none;text-align:center;padding:14px;border-radius:10px;font-weight:600;font-size:14px;margin-bottom:28px">
-          View candidate profile →
-        </a>
+  const applied = opts.event === 'applied'
+  const row = (label: string, value: string) =>
+    `<tr><td style="padding:6px 0;color:#6b7280;width:120px">${label}</td><td style="padding:6px 0;font-weight:600">${esc(value)}</td></tr>`
+  const rows = [
+    row('Name', opts.applicantName),
+    row(opts.kind === 'university' ? 'University' : 'School', opts.school),
+    row('Track', opts.track),
+    ...(opts.score === undefined ? [] : [row('Score', `${opts.score} / 100`)]),
+    ...(opts.needsParent ? [row('Parent', "Under 18: a parent's agreement is needed")] : []),
+  ]
+  const html = `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
+        <h1 style="font-size:20px;font-weight:700;margin:0 0 16px">${applied ? 'New application' : 'Test finished'}</h1>
+        <table style="width:100%;border-collapse:collapse;font-size:14px;margin-bottom:24px">${rows.join('')}</table>
+        ${BTN(`${SITE}/admin/internship/${opts.assessmentId}`, 'View candidate →')}
         <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry Admin</p>
       </div>`
-    ).catch(() => {})
-  }
+  const subject = `${applied ? 'New applicant' : 'Test finished'}: ${opts.applicantName}`
+  await Promise.all(opts.adminEmails.map((to) =>
+    sendEmail(to, subject, html).catch((err) => console.error('[email] admin alert not sent', err instanceof Error ? err.message : err))))
 }
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://eduentry.com'
@@ -222,12 +228,14 @@ export async function sendGuestResumeReminderEmail(opts: {
 }
 
 export async function sendInternshipConfirmationEmail(opts: {
+  kind: 'school' | 'university'
   to: string
   name: string
   track: string
   locale: AssessmentLocale
 }): Promise<void> {
-  const m = INTERNSHIP_STRINGS[opts.locale].email
+  const strings = INTERNSHIP_STRINGS[opts.locale]
+  const m = opts.kind === 'university' ? { ...strings.email, ...strings.fellowshipEmail } : strings.email
   await sendEmail(opts.to, m.subject, testEmail(opts.locale, [
     H1(m.heading),
     P(fmt(m.text, { name: opts.name, track: opts.track })),
@@ -265,7 +273,7 @@ export async function sendParentLinkNotificationEmail(opts: {
     `${opts.studentName} has registered for the internship assessment`,
     `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
       <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Your child has registered</h1>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 24px">${opts.studentName} has created an account and started their internship assessment on Eduentry. You can view their progress and results in your dashboard.</p>
+      <p style="color:#6b7280;font-size:14px;margin:0 0 24px">${esc(opts.studentName)} has created an account and started their internship assessment on Eduentry. You can view their progress and results in your dashboard.</p>
       <a href="${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://eduentry.com'}/dashboard"
          style="display:block;background:#4f46e5;color:#fff;text-decoration:none;text-align:center;padding:14px;border-radius:10px;font-weight:600;font-size:14px">
         Go to dashboard →

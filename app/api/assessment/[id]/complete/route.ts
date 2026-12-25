@@ -5,7 +5,7 @@ import { computeResults, computeOverallScore, estimateTheta } from '@/lib/assess
 import { computeTrackFit } from '@/lib/claude/internship-questions'
 import { withOverloadRetry } from '@/lib/claude/questions'
 import { sendResultsEmail, sendInternshipAdminAlertEmail } from '@/lib/email'
-import { getReadinessTier, InternshipTrack } from '@/types'
+import { getReadinessTier, INTERNSHIP_TRACK_LABELS, InternshipTrack } from '@/types'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { getAdminEmails, isAdminEmail } from '@/lib/admin'
 import { getAssessmentStrings } from '@/lib/assessment-i18n'
@@ -196,8 +196,8 @@ Write a warm, encouraging, and professional 2-3 sentence summary appropriate for
     .update({ status: 'completed', completed_at: new Date().toISOString() }).eq('id', id)
 
   void sendInternshipAdminAlertEmail({
-    adminEmails: getAdminEmails(), applicantName: child.name, track: trackLabel,
-    school: profile?.school_name ?? 'Unknown', assessmentId: id,
+    adminEmails: getAdminEmails(), event: 'completed', kind: isUniversity ? 'university' : 'school', applicantName: child.name,
+    track: INTERNSHIP_TRACK_LABELS[track] ?? trackLabel, school: profile?.school_name ?? 'Unknown', assessmentId: id, score: overall,
   })
 
   return NextResponse.json({ result_id: result.id, tier, overall })

@@ -99,7 +99,7 @@ function RegisterForm({ locale, t, applyPath }: Props) {
       const { error: signUpError } = await supabase.auth.signUp({
         email: form.email,
         password: form.password,
-        options: { data: { full_name: form.full_name } },
+        options: { data: { full_name: form.full_name, account_type: 'student' } },
       })
       if (signUpError) throw signUpError
       sessionStorage.setItem('intern_dob', form.date_of_birth)

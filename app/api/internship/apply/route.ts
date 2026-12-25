@@ -1,8 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
-import { getInternshipSubjects, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
+import { getInternshipSubjects, INTERNSHIP_TRACK_LABELS, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
 import { FORMS } from '@/lib/internship-i18n/forms'
-import { sendInternshipConfirmationEmail, sendParentLinkNotificationEmail } from '@/lib/email'
+import { getAdminEmails } from '@/lib/admin'
+import { sendInternshipAdminAlertEmail, sendInternshipConfirmationEmail, sendParentLinkNotificationEmail } from '@/lib/email'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { readGuardian, saveGuardian } from '@/lib/guardian-server'
 import { isMissingLocaleColumn, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
@@ -184,12 +185,17 @@ export async function POST(request: NextRequest) {
     // Confirmation email (fire-and-forget)
     if (user.email) {
       sendInternshipConfirmationEmail({
+        kind: 'school',
         to: user.email,
         name: full_name,
         track: FORMS[locale].school.trackNames[primaryTrack],
         locale,
-      }).catch(() => {})
+      }).catch((err) => console.error('[internship/apply] confirmation not sent', err instanceof Error ? err.message : err))
     }
+    void sendInternshipAdminAlertEmail({
+      adminEmails: getAdminEmails(), event: 'applied', kind: 'school', applicantName: full_name, school: school_name,
+      track: INTERNSHIP_TRACK_LABELS[primaryTrack], assessmentId: assessment.id, needsParent: !!guardian,
+    })
 
     return NextResponse.json({ assessment_id: assessment.id })
   } catch (err) {

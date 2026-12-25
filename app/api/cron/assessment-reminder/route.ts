@@ -183,12 +183,17 @@ export async function GET(req: NextRequest) {
   for (const profile of newProfiles ?? []) {
     if (!profile.email) continue
 
-    const { count } = await supabase
+    // A student who applied has a record too, linked by student_user_id.
+    const { count, error: countError } = await supabase
       .from('children')
       .select('id', { count: 'exact', head: true })
-      .eq('parent_id', profile.id)
+      .or(`parent_id.eq.${profile.id},student_user_id.eq.${profile.id}`)
 
-    if (count && count > 0) continue
+    if (countError || (count ?? 0) > 0) continue
+
+    // Students register through the application forms, and this email is for parents.
+    const { data: account, error: accountError } = await supabase.auth.admin.getUserById(profile.id)
+    if (accountError || account.user?.user_metadata?.account_type === 'student') continue
 
     const name = profile.full_name?.split(' ')[0] ?? 'there'
     try {

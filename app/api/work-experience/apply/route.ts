@@ -1,9 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
+import { getAdminEmails } from '@/lib/admin'
+import { sendInternshipAdminAlertEmail, sendInternshipConfirmationEmail } from '@/lib/email'
+import { FORMS } from '@/lib/internship-i18n/forms'
 import { readGuardian, saveGuardian } from '@/lib/guardian-server'
 import { isMissingLocaleColumn, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
-import { getInternshipSubjects, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
+import { getInternshipSubjects, INTERNSHIP_TRACK_LABELS, INTERNSHIP_TRACKS, InternshipTrack } from '@/types'
 
 // The database stores the English names. Pages opened before the forms were merged may send Turkish ones.
 const YEAR_GROUPS: Record<string, string> = {
@@ -140,6 +143,17 @@ export async function POST(request: NextRequest) {
     if (checked.guardian) {
       await saveGuardian(db, { assessmentId: assessment.id, studentName: full_name, guardian: checked.guardian, locale })
     }
+
+    // Emails never hold up or undo the application.
+    if (user.email) {
+      sendInternshipConfirmationEmail({
+        kind: 'university', to: user.email, name: full_name, track: FORMS[locale].fellowship.tracks[primaryTrack], locale,
+      }).catch((err) => console.error('[work-experience/apply] confirmation not sent', err instanceof Error ? err.message : err))
+    }
+    void sendInternshipAdminAlertEmail({
+      adminEmails: getAdminEmails(), event: 'applied', kind: 'university', applicantName: full_name, school: university_name,
+      track: INTERNSHIP_TRACK_LABELS[primaryTrack], assessmentId: assessment.id, needsParent: !!checked.guardian,
+    })
 
     return NextResponse.json({ assessment_id: assessment.id })
   } catch (err) {
