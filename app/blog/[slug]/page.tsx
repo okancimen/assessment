@@ -9,6 +9,8 @@ import { notFound, redirect } from 'next/navigation'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
 import CtaLink from '@/components/ui/CtaLink'
+import MapStartBox from '@/components/tools/MapStartBox'
+import { mapBoxPlacement } from '@/lib/map-start-i18n'
 import BlogStickyCta from '@/components/blog/BlogStickyCta'
 import { BLOG_POSTS, getPostBySlug, getRelatedPosts } from '../posts'
 import { getBlogContent } from '../content'
@@ -286,6 +288,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       }
     : null
 
+  const mapBox = mapBoxPlacement(slug)
+  // Posts with the start box in the article offer the sample report at the end instead
+  const cta = mapBox ? undefined : post.cta
+
   return (
     <div className="min-h-screen bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
@@ -298,8 +304,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <PublicNav />
 
       <BlogStickyCta
-        href={post.cta?.href ?? '/academic-assessment'}
-        label={post.cta?.label ?? 'Start free assessment'}
+        href={(!mapBox && post.cta?.href) || '/academic-assessment'}
+        label={(!mapBox && post.cta?.label) || 'Start free assessment'}
         note="Free · no account needed"
       />
 
@@ -370,15 +376,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         )}
 
-        <div className="my-8 rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row items-center gap-4 justify-between not-prose">
-          <div>
-            <p className="text-white font-bold text-lg mb-1">See how your child compares internationally</p>
-            <p className="text-indigo-200 text-sm">Free adaptive assessment · no account needed · first score in ~10 min</p>
+        {mapBox !== 'inline' && (
+          <div className="my-8 rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row items-center gap-4 justify-between not-prose">
+            <div>
+              <p className="text-white font-bold text-lg mb-1">See how your child compares internationally</p>
+              <p className="text-indigo-200 text-sm">Free adaptive assessment · no account needed · first score in ~10 min</p>
+            </div>
+            <CtaLink href="/academic-assessment" label={`blog_mid_cta_${slug}`} className="shrink-0 bg-white text-indigo-600 font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors text-sm whitespace-nowrap">
+              Start free assessment →
+            </CtaLink>
           </div>
-          <CtaLink href="/academic-assessment" label={`blog_mid_cta_${slug}`} className="shrink-0 bg-white text-indigo-600 font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors text-sm whitespace-nowrap">
-            Start free assessment →
-          </CtaLink>
-        </div>
+        )}
 
         <article className="prose prose-gray max-w-none space-y-12">
           {getBlogContent(slug)}
@@ -426,13 +434,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         )}
 
         {/* CTA */}
-        <section className="text-center bg-indigo-600 rounded-2xl p-12 text-white">
-          <h2 className="text-3xl font-bold mb-4">{post.cta?.heading ?? 'See what your child\'s report looks like'}</h2>
-          <p className="text-indigo-100 mb-8">{post.cta?.body ?? 'View a sample report — standardised score, subject breakdown and personalised recommendations. No account needed.'}</p>
-          <CtaLink href={post.cta?.href ?? '/sample-report'} label={`blog_cta_${slug}`} className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-indigo-50 transition-colors text-lg">
-            {post.cta?.label ?? 'See a sample report'}
-          </CtaLink>
-        </section>
+        {mapBox === 'end' ? <MapStartBox /> : (
+          <section className="text-center bg-indigo-600 rounded-2xl p-12 text-white">
+            <h2 className="text-3xl font-bold mb-4">{cta?.heading ?? 'See what your child\'s report looks like'}</h2>
+            <p className="text-indigo-100 mb-8">{cta?.body ?? 'View a sample report — standardised score, subject breakdown and personalised recommendations. No account needed.'}</p>
+            <CtaLink href={cta?.href ?? '/sample-report'} label={`blog_cta_${slug}`} className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-indigo-50 transition-colors text-lg">
+              {cta?.label ?? 'See a sample report'}
+            </CtaLink>
+          </section>
+        )}
       </main>
 
       <PublicFooter />

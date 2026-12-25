@@ -3,6 +3,8 @@ import { localePostLanguages } from '@/lib/blog-alternates'
 import { brandedTitle, metaDescription } from '@/lib/seo'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
+import MapStartBox from '@/components/tools/MapStartBox'
+import { mapBoxPlacement } from '@/lib/map-start-i18n'
 import BlogLocaleLinks from '@/components/blog/BlogLocaleLinks'
 import BlogStickyCta from '@/components/blog/BlogStickyCta'
 import { AUTHOR_SCHEMA, AuthorBox, AuthorName } from '@/components/blog/Author'
@@ -118,9 +120,11 @@ export default async function ZHBlogPostPage({ params }: { params: Promise<{ slu
 
   const related = getRelatedFromPosts(BLOG_POSTS_ZH, post, 5)
 
+  const mapBox = mapBoxPlacement(post.contentSlug)
+
   return (
-    <main lang="zh" className="max-w-3xl mx-auto px-6 py-16">
-      <BlogStickyCta href={post.cta?.href ?? '/zh/xueshu-pinggu'} label={post.cta?.label ?? '开始免费评估'} note="免费 · 无需账户" />
+    <main lang="zh" className="w-full max-w-3xl mx-auto px-6 py-16">
+      <BlogStickyCta href={(!mapBox && post.cta?.href) || '/zh/xueshu-pinggu'} label={(!mapBox && post.cta?.label) || '开始免费评估'} note="免费 · 无需账户" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
@@ -193,7 +197,8 @@ export default async function ZHBlogPostPage({ params }: { params: Promise<{ slu
       </section>
 
       {/* CTA */}
-      {post.cta && (
+      {mapBox === 'end' && <MapStartBox locale="zh" />}
+      {!mapBox && post.cta && (
         <div className="mt-10 bg-[#eef2ff] border border-[#c7d2fe] rounded-3xl p-8">
           <h3 className="font-bold text-[#1d1d1f] text-lg mb-2">{post.cta.heading}</h3>
           <p className="text-sm text-[#636366] leading-relaxed mb-5">{post.cta.body}</p>

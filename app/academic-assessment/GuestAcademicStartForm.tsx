@@ -226,7 +226,7 @@ export default function GuestAcademicStartForm({ locale = 'en' }: { locale?: str
           max={17}
           placeholder={s.agePlaceholder}
           toolparamdescription="The child's age in years (6 to 17)"
-          className="w-20 flex-shrink-0 px-4 py-3 rounded-xl border border-[#d2d2d7] focus:outline-none focus:ring-2 focus:ring-[#4F46E5] text-[#1d1d1f] placeholder-[#6e6e73] text-sm bg-white"
+          className="w-24 flex-shrink-0 px-4 py-3 rounded-xl border border-[#d2d2d7] focus:outline-none focus:ring-2 focus:ring-[#4F46E5] text-[#1d1d1f] placeholder-[#6e6e73] text-sm bg-white"
         />
       </div>
       {error && <p className="text-xs text-red-500 text-center">{error}</p>}
@@ -237,7 +237,7 @@ export default function GuestAcademicStartForm({ locale = 'en' }: { locale?: str
       >
         {loading ? s.loadingLabel : s.submitLabel}
       </button>
-      <p className="text-xs text-[#6e6e73]">{s.disclaimer}</p>
+      <p className="text-xs text-[#6e6e73] text-center">{s.disclaimer}</p>
       {s.englishVersion && (
         <Link href="/academic-assessment" className="text-xs text-[#4F46E5] hover:underline">{s.englishVersion}</Link>
       )}

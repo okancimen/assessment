@@ -3,6 +3,8 @@ import { localePostLanguages } from '@/lib/blog-alternates'
 import { brandedTitle, metaDescription } from '@/lib/seo'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
+import MapStartBox from '@/components/tools/MapStartBox'
+import { mapBoxPlacement } from '@/lib/map-start-i18n'
 import BlogLocaleLinks from '@/components/blog/BlogLocaleLinks'
 import BlogStickyCta from '@/components/blog/BlogStickyCta'
 import { AUTHOR_SCHEMA, AuthorBox, AuthorName } from '@/components/blog/Author'
@@ -118,9 +120,11 @@ export default async function TRBlogPostPage({ params }: { params: Promise<{ slu
 
   const related = getRelatedFromPosts(BLOG_POSTS_TR, post, 5)
 
+  const mapBox = mapBoxPlacement(post.contentSlug)
+
   return (
-    <main lang="tr" className="max-w-3xl mx-auto px-6 py-16">
-      <BlogStickyCta href={post.cta?.href ?? '/tr/akademik-degerlendirme'} label={post.cta?.label ?? 'Ücretsiz değerlendirmeyi başlat'} note="Ücretsiz · hesap gerekmez" />
+    <main lang="tr" className="w-full max-w-3xl mx-auto px-6 py-16">
+      <BlogStickyCta href={(!mapBox && post.cta?.href) || '/tr/akademik-degerlendirme'} label={(!mapBox && post.cta?.label) || 'Ücretsiz değerlendirmeyi başlat'} note="Ücretsiz · hesap gerekmez" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
@@ -165,15 +169,17 @@ export default async function TRBlogPostPage({ params }: { params: Promise<{ slu
         </div>
       )}
 
-      <div className="my-8 rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row items-center gap-4 justify-between not-prose">
-        <div>
-          <p className="text-white font-bold text-lg mb-1">Çocuğunuzun uluslararası standartlarda nerede olduğunu görün</p>
-          <p className="text-indigo-200 text-sm">Ücretsiz adaptif değerlendirme · hesap gerekmez · ~10 dakika</p>
+      {mapBox !== 'inline' && (
+        <div className="my-8 rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row items-center gap-4 justify-between not-prose">
+          <div>
+            <p className="text-white font-bold text-lg mb-1">Çocuğunuzun uluslararası standartlarda nerede olduğunu görün</p>
+            <p className="text-indigo-200 text-sm">Ücretsiz adaptif değerlendirme · hesap gerekmez · ~10 dakika</p>
+          </div>
+          <CtaLink href="/tr/akademik-degerlendirme" label={`tr_blog_mid_cta_${slug}`} className="shrink-0 bg-white text-indigo-600 font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors text-sm whitespace-nowrap">
+            Ücretsiz değerlendirmeyi başlat →
+          </CtaLink>
         </div>
-        <CtaLink href="/tr/akademik-degerlendirme" label={`tr_blog_mid_cta_${slug}`} className="shrink-0 bg-white text-indigo-600 font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors text-sm whitespace-nowrap">
-          Ücretsiz değerlendirmeyi başlat →
-        </CtaLink>
-      </div>
+      )}
 
       <article className="prose prose-gray max-w-none space-y-12">
         {getTurkishBlogContent(slug, post.contentSlug)}
@@ -204,17 +210,20 @@ export default async function TRBlogPostPage({ params }: { params: Promise<{ slu
 
       <RelatedPostsGrid posts={related} basePath="/tr/blog" heading="İlgili yazılar" />
 
-      <section className="mt-16 mb-8 bg-[#4F46E5] rounded-2xl p-12 text-white text-center">
-        <h2 className="text-3xl font-bold mb-4">{post.cta?.heading ?? 'Staj hazırlığını keşfet'}</h2>
-        <p className="text-indigo-100 mb-8">{post.cta?.body ?? '14 yaş üstü lise öğrencileri için ücretsiz uyarlanabilir değerlendirme.'}</p>
-        <CtaLink
-          href={post.cta?.href ?? 'https://eduentry.ai/tr'}
-          label="locale_cta_tr"
-          className="inline-block bg-white text-[#4F46E5] px-8 py-4 rounded-xl font-semibold hover:bg-[#eef2ff] transition-colors text-lg"
-        >
-          {post.cta?.label ?? 'Ücretsiz değerlendirmeyi başlat'}
-        </CtaLink>
-      </section>
+      {mapBox === 'end' && <div className="mt-16 mb-8"><MapStartBox locale="tr" /></div>}
+      {!mapBox && (
+        <section className="mt-16 mb-8 bg-[#4F46E5] rounded-2xl p-12 text-white text-center">
+          <h2 className="text-3xl font-bold mb-4">{post.cta?.heading ?? 'Staj hazırlığını keşfet'}</h2>
+          <p className="text-indigo-100 mb-8">{post.cta?.body ?? '14 yaş üstü lise öğrencileri için ücretsiz uyarlanabilir değerlendirme.'}</p>
+          <CtaLink
+            href={post.cta?.href ?? 'https://eduentry.ai/tr'}
+            label="locale_cta_tr"
+            className="inline-block bg-white text-[#4F46E5] px-8 py-4 rounded-xl font-semibold hover:bg-[#eef2ff] transition-colors text-lg"
+          >
+            {post.cta?.label ?? 'Ücretsiz değerlendirmeyi başlat'}
+          </CtaLink>
+        </section>
+      )}
     </main>
   )
 }

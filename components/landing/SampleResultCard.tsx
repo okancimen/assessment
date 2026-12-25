@@ -9,11 +9,10 @@ interface SampleResultCardProps {
   locale?: AssessmentLocale
   label: string
   person: string
-  poweredBy: string
 }
 
 /** Dark sample card on the home pages. Shows the same scores as the bell curve beside it. */
-export default function SampleResultCard({ locale = 'en', label, person, poweredBy }: SampleResultCardProps) {
+export default function SampleResultCard({ locale = 'en', label, person }: SampleResultCardProps) {
   const t = getAssessmentStrings(locale)
   return (
     <div data-sample-card className="bg-[#1d1d1f] rounded-3xl border border-[#424245] p-5 w-full">
@@ -30,7 +29,6 @@ export default function SampleResultCard({ locale = 'en', label, person, powered
           <ScoreRow key={subject} n={i + 1} label={t.subjectsShort[subject]} score={SAMPLE_SCORES[subject]} dark />
         ))}
       </div>
-      <p className="mt-4 pt-4 border-t border-[#424245] text-xs text-[#a1a1a7]">{poweredBy}</p>
     </div>
   )
 }

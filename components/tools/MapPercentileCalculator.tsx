@@ -1,7 +1,6 @@
 'use client'
 
 import { useState } from 'react'
-import Link from 'next/link'
 import {
   MAP_NORMS,
   MAP_SEASONS,
@@ -17,7 +16,7 @@ import {
   type MapSeason,
   type MapSubject,
 } from '@/lib/nwea-rit-data'
-import { trackEvent } from '@/lib/analytics'
+import MapStartBox from './MapStartBox'
 
 const REFERENCE_PERCENTILES: MapPercentile[] = [50, 75, 90, 95, 99]
 const FIELD =
@@ -133,20 +132,14 @@ export default function MapPercentileCalculator() {
         </div>
       )}
 
-      {band && (
-        <div className="rounded-2xl bg-indigo-600 p-5 flex flex-col sm:flex-row items-center gap-4 justify-between">
-          <div>
-            <p className="text-white font-bold text-sm mb-0.5">Now find out what your child actually needs to work on</p>
-            <p className="text-indigo-200 text-xs leading-relaxed">Free adaptive assessment · English, Maths, Verbal &amp; Non-Verbal Reasoning</p>
-          </div>
-          <Link
-            href="/academic-assessment"
-            onClick={() => trackEvent('cta_click', { label: 'map_calculator_result' })}
-            className="shrink-0 bg-white text-indigo-600 font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors whitespace-nowrap"
-          >
-            Start free assessment →
-          </Link>
-        </div>
+      {percentile !== null && (
+        <MapStartBox
+          title={
+            percentile < 50 ? 'Below the grade average. Find out which topics to work on.'
+              : percentile < 90 ? 'Above the grade average. Find out what could lift it further.'
+                : 'A very high score. See if reasoning is as strong.'
+          }
+        />
       )}
 
       <p className="text-[11px] text-[#6e6e73] leading-relaxed">

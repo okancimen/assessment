@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
+import MapStartBox from '@/components/tools/MapStartBox'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { MapGrowthTable, MapNormsBySeason, MapNormsSource, MapScoreTable } from '@/components/tools/MapNormsTables'
 import { mathRit, ordinal, percentileOf, readingRit } from '@/lib/nwea-rit-data'
@@ -4556,6 +4557,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">MAP Reading percentile chart by grade</h2>
         <MapNormsBySeason subject="reading" />
       </section>
+
+      <MapStartBox />
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Is one score good in every grade?</h2>

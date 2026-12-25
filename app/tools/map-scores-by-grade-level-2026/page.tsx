@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
-import CtaLink from '@/components/ui/CtaLink'
+import MapStartBox from '@/components/tools/MapStartBox'
 import { AuthorByline } from '@/components/blog/Author'
 import { MapNormsBySeason } from '@/components/tools/MapNormsTables'
 import { MAP_NORMS, gradeLabel, mathRit, readingRit, ritAt, type MapSubject } from '@/lib/nwea-rit-data'
@@ -236,29 +236,14 @@ export default function MapGradeLevelPage() {
           <MapNormsBySeason subject="reading" />
         </section>
 
+        <div className="mb-10"><MapStartBox /></div>
+
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-gray-900 mb-2">MAP Language Usage scores by grade level</h2>
           <p className="text-sm text-gray-500 mb-4">Grade 2 to Grade 11. The chart shows fall; the tables cover all three seasons.</p>
           <MapRITChart rows={chartRows('language')} subject="Language Usage" />
           <MapNormsBySeason subject="language" />
         </section>
-
-        {/* Assessment CTA */}
-        <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row items-center gap-4 justify-between mb-10">
-          <div>
-            <p className="text-white font-bold text-lg mb-1">MAP shows where your child stands — this shows why</p>
-            <p className="text-indigo-200 text-sm leading-relaxed">
-              Adaptive assessment across English, Maths, Verbal & Non-Verbal Reasoning. Free, no account needed, first score in ~10 min.
-            </p>
-          </div>
-          <CtaLink
-            href="/academic-assessment"
-            label="map_grade_table_cta"
-            className="shrink-0 bg-white text-indigo-600 font-semibold px-6 py-3 rounded-xl hover:bg-indigo-50 transition-colors text-sm whitespace-nowrap"
-          >
-            Start free assessment →
-          </CtaLink>
-        </div>
 
         {/* How to use the table */}
         <section className="mb-10">

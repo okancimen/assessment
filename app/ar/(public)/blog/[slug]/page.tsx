@@ -3,6 +3,8 @@ import { localePostLanguages } from '@/lib/blog-alternates'
 import { brandedTitle, metaDescription } from '@/lib/seo'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
+import MapStartBox from '@/components/tools/MapStartBox'
+import { mapBoxPlacement } from '@/lib/map-start-i18n'
 import BlogLocaleLinks from '@/components/blog/BlogLocaleLinks'
 import BlogStickyCta from '@/components/blog/BlogStickyCta'
 import { AUTHOR_SCHEMA, AuthorBox, AuthorName } from '@/components/blog/Author'
@@ -118,9 +120,11 @@ export default async function ARBlogPostPage({ params }: { params: Promise<{ slu
 
   const related = getRelatedFromPosts(BLOG_POSTS_AR, post, 5)
 
+  const mapBox = mapBoxPlacement(post.contentSlug)
+
   return (
-    <main lang="ar" dir="rtl" className="max-w-3xl mx-auto px-6 py-16">
-      <BlogStickyCta href={post.cta?.href ?? '/ar/taqyim-acadimi'} label={post.cta?.label ?? 'ابدأ التقييم المجاني'} note="مجاني · لا حاجة لحساب" />
+    <main lang="ar" dir="rtl" className="w-full max-w-3xl mx-auto px-6 py-16">
+      <BlogStickyCta href={(!mapBox && post.cta?.href) || '/ar/taqyim-acadimi'} label={(!mapBox && post.cta?.label) || 'ابدأ التقييم المجاني'} note="مجاني · لا حاجة لحساب" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
@@ -194,17 +198,20 @@ export default async function ARBlogPostPage({ params }: { params: Promise<{ slu
 
       <RelatedPostsGrid posts={related} basePath="/ar/blog" heading="مقالات ذات صلة" rtl />
 
-      <section className="mt-16 mb-8 bg-[#4F46E5] rounded-2xl p-12 text-white text-center">
-        <h2 className="text-3xl font-bold mb-4">{post.cta?.heading ?? 'اكتشف مستوى استعدادك'}</h2>
-        <p className="text-indigo-100 mb-8">{post.cta?.body ?? 'تقييم تكيفي مجاني لطلاب الثانوية فوق 14 عاماً.'}</p>
-        <CtaLink
-          href={post.cta?.href ?? 'https://eduentry.ai/ar'}
-          label="locale_cta_ar"
-          className="inline-block bg-white text-[#4F46E5] px-8 py-4 rounded-xl font-semibold hover:bg-[#eef2ff] transition-colors text-lg"
-        >
-          {post.cta?.label ?? 'ابدأ التقييم المجاني'}
-        </CtaLink>
-      </section>
+      {mapBox === 'end' && <div className="mt-16 mb-8"><MapStartBox locale="ar" /></div>}
+      {!mapBox && (
+        <section className="mt-16 mb-8 bg-[#4F46E5] rounded-2xl p-12 text-white text-center">
+          <h2 className="text-3xl font-bold mb-4">{post.cta?.heading ?? 'اكتشف مستوى استعدادك'}</h2>
+          <p className="text-indigo-100 mb-8">{post.cta?.body ?? 'تقييم تكيفي مجاني لطلاب الثانوية فوق 14 عاماً.'}</p>
+          <CtaLink
+            href={post.cta?.href ?? 'https://eduentry.ai/ar'}
+            label="locale_cta_ar"
+            className="inline-block bg-white text-[#4F46E5] px-8 py-4 rounded-xl font-semibold hover:bg-[#eef2ff] transition-colors text-lg"
+          >
+            {post.cta?.label ?? 'ابدأ التقييم المجاني'}
+          </CtaLink>
+        </section>
+      )}
     </main>
   )
 }

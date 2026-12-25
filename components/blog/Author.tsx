@@ -1,12 +1,12 @@
 // Özlem Çimen writes the blog; one definition for the byline, the author box and the structured data
-const PROFILE_URL = 'https://eduentry.com/about#ozlem-cimen'
+export const AUTHOR_PROFILE_URL = 'https://eduentry.com/about#ozlem-cimen'
 
 export const AUTHOR_SCHEMA = {
   '@type': 'Person',
   '@id': 'https://eduentry.com/about#ozlem-cimen',
   name: 'Özlem Çimen',
   jobTitle: 'International Education Consultant',
-  url: PROFILE_URL,
+  url: AUTHOR_PROFILE_URL,
   image: {
     '@type': 'ImageObject',
     url: 'https://eduentry.com/authors/ozlem-cimen-600.jpg',
@@ -31,7 +31,7 @@ export const AUTHOR_SCHEMA = {
 
 type Locale = 'en' | 'tr' | 'es' | 'fr' | 'ar' | 'ru' | 'zh'
 
-const TEXT: Record<Locale, { label: string; role: string; bio: string; more: string }> = {
+export const AUTHOR_TEXT: Record<Locale, { label: string; role: string; bio: string; more: string }> = {
   en: {
     label: 'Author',
     role: 'International Education Consultant',
@@ -78,7 +78,7 @@ const TEXT: Record<Locale, { label: string; role: string; bio: string; more: str
 
 export function AuthorName() {
   return (
-    <a href={PROFILE_URL} rel="author" className="hover:text-gray-900 transition-colors">Özlem Çimen</a>
+    <a href={AUTHOR_PROFILE_URL} rel="author" className="hover:text-gray-900 transition-colors">Özlem Çimen</a>
   )
 }
 
@@ -90,9 +90,9 @@ export function AuthorByline() {
         <source srcSet="/authors/ozlem-cimen-160.webp" type="image/webp" />
         <img src="/authors/ozlem-cimen-160.jpg" alt="Özlem Çimen" width={24} height={24} className="w-6 h-6 rounded-full object-cover object-top" />
       </picture>
-      <span>
+        <span>
         Written by{' '}
-        <a href={PROFILE_URL} rel="author" className="font-semibold text-gray-700 hover:text-indigo-700">Özlem Çimen</a>
+        <a href={AUTHOR_PROFILE_URL} rel="author" className="font-semibold text-gray-700 hover:text-indigo-700">Özlem Çimen</a>
         <span className="text-gray-400 mx-1">·</span>
         International Education Consultant
       </span>
@@ -100,30 +100,36 @@ export function AuthorByline() {
   )
 }
 
+export function AuthorPhoto() {
+  return (
+    <picture className="flex-shrink-0">
+      <source srcSet="/authors/ozlem-cimen-160.webp" type="image/webp" />
+      <img
+        src="/authors/ozlem-cimen-160.jpg"
+        alt="Özlem Çimen"
+        width={64}
+        height={64}
+        loading="lazy"
+        decoding="async"
+        className="w-16 h-16 rounded-full object-cover object-top"
+      />
+    </picture>
+  )
+}
+
 export function AuthorBox({ locale }: { locale: Locale }) {
-  const t = TEXT[locale]
+  const t = AUTHOR_TEXT[locale]
   return (
     <aside className="mt-12 flex gap-4 items-start border border-gray-100 rounded-2xl p-6 bg-gray-50/50" dir={locale === 'ar' ? 'rtl' : undefined}>
-      <picture className="flex-shrink-0">
-        <source srcSet="/authors/ozlem-cimen-160.webp" type="image/webp" />
-        <img
-          src="/authors/ozlem-cimen-160.jpg"
-          alt="Özlem Çimen"
-          width={64}
-          height={64}
-          loading="lazy"
-          decoding="async"
-          className="w-16 h-16 rounded-full object-cover object-top"
-        />
-      </picture>
+      <AuthorPhoto />
       <div>
         <p className="text-xs font-semibold text-gray-500 uppercase tracking-wider">{t.label}</p>
         <p className="font-bold text-gray-900 mt-0.5">
-          <a href={PROFILE_URL} rel="author" className="hover:text-indigo-700">Özlem Çimen</a>
+          <a href={AUTHOR_PROFILE_URL} rel="author" className="hover:text-indigo-700">Özlem Çimen</a>
           <span className="font-normal text-sm text-gray-600"> · {t.role}</span>
         </p>
         <p className="text-sm text-gray-600 leading-relaxed mt-2">{t.bio}</p>
-        <a href={PROFILE_URL} rel="author" className="inline-block text-sm font-semibold text-indigo-600 hover:underline mt-2">{t.more}</a>
+        <a href={AUTHOR_PROFILE_URL} rel="author" className="inline-block text-sm font-semibold text-indigo-600 hover:underline mt-2">{t.more}</a>
       </div>
     </aside>
   )

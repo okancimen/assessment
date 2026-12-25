@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { localizedBlogContent } from './localized-content'
+import MapStartBox from '@/components/tools/MapStartBox'
 import { TR_GUIDES } from './content-tr-guides'
 import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit, readingRit } from '@/lib/nwea-rit-data'
 import { PISA_2025_OECD_AVERAGE, pisaRank, pisaSortedBy } from '@/lib/pisa-2025-data'
@@ -5667,6 +5668,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <p className="text-sm text-gray-500">Kaynak: <a href={MAP_NORMS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="hover:underline">NWEA 2025 MAP Growth normları</a>.</p>
       </section>
 
+      <MapStartBox locale="tr" />
+
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Yüzdelik ile RIT: Fark Nedir?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
@@ -5698,19 +5701,6 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Bu tipik normlardan daha fazla büyüyen bir çocuk — ortalama 7 iken Matematikte 12 RIT puan kazanan — hızlandırılmış büyüme göstermektedir. Normal 7 iken yılda yalnızca 2 RIT puan kazanan bir çocuk, mutlak puanı sınıf düzeyi ortalamasının üzerinde olsa bile o deste ek destek ihtiyacı içinde olabilir.
         </p>
       </section>
-
-      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row sm:items-center gap-4">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun dünya genelindeki konumunu merak ediyor musunuz?</p>
-          <p className="text-sm text-gray-600">Uyarlanabilir değerlendirmemiz, çocuğunuzu MAP, PISA ve GCSE ile aynı titiz standarda göre uluslararası akranlarıyla kıyaslar — bir saatten kısa sürede.</p>
-        </div>
-        <a
-          href="/tr/cocugunuzun-potansiyeli"
-          className="shrink-0 inline-block bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors text-center"
-        >
-          Çocuğunuzun potansiyelini görün →
-        </a>
-      </div>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Yüksek MAP Puanları ve Üstün Yetenekli Tanımlama</h2>

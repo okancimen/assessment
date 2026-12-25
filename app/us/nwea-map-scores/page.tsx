@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
+import MapStartBox from '@/components/tools/MapStartBox'
 import PublicFooter from '@/components/layout/PublicFooter'
 import { MapNormsBySeason } from '@/components/tools/MapNormsTables'
 import { mathRit, readingRit } from '@/lib/nwea-rit-data'
@@ -99,6 +100,8 @@ export default function NweaMapScoresPage() {
           <MapNormsBySeason subject="reading" grades={GRADES_K_TO_8} percentiles={[50, 90, 95, 99]} />
         </section>
 
+        <MapStartBox />
+
         {/* MAP calculators */}
         <section className="space-y-4">
           <h2 className="text-2xl font-bold text-gray-900">MAP score calculators and tools</h2>
@@ -178,17 +181,6 @@ export default function NweaMapScoresPage() {
           </div>
         </section>
 
-        {/* CTA */}
-        <section className="bg-emerald-600 rounded-3xl p-10 text-center text-white">
-          <h2 className="text-2xl font-bold mb-3">See your child&rsquo;s reasoning score</h2>
-          <p className="text-emerald-100 mb-6 text-sm leading-relaxed max-w-md mx-auto">
-            Eduentry&rsquo;s free adaptive test measures verbal and non-verbal reasoning — the same abilities
-            tested in CogAT — and gives an instant standardised score and percentile. Free, no subscription.
-          </p>
-          <Link href="/academic-assessment" className="inline-block bg-white text-emerald-600 px-8 py-4 rounded-xl font-semibold hover:bg-emerald-50 transition-colors">
-            Start free assessment →
-          </Link>
-        </section>
       </main>
       <PublicFooter />
     </div>

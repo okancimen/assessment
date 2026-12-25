@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Bullet, Callout, Check, Cross } from './blog-components'
 import { localizedBlogContent } from './localized-content'
+import MapStartBox from '@/components/tools/MapStartBox'
 import { MAP_NORMS_SOURCE, fallAverageAnd75thCells, mathRit } from '@/lib/nwea-rit-data'
 
 export const ES_CONTENT: Record<string, React.ReactNode> = {
@@ -2082,6 +2083,8 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
         <p className="text-sm text-gray-500">Fuente: <a href={MAP_NORMS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="hover:underline">NWEA 2025 MAP Growth norms</a>.</p>
       </section>
 
+      <MapStartBox locale="es" />
+
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Percentil vs. RIT: ¿cuál es la diferencia?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
@@ -2116,19 +2119,6 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Un niño que crece más que estas normas típicas — que gana 12 puntos RIT en Matemáticas cuando la media es 7 — muestra un crecimiento acelerado. Un niño que solo gana 2 puntos en un año en que 7 es lo típico puede necesitar apoyo adicional en esa materia, aunque su puntuación absoluta aún esté por encima de la media del nivel escolar.
         </p>
       </section>
-
-      <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row sm:items-center gap-4">
-        <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">¿Quieres saber cómo se sitúa tu hijo a nivel mundial?</p>
-          <p className="text-sm text-gray-600">Nuestra evaluación adaptativa compara a tu hijo con sus pares internacionales — con los mismos estándares rigurosos que MAP, PISA y GCSE — en menos de una hora.</p>
-        </div>
-        <a
-          href="/es/potencial-de-tu-hijo"
-          className="shrink-0 inline-block bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors text-center"
-        >
-          Ver el potencial de tu hijo →
-        </a>
-      </div>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Puntuaciones MAP altas e identificación de altas capacidades</h2>

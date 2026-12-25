@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import MapStartBox from '@/components/tools/MapStartBox'
 import { Bullet, Callout, Check } from './blog-components'
 import { MapNormsSource, MapNormsTable } from '@/components/tools/MapNormsTables'
 import { mathRit, ordinal, percentileOf } from '@/lib/nwea-rit-data'
@@ -207,6 +208,8 @@ export const UK_CONTENT_US_GIFTED: Record<string, React.ReactNode> = {
           RIT 237 is at the {ordinal(percentileOf('math', 5, 237))}.
         </p>
       </section>
+
+      <MapStartBox />
 
       <section className="mt-8">
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What MAP Score Qualifies for Gifted Programs?</h2>
