@@ -147,8 +147,8 @@ const SUBJECTS = [
     id: 'maths',
     name: 'Mathematics',
     url: 'https://eduentry.com/subjects/maths',
-    description: 'Number, algebra, geometry, fractions and data handling benchmarked to PISA numeracy.',
-    relevance: 'Core UK 11+ and grammar school subject. PISA-benchmarked, covers all National Curriculum strands for ages 6–17.',
+    description: 'Number, algebra, geometry, fractions and data handling.',
+    relevance: 'Core UK 11+ and grammar school subject. Covers all National Curriculum strands for ages 6–17.',
   },
   {
     id: 'verbal-reasoning',
@@ -190,7 +190,7 @@ async function callTool(name: string, args: Record<string, unknown>): Promise<st
       else if (score < 120) band = 'Above Average'
       else band = 'Exceptional'
 
-      const base = `Score: ${score}\nBand: ${band}\nPercentile: approximately ${percentile}th\n\nEduentry scores use a standardised scale (mean 100, SD 15).`
+      const base = `Score: ${score}\nBand: ${band}\nPercentile: approximately ${percentile}th\n\nEduentry scores are estimates on a scale with mean 100 and SD 15. They are not based on a national sample and are not interchangeable with official 11+ or CAT4 scores.`
 
       if (!isEN) return base
 

@@ -180,7 +180,7 @@ export default async function ARBlogPostPage({ params }: { params: Promise<{ slu
         <div className="space-y-4">
           {[
             { href: 'https://eduentry.ai/ar', title: 'تقييم الاستعداد للتدريب', desc: 'اختبار تكيفي مجاني من 34 سؤالاً لطلاب الثانوية فوق 14 عاماً. تقرير شخصي ورؤى مهنية بالذكاء الاصطناعي.' },
-            { href: '/ar/manhajiyya', title: 'منهجية التقييم لدينا', desc: 'تقييم IRT تكيفي على نفس المقياس ذي المتوسط 100 المستخدم في CAT4.' },
+            { href: '/ar/manhajiyya', title: 'منهجية التقييم لدينا', desc: 'كيف تعمل الأسئلة التكيفية والدرجات، وما الذي لا تستطيع الدرجات قوله.' },
             { href: '/ar', title: 'التقييم الأكاديمي', desc: 'من الرياضيات إلى الإنجليزية، من الاستدلال اللفظي إلى غير اللفظي — اختبار تكيفي مجاني للأعمار 6-17.' },
           ].map((link) => (
             <a key={link.href} href={link.href} className="flex items-start gap-3 group">

@@ -8,21 +8,19 @@ const REGISTER_URL = '/tr/akademik-degerlendirme'
 export const metadata: Metadata = {
   title: { absolute: 'Çocuğumun Bilişsel Durumu: Ücretsiz Test | Eduentry' },
   description:
-    'Çocuğunuzun bilişsel durumunu bir saat içinde öğrenin. PISA, SAT ve GCSE standartlarıyla akranlarına göre konumunu gösteren ücretsiz değerlendirme.',
+    'Çocuğunuzun Türkçe, matematik ve akıl yürütme alanlarındaki durumunu ücretsiz uyarlanabilir testle görün. 60 soru, yaklaşık 30–45 dakika, tahminî puanlar.',
   keywords: [
     'çocuğumun bilişsel durumu nedir',
     'çocuğun akranlar arasındaki akademik konumu',
     'çocuk bilişsel durum testi',
     'çocuk bilişsel değerlendirme',
     'ücretsiz çocuk testi',
-    'PISA değerlendirme çocuk',
     'çocuk potansiyeli testi',
     'bilişsel yetenek testi ücretsiz',
     'çocuk akademik değerlendirme',
     'sözel akıl yürütme testi çocuk',
     'adaptif test çocuk',
     'çocuk IQ testi ücretsiz',
-    'uluslararası norm kıyaslama',
     'çocuk karnesi not analizi',
   ],
   alternates: {
@@ -35,14 +33,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/tr/cocugunuzun-potansiyeli`,
     siteName: 'Eduentry',
     title: 'Çocuğumun Bilişsel Durumu Nedir? — Ücretsiz Akademik Değerlendirme',
-    description: 'Çocuğunuzun gerçek bilişsel durumunu bir saat içinde öğrenin. PISA, SAT ve GCSE standartlarına göre akranlarıyla karşılaştırmalı ücretsiz değerlendirme.',
+    description: 'Çocuğunuzun Türkçe, matematik ve akıl yürütme alanlarındaki durumunu ücretsiz uyarlanabilir testle görün. 60 soru, yaklaşık 30–45 dakika, tahminî puanlar.',
     locale: 'tr_TR',
     images: [{ url: `${BASE_URL}/tr/opengraph-image`, width: 1200, height: 630, alt: 'Çocuğunuzun Bilişsel Değerlendirmesi — Eduentry' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Çocuğumun Bilişsel Durumu Nedir? — Ücretsiz Akademik Değerlendirme',
-    description: 'Çocuğunuzun gerçek bilişsel durumunu bir saat içinde öğrenin. PISA, SAT ve GCSE standartlarına göre akranlarıyla karşılaştırmalı ücretsiz değerlendirme.',
+    description: 'Çocuğunuzun Türkçe, matematik ve akıl yürütme alanlarındaki durumunu ücretsiz uyarlanabilir testle görün. 60 soru, yaklaşık 30–45 dakika, tahminî puanlar.',
     images: [`${BASE_URL}/tr/opengraph-image`],
   },
 }
@@ -73,34 +71,34 @@ const DOMAINS = [
 const SCIENCE_POINTS = [
   {
     title: 'Bilgisayar Uyarlanabilir Testi (CAT)',
-    desc: 'Her soru, önceki yanıta göre gerçek zamanlı olarak seçilir. Doğru yanıt → daha zor soru. Yanlış yanıt → yeniden kalibrasyon. Sistem, 25–35 soruda çocuğunuzun gerçek yetenek düzeyini yüksek hassasiyetle belirler.',
+    desc: 'Her sorunun zorluğu önceki yanıtlara göre belirlenir. Doğru yanıt daha zor, yanlış yanıt daha kolay bir soru getirir. Her dersten 15 soru sorulur.',
   },
   {
     title: '2 Parametreli Lojistik IRT Modeli (2PL)',
-    desc: '2PL Madde Tepki Teorisi ve Fisher Bilgisi kullanarak her soru kalibre edilir, bilinen güven aralığıyla bir yetenek tahmini (theta) üretir. Sonuçlar ham puan değil — istatistiksel olarak güvenilir yetenek ölçümüdür.',
+    desc: 'Puan, yanıtlardan ve soruların zorluğundan Madde Tepki Teorisi (2PL) ile hesaplanır. Bu yüzden yalnızca doğru sayısına bakmaktan daha fazlasını gösterir. Yine de kesin bir ölçüm değil, bir tahmindir.',
   },
   {
     title: 'Küresel Standart Ölçek',
-    desc: 'Ortalama = 100, SS = 15 standart ölçek. UK 11+/GCSE, ABD Sınıf Beklentileri, PISA Seviyeleri ve IB Program Hazırlığı ile hizalanmış uluslararası normlara göre kıyaslanır.',
+    desc: 'Ortalaması 100, standart sapması 15 olan bir ölçek. Puanlar tahminîdir; ulusal veya uluslararası bir öğrenci örneklemine dayanmaz ve resmî sınav sonuçlarıyla değiştirilemez.',
   },
 ]
 
 const FAQS = [
   {
     q: 'Çocuğumun bilişsel durum değerlendirmesi ne gösteriyor?',
-    a: 'Değerlendirme, çocuğunuzun üç bağımsız bilişsel alandaki mevcut konumunu ortaya koyar: sözel akıl yürütme (dil kavrama ve analoji), sayısal muhakeme (örüntü tanıma ve matematiksel mantık) ve görsel-uzamsal düşünme (şekil analizi ve 3D ilişkiler). Her alan için uluslararası yaş normuna göre ayrı bir yüzdelik dilim skoru üretilir — bir şeyi "zayıflık" olarak etiketlemek yerine dünya genelindeki akranlarına kıyasla tam konumunu gösterir.',
+    a: 'Değerlendirme dört alana bakar: Türkçe, matematik, sözel akıl yürütme ve sözel olmayan akıl yürütme. Her alan için ortalaması 100 olan bir ölçekte tahminî bir puan ve yüzdelik dilim verir. Yüzdelik dilim standart normal dağılım eğrisinden hesaplanır; gerçek öğrencilerle yapılmış bir sıralama değildir.',
   },
   {
     q: 'Karne notları çocuğumun gerçek potansiyelini gösterir mi?',
-    a: 'Hayır. Karne notları kristalize zekayı ölçer — öğrenilmiş ve tekrar üretilen bilgiyi. Buna karşın pek çok zeki çocuk, akıl yürütme, örüntü tanıma ve problem çözme gibi okul sınavlarının nadiren ölçtüğü akışkan zekada üstündür. Bu yüzden yüksek potansiyelli çocukların önemli bir kısmı kötü notlarla gelebilir.',
+    a: 'Her zaman değil. Karne notları daha çok okulda öğretilenleri gösterir. Akıl yürütme ve örüntü tanıma gibi beceriler okul sınavlarında daha az yer alır. Bu yüzden notlar ile bu testin sonuçları farklı olabilir; ikisine birlikte bakmak daha faydalıdır.',
   },
   {
     q: 'Değerlendirme ücretsiz mi?',
-    a: 'Evet, tamamen ücretsiz. Kayıt zorunludur ancak herhangi bir ücret, abonelik veya gizli maliyet bulunmamaktadır. Test tamamlandıktan sonra anında dört alanlı bilişsel profil raporu üretilir.',
+    a: 'Evet, tamamen ücretsiz. Ücret veya abonelik yoktur ve teste hesap açmadan başlayabilirsiniz. Tam raporu görmek için ücretsiz hesap açmanız gerekir.',
   },
   {
     q: 'Test ne kadar sürer?',
-    a: 'En fazla bir saat. Uyarlanabilir format, standart çoktan seçmeli testlere kıyasla daha az soruyla daha doğru ölçüm yapar. Test kaydedilebilir — çocuğunuz dilediğinde kaldığı yerden devam edebilir.',
+    a: 'Her ders yaklaşık 10 dakika, dört dersin tamamı 30–45 dakika sürer. Test kaydedilir; çocuğunuz dilediğinde kaldığı yerden devam edebilir.',
   },
   {
     q: 'Hangi yaş grubuna uygundur?',
@@ -108,23 +106,23 @@ const FAQS = [
   },
   {
     q: 'Rapor bana ne söyler?',
-    a: 'Rapor; dört bilişsel alanda uluslararası yaş normuna göre yüzdelik dilim skorlarını, en güçlü alanı, gelişim öncelikli alanı ve her domain için AI tarafından üretilmiş ebeveyn içgörülerini içerir. Okul seçiminden hedefli destekle ilgili kararlar almaya kadar somut bir rehber sunar.',
+    a: 'Rapor dört alandaki tahminî puanları ve yüzdelik dilimleri, en güçlü alanı, önce çalışılması gereken alanı ve yapay zekâ ile hazırlanmış önerileri içerir. Okul seçimi gibi kararlarda tek başına kullanılmamalıdır.',
   },
   {
     q: 'Bu test okul sınavlarından nasıl farklı?',
-    a: 'Okul sınavları belirli bir müfredattaki bilgiyi ölçer. Bu test ise müfredat bilgisinden bağımsız bilişsel potansiyeli — çocuğun nasıl düşündüğünü — ölçer. Farklı ülkelerdeki veya farklı okul sistemlerindeki çocukları adil biçimde karşılaştırmanıza olanak tanır.',
+    a: 'Okul sınavları belirli bir müfredattaki bilgiyi ölçer. Bu test Türkçe ve matematiğin yanında sözel ve sözel olmayan akıl yürütmeye de bakar. Sorular çocuğun yanıtlarına göre zorlaşır veya kolaylaşır.',
   },
   {
     q: 'Çocuğumun uzamsal zekası yüksek ama notları kötü. Normal mi?',
-    a: 'Evet, oldukça yaygın. Yüksek uzamsal zeka genellikle standart akademik testlerde hafife alınır. OECD verilerine göre akışkan muhakemede üst çeyrekte yer alan ama okul başarımında alt yarıda kalan öğrenciler tüm öğrencilerin %12–18\'ini oluşturmaktadır — okul sistemlerinin kronik olarak küçümsediği bir grup.',
+    a: 'Evet, olabilir. Uzamsal akıl yürütme okul notlarına çok az yansır. Aradaki fark büyükse veya sizi endişelendiriyorsa çocuğunuzun öğretmeniyle konuşun.',
   },
   {
     q: 'Sonuçları okulla paylaşabilir miyim?',
-    a: 'Evet. Standartlaştırılmış bir değerlendirmeden elde edilen rapor, öğretmen toplantılarını ve rehberlik görüşmelerini dönüştürür. "Uzamsal akıl yürütmede 97. yüzdelik" bilgisi, "zeki görünüyor ama dağınık" ifadesine kıyasla çok daha güçlü bir savunuculuk aracıdır.',
+    a: 'Evet. Raporu öğretmenle paylaşabilirsiniz; hangi alanların güçlü, hangilerinin zayıf olduğunu konuşmak için iyi bir başlangıçtır. Raporun evde yapılmış bir ön değerlendirme olduğunu ve resmî bir sonuç olmadığını belirtin.',
   },
   {
     q: 'Üstün zekâyı veya özel yetenekleri tespit eder mi?',
-    a: 'Evet. Tüm üç alanda 90. yüzdelik dilimin üzerinde skor alan çocuklar üstün zekâ programı adaylığı için güçlü bir gösterge sergiler. Test aynı zamanda skor örüntülerindeki tutarsızlıkları da yakalayarak disleksi, diskalkuli veya çift istisnailik (twice-exceptional) gibi durumlar için uzman değerlendirmesine yönlendirir.',
+    a: 'Hayır. Bu test üstün zekâ tanısı koyamaz; disleksi, diskalkuli veya DEHB gibi durumları da belirleyemez. Yüksek puanlar okulla konuşmak için iyi bir neden olabilir. Resmî bir sonuç için bir uzmanın yaptığı değerlendirme gerekir.',
   },
 ]
 
@@ -134,7 +132,7 @@ const PAGE_SCHEMA = {
   '@id': `${BASE_URL}/tr/cocugunuzun-potansiyeli#webpage`,
   url: `${BASE_URL}/tr/cocugunuzun-potansiyeli`,
   name: 'Çocuğumun Bilişsel Durumu Nedir? — Ücretsiz Akademik Değerlendirme',
-  description: 'Çocuğunuzun gerçek bilişsel durumunu bir saat içinde öğrenin. PISA, SAT ve GCSE standartlarına göre akranlarıyla karşılaştırmalı ücretsiz değerlendirme.',
+  description: 'Çocuğunuzun Türkçe, matematik ve akıl yürütme alanlarındaki durumunu ücretsiz uyarlanabilir testle görün. 60 soru, yaklaşık 30–45 dakika, tahminî puanlar.',
   inLanguage: 'tr',
   isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
@@ -144,7 +142,7 @@ const SERVICE_SCHEMA = {
   '@type': 'Service',
   '@id': `${BASE_URL}/tr/cocugunuzun-potansiyeli#service`,
   name: 'Çocuk Bilişsel Değerlendirmesi',
-  description: '6–17 yaş arası çocuklar için ücretsiz uyarlanabilir bilişsel değerlendirme. Sözel, sayısal ve uzamsal akıl yürütmeyi PISA, SAT ve GCSE standartlarına göre kıyaslar.',
+  description: '6–17 yaş arası çocuklar için ücretsiz uyarlanabilir değerlendirme: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme.',
   provider: { '@type': 'Organization', name: 'Eduentry', url: BASE_URL },
   url: `${BASE_URL}/tr/cocugunuzun-potansiyeli`,
   inLanguage: 'tr',
@@ -206,7 +204,7 @@ export default function CocugunuzunPotansiyeliPage() {
           </h1>
 
           <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-            Bilişsel yeteneği ve akademik hazırlığı uluslararası <strong>PISA, SAT ve GCSE</strong> standartlarına göre bir saat içinde kıyaslayın. Karne notlarının gösteremediği gerçek potansiyeli ortaya çıkarın.
+            Dört alanda, çocuğunuzun yanıtlarına göre zorluğu değişen 60 soru. Güçlü olduğu ve çalışması gereken konuları gösteren ücretsiz bir rapor alırsınız. Puanlar tahminîdir.
           </p>
 
           <Link
@@ -217,7 +215,7 @@ export default function CocugunuzunPotansiyeliPage() {
           </Link>
 
           <p className="mt-4 text-xs text-gray-500">
-            Ücretsiz Uluslararası Kıyaslama &nbsp;•&nbsp; %100 Gizli &nbsp;•&nbsp; Anında AI Destekli Bilişsel Profil PDF
+            Ücretsiz &nbsp;•&nbsp; Hesap açmadan başlayın &nbsp;•&nbsp; Yaklaşık 30–45 dakika
           </p>
         </div>
       </section>
@@ -226,7 +224,7 @@ export default function CocugunuzunPotansiyeliPage() {
       <section className="border-y border-gray-100 bg-white py-5 px-6">
         <div className="max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-4">
           {[
-            { icon: '📊', label: 'PISA, SAT & GCSE', sub: 'Standart IRT Modelleri' },
+            { icon: '📊', label: 'Uyarlanabilir sorular', sub: 'Madde Tepki Teorisi (IRT)' },
             { icon: '🇸🇬', label: 'Magenta Networks', sub: 'Singapur Tescilli Kuruluş' },
             { icon: '🤖', label: 'Claude AI (Anthropic)', sub: 'Uyarlanabilir Test Motoru' },
             { icon: '🔒', label: 'GDPR Uyumlu', sub: 'Öğrenci Verisi Gizliliği' },
@@ -245,10 +243,10 @@ export default function CocugunuzunPotansiyeliPage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuğumun Bilişsel Durumu Nedir?</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>Çocuğunuzun bilişsel durumu üç bağımsız alanda değerlendirilir:</strong> sözel akıl yürütme (dil kavrama ve analoji), sayısal muhakeme (örüntü tanıma ve matematiksel mantık) ve görsel-uzamsal düşünme (şekil analizi ve 3D ilişkiler). Ücretsiz adaptif test, her alan için uluslararası yaş normuna göre ayrı bir yüzdelik dilim skoru üretir — çocuğunuzun dünya genelindeki akranlarına kıyasla tam olarak nerede durduğunu gösterir.
+            <strong>Test dört alana bakar:</strong> Türkçe, matematik, sözel akıl yürütme ve sözel olmayan akıl yürütme. Her alan için ortalaması 100 olan bir ölçekte tahminî bir puan ve yüzdelik dilim verilir. Bu sonuçlar gerçek öğrencilerle yapılmış bir sıralama değildir.
           </p>
           <p className="text-gray-600 leading-relaxed mb-6">
-            Karne notları bu soruyu cevaplayamaz — çünkü notlar belirli bir okulda, belirli bir öğretmenin verdiği müfredattaki bilgiyi ölçer. Uluslararası standartlarda bilişsel potansiyeli ölçmez. OECD verilerine göre akışkan muhakemede üst çeyrekte yer almasına karşın okul başarımında alt yarıda kalan öğrenciler tüm öğrencilerin <strong>%12–18&apos;ini</strong> oluşturmaktadır — okul sistemlerinin kronik olarak küçümsediği bir grup.
+            Karne notları daha çok okulda öğretilenleri gösterir. Bu test akıl yürütmeye de baktığı için notlardan farklı bir tablo ortaya çıkabilir. En iyisi ikisine birlikte bakmaktır.
           </p>
           <Link
             href={REGISTER_URL}
@@ -264,7 +262,7 @@ export default function CocugunuzunPotansiyeliPage() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-3">Neyi Değerlendiriyoruz?</h2>
-            <p className="text-gray-500 text-base">Dört bağımsız bilişsel alan — her biri ayrı uluslararası yüzdelik dilim skoru ile ölçülür.</p>
+            <p className="text-gray-500 text-base">Dört alan, her biri için ayrı bir tahminî puan ve yüzdelik dilim.</p>
           </div>
           <div className="grid sm:grid-cols-2 gap-5">
             {DOMAINS.map((d) => (
@@ -294,7 +292,7 @@ export default function CocugunuzunPotansiyeliPage() {
             ))}
           </div>
           <p className="text-sm text-gray-500 mt-8 leading-relaxed">
-            Aynı test mimarisi <strong>NWEA MAP</strong> ve <strong>CAT4</strong> gibi dünya genelinde 10 milyondan fazla öğrenciye uygulanan standart değerlendirmelerde de kullanılmaktadır. John Hattie&apos;nin 900&apos;den fazla çalışmayı kapsayan meta analizi, tanısal değerlendirmenin etki büyüklüğünü 0.67 olarak belirlemiştir — eğitimde en yüksek etkili müdahaleler arasında yer almaktadır.
+            CAT4 ve NWEA MAP gibi testler büyük öğrenci gruplarıyla standartlaştırılır. Eduentry ücretsiz bir ön değerlendirmedir: bu testlerin yerini tutmaz ve puanları onlarınkiyle değiştirilemez.
           </p>
         </div>
       </section>
@@ -302,15 +300,15 @@ export default function CocugunuzunPotansiyeliPage() {
       {/* ── REPORT PREVIEW ───────────────────────────────────────── */}
       <section className="py-20 px-6 bg-[#f9f8ff]">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-3">Örnek Rapor: Küresel Yetenek Profili</h2>
-          <p className="text-gray-500 text-base mb-10">Test tamamlandığında ebeveynler dört alanda yüzdelik dilim sıralamalarını gösteren ayrıntılı bir rapor alır — çocuğun dünya genelindeki akranları arasındaki tam bilişsel konumunu ortaya koyar.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mb-3">Örnek Rapor: Dört Alanda Profil</h2>
+          <p className="text-gray-500 text-base mb-10">Test tamamlandığında ebeveynler dört alandaki tahminî puanları ve yüzdelik dilimleri gösteren ayrıntılı bir rapor alır.</p>
 
           <Link href="/tr/ornek-rapor" className="block group">
             <div className="border-2 border-indigo-100 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:border-indigo-300 transition-all bg-gradient-to-br from-indigo-50 to-white">
               <div className="bg-indigo-600 px-6 py-4 text-left">
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-white font-bold text-sm">Küresel Yetenek Profili</p>
+                    <p className="text-white font-bold text-sm">Dört Alanda Profil</p>
                     <p className="text-indigo-200 text-xs mt-0.5">Eduentry · Bilişsel Değerlendirme Raporu</p>
                   </div>
                   <div className="bg-white/20 rounded-lg px-3 py-1">
@@ -321,10 +319,10 @@ export default function CocugunuzunPotansiyeliPage() {
               <div className="p-6">
                 <div className="grid grid-cols-2 gap-3 mb-5">
                   {[
-                    { label: 'Türkçe & Okuryazarlık', score: '87', pct: '82. Yüzdelik' },
-                    { label: 'Matematik & Sayısal', score: '94', pct: '91. Yüzdelik' },
-                    { label: 'Sözel Akıl Yürütme', score: '79', pct: '74. Yüzdelik' },
-                    { label: 'Uzamsal Mantık', score: '112', pct: '97. Yüzdelik' },
+                    { label: 'Türkçe & Okuryazarlık', score: '105', pct: '63. Yüzdelik' },
+                    { label: 'Matematik & Sayısal', score: '112', pct: '79. Yüzdelik' },
+                    { label: 'Sözel Akıl Yürütme', score: '118', pct: '88. Yüzdelik' },
+                    { label: 'Uzamsal Mantık', score: '124', pct: '95. Yüzdelik' },
                   ].map((item) => (
                     <div key={item.label} className="bg-white border border-gray-100 rounded-xl p-4 text-left shadow-sm">
                       <p className="text-[11px] text-gray-500 mb-1">{item.label}</p>
@@ -335,7 +333,7 @@ export default function CocugunuzunPotansiyeliPage() {
                 </div>
                 <div className="bg-indigo-50 rounded-xl p-4 text-left">
                   <p className="text-xs font-bold text-indigo-900 mb-1">🏆 En Güçlü Alan: Uzamsal Mantık</p>
-                  <p className="text-xs text-indigo-700 leading-relaxed">Çocuğunuz, örüntü tanıma ve uzamsal muhakemede uluslararası yaş normunun çok üzerinde performans gösteriyor. Bu alan STEM, mühendislik ve tasarım ile güçlü korelasyon taşıyor.</p>
+                  <p className="text-xs text-indigo-700 leading-relaxed">Örnek çocuk, örüntü tanıma ve uzamsal akıl yürütmede ölçek ortalamasının oldukça üzerinde.</p>
                 </div>
                 <p className="text-indigo-600 text-sm font-semibold mt-4 group-hover:underline">Tam örnek raporu görüntüle →</p>
               </div>
@@ -349,7 +347,7 @@ export default function CocugunuzunPotansiyeliPage() {
             >
               Akademik Potansiyeli Değerlendir (Ücretsiz)
             </Link>
-            <p className="mt-3 text-xs text-gray-500">Ücretsiz Uluslararası Kıyaslama &nbsp;•&nbsp; %100 Gizli &nbsp;•&nbsp; Anında AI Destekli Bilişsel Profil PDF</p>
+            <p className="mt-3 text-xs text-gray-500">Ücretsiz &nbsp;•&nbsp; Hesap açmadan başlayın &nbsp;•&nbsp; Yaklaşık 30–45 dakika</p>
           </div>
         </div>
       </section>

@@ -361,14 +361,14 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>PISA (OCDE)</strong> : évalue les compétences en lecture, mathématiques et sciences des élèves de 15 ans dans 91 pays et économies. Moyenne OCDE en 2025 : 463 en mathématiques.</Bullet>
           <Bullet><strong>TIMSS</strong> : évalue les mathématiques et les sciences en CM1 et 4e, avec une comparaison internationale des acquis scolaires.</Bullet>
           <Bullet><strong>CAT4 (UK)</strong> : évaluation cognitive utilisée dans de nombreuses écoles britanniques, avec scores normalisés (moyenne 100, écart-type 15).</Bullet>
-          <Bullet><strong>Eduentry</strong> : évaluation adaptive en ligne, même échelle que CAT4, disponible en français, mesure 4 domaines cognitifs.</Bullet>
+          <Bullet><strong>Eduentry</strong> : test adaptatif en ligne, disponible en français, avec des scores estimés dans 4 domaines (non convertibles en score CAT4).</Bullet>
         </ul>
       </section>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Comment interpréter un score standardisé</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          L'échelle utilisée par Eduentry et les grandes évaluations cognitives internationales : moyenne 100, écart-type 15. Concrètement :
+          Beaucoup de tests cognitifs utilisent une échelle de moyenne 100 et d'écart-type 15. Concrètement :
         </p>
         <ul className="space-y-3 mb-6">
           <Check>85-94 : En dessous de la moyenne — des points d'amélioration clairs à travailler</Check>
@@ -1103,11 +1103,11 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Évaluez votre enfant avec Eduentry : gratuit et scientifiquement fondé</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry est une plateforme d&apos;évaluation adaptative construite spécifiquement pour donner aux parents les informations au niveau individuel que PISA ne peut pas fournir. Elle utilise la Théorie de la Réponse à l&apos;Item (TRI) — la même méthodologie psychométrique qui sous-tend PISA — pour donner à chaque enfant de 6 à 17 ans un score standardisé. L&apos;évaluation s&apos;adapte en temps réel aux réponses de chaque enfant, prenant moins d’une heure, et fournit un score standardisé et un rang percentile mondial. La première évaluation est entièrement gratuite, sans inscription requise.
+          Eduentry est une plateforme d&apos;évaluation adaptative construite spécifiquement pour donner aux parents les informations au niveau individuel que PISA ne peut pas fournir. Elle utilise la Théorie de la Réponse à l&apos;Item (TRI), un modèle statistique très répandu, pour donner à chaque enfant de 6 à 17 ans un score estimé. L&apos;évaluation s&apos;adapte aux réponses de chaque enfant, dure environ 30 à 45 minutes et donne un score et un percentile estimés. Ce n&apos;est pas un score PISA. La première évaluation est entièrement gratuite, sans inscription requise.
         </p>
         <ul className="space-y-4 mb-6">
           <Check>
-            <strong>Mathématiques</strong> — raisonnement numérique et résolution de problèmes alignés sur le cadre PISA
+            <strong>Mathématiques</strong> — raisonnement numérique et résolution de problèmes
           </Check>
           <Check>
             <strong>Anglais</strong> — compréhension de lecture et compétences linguistiques
@@ -1119,7 +1119,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
             <strong>Raisonnement non verbal</strong> — raisonnement abstrait et spatial indépendant de la langue
           </Check>
           <Check>
-            <strong>Rang percentile mondial</strong> — situe votre enfant par rapport aux élèves de son âge
+            <strong>Percentile estimé</strong> — lu sur une courbe normale standard, pas un classement entre élèves réels
           </Check>
           <Check>
             <strong>Gratuit, sans inscription requise</strong> — l&apos;évaluation complète prend moins d’une heure
@@ -1141,7 +1141,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Les résultats de PISA 2025 sont sobres. Les niveaux les plus bas jamais mesurés en mathématiques et en lecture, le quasi-doublement de la &ldquo;lecture hâtive&rdquo;, l&apos;écart de performance lié à l&apos;IA, la vulnérabilité des adolescents à la désinformation — pris ensemble, ces résultats décrivent une génération de jeunes dont les compétences fondamentales sont sous une pression réelle. Mais les mêmes données qui identifient la crise identifient aussi ce qui fonctionne : des attentes élevées, de solides relations enseignants-élèves, une culture de lecture profonde et critique, et une approche de la technologie qui construit des compétences plutôt que de les remplacer.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          En tant que parent, l&apos;action la plus puissante que vous pouvez prendre maintenant est de passer des statistiques nationales à la position individuelle de votre propre enfant. PISA raconte l&apos;histoire mondiale. Ce que vous devez savoir, c&apos;est votre chapitre. L&apos;évaluation adaptative d&apos;Eduentry prend moins d’une heure, est entièrement gratuite et donne à votre enfant un score standardisé et un percentile. Une fois que vous savez où se situe votre enfant, vous pouvez agir avec précision plutôt qu&apos;avec anxiété.
+          En tant que parent, l&apos;action la plus puissante que vous pouvez prendre maintenant est de passer des statistiques nationales à la position individuelle de votre propre enfant. PISA raconte l&apos;histoire mondiale. Ce que vous devez savoir, c&apos;est votre chapitre. L&apos;évaluation adaptative d&apos;Eduentry prend moins d’une heure, est entièrement gratuite et donne des scores estimés dans quatre matières. Ce n&apos;est pas un score PISA, mais il aide à choisir ce qu&apos;il faut travailler.
         </p>
       </section>
     </>
@@ -1245,19 +1245,19 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Si votre enfant avait passé le PISA, où se situerait-il dans le classement mondial ?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA n&apos;évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs à l&apos;échelle nationale. Cela signifie que votre enfant n&apos;aura jamais de « résultat PISA » officiel. Mais c&apos;est une question légitime et, avec les bons outils, il est possible d&apos;y répondre : <em>s&apos;il avait participé, dans quel percentile mondial se situerait-il ?</em>
+          PISA n&apos;évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs à l&apos;échelle nationale. Cela signifie que votre enfant n&apos;aura jamais de « résultat PISA » officiel. Une évaluation individuelle peut toutefois montrer ses points forts et ses points à travailler.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Pour y répondre, il faut utiliser la même méthodologie que PISA : la Théorie de Réponse à l&apos;Item (TRI). La TRI est un système de mesure adaptatif qui ajuste les questions en temps réel selon les réponses de l&apos;élève, permettant de positionner avec précision sur une même échelle internationale aussi bien les élèves très en dessous que très au-dessus de la moyenne.
+          PISA et beaucoup d&apos;autres tests utilisent la Théorie de Réponse à l&apos;Item (TRI), un modèle statistique qui tient compte de la difficulté des questions. Cela ne veut pas dire que leurs scores sont comparables entre eux.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          L&apos;évaluation académique d&apos;Eduentry est construite exactement sur cette méthodologie. Pour les enfants de 6 à 17 ans, elle présente des questions adaptatives en mathématiques, compréhension de lecture et raisonnement ; à la fin, elle génère un score standardisé (moyenne 100) et un percentile. Ce n&apos;est pas un score PISA. Le résultat ne dit pas où se situe votre enfant dans sa classe — il le situe par rapport aux élèves de son âge.
+          L&apos;évaluation gratuite d&apos;Eduentry utilise aussi la TRI. Elle pose des questions adaptatives aux enfants de 6 à 17 ans en français, mathématiques, raisonnement verbal et non verbal, et donne des scores estimés (moyenne 100). Ce n&apos;est pas un score PISA, et il ne dit pas quelle place votre enfant occuperait dans le monde.
         </p>
         <Callout color="emerald">
-          <strong className="text-emerald-900">Comment lire le score :</strong> Un score de 100 équivaut à la moyenne internationale. 115 correspond approximativement au percentile 84 mondial (top 16 %). 130 correspond approximativement au percentile 98 (top 2 %). La note du bulletin scolaire regarde vers l&apos;intérieur — vers la classe. Cette évaluation regarde vers l&apos;extérieur — vers le monde.
+          <strong className="text-emerald-900">Comment lire le score :</strong> 100 est le milieu de l&apos;échelle. 115 correspond à peu près au percentile 84 et 130 au percentile 98 d&apos;une courbe normale standard. Ce n&apos;est pas une comparaison avec de vrais élèves d&apos;autres pays.
         </Callout>
         <p className="text-gray-700 leading-relaxed mb-4">
-          L&apos;évaluation dure moins d’une heure, est entièrement gratuite et ne requiert aucune inscription préalable. Les résultats incluent des scores par domaine et un comparatif en percentile mondial.
+          L&apos;évaluation dure moins d’une heure, est entièrement gratuite et ne requiert aucune inscription préalable. Les résultats incluent des scores par domaine et un percentile estimé.
         </p>
         <div className="mt-6 mb-2">
           <a href="/fr#academique" className="inline-flex items-center gap-2 bg-[#4F46E5] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#4338CA] transition-colors">
@@ -1313,7 +1313,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           Un score standardisé indique comment votre enfant s'est comporté par rapport à un grand groupe de référence d'enfants du même âge — et non pas simplement quel pourcentage de questions il a réussi. La plupart des évaluations éducatives utilisent une échelle avec une moyenne de 100 et un écart-type de 15. Un score de 115 signifie donc toujours la même chose, quel que soit le test passé ou son niveau de difficulté.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Les tests qui utilisent cette échelle incluent le CAT4 (très répandu dans les écoles britanniques et internationales), le CogAT (États-Unis), le NWEA MAP, les tests 11+ GL Assessment au Royaume-Uni, ainsi que l'évaluation Eduentry. Cette standardisation commune permet des comparaisons significatives entre tests différents.
+          Les tests qui utilisent cette échelle incluent le CAT4 (très répandu dans les écoles britanniques et internationales), les tests 11+ GL Assessment au Royaume-Uni et le WISC-V. Eduentry utilise aussi une moyenne de 100, mais ses scores sont des estimations et ne sont pas interchangeables avec ceux de ces tests.
         </p>
       </section>
 
@@ -1333,7 +1333,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">L'échelle standardisée : repères essentiels</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Presque toutes les évaluations standardisées utilisées dans les écoles britanniques et internationales utilisent la même échelle : une moyenne de 100 et un écart-type de 15. Cette échelle est commune au CAT4, au GL Assessment 11+, au NFER, aux tests WISC-V et à Eduentry.
+          Presque toutes les évaluations standardisées utilisées dans les écoles britanniques et internationales utilisent la même échelle : une moyenne de 100 et un écart-type de 15. Cette échelle est commune au CAT4, au GL Assessment 11+, au NFER et aux tests WISC-V. Eduentry utilise aussi une moyenne de 100, mais ses scores sont des estimations.
         </p>
         <div className="grid sm:grid-cols-3 gap-4 mb-6">
           <div className="bg-indigo-50 rounded-xl p-5 text-center">
@@ -2143,7 +2143,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Découvrez le niveau réel de votre enfant — gratuitement</p>
-            <p className="text-sm text-gray-600">L'évaluation adaptative d'Eduentry compare les capacités verbales, numériques et de raisonnement de votre enfant à celles de ses pairs internationaux. Moins d’une heure. Sans inscription.</p>
+            <p className="text-sm text-gray-600">Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.</p>
           </div>
           <Link href="https://eduentry.com/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Commencer l'évaluation gratuite
@@ -2347,7 +2347,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Découvrez les forces de votre enfant — gratuitement</p>
-            <p className="text-sm text-gray-600">L&apos;évaluation adaptative Eduentry identifie les aptitudes verbales, numériques et de raisonnement de votre enfant sur la même échelle internationale que les grandes évaluations cognitives. Un exemple de rapport complet est disponible sans inscription.</p>
+            <p className="text-sm text-gray-600">Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.</p>
           </div>
           <Link href="/fr/exemple-de-rapport" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Voir un exemple de rapport
@@ -2422,13 +2422,13 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           <strong>WEF Rapport 2025 :</strong> 40 % des emplois mondiaux seront perturbés par l&apos;IA d&apos;ici 2030. Dans le même temps, 65 métiers affichent une probabilité d&apos;automatisation de 0,0 %. La question pour chaque famille n&apos;est pas de choisir entre l&apos;IA et l&apos;humain — c&apos;est de positionner son enfant là où l&apos;humain est irremplaçable.
         </Callout>
         <p className="text-gray-700 leading-relaxed mb-4">
-          L&apos;évaluation adaptative gratuite d&apos;Eduentry compare les compétences de raisonnement verbal, numérique et de résolution de problèmes de votre enfant avec celles de ses pairs à l&apos;international. En moins d’une heure, sans inscription préalable, vous obtenez un profil cognitif détaillé qui vous montre exactement où se trouvent ses points forts — et lesquels correspondent aux exigences des filières menant aux métiers les plus protégés de l&apos;IA. C&apos;est une information que vous pouvez utiliser dès aujourd&apos;hui pour orienter les choix de spécialités, préparer l&apos;entretien d&apos;orientation et construire un projet d&apos;avenir qui tient compte à la fois des talents de votre enfant et des réalités du marché du travail de demain.
+          L&apos;évaluation adaptative gratuite d&apos;Eduentry donne des scores estimés en français, mathématiques, raisonnement verbal et non verbal. En moins d’une heure, sans inscription préalable, vous obtenez des scores estimés dans quatre matières, qui montrent ses points forts et ce qu&apos;il peut travailler. C&apos;est une information que vous pouvez utiliser dès aujourd&apos;hui pour orienter les choix de spécialités, préparer l&apos;entretien d&apos;orientation et construire un projet d&apos;avenir qui tient compte à la fois des talents de votre enfant et des réalités du marché du travail de demain.
         </p>
 
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Votre enfant est-il prêt pour l&apos;avenir ?</p>
-            <p className="text-sm text-gray-600">L&apos;évaluation adaptative gratuite d&apos;Eduentry compare les compétences de raisonnement verbal, numérique et de résolution de problèmes de votre enfant avec celles de ses pairs à l&apos;international — et vous montre exactement où se trouvent ses points forts.</p>
+            <p className="text-sm text-gray-600">Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.</p>
           </div>
           <Link href="/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Commencer l&apos;évaluation gratuite de votre enfant
@@ -2634,7 +2634,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>1. Raisonnement verbal</strong> — la capacité de penser en mots : compréhension de lecture, inférence logique et utilisation précise du langage.</Bullet>
           <Bullet><strong>2. Raisonnement non verbal</strong> — raisonner à partir de formes, de graphiques et de modèles visuels. Ce domaine est l&apos;indicateur le plus puissant du futur succès en logiciels, ingénierie, design et IA.</Bullet>
           <Bullet><strong>3. Compétences mathématiques</strong> — logique numérique et rapidité dans la résolution analytique de problèmes.</Bullet>
-          <Bullet><strong>4. Maîtrise de l&apos;anglais</strong> — les compétences linguistiques de votre enfant mesurées selon des standards internationaux : exactement où il se situe à l&apos;échelle mondiale, pas seulement dans sa classe.</Bullet>
+          <Bullet><strong>4. Maîtrise de l&apos;anglais</strong> — lecture, grammaire et vocabulaire.</Bullet>
         </ul>
 
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
@@ -2686,7 +2686,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
         La plupart des parents qui cherchent un test académique gratuit partent des notes scolaires — mais les notes ne montrent que les performances passées dans une école, un enseignant et un programme spécifiques. Un enfant qui obtient les meilleures notes de sa classe peut opérer bien en dessous de son plafond cognitif. Un autre qui a du mal à l&apos;écrit peut avoir un raisonnement spatial remarquable qu&apos;aucun enseignant n&apos;a encore mis en évidence.
       </p>
       <p className="text-gray-700 leading-relaxed">
-        Notre test académique adaptatif gratuit mesure le raisonnement verbal, numérique et visuo-spatial de façon indépendante — puis compare chaque score aux normes internationales d&apos;âge. En moins d’une heure, il produit un profil cognitif personnalisé qui répond à la vraie question de chaque parent : où mon enfant est-il véritablement fort, et où a-t-il besoin de soutien ?
+        Notre test académique adaptatif gratuit couvre le français, les mathématiques, le raisonnement verbal et non verbal, et donne un score estimé pour chacun. En moins d’une heure, il produit un profil cognitif personnalisé qui répond à la vraie question de chaque parent : où mon enfant est-il véritablement fort, et où a-t-il besoin de soutien ?
       </p>
 
       <section>
@@ -2695,7 +2695,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           C&apos;est la question que les parents posent le plus souvent — et la plupart n&apos;obtiennent jamais de réponse claire, parce que les notes scolaires sont le mauvais outil. Les notes classent les enfants par rapport à leurs camarades de classe ; elles ne mesurent pas le profil cognitif qui détermine les performances dans toutes les matières.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>Les forces et faiblesses académiques couvrent trois domaines cognitifs indépendants :</strong> le raisonnement verbal (compréhension linguistique et analogie), le raisonnement numérique (reconnaissance de patterns et logique mathématique) et la pensée visuo-spatiale (analyse de formes et relations 3D). Un test adaptatif gratuit produit un score percentile international distinct pour chaque domaine — indiquant précisément où votre enfant est fort et où un soutien ciblé fera la plus grande différence.
+          <strong>Les forces et faiblesses académiques couvrent trois domaines cognitifs indépendants :</strong> le raisonnement verbal (compréhension linguistique et analogie), le raisonnement numérique (reconnaissance de patterns et logique mathématique) et la pensée visuo-spatiale (analyse de formes et relations 3D). Le test adaptatif gratuit d&apos;Eduentry donne un score estimé pour chaque matière.
         </p>
         <ul className="space-y-4 mb-6">
           <Bullet>
@@ -2716,11 +2716,11 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Méthodologie du Test Adaptatif : Fondements Scientifiques</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Notre test utilise le <strong>Test Adaptatif par Ordinateur (CAT)</strong> : chaque question est sélectionnée en temps réel selon la réponse précédente. Bonne réponse → question plus difficile. Difficulté → recalibrage. Le système triangule le vrai niveau de l&apos;enfant en 25–35 questions — la même architecture que le{' '}
+          Notre test utilise le <strong>Test Adaptatif par Ordinateur (CAT)</strong> : chaque question est sélectionnée en temps réel selon la réponse précédente. Bonne réponse → question plus difficile. Difficulté → recalibrage. Le test compte 60 questions, 15 dans chacun des quatre domaines. D&apos;autres tests s&apos;adaptent aussi à l&apos;élève, chacun à sa façon, comme le{' '}
           <Link href="/fr/blog/scores-nwea-map-expliques" className="text-indigo-600 hover:underline">NWEA MAP</Link> et le CAT4.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Chaque question est calibrée avec la <strong>Théorie de Réponse à l&apos;Item (TRI/IRT)</strong>, produisant une estimation de la capacité (thêta) avec un intervalle de confiance connu. Les résultats sont convertis en percentiles selon des normes internationales alignées avec le CAT4, le NWEA MAP, le <Link href="/fr/blog/pisa-2025-crise-education-mondiale-ce-que-les-parents-doivent-savoir" className="text-indigo-600 hover:underline">PISA</Link> et le Cogat.
+          Le test utilise la <strong>Théorie de Réponse à l&apos;Item (TRI/IRT)</strong>, un modèle statistique très répandu qui tient compte de la difficulté des questions. Nous fixons nous-mêmes cette difficulté, sur dix niveaux ; elle n&apos;a pas été vérifiée auprès d&apos;un grand groupe d&apos;élèves. Les percentiles viennent d&apos;une courbe normale standard et ne peuvent pas être convertis en résultats CAT4, NWEA MAP, CogAT ou PISA.
         </p>
       </section>
 
@@ -2730,7 +2730,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>Raisonnement Verbal —</strong> Compréhension de mots, raisonnement analogique, inférence de textes. Performances élevées et constantes en français, lettres et langues.</Bullet>
           <Bullet><strong>Raisonnement Numérique —</strong> Reconnaissance de patterns, relations numériques, logique quantitative. Mesure le <em>style de pensée</em> mathématique, pas les connaissances curriculaires.</Bullet>
           <Bullet><strong>Raisonnement Visuo-Spatial —</strong> Analyse de formes, rotation mentale, relations spatiales. Forte corrélation avec les STEM, l&apos;ingénierie et le design. Le domaine le plus sous-identifié dans l&apos;évaluation scolaire standard.</Bullet>
-          <Bullet><strong>Vitesse de Traitement et Attention —</strong> La rapidité et la précision avec lesquelles l&apos;information est traitée. Interprété avec le raisonnement numérique pour identifier des patterns d&apos;attention.</Bullet>
+          <Bullet><strong>Français —</strong> Compréhension de lecture, grammaire, orthographe et vocabulaire.</Bullet>
         </ul>
         <Callout>
           <strong>Commencez le test gratuit maintenant</strong> — rapport complet sur quatre domaines en moins d’une heure, sans inscription.
@@ -2820,7 +2820,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Ce que Mesure l&apos;Évaluation de Préparation au Stage</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          L&apos;évaluation de préparation au stage Eduentry utilise le Test Adaptatif par Ordinateur (CAT) et la Théorie de Réponse à l&apos;Item (TRI/IRT) — la même méthodologie que le NWEA MAP et le SAT numérique. Chaque question est sélectionnée en temps réel en fonction de votre réponse précédente, ce qui signifie que le système se calibre à votre vrai niveau de capacité plutôt qu&apos;à une courbe de difficulté fixe. Le résultat est une mesure plus rapide, plus précise et moins sujette aux coups de chance qu&apos;un test conventionnel.
+          L&apos;évaluation de préparation au stage Eduentry utilise le Test Adaptatif par Ordinateur (CAT) et la Théorie de Réponse à l&apos;Item (TRI/IRT). La TRI est un modèle statistique très utilisé en évaluation scolaire. Chaque question est sélectionnée en temps réel en fonction de votre réponse précédente, ce qui signifie que le système se calibre à votre vrai niveau de capacité plutôt qu&apos;à une courbe de difficulté fixe. Le résultat est une mesure plus rapide, plus précise et moins sujette aux coups de chance qu&apos;un test conventionnel.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Le résultat est un rapport de talent avec ajustement sectoriel — un profil en percentiles sur quatre domaines professionnels — que vous pouvez inclure dans vos candidatures, partager sur LinkedIn et utiliser pour cibler les employeurs dont les besoins correspondent à vos forces.
@@ -2963,7 +2963,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
           </Check>
         </ul>
         <Callout>
-          <strong>Commencez par une évaluation adaptative gratuite de moins d’une heure</strong> — elle produit un profil cognitif à quatre domaines calibré selon des normes internationales. Aucune préparation nécessaire. Le rapport montre le raisonnement verbal, numérique, visuo-spatial et la vitesse de traitement indépendamment — vous donnant une image complète de où se trouve votre enfant, pas seulement de ce qu&apos;il a appris.
+          <strong>Commencez par une évaluation adaptative gratuite de moins d’une heure</strong> — elle donne des scores estimés dans quatre domaines. Aucune préparation nécessaire. Le rapport montre séparément le raisonnement verbal, le raisonnement non verbal, les mathématiques et le français. Il ne diagnostique pas de trouble de l&apos;apprentissage.
         </Callout>
       </section>
 
@@ -3019,7 +3019,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
             <strong>Stage ou expérience professionnelle (14 ans et plus) :</strong> La recherche de l&apos;OCDE sur 47 études longitudinales montre que les élèves avec une expérience professionnelle structurée avant 16 ans gagnent 5 à 10% de plus à l&apos;âge adulte et ont des résultats d&apos;emploi mesurément meilleurs. Plus important pour l&apos;été : cela développe la fonction exécutive, la tolérance à l&apos;ambiguïté et la communication professionnelle — des compétences que l&apos;école ne peut pas enseigner. <Link href="/fr/blog/comment-trouver-un-stage-etudiant" className="text-indigo-600 hover:underline">L&apos;évaluation de préparation au stage d&apos;Eduentry</Link> identifie quel secteur correspond au profil cognitif de votre enfant avant qu&apos;il ne s&apos;engage.
           </Bullet>
           <Bullet>
-            <strong>Évaluation cognitive de référence :</strong> Avant d&apos;investir dans des cours particuliers d&apos;été, obtenez un profil au niveau du domaine. Moins d’une heure, gratuit, produit des scores percentiles verbaux/numériques/spatiaux comparés à l&apos;international. Identifie exactement quel domaine a une lacune versus lequel est déjà fort — pour que le soutien estival soit ciblé, pas dispersé.
+            <strong>Évaluation cognitive de référence :</strong> Avant d&apos;investir dans des cours particuliers d&apos;été, obtenez un profil au niveau du domaine. Moins d’une heure, gratuit, donne des scores estimés dans quatre matières et montre ce qu&apos;il est utile de travailler pendant l&apos;été.
           </Bullet>
           <Bullet>
             <strong>Enrichissement mathématiques/logique (pour le domaine numérique) :</strong> Préparation AMC 8/10, cahiers de maths de Singapour, ou clubs de maths compétitives. À distinguer du travail curriculaire répétitif — l&apos;objectif est le développement du raisonnement basé sur les schémas, pas la mémorisation.
@@ -3052,7 +3052,7 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Comment Planifier l&apos;Été Parfait : Un Cadre en 3 Étapes</h2>
         <ul className="space-y-5 mb-6">
           <Check>
-            <strong>Étape 1 — Connaître le profil de votre enfant :</strong> Faites l&apos;évaluation cognitive gratuite avant le début de l&apos;été. Connaître leur percentile verbal/numérique/spatial vous dit quelles activités les challengeront versus lesquelles ne font que remplir le temps.
+            <strong>Étape 1 — Connaître le profil de votre enfant :</strong> Faites l&apos;évaluation cognitive gratuite avant le début de l&apos;été. Les résultats peuvent vous aider à voir quelles activités les challengeront versus lesquelles ne font que remplir le temps.
           </Check>
           <Check>
             <strong>Étape 2 — Équilibrer les trois piliers :</strong> visez une activité de construction de crédentiels (évaluation + stage pour les 14+, participation à une compétition pour les plus jeunes), une activité de développement des compétences adaptée à leur domaine le plus fort, et une exploration genuinement agréable sans pression.
@@ -3426,14 +3426,12 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">La première étape : obtenir un score de référence</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
           Avant d&apos;acheter un seul cahier d&apos;exercices ou de contacter un tuteur, réalisez
-          une évaluation diagnostique gratuite. Elle vous dit exactement où se situe votre enfant —
-          quelles matières sont fortes, lesquelles ont des lacunes, et quelle est sa position
-          percentile standardisée actuelle.
+          une évaluation diagnostique gratuite. Elle montre quelles matières sont fortes et lesquelles sont à travailler.
         </p>
         <p className="text-gray-700 leading-relaxed">
           Eduentry couvre les quatre matières du 11+ (anglais, mathématiques, raisonnement verbal,
-          raisonnement non verbal) et produit un score standardisé sur la même échelle (moyenne 100,
-          écart-type 15) que GL Assessment. Vous ne savez pas ce que signifie un score standardisé ?{' '}
+          raisonnement non verbal) et donne un score estimé pour chaque matière. Ce n&apos;est pas un
+          score officiel du 11+. Vous ne savez pas ce que signifie un score standardisé ?{' '}
           <Link href="/fr/blog/qu-est-ce-qu-un-score-standardise" className="text-indigo-600 hover:underline">
             Notre guide sur les scores standardisés
           </Link>{' '}
@@ -4012,15 +4010,15 @@ export const FR_CONTENT: Record<string, React.ReactNode> = {
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">La base psychométrique de l&apos;évaluation Eduentry</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry utilise la <strong>Théorie de Réponse à l&apos;Item Logistique à 2 Paramètres (TRI 2PL)</strong> avec estimation Maximum A Posteriori (MAP) — le même cadre psychométrique que PISA, GCSE, CAT4 et la plupart des évaluations cognitives professionnelles majeures. La note finale est placée sur l&apos;échelle SAS standard (moyenne 100, ET 15) utilisée par GL Assessment.
+          Eduentry utilise la <strong>Théorie de Réponse à l&apos;Item Logistique à 2 Paramètres (TRI 2PL)</strong> avec estimation Maximum A Posteriori (MAP). C&apos;est un modèle statistique très utilisé en évaluation scolaire. Nous fixons nous-mêmes la difficulté des questions ; elle n&apos;a pas été vérifiée auprès d&apos;un grand groupe d&apos;élèves. La note finale est présentée sur une échelle de moyenne 100 et d&apos;écart-type 15.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Cela signifie qu&apos;une note de 115 chez Eduentry est directement comparable à une note de 115 chez GL Assessment — pas une approximation, mais une mesure mathématiquement équivalente sur la même échelle.
+          Le score Eduentry est donc une estimation : 115 ici n&apos;équivaut pas à 115 chez GL Assessment et ne dit pas si votre enfant réussirait. Il aide à voir quelles matières sont solides et lesquelles demandent du travail.
         </p>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Découvrez le vrai niveau 11+ de votre enfant — gratuitement</p>
+          <p className="font-semibold text-gray-900 mb-1">Voyez où en est votre enfant dans quatre domaines</p>
           <p className="text-sm text-gray-600">Évaluation académique adaptative gratuite pour les enfants de 6 à 17 ans. Score standardisé dans les quatre matières du 11+.</p>
         </div>
         <Link href="https://eduentry.com" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">

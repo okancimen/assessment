@@ -6,8 +6,8 @@ const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
   title: 'À propos : évaluation académique gratuite',
-  description: 'Plateforme d\'évaluation adaptative gratuite pour les élèves de 6 à 17 ans. Scores standardisés comparés à PISA, GCSE et aux standards IB.',
-  keywords: ['à propos Eduentry', 'plateforme évaluation enfants gratuite', 'référence académique internationale', 'test adaptatif enfants', 'évaluation académique 6 17 ans', 'évaluation stage lycée'],
+  description: 'Évaluation académique adaptative gratuite pour les élèves de 6 à 17 ans : français, maths et raisonnement. Rapport avec scores estimés et suggestions.',
+  keywords: ['à propos Eduentry', 'plateforme évaluation enfants gratuite', 'test adaptatif enfants', 'évaluation académique 6 17 ans', 'évaluation stage lycée'],
   alternates: {
     canonical: `${BASE_URL}/fr/a-propos`,
     languages: ABOUT_LANGUAGES,
@@ -15,14 +15,14 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: 'À propos d\'Eduentry — Évaluation académique gratuite pour les enfants',
-    description: 'Évaluations académiques adaptatives gratuites comparées aux standards britanniques, PISA et IB. Scores standardisés et classements percentiles internationaux.',
+    description: 'Évaluation académique adaptative gratuite pour les élèves de 6 à 17 ans : français, maths et raisonnement. Rapport avec scores estimés et suggestions.',
     url: `${BASE_URL}/fr/a-propos`,
     locale: 'fr_FR',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'À propos d\'Eduentry — Évaluation académique gratuite pour les enfants',
-    description: 'Évaluations académiques adaptatives gratuites comparées aux standards britanniques, PISA et IB. Scores standardisés et classements percentiles internationaux.',
+    description: 'Évaluation académique adaptative gratuite pour les élèves de 6 à 17 ans : français, maths et raisonnement. Rapport avec scores estimés et suggestions.',
     images: [`${BASE_URL}/fr/a-propos/opengraph-image`],
   },
 }
@@ -43,7 +43,7 @@ const FAQ_SCHEMA = {
     { '@type': 'Question', name: 'Qui est derrière Eduentry ?', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry a été fondé par Özlem Çimen, une professionnelle de l\'éducation avec plus de 20 ans d\'expérience en tant que professeure d\'anglais, cheffe de département et directrice scolaire au TED Istanbul College, aux ENKA Schools et à l\'Istanbul International Community School (IICS). Elle est titulaire d\'un MBA en Marketing International et d\'un certificat de la Harvard Graduate School of Education.' } },
     { '@type': 'Question', name: 'Eduentry est-il gratuit ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Eduentry est entièrement gratuit — sans abonnement, sans frais cachés, sans niveau premium. L\'évaluation académique, l\'évaluation de personnalité et l\'évaluation de préparation au stage sont toutes gratuites.' } },
     { '@type': 'Question', name: 'Quelle tranche d\'âge Eduentry couvre-t-il ?', acceptedAnswer: { '@type': 'Answer', text: 'L\'évaluation académique couvre les enfants de 6 à 17 ans. L\'évaluation de personnalité basée sur VIA est pour les 6–20 ans. L\'évaluation de préparation au stage est pour les lycéens de 14 ans et plus.' } },
-    { '@type': 'Question', name: 'Qu\'est-ce qui différencie Eduentry des autres outils d\'évaluation ?', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry utilise la technologie d\'évaluation adaptative (Théorie de la Réponse à l\'Item) pour calibrer les questions en temps réel au niveau de compétence de chaque enfant. Les résultats sont comparés aux standards internationaux (PISA, programme national britannique, IB) et présentés sous forme de scores standardisés avec des classements percentiles mondiaux.' } },
+    { '@type': 'Question', name: 'Qu\'est-ce qui différencie Eduentry des autres outils d\'évaluation ?', acceptedAnswer: { '@type': 'Answer', text: 'Les questions deviennent plus faciles ou plus difficiles selon les réponses de l’enfant, et le test se fait à la maison, gratuitement. Les résultats sont des scores estimés sur une échelle de moyenne 100. C’est une évaluation indicative : elle ne repose pas sur un échantillon national d’enfants et ne remplace pas les examens officiels.' } },
   ],
 }
 
@@ -69,7 +69,7 @@ export default function AProposPage() {
           <span className="text-[#4F46E5]">pour tous les enfants, partout dans le monde</span>
         </h1>
         <p className="text-xl text-[#6e6e73] max-w-2xl mx-auto leading-relaxed">
-          Eduentry offre aux parents une vision claire et comparée internationalement de la situation académique de leur enfant — sans frais, en moins d’une heure.
+          Eduentry montre aux parents les domaines scolaires où leur enfant est à l’aise et ceux où il a besoin d’aide. C’est gratuit et cela prend moins d’une heure.
         </p>
       </div>
 
@@ -77,7 +77,7 @@ export default function AProposPage() {
       <section className="mb-16 bg-[#f5f5f7] rounded-2xl p-10">
         <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Notre mission</h2>
         <p className="text-[#6e6e73] leading-relaxed text-lg">
-          Chaque enfant mérite de savoir où il se situe — pas seulement par rapport à ses camarades de classe, mais comparé aux enfants britanniques et à l&apos;échelle internationale. Les évaluations standardisées professionnelles ont traditionnellement été coûteuses et inaccessibles. Eduentry rend cette comparaison gratuite, immédiate et disponible pour toute famille disposant d&apos;une connexion internet.
+          Tous les parents veulent savoir où leur enfant est à l’aise et où il a besoin d’aide. Les évaluations professionnelles sont souvent chères. Eduentry offre un point de départ gratuit à toute famille disposant d’une connexion internet.
         </p>
       </section>
 
@@ -89,17 +89,17 @@ export default function AProposPage() {
             {
               step: '01',
               title: 'Questions adaptatives',
-              body: 'Notre IA génère des questions calibrées à l\'âge de l\'élève et ajuste la difficulté en temps réel selon ses réponses — la même approche utilisée dans PISA et les évaluations MAP.',
+              body: 'Notre IA génère des questions adaptées à l’âge de l’élève et ajuste la difficulté selon ses réponses.',
             },
             {
               step: '02',
               title: 'Score TRI',
-              body: 'Nous utilisons la Théorie de Réponse à l\'Item (TRI) à 2 paramètres pour produire un score standardisé (moyenne 100, ET 15) statistiquement comparable entre groupes d\'âge et sessions.',
+              body: 'Nous calculons le score avec la Théorie de Réponse à l’Item à 2 paramètres, qui tient compte des réponses et de la difficulté des questions. L’échelle a une moyenne de 100 et un écart-type de 15.',
             },
             {
               step: '03',
-              title: 'Références internationales',
-              body: 'Les scores sont mappés en percentiles basés sur le Programme National britannique, PISA, le curriculum commun américain et les cadres IB — pour voir exactement où se situe l\'élève à l\'échelle mondiale.',
+              title: 'Des résultats clairs',
+              body: 'Le rapport donne un score et un percentile estimés par matière, ainsi que les thèmes à travailler. Les comparaisons avec d’autres systèmes scolaires sont seulement approximatives.',
             },
           ].map(({ step, title, body }) => (
             <div key={step} className="space-y-3">
@@ -117,7 +117,7 @@ export default function AProposPage() {
         <div className="grid sm:grid-cols-2 gap-6">
           {[
             { label: 'Français', desc: 'Compréhension, grammaire, orthographe, ponctuation et vocabulaire. Évalué dans la langue du test ; la version anglaise est alignée sur KS1–KS4 et Cambridge IGCSE.' },
-            { label: 'Mathématiques', desc: 'Opérations numériques, algèbre, géométrie, fractions et traitement des données — comparé à la numératie PISA.' },
+            { label: 'Mathématiques', desc: 'Opérations numériques, algèbre, géométrie, fractions et traitement des données.' },
             { label: 'Raisonnement verbal', desc: 'Analogies, relations de mots, séquences et logique — évalués dans le 11+, grammaire et examens d\'accès aux écoles privées.' },
             { label: 'Raisonnement non verbal', desc: 'Reconnaissance de modèles, matrices, séquences et raisonnement spatial — évalue la résolution de problèmes indépendante du langage.' },
           ].map(({ label, desc }) => (

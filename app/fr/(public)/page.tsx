@@ -7,12 +7,10 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: { absolute: 'Évaluation Académique et Personnalité Gratuite | Eduentry' },
   description:
-    'Évaluations gratuites : comparaison académique internationale (6–17 ans), forces de caractère VIA (6–20 ans) et préparation au stage dès 14 ans.',
+    'Évaluations gratuites : niveau scolaire (6–17 ans), forces de caractère VIA (6–20 ans) et préparation au stage dès 14 ans.',
   keywords: [
     'évaluation académique gratuite enfants',
-    'référence internationale enfants France',
     'score standardisé percentile',
-    'évaluation adaptive PISA GCSE',
     'préparation 11+ test gratuit',
     'référence académique 6 17 ans',
     'évaluation préparation stage lycée',
@@ -72,7 +70,7 @@ const ACADEMIC_PROGRAM_SCHEMA_FR = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: 'Évaluation Académique Adaptative — de 6 à 17 ans',
-  description: 'Évaluation adaptative gratuite en Français, Mathématiques, Raisonnement Verbal et Non-Verbal, comparée aux standards du Royaume-Uni, des États-Unis, de PISA et de l\'IB.',
+  description: 'Évaluation adaptative gratuite en français, mathématiques, raisonnement verbal et non verbal. Scores estimés et recommandations.',
   url: 'https://eduentry.com/fr',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: { '@type': 'EducationalOccupationalCredential', name: 'Rapport d\'Évaluation Académique', credentialCategory: 'certificate' },

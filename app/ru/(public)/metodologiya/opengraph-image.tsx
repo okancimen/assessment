@@ -17,7 +17,7 @@ export default function Image() {
           2-param. IRT · MAP ocenivanie · Standartizirovannye bally
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
-          <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Ta zhe nauka chto PISA</div>
+          <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>15 voprosov po predmetu</div>
           <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Srednee 100, SO 15</div>
           <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Besplatno</div>
         </div>

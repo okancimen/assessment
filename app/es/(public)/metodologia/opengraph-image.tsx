@@ -17,7 +17,7 @@ export default function Image() {
           TRI 2 parámetros · Estimación MAP · Puntuaciones estandarizadas
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
-          <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>La misma ciencia que PISA</div>
+          <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>15 preguntas por materia</div>
           <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Media 100, DT 15</div>
           <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Gratuito</div>
         </div>

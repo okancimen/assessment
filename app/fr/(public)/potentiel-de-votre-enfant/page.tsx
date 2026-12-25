@@ -8,14 +8,13 @@ const REGISTER_URL = '/fr/evaluation-academique'
 export const metadata: Metadata = {
   title: { absolute: 'Niveau cognitif de votre enfant : test gratuit | Eduentry' },
   description:
-    "Découvrez le niveau cognitif de votre enfant en moins d'une heure. Évaluation gratuite selon PISA, SAT et GCSE, avec comparaison à ses pairs.",
+    'Voyez où en est votre enfant en français, en maths et en raisonnement grâce à un test adaptatif gratuit. 60 questions, 30 à 45 minutes, scores estimés.',
   keywords: [
     'quel est le statut cognitif de mon enfant',
     'positionnement académique de mon enfant parmi ses pairs',
     'test statut cognitif enfant',
     'évaluation cognitive enfant',
     'test enfant gratuit',
-    'évaluation PISA enfant',
     'test potentiel enfant',
     'test aptitude cognitive gratuit',
     'évaluation académique enfant',
@@ -35,14 +34,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/fr/potentiel-de-votre-enfant`,
     siteName: 'Eduentry',
     title: 'Quel est le Statut Cognitif de Mon Enfant? — Évaluation Académique Gratuite',
-    description: "Découvrez le vrai statut cognitif de votre enfant en moins d'une heure. Évaluation comparative gratuite selon les normes PISA, SAT et GCSE.",
+    description: 'Voyez où en est votre enfant en français, en maths et en raisonnement grâce à un test adaptatif gratuit. 60 questions, 30 à 45 minutes, scores estimés.',
     locale: 'fr_FR',
     images: [{ url: `${BASE_URL}/fr/opengraph-image`, width: 1200, height: 630, alt: "Évaluation Cognitive de Votre Enfant — Eduentry" }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Quel est le Statut Cognitif de Mon Enfant? — Évaluation Académique Gratuite',
-    description: "Découvrez le vrai statut cognitif de votre enfant en moins d'une heure. Évaluation comparative gratuite selon les normes PISA, SAT et GCSE.",
+    description: 'Voyez où en est votre enfant en français, en maths et en raisonnement grâce à un test adaptatif gratuit. 60 questions, 30 à 45 minutes, scores estimés.',
     images: [`${BASE_URL}/fr/opengraph-image`],
   },
 }
@@ -73,34 +72,34 @@ const DOMAINS = [
 const SCIENCE_POINTS = [
   {
     title: 'Test Adaptatif par Ordinateur (CAT)',
-    desc: 'Chaque question est sélectionnée en temps réel en fonction de la réponse précédente. Réponse correcte → question plus difficile. Réponse incorrecte → recalibration. Le système détermine avec précision le niveau réel de capacité de votre enfant en 25–35 questions.',
+    desc: 'La difficulté de chaque question dépend des réponses précédentes. Une bonne réponse amène une question plus difficile, une erreur une question plus facile. Il y a 15 questions par matière.',
   },
   {
     title: 'Modèle IRT à 2 Paramètres Logistiques (2PL)',
-    desc: 'Chaque question est calibrée en utilisant la théorie de réponse à l\'item 2PL et l\'information de Fisher, produisant une estimation de capacité (thêta) avec un intervalle de confiance connu. Les résultats ne sont pas des scores bruts — ce sont des mesures de capacité statistiquement fiables.',
+    desc: 'Le score est calculé avec la Théorie de Réponse à l’Item (2PL), à partir des réponses et de la difficulté des questions. Il en dit plus qu’un simple nombre de bonnes réponses, mais cela reste une estimation, pas une mesure exacte.',
   },
   {
     title: 'Échelle Mondiale Standard',
-    desc: 'Échelle standard avec Moyenne = 100, ET = 15. Comparée à des normes internationales alignées sur UK 11+/GCSE, les attentes par classe aux États-Unis, les niveaux PISA et la préparation au programme IB.',
+    desc: 'Une échelle de moyenne 100 et d’écart-type 15. Les scores sont des estimations : ils ne reposent pas sur un échantillon national ou international d’enfants et ne sont pas interchangeables avec des résultats officiels.',
   },
 ]
 
 const FAQS = [
   {
     q: "Que montre l'évaluation du statut cognitif de mon enfant?",
-    a: "L'évaluation indique le positionnement actuel de votre enfant dans trois domaines cognitifs indépendants: le raisonnement verbal (compréhension du langage et analogies), le raisonnement numérique (reconnaissance de motifs et logique mathématique) et la pensée visuo-spatiale (analyse des formes et relations 3D). Chaque domaine produit un score de percentile par rapport aux normes d'âge internationales — montrant précisément où il se situe parmi ses pairs, sans étiqueter quoi que ce soit comme une 'faiblesse'.",
+    a: 'L’évaluation porte sur quatre domaines : français, mathématiques, raisonnement verbal et raisonnement non verbal. Chacun donne un score estimé, sur une échelle de moyenne 100, et un percentile. Le percentile est calculé à partir d’une courbe normale standard ; ce n’est pas un classement entre élèves réels.',
   },
   {
     q: 'Les notes scolaires révèlent-elles le vrai potentiel de mon enfant?',
-    a: 'Non. Les notes mesurent l\'intelligence cristallisée — les connaissances acquises et reproduites. Or, de nombreux enfants brillants excellent en intelligence fluide: le raisonnement, la reconnaissance de motifs et la résolution de problèmes que les examens scolaires mesurent rarement. C\'est pourquoi des enfants à haut potentiel peuvent avoir de mauvaises notes.',
+    a: 'Pas toujours. Les notes montrent surtout ce qui a été enseigné en classe. Des compétences comme le raisonnement ou la reconnaissance de motifs y apparaissent moins. Les notes et ce test peuvent donc donner des résultats différents, et il est utile de regarder les deux.',
   },
   {
     q: "L'évaluation est-elle gratuite?",
-    a: "Oui, entièrement gratuite. L'inscription est requise mais il n'y a aucun frais, abonnement ou coût caché. Un rapport de profil cognitif à quatre domaines est généré instantanément à la fin du test.",
+    a: 'Oui, entièrement gratuite. Il n’y a ni frais ni abonnement, et vous pouvez commencer sans créer de compte. Un compte gratuit est nécessaire pour voir le rapport complet.',
   },
   {
     q: 'Combien de temps dure le test?',
-    a: 'Moins d\'une heure. Le format adaptatif offre des mesures plus précises avec moins de questions que les tests à choix multiples standard. Le test est sauvegardable — votre enfant peut reprendre là où il s\'est arrêté.',
+    a: 'Environ 10 minutes par matière, soit 30 à 45 minutes au total. Le test est enregistré : votre enfant peut reprendre là où il s’est arrêté.',
   },
   {
     q: 'À quelle tranche d\'âge convient-il?',
@@ -108,23 +107,23 @@ const FAQS = [
   },
   {
     q: 'Que m\'apprend le rapport?',
-    a: 'Le rapport contient les scores de percentile dans quatre domaines cognitifs par rapport aux normes d\'âge internationales, le domaine le plus fort, le domaine prioritaire de développement et des insights parentaux générés par IA pour chaque domaine. Un guide concret pour choisir une école et prendre des décisions sur le soutien ciblé.',
+    a: 'Le rapport contient des scores et percentiles estimés dans quatre domaines, le domaine le plus fort, celui à travailler en priorité et des suggestions générées par IA. Il ne doit pas être le seul critère pour des décisions comme le choix d’une école.',
   },
   {
     q: 'En quoi est-ce différent des tests scolaires?',
-    a: 'Les tests scolaires mesurent les connaissances d\'un programme spécifique. Ce test mesure le potentiel cognitif — comment l\'enfant pense — indépendamment du programme. Il permet une comparaison équitable entre enfants de différents pays ou systèmes scolaires.',
+    a: 'Les contrôles scolaires mesurent les connaissances d’un programme précis. Ce test porte sur le français et les maths, mais aussi sur le raisonnement verbal et non verbal. Les questions deviennent plus faciles ou plus difficiles selon les réponses.',
   },
   {
     q: 'Mon enfant a une intelligence spatiale élevée mais de mauvaises notes. Est-ce normal?',
-    a: 'Très courant. Une intelligence spatiale élevée est généralement sous-estimée par les tests académiques standard. Selon les données de l\'OCDE, les élèves dans le quartile supérieur du raisonnement fluide mais dans la moitié inférieure des résultats scolaires représentent 12 à 18% de tous les élèves — un groupe chroniquement sous-estimé par les systèmes scolaires.',
+    a: 'Oui, cela peut arriver. Le raisonnement spatial se voit peu dans les notes scolaires. Si l’écart est important ou vous inquiète, parlez-en à son enseignant.',
   },
   {
     q: 'Puis-je partager les résultats avec l\'école?',
-    a: 'Oui. Un rapport d\'évaluation standardisé transforme les réunions parents-professeurs et les entretiens d\'orientation. "97e percentile en raisonnement spatial" est un outil de plaidoyer bien plus puissant que "semble intelligent mais dispersé."',
+    a: 'Oui. Vous pouvez partager le rapport avec l’enseignant : c’est un bon point de départ pour parler des points forts et des points faibles. Précisez qu’il s’agit d’une évaluation indicative faite à la maison, et non d’un résultat officiel.',
   },
   {
     q: "Cela identifie-t-il la surdouance ou les talents spéciaux?",
-    a: 'Oui. Un score supérieur au 90e percentile dans les trois domaines est un indicateur fort pour un programme de surdouance. Le test détecte également les incohérences dans les profils de scores, orientant vers une évaluation spécialisée pour la dyslexie, la dyscalculie ou la double exceptionnalité.',
+    a: 'Non. Ce test ne peut pas diagnostiquer la douance, ni des troubles comme la dyslexie, la dyscalculie ou le TDAH. Un score élevé peut être une bonne raison d’en parler à l’école. Un résultat formel demande l’évaluation d’un professionnel.',
   },
 ]
 
@@ -134,7 +133,7 @@ const PAGE_SCHEMA = {
   '@id': `${BASE_URL}/fr/potentiel-de-votre-enfant#webpage`,
   url: `${BASE_URL}/fr/potentiel-de-votre-enfant`,
   name: 'Quel est le Statut Cognitif de Mon Enfant? — Évaluation Académique Gratuite',
-  description: "Découvrez le vrai statut cognitif de votre enfant en moins d'une heure. Évaluation comparative gratuite selon les normes PISA, SAT et GCSE.",
+  description: 'Voyez où en est votre enfant en français, en maths et en raisonnement grâce à un test adaptatif gratuit. 60 questions, 30 à 45 minutes, scores estimés.',
   inLanguage: 'fr',
   isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
@@ -144,7 +143,7 @@ const SERVICE_SCHEMA = {
   '@type': 'Service',
   '@id': `${BASE_URL}/fr/potentiel-de-votre-enfant#service`,
   name: 'Évaluation Cognitive Enfant',
-  description: 'Évaluation cognitive adaptative gratuite pour les enfants de 6 à 17 ans. Compare le raisonnement verbal, numérique et spatial selon les normes PISA, SAT et GCSE.',
+  description: 'Évaluation adaptative gratuite pour les enfants de 6 à 17 ans : français, mathématiques, raisonnement verbal et non verbal.',
   provider: { '@type': 'Organization', name: 'Eduentry', url: BASE_URL },
   url: `${BASE_URL}/fr/potentiel-de-votre-enfant`,
   inLanguage: 'fr',
@@ -203,7 +202,7 @@ export default function PotentielDeVotreEnfantPage() {
           </h1>
 
           <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-            Comparez les capacités cognitives et la préparation académique selon les normes internationales <strong>PISA, SAT et GCSE</strong> en moins d'une heure. Révélez le vrai potentiel que les notes scolaires ne montrent pas.
+            60 questions dans quatre domaines, dont la difficulté s’ajuste aux réponses de votre enfant. Vous recevez un rapport gratuit sur ses points forts et ce qu’il doit travailler. Les scores sont des estimations.
           </p>
 
           <Link
@@ -214,7 +213,7 @@ export default function PotentielDeVotreEnfantPage() {
           </Link>
 
           <p className="mt-4 text-xs text-gray-500">
-            Comparaison Internationale Gratuite &nbsp;•&nbsp; 100% Confidentiel &nbsp;•&nbsp; Rapport PDF de Profil Cognitif Instantané
+            Gratuit &nbsp;•&nbsp; Commencez sans compte &nbsp;•&nbsp; 30 à 45 minutes environ
           </p>
         </div>
       </section>
@@ -222,7 +221,7 @@ export default function PotentielDeVotreEnfantPage() {
       <section className="border-y border-gray-100 bg-white py-5 px-6">
         <div className="max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-4">
           {[
-            { icon: '📊', label: 'PISA, SAT & GCSE', sub: 'Modèles IRT Standard' },
+            { icon: '📊', label: 'Questions adaptatives', sub: 'Théorie de Réponse à l’Item (TRI)' },
             { icon: '🇸🇬', label: 'Magenta Networks', sub: 'Entité Enregistrée à Singapour' },
             { icon: '🤖', label: 'Claude AI (Anthropic)', sub: 'Moteur de Test Adaptatif' },
             { icon: '🔒', label: 'Conforme RGPD', sub: 'Confidentialité des Données Élèves' },
@@ -240,10 +239,10 @@ export default function PotentielDeVotreEnfantPage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Quel est le statut cognitif de mon enfant?</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>Le statut cognitif de votre enfant est évalué dans trois domaines cognitifs indépendants:</strong> le raisonnement verbal (compréhension du langage et analogies), le raisonnement numérique (reconnaissance de motifs et logique mathématique) et la pensée visuo-spatiale (analyse des formes et relations 3D). Le test adaptatif gratuit produit un score de percentile distinct pour chaque domaine par rapport aux normes d&apos;âge internationales — indiquant précisément où il se situe parmi ses pairs à l&apos;échelle mondiale.
+            <strong>Le test porte sur quatre domaines :</strong> français, mathématiques, raisonnement verbal et raisonnement non verbal. Chacun donne un score estimé, sur une échelle de moyenne 100, et un percentile. Ce n’est pas un classement entre élèves réels.
           </p>
           <p className="text-gray-600 leading-relaxed mb-6">
-            Les notes scolaires ne peuvent pas répondre à cette question — car elles mesurent les connaissances d&apos;un programme spécifique dans une école, avec un enseignant donné. Elles ne mesurent pas le potentiel cognitif selon les normes internationales. Selon les données de l&apos;OCDE, les élèves dans le quartile supérieur du raisonnement fluide mais dans la moitié inférieure des résultats scolaires représentent <strong>12 à 18%</strong> de tous les élèves — un groupe chroniquement sous-estimé par les systèmes scolaires. La méta-analyse de John Hattie (plus de 900 études) identifie l&apos;évaluation diagnostique avec un effet de taille de 0,67 — parmi les interventions éducatives les plus efficaces.
+            Les notes montrent surtout ce qui a été enseigné en classe. Ce test regarde aussi le raisonnement et peut donc donner une image différente. Le mieux est de tenir compte des deux.
           </p>
           <Link
             href={REGISTER_URL}
@@ -258,7 +257,7 @@ export default function PotentielDeVotreEnfantPage() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-3">Que mesurons-nous?</h2>
-            <p className="text-gray-500 text-base">Quatre domaines cognitifs indépendants — chacun mesuré avec un score de percentile international distinct.</p>
+            <p className="text-gray-500 text-base">Quatre domaines, chacun avec son score et son percentile estimés.</p>
           </div>
           <div className="grid sm:grid-cols-2 gap-5">
             {DOMAINS.map((d) => (
@@ -287,22 +286,22 @@ export default function PotentielDeVotreEnfantPage() {
             ))}
           </div>
           <p className="text-sm text-gray-500 mt-8 leading-relaxed">
-            La même architecture de test est utilisée dans <strong>NWEA MAP</strong> et <strong>CAT4</strong>, des évaluations standard appliquées à plus de 10 millions d&apos;élèves dans le monde. La méta-analyse de John Hattie portant sur plus de 900 études identifie la taille d&apos;effet de l&apos;évaluation diagnostique à 0,67 — parmi les interventions éducatives les plus efficaces.
+            Des tests comme le CAT4 et le NWEA MAP sont étalonnés sur de grands groupes d’élèves. Eduentry est une évaluation indicative gratuite : elle ne les remplace pas et ses scores ne sont pas interchangeables avec les leurs.
           </p>
         </div>
       </section>
 
       <section className="py-20 px-6 bg-[#f9f8ff]">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-3">Exemple de Rapport: Profil de Talent Mondial</h2>
-          <p className="text-gray-500 text-base mb-10">Lorsque le test est terminé, les parents reçoivent un rapport détaillé montrant les classements en percentile dans quatre domaines — le positionnement cognitif précis de leur enfant parmi ses pairs à l&apos;échelle mondiale.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mb-3">Exemple de Rapport : Profil en Quatre Domaines</h2>
+          <p className="text-gray-500 text-base mb-10">Lorsque le test est terminé, les parents reçoivent un rapport détaillé avec des scores et percentiles estimés dans quatre domaines.</p>
 
           <Link href="/fr/exemple-de-rapport" className="block group">
             <div className="border-2 border-indigo-100 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:border-indigo-300 transition-all bg-gradient-to-br from-indigo-50 to-white">
               <div className="bg-indigo-600 px-6 py-4 text-left">
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-white font-bold text-sm">Profil de Talent Mondial</p>
+                    <p className="text-white font-bold text-sm">Profil en Quatre Domaines</p>
                     <p className="text-indigo-200 text-xs mt-0.5">Eduentry · Rapport d&apos;Évaluation Cognitive</p>
                   </div>
                   <div className="bg-white/20 rounded-lg px-3 py-1">
@@ -313,10 +312,10 @@ export default function PotentielDeVotreEnfantPage() {
               <div className="p-6">
                 <div className="grid grid-cols-2 gap-3 mb-5">
                   {[
-                    { label: 'Français & Littératie', score: '87', pct: '82e Percentile' },
-                    { label: 'Mathématiques & Numérique', score: '94', pct: '91e Percentile' },
-                    { label: 'Raisonnement Verbal', score: '79', pct: '74e Percentile' },
-                    { label: 'Raisonnement Spatial', score: '112', pct: '97e Percentile' },
+                    { label: 'Français & Littératie', score: '105', pct: '63e Percentile' },
+                    { label: 'Mathématiques & Numérique', score: '112', pct: '79e Percentile' },
+                    { label: 'Raisonnement Verbal', score: '118', pct: '88e Percentile' },
+                    { label: 'Raisonnement Spatial', score: '124', pct: '95e Percentile' },
                   ].map((item) => (
                     <div key={item.label} className="bg-white border border-gray-100 rounded-xl p-4 text-left shadow-sm">
                       <p className="text-[11px] text-gray-500 mb-1">{item.label}</p>
@@ -327,7 +326,7 @@ export default function PotentielDeVotreEnfantPage() {
                 </div>
                 <div className="bg-indigo-50 rounded-xl p-4 text-left">
                   <p className="text-xs font-bold text-indigo-900 mb-1">🏆 Domaine le Plus Fort: Raisonnement Spatial</p>
-                  <p className="text-xs text-indigo-700 leading-relaxed">Votre enfant performe bien au-dessus de la norme d&apos;âge internationale en reconnaissance de motifs et en raisonnement spatial. Ce domaine présente une forte corrélation avec les STEM, l&apos;ingénierie et le design.</p>
+                  <p className="text-xs text-indigo-700 leading-relaxed">L’enfant de l’exemple est nettement au-dessus de la moyenne de l’échelle en reconnaissance de motifs et en raisonnement spatial.</p>
                 </div>
                 <p className="text-indigo-600 text-sm font-semibold mt-4 group-hover:underline">Voir l&apos;exemple de rapport complet →</p>
               </div>
@@ -341,7 +340,7 @@ export default function PotentielDeVotreEnfantPage() {
             >
               Évaluer le Potentiel Cognitif (Gratuit)
             </Link>
-            <p className="mt-3 text-xs text-gray-500">Comparaison Internationale Gratuite &nbsp;•&nbsp; 100% Confidentiel &nbsp;•&nbsp; Rapport PDF de Profil Cognitif Instantané</p>
+            <p className="mt-3 text-xs text-gray-500">Gratuit &nbsp;•&nbsp; Commencez sans compte &nbsp;•&nbsp; 30 à 45 minutes environ</p>
           </div>
         </div>
       </section>

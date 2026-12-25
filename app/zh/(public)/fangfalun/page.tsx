@@ -7,7 +7,7 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: '评估方法论：IRT与VIA',
   description: '两参数IRT自适应学业测试与VIA品格优势框架性格评估——针对6–17岁儿童的两种独立方法论。',
-  keywords: ['自适应测试方法论', 'IRT项目反应理论', 'PISA评估标准', '标准化分数量表', '2PL模型儿童评估'],
+  keywords: ['自适应测试方法论', 'IRT项目反应理论', '标准化分数量表', '2PL模型儿童评估'],
   alternates: {
     canonical: `${BASE_URL}/zh/fangfalun`,
     languages: METHODOLOGY_LANGUAGES,
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: '评估方法论 — Eduentry如何工作',
-    description: '与PISA、GCSE和SAT相同的心理测量科学——两参数IRT自适应评估。',
+    description: '自适应题目、两参数IRT模型与MAP估计：分数如何计算、代表什么、又不能说明什么。',
     url: `${BASE_URL}/zh/fangfalun`,
     locale: 'zh_CN',
     images: [{ url: `${BASE_URL}/zh/fangfalun/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry评估方法论' }],
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: '评估方法论 — Eduentry如何工作',
-    description: '与PISA、GCSE和SAT相同的心理测量科学——两参数IRT自适应评估。',
+    description: '自适应题目、两参数IRT模型与MAP估计：分数如何计算、代表什么、又不能说明什么。',
     images: [`${BASE_URL}/zh/fangfalun/opengraph-image`],
   },
 }
@@ -42,9 +42,9 @@ const FAQ_SCHEMA = {
   '@type': 'FAQPage',
   mainEntity: [
     { '@type': 'Question', name: '什么是自适应测试？', acceptedAnswer: { '@type': 'Answer', text: '自适应测试是一种根据孩子之前的答题情况实时调整每道题目的技术。与传统的固定题目测试不同，该方法会根据每位学生的实际表现动态调整题目难度。' } },
-    { '@type': 'Question', name: '什么是题目反应理论（IRT）？', acceptedAnswer: { '@type': 'Answer', text: '题目反应理论（IRT）是一种测量理论，它根据每道题目的统计特性（难度、区分度和猜测因子）进行建模。Eduentry的测评基于IRT，能够提供精准的能力估计，并与国际基准进行比较。' } },
-    { '@type': 'Question', name: 'Eduentry的方法论是如何运作的？', acceptedAnswer: { '@type': 'Answer', text: '每当孩子回答一道题，系统会即时更新能力估计值，并据此调整下一道题的难度。这使得测评结果比标准测试更加精准，且所需题目数量大幅减少。' } },
-    { '@type': 'Question', name: '测评结果是否与国际标准对标？', acceptedAnswer: { '@type': 'Answer', text: '是的。Eduentry的测评结果旨在与PISA、英国国家课程及IB等国际标准进行比较。系统提供标准化分数及全球百分位排名。' } },
+    { '@type': 'Question', name: '什么是题目反应理论（IRT）？', acceptedAnswer: { '@type': 'Answer', text: '题目反应理论（IRT）是一种测量方法，它把孩子的水平与答对某道题的概率联系起来。Eduentry使用两参数模型，考虑每道题的难度和区分度。' } },
+    { '@type': 'Question', name: 'Eduentry的方法论是如何运作的？', acceptedAnswer: { '@type': 'Answer', text: '每当孩子回答一道题，系统会更新对其水平的估计，并调整下一道题的难度。每个科目15道题。结果是估算值，而不是精确测量。' } },
+    { '@type': 'Question', name: '测评结果是否与国际标准对标？', acceptedAnswer: { '@type': 'Answer', text: '并非正式对标。报告会给出与英国国家课程、美国年级水平、PISA和IB的粗略比较，但这些不是由官方考试换算而来的分数。分数并非基于全国或国际儿童样本，百分位是根据标准正态曲线估算的。' } },
     { '@type': 'Question', name: '什么是VIA品格优势框架？', acceptedAnswer: { '@type': 'Answer', text: 'VIA品格优势框架由积极心理学先驱马丁·塞利格曼博士和克里斯托弗·彼得森博士开发。该框架识别出24项普世性格特征，归纳于6大核心美德：智慧、勇气、人性、公正、节制与超越。已在不同文化中获得验证，被190多个国家的研究人员使用。' } },
     { '@type': 'Question', name: '为什么性格评估由家长而非孩子填写？', acceptedAnswer: { '@type': 'Answer', text: '儿童的自我认知——尤其是6至13岁——变化迅速且可能前后不一致。家长观察反映了每天陪伴孩子的人的客观视角，能产生更稳定、准确的性格档案。' } },
   ],
@@ -76,7 +76,7 @@ export default function FangfalunPage() {
         <div className="rounded-2xl border-2 border-[#4F46E5] bg-[#eef2ff] p-6">
           <p className="text-xs font-bold text-[#4F46E5] uppercase tracking-wider mb-2">方法论 1</p>
           <h2 className="text-lg font-bold text-[#1d1d1f] mb-2">IRT学业评估</h2>
-          <p className="text-sm text-[#636366] leading-relaxed">通过自适应题目与2PL IRT得出标准化学业分数——均值100、标准差15量表，附国际对标。</p>
+          <p className="text-sm text-[#636366] leading-relaxed">通过自适应题目与2PL IRT得出的学业估算分数，采用平均分100、标准差15的量表。</p>
         </div>
         <div className="rounded-2xl border-2 border-violet-300 bg-violet-50 p-6">
           <p className="text-xs font-bold text-violet-600 uppercase tracking-wider mb-2">方法论 2</p>
@@ -98,21 +98,21 @@ export default function FangfalunPage() {
             传统测试对所有学生使用相同的题目。自适应测试会根据每位学生的表现实时调整题目选择——答对则下一题更难，答错则下一题更容易。
           </p>
           <p className="text-[#636366] leading-relaxed">
-            这使评估更高效（相同精度所需题目更少）也更准确（通过消除地板效应和天花板效应），同时对学生更公平（因为他们始终面对匹配其实际水平的题目）。
+            这样孩子可以少花时间在过于简单或过于困难的题目上。不过，每个科目15道题得出的仍是估算值，而不是精确测量。
           </p>
         </section>
 
         <section>
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">两参数逻辑模型（2PL IRT）</h2>
           <p className="text-[#636366] leading-relaxed mb-4">
-            Eduentry使用两参数逻辑模型（2PL），这是项目反应理论（IRT）的一种形式——与PISA、GCSE和SAT使用的模型相同。
+            Eduentry使用两参数逻辑模型（2PL），这是项目反应理论（IRT）的一种形式，在教育测量中广泛使用。难度和区分度的数值由我们根据10个难度等级设定，并非根据大量学生的作答计算得出。
           </p>
           <div className="grid sm:grid-cols-2 gap-4 mt-6">
             {[
-              { title: '难度参数（b）', desc: '反映题目难易程度的校准值。难度高的题目可以更好地区分高能力学生；难度低的题目对评估低能力学生更有价值。' },
-              { title: '区分度参数（a）', desc: '反映题目在区分不同能力水平学生方面有效性的校准值。区分度高的题目能精确指出学生能力的分界点。' },
-              { title: 'Fisher信息量', desc: '系统使用Fisher信息量选择下一道题——即在当前能力估计附近提供最大信息量的题目，从而使每次作答都最大化测量精度。' },
-              { title: '能力估计更新', desc: '每次作答后，系统更新学生的能力（θ）估计。评估越深入，估计越精确——这就是为什么完成更多题目能得到更可靠的分数。' },
+              { title: '难度参数（b）', desc: '反映题目难易程度的数值。较难的题目有助于区分高水平学生，较易的题目对了解基础较弱的学生更有用。' },
+              { title: '区分度参数（a）', desc: '反映题目区分不同水平学生的能力的数值。' },
+              { title: 'Fisher信息量', desc: '系统用Fisher信息量选择下一道题的难度，即在当前水平估计附近最有参考价值的难度。' },
+              { title: '能力估计更新', desc: '每次作答后，系统更新对学生水平（θ）的估计。答题越多，估计通常越稳定。' },
             ].map(({ title, desc }) => (
               <div key={title} className="bg-[#f5f5f7] rounded-3xl p-6 border border-[#d2d2d7]">
                 <h3 className="font-bold text-[#1d1d1f] mb-2 text-sm">{title}</h3>
@@ -125,7 +125,7 @@ export default function FangfalunPage() {
         <section>
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">标准化量表</h2>
           <p className="text-[#636366] leading-relaxed mb-6">
-            Eduentry使用均值100、标准差15的标准化量表——与CAT4相同的量表。这意味着：
+            分数采用平均分100、标准差15的量表，范围为70至130：
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 mb-6">
             {[
@@ -142,7 +142,7 @@ export default function FangfalunPage() {
             ))}
           </div>
           <p className="text-sm text-[#636366]">
-            68%的学生分数在85至115之间。英国CAT4和许多专业认知评估也使用这一量表。PISA使用另一种量表（均值500、标准差100）。
+            CAT4等测试也使用平均分为100的量表，但这并不意味着分数可以互换。Eduentry的分数并非基于全国儿童样本，百分位根据标准正态曲线估算。
           </p>
           <p className="text-sm text-[#636366] mt-3">
             想看看这些分数在实际报告中如何呈现？{' '}
@@ -151,16 +151,16 @@ export default function FangfalunPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">国际基准对标</h2>
+          <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">与其他教育体系的粗略比较</h2>
           <p className="text-[#636366] leading-relaxed mb-4">
-            Eduentry分数对标四个主要国际框架：
+            报告会根据总分所在区间，为四个教育体系各附一条简短说明。这些说明仅供参考，不是由官方考试换算而来的结果。
           </p>
           <ul className="space-y-3">
             {[
-              { framework: '英国国家课程', desc: '分数对应关键阶段2、3和4的预期年级水平。' },
-              { framework: 'PISA能力等级', desc: '分数对应PISA六级能力框架，直接可与OECD基准对标。' },
-              { framework: '美国年级水平', desc: '分数对应美国常见核心标准和年级水平预期。' },
-              { framework: 'IB课程', desc: '分数对应国际文凭课程的知识和技能预期。' },
+              { framework: '英国国家课程', desc: '该分数区间与同龄人预期水平相比可能意味着什么。它不是教师的正式评估，也不是11+成绩。' },
+              { framework: 'PISA能力等级', desc: 'PISA测试的是15岁学生的样本，不会给每个孩子单独打分，因此报告中的说明只是粗略比较。' },
+              { framework: '美国年级水平', desc: '该分数区间与年级水平相比可能意味着什么。并非基于州考试或NWEA MAP成绩。' },
+              { framework: 'IB课程', desc: '关于IB课程的大致参考，不能代替学校的录取决定。' },
             ].map(({ framework, desc }) => (
               <li key={framework} className="flex items-start gap-3">
                 <svg className="w-4 h-4 text-[#4F46E5] mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -262,13 +262,13 @@ export default function FangfalunPage() {
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">透明度</h2>
           <div className="space-y-4">
             <p className="text-[#636366] leading-relaxed">
-              Eduentry提供强大的自适应评估方案，能精准反映每位学生的学业能力。
+              Eduentry是一项免费的参考性测评，帮助您了解孩子的强项以及需要练习的地方。
             </p>
             <p className="text-[#636366] leading-relaxed">
-              传统评估通常受限于固定题目集，导致结果可能反映的是试卷难度而非学生的真实能力。Eduentry通过AI驱动的自适应引擎消除了这一局限——该引擎根据每位学生的作答持续调整题目难度。因此，结果反映的是学生的真实潜力，而非试卷结构。
+              分数是估算值。它基于每科15道题，而不是全国儿童样本；如果孩子疲倦或分心，分数也可能变化。题目由AI生成。
             </p>
             <p className="text-[#636366] leading-relaxed">
-              虽然Eduentry的方法论与CAT4、GL Assessment和WISC有所不同，但其结果为教育规划和决策提供了可靠且可操作的依据。当需要正式诊断性评估时，Eduentry能有效补充成熟的心理测量工具。
+              Eduentry不能代替CAT4、GL Assessment或WISC，其分数也不能与这些测试的分数互换。它不是智商测试，也不能诊断学习困难。在做重要决定之前，请咨询学校或专业人士。
             </p>
           </div>
         </section>
@@ -278,7 +278,7 @@ export default function FangfalunPage() {
       <div className="mt-20 border-t border-[#d2d2d7] pt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
         <div>
           <p className="font-semibold text-[#1d1d1f] mb-1">准备开始评估了吗？</p>
-          <p className="text-sm text-[#636366]">免费 · 60分钟 · 国际对标</p>
+          <p className="text-sm text-[#636366]">免费 · 约30–45分钟 · 无需注册</p>
         </div>
         <Link href="/zh/auth/register" className="bg-[#4F46E5] text-white px-8 py-3.5 rounded-full text-sm font-semibold hover:bg-[#4338CA] transition-colors shrink-0">
           开始免费评估 →

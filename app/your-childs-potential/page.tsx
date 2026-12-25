@@ -11,21 +11,18 @@ const REGISTER_URL = '/academic-assessment'
 export const metadata: Metadata = {
   title: { absolute: "Your Child's Cognitive Level: Free Assessment | Eduentry" },
   description:
-    "Find your child's cognitive level within an hour. A free adaptive assessment benchmarked against PISA, SAT and GCSE, with peer comparison.",
+    "See how your child is doing in English, maths and reasoning with a free adaptive test. 60 questions, about 30–45 minutes, with estimated scores.",
   keywords: [
     "what is my child's cognitive status",
     "child cognitive standing among peers",
     "child academic status test",
     'child cognitive assessment',
     'free child test',
-    'PISA assessment child',
     "child's potential test",
     'cognitive ability test free',
     'child academic assessment',
     'verbal reasoning test child',
     'adaptive test child',
-    'child IQ test free',
-    'international norm benchmark',
     'child school report analysis',
   ],
   alternates: {
@@ -39,7 +36,7 @@ export const metadata: Metadata = {
     siteName: 'Eduentry',
     title: "What Is My Child's Cognitive Status? — Free Academic Assessment",
     description:
-      "Discover your child's true cognitive status within an hour. Free adaptive assessment benchmarked against PISA, SAT and GCSE — see how they compare to peers worldwide.",
+      "See how your child is doing in English, maths and reasoning with a free adaptive test. 60 questions, about 30–45 minutes, with estimated scores.",
     locale: 'en_GB',
     images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: "Your Child's Cognitive Assessment — Eduentry" }],
   },
@@ -47,7 +44,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: "What Is My Child's Cognitive Status? — Free Academic Assessment",
     description:
-      "Discover your child's true cognitive status within an hour. Free adaptive assessment benchmarked against PISA, SAT and GCSE — see how they compare to peers worldwide.",
+      "See how your child is doing in English, maths and reasoning with a free adaptive test. 60 questions, about 30–45 minutes, with estimated scores.",
     images: [`${BASE_URL}/opengraph-image`],
   },
 }
@@ -97,7 +94,7 @@ const STEPS = [
   {
     n: '3',
     title: 'Get the full report instantly',
-    body: 'A standardised score, international percentile ranking, and AI-generated insights for each subject — delivered immediately after the test.',
+    body: 'A score (average 100), an estimated percentile and AI-written suggestions for each subject, straight after the test.',
   },
 ]
 
@@ -107,23 +104,23 @@ const SCIENCE_POINTS = [
     body: 'Each question is selected based on the previous answer. Correct → harder. Wrong → recalibrated. The result is a precise ability estimate, not a raw count of right answers.',
   },
   {
-    title: 'Statistically reliable — not just a percentage',
-    body: 'Scoring uses Item Response Theory — the same method behind NWEA MAP and CAT4. You get a standardised score with a known confidence interval, comparable across different test sittings.',
+    title: 'More than a percentage of right answers',
+    body: 'The score comes from your child\'s answers and from how hard the questions were, using Item Response Theory. It tells you more than a count of right answers, but it is still an estimate.',
   },
   {
-    title: 'International benchmark scale',
-    body: 'Mean 100, SD 15 — the same scale used by GL Assessment, NFER, and most UK standardised tests. On this scale, 115 is where the top 16% begins. Eduentry scores are estimates and are not based on a national sample.',
+    title: 'A scale with an average of 100',
+    body: 'Mean 100, SD 15. On this scale, 115 is where the top 16% of a standard bell curve begins. Eduentry scores are estimates, are not based on a national sample, and are not interchangeable with GL Assessment or CAT4 scores.',
   },
 ]
 
 const FAQS = [
   {
     q: "What does my child's assessment show?",
-    a: "The assessment shows your child's current standing across four independent domains: English & Literacy, Maths & Numerical Reasoning, Verbal Reasoning, and Non-Verbal Spatial Reasoning. Each domain produces a separate standardised score and percentile against international age norms — showing exactly where they stand among peers worldwide.",
+    a: "The assessment covers four areas: English & Literacy, Maths & Numerical Reasoning, Verbal Reasoning, and Non-Verbal Spatial Reasoning. Each gives an estimated score, on a scale with an average of 100, and a percentile. The percentile comes from a standard bell curve. It is not a ranking against real pupils.",
   },
   {
     q: "Do school grades show my child's real potential?",
-    a: 'No. School grades measure crystallized intelligence — learned and reproduced knowledge. Many intelligent children excel in fluid intelligence: reasoning, pattern recognition, and problem-solving that school exams rarely measure. This is why a significant proportion of high-potential children can have poor grades.',
+    a: 'Not always. School grades mostly show what has been taught in class. Skills such as reasoning and spotting patterns appear less often in school exams. Grades and this test can therefore give different results, and it helps to look at both.',
   },
   {
     q: 'Is the assessment free?',
@@ -131,7 +128,7 @@ const FAQS = [
   },
   {
     q: 'How long does the test take?',
-    a: 'Around 10 minutes per subject — your child sees a score after each one. The full report unlocks after all four subjects (30–45 minutes in total). The adaptive format makes fewer but more accurate measurements than standard multiple-choice tests, and the test can be saved and resumed across multiple sessions.',
+    a: 'Around 10 minutes per subject — your child sees a score after each one. The full report unlocks after all four subjects (30–45 minutes in total). The test can be saved and resumed across multiple sessions.',
   },
   {
     q: 'What can this assessment not tell me?',
@@ -143,23 +140,23 @@ const FAQS = [
   },
   {
     q: 'What does the report tell me?',
-    a: 'The report includes: standardised scores and percentile rankings in four domains against international age norms, your child\'s strongest domain, priority development area, and AI-generated insights for each subject. It gives a concrete guide for school selection, selective entry preparation, and targeted support decisions.',
+    a: 'The report includes estimated scores and percentiles in four areas, your child\'s strongest area, the area to work on first, and AI-written suggestions for each subject. Do not use it as the only basis for decisions such as choosing a school.',
   },
   {
     q: 'How is this different from school tests?',
-    a: "School tests measure knowledge in a specific curriculum. This test measures cognitive ability — how the child thinks — independent of curriculum knowledge. It allows fair comparison of children from different countries or school systems.",
+    a: "School tests measure knowledge of a specific curriculum. This test covers English and maths, and also verbal and non-verbal reasoning. The questions get easier or harder depending on your child's answers.",
   },
   {
     q: 'My child has high spatial scores but poor grades. Is that normal?',
-    a: "Yes, very common. High spatial reasoning is often undervalued by standard academic tests. According to OECD data, students in the top quartile of fluid reasoning but in the bottom half of school achievement represent 12–18% of all students — a group chronically underestimated by school systems.",
+    a: "Yes, it can happen. Spatial reasoning shows up very little in school grades. If the gap is large or worries you, talk to your child's teacher.",
   },
   {
     q: 'Can I share the results with the school?',
-    a: 'Yes. A report from a standardised assessment transforms parent-teacher meetings. "97th percentile in spatial reasoning" is a much more powerful advocacy tool than "seems intelligent but scattered."',
+    a: 'Yes. You can share the report with a teacher. It is a good starting point for talking about strengths and weaker areas. Explain that it is a practice benchmark taken at home, not an official result.',
   },
   {
     q: 'Does it identify giftedness or special talents?',
-    a: 'Yes. Children scoring above the 90th percentile in all four domains show strong indication for gifted programme candidacy. The test also catches inconsistencies in score patterns, which can point towards specialist assessment for conditions like dyslexia, dyscalculia, or twice-exceptionality.',
+    a: 'No. This test cannot identify giftedness, and it cannot diagnose conditions such as dyslexia, dyscalculia or ADHD. A high score can be a good reason to talk to the school. A formal result needs an assessment by a qualified professional.',
   },
 ]
 
@@ -169,7 +166,7 @@ const PAGE_SCHEMA = {
   '@id': `${BASE_URL}/your-childs-potential#webpage`,
   url: `${BASE_URL}/your-childs-potential`,
   name: "What Is My Child's Cognitive Status? — Free Academic Assessment",
-  description: "Discover your child's true cognitive status within an hour. Free adaptive assessment benchmarked against PISA, SAT and GCSE — see how they compare to peers worldwide.",
+  description: "See how your child is doing in English, maths and reasoning with a free adaptive test. 60 questions, about 30–45 minutes, with estimated scores.",
   inLanguage: 'en',
   isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
@@ -179,7 +176,7 @@ const SERVICE_SCHEMA = {
   '@type': 'Service',
   '@id': `${BASE_URL}/your-childs-potential#service`,
   name: "Child Cognitive Assessment",
-  description: 'Free adaptive cognitive assessment for children aged 6–17. Benchmarks verbal, numerical and spatial reasoning against PISA, SAT and GCSE standards.',
+  description: 'Free adaptive assessment for children aged 6–17 covering English, maths, verbal reasoning and non-verbal reasoning.',
   provider: { '@type': 'Organization', name: 'Eduentry', url: BASE_URL },
   url: `${BASE_URL}/your-childs-potential`,
   inLanguage: 'en',
@@ -229,11 +226,11 @@ export default function YourChildsPotentialPage() {
             <span className="text-xs font-semibold text-indigo-700">Free · Ages 6–17 · Instant results</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 leading-tight mb-5">
-            Find out exactly where your child<br className="hidden sm:block" />
-            <span className="text-indigo-600"> stands — internationally</span>
+            See how your child is doing<br className="hidden sm:block" />
+            <span className="text-indigo-600"> in four key areas</span>
           </h1>
           <p className="text-lg text-gray-500 leading-relaxed mb-8 max-w-lg">
-            School reports tell you how your child compares to their classmates. This tells you how they compare to peers worldwide — with a standardised score on the same scale as GL Assessment, NWEA MAP and CAT4.
+            60 questions in four areas, with a difficulty that adjusts to your child’s answers. You get a free report on what they are good at and what to practise. Scores are estimates.
           </p>
           <div className="flex flex-wrap gap-3 mb-8">
             <CtaLink href={REGISTER_URL} label="ycp_hero_cta" className="bg-indigo-600 text-white px-7 py-3.5 rounded-xl font-semibold hover:bg-indigo-700 transition-colors shadow-md shadow-indigo-100">
@@ -301,7 +298,7 @@ export default function YourChildsPotentialPage() {
             </div>
           </div>
           <p className="text-xs text-center text-gray-400 mt-2.5">
-            GL Assessment scale · mean 100 · SD 15
+            Average 100 · SD 15 · example scores
           </p>
         </div>
       </section>
@@ -310,7 +307,7 @@ export default function YourChildsPotentialPage() {
       <div className="border-y border-gray-100 bg-gray-50 py-4 px-6">
         <div className="max-w-4xl mx-auto flex flex-wrap justify-center gap-x-8 gap-y-2">
           {[
-            'Same scale as GL Assessment, NWEA MAP & CAT4',
+            'Difficulty adjusts to each answer',
             'Item Response Theory (IRT) methodology',
             'GDPR compliant · Student data private',
             'Free — no subscription, no hidden fees',
@@ -326,7 +323,7 @@ export default function YourChildsPotentialPage() {
       {/* What you get */}
       <section className="max-w-4xl mx-auto px-6 py-16">
         <h2 className="text-2xl font-bold text-gray-900 mb-2">What the report shows</h2>
-        <p className="text-gray-500 mb-10">Four subjects, each scored independently against international age norms.</p>
+        <p className="text-gray-500 mb-10">Four subjects, each with its own estimated score and percentile.</p>
         <div className="grid sm:grid-cols-2 gap-5">
           {DOMAINS.map(({ label, color, accent, desc }) => (
             <div key={label} className={`rounded-2xl border p-6 ${color}`}>
@@ -364,8 +361,8 @@ export default function YourChildsPotentialPage() {
 
       {/* Why this score means something */}
       <section className="max-w-4xl mx-auto px-6 py-16">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">Why this score is more useful than a school report</h2>
-        <p className="text-gray-500 mb-10">School grades measure what was taught. This measures how your child thinks.</p>
+        <h2 className="text-2xl font-bold text-gray-900 mb-2">What this score adds to a school report</h2>
+        <p className="text-gray-500 mb-10">School grades mostly show what was taught. This test also looks at reasoning.</p>
         <div className="space-y-5">
           {SCIENCE_POINTS.map(({ title, body }) => (
             <div key={title} className="bg-indigo-50/60 border border-indigo-100 rounded-2xl p-6">
@@ -375,7 +372,7 @@ export default function YourChildsPotentialPage() {
           ))}
         </div>
         <p className="text-sm text-gray-400 mt-6 leading-relaxed">
-          John Hattie&rsquo;s meta-analysis of over 900 studies places the effect size of diagnostic assessment at <strong className="text-gray-600">0.67</strong> — among the highest-impact interventions in education. The same adaptive test architecture is used in assessments taken by more than 10 million students worldwide, including NWEA MAP and CAT4.
+          Tests such as CAT4 and NWEA MAP are standardised on large groups of pupils. Eduentry is a free practice benchmark: it does not replace them, and its scores are not interchangeable with theirs.
         </p>
       </section>
 
@@ -433,9 +430,9 @@ export default function YourChildsPotentialPage() {
       {/* Bottom CTA */}
       <section className="bg-indigo-600 py-14 px-6">
         <div className="max-w-2xl mx-auto">
-          <h2 className="text-3xl font-bold text-white mb-3">Find out exactly where your child stands</h2>
+          <h2 className="text-3xl font-bold text-white mb-3">See how your child is doing</h2>
           <p className="text-indigo-200 text-lg leading-relaxed mb-8">
-            Free adaptive assessment across four subjects. Standardised score, international percentile ranking, and AI-powered subject insights — delivered instantly after the test.
+            Free adaptive assessment across four subjects. Estimated scores, percentiles and what to practise next, as soon as the test is finished.
           </p>
           <div className="flex flex-wrap gap-3">
             <CtaLink href={REGISTER_URL} label="ycp_bottom_cta" className="bg-white text-indigo-600 px-7 py-3.5 rounded-xl font-semibold hover:bg-indigo-50 transition-colors">

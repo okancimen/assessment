@@ -8,12 +8,11 @@ import { REDIRECTED_EN_SLUGS } from '@/lib/blog-alternates'
 export const metadata: Metadata = {
   title: { absolute: 'Eduentry: Free Academic & 11+ Assessment for Ages 6–18' },
   description:
-    'See how your child compares internationally. Free academic benchmark (ages 6–17), character strengths profile (6–20) and internship readiness test (14+).',
+    'Free tests that show what your child is good at and what to practise: academic (ages 6–17), character strengths (6–20) and internship readiness (14+).',
   keywords: [
     'free children academic assessment',
-    'international benchmark children UK',
     'standardised score percentile ranking',
-    'adaptive assessment PISA GCSE SAT',
+    'adaptive academic assessment',
     '11 plus preparation free test',
     'academic benchmark ages 6 17',
     'internship readiness assessment high school',
@@ -85,7 +84,6 @@ const ORGANIZATION_SCHEMA = {
     'Item Response Theory',
     'standardised scoring',
     'internship readiness',
-    'PISA benchmarks',
     'UK secondary school selection',
     'gifted education',
     'academic benchmarking',
@@ -116,7 +114,7 @@ const ACADEMIC_PROGRAM_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: 'Adaptive Academic Assessment — Ages 6–17',
-  description: 'Free adaptive benchmark measuring English, Maths, Verbal and Non-Verbal Reasoning against UK, US, PISA and IB standards. Standardised scores, percentile rankings, and AI-generated recommendations.',
+  description: 'Free adaptive assessment in English, Maths, Verbal and Non-Verbal Reasoning. Estimated scores and percentiles, with AI-generated recommendations.',
   url: 'https://eduentry.com',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: {

@@ -18,14 +18,14 @@ const SUBJECT_FAQS: Record<string, Array<{ q: string; a: string }>> = {
     { q: 'Is the English assessment free?', a: 'Yes, completely free for all families — no subscriptions, hidden charges, or premium tiers. Every family receives the full adaptive assessment and standardised score report at no cost.' },
     { q: 'What English skills does the assessment cover?', a: 'The assessment covers reading comprehension, grammar, spelling, punctuation, and vocabulary. Questions are adaptively calibrated to your child\'s age and level using Item Response Theory.' },
     { q: 'How long does the English assessment take?', a: 'The English section contains 15 adaptive questions and usually takes about 10 minutes. There is no time limit, and your child can pause and continue later.' },
-    { q: 'What score will my child receive?', a: 'Your child receives a standardised score with a mean of 100 and standard deviation of 15 — the same scale used by NFER, GL Assessment, and CAT4. A score of 115 places your child in the top 16%; 130 in the top 2%.' },
+    { q: 'What score will my child receive?', a: 'Your child receives an estimated score on a scale with a mean of 100 and standard deviation of 15. On this scale, 115 is where the top 16% begins. The score is not based on a national sample and is not interchangeable with NFER, GL Assessment or CAT4 scores.' },
     LIMITS_FAQ,
   ],
   maths: [
     { q: 'Is the Maths assessment free?', a: 'Yes, completely free for all families. Every family receives the full adaptive Maths assessment and standardised score report at no cost.' },
     { q: 'What maths topics does the assessment cover?', a: 'The assessment covers number operations, algebra, geometry, fractions and percentages, and data handling. Questions span KS1 to GCSE level and are adaptively calibrated to your child\'s age and current ability.' },
     { q: 'How long does the Maths assessment take?', a: 'The Maths section contains 15 adaptive questions and usually takes about 10 minutes. There is no time limit, and your child can pause and continue later.' },
-    { q: 'How does the Maths score relate to the 11+?', a: 'Eduentry\'s standardised score (mean 100, SD 15) uses the same scale as 11+ scores, but it is an estimate and not an official 11+ result. Each area sets its own pass mark, so check the figure for the schools you are applying to.' },
+    { q: 'How does the Maths score relate to the 11+?', a: 'Both use an average of 100, but Eduentry\'s score is an estimate and not an official 11+ result. Each area sets its own pass mark, so check the figure for the schools you are applying to.' },
     LIMITS_FAQ,
   ],
   'verbal-reasoning': [
@@ -189,7 +189,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
 
         {/* Benchmarks */}
         <section className="mb-14 bg-gray-50 rounded-2xl p-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">International benchmarks</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Related curricula and tests</h2>
           <p className="text-gray-600 mb-5">Scores are mapped against the following frameworks:</p>
           <ul className="space-y-2">
             {subject.benchmarks.map((b) => (
@@ -235,7 +235,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
         <section className="mb-14">
           <h2 className="text-2xl font-bold text-gray-900 mb-6">How scores work</h2>
           <p className="text-gray-600 mb-5">
-            Eduentry uses a standardised scale with a mean of 100 and standard deviation of 15 — the same scale used by Wechsler, NFER, and most UK standardised assessments.
+            Eduentry reports an estimated score on a scale with an average of 100 and a standard deviation of 15. The scores are not based on a national sample of children, and the percentiles come from a standard bell curve.
           </p>
           <div className="rounded-xl border border-gray-100 overflow-hidden">
             <table className="w-full text-sm">
@@ -373,8 +373,8 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
           <section className="mb-8">
             <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row sm:items-center gap-4">
               <div className="flex-1">
-                <p className="font-semibold text-gray-900 mb-1">Is your child on track to compete internationally?</p>
-                <p className="text-sm text-gray-600">MAP measures local national norms. Discover how your child ranks against top-tier international peers in English and Maths in under 45 minutes.</p>
+                <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
+                <p className="text-sm text-gray-600">A free test in English, Maths, Verbal and Non-Verbal Reasoning. Estimated scores and what to practise, in about 30–45 minutes.</p>
               </div>
               <CtaLink href="/academic-assessment" label="nvr_benchmark_cta" className="shrink-0 inline-block bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors text-center">
                 Check Your Child&apos;s Benchmark →
@@ -386,7 +386,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
         {/* CTA */}
         <section className="text-center bg-indigo-600 rounded-2xl p-12 text-white">
           <h2 className="text-3xl font-bold mb-4">Try the free {subject.headline} assessment</h2>
-          <p className="text-indigo-100 mb-8">Takes about 10 minutes per subject. Instant standardised score and percentile ranking.</p>
+          <p className="text-indigo-100 mb-8">Takes about 10 minutes per subject. Instant estimated score and percentile.</p>
           <CtaLink href="/academic-assessment" label="subject_detail_cta" className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-indigo-50 transition-colors text-lg">
             Start free assessment
           </CtaLink>

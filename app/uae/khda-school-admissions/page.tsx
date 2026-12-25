@@ -222,8 +222,7 @@ export default function KhdaSchoolAdmissionsPage() {
         <section className="bg-gradient-to-br from-amber-500 to-orange-600 rounded-3xl p-10 text-center text-white">
           <h2 className="text-2xl font-bold mb-3">Understand your child&rsquo;s ability profile before applying</h2>
           <p className="text-orange-100 mb-6 text-sm leading-relaxed max-w-md mx-auto">
-            Eduentry&rsquo;s free assessment gives a standardised verbal and non-verbal reasoning score —
-            comparable to CAT4 — so you know where your child stands before Dubai school admissions.
+            Eduentry&rsquo;s free assessment gives an estimated verbal and non-verbal reasoning score, so you can see stronger and weaker areas before Dubai school admissions. It cannot be converted to a CAT4 score.
           </p>
           <Link href="/academic-assessment" className="inline-block bg-white text-orange-600 px-8 py-4 rounded-xl font-semibold hover:bg-orange-50 transition-colors">
             Start free assessment →

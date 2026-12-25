@@ -81,7 +81,7 @@ export async function sendNoChildReminderEmail(opts: {
     'See what your child is really capable of',
     `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
       <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">You're one step away</h1>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${n}, you created an Eduentry account yesterday but haven't added your child yet. The assessment takes under an hour and gives you a full cognitive profile — verbal reasoning, numeracy, and spatial thinking — benchmarked against children internationally.</p>
+      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${n}, you created an Eduentry account yesterday but haven't added your child yet. The assessment takes under an hour and gives you a report on English, maths, verbal and non-verbal reasoning, with what to practise next.</p>
       <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Here's an example of what the report looks like:</p>
       ${BTN(sampleUrl, 'View sample report →')}
       <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Ready to get started? Add your child and begin the assessment from your dashboard:</p>
@@ -108,7 +108,7 @@ export async function sendNoAssessmentReminderEmail(opts: {
     `${c}'s assessment is ready to start`,
     `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
       <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Ready when ${c} is</h1>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${p}, you added ${c} to Eduentry yesterday but haven't started their assessment yet. It takes under an hour, adapts to their level automatically, and gives you a full cognitive profile — verbal reasoning, numeracy, and spatial thinking — benchmarked internationally.</p>
+      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${p}, you added ${c} to Eduentry yesterday but haven't started their assessment yet. It takes under an hour, adapts to their level automatically, and gives you a report on English, maths, verbal and non-verbal reasoning, with what to practise next.</p>
       <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Here's what the report looks like when they're done:</p>
       ${BTN(sampleUrl, 'View sample report →')}
       <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Start the assessment from your dashboard any time:</p>

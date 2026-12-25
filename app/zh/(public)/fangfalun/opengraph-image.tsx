@@ -12,7 +12,7 @@ export default function Image() {
         <div style={{ fontSize: 18, color: '#86868b', fontWeight: 600, marginBottom: 20, display: 'flex' }}>EDUENTRY</div>
         <div style={{ fontSize: 64, fontWeight: 800, color: '#f5f5f7', textAlign: 'center', lineHeight: 1.15, marginBottom: 20, display: 'flex' }}>评估方法论</div>
         <div style={{ fontSize: 22, color: '#a1a1a7', textAlign: 'center', maxWidth: 700, display: 'flex' }}>
-          与PISA、GCSE和SAT相同的心理测量科学——自适应IRT评估。
+          自适应题目 · 两参数IRT · 估算分数
         </div>
         <div style={{ position: 'absolute', bottom: 32, fontSize: 18, color: '#6e6e73', display: 'flex' }}>eduentry.com/zh/fangfalun</div>
       </div>

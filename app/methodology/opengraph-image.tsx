@@ -18,7 +18,7 @@ export default function Image() {
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
           <div style={{ background: '#1e293b', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#818cf8', fontWeight: 600 }}>IRT Adaptive</div>
-          <div style={{ background: '#1e293b', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#818cf8', fontWeight: 600 }}>UK · PISA · IB</div>
+          <div style={{ background: '#1e293b', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#818cf8', fontWeight: 600 }}>Four subjects</div>
           <div style={{ background: '#1e293b', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#818cf8', fontWeight: 600 }}>Ages 6–17</div>
         </div>
         <div style={{ position: 'absolute', bottom: 32, right: 60, fontSize: 20, color: '#475569' }}>eduentry.com/methodology</div>

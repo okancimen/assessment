@@ -1506,11 +1506,11 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Evalúa a tu hijo con Eduentry</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry es una plataforma de evaluación adaptativa que utiliza la Teoría de Respuesta al Ítem (TRI) — la misma metodología psicométrica que subyace a PISA — para dar a cada niño de 6 a 17 años una puntuación estandarizada. La evaluación se adapta en tiempo real, tarda menos de una hora, y proporciona una puntuación estandarizada y un rango percentil global. Es completamente gratuita, sin registro requerido.
+          Eduentry es una plataforma de evaluación adaptativa que utiliza la Teoría de Respuesta al Ítem (TRI) para dar a cada niño de 6 a 17 años una puntuación estimada. La evaluación se adapta a las respuestas, dura unos 30–45 minutos y da una puntuación y un percentil estimados. No es una puntuación PISA. Es completamente gratuita, sin registro requerido.
         </p>
         <ul className="space-y-4 mb-6">
           <Check>
-            <strong>Matemáticas</strong> — razonamiento numérico y resolución de problemas alineados con PISA
+            <strong>Matemáticas</strong> — razonamiento numérico y resolución de problemas
           </Check>
           <Check>
             <strong>Lengua inglesa</strong> — comprensión lectora y habilidades lingüísticas
@@ -1522,7 +1522,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <strong>Razonamiento no verbal</strong> — razonamiento abstracto y espacial
           </Check>
           <Check>
-            <strong>Rango percentil global</strong> — respecto a estudiantes de su misma edad
+            <strong>Percentil estimado</strong> — leído de una curva normal estándar, no es una clasificación entre alumnos reales
           </Check>
           <Check>
             <strong>Gratuito, sin registro requerido</strong> — tarda menos de una hora
@@ -1807,19 +1807,19 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">¿En qué posición mundial estaría tu hijo si hubiera hecho PISA?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA no evalúa estudiantes individuales: trabaja con muestras representativas a nivel nacional. Esto significa que tu hijo nunca tendrá un &quot;resultado PISA&quot; oficial. Pero es una pregunta legítima y, con las herramientas adecuadas, respondible: <em>si hubiera participado, ¿en qué percentil global se situaría?</em>
+          PISA no evalúa estudiantes individuales: trabaja con muestras representativas a nivel nacional. Esto significa que tu hijo nunca tendrá un &quot;resultado PISA&quot; oficial. Aun así, una evaluación individual puede mostrar sus puntos fuertes y lo que conviene practicar.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Para responderla es necesario usar la misma metodología que PISA: la Teoría de Respuesta al Ítem (TRI o IRT en inglés). La TRI es un sistema de medición adaptativo que ajusta las preguntas en tiempo real según las respuestas del estudiante, permitiendo posicionar con precisión tanto a los estudiantes muy por debajo como muy por encima de la media en la misma escala internacional.
+          PISA y muchas otras pruebas usan la Teoría de Respuesta al Ítem (TRI), un modelo estadístico que tiene en cuenta la dificultad de las preguntas. Eso no significa que sus puntuaciones se puedan comparar entre sí.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          La evaluación académica de Eduentry está construida exactamente sobre esta metodología. Para niños de 6 a 17 años, presenta preguntas adaptativas en matemáticas, comprensión lectora y razonamiento; al final genera una puntuación estandarizada (media 100) y un percentil. No es una puntuación PISA. El resultado no dice dónde está tu hijo respecto a su clase — lo sitúa respecto a estudiantes de su misma edad.
+          La evaluación gratuita de Eduentry también usa la TRI. Hace preguntas adaptativas a niños de 6 a 17 años en lengua, matemáticas, razonamiento verbal y no verbal, y da puntuaciones estimadas (media 100). No es una puntuación PISA y no dice qué lugar ocuparía tu hijo en el mundo.
         </p>
         <Callout color="emerald">
-          <strong className="text-emerald-900">Cómo leer la puntuación:</strong> Una puntuación de 100 equivale a la media internacional. 115 corresponde aproximadamente al percentil 84 global (top 16%). 130 corresponde aproximadamente al percentil 98 (top 2%). La nota del boletín escolar mira hacia adentro — hacia el aula. Esta evaluación mira hacia afuera — hacia el mundo.
+          <strong className="text-emerald-900">Cómo leer la puntuación:</strong> 100 es el centro de la escala. 115 corresponde aproximadamente al percentil 84 y 130 al percentil 98 de una curva normal estándar. No es una comparación con alumnos reales de otros países.
         </Callout>
         <p className="text-gray-700 leading-relaxed mb-4">
-          La evaluación dura menos de una hora, es completamente gratuita y no requiere registro previo. Los resultados incluyen puntuaciones por dominio y comparativa en percentil global.
+          La evaluación dura menos de una hora, es completamente gratuita y no requiere registro previo. Los resultados incluyen puntuaciones por dominio y un percentil estimado.
         </p>
         <div className="mt-6 mb-2">
           <a href="/es#academica" className="inline-flex items-center gap-2 bg-[#4F46E5] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#4338CA] transition-colors">
@@ -2147,7 +2147,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Un programa para alumnos con altas capacidades (en inglés, <em>gifted program</em> o GT program) es una modalidad educativa estructurada para niños identificados como académicamente avanzados o cognitivamente excepcionales, generalmente a través de tests de aptitud y rendimiento como el CogAT, WISC-V, OLSAT o NWEA MAP. En Estados Unidos, la identificación se realiza a nivel de distrito escolar y generalmente requiere alcanzar umbrales en el 2–5% superior en múltiples criterios — no solo un resultado en un test.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          En España y Latinoamérica, los sistemas de identificación y atención a altas capacidades varían mucho por región. En España, la identificación oficial suele realizarla el departamento de orientación del colegio, y el acceso a programas de enriquecimiento depende tanto de la normativa autonómica como de los recursos del centro. En el contexto internacional, las evaluaciones estandarizadas como las que usa Eduentry ofrecen una medida comparable a nivel global.
+          En España y Latinoamérica, los sistemas de identificación y atención a altas capacidades varían mucho por región. En España, la identificación oficial suele realizarla el departamento de orientación del colegio, y el acceso a programas de enriquecimiento depende tanto de la normativa autonómica como de los recursos del centro. Una prueba gratuita como la de Eduentry puede mostrar puntos fuertes y débiles, pero no sirve para identificar altas capacidades.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Los programas GT existen en varios formatos:
@@ -2445,7 +2445,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Antes de comprar cualquier material de preparación, realiza una evaluación estandarizada gratuita para entender dónde está tu hijo actualmente. Esto cumple dos propósitos: te dice cuánto dista tu hijo del umbral objetivo (y si la identificación GT es un objetivo realista a corto plazo), e identifica qué materias específicas necesitan más trabajo.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry abarca razonamiento verbal, razonamiento no verbal, inglés y matemáticas — los mismos dominios que evalúan el CogAT y el NWEA MAP — y produce una puntuación estandarizada en la misma escala (media 100, DT 15) que usan la mayoría de las evaluaciones de superdotados en EE. UU. Un niño que puntúa 120 en Eduentry (percentil 84) y necesita alcanzar el percentil 95 (SAS ~125) tiene una brecha medible que cerrar en un horizonte de preparación realista de 6–12 meses.
+          Eduentry abarca razonamiento verbal, razonamiento no verbal, lengua y matemáticas, y da una puntuación estimada en cada área. Estas puntuaciones no equivalen a un resultado de CogAT o MAP. Sirven para ver qué practicar durante los 6–12 meses de preparación.
         </p>
         <Callout color="emerald">
           <strong className="text-emerald-900">Regla general:</strong> Un niño que ya está en el percentil 90 o superior en un diagnóstico puede aspirar razonablemente a alcanzar el percentil 95 o superior con 6 meses de preparación específica. Un niño en el percentil 70 que aspira al percentil 99 o superior requerido por los programas más competitivos tiene pocas probabilidades de cerrar esa brecha solo con preparación.
@@ -2676,7 +2676,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Descubre el nivel real de tu hijo — gratis</p>
-            <p className="text-sm text-gray-600">La evaluación adaptativa de Eduentry compara las capacidades verbales, numéricas y de razonamiento de tu hijo con las de sus pares internacionales. Menos de una hora. Sin registro.</p>
+            <p className="text-sm text-gray-600">Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.</p>
           </div>
           <Link href="https://eduentry.com/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Iniciar evaluación gratuita
@@ -2874,7 +2874,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">¿Sabe en qué áreas destaca su hijo?</p>
-            <p className="text-sm text-gray-600">La evaluación de Eduentry identifica las fortalezas cognitivas de su hijo — razonamiento verbal, numérico y resolución de problemas — y las compara con pares internacionales. Obtenga el informe gratuito antes de orientar la elección de itinerario.</p>
+            <p className="text-sm text-gray-600">Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.</p>
           </div>
           <Link href="/es/informe-de-ejemplo" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Ver informe de ejemplo
@@ -2916,7 +2916,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Esa información tiene un valor concreto. Saber que un estudiante tiene una aptitud numérica en el percentil 85 a nivel internacional pero un razonamiento verbal en el percentil 60 cambia la conversación sobre qué modalidad de bachillerato elegir, qué materias reforzar y qué carreras universitarias tienen más sentido. Saber que un estudiante que obtiene notas mediocres en clase tiene, sin embargo, un razonamiento no verbal sobresaliente cambia la conversación sobre su potencial real y el tipo de entorno educativo que mejor lo sirve.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          La evaluación adaptativa gratuita de Eduentry está diseñada exactamente para eso. Mide razonamiento verbal, aptitud numérica y resolución de problemas en una escala normativa calibrada internacionalmente, en menos de una hora, sin necesidad de registro previo. El informe que genera no es una nota escolar ni una estimación subjetiva: es una comparación percentil con pares internacionales que le dice exactamente dónde están los puntos fuertes de su hijo y dónde hay margen de desarrollo.
+          La evaluación adaptativa gratuita de Eduentry está diseñada exactamente para eso. Da puntuaciones estimadas en lengua, matemáticas, razonamiento verbal y no verbal en unos 30–45 minutos, y puedes empezar sin cuenta. El informe que genera no es una nota escolar ni una estimación subjetiva: muestra dónde están los puntos fuertes de su hijo y dónde hay margen de desarrollo.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           En un momento en que el mercado laboral está cambiando más rápido que en cualquier otro período de la historia reciente, conocer el perfil cognitivo de su hijo no es un lujo académico — es una ventaja estratégica. Las 65 profesiones que hemos examinado en este artículo son el destino; la evaluación es el mapa que le ayuda a orientar el camino.
@@ -2924,7 +2924,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-200 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">¿Está su hijo preparado para el futuro?</p>
-            <p className="text-sm text-gray-600">La evaluación adaptativa gratuita de Eduentry compara las habilidades de razonamiento verbal, numérico y resolución de problemas de su hijo con las de sus pares a nivel internacional — y le muestra exactamente dónde están sus puntos fuertes. Resultados en menos de una hora.</p>
+            <p className="text-sm text-gray-600">Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.</p>
           </div>
           <Link href="/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Iniciar la evaluación gratuita de su hijo
@@ -3130,13 +3130,13 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>1. Razonamiento verbal</strong> — la capacidad de pensar con palabras: comprensión lectora, inferencia lógica y uso preciso del lenguaje.</Bullet>
           <Bullet><strong>2. Razonamiento no verbal</strong> — razonar con formas, gráficos y patrones visuales. Este dominio es el indicador más poderoso del futuro éxito en software, ingeniería, diseño e IA.</Bullet>
           <Bullet><strong>3. Habilidades matemáticas</strong> — lógica numérica y velocidad en la resolución analítica de problemas.</Bullet>
-          <Bullet><strong>4. Competencia en inglés</strong> — las habilidades lingüísticas de tu hijo medidas según estándares internacionales: exactamente dónde está a nivel global, no solo dentro de su clase.</Bullet>
+          <Bullet><strong>4. Competencia en inglés</strong> — lectura, gramática y vocabulario.</Bullet>
         </ul>
 
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Descubre el perfil cognitivo de tu hijo — gratis</p>
-            <p className="text-sm text-gray-600">Evaluación adaptativa para edades 6–17. Razonamiento verbal, no verbal, matemáticas e inglés medidos frente a referencias internacionales — sin registro.</p>
+            <p className="text-sm text-gray-600">Evaluación adaptativa para edades 6–17. Razonamiento verbal, no verbal, matemáticas y lengua, con puntuaciones estimadas. No necesitas cuenta para empezar.</p>
           </div>
           <Link href="/es#academica" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Iniciar evaluación gratuita
@@ -3182,7 +3182,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
         La mayoría de los padres que buscan un test académico gratuito parten de las notas escolares — pero las notas solo muestran el rendimiento pasado en una escuela, un profesor y un currículo específicos. Un niño que saca las mejores notas de su clase puede estar muy por debajo de su techo cognitivo. Otro que tiene dificultades con los textos escritos puede tener un razonamiento espacial sobresaliente que ningún profesor ha descubierto aún.
       </p>
       <p className="text-gray-700 leading-relaxed">
-        Nuestro test académico adaptativo gratuito mide el razonamiento verbal, numérico y visual-espacial de forma independiente — luego compara cada puntuación con normas internacionales de edad. En menos de una hora produce un perfil cognitivo personalizado que responde la pregunta que todo padre necesita responder: ¿dónde es genuinamente fuerte mi hijo y dónde necesita apoyo?
+        Nuestro test académico adaptativo gratuito abarca lengua, matemáticas, razonamiento verbal y no verbal, y da una puntuación estimada en cada área. En menos de una hora produce un perfil cognitivo personalizado que responde la pregunta que todo padre necesita responder: ¿dónde es genuinamente fuerte mi hijo y dónde necesita apoyo?
       </p>
 
       <section>
@@ -3191,7 +3191,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Esta es la pregunta que más hacen los padres — y la mayoría nunca obtiene una respuesta clara, porque las notas escolares son el instrumento equivocado. Las notas clasifican a los niños frente a sus compañeros de clase; no miden el perfil cognitivo que impulsa el rendimiento en todas las materias.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>Las fortalezas y debilidades académicas se distribuyen en tres dominios cognitivos independientes:</strong> razonamiento verbal (comprensión lingüística y analogía), razonamiento numérico (reconocimiento de patrones y lógica matemática) y pensamiento visual-espacial (análisis de formas y relaciones 3D). Un test adaptativo gratuito produce una puntuación percentil internacional separada para cada dominio — mostrando con precisión dónde tu hijo es fuerte y dónde el apoyo enfocado marcará la mayor diferencia.
+          <strong>Las fortalezas y debilidades académicas se distribuyen en tres dominios cognitivos independientes:</strong> razonamiento verbal (comprensión lingüística y analogía), razonamiento numérico (reconocimiento de patrones y lógica matemática) y pensamiento visual-espacial (análisis de formas y relaciones 3D). El test adaptativo gratuito de Eduentry da una puntuación estimada en cada área.
         </p>
         <ul className="space-y-4 mb-6">
           <Bullet>
@@ -3208,7 +3208,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           </Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed">
-          Un test académico gratuito mide los tres dominios de forma independiente y convierte cada uno en un rango percentil internacional — yendo más allá de observaciones intuitivas como &ldquo;bueno en mates, flojo en lengua&rdquo; y dando un dato estandarizado y comparable para cada dominio.
+          Un test gratuito no da una imagen completa, pero las puntuaciones por área dicen más que &ldquo;bueno en mates, flojo en lengua&rdquo; y sirven como punto de partida para decidir qué practicar.
         </p>
       </section>
 
@@ -3218,11 +3218,11 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           La pregunta que más hacen los padres: <em>&ldquo;¿En qué se diferencia esto de un test de práctica que encuentro online?&rdquo;</em>
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Nuestro test usa <strong>Testing Adaptativo por Computadora (CAT)</strong>: cada pregunta se selecciona en tiempo real según la respuesta anterior. Respuesta correcta → pregunta más difícil. Dificultad → recalibración. El sistema triangula el verdadero nivel de habilidad del niño con alta precisión en 25–35 preguntas — la misma arquitectura del{' '}
+          Nuestro test usa <strong>Testing Adaptativo por Computadora (CAT)</strong>: cada pregunta se selecciona en tiempo real según la respuesta anterior. Respuesta correcta → pregunta más difícil. Dificultad → recalibración. El test tiene 60 preguntas, 15 en cada una de las cuatro áreas. Otras pruebas también se adaptan al alumno, cada una a su manera, como{" "}
           <Link href="/es/blog/puntuaciones-nwea-map-explicadas" className="text-indigo-600 hover:underline">NWEA MAP</Link> y el CAT4.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Cada pregunta está calibrada con la <strong>Teoría de Respuesta al Ítem (TRI/IRT)</strong>, produciendo una estimación de habilidad (theta) con intervalo de confianza conocido — no una puntuación bruta. Los resultados se convierten en percentiles según normas internacionales alineadas con CAT4, NWEA MAP, <Link href="/es/blog/pisa-2025-crisis-educativa-mundial-que-deben-saber-los-padres" className="text-indigo-600 hover:underline">PISA</Link> y Cogat.
+          El test usa la <strong>Teoría de Respuesta al Ítem (TRI/IRT)</strong>, un modelo estadístico muy extendido que tiene en cuenta la dificultad de las preguntas. Esa dificultad la fijamos nosotros, en diez niveles, y no se ha comprobado con un grupo grande de alumnos. Los percentiles salen de una curva normal estándar y no se pueden convertir en resultados de CAT4, NWEA MAP, CogAT o PISA.
         </p>
       </section>
 
@@ -3232,7 +3232,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>Razonamiento Verbal —</strong> Comprensión de palabras, razonamiento analógico, inferencia de textos. Alto rendimiento consistente en lengua, humanidades e idiomas.</Bullet>
           <Bullet><strong>Razonamiento Numérico —</strong> Reconocimiento de patrones, relaciones numéricas, lógica cuantitativa. Mide el <em>estilo de pensamiento</em> matemático, no el conocimiento curricular.</Bullet>
           <Bullet><strong>Razonamiento Visual-Espacial —</strong> Análisis de formas, rotación mental, relaciones espaciales. Fuerte correlación con STEM, ingeniería y diseño. El dominio más infraidentificado en la evaluación escolar estándar.</Bullet>
-          <Bullet><strong>Velocidad de Procesamiento y Atención —</strong> Qué tan rápido y con qué precisión se procesa la información. Interpretado junto con el razonamiento numérico para identificar patrones de atención.</Bullet>
+          <Bullet><strong>Lengua —</strong> Comprensión lectora, gramática, ortografía y vocabulario.</Bullet>
         </ul>
         <Callout>
           <strong>Empieza el test gratuito ahora</strong> — informe completo de cuatro dominios en menos de una hora, sin registro.
@@ -3322,7 +3322,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Qué Mide la Evaluación de Preparación para Prácticas</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          La evaluación de preparación para prácticas de Eduentry utiliza Testing Adaptativo por Computadora (CAT) y Teoría de Respuesta al Ítem (TRI/IRT) — la misma metodología que el NWEA MAP y el SAT digital. Cada pregunta se selecciona en tiempo real según tu respuesta anterior, lo que significa que el sistema se calibra a tu nivel real de capacidad en lugar de una curva de dificultad fija. El resultado es una medición más rápida, más precisa y menos susceptible al azar que un test convencional.
+          La evaluación de preparación para prácticas de Eduentry utiliza Testing Adaptativo por Computadora (CAT) y Teoría de Respuesta al Ítem (TRI/IRT). La TRI es un modelo estadístico muy usado en la medición educativa. Cada pregunta se selecciona en tiempo real según tu respuesta anterior, lo que significa que el sistema se calibra a tu nivel real de capacidad en lugar de una curva de dificultad fija. El resultado es una medición más rápida, más precisa y menos susceptible al azar que un test convencional.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           El resultado es un informe de talento con ajuste sectorial — un perfil por percentiles en cuatro dominios profesionales — que puedes incluir en solicitudes, compartir en LinkedIn y usar para orientar tu búsqueda hacia empleadores cuyas necesidades encajan con tus fortalezas.
@@ -3465,7 +3465,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           </Check>
         </ul>
         <Callout>
-          <strong>Empieza con una evaluación adaptativa gratuita de menos de una hora</strong> — produce un perfil cognitivo de cuatro dominios calibrado según normas internacionales. No se necesita preparación previa. El informe muestra razonamiento verbal, razonamiento numérico, razonamiento visual-espacial y velocidad de procesamiento de forma independiente — dándote una imagen completa de dónde está tu hijo, no solo de lo que ha sido enseñado.
+          <strong>Empieza con una evaluación adaptativa gratuita de menos de una hora</strong> para ver sus puntos fuertes en cuatro áreas. No se necesita preparación previa. El informe muestra razonamiento verbal, razonamiento numérico, razonamiento visual-espacial y velocidad de procesamiento de forma independiente — dándote una imagen completa de dónde está tu hijo, no solo de lo que ha sido enseñado.
         </Callout>
       </section>
 
@@ -3521,7 +3521,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <strong>Prácticas o experiencia laboral (14+ años):</strong> La investigación de la OCDE en 47 estudios longitudinales muestra que los estudiantes con experiencia laboral estructurada antes de los 16 años ganan entre un 5 y un 10% más de adultos y tienen resultados de empleo mediblemente mejores. Más importante para el verano: desarrolla función ejecutiva, tolerancia a la ambigüedad y comunicación profesional — habilidades que la escuela no puede enseñar. <Link href="/es/blog/como-encontrar-practicas-siendo-estudiante" className="text-indigo-600 hover:underline">La evaluación de preparación para prácticas de Eduentry</Link> identifica qué sector encaja con el perfil cognitivo de tu hijo antes de comprometerse.
           </Bullet>
           <Bullet>
-            <strong>Evaluación cognitiva de referencia:</strong> Antes de invertir en tutorías de verano, obtén un perfil a nivel de dominio. Menos de una hora, gratuito, produce puntuaciones percentiles verbales/numéricas/espaciales comparadas internacionalmente. Identifica exactamente qué dominio tiene una brecha versus cuál ya es fuerte — para que el apoyo de verano sea dirigido, no disperso.
+            <strong>Evaluación cognitiva de referencia:</strong> Antes de invertir en tutorías de verano, obtén un perfil a nivel de dominio. Gratuito, unos 30–45 minutos, con puntuaciones estimadas en cuatro áreas. Identifica exactamente qué dominio tiene una brecha versus cuál ya es fuerte — para que el apoyo de verano sea dirigido, no disperso.
           </Bullet>
           <Bullet>
             <strong>Enriquecimiento matemático/lógico (para el dominio numérico):</strong> Preparación AMC 8/10, libros de trabajo de matemáticas de Singapur, o clubes de matemáticas competitivas. Distinguir del trabajo curricular repetitivo — el objetivo es el desarrollo del razonamiento basado en patrones, no la memorización.
@@ -3554,7 +3554,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Cómo Planificar el Verano Perfecto: Un Marco de 3 Pasos</h2>
         <ul className="space-y-5 mb-6">
           <Check>
-            <strong>Paso 1 — Conoce el perfil de tu hijo:</strong> Haz la evaluación cognitiva gratuita antes de que empiece el verano. Conocer su percentil verbal/numérico/espacial te dice qué actividades lo desafiarán versus cuáles solo llenan el tiempo.
+            <strong>Paso 1 — Conoce el perfil de tu hijo:</strong> Haz la evaluación cognitiva gratuita antes de que empiece el verano. Los resultados pueden ayudarte a ver qué actividades lo desafiarán versus cuáles solo llenan el tiempo.
           </Check>
           <Check>
             <strong>Paso 2 — Equilibra los tres pilares:</strong> apunta a una actividad de construcción de credenciales (evaluación + prácticas para mayores de 14, participación en competición para menores), una actividad de desarrollo de habilidades adaptada a su dominio más fuerte, y una exploración genuinamente agradable que no esté cargada de presión.
@@ -4082,15 +4082,15 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">La base psicométrica de la evaluación Eduentry</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry utiliza la <strong>Teoría de Respuesta al Ítem Logística de 2 Parámetros (2PL TRI)</strong> con estimación Máxima A Posteriori (MAP) — el mismo marco psicométrico que PISA, GCSE, CAT4 y la mayoría de las evaluaciones cognitivas profesionales. Cada pregunta tiene parámetros calibrados de dificultad y poder discriminativo. La puntuación final se sitúa en la escala SAS estándar (media 100, DT 15) utilizada por GL Assessment.
+          Eduentry utiliza la <strong>Teoría de Respuesta al Ítem Logística de 2 Parámetros (2PL TRI)</strong> con estimación Máxima A Posteriori (MAP). Es un modelo estadístico muy usado en la medición educativa. Los valores de dificultad de las preguntas los fijamos nosotros; no se han comprobado con un grupo grande de alumnos. La puntuación final se muestra en una escala con media 100 y desviación típica 15.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Esto significa que una puntuación de 115 en Eduentry es directamente comparable a una puntuación de 115 en GL Assessment — no una aproximación, sino una medida matemáticamente equivalente en la misma escala.
+          Es decir, la puntuación de Eduentry es una estimación: un 115 aquí no equivale a un 115 de GL Assessment ni indica si tu hijo aprobaría. Sí ayuda a ver qué materias van mejor y cuáles necesitan más trabajo.
         </p>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Descubre el nivel real de tu hijo en el 11+ — gratis</p>
+          <p className="font-semibold text-gray-900 mb-1">Descubre cómo va tu hijo en cuatro áreas</p>
           <p className="text-sm text-gray-600">Evaluación académica adaptativa gratuita para niños de 6 a 17 años. Puntuación estandarizada en las cuatro asignaturas del 11+.</p>
         </div>
         <Link href="https://eduentry.com" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">

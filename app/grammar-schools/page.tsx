@@ -115,10 +115,9 @@ export default function GrammarSchoolsIndexPage() {
         </div>
 
         <div className="bg-gray-50 rounded-2xl p-8 mb-10">
-          <h2 className="text-xl font-bold text-gray-900 mb-3">Not sure what score your child needs?</h2>
+          <h2 className="text-xl font-bold text-gray-900 mb-3">Not sure where to start?</h2>
           <p className="text-gray-600 mb-5">
-            Take Eduentry&apos;s free adaptive assessment to get a standardised score on the same scale (mean 100, SD 15)
-            used by GL Assessment in the 11+. Instantly see where your child stands relative to grammar school entry benchmarks.
+            Eduentry&apos;s free adaptive assessment shows which subjects are strong and which need work before the 11+. The scores are estimates and do not predict an 11+ result.
           </p>
           <CtaLink
             href="/auth/register"

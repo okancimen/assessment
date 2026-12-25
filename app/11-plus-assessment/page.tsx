@@ -11,7 +11,7 @@ const CANONICAL = `${BASE}/11-plus-assessment`
 export const metadata: Metadata = {
   title: { absolute: 'Free Adaptive 11+ Assessment & Score Guide | Eduentry' },
   description:
-    'Free 11+ assessment: instant SAS score, UK percentile rank and breakdown across VR, NVR, English and Maths. Adaptive questions, results in under an hour.',
+    'Free 11+ assessment: instant estimated score, estimated percentile and breakdown across VR, NVR, English and Maths. Adaptive questions, results in under an hour.',
   keywords:
     '11 plus assessment, 11+ assessment online, 11 plus test free, 11+ standardised score, 11+ percentile, free 11 plus practice, grammar school assessment',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Free Adaptive 11+ Assessment & Score Guide | Eduentry',
     description:
-      'Instant SAS score (mean 100, SD 15), UK percentile rank, and four-subject breakdown. Verbal reasoning, NVR, English and Maths. Free — no subscription.',
+      'Estimated score (mean 100), estimated percentile, and four-subject breakdown. Verbal reasoning, NVR, English and Maths. Free — no subscription.',
     url: CANONICAL,
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Free Adaptive 11+ Assessment & Score Guide | Eduentry',
     description:
-      'Free 11+ assessment: instant SAS score, percentile rank and subject breakdown. No subscription required.',
+      'Free 11+ assessment: instant estimated score, percentile rank and subject breakdown. No subscription required.',
     images: [`${BASE}/opengraph-image`],
   },
 }
@@ -46,7 +46,7 @@ const APP_SCHEMA = {
   '@type': 'WebApplication',
   name: 'Eduentry 11+ Assessment',
   description:
-    'Free adaptive 11+ assessment covering verbal reasoning, non-verbal reasoning, English and maths. Delivers a standardised score (mean 100, SD 15), UK percentile rank, and subject-level diagnostic breakdown.',
+    'Free adaptive 11+ assessment covering verbal reasoning, non-verbal reasoning, English and maths. Gives an estimated score (mean 100), estimated percentile, and subject-level diagnostic breakdown.',
   url: CANONICAL,
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Web',
@@ -58,7 +58,7 @@ const APP_SCHEMA = {
     availability: 'https://schema.org/InStock',
   },
   featureList:
-    'Adaptive testing (IRT), Standardised score (mean 100 SD 15), UK percentile rank, Verbal reasoning, Non-verbal reasoning, English, Mathematics, Subject diagnostic breakdown',
+    'Adaptive testing (IRT), Standardised score (mean 100 SD 15), estimated percentile, Verbal reasoning, Non-verbal reasoning, English, Mathematics, Subject diagnostic breakdown',
   inLanguage: 'en-GB',
   provider: { '@id': `${BASE}/#organization` },
 }
@@ -72,7 +72,7 @@ const FAQ_SCHEMA = {
       name: 'What is an 11+ assessment?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'An 11+ assessment is a test that measures a child\'s ability across the subjects tested in the 11+ grammar school entrance examination: verbal reasoning, non-verbal reasoning, English, and mathematics. A good 11+ assessment gives you a standardised score — not just a raw percentage — so you can see exactly where your child stands relative to peers nationally and whether they are on track for selective school entry.',
+        text: 'An 11+ assessment is a test that measures a child\'s ability across the subjects tested in the 11+ grammar school entrance examination: verbal reasoning, non-verbal reasoning, English, and mathematics. A good 11+ assessment gives you a standardised score — not just a raw percentage — so you can see which subjects are strong and which need more work.',
       },
     },
     {
@@ -80,7 +80,7 @@ const FAQ_SCHEMA = {
       name: 'What does Eduentry\'s 11+ assessment include?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Eduentry\'s 11+ assessment covers all four subjects: Verbal Reasoning (analogies, word codes, sequences, classifications), Non-Verbal Reasoning (pattern completion, matrix puzzles, spatial rotation), English (comprehension, grammar, spelling, punctuation), and Mathematics (arithmetic, fractions, algebra, geometry). Each subject uses 15 adaptive questions powered by Item Response Theory (IRT). The assessment takes approximately 30–45 minutes and produces an instant standardised score (mean 100, SD 15) for each subject, plus a percentile ranking.',
+        text: 'Eduentry\'s 11+ assessment covers all four subjects: Verbal Reasoning (analogies, word codes, sequences, classifications), Non-Verbal Reasoning (pattern completion, matrix puzzles, spatial rotation), English (comprehension, grammar, spelling, punctuation), and Mathematics (arithmetic, fractions, algebra, geometry). Each subject uses 15 adaptive questions powered by Item Response Theory (IRT). The assessment takes approximately 30–45 minutes and produces an instant standardised score (mean 100, SD 15) for each subject, plus an estimated percentile. The scores are estimates and do not predict an 11+ result.',
       },
     },
     {
@@ -88,7 +88,7 @@ const FAQ_SCHEMA = {
       name: 'What is a good 11+ assessment score?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'On the Eduentry scale (mean 100, SD 15 — the same scale as GL Assessment and CAT4), most grammar schools look for scores in the range of 111–121 or above, depending on the school and region. A score of 115+ corresponds roughly to the top 16% nationally (84th percentile), which is competitive for most grammar schools. Scores of 125+ (top 5%) indicate a highly competitive candidate.',
+        text: 'Many grammar schools set a qualifying score of around 111–121 on the official 11+ test, depending on the school and region. Eduentry also uses an average of 100, but its scores are estimates and are not interchangeable with official 11+ scores. Use them to see which subjects need work, and check each school\'s own pass mark.',
       },
     },
     {
@@ -96,7 +96,7 @@ const FAQ_SCHEMA = {
       name: 'How is Eduentry different from other 11+ practice tests?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Most free online 11+ tests give you a percentage right or wrong. Eduentry uses adaptive testing (Item Response Theory) to place your child on a standardised scale — the same scale used by GL Assessment, CAT4, and professional educational assessments. Each question adapts in real time to your child\'s ability level, so 15 questions provide the same precision as 60+ fixed questions. The result is a meaningful SAS score you can compare to grammar school entry requirements.',
+        text: 'Most free online 11+ tests give you a percentage right or wrong. Eduentry adjusts the difficulty to your child\'s answers and takes the difficulty of the questions into account in the score. You get an estimated score for each of four subjects and see which topics to practise. It does not replace official practice papers and does not predict an 11+ result.',
       },
     },
     {
@@ -204,12 +204,12 @@ export default function ElevenPlusAssessmentPage() {
           </div>
           <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-5 leading-tight">
             Free Adaptive 11+ Assessment —{' '}
-            <span className="text-indigo-600">Standardised Score &amp; Percentile</span>
+            <span className="text-indigo-600">Estimated Score &amp; Percentile</span>
           </h1>
           <p className="text-lg text-gray-500 leading-relaxed mb-5 max-w-2xl">
             Most free 11+ tests give you a percentage right or wrong. Eduentry gives you a{' '}
-            <strong className="text-gray-700">standardised score on the GL Assessment scale</strong> (mean 100, SD 15),
-            a UK percentile rank, and a subject-level diagnostic — so you know exactly where your child stands
+            <strong className="text-gray-700">estimated score for each subject</strong> (mean 100, SD 15),
+            an estimated percentile and the topics that need work, so you know what to practise
             before the real exam.
           </p>
           <div className="mb-6">
@@ -230,34 +230,31 @@ export default function ElevenPlusAssessmentPage() {
             <span className="hidden sm:inline">·</span>
             <span>About 30–45 minutes</span>
             <span className="hidden sm:inline">·</span>
-            <span>Instant SAS score</span>
+            <span>Instant estimated score</span>
           </div>
         </section>
 
         {/* Why a Standardised Score Matters */}
         <section className="mb-16">
-          <h2 className="text-2xl font-bold text-gray-900 mb-3">Why a Standardised Score Matters for 11+ Preparation</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-3">What the Score Tells You</h2>
           <p className="text-gray-500 mb-6 leading-relaxed">
-            The 11+ is a selective exam — your child is competing against thousands of other children, not against
-            a fixed pass mark. A raw percentage tells you how many questions they answered correctly on a particular
-            test. A standardised score (SAS) tells you where they sit in the ability distribution of same-age peers
-            nationally — which is what grammar school admissions actually measure.
+            The 11+ is a selective exam, and official results are standardised against the other children who take it. A raw percentage does not show how hard the questions were. Eduentry&apos;s score takes question difficulty into account, so it is easier to compare subjects. It is still an estimate and does not predict an 11+ result.
           </p>
           <div className="grid sm:grid-cols-3 gap-5">
             {[
               {
-                label: 'SAS Score',
-                detail: 'Mean 100, SD 15 — the same scale used by GL Assessment, CAT4, NFER and WISC-V. A score of 115 always means the same thing regardless of which test you use.',
+                label: 'Estimated Score',
+                detail: 'Mean 100, SD 15. Eduentry scores are estimates on this scale. They help you compare subjects and follow progress, but they are not interchangeable with GL Assessment or CAT4 scores.',
                 accent: 'bg-indigo-50 border-indigo-100 text-indigo-700',
               },
               {
-                label: 'Percentile Rank',
-                detail: 'Exactly what percentage of same-age children score lower than your child. The 84th percentile means your child outperforms 84% of peers — the information grammar schools use.',
+                label: 'Estimated Percentile',
+                detail: 'An estimate from a standard bell curve. The 84th percentile means a score higher than about 84% of the curve. It is not a comparison with real pupils.',
                 accent: 'bg-emerald-50 border-emerald-100 text-emerald-700',
               },
               {
                 label: 'Subject Diagnostic',
-                detail: 'Individual SAS scores for each of the four 11+ subjects, showing which areas need the most work before the real exam.',
+                detail: 'A separate estimated score for each of the four 11+ subjects, showing which areas need the most work before the real exam.',
                 accent: 'bg-amber-50 border-amber-100 text-amber-700',
               },
             ].map(({ label, detail, accent }) => (
@@ -305,17 +302,17 @@ export default function ElevenPlusAssessmentPage() {
 
         {/* How Adaptive Testing Works */}
         <section className="mb-16">
-          <h2 className="text-2xl font-bold text-gray-900 mb-3">How Adaptive Testing Gives a More Accurate Score</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-3">How the Adaptive Questions Work</h2>
           <p className="text-gray-500 mb-6 leading-relaxed">
-            Eduentry uses <strong className="text-gray-700">Item Response Theory (IRT)</strong> — the same psychometric
-            framework used by PISA, CAT4, and the Digital SAT. Instead of asking every child the same fixed set of
+            Eduentry uses <strong className="text-gray-700">Item Response Theory (IRT)</strong>, a statistical model widely
+            used in educational testing. Instead of asking every child the same fixed set of
             questions, the assessment adjusts in real time:
           </p>
           <div className="space-y-4 mb-6">
             {[
-              { n: '1', t: 'Correct answer', d: 'The next question is harder, targeting a higher ability level to narrow the range of your child\'s true score.' },
-              { n: '2', t: 'Incorrect answer', d: 'The next question is easier, repositioning the estimate. No child faces questions that are wildly too hard or too easy.' },
-              { n: '3', t: 'After 15 questions', d: 'The system has enough data to produce a standardised score with a Standard Error of Measurement (SEM) of approximately ±5–7 points — comparable to a 60-question fixed test.' },
+              { n: '1', t: 'Correct answer', d: 'The next question is harder, to see how far your child can go.' },
+              { n: '2', t: 'Incorrect answer', d: 'The next question is easier, so fewer questions are far too hard or too easy.' },
+              { n: '3', t: 'After 15 questions', d: 'The test gives an estimated score for the subject. The real level could be several points higher or lower.' },
             ].map(({ n, t, d }) => (
               <div key={n} className="flex gap-4">
                 <div className="w-7 h-7 rounded-full bg-indigo-100 flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -339,7 +336,7 @@ export default function ElevenPlusAssessmentPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-2">Reading Your 11+ Assessment Score</h2>
           <p className="text-gray-500 mb-6 leading-relaxed">
             Grammar schools set their own pass marks each year, but most fall in the top 10–25% nationally.
-            Here is how Eduentry SAS scores map to grammar school competitiveness. For the full percentile table,
+            This guide is for official 11+ scores. Eduentry scores are estimates and cannot be read as a pass or fail. For the full percentile table,
             see the{' '}
             <Link href="/11-plus/sas-scores" className="text-indigo-600 hover:underline font-medium">SAS scores guide</Link>.
           </p>
@@ -385,9 +382,9 @@ export default function ElevenPlusAssessmentPage() {
               </thead>
               <tbody className="divide-y divide-gray-50">
                 {[
-                  ['Score format', '% correct', 'SAS (mean 100, SD 15)'],
+                  ['Score format', '% correct', 'Estimated score (mean 100, SD 15)'],
                   ['Difficulty', 'Fixed for all children', 'Adapts in real time (IRT)'],
-                  ['National context', 'None', 'UK percentile rank'],
+                  ['Percentile', 'None', 'Estimated from a standard bell curve'],
                   ['Subjects covered', '1 or 2 subjects', 'VR, NVR, English, Maths'],
                   ['Time required', '45–90 min', '~30–45 min total'],
                   ['Cost', 'Free to £15/month', 'Always free'],
@@ -429,7 +426,7 @@ export default function ElevenPlusAssessmentPage() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { href: '/11-plus', label: '11+ Preparation Hub', desc: 'Complete guide to grammar school preparation: timeline, subjects, regions, and score benchmarks', accent: 'text-indigo-600', border: 'border-indigo-100' },
-              { href: '/verbal-reasoning-test', label: 'Free Verbal Reasoning Test', desc: 'Dedicated verbal reasoning practice test for children aged 6–18 with instant SAS score', accent: 'text-indigo-600', border: 'border-indigo-100' },
+              { href: '/verbal-reasoning-test', label: 'Free Verbal Reasoning Test', desc: 'Dedicated verbal reasoning practice test for children aged 6–18 with instant estimated score', accent: 'text-indigo-600', border: 'border-indigo-100' },
               { href: '/non-verbal-reasoning-test', label: 'Free Non-Verbal Reasoning Test', desc: 'Dedicated NVR practice test — patterns, matrices and spatial reasoning, all ages', accent: 'text-indigo-600', border: 'border-indigo-100' },
               { href: '/methodology', label: 'How Scoring Works', desc: 'Technical explanation of IRT, MAP estimation and the standardised score scale', accent: 'text-indigo-600', border: 'border-indigo-100' },
             ].map(({ href, label, desc, accent, border }) => (
@@ -447,7 +444,7 @@ export default function ElevenPlusAssessmentPage() {
           <div className="max-w-xl">
             <h2 className="text-3xl font-bold text-white mb-3">Start your child&rsquo;s free 11+ assessment</h2>
             <p className="text-indigo-200 mb-8 text-lg leading-relaxed">
-              Verbal reasoning, non-verbal reasoning, English and maths. SAS score, UK percentile rank and
+              Verbal reasoning, non-verbal reasoning, English and maths. Estimated score, estimated percentile and
               subject breakdown — in under an hour. Free, always.
             </p>
             <div className="flex flex-wrap gap-3">

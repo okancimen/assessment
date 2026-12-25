@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: 'How does the adaptive difficulty work?',
-    a: 'Our AI uses Item Response Theory (IRT) to adjust question difficulty in real time based on your child\'s answers. If they answer correctly, the next question gets slightly harder; if they struggle, it eases back. This gives a far more precise ability estimate than a fixed test.',
+    a: 'Our AI uses Item Response Theory (IRT) to adjust question difficulty in real time based on your child\'s answers. If they answer correctly, the next question gets slightly harder; if they struggle, it eases back.',
   },
   {
     q: 'How long does the assessment take?',
@@ -131,7 +131,7 @@ const HOWTO_SCHEMA = {
   step: [
     { '@type': 'HowToStep', position: 1, name: 'Enter your child\'s first name and age', text: 'No account required to start. Enter your child\'s name and age to load the right question difficulty for their age group.' },
     { '@type': 'HowToStep', position: 2, name: 'Complete each of the four subjects', text: 'Answer 15 adaptive questions per subject (English, Maths, Verbal Reasoning, Non-Verbal Reasoning). Each subject takes around 10 minutes and can be paused and resumed.' },
-    { '@type': 'HowToStep', position: 3, name: 'View your child\'s standardised scores', text: 'After each subject you see a standardised score (mean 100, SD 15) and international percentile ranking.' },
+    { '@type': 'HowToStep', position: 3, name: 'View your child\'s standardised scores', text: 'After each subject you see an estimated score (average 100, SD 15) and an estimated percentile.' },
     { '@type': 'HowToStep', position: 4, name: 'Create a free account to unlock the full report', text: 'Register to access the complete subject-by-subject analysis, AI-generated insights, topic breakdown, and the ability to retake and track progress.' },
   ],
 }
@@ -206,7 +206,7 @@ export default function AcademicAssessmentPage() {
             <span className="text-[#4F46E5]">Stands Academically</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            Start with one subject — takes about 8 minutes. English, Maths, Verbal &amp; Non-Verbal Reasoning, each scored on the same standardised scale used by UK selective schools. No account needed, and your progress saves as you go.
+            Start with one subject — takes about 8 minutes. English, Maths, Verbal &amp; Non-Verbal Reasoning. No account needed, and your progress saves as you go.
           </p>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-[#6e6e73] mb-5">
             {['Free · no account needed', 'Instant standardised score', 'Pause & resume anytime', 'Ages 6–17'].map((t) => (
@@ -266,7 +266,7 @@ export default function AcademicAssessmentPage() {
               {
                 step: '2',
                 title: 'Adaptive Questions',
-                desc: '15 questions per subject. The AI adjusts difficulty in real time using Item Response Theory, zeroing in on your child\'s true ability level efficiently.',
+                desc: '15 questions per subject. The AI adjusts difficulty in real time using Item Response Theory.',
               },
               {
                 step: '3',
@@ -309,7 +309,7 @@ export default function AcademicAssessmentPage() {
               {
                 icon: '📊',
                 title: 'Standardised Score',
-                desc: "Your child's overall academic ability on a scale where 100 = age-average, directly comparable to national norms.",
+                desc: "Your child's overall result on a scale with an average of 100. It is an estimate, not based on a national sample.",
               },
               {
                 icon: '🎯',

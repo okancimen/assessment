@@ -2,7 +2,7 @@ export const SUBJECTS = {
   english: {
     title: 'Free English Assessment for Children 2026: Comprehension, Grammar and Standardised Score',
     headline: 'English',
-    tagline: 'Comprehension, grammar, spelling and vocabulary — benchmarked internationally',
+    tagline: 'Comprehension, grammar, spelling and vocabulary',
     description: 'Free adaptive English assessment for children aged 6–17. Covers reading comprehension, grammar, spelling, punctuation and vocabulary. Standardised scores.',
     color: 'bg-rose-50 text-rose-700 border-rose-100',
     accent: 'text-rose-600',

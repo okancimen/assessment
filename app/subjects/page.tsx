@@ -9,7 +9,7 @@ const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
   title: 'Free Assessments by Subject',
-  description: 'Free adaptive assessments for children aged 6–17 across English, Maths, Verbal Reasoning and Non-Verbal Reasoning. Instant standardised scores.',
+  description: 'Free adaptive assessments for children aged 6–17 across English, Maths, Verbal Reasoning and Non-Verbal Reasoning. Instant estimated scores.',
   alternates: { canonical: `${BASE_URL}/subjects`, languages: { 'en-GB': `${BASE_URL}/subjects`, 'x-default': `${BASE_URL}/subjects` } },
   keywords: ['free English assessment children', 'free maths test children', 'verbal reasoning test free', 'non-verbal reasoning test free', 'children assessment by subject', 'standardised score by subject UK'],
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
@@ -78,7 +78,7 @@ export default function SubjectsIndexPage() {
             Free assessments by subject
           </h1>
           <p className="text-xl text-gray-500 leading-relaxed max-w-2xl">
-            Adaptive tests for children aged 6–17, with standardised scores benchmarked against UK and international frameworks.
+            Adaptive tests for children aged 6–17, with estimated scores and the topics to practise next.
           </p>
         </div>
 
@@ -119,7 +119,7 @@ export default function SubjectsIndexPage() {
 
         <section className="text-center bg-indigo-600 rounded-2xl p-12 text-white">
           <h2 className="text-3xl font-bold mb-4">Try a free assessment today</h2>
-          <p className="text-indigo-100 mb-8">Takes about 10 minutes per subject. Instant standardised score and percentile ranking.</p>
+          <p className="text-indigo-100 mb-8">Takes about 10 minutes per subject. Instant estimated score and percentile.</p>
           <CtaLink href="/academic-assessment" label="subjects_index_cta" className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-indigo-50 transition-colors text-lg">
             Start free assessment
           </CtaLink>

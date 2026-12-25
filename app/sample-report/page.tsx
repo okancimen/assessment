@@ -43,7 +43,7 @@ export default function SampleReportPage() {
               <p className="text-sm text-indigo-600 font-semibold mb-2">Eduentry — free adaptive assessment for ages 6–17</p>
               <h1 className="text-2xl font-bold text-gray-900 mb-3">This is the report your child gets — from a free online assessment of about 30–45 minutes</h1>
               <p className="text-gray-500 leading-relaxed max-w-xl">
-                Eduentry measures English, Maths, Verbal Reasoning, and Non-Verbal Reasoning, then produces a standardised score benchmarked against international peers. Below is a sample — Alex is fictional, but the format and depth are exactly what you receive after the real test.
+                Eduentry measures English, Maths, Verbal Reasoning, and Non-Verbal Reasoning, then gives an estimated score for each subject. Below is a sample — Alex is fictional, but the format and depth are exactly what you receive after the real test.
               </p>
             </div>
             <CtaLink href="/academic-assessment" label="sample_report_intro_cta" className="mt-6 lg:mt-0 shrink-0 inline-block bg-indigo-600 text-white font-semibold px-6 py-3 rounded-xl hover:bg-indigo-700 transition-colors text-sm">
@@ -56,7 +56,7 @@ export default function SampleReportPage() {
               {
                 n: '1',
                 title: 'Overall score & percentile',
-                body: 'Your child\'s standardised score (mean 100, SD 15) and how they rank against international peers. A score of 100 is exactly average for their age group.',
+                body: 'Your child\'s estimated score (mean 100, SD 15) with an estimated percentile. A score of 100 is the middle of the scale.',
               },
               {
                 n: '2',

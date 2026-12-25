@@ -936,26 +936,26 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">如果您的孩子参加了PISA，会在全球排名中处于什么位置？</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          PISA不测试个别学生——它通过具有代表性的样本来评估教育系统。这意味着您的孩子永远不会得到一个"官方PISA分数"。但这个问题依然可以被回答：<em>如果参加了，他们会在91个国家和经济体的76万多名同龄人中处于什么位置？</em>
+          PISA不测试个别学生——它通过具有代表性的样本来评估教育系统。这意味着您的孩子永远不会得到一个"官方PISA分数"。不过，个人评估可以帮助您了解孩子的强项和需要练习的方面。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          要回答这个问题，需要一个基于相同方法论的评估——<strong>项目反应理论（IRT）</strong>。IRT是一种自适应测量系统，根据学生的实时作答动态调整题目难度。PISA采用IRT的原因在于：它能够在同一个量表上精确定位能力极强和极弱的学生，而不会因为题目太难或太简单而失去测量精度。
+          PISA和许多其他测试都使用项目反应理论（IRT），这是一种会考虑题目难度的统计模型。但这并不意味着这些测试的分数可以互相比较。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry的学业评估正是建立在这一方法论之上。它为6至17岁的孩子提供数学、阅读理解和逻辑推理方面的自适应题目，最终生成标准化分数（均值100）和百分位。这不是PISA分数；它反映的不是孩子在班级里的位置，而是在同龄人中的位置。
+          Eduentry的免费评估也使用IRT。它为6至17岁的孩子提供语文、数学、语言推理和非语言推理方面的自适应题目，并给出估算分数（平均分100）。这不是PISA分数，也不能说明孩子在世界上的位置。
         </p>
         <Callout color="emerald">
-          <strong className="text-emerald-900">如何解读分数：</strong>100分代表国际平均水平；115分约处于全球前16%；130分约处于全球前2%。一个在本地学校表现"良好"的孩子，在国际量表上可能处于非常不同的位置——而这两种信息所揭示的，是完全不同的两幅图景。
+          <strong className="text-emerald-900">如何解读分数：</strong> 100分是量表的中间值；按标准正态曲线，115分约为第84百分位，130分约为第98百分位。这不是与其他国家真实学生的比较。
         </Callout>
         <p className="text-gray-700 leading-relaxed mb-4">
-          我认为每一位家长都有权至少问一次这个问题。成绩单告诉您孩子在班级里的位置；这项评估告诉您孩子在世界上的位置。这两幅图景，并不总是讲述同一个故事。
+          我认为每一位家长都有权至少问一次这个问题。成绩单告诉您孩子在班级里的位置；独立的评估可以补充另一方面的信息。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          评估全程不超过一小时，完全免费，无需注册账号即可开始。结果即时呈现，包含各科目的详细子分数和全球百分位对比。
+          评估全程不超过一小时，完全免费，无需注册账号即可开始。结果即时呈现，包含各科目的详细子分数和估算百分位。
         </p>
         <div className="mt-6 mb-2">
           <a href="/zh#xueshu-pinggu" className="inline-flex items-center gap-2 bg-[#4F46E5] text-white px-6 py-3 rounded-xl font-semibold text-sm hover:bg-[#4338CA] transition-colors">
-            免费了解孩子的全球位置
+            免费开始测试
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
             </svg>
@@ -1009,7 +1009,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">什么是标准化分数？</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          标准化分数并不是孩子答对了多少道题，而是孩子的成绩相对于同龄参照群体的位置。绝大多数教育评估工具——包括英国11+入学考试、GL Assessment、CAT4、美国CogAT和NWEA MAP——都采用同一套量表：均值100、标准差15。
+          标准化分数并不是孩子答对了多少道题，而是孩子的成绩相对于同龄参照群体的位置。绝大多数教育评估工具都会给出标准化分数，但量表各不相同：英国11+、GL Assessment和CAT4采用均值100、标准差15；CogAT采用均值100、标准差16；NWEA MAP则使用RIT分数。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           这意味着，无论哪次测试、无论题目难度如何，115分始终代表同一个含义：该孩子的成绩处于同龄人中的第84百分位，超过了84%的同龄孩子。这种跨测试的可比性，正是标准化分数最核心的价值所在。
@@ -1032,7 +1032,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">标准化量表：均值100，标准差15</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          几乎所有主流标准化测评都使用同一套量表：均值（平均分）100，标准差15。这套量表与韦氏智力测验、斯坦福-比内量表以及大多数专业心理测量工具所使用的完全一致。因此，Eduentry评估中的115分与CAT4测试中的115分，代表的是同等的相对位置。
+          几乎所有主流标准化测评都使用同一套量表：均值（平均分）100，标准差15。这套量表与韦氏智力测验、斯坦福-比内量表以及大多数专业心理测量工具所使用的完全一致。Eduentry的平均分也是100，但其分数是估算值，不能与CAT4分数互换。
         </p>
         <div className="rounded-xl border border-gray-100 overflow-hidden mb-6">
           <table className="w-full text-sm">
@@ -1230,7 +1230,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           在二或三年级进行早期评估的家庭，无论OC结果如何，都获得了一件宝贵的东西：准确了解孩子目前在精英考生群体中的位置。如果OC未能录取，这些信息可以建设性地重新定义接下来的方向——距离六年级的精英高中考试还有三年，知道差距在哪里、有足够时间系统性地弥补，这本身就是一个巨大的优势。
         </p>
         <Callout color="emerald">
-          OC班考试考察的推理能力与PISA、CAT4等国际基准测试是相同的。Eduentry自适应评估基于同样的框架，一小时内即可免费获得孩子的全球百分位排名，以及各科分项表现——让您在开始备考之前就知道该重点关注哪一部分。
+          OC班考试考察的推理能力与PISA、CAT4等国际基准测试是相同的。Eduentry免费自适应评估涵盖语言推理、非语言推理和数学，约30–45分钟即可获得各科的估算分数，帮助您了解先练习哪一部分，但不能预测OC成绩。
         </Callout>
       </section>
     </>
@@ -1460,10 +1460,10 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Eduentry分数与11+的关系</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry使用与GL Assessment完全相同的标准化量表（均值100，标准差15）。Eduentry分数115对应第84百分位——这相当于英格兰大多数文法学校（伦敦以外）的竞争入学区间。Eduentry分数121对应约第92百分位——在英格兰大多数精英学校具有竞争力。
+          Eduentry的分数平均值也是100、标准差15，但只是估算值。Eduentry得115分并不代表孩子在GL Assessment考试中也会得115分，也不应据此判断是否达到学校的录取线。
         </p>
         <p className="text-gray-700 leading-relaxed">
-          重要说明：Eduentry的题目由AI生成，尚未在大规模人群中进行经验性标准化。分数反映的是标准化量表上的位置，而非精确的GL Assessment SAS等效值。请将Eduentry分数作为方向性基准和进步追踪工具使用——而非11+成绩的精确预测。了解标准化分数如何运作，请参阅我们的{' '}
+          重要说明：Eduentry的题目由AI生成，尚未在大规模人群中进行经验性标准化。分数不等同于GL Assessment的SAS分数。请将Eduentry分数作为方向性基准和进步追踪工具使用——而非11+成绩的精确预测。了解标准化分数如何运作，请参阅我们的{' '}
           <Link href="/zh/blog/shenme-shi-biaozhunhua-fenshu" className="text-indigo-600 hover:underline">
             标准化分数完全指南
           </Link>。
@@ -1598,7 +1598,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           CAT4是一项计时认知能力测试，考察语言、数量、非语言和空间推理四个维度，不是学科知识测试。提前了解孩子可能的CAT4表现，可以帮助您切实地定位目标学校：带着可能得SAS 100的孩子申请Dubai College只会让双方失望；而以SAS 115申请GEMS Wellington或Repton则具有相当竞争力。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry免费自适应测试采用与CAT4完全相同的均值100、标准差15量表，结果直接可比。测试一小时内即可完成，无需注册。在正式招生季前，用它作为现实选校的起点，并找出在正式评估前值得重点培养的认知能力领域。
+          Eduentry免费自适应测试给出四个科目的估算分数，不能换算成CAT4分数。约30–45分钟即可完成，无需注册即可开始，可用来找出正式评估前值得练习的方面。
         </p>
         <p className="text-gray-700 leading-relaxed">
           更多关于UAE国际学校入学评估的信息，也可参阅{' '}
@@ -1761,7 +1761,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">免费了解孩子的真实水平</p>
-            <p className="text-sm text-gray-600">Eduentry的自适应学术评估将孩子的语言、数学和推理能力与国际同龄人进行对比。一小时内完成，无需注册。</p>
+            <p className="text-sm text-gray-600">面向6–17岁的免费自适应测试：语文、数学、语言推理和非语言推理。约30–45分钟，即可获得估算分数和练习建议。无需注册即可开始。</p>
           </div>
           <Link href="https://eduentry.com/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             开始免费评估
@@ -1998,7 +1998,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">开始孩子的免费评估</p>
-            <p className="text-sm text-gray-600">Eduentry的免费自适应评估将您孩子的语言推理、数字能力和问题解决技能与国际同龄人进行对比——精确显示他们的优势所在，帮助您了解孩子为未来做好了多少准备。</p>
+            <p className="text-sm text-gray-600">面向6–17岁的免费自适应测试：语文、数学、语言推理和非语言推理。约30–45分钟，即可获得估算分数和练习建议。无需注册即可开始。</p>
           </div>
           <Link href="/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             开始孩子的免费评估
@@ -2204,13 +2204,13 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>1. 语言推理</strong> ——用语言思考的能力：阅读理解、逻辑推断和精确使用语言。</Bullet>
           <Bullet><strong>2. 非语言推理</strong> ——通过形状、图表和视觉模式进行推理。这一领域是预测未来在软件、工程、设计和人工智能领域成功的最强指标。</Bullet>
           <Bullet><strong>3. 数学技能</strong> ——数字逻辑与分析解题速度。</Bullet>
-          <Bullet><strong>4. 英语水平</strong> ——对照国际标准衡量孩子的语言能力：其全球定位，而非仅仅在班级中的排名。</Bullet>
+          <Bullet><strong>4. 英语水平</strong> ——阅读、语法和词汇。</Bullet>
         </ul>
 
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">免费了解孩子的认知图谱</p>
-            <p className="text-sm text-gray-600">6–17岁自适应测评。语言推理、非语言推理、数学和英语对标国际基准——无需注册。</p>
+            <p className="text-sm text-gray-600">6–17岁自适应测评。语文、数学、语言推理和非语言推理，给出估算分数，无需注册即可开始。</p>
           </div>
           <Link href="/zh#xueshu-pinggu" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             开始免费评估
@@ -2256,7 +2256,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
         大多数寻找免费学业测试的家长从学校成绩出发——但成绩只显示在特定学校、特定老师和特定课程体系下的过往表现。班级里成绩最好的孩子，可能远未达到其认知能力的上限。另一个在书面作业上有困难的孩子，可能拥有出色的空间推理能力，而这一点还没有任何老师发现过。
       </p>
       <p className="text-gray-700 leading-relaxed">
-        我们的免费自适应学业测试独立测量语言推理、数字推理和视觉空间思维——然后将每项分数与国际年龄规范进行比较。一小时内，它生成一份个性化的认知图谱，回答每位家长真正需要回答的问题：我的孩子在哪里真正有优势，在哪里需要支持？
+        我们的免费自适应学业测试涵盖语文、数学、语言推理和非语言推理，并给出每科的估算分数。一小时内，它生成一份个性化的认知图谱，回答每位家长真正需要回答的问题：我的孩子在哪里真正有优势，在哪里需要支持？
       </p>
 
       <section>
@@ -2265,7 +2265,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           这是家长问得最多的问题——而大多数人从未得到清晰的答案，因为学校成绩是错误的工具。成绩是将孩子与同班同学在特定学校进行比较；它们无法衡量决定所有科目表现的认知图谱。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>学业优势和不足分布在三个独立的认知领域：</strong>语言推理（语言理解与类比）、数字推理（模式识别与数学逻辑）和视觉空间思维（形状分析与三维关系）。免费自适应测试为每个领域分别生成国际百分位分数——精确显示孩子真正的优势所在，以及有针对性的支持将在哪里产生最大的影响。
+          <strong>学业优势和不足分布在三个独立的认知领域：</strong>语言推理（语言理解与类比）、数字推理（模式识别与数学逻辑）和视觉空间思维（形状分析与三维关系）。Eduentry的免费自适应测试给出每个科目的估算分数，帮助您了解孩子较强的方面和值得练习的方面。
         </p>
         <ul className="space-y-4 mb-6">
           <Bullet>
@@ -2286,11 +2286,11 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">自适应测试方法论：科学基础</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          我们的测试使用<strong>计算机自适应测试（CAT）</strong>：每道题根据上一道题的答案实时选择。答对→更难的题。遇到困难→重新校准。系统在25–35道题中精确确定孩子的真实能力水平——与{' '}
-          <Link href="/zh/blog/nwea-map-chengji-jiexi" className="text-indigo-600 hover:underline">NWEA MAP</Link>和CAT4相同的架构。
+          我们的测试使用<strong>计算机自适应测试（CAT）</strong>：每道题根据上一道题的答案实时选择。答对→更难的题。遇到困难→重新校准。测试共60题，四个科目各15题。其他测试也会根据学生调整，方式各不相同，例如{' '}
+          <Link href="/zh/blog/nwea-map-chengji-jiexi" className="text-indigo-600 hover:underline">NWEA MAP</Link>和CAT4。
         </p>
         <p className="text-gray-700 leading-relaxed">
-          每道题都使用<strong>项目反应理论（IRT）</strong>进行校准，产生具有已知置信区间的能力估计值（theta）。结果根据与CAT4、NWEA MAP、<Link href="/zh/blog/pisa-2025-zhongguo-jiazhang-zhinan" className="text-indigo-600 hover:underline">PISA</Link>和Cogat量表一致的国际规范转换为百分位排名。
+          测试使用<strong>项目反应理论（IRT）</strong>，这是一种广泛应用的统计模型，会考虑题目的难度。难度由我们按十个等级设定，尚未用大量学生的成绩验证。百分位来自标准正态曲线，不能换算成CAT4、NWEA MAP、CogAT或PISA成绩。
         </p>
       </section>
 
@@ -2300,7 +2300,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>语言推理——</strong>词汇理解、类比推理、从文本推断。在语文、人文和外语方面持续高水平表现。</Bullet>
           <Bullet><strong>数字推理——</strong>模式识别、数字关系、定量逻辑。衡量数学<em>思维方式</em>，而非课程知识。</Bullet>
           <Bullet><strong>视觉空间推理——</strong>形状分析、心理旋转、空间关系。与STEM、工程和设计强相关。标准学校测评中最不容易被识别的领域。</Bullet>
-          <Bullet><strong>处理速度与注意力——</strong>信息处理的速度和准确性。结合数字推理一起解读，以识别注意力模式。</Bullet>
+          <Bullet><strong>语文——</strong>阅读理解、语法、字词和词汇。</Bullet>
         </ul>
         <Callout>
           <strong>立即开始免费测试</strong>——一小时内获得四个领域的完整报告，无需注册。
@@ -2390,7 +2390,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">实习准备测评衡量什么</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry实习准备测评使用计算机自适应测试（CAT）和项目反应理论（IRT）——与NWEA MAP和数字化SAT相同的方法论。每道题根据你之前的回答实时选择，这意味着系统会校准到你的真实能力水平，而非固定的难度曲线。结果是比传统测试更快、更准确、更不受随机猜测影响的测量。
+          Eduentry实习准备测评使用计算机自适应测试（CAT）和项目反应理论（IRT）。IRT是教育测量中广泛使用的统计模型。每道题根据你之前的回答实时选择，这意味着系统会校准到你的真实能力水平，而非固定的难度曲线。结果是比传统测试更快、更准确、更不受随机猜测影响的测量。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           输出是一份行业匹配人才报告——跨越四个专业领域的百分位排名档案——你可以将其附在申请中，在LinkedIn上分享，并用来锁定那些需求与你优势相匹配的雇主。
@@ -2532,7 +2532,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
           </Check>
         </ul>
         <Callout>
-          <strong>从免费自适应评估（一小时内完成）开始</strong>——它产生按国际规范校准的四领域认知特征。无需任何准备。报告独立显示语言推理、数字推理、视觉空间推理和处理速度——给你一张完整的图画，了解孩子站在哪里，而不仅仅是被教了什么。
+          <strong>从免费自适应评估（一小时内完成）开始</strong>——它给出四个科目的估算分数。无需任何准备。报告分别显示语言推理、非语言推理、数学和语文，但不能诊断学习困难。
         </Callout>
       </section>
 
@@ -2579,7 +2579,7 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">第一梯队：学业回报最高的活动</h2>
         <ul className="space-y-5 mb-6">
           <Bullet><strong>实习或工作体验（14岁以上）：</strong>经合组织对47项纵向研究的分析显示，16岁前有结构化工作经验的学生成年后收入高5–10%。<Link href="/zh/blog/xuesheng-ru-he-zhao-dao-shixi" className="text-indigo-600 hover:underline">Eduentry的实习准备评估</Link>在孩子选择实习单位之前，就能确定哪个行业最适合其认知特征。</Bullet>
-          <Bullet><strong>认知基准评估：</strong>在投入暑期补课之前，先获取领域级别的能力图谱。一小时内，免费，生成按国际标准校准的语言/数字/空间推理百分位分数，精确识别哪个领域有差距，哪个已经很强。</Bullet>
+          <Bullet><strong>认知基准评估：</strong>在投入暑期补课之前，先获取领域级别的能力图谱。一小时内，免费，给出四个科目的估算分数，并显示需要练习的内容。</Bullet>
           <Bullet><strong>数学/逻辑强化（针对数字领域）：</strong>AMC 8/10备考、新加坡数学练习册或数学竞赛俱乐部。目标是发展基于规律的推理能力，而非死记硬背。</Bullet>
           <Bullet><strong>辩论或模拟联合国（针对语言领域）：</strong>语言推理能力强但在普通课堂未受挑战的孩子在这里如鱼得水。结构化论辩培养的元认知技能直接迁移到论文写作和大学面试。</Bullet>
           <Bullet><strong>STEM项目或编程（针对空间/定量领域）：</strong>Lego Mindstorms、Arduino、MIT Scratch（较小年龄）、Python或Swift（14岁以上）。关键：项目制学习，而非跟教程。构建一个还不能运行的东西然后调试，这才是认知练习。</Bullet>
@@ -3115,15 +3115,15 @@ export const ZH_CONTENT: Record<string, React.ReactNode> = {
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">Eduentry评估的心理测量基础</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry采用<strong>双参数对数斯蒂克模型项目反应理论（2PL IRT）</strong>，结合最大后验概率（MAP）估计进行评分——与PISA、GCSE、CAT4及大多数主流认知测评采用的心理测量方法相同。最终分数映射到GL Assessment使用的标准SAS量表（均值100，标准差15）上。
+          Eduentry采用<strong>双参数对数斯蒂克模型项目反应理论（2PL IRT）</strong>，结合最大后验概率（MAP）估计进行评分。这是教育测量中广泛使用的统计模型。题目的难度由我们设定，尚未用大量学生的成绩验证。最终分数以平均分100、标准差15的量表呈现。
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          这意味着Eduentry上的115分与GL Assessment上的115分直接可比——不是近似，而是在同一量表上的数学等价测量。
+          因此Eduentry的分数是估算值：这里的115分不等于GL Assessment的115分，也不能说明孩子能否通过考试。它可以帮助您了解哪些科目较强，哪些需要加强。
         </p>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">免费了解孩子的真实11+水平</p>
+          <p className="font-semibold text-gray-900 mb-1">了解孩子在四个科目的表现</p>
           <p className="text-sm text-gray-600">为6至17岁学生提供的免费自适应学术评估，涵盖11+四大核心领域的标准化分数。</p>
         </div>
         <Link href="https://eduentry.com" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">

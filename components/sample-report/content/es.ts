@@ -36,18 +36,18 @@ const content: SampleReportContent = {
 
   insights: [
     { label: 'Perfil mixto', text: 'Un Razonamiento Verbal fuerte (122) eleva la puntuación global, pero Matemáticas (84) la baja: el perfil muestra altibajos claros.' },
-    { label: 'Fortaleza clara: Verbal', text: 'Un SAS de 122 en Razonamiento Verbal sitúa a Alex en el 8% superior para su edad de 10 años.' },
+    { label: 'Fortaleza clara: Verbal', text: 'Una puntuación de 122 en Razonamiento Verbal está aproximadamente en el 8 % superior de nuestra escala.' },
     { label: 'Matemáticas requiere atención', text: 'Un SAS de 84 en Matemáticas está en la banda Necesita apoyo. Fracciones y problemas verbales obtuvieron un 40%: la práctica diaria y enfocada puede cerrar esta brecha.' },
   ],
 
   intlHeading: 'Contexto internacional',
   intl: {
-    uk:   ['Currículo Nacional del Reino Unido', 'Trabaja en el nivel esperado en general, con un perfil notablemente desigual: Verbal al nivel de grammar school, Matemáticas por debajo de lo esperado para su edad.'],
-    us:   ['Nivel de grado (EE. UU.)', 'En general, al nivel de su grado; dentro del 30–35% superior nacional, con una variación importante entre materias.'],
-    pisa: ['PISA (OCDE)', 'Nivel 3 de PISA: buen rendimiento en la mayoría de las áreas, con carencias concretas que abordar.'],
+    uk:   ['Currículo Nacional del Reino Unido', 'En general, en el nivel esperado, con un perfil desigual: Verbal es fuerte y Matemáticas está por debajo de lo esperado para su edad.'],
+    us:   ['Nivel de grado (EE. UU.)', 'En general, al nivel de su curso, con grandes diferencias entre materias.'],
+    pisa: ['PISA (OCDE)', 'Aproximadamente como el nivel 3 de PISA, cerca de la media de la OCDE, con algunas carencias por trabajar.'],
     ib:   ['Programa IB', 'Probablemente apto para el IB, aunque convendría reforzar las bases de Matemáticas antes de elegir Matemáticas de Nivel Superior.'],
   },
-  intlFootnote: 'Basado en una puntuación estandarizada global de {score} · orientativo, no diagnóstico',
+  intlFootnote: 'Según la puntuación global de {score}. Son comparaciones aproximadas, no resultados convertidos a partir de los exámenes oficiales.',
 
   subjectsHeading: 'Puntuaciones por materia',
   correctOf: '{raw} correctas de {total}',
@@ -114,7 +114,7 @@ const content: SampleReportContent = {
     },
     {
       q: '¿Qué es una puntuación estandarizada?',
-      a: 'Una puntuación estandarizada (SAS) ajusta la puntuación bruta según la dificultad de las preguntas que recibió el niño, lo que permite comparar de forma justa entre distintas sesiones. Eduentry utiliza una escala con media 100 y desviación típica 15, coherente con evaluaciones muy utilizadas como GL Assessment y CAT4. Una puntuación de 100 significa que el niño rindió exactamente en la media de su grupo de edad.',
+      a: 'Una puntuación estandarizada (SAS) tiene en cuenta la dificultad de las preguntas, no solo el número de aciertos. Eduentry usa una escala con media 100 y desviación típica 15. Pruebas como GL Assessment y CAT4 también tienen media 100, pero las puntuaciones no son intercambiables, porque las de Eduentry son estimaciones y no se basan en una muestra nacional de niños.',
     },
     {
       q: '¿Qué significa el percentil del informe?',
@@ -146,7 +146,7 @@ const content: SampleReportContent = {
     },
     {
       q: '¿Qué precisión tiene esta evaluación online frente a un test psicométrico profesional?',
-      a: 'Eduentry utiliza la Teoría de Respuesta al Ítem (modelo logístico de 2 parámetros con estimación MAP), el mismo marco estadístico de las evaluaciones adaptativas profesionales. Es muy adecuada para identificar fortalezas y debilidades relativas entre materias. Sin embargo, es una herramienta orientativa de cribado, no un diagnóstico clínico ni administrado por un psicólogo educativo. Para decisiones como el apoyo a necesidades educativas especiales, se recomienda una evaluación formal por parte de un profesional cualificado.',
+      a: 'Eduentry utiliza la Teoría de Respuesta al Ítem (modelo logístico de 2 parámetros con estimación MAP), un modelo estadístico muy usado en la medición educativa. Puede ayudar a ver fortalezas y debilidades relativas entre materias. Sin embargo, es una herramienta orientativa de cribado, no un diagnóstico clínico ni administrado por un psicólogo educativo. Para decisiones como el apoyo a necesidades educativas especiales, se recomienda una evaluación formal por parte de un profesional cualificado.',
     },
   ],
 
@@ -156,7 +156,7 @@ const content: SampleReportContent = {
   ctaButton: 'Empezar evaluación gratuita →',
 
   aboutHeading: 'Sobre esta evaluación',
-  aboutText: 'Las puntuaciones se calculan con un modelo TRI logístico de 2 parámetros con estimación MAP. La escala de puntuación estandarizada tiene media 100 y desviación típica 15, coherente con los baremos de GL Assessment y CAT4. Las puntuaciones se limitan al rango 70–130. Los resultados son orientativos, no diagnósticos.',
+  aboutText: 'Las puntuaciones se calculan con un modelo TRI logístico de 2 parámetros con estimación MAP, en una escala con media 100 y desviación típica 15, de 70 a 130. Son estimaciones y no se basan en una muestra nacional de niños. Los resultados son orientativos, no diagnósticos.',
 }
 
 export default content

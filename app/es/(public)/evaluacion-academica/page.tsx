@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: '¿Cómo funciona la dificultad adaptativa?',
-    a: 'Nuestra IA utiliza la Teoría de Respuesta al Ítem (TRI) para ajustar la dificultad de las preguntas en tiempo real según las respuestas de tu hijo, proporcionando una estimación de capacidad mucho más precisa que un test fijo.',
+    a: 'Nuestra IA utiliza la Teoría de Respuesta al Ítem (TRI) para ajustar la dificultad de las preguntas en tiempo real según las respuestas de tu hijo.',
   },
   {
     q: '¿Cuánto tiempo dura la evaluación?',
@@ -91,7 +91,7 @@ export default function EsEvaluacionAcademicaPage() {
             <span className="text-[#4F46E5]">Real de Tu Hijo</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            Una evaluación adaptativa que cubre lengua, matemáticas, razonamiento verbal y no verbal — puntuada en la misma escala estandarizada que los colegios selectivos del Reino Unido. Sin cuenta, y tu progreso se guarda automáticamente.
+            Una evaluación adaptativa que cubre lengua, matemáticas, razonamiento verbal y no verbal. Sin cuenta, y tu progreso se guarda automáticamente.
           </p>
           <GuestAcademicStartForm locale="es" />
           <p className="mt-3 text-sm text-[#6e6e73]">
@@ -110,7 +110,7 @@ export default function EsEvaluacionAcademicaPage() {
           <div className="grid sm:grid-cols-3 gap-6">
             {[
               { step: '1', title: 'Introduce nombre y edad', desc: 'Sin cuenta. Solo el nombre y la edad de tu hijo.' },
-              { step: '2', title: 'Preguntas adaptativas', desc: 'La IA ajusta la dificultad en tiempo real usando TRI, apuntando al nivel real de tu hijo.' },
+              { step: '2', title: 'Preguntas adaptativas', desc: 'La IA ajusta la dificultad en tiempo real según las respuestas de tu hijo.' },
               { step: '3', title: 'Resultados instantáneos', desc: 'Ve la puntuación global y por materia al instante. Regístrate gratis para el análisis completo.' },
             ].map((s) => (
               <div key={s.step} className="bg-white rounded-3xl border border-[#d2d2d7] p-6">

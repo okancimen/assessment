@@ -8,14 +8,13 @@ const REGISTER_URL = '/es/evaluacion-academica'
 export const metadata: Metadata = {
   title: 'Estatus cognitivo de tu hijo: evaluación gratuita',
   description:
-    'Descubre el nivel cognitivo de tu hijo en menos de una hora. Evaluación gratuita según PISA, SAT y GCSE: mira dónde se sitúa entre sus pares.',
+    'Descubre cómo va tu hijo en lengua, matemáticas y razonamiento con un test adaptativo gratuito. 60 preguntas, unos 30–45 minutos, puntuaciones estimadas.',
   keywords: [
     'cuál es el estatus cognitivo de mi hijo',
     'posición académica de mi hijo entre sus pares',
     'test de estatus cognitivo infantil',
     'evaluación cognitiva infantil',
     'test gratuito para niños',
-    'evaluación PISA niños',
     'test de potencial infantil',
     'test de habilidad cognitiva gratuito',
     'evaluación académica infantil',
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
     siteName: 'Eduentry',
     title: '¿Cuál es el Estatus Cognitivo de mi Hijo? — Evaluación Académica Gratuita',
     description:
-      'Descubre el verdadero estatus cognitivo de tu hijo en menos de una hora. Evaluación comparativa gratuita según estándares PISA, SAT y GCSE.',
+      'Descubre cómo va tu hijo en lengua, matemáticas y razonamiento con un test adaptativo gratuito. 60 preguntas, unos 30–45 minutos, puntuaciones estimadas.',
     locale: 'es_ES',
     images: [{ url: `${BASE_URL}/es/opengraph-image`, width: 1200, height: 630, alt: 'Evaluación Cognitiva de tu Hijo — Eduentry' }],
   },
@@ -44,7 +43,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '¿Cuál es el Estatus Cognitivo de mi Hijo? — Evaluación Académica Gratuita',
     description:
-      'Descubre el verdadero estatus cognitivo de tu hijo en menos de una hora. Evaluación comparativa gratuita según estándares PISA, SAT y GCSE.',
+      'Descubre cómo va tu hijo en lengua, matemáticas y razonamiento con un test adaptativo gratuito. 60 preguntas, unos 30–45 minutos, puntuaciones estimadas.',
     images: [`${BASE_URL}/es/opengraph-image`],
   },
 }
@@ -75,34 +74,34 @@ const DOMAINS = [
 const SCIENCE_POINTS = [
   {
     title: 'Test Adaptativo por Computadora (CAT)',
-    desc: 'Cada pregunta se selecciona en tiempo real según la respuesta anterior. Correcta → pregunta más difícil. Incorrecta → recalibración. El sistema determina el verdadero nivel de habilidad de tu hijo con alta precisión en 25–35 preguntas.',
+    desc: 'La dificultad de cada pregunta depende de las respuestas anteriores. Si acierta, la siguiente es más difícil; si falla, más fácil. Hay 15 preguntas por materia.',
   },
   {
     title: 'Modelo Logístico de 2 Parámetros IRT (2PL)',
-    desc: 'Cada pregunta se calibra usando la Teoría de Respuesta al Ítem 2PL e Información de Fisher, produciendo una estimación de habilidad (theta) con un intervalo de confianza conocido. Los resultados son mediciones de habilidad estadísticamente fiables, no puntuaciones brutas.',
+    desc: 'La puntuación se calcula con la Teoría de Respuesta al Ítem (2PL) a partir de las respuestas y de la dificultad de las preguntas. Dice más que un simple recuento de aciertos, pero es una estimación, no una medida exacta.',
   },
   {
     title: 'Escala Estándar Global',
-    desc: 'Escala estándar con Media = 100, DT = 15. Comparado con normas internacionales alineadas con UK 11+/GCSE, Expectativas de Grado de EE. UU., Niveles PISA y preparación para el Programa IB.',
+    desc: 'Una escala con media 100 y desviación típica 15. Las puntuaciones son estimaciones: no se basan en una muestra nacional ni internacional de niños y no son intercambiables con resultados oficiales.',
   },
 ]
 
 const FAQS = [
   {
     q: '¿Qué muestra la evaluación del estatus cognitivo de mi hijo?',
-    a: 'La evaluación muestra el posicionamiento actual de tu hijo en tres dominios cognitivos independientes: razonamiento verbal (comprensión del lenguaje y analogías), razonamiento numérico (reconocimiento de patrones y lógica matemática) y pensamiento visual-espacial (análisis de formas y relaciones 3D). Cada dominio produce una puntuación percentil según normas internacionales de edad — mostrando exactamente dónde se sitúa entre sus pares, sin etiquetar nada como una "debilidad".',
+    a: 'La evaluación cubre cuatro áreas: lengua, matemáticas, razonamiento verbal y razonamiento no verbal. En cada una da una puntuación estimada, en una escala con media 100, y un percentil. El percentil se calcula con una curva normal estándar; no es una clasificación entre alumnos reales.',
   },
   {
     q: '¿Las notas escolares muestran el verdadero potencial de mi hijo?',
-    a: 'No. Las notas escolares miden la inteligencia cristalizada: conocimiento aprendido y reproducido. Sin embargo, muchos niños inteligentes destacan en inteligencia fluida: razonamiento, reconocimiento de patrones y resolución de problemas que los exámenes escolares rara vez miden. Por eso una proporción significativa de niños con alto potencial puede tener malas notas.',
+    a: 'No siempre. Las notas muestran sobre todo lo que se ha enseñado en clase. Habilidades como el razonamiento o el reconocimiento de patrones aparecen menos en los exámenes. Por eso las notas y este test pueden dar resultados distintos, y conviene mirar ambos.',
   },
   {
     q: '¿La evaluación es gratuita?',
-    a: 'Sí, completamente gratuita. Se requiere registro pero no hay ninguna tarifa, suscripción ni coste oculto. Al completar el test, se genera de forma instantánea un informe de perfil cognitivo de cuatro dominios.',
+    a: 'Sí, es totalmente gratuita. No hay tarifas ni suscripción y puedes empezar sin crear una cuenta. Para ver el informe completo necesitas una cuenta gratuita.',
   },
   {
     q: '¿Cuánto tiempo dura el test?',
-    a: 'Menos de una hora. El formato adaptativo realiza menos mediciones pero más precisas que los tests de opción múltiple estándar. El test se puede guardar: tu hijo puede continuar desde donde lo dejó.',
+    a: 'Unos 10 minutos por materia y entre 30 y 45 minutos en total. El test se guarda y tu hijo puede continuar donde lo dejó.',
   },
   {
     q: '¿Para qué grupo de edad es adecuado?',
@@ -110,23 +109,23 @@ const FAQS = [
   },
   {
     q: '¿Qué me dice el informe?',
-    a: 'El informe incluye: puntuaciones percentiles en cuatro dominios cognitivos según normas internacionales de edad, dominio más fuerte, área de desarrollo prioritaria e información generada por IA para padres en cada dominio. Proporciona una guía concreta para todo, desde la elección de escuela hasta las decisiones de apoyo específico.',
+    a: 'El informe incluye puntuaciones y percentiles estimados en cuatro áreas, el área más fuerte, la que conviene practicar primero y sugerencias generadas con IA. No debe ser la única base para decisiones como la elección de colegio.',
   },
   {
     q: '¿En qué se diferencia este test de los exámenes escolares?',
-    a: 'Los exámenes escolares miden el conocimiento de un currículo específico. Este test mide el potencial cognitivo —cómo piensa el niño— independientemente del conocimiento curricular. Permite comparar de forma justa a niños de diferentes países o sistemas escolares.',
+    a: 'Los exámenes escolares miden lo aprendido en un currículo concreto. Este test incluye lengua y matemáticas y también razonamiento verbal y no verbal. Las preguntas se vuelven más fáciles o más difíciles según las respuestas.',
   },
   {
     q: 'Mi hijo tiene una inteligencia espacial alta pero malas notas. ¿Es normal?',
-    a: 'Sí, es muy habitual. La alta inteligencia espacial suele estar infravalorada por los tests académicos estándar. Según datos de la OCDE, los estudiantes en el cuartil superior de razonamiento fluido pero en la mitad inferior del rendimiento escolar representan entre el 12% y el 18% de todos los estudiantes, un grupo cronicamente subestimado por los sistemas escolares.',
+    a: 'Sí, puede ocurrir. El razonamiento espacial se refleja poco en las notas escolares. Si la diferencia es grande o te preocupa, habla con su profesor.',
   },
   {
     q: '¿Puedo compartir los resultados con la escuela?',
-    a: 'Sí. Un informe de una evaluación estandarizada transforma las reuniones de padres y maestros y las sesiones de orientación. "Percentil 97 en razonamiento espacial" es una herramienta de defensa mucho más poderosa que "parece inteligente pero está disperso".',
+    a: 'Sí. Puedes compartir el informe con el profesorado: es un buen punto de partida para hablar de puntos fuertes y débiles. Explica que es una evaluación orientativa hecha en casa, no un resultado oficial.',
   },
   {
     q: '¿Identifica la superdotación o los talentos especiales?',
-    a: 'Sí. Los niños que puntúan por encima del percentil 90 en los tres dominios muestran una fuerte indicación para la candidatura a programas para superdotados. El test también detecta inconsistencias en los patrones de puntuación, orientando hacia una evaluación especializada para condiciones como dislexia, discalculia o doble excepcionalidad.',
+    a: 'No. Este test no puede diagnosticar la superdotación ni condiciones como la dislexia, la discalculia o el TDAH. Una puntuación alta puede ser un buen motivo para hablar con el colegio. Para un resultado formal hace falta la evaluación de un profesional.',
   },
 ]
 
@@ -136,7 +135,7 @@ const PAGE_SCHEMA = {
   '@id': `${BASE_URL}/es/potencial-de-tu-hijo#webpage`,
   url: `${BASE_URL}/es/potencial-de-tu-hijo`,
   name: '¿Cuál es el Estatus Cognitivo de mi Hijo? — Evaluación Académica Gratuita',
-  description: 'Descubre el verdadero estatus cognitivo de tu hijo en menos de una hora. Evaluación comparativa gratuita según estándares PISA, SAT y GCSE.',
+  description: 'Descubre cómo va tu hijo en lengua, matemáticas y razonamiento con un test adaptativo gratuito. 60 preguntas, unos 30–45 minutos, puntuaciones estimadas.',
   inLanguage: 'es',
   isPartOf: { '@type': 'WebSite', '@id': `${BASE_URL}/#website` },
 }
@@ -146,7 +145,7 @@ const SERVICE_SCHEMA = {
   '@type': 'Service',
   '@id': `${BASE_URL}/es/potencial-de-tu-hijo#service`,
   name: 'Evaluación Cognitiva Infantil',
-  description: 'Evaluación cognitiva adaptativa gratuita para niños de 6 a 17 años. Compara el razonamiento verbal, numérico y espacial con los estándares PISA, SAT y GCSE.',
+  description: 'Evaluación adaptativa gratuita para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal.',
   provider: { '@type': 'Organization', name: 'Eduentry', url: BASE_URL },
   url: `${BASE_URL}/es/potencial-de-tu-hijo`,
   inLanguage: 'es',
@@ -205,7 +204,7 @@ export default function PotencialDeTuHijoPage() {
           </h1>
 
           <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-            Compara la habilidad cognitiva y la preparación académica con los estándares internacionales <strong>PISA, SAT y GCSE</strong> en menos de una hora. Revela el potencial real que las notas escolares no pueden mostrar.
+            60 preguntas en cuatro áreas, con una dificultad que se ajusta a las respuestas de tu hijo. Recibes un informe gratuito con sus puntos fuertes y lo que conviene practicar. Las puntuaciones son estimaciones.
           </p>
 
           <Link
@@ -216,7 +215,7 @@ export default function PotencialDeTuHijoPage() {
           </Link>
 
           <p className="mt-4 text-xs text-gray-500">
-            Comparativa Internacional Gratuita &nbsp;•&nbsp; 100% Privado &nbsp;•&nbsp; Perfil Cognitivo PDF con IA Instantáneo
+            Gratis &nbsp;•&nbsp; Empieza sin cuenta &nbsp;•&nbsp; Unos 30–45 minutos
           </p>
         </div>
       </section>
@@ -224,7 +223,7 @@ export default function PotencialDeTuHijoPage() {
       <section className="border-y border-gray-100 bg-white py-5 px-6">
         <div className="max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-4">
           {[
-            { icon: '📊', label: 'PISA, SAT & GCSE', sub: 'Modelos IRT Estándar' },
+            { icon: '📊', label: 'Preguntas adaptativas', sub: 'Teoría de Respuesta al Ítem (TRI)' },
             { icon: '🇸🇬', label: 'Magenta Networks', sub: 'Entidad Registrada en Singapur' },
             { icon: '🤖', label: 'Claude AI (Anthropic)', sub: 'Motor de Test Adaptativo' },
             { icon: '🔒', label: 'Cumple con GDPR', sub: 'Privacidad de Datos del Alumno' },
@@ -242,10 +241,10 @@ export default function PotencialDeTuHijoPage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">¿Cuál es el Estatus Cognitivo de mi Hijo?</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>El estatus cognitivo de tu hijo se evalúa en tres dominios cognitivos independientes:</strong> razonamiento verbal (comprensión del lenguaje y analogías), razonamiento numérico (reconocimiento de patrones y lógica matemática) y pensamiento visual-espacial (análisis de formas y relaciones 3D). El test adaptativo gratuito produce una puntuación percentil separada para cada dominio basada en normas internacionales de edad, mostrando con precisión dónde se sitúa entre sus pares a nivel mundial.
+            <strong>El test cubre cuatro áreas:</strong> lengua, matemáticas, razonamiento verbal y razonamiento no verbal. Para cada una da una puntuación estimada, en una escala con media 100, y un percentil. No es una clasificación entre alumnos reales.
           </p>
           <p className="text-gray-600 leading-relaxed mb-6">
-            Las notas escolares no pueden responder a esta pregunta: miden el conocimiento de un currículo específico impartido por un profesor concreto en una escuela determinada. No miden el potencial cognitivo según estándares internacionales. Según datos de la OCDE, los estudiantes en el cuartil superior de razonamiento fluido pero en la mitad inferior del rendimiento escolar representan entre el <strong>12% y el 18%</strong> de todos los estudiantes, un grupo cronicamente subestimado por los sistemas escolares. El metaanálisis de John Hattie de más de 900 estudios sitúa el tamaño del efecto de la evaluación diagnóstica en 0,67, entre las intervenciones de mayor impacto en educación.
+            Las notas muestran sobre todo lo que se ha enseñado en clase. Este test también mira el razonamiento, por lo que puede dar una imagen distinta. Lo mejor es tener en cuenta las dos cosas.
           </p>
           <Link
             href={REGISTER_URL}
@@ -260,7 +259,7 @@ export default function PotencialDeTuHijoPage() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-3">¿Qué Evaluamos?</h2>
-            <p className="text-gray-500 text-base">Cuatro dominios cognitivos independientes, cada uno medido con una puntuación percentil internacional separada.</p>
+            <p className="text-gray-500 text-base">Cuatro áreas, cada una con su propia puntuación y percentil estimados.</p>
           </div>
           <div className="grid sm:grid-cols-2 gap-5">
             {DOMAINS.map((d) => (
@@ -289,22 +288,22 @@ export default function PotencialDeTuHijoPage() {
             ))}
           </div>
           <p className="text-sm text-gray-500 mt-8 leading-relaxed">
-            La misma arquitectura de test se utiliza en evaluaciones estandarizadas aplicadas a más de 10 millones de estudiantes en todo el mundo, como <strong>NWEA MAP</strong> y <strong>CAT4</strong>. El metaanálisis de John Hattie que abarca más de 900 estudios sitúa el tamaño del efecto de la evaluación diagnóstica en 0,67, entre las intervenciones de mayor impacto en educación.
+            Pruebas como CAT4 y NWEA MAP se estandarizan con grandes grupos de alumnos. Eduentry es una evaluación orientativa gratuita: no las sustituye y sus puntuaciones no son intercambiables con las de ellas.
           </p>
         </div>
       </section>
 
       <section className="py-20 px-6 bg-[#f9f8ff]">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-3">Informe de Muestra: Perfil de Habilidad Global</h2>
-          <p className="text-gray-500 text-base mb-10">Al completar el test, los padres reciben un informe detallado con clasificaciones percentiles en cuatro dominios — el estatus cognitivo preciso de su hijo entre sus pares a nivel mundial.</p>
+          <h2 className="text-3xl font-bold text-gray-900 mb-3">Informe de Muestra: Perfil en Cuatro Áreas</h2>
+          <p className="text-gray-500 text-base mb-10">Al completar el test, los padres reciben un informe detallado con puntuaciones y percentiles estimados en cuatro áreas.</p>
 
           <Link href="/es/informe-de-ejemplo" className="block group">
             <div className="border-2 border-indigo-100 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:border-indigo-300 transition-all bg-gradient-to-br from-indigo-50 to-white">
               <div className="bg-indigo-600 px-6 py-4 text-left">
                 <div className="flex items-center justify-between">
                   <div>
-                    <p className="text-white font-bold text-sm">Perfil de Habilidad Global</p>
+                    <p className="text-white font-bold text-sm">Perfil en Cuatro Áreas</p>
                     <p className="text-indigo-200 text-xs mt-0.5">Eduentry · Informe de Evaluación Cognitiva</p>
                   </div>
                   <div className="bg-white/20 rounded-lg px-3 py-1">
@@ -315,10 +314,10 @@ export default function PotencialDeTuHijoPage() {
               <div className="p-6">
                 <div className="grid grid-cols-2 gap-3 mb-5">
                   {[
-                    { label: 'Lectura y Alfabetización', score: '87', pct: 'Percentil 82' },
-                    { label: 'Matemáticas y Numérico', score: '94', pct: 'Percentil 91' },
-                    { label: 'Razonamiento Verbal', score: '79', pct: 'Percentil 74' },
-                    { label: 'Razonamiento Espacial', score: '112', pct: 'Percentil 97' },
+                    { label: 'Lectura y Alfabetización', score: '105', pct: 'Percentil 63' },
+                    { label: 'Matemáticas y Numérico', score: '112', pct: 'Percentil 79' },
+                    { label: 'Razonamiento Verbal', score: '118', pct: 'Percentil 88' },
+                    { label: 'Razonamiento Espacial', score: '124', pct: 'Percentil 95' },
                   ].map((item) => (
                     <div key={item.label} className="bg-white border border-gray-100 rounded-xl p-4 text-left shadow-sm">
                       <p className="text-[11px] text-gray-500 mb-1">{item.label}</p>
@@ -329,7 +328,7 @@ export default function PotencialDeTuHijoPage() {
                 </div>
                 <div className="bg-indigo-50 rounded-xl p-4 text-left">
                   <p className="text-xs font-bold text-indigo-900 mb-1">🏆 Dominio más Fuerte: Razonamiento Espacial</p>
-                  <p className="text-xs text-indigo-700 leading-relaxed">El niño se desempeña significativamente por encima de la norma de edad internacional en reconocimiento de patrones y razonamiento espacial. Esta área tiene una fuerte correlación con STEM, ingeniería y diseño.</p>
+                  <p className="text-xs text-indigo-700 leading-relaxed">El niño del ejemplo está bastante por encima de la media de la escala en reconocimiento de patrones y razonamiento espacial.</p>
                 </div>
                 <p className="text-indigo-600 text-sm font-semibold mt-4 group-hover:underline">Ver informe de muestra completo →</p>
               </div>
@@ -343,7 +342,7 @@ export default function PotencialDeTuHijoPage() {
             >
               Evaluar Potencial Cognitivo (Gratis)
             </Link>
-            <p className="mt-3 text-xs text-gray-500">Comparativa Internacional Gratuita &nbsp;•&nbsp; 100% Privado &nbsp;•&nbsp; Perfil Cognitivo PDF con IA Instantáneo</p>
+            <p className="mt-3 text-xs text-gray-500">Gratis &nbsp;•&nbsp; Empieza sin cuenta &nbsp;•&nbsp; Unos 30–45 minutos</p>
           </div>
         </div>
       </section>

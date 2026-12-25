@@ -1,25 +1,21 @@
-// E-E-A-T reviewer — psychometrician and assessment methodology expert.
-// TODO: Replace name, jobTitle, description, image URLs, and profileUrl with real reviewer details.
-// Until then, "Eduentry Assessment Team" is used as the visible label on the stamp.
+// Pages are checked by our own team. Name a person or a professional title here only when a real,
+// named reviewer has agreed to it.
 
 const REVIEWER_PROFILE_URL = 'https://eduentry.com/about#assessment-methodology-team'
 
 export const REVIEWER_SCHEMA = {
-  '@type': 'Person',
+  '@type': 'Organization',
   '@id': REVIEWER_PROFILE_URL,
-  // TODO: Replace with real reviewer name, e.g. "Dr. Jane Smith"
   name: 'Eduentry Assessment Team',
-  jobTitle: 'Educational Psychometrician',
   url: REVIEWER_PROFILE_URL,
   description:
-    'Specialist in Item Response Theory (IRT), adaptive test calibration, and large-scale standardised assessment design. Responsible for Eduentry\'s 2PL IRT model, MAP estimation pipeline, and score-to-percentile conversion methodology.',
+    'The Eduentry team that builds and maintains the assessment and its scoring.',
   knowsAbout: [
     'Item Response Theory',
     '2PL IRT model',
     'Maximum A Posteriori estimation',
     'Adaptive testing calibration',
     'Standardised scoring (mean 100, SD 15)',
-    'International benchmark alignment',
     'Educational measurement',
   ],
 }
@@ -30,7 +26,7 @@ export function ReviewedByStamp({ className = '' }: { className?: string }) {
       <svg className="w-3.5 h-3.5 text-emerald-500 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
         <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
       </svg>
-      <span>Reviewed by <strong className="font-semibold text-gray-700">Eduentry Assessment Team</strong> · Educational Psychometricians</span>
+      <span>Reviewed by <strong className="font-semibold text-gray-700">Eduentry Assessment Team</strong></span>
     </div>
   )
 }
@@ -44,14 +40,12 @@ export function ReviewedByBox() {
         </svg>
       </div>
       <div>
-        <p className="text-xs font-semibold text-emerald-700 uppercase tracking-wider">Methodology Reviewer</p>
+        <p className="text-xs font-semibold text-emerald-700 uppercase tracking-wider">Checked by</p>
         <p className="font-bold text-gray-900 mt-0.5">
           Eduentry Assessment Team
-          <span className="font-normal text-sm text-gray-600"> · Educational Psychometricians</span>
         </p>
         <p className="text-sm text-gray-600 leading-relaxed mt-2">
-          Specialists in Item Response Theory, adaptive test calibration, and large-scale standardised assessment design.
-          Responsible for Eduentry&apos;s 2PL IRT model, MAP estimation pipeline, and international benchmark alignment methodology.
+          This is the team that builds and maintains the Eduentry assessment and its scoring. The review is our own, not an independent one.
         </p>
       </div>
     </aside>

@@ -11,7 +11,7 @@ const CANONICAL = `${BASE}/non-verbal-reasoning-test`
 export const metadata: Metadata = {
   title: { absolute: 'Free Non-Verbal Reasoning Test Online | Eduentry' },
   description:
-    'Free non-verbal reasoning test, ages 6–18. Patterns, matrices, sequences and spatial reasoning. Instant SAS score (mean 100, SD 15) and UK percentile rank.',
+    'Free non-verbal reasoning test, ages 6–18. Patterns, matrices, sequences and spatial reasoning. Estimated score (mean 100) and estimated percentile.',
   keywords:
     'non verbal reasoning test, non-verbal reasoning test online, non-verbal reasoning practice, NVR test free, non verbal reasoning children, 11 plus non verbal reasoning, NVR score',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Free Non-Verbal Reasoning Test Online | Eduentry',
     description:
-      'Adaptive non-verbal reasoning test for ages 6–18. Patterns, matrices, sequences, spatial rotation. Instant SAS score (mean 100, SD 15) and UK percentile rank.',
+      'Adaptive non-verbal reasoning test for ages 6–18. Patterns, matrices, sequences, spatial rotation. Estimated score (mean 100) and estimated percentile.',
     url: CANONICAL,
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Free Non-Verbal Reasoning Test Online | Eduentry',
     description:
-      'Free adaptive non-verbal reasoning test for ages 6–18. Instant SAS score and UK percentile. No subscription.',
+      'Free adaptive non-verbal reasoning test for ages 6–18. Instant estimated score and estimated percentile. No subscription.',
     images: [`${BASE}/opengraph-image`],
   },
 }
@@ -45,12 +45,12 @@ const APP_SCHEMA = {
   '@type': 'WebApplication',
   name: 'Eduentry Non-Verbal Reasoning Test',
   description:
-    'Free adaptive non-verbal reasoning test for children aged 6–18. Covers pattern completion, matrix puzzles, figure series, spatial rotation and shape codes. Delivers a standardised score (mean 100, SD 15) and UK percentile rank.',
+    'Free adaptive non-verbal reasoning test for children aged 6–18. Covers pattern completion, matrix puzzles, figure series, spatial rotation and shape codes. Gives an estimated score (mean 100) and estimated percentile.',
   url: CANONICAL,
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Web',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', availability: 'https://schema.org/InStock' },
-  featureList: 'Adaptive testing (IRT), Standardised score (mean 100 SD 15), UK percentile rank, Pattern completion, Matrix puzzles, Figure series, Spatial rotation, Shape codes',
+  featureList: 'Adaptive testing (IRT), Standardised score (mean 100 SD 15), estimated percentile, Pattern completion, Matrix puzzles, Figure series, Spatial rotation, Shape codes',
   audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
   provider: { '@id': `${BASE}/#organization` },
 }
@@ -96,7 +96,7 @@ const FAQ_SCHEMA = {
       name: 'What is a good non-verbal reasoning score?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Eduentry scores NVR on the standardised scale (mean 100, SD 15) used by GL Assessment and CAT4. An average score is 95–110. For 11+ grammar school entry, a score of 111–121+ is typically competitive. Scores of 120+ (top 10%) indicate strong abstract reasoning ability that is relevant for gifted programmes, selective school admissions, and academic tracking decisions.',
+        text: 'Eduentry gives an estimated NVR score on a scale with mean 100 and SD 15, where 95–109 is average and 120 or above is in roughly the top 10%. Many grammar schools ask for 111–121 or more on the official 11+ test, but Eduentry scores are estimates and are not interchangeable with 11+ or CAT4 scores.',
       },
     },
     {
@@ -188,8 +188,7 @@ export default function NonVerbalReasoningTestPage() {
             Eduentry&rsquo;s non-verbal reasoning test covers all six core NVR question types — pattern
             completion, matrix puzzles, figure series, spatial rotation, shape codes, and odd one out.
             Questions adapt to your child&rsquo;s ability in real time, producing a{' '}
-            <strong className="text-gray-700">standardised score (mean 100, SD 15)</strong> on the same
-            scale as GL Assessment and CAT4.
+            <strong className="text-gray-700">estimated score</strong> on a scale where 100 is average.
           </p>
           <div className="mb-6">
             <AuthorByline />
@@ -207,7 +206,7 @@ export default function NonVerbalReasoningTestPage() {
             <span className="hidden sm:inline">·</span>
             <span>~10–15 minutes</span>
             <span className="hidden sm:inline">·</span>
-            <span>Instant SAS score</span>
+            <span>Instant estimated score</span>
             <span className="hidden sm:inline">·</span>
             <span>Ages 6–18</span>
           </div>
@@ -269,8 +268,8 @@ export default function NonVerbalReasoningTestPage() {
         <section className="mb-16">
           <h2 className="text-2xl font-bold text-gray-900 mb-3">Reading Your Non-Verbal Reasoning Score</h2>
           <p className="text-gray-500 mb-6 leading-relaxed">
-            Eduentry scores NVR using the standardised scale (mean 100, SD 15) — the same scale as GL Assessment
-            SAS scores and the CAT4. Each score level maps to a percentile:
+            Eduentry gives an estimated NVR score on a scale with mean 100 and SD 15. The scores are not
+            interchangeable with GL Assessment or CAT4 scores. The percentiles come from a standard bell curve:
           </p>
           <div className="rounded-xl border border-gray-100 overflow-hidden mb-5">
             <table className="w-full text-sm">
@@ -384,7 +383,7 @@ export default function NonVerbalReasoningTestPage() {
           <div className="max-w-xl">
             <h2 className="text-3xl font-bold text-white mb-3">Test your child&rsquo;s non-verbal reasoning now</h2>
             <p className="text-emerald-100 mb-8 text-lg leading-relaxed">
-              15 adaptive NVR questions. Instant SAS score (mean 100, SD 15) and UK percentile rank.
+              15 adaptive NVR questions. Estimated score (mean 100) and estimated percentile.
               Free for all ages 6–18 — no subscription, no account required to start.
             </p>
             <div className="flex flex-wrap gap-3">

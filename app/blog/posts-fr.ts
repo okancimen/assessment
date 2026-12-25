@@ -219,7 +219,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'Comment fonctionne la notation standardisée d\'Eduentry ?',
-        a: 'Eduentry utilise la même échelle que le CAT4 : moyenne 100, écart-type 15. Un score de 100 correspond exactement à la moyenne. 110-119 signifie au-dessus de la moyenne, 120+ est exceptionnel. Les scores sont calculés à l\'aide de la Théorie de Réponse à l\'Item (TRI) avec estimation MAP — la même méthode que les grandes évaluations professionnelles.',
+        a: 'Eduentry utilise une échelle de moyenne 100 et d’écart-type 15. Un score de 100 correspond à la moyenne de l’échelle, 110–119 est au-dessus de la moyenne et 120 ou plus est exceptionnel. Les scores sont des estimations calculées avec la Théorie de Réponse à l’Item (TRI) ; ils ne sont pas interchangeables avec ceux du CAT4.',
       },
       {
         q: 'Mon enfant peut-il améliorer son score ?',
@@ -656,7 +656,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez où se situe votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative d\'Eduentry teste les 6–17 ans en mathématiques, anglais, raisonnement verbal et non verbal, avec un score standardisé (moyenne 100). Obtenez un rang percentile mondial en moins d’une heure.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -695,12 +695,12 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'Comment savoir où se situerait mon enfant au classement mondial s\'il avait passé le PISA ?',
-        a: 'Le PISA n\'évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs. Pour situer votre enfant individuellement, l\'évaluation adaptative d\'Eduentry, basée sur la même méthodologie (Théorie de Réponse à l\'Item), génère un score standardisé (moyenne 100) et un percentile ; ce n\'est pas un score PISA. Vous pouvez voir dans quel percentile mondial se situe votre enfant en mathématiques, compréhension de lecture et raisonnement, en 30–45 minutes et gratuitement.',
+        a: 'Le PISA n\'évalue pas les élèves individuellement : il travaille avec des échantillons représentatifs. Pour situer votre enfant individuellement, l\'évaluation adaptative d\'Eduentry donne des scores estimés (moyenne 100) et un percentile approximatif ; ce n\'est pas un score PISA. Elle est gratuite et dure environ 30 à 45 minutes.',
       },
     ],
     cta: {
-      heading: 'Découvrez où se situe votre enfant à l\'échelle mondiale — gratuitement',
-      body: 'L\'évaluation adaptative d\'Eduentry génère un score standardisé aligné sur le PISA pour les enfants de 6 à 17 ans : mathématiques, compréhension de lecture et raisonnement. 30–45 minutes, sans inscription préalable.',
+      heading: 'Voyez où en est votre enfant dans quatre domaines',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: '/fr/evaluation-academique',
     },
@@ -712,7 +712,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     shortTitle: 'Qu\'est-ce qu\'un score standardisé ?',
     description:
       'Qu\'est-ce qu\'un score standardisé ? L\'échelle de moyenne 100 et d\'écart-type 15 utilisée par les tests 11+, CAT4, CogAT et NWEA MAP, expliquée.',
-    tldr: 'Un score standardisé mesure comment votre enfant performe par rapport à d\'autres enfants du même âge, sur une échelle avec une moyenne de 100 et un écart-type de 15. Cette échelle commune est utilisée par le CAT4, GL Assessment 11+, le CogAT et Eduentry, ce qui permet des comparaisons significatives entre tests différents. Un score de 115 correspond au 84e percentile — au-dessus de la moyenne — quel que soit le test utilisé.',
+    tldr: 'Un score standardisé mesure comment votre enfant performe par rapport à d\'autres enfants du même âge, sur une échelle avec une moyenne de 100 et un écart-type de 15. Le CAT4 et le 11+ de GL Assessment utilisent cette échelle, mais les scores de tests différents ne sont pas interchangeables. Un score de 115 correspond au 84e percentile — au-dessus de la moyenne — quel que soit le test utilisé.',
     date: '2026-09-26',
     dateModified: '2026-09-26',
     readTime: '7 min de lecture',
@@ -733,7 +733,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez le niveau de votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative Eduentry génère un score standardisé sur la même échelle que le CAT4 et le 11+, pour les enfants de 6 à 17 ans. Moins d’une heure, sans inscription préalable.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -766,7 +766,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez le niveau de votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative Eduentry génère un score standardisé sur la même échelle internationale, pour les enfants de 6 à 17 ans. Moins d’une heure, sans inscription préalable.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -788,7 +788,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Identifiez exactement où se trouve la lacune',
-      body: 'L\'évaluation adaptative gratuite d\'Eduentry localise le niveau de votre enfant en raisonnement verbal, numérique et non verbal — sur la même échelle que MAP Growth.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -865,7 +865,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez le niveau de votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative Eduentry génère un score standardisé sur la même échelle que le CogAT et les tests EHP, pour les enfants de 6 à 17 ans. Moins d’une heure, sans inscription préalable.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -898,7 +898,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez le niveau de votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative Eduentry utilise la même échelle standardisée que GL Assessment (moyenne 100, écart-type 15) pour les enfants de 6 à 17 ans. Moins d’une heure, sans inscription préalable.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -931,7 +931,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez le niveau de votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative Eduentry utilise la même échelle standardisée que le CAT4 (moyenne 100, écart-type 15) pour les enfants de 6 à 17 ans. Moins d’une heure, sans inscription préalable.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/fr',
     },
@@ -956,7 +956,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'Qu\'est-ce qu\'un profil cognitif et comment est-il évalué ?',
-        a: 'Un profil cognitif est la cartographie des aptitudes de l\'enfant dans quatre grands domaines : raisonnement verbal (manipulation de concepts linguistiques), raisonnement quantitatif (perception de relations numériques), mémoire de travail (capacité à maintenir et manipuler des informations en cours de tâche) et raisonnement spatial (compréhension des relations entre formes et structures). Il est évalué par des tests standardisés adaptatifs — comme le CAT4 ou l\'évaluation Eduentry — qui produisent des scores comparables à une norme internationale.',
+        a: 'Un profil cognitif est la cartographie des aptitudes de l\'enfant dans quatre grands domaines : raisonnement verbal (manipulation de concepts linguistiques), raisonnement quantitatif (perception de relations numériques), mémoire de travail (capacité à maintenir et manipuler des informations en cours de tâche) et raisonnement spatial (compréhension des relations entre formes et structures). Il est évalué par des tests standardisés comme le CAT4. L\'évaluation Eduentry peut donner un premier aperçu, avec des scores estimés.',
       },
       {
         q: 'Comment utiliser le profil cognitif de mon enfant pour choisir sa filière ?',
@@ -969,7 +969,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez le profil cognitif de votre enfant — gratuitement',
-      body: 'L\'évaluation adaptative Eduentry mesure le raisonnement verbal, quantitatif et spatial de votre enfant sur la même échelle internationale que le CAT4. Moins d’une heure, sans inscription préalable.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com/#academic',
     },
@@ -1001,7 +1001,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Votre enfant est-il prêt pour l\'avenir ?',
-      body: 'L\'évaluation adaptative gratuite d\'Eduentry compare les compétences de raisonnement verbal, numérique et de résolution de problèmes de votre enfant avec celles de ses pairs à l\'international — et vous montre exactement où se trouvent ses points forts.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: '/fr/evaluation-academique',
     },
@@ -1048,7 +1048,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Votre enfant est-il prêt pour l\'expérience professionnelle ?',
-      body: 'L\'évaluation gratuite de préparation au stage d\'Eduentry prend 20 minutes et montre exactement où se situe votre enfant — aptitudes, connaissances sectorielles et compétences professionnelles — avec un rapport personnalisé pour les candidatures.',
+      body: 'L\'évaluation gratuite de préparation au stage d\'Eduentry prend 20 minutes et montre les points forts de votre enfant et ce qu\'il peut améliorer — aptitudes, connaissances sectorielles et compétences professionnelles — avec un rapport personnalisé pour les candidatures.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.ai/fr',
     },
@@ -1128,7 +1128,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: "Découvrez le profil cognitif de votre enfant — gratuitement",
-      body: "Évaluation adaptive pour les 6–17 ans. Raisonnement verbal, non verbal, mathématiques et anglais mesurés selon des références internationales — sans inscription.",
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: "Commencer l'évaluation gratuite",
       href: '/fr/evaluation-academique',
     },
@@ -1138,8 +1138,8 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     contentSlug: 'discover-child-strengths-free-academic-test',
     title: 'Test Académique Gratuit : Découvrez les Forces et Faiblesses de Votre Enfant en Moins d’une Heure',
     shortTitle: 'Test Académique Gratuit : Forces et Faiblesses',
-    description: "Les notes ne montrent pas le potentiel de votre enfant. Notre test adaptatif gratuit mesure le raisonnement verbal, numérique et spatial en moins d’une heure.",
-    tldr: "Un test adaptatif gratuit mesurant le raisonnement verbal, numérique et visuo-spatial de façon indépendante — rapport en percentile international en moins d’une heure. Basé sur le CAT et l'IRT, la même méthodologie que le CAT4 et le NWEA MAP.",
+    description: "Les notes ne montrent pas le potentiel de votre enfant. Notre test adaptatif gratuit porte sur le français, les mathématiques et le raisonnement verbal et non verbal, en moins d’une heure.",
+    tldr: 'Un test adaptatif gratuit en raisonnement verbal, raisonnement non verbal, mathématiques et français, avec un score estimé pour chacun en 30 à 45 minutes environ. C’est une indication, pas un score officiel.',
     date: '2026-10-01',
     dateModified: '2026-10-01',
     readTime: '10 min de lecture',
@@ -1147,11 +1147,11 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     faqs: [
       {
         q: 'Quelles sont les forces et faiblesses académiques de mon enfant ?',
-        a: "Les forces et faiblesses académiques sont mieux identifiées par une évaluation cognitive standardisée que par les seules notes scolaires. Un test adaptatif gratuit mesure le raisonnement verbal (compréhension linguistique, analogies), le raisonnement numérique (reconnaissance de patterns, logique mathématique) et la pensée visuo-spatiale (analyse de formes, rotation mentale) de façon indépendante — produisant un score percentile pour chaque domaine.",
+        a: 'Mieux vaut regarder plusieurs domaines qu’une seule note. Le test adaptatif gratuit d’Eduentry couvre le raisonnement verbal, le raisonnement non verbal, les mathématiques et le français, et donne un score estimé pour chacun. On voit ainsi quels domaines semblent plus solides et lesquels mériteraient de l’entraînement.',
       },
       {
         q: 'Combien de temps dure le test académique gratuit ?',
-        a: "Moins d’une heure. Le format adaptatif ajuste chaque question selon la réponse précédente, atteignant la même précision qu'un test de 80 questions avec beaucoup moins de questions.",
+        a: 'Environ 30 à 45 minutes. Il y a 60 questions, 15 dans chacun des quatre domaines. Chaque question est choisie selon les réponses précédentes.',
       },
       {
         q: 'Pour quelle tranche d\'âge est-il conçu ?',
@@ -1167,28 +1167,28 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: "Qu'est-ce que le test adaptatif et en quoi diffère-t-il d'un test classique ?",
-        a: "Dans un test standard, tous les enfants voient les mêmes questions avec la même difficulté. Dans un Test Adaptatif par Ordinateur (CAT), chaque question est sélectionnée selon la réponse précédente : bonne réponse → question plus difficile ; difficulté → recalibrage. Le système détermine le vrai niveau de l'enfant en 25–35 questions. C'est la même méthodologie que le CAT4, le NWEA MAP et le SAT numérique.",
+        a: 'Dans un test classique, tous les enfants voient les mêmes questions. Dans un Test Adaptatif par Ordinateur (CAT), une bonne réponse amène une question plus difficile et une erreur une question plus facile ; l’enfant passe donc moins de temps sur des questions trop faciles ou trop difficiles. MAP Growth, le CAT4 et le SAT numérique s’adaptent aussi à l’élève, chacun à sa façon.',
       },
       {
         q: 'Le test est-il scientifiquement valide ?',
-        a: "Oui. Chaque question est calibrée avec la Théorie de Réponse à l'Item (TRI/IRT), ce qui signifie que les paramètres statistiques de chaque item sont connus. Les scores sont convertis en percentiles selon des normes internationales alignées avec le CAT4, le NWEA MAP, le PISA et le Cogat.",
+        a: 'Il utilise un modèle statistique très répandu, la Théorie de Réponse à l’Item (TRI), mais il a des limites. Nous fixons nous-mêmes la difficulté des questions, et elle n’a pas été vérifiée auprès d’un grand groupe d’élèves. Les percentiles sont estimés à partir d’une courbe normale standard. Prenez les résultats comme une indication, pas comme un score officiel ni un diagnostic.',
       },
       {
         q: 'Un test gratuit peut-il détecter si mon enfant est surdoué ?',
-        a: "Oui. Une évaluation cognitive adaptive mesure les trois domaines les plus associés à la précocité : raisonnement verbal, raisonnement numérique et pensée visuo-spatiale. Un enfant qui dépasse le 90e percentile dans les trois domaines est candidat pour les programmes pour surdoués. Le test dure moins d’une heure et ne nécessite pas d'inscription.",
+        a: 'Non. Un test gratuit en ligne ne peut pas identifier la précocité. Des scores estimés élevés peuvent être une raison de demander à l’école ou à un psychologue qualifié une évaluation formelle, comme le WISC-V.',
       },
       {
         q: "Un test en ligne gratuit est-il aussi précis qu'une évaluation professionnelle ?",
-        a: "La précision dépend de la méthodologie, pas du prix. Ce test utilise le Test Adaptatif par Ordinateur (CAT) et la Théorie de Réponse à l'Item (TRI/IRT) — les mêmes cadres que le CAT4 et le NWEA MAP appliqués professionnellement dans les écoles. La précision de mesure est comparable ; la différence est que les évaluations professionnelles sont réalisées dans un environnement supervisé et standardisé.",
+        a: 'Il est moins précis. Des tests professionnels comme le CAT4 et le NWEA MAP sont étalonnés auprès de grands groupes d’élèves et passés sous surveillance. Les scores Eduentry sont des estimations, avec une marge de plusieurs points, obtenues à la maison. Ils aident à voir les points forts et les points faibles, mais ne devraient pas être la seule base d’une décision importante.',
       },
       {
         q: "Qu'est-ce que le rapport m'apprend que le bulletin scolaire ne peut pas me dire ?",
-        a: "Le bulletin montre les performances par notes par rapport aux camarades de classe. Le rapport cognitif offre trois choses que le bulletin ne peut jamais fournir : (1) le niveau réel de l'enfant par rapport à ses pairs internationaux ; (2) la force indépendante de chaque domaine cognitif ; (3) quelles sous-compétences spécifiques développer ensuite dans chaque domaine.",
+        a: 'Le bulletin montre des notes selon les attentes de l’école. Ce rapport donne un score estimé dans chacun des quatre domaines, montre les thèmes plus difficiles et propose quoi travailler ensuite. Les deux se complètent.',
       },
     ],
     cta: {
       heading: 'Découvrez les forces de votre enfant — gratuitement',
-      body: "Évaluation adaptive pour les 6–16 ans. Raisonnement verbal, numérique et spatial mesuré selon des références internationales — rapport instantané, sans inscription.",
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer le test gratuit',
       href: '/fr/evaluation-academique',
     },
@@ -1228,7 +1228,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: 'Comment puis-je connaître le vrai potentiel académique de mon enfant ?',
-        a: 'Une évaluation cognitive adaptative gratuite mesure le raisonnement verbal, numérique, visuo-spatial et la vitesse de traitement de façon indépendante — produisant un score percentile pour chaque domaine calibré selon des normes internationales. Contrairement aux notes scolaires, cela sépare ce que votre enfant sait de ce dont il est cognitivement capable. L\'évaluation académique Eduentry dure moins d’une heure et ne nécessite aucune préparation préalable.',
+        a: 'Une évaluation adaptative gratuite comme celle d’Eduentry couvre le raisonnement verbal, le raisonnement non verbal, les mathématiques et le français, avec un score estimé pour chacun. Un écart entre les scores de raisonnement et les notes peut être un bon point de départ pour en parler avec l’école. Elle dure environ 30 à 45 minutes. Elle ne diagnostique pas de trouble de l’apprentissage et ne mesure ni la mémoire de travail ni la vitesse de traitement.',
       },
       {
         q: 'Devrait-on faire tester mon enfant s\'il sous-performe à l\'école ?',
@@ -1249,7 +1249,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez le vrai profil cognitif de votre enfant — gratuitement',
-      body: 'Évaluation adaptative pour les 6–16 ans. Raisonnement verbal, numérique, spatial et mémoire de travail mesurés selon des références internationales — rapport instantané, sans inscription.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: '/fr/evaluation-academique',
     },
@@ -1336,9 +1336,9 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       { q: 'Comment fonctionne le SAT Numérique en 2026?', a: 'Le SAT Numérique utilise des Tests Adaptatifs Multi-Étapes (MST): tous les candidats font le même premier module, et les performances déterminent le deuxième module. Trop d\'erreurs au Module 1 oriente vers le module plus facile, plafonnant le score maximum à environ 1350.' },
       { q: 'Quel est le score moyen du diplôme IB dans le monde?', a: 'Le score moyen mondial du Diplôme IB est d\'environ 29–30 sur un maximum de 45. Les étudiants visant des universités d\'élite au Royaume-Uni ont généralement besoin de 40+ points.' },
       { q: 'À quel percentile mon enfant doit-il se situer pour entrer dans une école sélective?', a: 'Pour la plupart des grammar schools du RU, le 84e percentile ou plus (SAS 115+). Pour les plus compétitives, le seuil effectif est le 97e–99e percentile. Pour les admissions sélectives internationales, le 90e percentile est généralement le minimum compétitif.' },
-      { q: 'Comment savoir où se situe mon enfant par rapport aux références internationales?', a: 'L\'évaluation adaptative gratuite d\'Eduentry compare votre enfant aux standards PISA, GCSE, SAT et IB dans quatre domaines cognitifs, produisant un score standardisé et un classement percentile international.' },
+      { q: 'Comment savoir où se situe mon enfant par rapport aux références internationales?', a: 'L’évaluation adaptative gratuite d’Eduentry donne des scores estimés dans quatre domaines et une comparaison approximative avec les niveaux PISA, britanniques, américains et IB. Ce ne sont pas des résultats convertis à partir des tests officiels.' },
     ],
-    cta: { heading: 'Découvrez où se situe votre enfant à l\'international', body: 'Évaluation adaptative gratuite avec score standardisé et classement percentile selon les standards britanniques, américains, PISA et IB.', label: 'Commencer l\'évaluation gratuite', href: '/fr/evaluation-academique' },
+    cta: { heading: 'Voyez où en est votre enfant dans quatre domaines', body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.', label: 'Commencer l\'évaluation gratuite', href: '/fr/evaluation-academique' },
   },
   {
     slug: 'activites-ete-enfants-academiquement-ambitieux',
@@ -1391,12 +1391,12 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
       {
         q: "Comment une évaluation estivale aide-t-elle à la planification scolaire en septembre ?",
-        a: "Une évaluation cognitive réalisée en été produit un profil percentile verbal, numérique et spatial qui identifie exactement quel domaine a un écart par rapport à celui qui est déjà fort. Cela vous dit dans quelles matières investir en tutorat (le domaine déficitaire), quelles activités scolaires prioriser (le domaine fort), et vous donne des données objectives à partager avec les enseignants à la réunion parents-professeurs de septembre.",
+        a: "Une évaluation cognitive réalisée en été donne des scores estimés qui aident à voir les matières les plus fortes et les plus faibles. Cela peut vous aider à choisir dans quelles matières investir en tutorat (le domaine déficitaire), quelles activités scolaires prioriser (le domaine fort), et vous donne des données objectives à partager avec les enseignants à la réunion parents-professeurs de septembre.",
       },
     ],
     cta: {
       heading: "Découvrez les forces de votre enfant avant l'été — gratuitement",
-      body: "Évaluation adaptative pour les 6 à 16 ans. Raisonnement verbal, numérique et spatial mesuré par rapport à des références internationales — rapport instantané, sans inscription.",
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer le test gratuit',
       href: '/fr/evaluation-academique',
     },
@@ -1553,7 +1553,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez où en est votre enfant aujourd\'hui',
-      body: 'Évaluation adaptative gratuite pour les enfants de 6 à 17 ans. Score standardisé en pensée critique, raisonnement verbal et numérique — comparé internationalement.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation gratuite',
       href: '/fr/evaluation-academique',
     },
@@ -1598,7 +1598,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     shortTitle: 'Qu\'est-ce que l\'examen 11+ ? Guide pour les parents',
     description:
       'Guide complet de l\'examen 11+ pour les parents : ce qu\'il évalue, comment fonctionne la notation, les 3 erreurs les plus fréquentes et le niveau de votre enfant.',
-    tldr: 'L\'examen 11+ évalue l\'anglais, les mathématiques, le raisonnement verbal et non verbal — mais il mesure les capacités de raisonnement, pas les connaissances du programme. Les notes scolaires sont un mauvais indicateur de la réussite au 11+. Les trois erreurs les plus fréquentes sont : s\'entraîner sans diagnostic préalable, interpréter les pourcentages bruts et créer une pression prématurée. La façon la plus précise d\'évaluer le niveau réel de votre enfant est un test adaptatif 2PL IRT — la même méthode psychométrique que PISA et le GCSE.',
+    tldr: 'L\'examen 11+ évalue l\'anglais, les mathématiques, le raisonnement verbal et non verbal — mais il mesure les capacités de raisonnement, pas les connaissances du programme. Les notes scolaires sont un mauvais indicateur de la réussite au 11+. Les trois erreurs les plus fréquentes sont : s\'entraîner sans diagnostic préalable, interpréter les pourcentages bruts et créer une pression prématurée. Un test adaptatif gratuit peut montrer par quelles matières commencer ; les annales officielles restent le plus proche de l\'examen.',
     date: '2026-10-07',
     dateModified: '2026-10-07',
     readTime: '12 min de lecture',
@@ -1618,7 +1618,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Découvrez le vrai niveau 11+ de votre enfant — gratuitement',
+      heading: 'Voyez où en est votre enfant dans quatre domaines',
       body: 'Évaluation académique adaptative gratuite pour les enfants de 6 à 17 ans. Obtenez un score standardisé en anglais, mathématiques, raisonnement verbal et non verbal — les quatre domaines du 11+.',
       label: 'Commencer l\'évaluation gratuite',
       href: 'https://eduentry.com',
@@ -1742,7 +1742,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Découvrez où en est votre enfant avant le rendez-vous WISC-V',
-      body: 'L\'évaluation académique gratuite d\'Eduentry compare les compétences verbales, quantitatives et de raisonnement avec un groupe de référence international. Comprenez le profil de votre enfant avant de demander une évaluation psychoéducative complète.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation académique gratuite',
       href: '/fr/evaluation-academique',
     },
@@ -1763,7 +1763,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Vérifiez les compétences de raisonnement avant la période de dépistage',
-      body: 'L\'évaluation académique gratuite d\'Eduentry couvre les mêmes domaines verbaux, quantitatifs et de raisonnement que le CogAT, comparés internationalement. Connaissez les points forts de votre enfant avant le début du cycle de dépistage du district.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Commencer l\'évaluation académique gratuite',
       href: '/fr/evaluation-academique',
     },
@@ -1834,13 +1834,13 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     faqs: [
       { q: 'Quels sont les points forts d\'un enfant de 8 ans ?', a: 'À 8 ans, les forces cognitives varient beaucoup d\'un enfant à l\'autre. Les points forts typiques comprennent : la fluidité verbale (narration, vocabulaire), la pensée visuo-spatiale (puzzles, Lego, dessin), la reconnaissance de patterns numériques, et l\'apprentissage par compréhension plutôt que par mémorisation. La mémoire de travail et l\'expression écrite sont encore en développement, tandis que le raisonnement verbal peut déjà être très fort.' },
       { q: 'Quels sont les points faibles d\'un enfant et sont-ils graves ?', a: 'Une "faiblesse" chez l\'enfant peut avoir deux sens : soit un domaine relativement moins fort dans son profil naturel (ce n\'est pas un problème — tout enfant en a), soit un retard inattendu par rapport aux normes d\'âge (cela mérite une investigation). Confondre les deux génère une anxiété inutile ou retarde un vrai soutien.' },
-      { q: 'Comment identifier les points forts et faibles de mon enfant ?', a: 'La méthode la plus fiable est l\'évaluation cognitive adaptative : un test qui s\'adapte au niveau de l\'enfant, mesure séparément les compétences verbales, numériques et spatiales, et compare les résultats aux normes d\'âge. L\'observation (qu\'est-ce que l\'enfant fait avec enthousiasme ?), les retours des enseignants et l\'opinion de l\'enfant lui-même complètent le tableau. La note scolaire seule est insuffisante car elle mesure la conformité au programme, pas la capacité cognitive.' },
+      { q: 'Comment identifier les points forts et faibles de mon enfant ?', a: 'Un test adaptatif peut aider : il ajuste la difficulté à l\'enfant et donne des scores séparés par matière. L\'observation (qu\'est-ce que l\'enfant fait avec enthousiasme ?), les retours des enseignants et l\'opinion de l\'enfant lui-même complètent le tableau. La note scolaire seule est insuffisante car elle mesure la conformité au programme, pas la capacité cognitive.' },
       { q: 'Comment soutenir un enfant de 11–12 ans dans ses points faibles ?', a: 'À 11–12 ans, la charge de la mémoire de travail et les exigences des fonctions exécutives augmentent considérablement. Ce qui semble être des "faiblesses" — désorganisation, difficulté à planifier, incapacité à terminer les devoirs — est souvent une surcharge du système exécutif en développement, non une intelligence faible. Stratégies de soutien : fractionner les tâches, outils de planification visuels, construire un pont depuis le point fort vers le point faible.' },
       { q: 'Quand les points faibles d\'un enfant nécessitent-ils l\'aide d\'un spécialiste ?', a: 'Une consultation est recommandée si : la lecture est nettement en retard par rapport aux pairs (difficultés de décodage après le CE2), des problèmes d\'attention et d\'organisation affectent la vie quotidienne, l\'anxiété se transforme en refus scolaire, ou il y a un retard évident dans des compétences fondamentales. La frontière entre point faible et trouble des apprentissages ne peut être établie sans une évaluation complète.' },
     ],
     cta: {
       heading: 'Découvrez le vrai profil de votre enfant en 1 heure',
-      body: 'Notre évaluation adaptative gratuite mesure les points forts verbaux, numériques et de raisonnement des enfants de 7 à 17 ans selon des normes internationales comparatives. Aucun compte requis.',
+      body: 'Test adaptatif gratuit pour les 6–17 ans : français, mathématiques, raisonnement verbal et non verbal. Scores estimés et points à travailler, en 30 à 45 minutes environ. Aucun compte requis pour commencer.',
       label: 'Démarrer l\'évaluation gratuite',
       href: '/academic-assessment',
     },

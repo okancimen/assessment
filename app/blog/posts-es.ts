@@ -218,7 +218,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     faqs: [
       {
         q: '¿Cómo puedo saber dónde se sitúa mi hijo académicamente en comparación con estudiantes de todo el mundo?',
-        a: 'La forma más directa es una evaluación estandarizada que produce una puntuación en percentil relativa a una cohorte global o nacional amplia. La evaluación adaptativa de Eduentry produce una puntuación estandarizada calibrada con normas del Reino Unido, con contexto de PISA e IB incorporado en el informe. Las notas escolares nacionales te dicen dónde está tu hijo en su clase o año — una puntuación estandarizada te dice dónde se sitúa en la distribución global.',
+        a: 'La forma más directa es una evaluación estandarizada que produce una puntuación en percentil relativa a una cohorte global o nacional amplia. La evaluación adaptativa de Eduentry da puntuaciones estimadas y una comparación aproximada con PISA, Reino Unido, EE. UU. e IB; no se basa en una muestra nacional ni internacional. Las notas escolares nacionales te dicen dónde está tu hijo en su clase o año — una puntuación estandarizada te dice dónde se sitúa en la distribución global.',
       },
       {
         q: "¿Qué es una puntuación PISA 'buena' para la edad de mi hijo?",
@@ -239,7 +239,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Descubre dónde está realmente tu hijo',
-      body: 'La evaluación adaptativa gratuita de Eduentry produce una puntuación estandarizada y una comparación en percentil global — no una nota escolar. Entiende la posición real de tu hijo en menos de una hora.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Empezar la evaluación gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -488,11 +488,11 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       { q: '¿Por qué han bajado tanto las puntuaciones en matemáticas y lectura?', a: 'Los investigadores señalan múltiples factores: pérdida de aprendizaje relacionada con la pandemia, mayor distracción digital (el 28% de los estudiantes dice que sus compañeros se distraen con dispositivos durante las clases), y el aumento de la "lectura apresurada": escanear contenido rápidamente sin comprensión real. Esta tasa casi se duplicó entre 2018 y 2025.' },
       { q: '¿Usar IA para los deberes perjudica el aprendizaje de mi hijo?', a: 'PISA 2025 encontró que los estudiantes que usan IA para tareas específicas como resumir textos, redactar o investigar obtienen alrededor de 20 puntos menos en ciencias que sus compañeros que no lo hacen — equivalente a aproximadamente un año de escolarización. El uso general de la IA con fines de aprendizaje no mostró efecto negativo cuando se combina con educación en alfabetización digital.' },
       { q: '¿Cuáles son las puntuaciones PISA 2025 de España, Francia, Turquía y Arabia Saudita?', a: 'Puntuaciones medias en matemáticas en PISA 2025: Singapur 563, Japón 525, Corea del Sur 522, Reino Unido 488, media OCDE 463, Turquía 462, Francia 458, España 457, Arabia Saudí 390. En lectura: Singapur 535, Japón 503, Reino Unido 494, Turquía 472, media OCDE 461, Francia 456, España 451, Arabia Saudí 387. En ciencias, Turquía obtiene 494, Francia 483 y España 477, con una media OCDE de 482. España queda por debajo de la media en las tres materias: 6 puntos en matemáticas, 10 en lectura y 5 en ciencias.' },
-      { q: '¿Cómo puedo saber si mi hijo está al nivel internacional?', a: 'Eduentry ofrece una evaluación adaptativa gratuita con una puntuación estandarizada (media 100). Evalúa a niños de 6 a 17 años en matemáticas, inglés, razonamiento verbal y no verbal, y ofrece a los padres una clasificación percentil que muestra exactamente cómo se compara su hijo con sus pares a nivel mundial.' },
+      { q: '¿Cómo puedo saber si mi hijo está al nivel internacional?', a: 'Eduentry ofrece una evaluación adaptativa gratuita con una puntuación estandarizada (media 100). Evalúa a niños de 6 a 17 años en matemáticas, inglés, razonamiento verbal y no verbal, y da puntuaciones estimadas. No se basan en una muestra internacional de niños.' },
     ],
     cta: {
       heading: 'Descubre dónde está tu hijo — gratis',
-      body: 'La evaluación adaptativa de Eduentry evalúa a niños de 6 a 17 años en matemáticas, inglés, razonamiento verbal y no verbal, con una puntuación estandarizada (media 100). Obtén un percentil global en menos de una hora.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Comenzar evaluación gratuita',
       href: 'https://eduentry.com/es',
     },
@@ -531,12 +531,12 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Cómo saber en qué posición mundial estaría mi hijo si hubiera hecho PISA?',
-        a: 'PISA no evalúa a estudiantes individuales: trabaja con muestras representativas. Para situar a tu hijo de forma individual, la evaluación adaptativa de Eduentry, basada en la misma metodología (Teoría de Respuesta al Ítem), genera una puntuación estandarizada (media 100) y un percentil; no es una puntuación PISA. Puedes ver en qué percentil global se sitúa tu hijo en matemáticas, comprensión lectora y razonamiento, en menos de una hora y de forma gratuita.',
+        a: 'PISA no evalúa a estudiantes individuales: trabaja con muestras representativas. Para situar a tu hijo de forma individual, la evaluación adaptativa de Eduentry da puntuaciones estimadas (media 100) y un percentil aproximado; no es una puntuación PISA. Es gratuita y dura unos 30–45 minutos.',
       },
     ],
     cta: {
-      heading: 'Descubre dónde se sitúa tu hijo a nivel mundial — gratis',
-      body: 'La evaluación adaptativa de Eduentry genera una puntuación estandarizada para niños de 6 a 17 años: matemáticas, comprensión lectora y razonamiento. Menos de una hora, sin registro previo.',
+      heading: 'Descubre cómo va tu hijo en cuatro áreas',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -697,7 +697,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: '¿Está su hijo preparado para el futuro?',
-      body: 'La evaluación adaptativa gratuita de Eduentry compara las habilidades de razonamiento verbal, numérico y resolución de problemas de su hijo con las de sus pares a nivel internacional — y le muestra exactamente dónde están sus puntos fuertes.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -735,7 +735,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Descubre el perfil cognitivo de tu hijo — gratis',
-      body: 'La evaluación adaptativa de Eduentry mide razonamiento verbal, aptitud numérica, memoria de trabajo y razonamiento espacial, y genera un informe percentil comparado con pares internacionales. Menos de una hora, sin registro.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación gratuita',
       href: 'https://eduentry.com/#academic',
     },
@@ -782,7 +782,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: '¿Está tu hijo preparado para la experiencia laboral?',
-      body: 'La evaluación gratuita de preparación para prácticas de Eduentry tarda 20 minutos y muestra exactamente dónde está tu hijo — aptitud, conocimiento sectorial y habilidades profesionales — con un informe personalizado para sus solicitudes.',
+      body: 'La evaluación gratuita de preparación para prácticas de Eduentry tarda 20 minutos y muestra en qué destaca tu hijo y qué puede mejorar — aptitud, conocimiento sectorial y habilidades profesionales — con un informe personalizado para sus solicitudes.',
       label: 'Iniciar evaluación gratuita',
       href: 'https://eduentry.ai/es',
     },
@@ -862,7 +862,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Descubre el perfil cognitivo de tu hijo — gratis',
-      body: 'Evaluación adaptativa para edades 6–17. Razonamiento verbal, no verbal, matemáticas e inglés medidos frente a referencias internacionales — sin registro.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -872,8 +872,8 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     contentSlug: 'discover-child-strengths-free-academic-test',
     title: 'Test Académico Gratuito: Descubre las Fortalezas y Debilidades de tu Hijo en Menos de una Hora',
     shortTitle: 'Test Académico Gratuito: Fortalezas y Debilidades',
-    description: 'Las notas no revelan el potencial real de tu hijo. Nuestro test adaptativo gratuito mide el razonamiento verbal, numérico y espacial en menos de una hora.',
-    tldr: 'Un test adaptativo gratuito que mide razonamiento verbal, razonamiento numérico y pensamiento visual-espacial de forma independiente — informe de percentil internacional en menos de una hora. Basado en CAT e IRT, la misma metodología que CAT4 y NWEA MAP.',
+    description: 'Las notas no revelan el potencial real de tu hijo. Nuestro test adaptativo gratuito incluye lengua, matemáticas y razonamiento verbal y no verbal en menos de una hora.',
+    tldr: 'Un test adaptativo gratuito de razonamiento verbal, razonamiento no verbal, matemáticas y lengua, con una puntuación estimada en cada área en unos 30–45 minutos. Es una orientación, no una puntuación oficial.',
     date: '2026-10-01',
     dateModified: '2026-10-01',
     readTime: '10 min de lectura',
@@ -881,11 +881,11 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     faqs: [
       {
         q: '¿Cuáles son las fortalezas y debilidades académicas de mi hijo?',
-        a: 'Las fortalezas y debilidades académicas se identifican mejor mediante una evaluación cognitiva estandarizada, no solo con las notas escolares. Un test adaptativo gratuito mide el razonamiento verbal (comprensión lingüística, analogías), el razonamiento numérico (reconocimiento de patrones, lógica matemática) y el pensamiento visual-espacial (análisis de formas, rotación mental) de forma independiente, produciendo una puntuación percentil para cada dominio.',
+        a: 'Conviene mirar cómo va tu hijo en varias áreas y no solo una nota. El test adaptativo gratuito de Eduentry abarca razonamiento verbal, razonamiento no verbal, matemáticas y lengua, y da una puntuación estimada en cada área. Así se ve qué áreas parecen más fuertes y cuáles conviene practicar.',
       },
       {
         q: '¿Cuánto dura el test académico gratuito?',
-        a: 'Menos de una hora. El formato adaptativo ajusta cada pregunta según la respuesta anterior, alcanzando la misma precisión que un test de 80 preguntas con muchas menos preguntas.',
+        a: 'Unos 30–45 minutos. Son 60 preguntas, 15 en cada una de las cuatro áreas. Cada pregunta se elige según las respuestas anteriores.',
       },
       {
         q: '¿Para qué rango de edad está diseñado?',
@@ -901,28 +901,28 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Qué es el testing adaptativo y en qué se diferencia de un test normal?',
-        a: 'En un test estándar, todos los niños ven las mismas preguntas con la misma dificultad. En un Test Adaptativo por Computadora (CAT), cada pregunta se selecciona según la respuesta anterior: respuesta correcta → pregunta más difícil; dificultad → recalibración. El sistema determina el nivel de habilidad real del niño en 25–35 preguntas. Esta es la misma metodología de CAT4, NWEA MAP y el SAT digital.',
+        a: 'En un test normal todos los niños ven las mismas preguntas. En un Test Adaptativo por Computadora (CAT), tras un acierto llega una pregunta más difícil y tras un error una más fácil, así que se dedica menos tiempo a preguntas demasiado fáciles o difíciles. MAP Growth, CAT4 y el SAT digital también se adaptan al alumno, cada uno a su manera.',
       },
       {
         q: '¿El test tiene validez científica?',
-        a: 'Sí. Cada pregunta está calibrada con la Teoría de Respuesta al Ítem (TRI/IRT), lo que significa que los parámetros estadísticos de cada ítem son conocidos. Las puntuaciones se convierten en percentiles según normas internacionales alineadas con CAT4, NWEA MAP, PISA y Cogat.',
+        a: 'Usa un modelo estadístico muy extendido, la Teoría de Respuesta al Ítem (TRI), pero tiene límites. La dificultad de cada pregunta la fijamos nosotros y no se ha comprobado con los resultados de un grupo grande de alumnos. Los percentiles se estiman con una curva normal estándar. Tómalo como una orientación, no como una puntuación oficial ni un diagnóstico.',
       },
       {
         q: '¿Puede un test gratuito detectar si mi hijo es superdotado?',
-        a: 'Sí. Una evaluación cognitiva adaptativa mide los tres dominios más asociados con la superdotación: razonamiento verbal, razonamiento numérico y pensamiento visual-espacial. Un niño que supera el percentil 90 en los tres dominios es candidato para programas de altas capacidades. El test dura menos de una hora y no requiere registro.',
+        a: 'No. Un test gratuito en línea no puede identificar altas capacidades. Unas puntuaciones estimadas altas pueden ser un motivo para preguntar al colegio o a un psicólogo cualificado por una evaluación formal, como el WISC-V.',
       },
       {
         q: '¿Es tan preciso un test online gratuito como una evaluación profesional?',
-        a: 'La precisión depende de la metodología, no del precio. Este test usa Testing Adaptativo por Computadora (CAT) y Teoría de Respuesta al Ítem (TRI/IRT) — los mismos marcos que el CAT4 y el NWEA MAP aplicados profesionalmente en escuelas. La precisión de medición es comparable; la diferencia es que las evaluaciones profesionales se realizan en un entorno supervisado y estandarizado.',
+        a: 'Es menos preciso. Pruebas profesionales como CAT4 y NWEA MAP se estandarizan con grandes grupos de alumnos y se hacen con supervisión. Las puntuaciones de Eduentry son estimaciones con un margen de varios puntos, obtenidas en casa. Ayudan a ver las áreas más fuertes y más débiles, pero no deberían ser la única base de una decisión importante.',
       },
       {
         q: '¿Qué me dice el informe que no puede decirme el boletín escolar?',
-        a: 'El boletín muestra el rendimiento por notas respecto a los compañeros de clase. El informe cognitivo ofrece tres cosas que el boletín nunca puede dar: (1) el nivel real del niño respecto a sus pares internacionales, no solo de su clase; (2) la fortaleza independiente de cada dominio cognitivo; (3) qué sub-habilidades específicas desarrollar a continuación dentro de cada dominio.',
+        a: 'El boletín muestra notas según los criterios del propio colegio. Este informe da una puntuación estimada en cada una de cuatro áreas, muestra qué temas costaron más y sugiere qué practicar. Lo mejor es usar los dos juntos.',
       },
     ],
     cta: {
       heading: 'Descubre las fortalezas de tu hijo — gratis',
-      body: 'Evaluación adaptativa para edades 6–16. Razonamiento verbal, numérico y espacial medido frente a referencias internacionales — informe instantáneo, sin registro.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar test gratuito',
       href: '/es/evaluacion-academica',
     },
@@ -962,7 +962,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Cómo puedo conocer el verdadero potencial académico de mi hijo?',
-        a: 'Una evaluación cognitiva adaptativa gratuita mide el razonamiento verbal, numérico, visual-espacial y la velocidad de procesamiento de forma independiente — produciendo una puntuación percentil para cada dominio calibrada según normas internacionales. A diferencia de las notas escolares, esto separa lo que tu hijo sabe de lo que es cognitivamente capaz. La evaluación académica de Eduentry dura menos de una hora y no requiere preparación previa.',
+        a: 'Una evaluación adaptativa gratuita como la de Eduentry abarca razonamiento verbal, razonamiento no verbal, matemáticas y lengua, con una puntuación estimada en cada área. Una diferencia entre las puntuaciones de razonamiento y las notas puede ser un buen punto de partida para hablar con el colegio. Dura unos 30–45 minutos. No diagnostica dificultades de aprendizaje ni mide la memoria de trabajo o la velocidad de procesamiento.',
       },
       {
         q: '¿Debería hacer que mi hijo sea evaluado si tiene bajo rendimiento en la escuela?',
@@ -983,7 +983,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Descubre el perfil cognitivo real de tu hijo — gratis',
-      body: 'Evaluación adaptativa para edades 6–16. Razonamiento verbal, numérico, espacial y memoria de trabajo medidos frente a referencias internacionales — informe instantáneo, sin registro.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -1100,12 +1100,12 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       },
       {
         q: '¿Cómo ayuda una evaluación de verano con la planificación escolar en septiembre?',
-        a: 'Una evaluación cognitiva realizada en verano produce un perfil percentil verbal, numérico y espacial que identifica exactamente qué dominio tiene una brecha frente a cuál ya es fuerte. Esto le indica en qué materias invertir en tutoría (el dominio deficitario), qué actividades escolares priorizar (el dominio fuerte), y le proporciona datos objetivos para compartir con los profesores en la reunión de padres de septiembre.',
+        a: 'Una evaluación cognitiva realizada en verano da puntuaciones estimadas que ayudan a ver las materias más fuertes y las más débiles. Puede ayudarle a decidir en qué materias invertir en tutoría (el dominio deficitario), qué actividades escolares priorizar (el dominio fuerte), y le proporciona datos objetivos para compartir con los profesores en la reunión de padres de septiembre.',
       },
     ],
     cta: {
       heading: 'Descubra las fortalezas de su hijo antes del verano — gratis',
-      body: 'Evaluación adaptativa para edades de 6 a 16 años. Razonamiento verbal, numérico y espacial medido con referencia internacional — informe instantáneo, sin registro.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar prueba gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -1131,9 +1131,9 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       { q: '¿Cómo funciona el SAT Digital en 2026?', a: 'El SAT Digital usa Pruebas Adaptativas por Etapas (MST): todos hacen el mismo primer módulo, y el rendimiento determina el segundo módulo. Cometer demasiados errores en el Módulo 1 dirige al alumno al módulo más fácil, limitando la puntuación máxima a aproximadamente 1350.' },
       { q: '¿Cuál es la puntuación media del diploma IB en todo el mundo?', a: 'La puntuación media mundial del Diploma IB es aproximadamente 29–30 sobre un máximo de 45. Los estudiantes que apuntan a universidades de élite del Reino Unido generalmente necesitan 40+ puntos.' },
       { q: '¿En qué percentil necesita estar mi hijo para entrar en un colegio selectivo?', a: 'Para la mayoría de los colegios selectivos del Reino Unido, el percentil 84 o superior (SAS 115+). Para los más competitivos, el umbral efectivo es el percentil 97–99. Para admisiones selectivas internacionales, el percentil 90 es generalmente el mínimo competitivo.' },
-      { q: '¿Cómo puedo saber dónde se sitúa mi hijo respecto a los estándares internacionales?', a: 'La evaluación adaptativa gratuita de Eduentry compara a tu hijo con los estándares PISA, GCSE, SAT e IB en cuatro dominios cognitivos, produciendo una puntuación estandarizada y una clasificación percentil internacional.' },
+      { q: '¿Cómo puedo saber dónde se sitúa mi hijo respecto a los estándares internacionales?', a: 'La evaluación adaptativa gratuita de Eduentry da puntuaciones estimadas en cuatro áreas y una comparación aproximada con los niveles de PISA, Reino Unido, EE. UU. e IB. No son resultados convertidos a partir de los exámenes oficiales.' },
     ],
-    cta: { heading: 'Descubre dónde se sitúa tu hijo a nivel internacional', body: 'Evaluación adaptativa gratuita con puntuación estandarizada y clasificación percentil según estándares del Reino Unido, EE.UU., PISA e IB.', label: 'Comenzar evaluación gratuita', href: '/es/evaluacion-academica' },
+    cta: { heading: 'Descubre cómo va tu hijo en cuatro áreas', body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.', label: 'Comenzar evaluación gratuita', href: '/es/evaluacion-academica' },
   },
   {
     slug: 'como-prepararse-para-el-11-plus',
@@ -1289,7 +1289,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Descubre dónde está tu hijo hoy',
-      body: 'Evaluación adaptativa gratuita para niños de 6 a 17 años. Puntuación estandarizada en pensamiento crítico, razonamiento verbal y numérico — comparada internacionalmente.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Comenzar evaluación gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -1332,7 +1332,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     title: '¿Qué es el examen 11+ del Reino Unido? Guía completa para padres sobre el acceso a grammar schools',
     shortTitle: '¿Qué es el examen 11+? Guía completa para padres',
     description: 'Guía completa del examen 11+ para padres: qué evalúa, cómo funciona la puntuación, los 3 errores más comunes y cómo medir el nivel real de tu hijo.',
-    tldr: 'El examen 11+ evalúa inglés, matemáticas, razonamiento verbal y razonamiento no verbal — pero mide capacidad de razonamiento, no conocimientos del currículo. Las notas escolares no predicen bien el rendimiento en el 11+. Los tres errores más comunes son: practicar sin diagnóstico previo, interpretar porcentajes brutos y generar ansiedad prematura. La forma más precisa de evaluar el nivel real de tu hijo es una prueba adaptativa 2PL IRT — el mismo método psicométrico que usan PISA y GCSE.',
+    tldr: 'El examen 11+ evalúa inglés, matemáticas, razonamiento verbal y razonamiento no verbal — pero mide capacidad de razonamiento, no conocimientos del currículo. Las notas escolares no predicen bien el rendimiento en el 11+. Los tres errores más comunes son: practicar sin diagnóstico previo, interpretar porcentajes brutos y generar ansiedad prematura. Un test adaptativo gratuito puede mostrar por qué materias empezar; los exámenes de práctica oficiales son lo más parecido al examen real.',
     date: '2026-10-07',
     dateModified: '2026-11-16',
     readTime: '12 min de lectura',
@@ -1475,7 +1475,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Conoce dónde está tu hijo antes de la cita con el WISC-V',
-      body: 'La evaluación académica gratuita de Eduentry compara habilidades verbales, cuantitativas y de razonamiento con un grupo internacional de referencia. Entiende el perfil de tu hijo antes de solicitar una evaluación psicoeducativa completa.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación académica gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -1497,7 +1497,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Comprueba las habilidades de razonamiento antes del periodo de cribado',
-      body: 'La evaluación académica gratuita de Eduentry cubre los mismos dominios verbales, cuantitativos y de razonamiento que el CogAT, comparados internacionalmente. Conoce los puntos fuertes de tu hijo antes de que comience el ciclo de cribado del distrito.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación académica gratuita',
       href: '/es/evaluacion-academica',
     },
@@ -1568,13 +1568,13 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     faqs: [
       { q: '¿Cuáles son las fortalezas de un niño de 8 años?', a: 'A los 8 años las fortalezas cognitivas varían mucho de un niño a otro. Las fortalezas típicas incluyen: fluidez verbal (narración, vocabulario), pensamiento visoespacial (puzzles, Lego, dibujo), reconocimiento de patrones numéricos, y aprendizaje por comprensión en lugar de memorización. La memoria de trabajo y la expresión escrita aún están en desarrollo, mientras que el razonamiento verbal puede ser ya muy fuerte.' },
       { q: '¿Cuáles son las debilidades de un niño y son importantes?', a: 'Una "debilidad" en los niños puede tener dos significados: un área relativamente menos fuerte en el perfil natural del niño (no es un problema — todo niño las tiene), o un retraso inesperado respecto a los estándares de edad (esto merece investigación). Confundirlos genera ansiedad innecesaria o retrasa el apoyo real.' },
-      { q: '¿Cómo identificar las fortalezas y debilidades de mi hijo?', a: 'El método más fiable es la evaluación cognitiva adaptativa: una prueba que se adapta al nivel del niño, mide por separado habilidades verbales, numéricas y espaciales, y compara los resultados con las normas de edad. Complementan el cuadro: la observación (¿qué hace el niño con entusiasmo?), el feedback del profesor y la opinión del propio niño. La nota escolar sola es insuficiente porque mide la conformidad con el programa, no la capacidad cognitiva.' },
+      { q: '¿Cómo identificar las fortalezas y debilidades de mi hijo?', a: 'Una prueba adaptativa puede ayudar: ajusta la dificultad al niño y da puntuaciones separadas por materia. Complementan el cuadro: la observación (¿qué hace el niño con entusiasmo?), el feedback del profesor y la opinión del propio niño. La nota escolar sola es insuficiente porque mide la conformidad con el programa, no la capacidad cognitiva.' },
       { q: '¿Cómo apoyar a un niño de 11–12 años en sus debilidades?', a: 'A los 11–12 años la carga de la memoria de trabajo y las demandas de las funciones ejecutivas aumentan considerablemente. Lo que parece "debilidad" — desorganización, dificultad para planificar, no terminar los deberes — suele ser una sobrecarga del sistema ejecutivo en desarrollo, no baja inteligencia. Estrategias de apoyo: dividir tareas en partes pequeñas, herramientas de planificación visual, construir un puente desde la fortaleza hacia la debilidad.' },
       { q: '¿Cuándo requieren las debilidades de mi hijo ayuda especializada?', a: 'Se recomienda consulta si: la lectura está claramente por detrás de los compañeros (dificultades de decodificación después de 3.º de primaria), problemas de atención y organización afectan la vida diaria, la ansiedad se convierte en rechazo escolar, o hay un retraso evidente en habilidades fundamentales. El límite entre debilidad y dificultad de aprendizaje no puede establecerse sin una evaluación completa.' },
     ],
     cta: {
       heading: 'Descubre el perfil real de tu hijo en 1 hora',
-      body: 'Nuestra evaluación adaptativa gratuita mide las fortalezas verbales, numéricas y de razonamiento de niños de 7 a 17 años según normas internacionales comparativas. Sin cuenta necesaria.',
+      body: 'Test adaptativo gratuito para niños de 6 a 17 años: lengua, matemáticas, razonamiento verbal y no verbal. Puntuaciones estimadas y qué practicar, en unos 30–45 minutos. Puedes empezar sin cuenta.',
       label: 'Iniciar evaluación gratuita',
       href: '/academic-assessment',
     },

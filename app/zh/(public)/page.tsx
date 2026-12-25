@@ -7,12 +7,10 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: '学术评估、性格评估与实习准备平台',
   description:
-    '面向各学习阶段学生的免费自适应评估——为6–17岁儿童提供国际学术基准比较，为6–20岁儿童提供VIA性格优势评估，为14岁以上高中生提供实习准备测评。',
+    '免费自适应评估：6–17岁学业评估、6–20岁VIA性格优势评估，以及14岁以上高中生的实习准备测评。',
   keywords: [
     '免费儿童学术评估',
-    '国际学术基准英国',
     '标准化分数百分位',
-    '自适应评估PISA',
     '11+备考免费测试',
     '6至17岁学业评估',
     '实习准备评估高中生',
@@ -43,14 +41,14 @@ export const metadata: Metadata = {
     url: `${BASE_URL}/zh`,
     siteName: 'Eduentry',
     title: 'Eduentry — 学术评估、性格评估与实习准备平台',
-    description: '基于与PISA、GCSE和SAT相同科学的免费自适应评估。面向6–17岁儿童的学术基准测评、6–20岁儿童的VIA性格优势评估，以及14岁以上学生的实习准备评估。',
+    description: '免费自适应评估：6–17岁学业评估、6–20岁VIA性格优势评估，以及14岁以上高中生的实习准备测评。',
     locale: 'zh_CN',
     images: [{ url: `${BASE_URL}/zh/opengraph-image`, width: 1200, height: 630, alt: 'Eduentry — 学术评估、性格评估与实习准备平台' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Eduentry — 学术评估、性格评估与实习准备平台',
-    description: '基于与PISA、GCSE和SAT相同科学的免费自适应评估。面向6–17岁儿童的学术基准测评、6–20岁儿童的VIA性格优势评估，以及14岁以上学生的实习准备评估。',
+    description: '免费自适应评估：6–17岁学业评估、6–20岁VIA性格优势评估，以及14岁以上高中生的实习准备测评。',
     images: [`${BASE_URL}/zh/opengraph-image`],
   },
 }
@@ -80,7 +78,7 @@ const ACADEMIC_PROGRAM_SCHEMA_ZH = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: '自适应学术评估 — 6至17岁',
-  description: '免费自适应评估，涵盖语文、数学、语言推理和非语言推理，与英国、美国、PISA和IB标准进行国际对标。',
+  description: '免费自适应评估，涵盖语文、数学、语言推理和非语言推理，提供估算分数和建议。',
   url: 'https://eduentry.com/zh',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: { '@type': 'EducationalOccupationalCredential', name: '学术评估报告', credentialCategory: 'certificate' },

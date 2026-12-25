@@ -14,7 +14,7 @@ export default function Image() {
           Dünya genelindeki tüm çocuklar için ücretsiz akademik değerlendirme
         </div>
         <div style={{ fontSize: 26, color: '#6b7280', marginBottom: 48, maxWidth: 800 }}>
-          Ücretsiz · Yapay zeka destekli · 6–17 yaş · İngiltere, PISA, IB standartları
+          Ücretsiz · Yapay zeka destekli · 6–17 yaş · 4 ders
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
           <div style={{ background: '#eef2ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Standartlaştırılmış Puanlar</div>

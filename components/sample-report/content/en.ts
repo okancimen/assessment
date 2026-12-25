@@ -36,18 +36,18 @@ const content: SampleReportContent = {
 
   insights: [
     { label: 'Mixed profile', text: 'Strong Verbal Reasoning (122) lifts the overall score, but Maths (84) is pulling it down — the profile shows clear highs and lows.' },
-    { label: 'Clear strength: Verbal', text: 'SAS 122 in Verbal Reasoning places Alex in the top 8% nationally for age 10.' },
+    { label: 'Clear strength: Verbal', text: 'A score of 122 in Verbal Reasoning is in about the top 8% on our scale.' },
     { label: 'Maths needs attention', text: 'SAS 84 in Mathematics is in the Needs Support band. Fractions and word problems scored 40% — focused daily practice can close this gap.' },
   ],
 
   intlHeading: 'International context',
   intl: {
-    uk:   ['UK National Curriculum', 'Working at the expected standard overall, with a notably uneven profile — Verbal at grammar-school level, Maths below expected for age.'],
-    us:   ['US Grade Level', 'Broadly on grade level; top 30–35% nationally, with significant variation across subjects.'],
-    pisa: ['PISA (OECD)', 'PISA Level 3 — solid performer in most areas, with specific gaps to address.'],
+    uk:   ['UK National Curriculum', 'Broadly at the expected standard, with an uneven profile: Verbal is strong, Maths is below what is expected for this age.'],
+    us:   ['US Grade Level', 'Broadly at grade level, with big differences between subjects.'],
+    pisa: ['PISA (OECD)', 'Roughly like PISA Level 3, close to the OECD average, with some gaps to work on.'],
     ib:   ['IB Programme', 'Likely suitable for IB, but Maths foundations would need strengthening before selecting Higher Level Mathematics.'],
   },
-  intlFootnote: 'Based on overall standardised score of {score} · indicative, not diagnostic',
+  intlFootnote: 'Based on the overall score of {score}. These are rough comparisons, not results converted from the official tests.',
 
   subjectsHeading: 'Subject scores',
   correctOf: '{raw} correct of {total}',
@@ -74,7 +74,7 @@ const content: SampleReportContent = {
       priority: 'Maintain & Extend',
       scorePotential: '+3–5 SAS',
       headline: 'Channel this strength into competitive reading and puzzles',
-      rationale: 'SAS 122 is already Exceptional and in the top 8% nationally. The goal here is not remediation but extension — keeping the skill sharp under pressure and stretching toward the very top of the scale.',
+      rationale: 'SAS 122 is already Exceptional and in about the top 8% on our scale. The goal here is not remediation but extension — keeping the skill sharp under pressure and stretching toward the very top of the scale.',
       actions: [
         'Enter a school or national word puzzle competition (e.g. UK Junior Vocabulary Challenge) — competitive pressure sharpens performance beyond normal practice',
         'Read books one or two years above age level — this forces genuine vocabulary inference rather than comfortable recognition',
@@ -114,7 +114,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'What is a standardised score?',
-      a: 'A standardised score (SAS) adjusts raw marks to account for the difficulty of the questions a child received, allowing fair comparison across different sittings. Eduentry uses a scale with a mean of 100 and a standard deviation of 15, consistent with widely used assessments such as GL Assessment and CAT4. A score of 100 means the child performed exactly at the average for their age group.',
+      a: 'A standardised score (SAS) takes the difficulty of the questions into account, not just the number of right answers. Eduentry uses a scale with an average of 100 and a standard deviation of 15. Tests such as GL Assessment and CAT4 also use an average of 100, but the scores are not interchangeable, because Eduentry scores are estimates and are not based on a national sample of children.',
     },
     {
       q: 'What does the percentile ranking mean in the report?',
@@ -146,7 +146,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'How accurate is this online assessment compared to a professional psychometric test?',
-      a: 'Eduentry uses Item Response Theory (2-Parameter Logistic model with MAP estimation) — the same statistical framework used in professional adaptive assessments. It is well-suited for identifying relative strengths and weaknesses across subjects. However, it is an indicative screening tool, not a clinical or educational-psychologist-administered diagnostic. For decisions such as special educational needs support, a formal assessment by a qualified professional is recommended.',
+      a: 'Eduentry uses Item Response Theory (2-Parameter Logistic model with MAP estimation), a statistical model widely used in educational testing. It can help show relative strengths and weaknesses across subjects. However, it is an indicative screening tool, not a clinical or educational-psychologist-administered diagnostic. For decisions such as special educational needs support, a formal assessment by a qualified professional is recommended.',
     },
   ],
 
@@ -156,7 +156,7 @@ const content: SampleReportContent = {
   ctaButton: 'Start free assessment →',
 
   aboutHeading: 'About this assessment',
-  aboutText: 'Scores use a 2-Parameter Logistic IRT model with MAP estimation. The standardised score scale has a mean of 100 and standard deviation of 15, consistent with GL Assessment and CAT4 norms. Scores are clamped to 70–130. Results are indicative, not diagnostic.',
+  aboutText: 'Scores use a 2-Parameter Logistic IRT model with MAP estimation, on a scale with an average of 100 and a standard deviation of 15, from 70 to 130. They are estimates and are not based on a national sample of children. Results are indicative, not diagnostic.',
 }
 
 export default content

@@ -1193,11 +1193,11 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Çocuğunuzu uluslararası standartla kıyaslayın</p>
-          <p className="text-sm text-gray-600">Sınıf notu ulusal sıralamayı gösterir — global rekabet için bağımsız bir ölçüm gerekir. 6–17 yaş, ücretsiz.</p>
+          <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun güçlü yönlerini görün</p>
+          <p className="text-sm text-gray-600">Dört alanda tahminî puanlar ve çalışılacak konular. 6–17 yaş, ücretsiz.</p>
         </div>
         <Link href="https://eduentry.ai/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
-          Global konumunu öğren
+          Ücretsiz teste başla
         </Link>
       </div>
 
@@ -1250,7 +1250,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Eduentry Çocuğunuzun Konumunu Anlamanıza Nasıl Yardımcı Olur?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Okul karneleri notları söyler. Standartlaştırılmış değerlendirmeler o notların gerçek dağılımdaki yerini söyler. <Link href="https://eduentry.com" className="text-indigo-600 hover:underline font-medium">Eduentry</Link>, çocuklar ve öğrenciler için tam uluslararası kıyaslama bağlamıyla ücretsiz uyarlanabilir değerlendirmeler sunuyor; sonuçlar yalnızca İngiltere ile sınırlı kalmayıp PISA, IB ve CAT4 standartlarına da referans veriyor.
+          Okul karneleri notları söyler. Standartlaştırılmış değerlendirmeler o notların gerçek dağılımdaki yerini söyler. <Link href="https://eduentry.com" className="text-indigo-600 hover:underline font-medium">Eduentry</Link>, çocuklar ve öğrenciler için ücretsiz uyarlanabilir değerlendirmeler sunuyor; rapor tahminî puanlar ve PISA, İngiltere, ABD ve IB düzeyleriyle kabaca bir karşılaştırma içeriyor.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Değerlendirme sözel muhakeme, sayısal muhakeme ve sözel olmayan / uzamsal muhakemeyi kapsar — uluslararası bilişsel araştırmanın konular genelinde akademik potansiyelin en güçlü öngörücüleri olarak belirlediği üç alan. Bir okul sınavından farklı olarak, bir muhakeme değerlendirmesi altta yatan yeteneği test eder: çocuğun nasıl düşündüğünü, ne öğretildiğini değil.
@@ -1842,8 +1842,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Dubai'deki çocuğun global hazırlık seviyesini ölç</p>
-          <p className="text-sm text-gray-600">Hangi müfredatta olursa olsun, uluslararası standartla kıyaslayan bağımsız bir değerlendirme — ücretsiz.</p>
+          <p className="font-semibold text-gray-900 mb-1">Dubai&apos;deki çocuğunuz için ücretsiz test</p>
+          <p className="text-sm text-gray-600">Hangi müfredatta okursa okusun, dört alanda tahminî puanlar ve çalışılacak konular.</p>
         </div>
         <Link href="https://eduentry.ai/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
           Ücretsiz değerlendir
@@ -3451,7 +3451,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
           <p className="font-semibold text-gray-900 mb-1">Sınıf notu değil, standart ölçüm</p>
-          <p className="text-sm text-gray-600">Çocuğunuzun gerçek akademik seviyesini uluslararası standarda göre ölçen ücretsiz adaptif değerlendirme — 6–17 yaş.</p>
+          <p className="text-sm text-gray-600">Dört alanda tahminî puanlar veren ücretsiz uyarlanabilir test — 6–17 yaş.</p>
         </div>
         <Link href="https://eduentry.ai/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
           Seviye testi başlat
@@ -3476,7 +3476,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Eduentry, 6-17 yaş arası çocuklar için tamamen ücretsiz bir uyarlanabilir değerlendirme sunar. Dört alan ölçülür:
         </p>
         <ul className="space-y-4 mb-6">
-          <Bullet><strong>Matematik:</strong> Aritmetik, cebir, geometri ve veri işleme — PISA sayısal akıl yürütme standartlarına göre kalibre edilmiş.</Bullet>
+          <Bullet><strong>Matematik:</strong> Aritmetik, cebir, geometri ve veri işleme — on zorluk düzeyinde sorular.</Bullet>
           <Bullet><strong>İngilizce:</strong> Okuma anlama, dil bilgisi, kelime bilgisi — İngiltere Ulusal Müfredatı KS1-KS4 ve Cambridge IGCSE'ye hizalanmış.</Bullet>
           <Bullet><strong>Sözel Akıl Yürütme:</strong> Analojiler, kelime ilişkileri, sınıflandırma ve mantık — 11+ ve CAT4 gibi sınavlarda ölçülen beceriler.</Bullet>
           <Bullet><strong>Sayısal Akıl Yürütme:</strong> Örüntü tanıma, matrisler, uzamsal düşünme — dilden bağımsız problem çözme kapasitesi.</Bullet>
@@ -3489,11 +3489,11 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Sonuçlar Nasıl Yorumlanır?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry puanı, 100 ortalama ve 15 standart sapmalı bir ölçekte sunulur — CAT4 ile aynı format. Bu ne anlama gelir?
+          Eduentry puanı, ortalaması 100 ve standart sapması 15 olan bir ölçekte sunulan tahminî bir puandır. Bu ne anlama gelir?
         </p>
         <ul className="space-y-4 mb-6">
-          <Bullet><strong>85-115 arası puan:</strong> Uluslararası ortalama bandı (yaklaşık %68'lik çocuk bu aralıkta yer alır).</Bullet>
-          <Bullet><strong>115 ve üzeri:</strong> Uluslararası ortalamanın bir standart sapma üzerinde — yaklaşık ilk %16.</Bullet>
+          <Bullet><strong>85-115 arası puan:</strong> Ölçeğin orta bandı (yaklaşık %68'lik çocuk bu aralıkta yer alır).</Bullet>
+          <Bullet><strong>115 ve üzeri:</strong> Ortalamanın bir standart sapma üzerinde — yaklaşık ilk %16.</Bullet>
           <Bullet><strong>130 ve üzeri:</strong> İki standart sapma üzerinde — yaklaşık ilk %2.</Bullet>
           <Bullet><strong>85'in altı:</strong> Ortalamanın bir standart sapma altı — geliştirilmesi gereken alanları belirlemeye odaklanılmalı.</Bullet>
         </ul>
@@ -4318,7 +4318,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun gerçek düzeyini öğrenin — ücretsiz</p>
-            <p className="text-sm text-gray-600">Eduentry'nin uyarlanabilir akademik değerlendirmesi, çocuğunuzun sözel, sayısal ve akıl yürütme becerisini uluslararası akranlarıyla kıyaslar. Bir saatten kısa sürer. Kayıt gerekmez.</p>
+            <p className="text-sm text-gray-600">6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.</p>
           </div>
           <Link href="https://eduentry.com/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Ücretsiz değerlendirmeyi başlat
@@ -4555,7 +4555,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun ücretsiz değerlendirmesini başlatın</p>
-            <p className="text-sm text-gray-600">Eduentry'nin uyarlanabilir değerlendirmesi sözel akıl yürütme, sayısal beceri ve problem çözme performansını uluslararası akranlarıyla karşılaştırıyor. Hangi kariyer yollarının çocuğunuzun doğal güçleriyle örtüştüğünü ve şu an nerede durduğunu somut verilerle görün. Bir saatten kısa, kayıt gerekmez.</p>
+            <p className="text-sm text-gray-600">6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.</p>
           </div>
           <Link href="/#academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Çocuğunuzun ücretsiz değerlendirmesini başlatın
@@ -4785,13 +4785,13 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>1. Sözel Akıl Yürütme:</strong> Kelimelerle düşünebilme, okuduğunu anlama, mantıksal çıkarım yapma ve dili etkili kullanma becerisi.</Bullet>
           <Bullet><strong>2. Sözel Olmayan Akıl Yürütme:</strong> Şekiller, grafikler ve görsel örüntüler üzerinden mantık yürütme. Bu alan, geleceğin yazılım, mühendislik, tasarım ve yapay zeka alanlarındaki başarının en büyük habercisidir.</Bullet>
           <Bullet><strong>3. Matematiksel Beceri:</strong> Sayısal mantık kurma ve analitik problemleri çözme hızı.</Bullet>
-          <Bullet><strong>4. İngilizce Dil Yetkinliği:</strong> Çocuğun dil becerilerinin uluslararası standartlardaki tam karşılığı.</Bullet>
+          <Bullet><strong>4. İngilizce Dil Yetkinliği:</strong> Okuma, dil bilgisi ve kelime bilgisi.</Bullet>
         </ul>
 
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun bilişsel profilini görün — ücretsiz</p>
-            <p className="text-sm text-gray-600">6–17 yaş için adaptif değerlendirme. Sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve İngilizce uluslararası kıyaslamalı olarak ölçülür — kayıt gerekmez.</p>
+            <p className="text-sm text-gray-600">6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.</p>
           </div>
           <Link href="/tr#akademik" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Ücretsiz değerlendirmeyi başlat
@@ -4837,7 +4837,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         Ücretsiz akademik test arayışındaki pek çok ebeveyn, çocuğunun karne notlarından yola çıkıyor — ama notlar size yalnızca geçmişi gösterir, geleceği değil. Matematik 70, Türkçe 85: bu rakamlar öğretmenin beklentisine, sınıfın genel düzeyine ve o gün çocuğunuzun nasıl hissettiğine göre değişir. Çocuğunuzun gerçekten nerede durduğunu anlamak için standart ve bilimsel bir ölçüte ihtiyacınız var.
       </p>
       <p className="text-gray-700 leading-relaxed">
-        Ücretsiz akademik testimiz sözel akıl yürütme, sayısal muhakeme ve görsel-uzamsal düşünme alanlarını bağımsız olarak ölçer; sonuçları uluslararası yaş normlarıyla kıyaslar ve bir saat içinde kişisel bir gelişim raporu sunar. Bu rapor size çocuğunuzun güçlü yönlerini, gelişim alanlarını ve dünya genelindeki akranlarıyla nasıl kıyaslandığını net biçimde gösterir.
+        Ücretsiz akademik testimiz sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve Türkçe alanlarında tahminî puanlar verir ve üzerinde çalışılacak konuları gösterir. Bu rapor size çocuğunuzun güçlü yönlerini, ve üzerinde çalışılabilecek alanlarını net biçimde gösterir.
       </p>
 
       <section>
@@ -4904,39 +4904,21 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <ul className="space-y-3 mb-6">
           <Bullet>Çocuğunuz doğru yanıtladıkça sorular zorlaşır</Bullet>
           <Bullet>Yanıt veremediğinde sistem kolaylaşır ve yeniden kalibre edilir</Bullet>
-          <Bullet>25–35 soruda klasik 80 soruluk bir testin güvenilirliğine ulaşılır</Bullet>
+          <Bullet>Dört alanın her birinde 15, toplam 60 soru vardır</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed mb-6">
-          Bu metodoloji, İngiltere&apos;deki bağımsız okulların %70&apos;inden fazlasının kullandığı{' '}
-          <Link href="/blog/uae-cat4-test-guide" className="text-indigo-600 hover:underline">CAT4</Link> ve Kuzey Amerika&apos;nın en yaygın adaptif değerlendirmesi{' '}
-          <Link href="/blog/nwea-map-scores-explained" className="text-indigo-600 hover:underline">NWEA MAP</Link> ile aynı bilimsel temele dayanmaktadır.
+          Başka testler de her biri kendi yöntemiyle öğrenciye uyum sağlar; örneğin{" "}<Link href="/blog/uae-cat4-test-guide" className="text-indigo-600 hover:underline">CAT4</Link> ve{" "}<Link href="/blog/nwea-map-scores-explained" className="text-indigo-600 hover:underline">NWEA MAP</Link>.
         </p>
 
         <h3 className="text-lg font-semibold text-gray-900 mb-3">Madde Tepki Teorisi (IRT)</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Her soru <strong>IRT (Madde Tepki Teorisi)</strong> ile kalibre edilmiştir. Bu, her sorunun üç parametresinin istatistiksel olarak bilindiği anlamına gelir: güçlük (b), ayırt edicilik (a) ve şans parametresi (c). Bu üç parametre birlikte değerlendirildiğinde ham puan yerine <strong>yetenek tahmini (theta — θ)</strong> güvenilirlik aralığıyla birlikte hesaplanır — dijital SAT ve GRE&apos;de kullanılan yöntemin aynısı.
+          Test, eğitim ölçümünde yaygın kullanılan <strong>Madde Tepki Teorisi’ni (IRT)</strong> kullanır. Yalnızca doğru sayısına değil, soruların zorluğuna da bakarak bir <strong>yetenek tahmini</strong> üretir. Soruların zorluğunu on düzeye göre biz belirliyoruz; bu değerler büyük bir öğrenci grubunun sonuçlarıyla sınanmamıştır.
         </p>
 
-        <h3 className="text-lg font-semibold text-gray-900 mb-3">Uluslararası Normlarla Kıyaslama</h3>
+        <h3 className="text-lg font-semibold text-gray-900 mb-3">Yüzdelik Dilim Ne Anlama Gelir?</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Yetenek tahmini tek başına anlamsızdır. Sonuçlar uluslararası standart testlerle uyumlu normlarla kıyaslanarak <strong>yaş grubu yüzdelik dilimine</strong> dönüştürülür:
+          Tahmin, ortalaması 100 olan bir puan olarak gösterilir; <strong>yüzdelik dilim</strong> ise standart çan eğrisinden okunur. Gerçek öğrenciler arasında bir sıralama değildir ve CAT4, NWEA MAP, CogAT ya da PISA sonucuna çevrilemez.
         </p>
-        <div className="overflow-x-auto mb-6">
-          <table className="w-full text-sm border-collapse">
-            <thead>
-              <tr className="bg-gray-50">
-                <th className="text-left p-3 border border-gray-200 font-semibold">Referans Test</th>
-                <th className="text-left p-3 border border-gray-200 font-semibold">Ölçüm Alanı</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td className="p-3 border border-gray-200">CAT4 (GL Assessment)</td><td className="p-3 border border-gray-200">Bilişsel yetenekler</td></tr>
-              <tr><td className="p-3 border border-gray-200">NWEA MAP</td><td className="p-3 border border-gray-200">Okuma &amp; Matematik</td></tr>
-              <tr><td className="p-3 border border-gray-200">PISA</td><td className="p-3 border border-gray-200">Okuryazarlık &amp; Sayısal muhakeme</td></tr>
-              <tr><td className="p-3 border border-gray-200">Cogat</td><td className="p-3 border border-gray-200">Sözel, sayısal, görsel akıl yürütme</td></tr>
-            </tbody>
-          </table>
-        </div>
         <p className="text-gray-700 leading-relaxed">
           <Link href="/tr/blog/pisa-2025-turkiye-sonuclari-kacinci-sirada" className="text-indigo-600 hover:underline">PISA 2025 sonuçları</Link> ülkelerin ortalamasını gösterir, tek tek çocukları değil. Çocuğunuzun akıl yürütme becerisini görmek için bireysel ve standart bir teste ihtiyaç vardır.
         </p>
@@ -5005,7 +4987,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </Check>
         </ul>
         <p className="text-gray-700 leading-relaxed">
-          Çocuğunuzun güçlü ve zayıf yönlerini bulmak için bir uzmana ya da pahalı bir teste ihtiyacınız yok. bir saat içinde, ücretsiz, bilimsel temelli ve uluslararası normlarla kıyaslanmış bir rapor sizi çok daha bilinçli kararlar almaya hazırlar. Güçlü alanı besleyin, gelişime açık alanı hedefli destekleyin ve her adımı veriye dayandırın.
+          Çocuğunuzun güçlü ve zayıf yönlerini bulmak için bir uzmana ya da pahalı bir teste ihtiyacınız yok. bir saat içinde, ücretsiz bir testle güçlü alanları ve çalışılacak konuları görmeye başlayabilirsiniz. Güçlü alanı besleyin, gelişime açık alanı hedefli destekleyin ve her adımı veriye dayandırın.
         </p>
       </section>
 
@@ -5116,7 +5098,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           </Check>
         </ul>
         <Callout>
-          <strong>Bir saatten kısa süren ücretsiz adaptif değerlendirmeyle başlayın</strong> — uluslararası normlara göre kalibre edilmiş dört alanlı bilişsel profil üretir. Herhangi bir hazırlık gerekmez. Rapor, sözel muhakeme, sayısal muhakeme, görsel-uzamsal muhakeme ve işlem hızını bağımsız olarak gösterir — çocuğunuzun nerede durduğunun tam resmini, yalnızca öğretilenlerini değil.
+          <strong>Bir saatten kısa süren ücretsiz adaptif değerlendirmeyle başlayın</strong> — dört alanda tahminî puanlar verir. Herhangi bir hazırlık gerekmez. Rapor; sözel ve sözel olmayan akıl yürütme, matematik ve Türkçeyi ayrı ayrı gösterir. Öğrenme güçlüğü tanısı koymaz.
         </Callout>
       </section>
 
@@ -5189,7 +5171,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj Hazırlık Değerlendirmesi Neyi Ölçüyor?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry staj hazırlık değerlendirmesi, NWEA MAP ve dijital SAT&apos;ın arkasındaki metodolojinin aynısı olan Bilgisayar Uyarlamalı Test (CAT) ve Madde Tepki Teorisi&apos;ni (IRT) kullanmaktadır. Her soru önceki cevabınıza göre gerçek zamanlı olarak seçilir; bu sayede sistem sabit bir zorluk eğrisi yerine gerçek yetenek düzeyinize kalibre olur. Sonuç, geleneksel bir testten daha hızlı, daha doğru ve şansa daha az açık bir ölçümdür.
+          Eduentry staj hazırlık değerlendirmesi, Bilgisayar Uyarlamalı Test (CAT) ve eğitim ölçümünde yaygın kullanılan Madde Tepki Teorisi&apos;ni (IRT) kullanır. Her soru önceki cevabınıza göre gerçek zamanlı olarak seçilir; bu sayede sistem sabit bir zorluk eğrisi yerine gerçek yetenek düzeyinize kalibre olur. Sonuç, geleneksel bir testten daha hızlı, daha doğru ve şansa daha az açık bir ölçümdür.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Çıktı, başvurularınıza ekleyebileceğiniz, LinkedIn&apos;de paylaşabileceğiniz ve güçlü yönlerinizle örtüşen işverenleri hedeflemek için kullanabileceğiniz bir sektör uyum yetenek raporu — dört mesleki alanda yüzdelik dilim bazlı bir profildir.
@@ -5283,7 +5265,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <strong>Staj veya iş deneyimi (14 yaş ve üstü):</strong> 47 boylamsal çalışmayı kapsayan OECD araştırması, 16 yaşına kadar yapılandırılmış iş deneyimi olan öğrencilerin yetişkinlikte yüzde 5–10 daha fazla kazandığını ve ölçülebilir biçimde daha iyi istihdam sonuçlarına sahip olduğunu göstermektedir. Yaz için daha da önemlisi: okul öğretemeyeceği yürütme işlevi, belirsizlik toleransı ve profesyonel iletişim becerilerini geliştirir. <Link href="/tr/blog/ogrenciyken-staj-bulmanin-yeni-nesil-yolu" className="text-indigo-600 hover:underline">Eduentry&apos;nin staj hazırlık değerlendirmesi</Link> bir staja bağlanmadan önce hangi sektörün çocuğunuzun bilişsel profiline uyduğunu belirler.
           </Bullet>
           <Bullet>
-            <strong>Bilişsel temel değerlendirmesi:</strong> Yaz dershanelerine yatırım yapmadan önce alan düzeyinde bir profil edinin. Bir saatten kısa, ücretsiz, uluslararası kıyaslamalı sözel/sayısal/uzamsal yüzdelik puanlar üretir. Hangi alanda boşluk olduğunu ve hangisinin zaten güçlü olduğunu tam olarak belirler — böylece yaz desteği hedefli olur, dağınık değil.
+            <strong>Bilişsel temel değerlendirmesi:</strong> Yaz dershanelerine yatırım yapmadan önce alan düzeyinde bir profil edinin. Ücretsizdir, yaklaşık 30–45 dakika sürer ve dört alanda tahminî puanlar verir. Hangi alanda çalışmak gerektiğini, hangisinin zaten güçlü olduğunu görmeye yardımcı olur; böylece yaz desteği hedefli olur, dağınık değil.
           </Bullet>
           <Bullet>
             <strong>Matematik/mantık zenginleştirmesi (sayısal alan için):</strong> AMC 8/10 hazırlığı, Singapur matematik çalışma kitapları veya rekabetçi matematik kulüpleri. Tekrarlayan müfredat çalışmasından ayırt edin — amaç örüntü tabanlı akıl yürütme geliştirme, ezberleme değil.
@@ -5490,7 +5472,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Standartlaştırılmış Ölçek</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Neredeyse tüm İngiltere standartlaştırılmış değerlendirmeleri — GL Assessment&apos;ın 11+&apos;ı, CAT4, NFER ve Eduentry dahil — aynı ölçeği kullanır: 100 ortalama ve 15 standart sapma. Bu ölçek Wechsler IQ testleri, Stanford-Binet ve çoğu profesyonel psikometrik değerlendirme tarafından da kullanılır.
+          GL Assessment&apos;ın 11+&apos;ı, CAT4 ve NFER gibi birçok İngiltere standart testi aynı ölçeği kullanır: 100 ortalama ve 15 standart sapma. Eduentry puanlarının ortalaması da 100&apos;dür, ancak bunlar tahminîdir ve bu testlerin puanlarıyla birbirinin yerine geçmez. Bu ölçek Wechsler IQ testleri, Stanford-Binet ve çoğu profesyonel psikometrik değerlendirme tarafından da kullanılır.
         </p>
         <div className="grid sm:grid-cols-3 gap-4 mb-6">
           <div className="bg-indigo-50 rounded-xl p-5 text-center">
@@ -5848,10 +5830,10 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Eduentry Puanları 11+ ile Nasıl İlişkilidir?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry, GL Assessment ile aynı standartlaştırılmış ölçeği (ortalama 100, standart sapma 15) kullanır. 115 Eduentry puanı, çocuğu 84. yüzdeliğe yerleştirir — bu, Londra dışındaki çoğu gramer okulu için rekabetçi giriş aralığına karşılık gelir. 121 Eduentry puanı yaklaşık 92. yüzdeliğe karşılık gelir.
+          Eduentry puanlarının da ortalaması 100, standart sapması 15’tir; ancak bunlar tahminî puanlardır. 115 Eduentry puanı, çocuğun GL Assessment sınavında 115 alacağı anlamına gelmez ve bir okulun giriş eşiğinin üstünde ya da altında diye okunmamalıdır.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Temel uyarı: Eduentry&apos;nin soruları yapay zeka tarafından üretilmiştir ve büyük popülasyonlar üzerinde ampirik olarak normlara sokulmuş değildir. Puan standartlaştırılmış ölçeği yansıtır, kesin bir GL Assessment SAS eşdeğeri değildir. Eduentry puanlarını yönlendirici bir kıyaslama ve ilerleme takip aracı olarak kullanın; 11+ performansının kesin tahmini olarak değil.
+          Temel uyarı: Eduentry&apos;nin soruları yapay zeka tarafından üretilmiştir ve büyük popülasyonlar üzerinde ampirik olarak normlara sokulmuş değildir. Puan, GL Assessment SAS puanının eşdeğeri değildir. Eduentry puanlarını yönlendirici bir kıyaslama ve ilerleme takip aracı olarak kullanın; 11+ performansının kesin tahmini olarak değil.
         </p>
       </section>
 
@@ -6018,7 +6000,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Herhangi bir pratik kitap almadan veya özel ders tutmadan önce ücretsiz bir tanısal değerlendirme yapın. Bu, çocuğunuzun şu anda tam olarak nerede durduğunu söyler — hangi dersler güçlü, hangilerinde boşluklar var ve mevcut standartlaştırılmış yüzdelik konumları nedir.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Eduentry, dört 11+ dersinin tamamını (İngilizce, Matematik, Sözel Akıl Yürütme, Sözel Olmayan Akıl Yürütme) kapsar ve GL Assessment tarafından kullanılan ölçeğin (ortalama 100, SD 15) aynısında standartlaştırılmış bir puan üretir. Her 3–4 ayda bir yeniden test, zaman içindeki gerçek ilerlemeyi takip eder.
+          Eduentry; İngilizce sürümünde İngilizce, matematik, sözel ve sözel olmayan akıl yürütme alanlarının her biri için tahminî bir puan verir. Bu puanlar resmî 11+ puanı değildir. Her 3–4 ayda bir yeniden test, zaman içindeki gerçek ilerlemeyi takip eder.
         </p>
       </section>
     </>
@@ -6158,7 +6140,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <Check><strong>15–18 yaş:</strong> Staj ve iş deneyimi, finansal okuryazarlık derinleştirme, ağ kurma, bağımsız öğrenme projeleri</Check>
         </ul>
         <p className="text-gray-700 leading-relaxed">
-          Çocuğunuzun bugün nerede durduğunu bilmek, bu yolculuğu planlamanın ilk adımıdır. Aşağıdaki ücretsiz değerlendirme, uluslararası kıyaslamalı bir başlangıç noktası sunuyor.
+          Çocuğunuzun bugün nerede durduğunu bilmek, bu yolculuğu planlamanın ilk adımıdır. Aşağıdaki ücretsiz değerlendirme bir başlangıç noktası sunuyor.
         </p>
       </section>
 
@@ -6521,15 +6503,15 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">Eduentry Değerlendirmesinin Psikometrik Temeli</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry, <strong>2 Parametreli Lojistik Madde Tepki Teorisi (2PL IRT)</strong> ve Maksimum A Posteriori (MAP) tahmini kullanır — bu, PISA, GCSE, CAT4 ve dünya genelindeki büyük profesyonel bilişsel değerlendirmelerin çoğunun kullandığı psikometrik çerçevenin aynısıdır. Her soru, kalibre edilmiş zorluk ve ayrım gücü parametrelerine sahiptir; MAP tahmini, her yanıttan sonra yetenek tahminini günceller. Nihai puan, GL Assessment ve çoğu gramer okulu konsorsiyumu tarafından kullanılan standart SAS ölçeğine (ortalama 100, SD 15) yerleştirilir.
+          Eduentry, <strong>2 Parametreli Lojistik Madde Tepki Teorisi (2PL IRT)</strong> ve Maksimum A Posteriori (MAP) tahmini kullanır. Bu, eğitim ölçümünde yaygın kullanılan bir istatistik modelidir. Her sorunun bir zorluk ve bir ayırt edicilik değeri vardır; bu değerleri on zorluk düzeyine göre biz belirliyoruz, büyük bir öğrenci grubunun sonuçlarıyla sınanmamıştır. MAP tahmini, her yanıttan sonra yetenek tahminini günceller. Nihai puan, ortalaması 100 ve standart sapması 15 olan bir ölçekte gösterilir.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Bu, Eduentry üzerinden alınan 115 puanının, GL Assessment üzerinden alınan 115 puanıyla doğrudan karşılaştırılabildiği anlamına gelir — bir yaklaşım değil, aynı ölçekte matematiksel olarak eşdeğer bir ölçüm. Herhangi bir resmi hazırlık başlamadan önce çocuğunuzun gramer okulu eşiğine göre tam olarak nerede durduğunu söyler.
+          Yani Eduentry puanı bir tahmindir. 115 puan, GL Assessment’tan alınan 115 ile aynı şey değildir ve çocuğun sınavı geçip geçmeyeceğini söylemez. Hazırlık başlamadan önce hangi derslerin güçlü olduğunu, hangilerinin çalışma gerektirdiğini görmeye yardımcı olur.
         </p>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun gerçek 11+ düzeyini ücretsiz öğrenin</p>
+          <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun dört alandaki durumunu görün</p>
           <p className="text-sm text-gray-600">6-17 yaş arası çocuklar için uyarlanabilir akademik değerlendirme. 11+&apos;da test edilen dört alanda — İngilizce, Matematik, Sözel ve Sözel Olmayan Akıl Yürütme — standart puan alın.</p>
         </div>
         <Link href="/tr" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
@@ -6779,7 +6761,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           Herhangi bir hazırlık materyali satın almadan önce çocuğunuzun mevcut durumunu anlamak için ücretsiz standartlaştırılmış değerlendirme yapın. Bu iki amaca hizmet eder: çocuğunuzun hedef eşikten ne kadar uzakta olduğunu söyler ve hangi spesifik alanlara en çok odaklanılması gerektiğini belirler.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry sözel akıl yürütme, sözel olmayan akıl yürütme, İngilizce ve matematik — CogAT ve NWEA MAP tarafından test edilen alanların aynıları — ile ortalama 100, SS 15 ölçeğinde standartlaştırılmış puan üretir; bu ölçek ABD üstün zekâ değerlendirmelerinin büyük bölümü tarafından kullanılıyor.
+          Eduentry; sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve Türkçe alanlarında tahminî puanlar verir. Bu puanlar CogAT ya da NWEA MAP sonucu yerine geçmez.
         </p>
         <Callout color="emerald">
           <strong className="text-emerald-900">Pratik kural:</strong> Tanı testinde %90 ve üzerinde olan bir çocuk 6 aylık hedefli hazırlıkla makul biçimde %95 ve üzerini hedefleyebilir. %70. yüzdelikte olan ve en rekabetçi programların gerektirdiği %99 ve üzerini hedefleyen bir çocuğun bu farkı yalnızca hazırlıkla kapatması olası değildir.
@@ -6873,7 +6855,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <Check><strong>Akademik tabanı bağımsız değerlendirin.</strong> BİLSEM 2. aşama grup testleri akademik yeteneği de içerir. Çocuğunuzun yaş normuna göre hangi akademik konumda olduğunu önceden anlamak odaklanılacak alanları belirler.</Check>
         </ul>
         <Callout>
-          <strong className="text-indigo-900">Pratik başlangıç noktası:</strong> Çocuğunuzun akademik tabanını BİLSEM başvurusundan önce ölçmek istiyorsanız, Eduentry&apos;nin uyarlanabilir akademik değerlendirmesi sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve İngilizce alanlarında yaş normuna göre uluslararası kıyaslamalı standartlaştırılmış puan üretir.
+          <strong className="text-indigo-900">Pratik başlangıç noktası:</strong> Çocuğunuzun akademik tabanını BİLSEM başvurusundan önce ölçmek istiyorsanız, Eduentry&apos;nin uyarlanabilir akademik değerlendirmesi sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve Türkçe alanlarında tahminî puanlar verir. BİLSEM sınavının yerine geçmez ve sonucunu tahmin etmez.
         </Callout>
       </section>
 
@@ -7415,7 +7397,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Dubai&apos;deki Lise Öğrencisinin Akademik Seviyesini Ölçmek</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Dubai&apos;de okul notu, müfredattan müfredata ve okuldan okula önemli ölçüde farklılaşabilir. Bir öğrencinin GCSE veya IB sürecine ne kadar hazır olduğunu, uluslararası standartlarla kıyaslamalı olarak ölçmek için okul notu dışında bağımsız bir referans noktası faydalıdır.
+          Dubai&apos;de okul notu, müfredattan müfredata ve okuldan okula önemli ölçüde farklılaşabilir. Bir öğrencinin GCSE veya IB sürecine ne kadar hazır olduğunu anlamak için okul notu dışında bağımsız bir test de faydalı olabilir.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Sözel akıl yürütme, sayısal akıl yürütme ve görsel-uzamsal beceri alanlarındaki adaptif değerlendirmeler bu boşluğu doldurabilir: okul müfredatından bağımsız olarak bilişsel potansiyeli ölçer ve öğrencinin dünya genelindeki konumunu gösterir.
@@ -7536,10 +7518,10 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Çocuğunuzun MAP Düzeyini Ücretsiz Nasıl Anlarsınız?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Çocuğunuzun okulu MAP uygulamıyorsa veya siz bağımsız bir karşılaştırma noktasına ihtiyaç duyuyorsanız, aynı IRT metodolojisini kullanan bir adaptif değerlendirme iyi bir alternatiftir.
+          Çocuğunuzun okulu MAP uygulamıyorsa veya siz evde bir ön fikir edinmek istiyorsanız, uyarlanabilir bir deneme testi yardımcı olabilir; MAP sonucunun yerine geçmez.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry&apos;nin ücretsiz değerlendirmesi; sözel akıl yürütme, sayısal akıl yürütme, matematik ve İngilizce alanlarını MAP ile aynı adaptif test (CAT) ve IRT çerçevesinde ölçer. Sonuçlar PISA, CAT4 ve NWEA MAP ölçekleriyle uyumlu uluslararası normlara göre yüzdelik dilimlere dönüştürülür. 6–17 yaş için uygundur, kayıt gerekmez ve bir saatten kısa sürer.
+          Eduentry&apos;nin ücretsiz değerlendirmesi; sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve Türkçe alanlarında uyarlanabilir sorular sorar. Sonuçlar tahminî puanlardır; RIT, CAT4 ya da PISA puanına çevrilemez. 6–17 yaş için uygundur, kayıt gerekmez ve bir saatten kısa sürer.
         </p>
       </section>
 
@@ -8061,7 +8043,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <p className="font-bold text-white text-lg mb-1">Çocuğunuz ulusal kıyaslamada nerede duruyor?</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
             Ücretsiz uyarlanabilir değerlendirmemiz Matematik, İngilizce, Sözel ve Sözel Olmayan
-            Muhakeme&apos;yi kapsar. 30–45 dakika. Anında uluslararası yüzdelik dilim. Hesap gerekmez.
+            Muhakeme&apos;yi kapsar. 30–45 dakika. Tahminî puanlar hemen gösterilir. Hesap gerekmez.
           </p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="grade_level_tr_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
@@ -8133,7 +8115,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Sık Sorulan Sorular</h2>
         <div className="space-y-4">
           {[
-            ['Çocuğumun sınıf düzeyinde olup olmadığını nasıl öğrenirim?', 'En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir. Okulunuz NWEA MAP kullanıyorsa Aile Raporu\'nu isteyin. Bağımsız kontrol için Eduentry\'nin ücretsiz değerlendirmesi anlık uluslararası yüzdelik dilim sağlar.'],
+            ['Çocuğumun sınıf düzeyinde olup olmadığını nasıl öğrenirim?', 'En doğrudan yöntem standartlaştırılmış uyarlanabilir bir değerlendirmedir. Okulunuz NWEA MAP kullanıyorsa Aile Raporu\'nu isteyin. Bağımsız kontrol için Eduentry\'nin ücretsiz değerlendirmesi dört alanda tahminî puan verir.'],
             ['MAP RIT puanı ve sınıf düzeyi nasıl ilişkilidir?', `Sınıf düzeyi = ulusal 25.–75. yüzdelik dilim arasında puan. 3. sınıfta güz döneminde bu aralık Matematikte RIT ${mathRit(3, 25)}–${mathRit(3, 75)}. 25. yüzdelik dilimin altı genellikle müdahaleyi tetikler.`],
             ['Okul notları güvenilir bir kıyaslama mıdır?', 'Hayır. Okul notları okul içi standartları yansıtır, ulusal normları değil. Çocuğunuz A alırken ulusal 40. yüzdelik dilimde olabilir — veya tam tersi.'],
           ].map(([q, a]) => (
@@ -8238,10 +8220,9 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5 my-8">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">Çocuğunuz küresel ölçekte nerede duruyor?</p>
+          <p className="font-bold text-white text-lg mb-1">Çocuğunuzun dört alandaki durumunu görün</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
-            Ücretsiz değerlendirmemiz PISA, İngiltere Ulusal Müfredatı ve IB standartlarına göre
-            kalibre edilmiştir. 30–45 dakika. Hesap gerekmez.
+            6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.
           </p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="map_global_tr_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
@@ -8266,10 +8247,8 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">ABD Dışındaki Türk Aileler İçin Ne Anlama Gelir?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
           İngiltere, Almanya veya başka ülkelerdeki Türk göçmen aileler için MAP muhtemelen
-          doğrudan geçerli değildir. Bu aileler için daha doğrudan uluslararası kıyaslama,
-          PISA ve İngiltere Ulusal Müfredatı standartlarına göre kalibre edilmiş değerlendirmeler
-          sunar. Çocuğun İngilizce okuma, matematiksel muhakeme ve sözel/sözel olmayan akıl
-          yürütme becerilerini küresel normlarla karşılaştırmak bu bağlamda çok daha anlamlıdır.
+          doğrudan geçerli değildir. Bu aileler için çocuğun okulunun kullandığı test ve
+          bulundukları ülkenin müfredatı daha uygun bir ölçüttür.
         </p>
       </section>
 
@@ -8542,7 +8521,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <p className="font-bold text-white text-lg mb-1">Çocuğunuzun sözel ve sözel olmayan muhakeme profilini ücretsiz görün</p>
           <p className="text-indigo-100 text-sm leading-relaxed">
             Dört alan birden: Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme. 6–17 yaş.
-            Ayrı ayrı puanlar ve uluslararası yüzdelik dilim.
+            Her alan için ayrı tahminî puan.
           </p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="verbal_nonverbal_tr_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
@@ -9423,7 +9402,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <div className="my-8 bg-indigo-50 rounded-xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <p className="font-semibold text-gray-900">Çocuğunuz IB için akademik olarak nerede duruyor?</p>
-          <p className="text-sm text-gray-600 mt-1">IB Diploma, matematik, sözel akıl yürütme ve fen bilimlerinde güçlü bir temel gerektirir. Ücretsiz değerlendirmemiz çocuğunuzun uluslararası kıyaslamalı yüzdelik dilimini yaklaşık 1 saatte belirler. Hesap gerekmez.</p>
+          <p className="text-sm text-gray-600 mt-1">IB Diploma, matematik, sözel akıl yürütme ve fen bilimlerinde güçlü bir temel gerektirir. Ücretsiz değerlendirmemiz yaklaşık 30–45 dakikada dört alanda tahminî puan verir; IB sonucunu tahmin etmez. Hesap gerekmez.</p>
         </div>
         <CtaLink href="/tr/akademik-degerlendirme" label="ib_diploma_tr_mid_cta" className="shrink-0 bg-indigo-600 text-white font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap text-center">
           Ücretsiz değerlendirmeyi başlat →
@@ -9512,7 +9491,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         </p>
 
         <Callout color="emerald">
-          <strong>Pratik öneri:</strong> IB başvuru kararı vermeden önce çocuğunuzun uluslararası kıyaslamalı akademik profilini objektif biçimde görün. Sezgiyle değil, somut bir temelle başvurmanız hem okul seçimini hem de IB&apos;ye hazırlık sürecini çok daha verimli kılar.
+          <strong>Pratik öneri:</strong> IB başvuru kararı vermeden önce çocuğunuzun güçlü yanlarını ve çalışması gereken konuları görün. Sezgiyle değil, somut bir temelle başvurmanız hem okul seçimini hem de IB&apos;ye hazırlık sürecini çok daha verimli kılar.
         </Callout>
       </section>
     </>
@@ -9659,7 +9638,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           <li>Nasıl çalışılacağını bilmeme (strateji eksikliği, bilgi eksikliği değil).</li>
         </ul>
         <Callout color="indigo">
-          <strong>Alan seçimi öncesi en önemli adım:</strong> Çocuğunuzun sözel ve sayısal muhakeme profilini somut biçimde görmek. &ldquo;Matematiği seviyor&rdquo; veya &ldquo;Türkçe'si güçlü&rdquo; gibi gözlem temelli izlenimler alan seçimini karşılayabilecek kadar güvenilir değildir; uluslararası normlara göre ölçülmüş bir profil çok daha sağlam bir karar zemini sağlar.
+          <strong>Alan seçimi öncesi en önemli adım:</strong> Çocuğunuzun sözel ve sayısal muhakeme profilini somut biçimde görmek. &ldquo;Matematiği seviyor&rdquo; veya &ldquo;Türkçe'si güçlü&rdquo; gibi gözlem temelli izlenimler alan seçimini karşılayabilecek kadar güvenilir değildir; okul notları, öğretmen görüşü ve bir değerlendirme birlikte daha sağlam bir zemin sağlar.
         </Callout>
       </section>
 
@@ -9742,7 +9721,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           7 ile 14 yaş arasındaki pencere hem bilişsel esnekliğin en yüksek olduğu, hem de kimlik ve özgüvenin şekillendiği dönemdir. Bu dönemde doğru bilgi sahibi olan ebeveyn, çocuğuna en değerli katkıyı yapıyor demektir.
         </p>
         <Callout color="emerald">
-          <strong>Pratik öneri:</strong> Çocuğunuzun yaşına uygun adaptif bir değerlendirme, sözel, sayısal ve akıl yürütme becerilerini ayrı ayrı ve uluslararası normlara göre ölçer. Profili görmek için hesap açmak gerekmez; yaklaşık 1 saat içinde tamamlanır.
+          <strong>Pratik öneri:</strong> Çocuğunuzun yaşına uygun adaptif bir değerlendirme, sözel, sayısal ve akıl yürütme becerilerini ayrı ayrı gösterir. Profili görmek için hesap açmak gerekmez; yaklaşık 1 saat içinde tamamlanır.
         </Callout>
       </section>
     </>
@@ -9760,7 +9739,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
           GL Assessment, her çocuğun ham CAT4 sonuçlarını, aynı ay doğanlardan oluşan büyük bir standartlaştırma örneğiyle karşılaştırarak Standart Yaş Puanına dönüştürür. Bu işlem yaş etkisini ortadan kaldırır: Eylül doğumlu bir çocuk, aynı okul yılındaki Temmuz doğumlu bir çocuğa karşı avantajlı değildir, çünkü her ikisi de yaş akranlarıyla karşılaştırılır.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          SAS ölçeği <strong>100 ortalama</strong> ve <strong>15 standart sapma</strong> ile kurulmuştur; bu, WISC-V IQ puanları ve Eduentry&apos;nin adaptif akademik değerlendirmesiyle aynı ölçektir. Bu sayede farklı araçlardan elde edilen sonuçlar tek bir profil içinde doğrudan karşılaştırılabilir.
+          SAS ölçeği <strong>100 ortalama</strong> ve <strong>15 standart sapma</strong> ile kurulmuştur; WISC-V IQ puanlarının ortalaması ve standart sapması da aynıdır. Bu sayede farklı araçlardan elde edilen sonuçlar tek bir profil içinde doğrudan karşılaştırılabilir.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Dört pilin her biri (Sözel, Sayısal, Sözel Olmayan, Uzamsal) kendi SAS&apos;ını üretir ve dört bireysel puandan genel bir ortalama SAS hesaplanır. Okul raporu tüm beş puanı gösterir. Piller arası profil, çoğunlukla tek ortalama puandan daha açıklayıcıdır.
@@ -9852,9 +9831,9 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Çocuğunuz CAT4 ile aynı ölçekte nasıl bir konumda?</p>
+          <p className="font-semibold text-gray-900 mb-1">Çocuğunuzun dört alandaki durumunu görün</p>
           <p className="text-sm text-gray-600 leading-relaxed">
-            Eduentry&apos;nin ücretsiz adaptif değerlendirmesi CAT4 ile aynı ortalama 100, SD 15 ölçeğini kullanır; Sözel Akıl Yürütme, Sayısal Akıl Yürütme ve Soyut Akıl Yürütme alanlarını kapsar. Kayıt gerekmez, bir saatten az sürer.
+            6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.
           </p>
         </div>
         <Link

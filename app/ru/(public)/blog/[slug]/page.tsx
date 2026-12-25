@@ -180,7 +180,7 @@ export default async function RUBlogPostPage({ params }: { params: Promise<{ slu
         <div className="space-y-4">
           {[
             { href: 'https://eduentry.ai/ru', title: 'Оценка готовности к стажировке', desc: 'Бесплатная адаптивная оценка из 34 вопросов для старшеклассников от 14 лет. Персонализированный отчёт и карьерные инсайты ИИ.' },
-            { href: '/ru/metodologiya', title: 'Наша методология оценивания', desc: 'Адаптивное IRT-оценивание по той же шкале со средним 100, что и CAT4.' },
+            { href: '/ru/metodologiya', title: 'Наша методология оценивания', desc: 'Как работают адаптивные вопросы и баллы и чего баллы не показывают.' },
             { href: '/ru', title: 'Академическая оценка', desc: 'От математики до английского, от вербального до невербального мышления — бесплатная адаптивная оценка для детей 6–17 лет.' },
           ].map((link) => (
             <a key={link.href} href={link.href} className="flex items-start gap-3 group">

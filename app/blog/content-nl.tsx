@@ -434,7 +434,7 @@ export const NL_CONTENT: Record<string, React.ReactNode> = {
           Where costs do arise is in assessment. A private psychodiagnostisch onderzoek (WISC-V NL) for gifted identification typically costs €600–€1,200 in the Netherlands. School-arranged assessments are free but can have waiting times of 6–18 months depending on the municipality. If you want to establish your child's cognitive profile quickly — whether for school discussions, Leonardoschool entry, or your own planning — a private assessment is the fastest route, not necessarily the cheapest.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          An alternative starting point is a benchmarked online assessment. Eduentry's free adaptive test gives children aged 6–17 a standardised score on the same mean-100, SD-15 scale used in formal assessments — a useful first data point before committing to a formal psychodiagnostisch onderzoek.
+          An alternative starting point is a benchmarked online assessment. Eduentry gives children aged 6–17 an estimated score in four subjects. It is not a substitute for a formal psychodiagnostisch onderzoek.
         </p>
       </section>
     </>

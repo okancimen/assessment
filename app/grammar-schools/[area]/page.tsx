@@ -137,10 +137,10 @@ export default async function GrammarAreaPage({ params }: { params: Promise<{ ar
         {/* Inline benchmark CTA */}
         <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-12">
           <div className="flex-1">
-            <p className="font-semibold text-gray-900 mb-1">Is your child on track for SAS {area.targetSAS}?</p>
+            <p className="font-semibold text-gray-900 mb-1">Preparing for SAS {area.targetSAS}?</p>
             <p className="text-sm text-gray-600 leading-relaxed">
-              Eduentry uses the same standardised scale as {area.examBoard.split('(')[0].trim()} — mean 100, SD 15.
-              Free adaptive assessment gives a score and percentile in about 30–45 minutes. No account needed.
+              See how your child is doing in English, maths and reasoning before the real test.
+              Free adaptive assessment gives an estimated score and percentile in about 30–45 minutes. No account needed.
             </p>
           </div>
           <Link
@@ -205,8 +205,8 @@ export default async function GrammarAreaPage({ params }: { params: Promise<{ ar
         <section className="mb-12 bg-gray-50 rounded-2xl p-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How to benchmark your child now</h2>
           <p className="text-gray-600 mb-4">
-            Eduentry uses the same standardised scale as {area.examBoard.split('(')[0].trim()} — mean 100, standard deviation 15.
-            A score of {area.targetSAS.split('–')[0]} on Eduentry corresponds to the competitive entry range for grammar schools in {area.name}.
+            Eduentry gives an estimated score for each subject, on a scale with an average of 100. It is not
+            interchangeable with an official 11+ score and does not predict the result.
           </p>
           <p className="text-gray-600 mb-6">
             Take a free assessment today to see where your child currently stands, which subjects need the most work,

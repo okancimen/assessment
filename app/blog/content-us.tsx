@@ -292,8 +292,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">See how your child compares to NWEA norms — free 45-min assessment</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry uses the same adaptive IRT technology as MAP Growth, benchmarked against international peers across English, Mathematics, Verbal and Non-Verbal Reasoning. No registration required. Instant results.</p>
+          <p className="font-bold text-white text-lg mb-1">See how your child is doing in four subjects</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="map_post_assessment_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -396,8 +396,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 mt-6">
           <div className="flex-1">
-            <p className="font-semibold text-gray-900 mb-1">MAP tells you where your child sits in the US. How do they rank globally?</p>
-            <p className="text-sm text-gray-600">Eduentry&apos;s free adaptive assessment covers the same verbal, quantitative, and reasoning skills — benchmarked against an international peer group. Under an hour, no registration required.</p>
+            <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
+            <p className="text-sm text-gray-600">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
           </div>
           <CtaLink href="/your-childs-potential" label="content_cta_map_international" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Get the global benchmark
@@ -428,8 +428,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Strong MAP score — but how does it translate internationally?</p>
-          <p className="text-sm text-gray-600">MAP norms are US-only. Eduentry benchmarks the same reasoning skills against top international peers — so you know if your child&apos;s score is competitive beyond the US.</p>
+          <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
+          <p className="text-sm text-gray-600">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <a
           href="/your-childs-potential"
@@ -655,12 +655,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           which specific subjects need the most work.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry covers verbal reasoning, non-verbal reasoning, English, and mathematics —
-          the same domains tested by CogAT and NWEA MAP — and produces a standardised score
-          on the same scale (mean 100, SD 15) used by most US gifted assessments.
-          A child who scores 120 on Eduentry (84th percentile) and needs to reach the
-          95th percentile (SAS ~125) has a measurable gap to close over a realistic
-          6–12 month preparation timeline.
+          Eduentry covers verbal reasoning, non-verbal reasoning, English, and mathematics, and gives an estimated score for each on a scale with an average of 100.
+          These scores are estimates and cannot be read as a CogAT or MAP result. Use them to see which areas to practise over the 6–12 months before testing.
         </p>
         <Callout color="emerald">
           <strong className="text-emerald-900">Rule of thumb:</strong> A child who is already at the
@@ -989,8 +985,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">See how your child compares internationally</p>
-          <p className="text-sm text-gray-600">Eduentry&apos;s adaptive assessment covers verbal, mathematical, and abstract reasoning — the same domains as the CogAT. Standardised score and percentile ranking against an international peer group, free, in under an hour.</p>
+          <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
+          <p className="text-sm text-gray-600">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="content_cta_cogat" className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap">
           Start free assessment
@@ -1281,7 +1277,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           Because MAP adapts to skill level, the closest form of effective practice is also adaptive — a system that gives harder questions when a child succeeds and easier ones when they struggle. Fixed-format worksheets at a set grade level will either be too easy (no challenge, no growth) or too hard (frustration, no learning). The adaptive approach finds and works at the productive zone automatically.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Eduentry&apos;s academic assessment uses the same 2-parameter Item Response Theory model as NWEA MAP — questions adapt in real time to your child&apos;s performance, and the final score is produced on the same standardised scale (mean 100, SD 15). Unlike MAP, which is administered at school on a schedule, you can use Eduentry any time — as a diagnostic before prep starts, and to track progress between school testing windows.
+          Eduentry&apos;s academic assessment also adapts in real time to your child&apos;s answers. It gives an estimated score with an average of 100, which is not a RIT score and cannot be converted to one. Unlike MAP, which is administered at school on a schedule, you can use Eduentry any time to see which subjects need practice.
         </p>
       </section>
 
@@ -1477,8 +1473,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">See how your child measures up on the skills GEP tests</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free assessment covers verbal reasoning, numerical reasoning, and non-verbal (spatial) reasoning — the same three domains as the GEP General Ability Test. Takes 30–45 minutes. No registration needed. Results benchmarked against international norms.</p>
+          <p className="font-bold text-white text-lg mb-1">See how your child is doing in four subjects</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="singapore_gep_mid_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -3165,8 +3161,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">MAP tells you where your child stands in the US — this shows the world</p>
-          <p className="text-sm text-gray-600 leading-relaxed">Eduentry benchmarks the same reasoning skills against an international peer group. Free, under an hour. See where your child stands beyond the US national average.</p>
+          <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
+          <p className="text-sm text-gray-600 leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <Link href="/your-childs-potential" className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap">
           Get international benchmark →
@@ -3540,8 +3536,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">Know exactly where your child stands — not just nationally, but globally</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment benchmarks your child across Math, English, Verbal and Non-Verbal Reasoning against an international peer group. 30–45 minutes. Instant standardised score and percentile. No registration required.</p>
+          <p className="font-bold text-white text-lg mb-1">See how your child is doing in four subjects</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="grade_level_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -3587,7 +3583,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'What is the fastest way to find out if my child is on grade level?',
-              a: "The fastest method is a standardised adaptive assessment. If your child's school administers NWEA MAP, request the most recent score report. If you want an independent check at home, Eduentry offers a free 30–45 minute adaptive assessment covering Math, English, Verbal Reasoning, and Non-Verbal Reasoning — it provides a standardised score and international percentile immediately after completion, with no registration.",
+              a: "The fastest method is a standardised adaptive assessment. If your child's school administers NWEA MAP, request the most recent score report. If you want an independent check at home, Eduentry offers a free 30–45 minute adaptive assessment covering Math, English, Verbal Reasoning, and Non-Verbal Reasoning — it gives estimated scores immediately after completion, with no registration.",
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -3689,8 +3685,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">See where your child stands globally — not just in the US</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment benchmarks your child against an international peer group — calibrated against PISA, UK National Curriculum, and IB standards. 30–45 minutes. No registration required.</p>
+          <p className="font-bold text-white text-lg mb-1">See how your child is doing in four subjects</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="map_global_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Get the global benchmark →
@@ -3803,8 +3799,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">Free adaptive academic assessment — four subjects, 25 minutes, instant results</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry uses IRT adaptive testing across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score (mean 100, SD 15) and international percentile. No account, no purchase, no signup.</p>
+          <p className="font-bold text-white text-lg mb-1">See how your child is doing in four subjects</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="free_assessment_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -3939,8 +3935,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">Test verbal and non-verbal reasoning free — 25 minutes, international percentile</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s adaptive assessment covers all four domains: English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score and international percentile. No account required.</p>
+          <p className="font-bold text-white text-lg mb-1">See how your child is doing in four subjects</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="reasoning_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -3950,7 +3946,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Benchmarks: What to Expect at Each Age</h2>
         <p className="text-gray-700 leading-relaxed mb-5">
-          On a standardised mean-100/SD-15 reasoning assessment (the same scale used by most tools including WISC-V and Eduentry), score interpretation is consistent across ages since scores are always age-normalised:
+          On a standardised mean-100/SD-15 reasoning assessment (the scale used by WISC-V and many other tests), score interpretation is consistent across ages since scores are always age-normalised:
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-3">
           <table className="w-full text-sm">
@@ -3994,7 +3990,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             },
             {
               q: 'Is there a free online verbal and non-verbal reasoning test for children?',
-              a: "Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–17, takes 30–45 minutes, produces standardised scores (mean 100, SD 15) with international percentiles, and requires no registration. The verbal and non-verbal components are scored separately so you can see your child's profile across both domains.",
+              a: "Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–17, takes 30–45 minutes, produces standardised scores (mean 100, SD 15) that are estimates, and you can start without an account. The verbal and non-verbal components are scored separately so you can see your child's profile across both domains.",
             },
           ].map(({ q, a }) => (
             <div key={q} className="border border-gray-100 rounded-xl p-5">
@@ -4280,8 +4276,8 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         <div className="flex-1">
-          <p className="font-bold text-white text-lg mb-1">Know exactly where your 9-year-old stands — nationally and internationally</p>
-          <p className="text-indigo-100 text-sm leading-relaxed">Eduentry&apos;s free adaptive assessment gives you standardised scores across Math, English, Verbal and Non-Verbal Reasoning — with an international percentile. 30–45 minutes. No registration required. Ages 6–17.</p>
+          <p className="font-bold text-white text-lg mb-1">See how your child is doing in four subjects</p>
+          <p className="text-indigo-100 text-sm leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/academic-assessment" label="age_9_post_cta" className="shrink-0 bg-white text-indigo-700 font-bold text-sm px-6 py-3 rounded-full hover:bg-indigo-50 transition-colors whitespace-nowrap text-center">
           Start free assessment →
@@ -4710,7 +4706,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
           GL Assessment converts each child&apos;s raw CAT4 results into a Standard Age Score by comparing performance to a large standardisation sample of children born in the same month. This eliminates the age effect: an autumn-born child is not advantaged over a summer-born child of the same school year because they are compared to age-matched peers, not year-group peers.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The SAS scale has a <strong>mean of 100</strong> and a <strong>standard deviation of 15</strong>, placing it on the same scale as WISC-V IQ scores and Eduentry&apos;s adaptive academic assessment. This makes CAT4 results directly comparable across those tools, allowing schools to combine scores from different assessments within a single profile.
+          The SAS scale has a <strong>mean of 100</strong> and a <strong>standard deviation of 15</strong>, the same average and spread as WISC-V IQ scores. This makes CAT4 results directly comparable across those tools, allowing schools to combine scores from different assessments within a single profile.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Each of the four batteries (Verbal, Quantitative, Nonverbal, Spatial) produces its own SAS, and an overall mean SAS is calculated from the four individual scores. The school report shows all five scores.
@@ -4859,9 +4855,9 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 not-prose">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">How does your child compare on the same scale?</p>
+          <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
           <p className="text-sm text-gray-600 leading-relaxed">
-            Eduentry&apos;s free adaptive assessment uses the same mean-100, SD-15 scale as CAT4 and benchmarks across Verbal Reasoning, Numerical Reasoning, and Abstract Reasoning. No registration needed, results in under an hour.
+            A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.
           </p>
         </div>
         <Link

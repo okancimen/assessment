@@ -172,7 +172,7 @@ export default async function TRBlogPostPage({ params }: { params: Promise<{ slu
       {mapBox !== 'inline' && (
         <div className="my-8 rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row items-center gap-4 justify-between not-prose">
           <div>
-            <p className="text-white font-bold text-lg mb-1">Çocuğunuzun uluslararası standartlarda nerede olduğunu görün</p>
+            <p className="text-white font-bold text-lg mb-1">Çocuğunuzun dört alandaki durumunu görün</p>
             <p className="text-indigo-200 text-sm">Ücretsiz adaptif değerlendirme · hesap gerekmez · ~10 dakika</p>
           </div>
           <CtaLink href="/tr/akademik-degerlendirme" label={`tr_blog_mid_cta_${slug}`} className="shrink-0 bg-white text-indigo-600 font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors text-sm whitespace-nowrap">
@@ -192,7 +192,7 @@ export default async function TRBlogPostPage({ params }: { params: Promise<{ slu
         <div className="space-y-4">
           {[
             { href: 'https://eduentry.ai/tr', title: 'Staj Hazırlık Değerlendirmesi', desc: '14 yaş üstü lise öğrencileri için ücretsiz 34 soruluk adaptif test. Kişiselleştirilmiş rapor ve yapay zeka kariyer içgörüleri.' },
-            { href: '/tr/metodoloji', title: 'Değerlendirme Metodolojimiz', desc: 'CAT4 ile aynı 100 ortalamalı ölçekte adaptif IRT puanlaması.' },
+            { href: '/tr/metodoloji', title: 'Değerlendirme Metodolojimiz', desc: 'Uyarlanabilir sorular ve puanlar nasıl çalışır, puanlar neyi göstermez.' },
             { href: '/tr', title: 'Akademik Değerlendirme', desc: 'Matematikten İngilizceye, sözlü akıldan sayısal akıla — 6-17 yaş arası için ücretsiz adaptif test.' },
           ].map((link) => (
             <a key={link.href} href={link.href} className="flex items-start gap-3 group">

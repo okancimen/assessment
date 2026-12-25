@@ -7,19 +7,19 @@ import CtaLink from '@/components/ui/CtaLink'
 
 export const metadata: Metadata = {
   title: { absolute: 'About Eduentry — Free Academic Assessment for Children' },
-  description: 'Eduentry is a free adaptive assessment for children aged 6–17. Standardised scores benchmarked against UK National Curriculum, PISA and IB standards.',
-  keywords: ['about Eduentry', 'free children assessment platform', 'international academic benchmark', 'adaptive testing children', 'UK PISA IB benchmark', 'free academic assessment ages 6 17'],
+  description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
+  keywords: ['about Eduentry', 'free children assessment platform', 'adaptive testing children', 'free academic assessment ages 6 17'],
   alternates: { canonical: 'https://eduentry.com/about', languages: ABOUT_LANGUAGES },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: 'About Eduentry — Free Academic Assessment for Children',
-    description: 'Free adaptive academic assessments benchmarked against UK, PISA, and IB standards. Standardised scores and international percentile rankings for children aged 6–17.',
+    description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
     url: 'https://eduentry.com/about',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'About Eduentry — Free Academic Assessment for Children',
-    description: 'Free adaptive academic assessments benchmarked against UK, PISA, and IB standards. Standardised scores and international percentile rankings for children aged 6–17.',
+    description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
     images: ['https://eduentry.com/about/opengraph-image'],
   },
 }
@@ -40,7 +40,7 @@ const FAQ_SCHEMA = {
     { '@type': 'Question', name: 'Who is behind Eduentry?', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry was founded by Özlem Çimen, an education professional with 20+ years of experience as an English teacher, department head, and school administrator at TED Istanbul College, ENKA Schools, and Istanbul International Community School (IICS). She holds an MBA in International Marketing and a Harvard Graduate School of Education certificate.' } },
     { '@type': 'Question', name: 'Is Eduentry free to use?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Eduentry is completely free — no subscriptions, no hidden fees, no premium tiers. The academic assessment, personality assessment, and internship readiness assessment are all free. Create an account, add your child, and start immediately.' } },
     { '@type': 'Question', name: 'What age range does Eduentry cover?', acceptedAnswer: { '@type': 'Answer', text: 'The academic assessment covers ages 6–17. The VIA-based personality assessment covers ages 6–20. The internship readiness assessment is for students aged 14 and above.' } },
-    { '@type': 'Question', name: 'What makes Eduentry different from other assessment tools?', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry uses adaptive assessment technology (Item Response Theory) to calibrate questions in real time to each child\'s ability level. This produces more accurate measurements with fewer questions than fixed-format tests. Results are benchmarked against international standards (PISA, UK National Curriculum, IB) and reported as standardised scores with global percentile rankings.' } },
+    { '@type': 'Question', name: 'What makes Eduentry different from other assessment tools?', acceptedAnswer: { '@type': 'Answer', text: 'Questions get easier or harder depending on your child\'s answers, and the test is free and taken at home. Results are estimated scores on a scale with an average of 100. It is a practice benchmark: it is not based on a national sample of children and does not replace official tests.' } },
   ],
 }
 
@@ -90,7 +90,7 @@ const ORGANIZATION_SCHEMA = {
   name: 'Eduentry',
   url: 'https://eduentry.com',
   logo: 'https://eduentry.com/icon.png',
-  description: 'Free AI-powered adaptive academic assessment platform for children aged 6–17. Standardised scores and international percentile rankings across English, Maths, Verbal and Non-Verbal Reasoning.',
+  description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
   foundingDate: '2026',
   areaServed: 'Worldwide',
   sameAs: [
@@ -106,13 +106,13 @@ const ABOUT_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'AboutPage',
   name: 'About Eduentry',
-  description: 'Eduentry provides free adaptive academic assessments for children aged 6–17, producing standardised scores and international percentile rankings.',
+  description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
   url: 'https://eduentry.com/about',
   mainEntity: {
     '@type': 'EducationalOrganization',
     name: 'Eduentry',
     url: 'https://eduentry.com',
-    description: 'Free AI-powered adaptive academic assessment platform for children aged 6–17. Standardised scores and international percentile rankings across English, Maths, Verbal and Non-Verbal Reasoning.',
+    description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
     foundingDate: '2026',
     areaServed: 'Worldwide',
     educationalCredentialAwarded: 'Standardised academic assessment report',
@@ -152,7 +152,7 @@ export default function AboutPage() {
             <span className="text-indigo-600">for every child, everywhere</span>
           </h1>
           <p className="text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed">
-            Eduentry gives parents a clear, internationally benchmarked picture of where their child stands academically — at no cost, within an hour.
+            Eduentry shows parents where their child is doing well and where they need support. It is free and takes less than an hour.
           </p>
         </div>
 
@@ -160,7 +160,7 @@ export default function AboutPage() {
         <section className="mb-16 bg-gray-50 rounded-2xl p-10">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Our mission</h2>
           <p className="text-gray-600 leading-relaxed text-lg">
-            Every child deserves to know where they stand — not just relative to their classmates, but against children across the UK and internationally. Professional standardised assessments have traditionally been expensive and inaccessible. Eduentry makes this benchmarking free, instant, and available to any family with an internet connection.
+            Every parent wants to know where their child is doing well and where they need help. Professional assessments are often expensive. Eduentry offers a free starting point to any family with an internet connection.
           </p>
         </section>
 
@@ -172,17 +172,17 @@ export default function AboutPage() {
               {
                 step: '01',
                 title: 'Adaptive questions',
-                body: 'Our AI generates questions calibrated to your child\'s age and adjusts difficulty in real time based on their responses — the same approach used in PISA and MAP assessments.',
+                body: 'Our AI writes questions suited to your child\'s age and adjusts the difficulty based on their answers.',
               },
               {
                 step: '02',
                 title: 'IRT scoring',
-                body: 'We use 2-Parameter Logistic Item Response Theory (2PL IRT) to produce a standardised score (mean 100, SD 15) that is statistically comparable across age groups and test sessions.',
+                body: 'We work out the score with 2-Parameter Logistic Item Response Theory, which uses both the answers and how hard the questions were. The scale has an average of 100 and a standard deviation of 15.',
               },
               {
                 step: '03',
-                title: 'International benchmarks',
-                body: 'Scores are mapped to percentiles based on UK National Curriculum, PISA, US Common Core, and IB frameworks — so you can see exactly where your child stands globally.',
+                title: 'Clear results',
+                body: 'The report gives an estimated score and percentile for each subject and the topics to practise. Comparisons with other school systems are only rough.',
               },
             ].map(({ step, title, body }) => (
               <div key={step} className="space-y-3">
@@ -200,7 +200,7 @@ export default function AboutPage() {
           <div className="grid sm:grid-cols-2 gap-6">
             {[
               { slug: 'english', label: 'English', desc: 'Comprehension, grammar, spelling, punctuation and vocabulary — aligned to UK KS1–KS4 and Cambridge IGCSE.' },
-              { slug: 'maths', label: 'Mathematics', desc: 'Number operations, algebra, geometry, fractions and data handling — benchmarked to PISA numeracy.' },
+              { slug: 'maths', label: 'Mathematics', desc: 'Number operations, algebra, geometry, fractions and data handling.' },
               { slug: 'verbal-reasoning', label: 'Verbal Reasoning', desc: 'Analogies, word relationships, sequencing and logic — tested in 11+, grammar school, and independent school entrance exams.' },
               { slug: 'non-verbal-reasoning', label: 'Non-Verbal Reasoning', desc: 'Pattern recognition, matrices, sequences and spatial reasoning — assesses problem-solving independent of language.' },
             ].map(({ slug, label, desc }) => (
@@ -217,7 +217,7 @@ export default function AboutPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-6">Built on proven science</h2>
           <div className="space-y-4 text-gray-600 leading-relaxed">
             <p>
-              Assessment questions are generated by <strong className="text-gray-800">Claude AI</strong> (Anthropic), constrained to the exact topic, difficulty level, and age range determined by our IRT engine. Each question is calibrated in real time — when a child answers correctly, the next question is harder; when they struggle, it becomes easier.
+              Assessment questions are generated by <strong className="text-gray-800">Claude AI</strong> (Anthropic), constrained to the exact topic, difficulty level, and age range determined by our IRT engine. The difficulty adjusts in real time: when a child answers correctly, the next question is harder; when they struggle, it becomes easier.
             </p>
             <p>
               This adaptive approach means shorter tests with greater statistical precision. A typical Eduentry assessment takes under an hour across four subjects and produces a score as reliable as a 90-minute fixed-format test.
@@ -255,7 +255,7 @@ export default function AboutPage() {
           <div className="grid sm:grid-cols-3 gap-4">
             {[
               { href: '/blog/what-is-a-standardised-score', label: 'What Is a Standardised Score?', desc: 'How to read percentile rankings and what they mean for your child.' },
-              { href: '/blog/global-academic-benchmarks-report-2026', label: 'Global Academic Benchmarks 2026', desc: 'How children in the UK compare against PISA, US, and IB standards.' },
+              { href: '/blog/global-academic-benchmarks-report-2026', label: 'Global Academic Benchmarks 2026', desc: 'What PISA, UK, US and IB results show.' },
               { href: '/blog/how-to-prepare-for-11-plus', label: 'How to Prepare for the 11+', desc: 'A parent\'s guide to grammar school entry and what scores are competitive.' },
             ].map(({ href, label, desc }) => (
               <Link key={href} href={href} className="group border border-gray-100 rounded-xl p-5 hover:border-indigo-200 hover:bg-indigo-50/40 transition-colors flex flex-col">

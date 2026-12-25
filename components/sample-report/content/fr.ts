@@ -36,18 +36,18 @@ const content: SampleReportContent = {
 
   insights: [
     { label: 'Profil contrasté', text: 'Un Raisonnement Verbal solide (122) tire le score global vers le haut, mais les Mathématiques (84) le font baisser — le profil présente des points forts et faibles nets.' },
-    { label: 'Point fort : Verbal', text: 'Un SAS de 122 en Raisonnement Verbal place Alex dans les 8 % supérieurs pour son âge de 10 ans.' },
+    { label: 'Point fort : Verbal', text: 'Un score de 122 en Raisonnement Verbal se situe à peu près dans les 8 % supérieurs de notre échelle.' },
     { label: 'Les maths demandent de l\'attention', text: 'Un SAS de 84 en Mathématiques se situe dans la bande Nécessite un soutien. Fractions et problèmes à 40 % — une pratique quotidienne ciblée peut combler cet écart.' },
   ],
 
   intlHeading: 'Contexte international',
   intl: {
-    uk:   ['Programme national britannique', 'Au niveau attendu dans l\'ensemble, avec un profil nettement inégal — Verbal au niveau grammar school, Maths en dessous du niveau attendu pour l\'âge.'],
-    us:   ['Niveau scolaire (États-Unis)', 'Globalement au niveau de sa classe ; dans les 30–35 % supérieurs au niveau national, avec de fortes variations entre matières.'],
-    pisa: ['PISA (OCDE)', 'PISA niveau 3 — bon niveau dans la plupart des domaines, avec des lacunes précises à traiter.'],
+    uk:   ['Programme national britannique', 'Globalement au niveau attendu, avec un profil contrasté : le Verbal est solide, les Mathématiques sont en dessous de ce qui est attendu à cet âge.'],
+    us:   ['Niveau scolaire (États-Unis)', 'Globalement au niveau de sa classe, avec de grandes différences entre matières.'],
+    pisa: ['PISA (OCDE)', 'À peu près comme le niveau 3 de PISA, proche de la moyenne de l’OCDE, avec quelques lacunes à travailler.'],
     ib:   ['Programme IB', 'Probablement adapté à l\'IB, mais les bases en mathématiques devraient être consolidées avant de choisir les Mathématiques Niveau Supérieur.'],
   },
-  intlFootnote: 'Basé sur un score standardisé global de {score} · indicatif, non diagnostique',
+  intlFootnote: 'D’après le score global de {score}. Ce sont des comparaisons approximatives, pas des résultats convertis à partir des tests officiels.',
 
   subjectsHeading: 'Scores par matière',
   correctOf: '{raw} bonnes réponses sur {total}',
@@ -114,7 +114,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Qu\'est-ce qu\'un score standardisé ?',
-      a: 'Un score standardisé (SAS) ajuste le score brut en fonction de la difficulté des questions reçues, ce qui permet une comparaison équitable entre différentes passations. Eduentry utilise une échelle de moyenne 100 et d\'écart-type 15, cohérente avec des évaluations reconnues comme GL Assessment et CAT4. Un score de 100 signifie que l\'enfant se situe exactement dans la moyenne de sa tranche d\'âge.',
+      a: 'Un score standardisé (SAS) tient compte de la difficulté des questions, pas seulement du nombre de bonnes réponses. Eduentry utilise une échelle de moyenne 100 et d’écart-type 15. Des tests comme GL Assessment et CAT4 ont aussi une moyenne de 100, mais les scores ne sont pas interchangeables, car ceux d’Eduentry sont des estimations et ne reposent pas sur un échantillon national d’enfants.',
     },
     {
       q: 'Que signifie le rang percentile dans le rapport ?',
@@ -146,7 +146,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Quelle est la fiabilité de cette évaluation en ligne par rapport à un test psychométrique professionnel ?',
-      a: 'Eduentry utilise la Théorie de la Réponse à l\'Item (modèle logistique à 2 paramètres avec estimation MAP), le même cadre statistique que les évaluations adaptatives professionnelles. Elle est bien adaptée pour repérer les forces et faiblesses relatives entre matières. Il s\'agit toutefois d\'un outil de dépistage indicatif, et non d\'un diagnostic clinique ou réalisé par un psychologue scolaire. Pour des décisions comme un accompagnement des besoins éducatifs particuliers, une évaluation formelle par un professionnel qualifié est recommandée.',
+      a: 'Eduentry utilise la Théorie de la Réponse à l\'Item (modèle logistique à 2 paramètres avec estimation MAP), un modèle statistique très utilisé en évaluation scolaire. Elle peut aider à voir les forces et faiblesses relatives entre matières. Il s\'agit toutefois d\'un outil de dépistage indicatif, et non d\'un diagnostic clinique ou réalisé par un psychologue scolaire. Pour des décisions comme un accompagnement des besoins éducatifs particuliers, une évaluation formelle par un professionnel qualifié est recommandée.',
     },
   ],
 
@@ -156,7 +156,7 @@ const content: SampleReportContent = {
   ctaButton: 'Commencer l\'évaluation gratuite →',
 
   aboutHeading: 'À propos de cette évaluation',
-  aboutText: 'Les scores reposent sur un modèle TRI logistique à 2 paramètres avec estimation MAP. L\'échelle de score standardisé a une moyenne de 100 et un écart-type de 15, cohérente avec les normes GL Assessment et CAT4. Les scores sont bornés entre 70 et 130. Les résultats sont indicatifs, non diagnostiques.',
+  aboutText: 'Les scores reposent sur un modèle TRI logistique à 2 paramètres avec estimation MAP, sur une échelle de moyenne 100 et d’écart-type 15, de 70 à 130. Ce sont des estimations qui ne reposent pas sur un échantillon national d’enfants. Les résultats sont indicatifs, non diagnostiques.',
 }
 
 export default content

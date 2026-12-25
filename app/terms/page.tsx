@@ -55,7 +55,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-semibold text-gray-900 mb-3">2. The Service</h2>
             <p className="text-gray-600 leading-relaxed">
-              Eduentry provides an AI-powered adaptive academic assessment platform for children aged 6–17. The Service generates standardised scores and percentile rankings across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning, benchmarked against UK National Curriculum, PISA, and IB standards.
+              Eduentry provides an AI-powered adaptive academic assessment platform for children aged 6–17. The Service generates estimated scores and percentiles across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning, with a rough comparison to UK National Curriculum, PISA, and IB levels.
             </p>
             <p className="text-gray-600 leading-relaxed mt-3">
               Assessment results are provided for informational and educational purposes only. They do not constitute a formal educational report, diagnosis, or professional recommendation.

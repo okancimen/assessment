@@ -11,7 +11,7 @@ const CANONICAL = `${BASE}/verbal-reasoning-test`
 export const metadata: Metadata = {
   title: { absolute: 'Free Verbal Reasoning Test (Ages 6–18) | Eduentry' },
   description:
-    'Free verbal reasoning practice test for children ages 6–18. Analogies, codes, sequences — adaptive difficulty. Instant standardised score and percentile rank.',
+    'Free verbal reasoning practice test for children ages 6–18. Analogies, codes, sequences — adaptive difficulty. Instant estimated score and percentile.',
   keywords:
     'verbal reasoning test, verbal reasoning practice test, verbal reasoning test online, free verbal reasoning test, verbal reasoning test children, VR test 11 plus, verbal reasoning score',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Free Verbal Reasoning Practice Test (Ages 6–18) | Eduentry',
     description:
-      'Adaptive verbal reasoning test for ages 6–18. Analogies, word codes, sequences, logical deduction. Instant SAS score (mean 100, SD 15) and UK percentile rank.',
+      'Adaptive verbal reasoning test for ages 6–18. Analogies, word codes, sequences, logical deduction. Estimated score (mean 100) and estimated percentile.',
     url: CANONICAL,
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Free Verbal Reasoning Practice Test (Ages 6–18) | Eduentry',
     description:
-      'Free adaptive verbal reasoning test for ages 6–18. Instant SAS score and UK percentile rank. No subscription.',
+      'Free adaptive verbal reasoning test for ages 6–18. Instant estimated score and estimated percentile. No subscription.',
     images: [`${BASE}/opengraph-image`],
   },
 }
@@ -45,12 +45,12 @@ const APP_SCHEMA = {
   '@type': 'WebApplication',
   name: 'Eduentry Verbal Reasoning Test',
   description:
-    'Free adaptive verbal reasoning test for children aged 6–18. Covers analogies, word codes, sequences, logical deduction and classification. Delivers a standardised score (mean 100, SD 15) and UK percentile rank.',
+    'Free adaptive verbal reasoning test for children aged 6–18. Covers analogies, word codes, sequences, logical deduction and classification. Gives an estimated score (mean 100) and estimated percentile.',
   url: CANONICAL,
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Web',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP', availability: 'https://schema.org/InStock' },
-  featureList: 'Adaptive testing (IRT), Standardised score (mean 100 SD 15), UK percentile rank, Analogies, Word codes, Sequences, Logical deduction, Classification',
+  featureList: 'Adaptive testing (IRT), Standardised score (mean 100 SD 15), estimated percentile, Analogies, Word codes, Sequences, Logical deduction, Classification',
   audience: { '@type': 'EducationalAudience', educationalRole: 'student' },
   provider: { '@id': `${BASE}/#organization` },
 }
@@ -88,7 +88,7 @@ const FAQ_SCHEMA = {
       name: 'What is a good verbal reasoning test score?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Eduentry scores verbal reasoning on the standardised scale used by GL Assessment and CAT4 (mean 100, SD 15). Average ability corresponds to a score of 95–110. For 11+ grammar school entry, most schools require VR scores of 111–121+. A score of 120 or above places a child in approximately the top 10% nationally, which is competitive for selective schools in almost any area.',
+        text: 'Eduentry gives an estimated verbal reasoning score on a scale with mean 100 and SD 15, where 95–109 is average and 120 or above is in roughly the top 10%. Many grammar schools ask for 111–121 or more on the official 11+ test, but Eduentry scores are estimates and are not interchangeable with 11+ or CAT4 scores.',
       },
     },
     {
@@ -112,7 +112,7 @@ const FAQ_SCHEMA = {
       name: 'Does Eduentry\'s verbal reasoning test count for the actual 11+?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No — Eduentry is a diagnostic practice tool, not an official examination. Its standardised score (mean 100, SD 15) is on the same scale as GL Assessment SAS scores and CAT4 results, so it is directly interpretable alongside official results. It is designed to show you where your child stands before the real exam, so you can direct preparation effort to the areas with the most room for improvement.',
+        text: 'No — Eduentry is a diagnostic practice tool, not an official examination. Its scores are estimates and are not interchangeable with GL Assessment or CAT4 scores. It shows which topics are stronger and which need more practice before the real exam.',
       },
     },
   ],
@@ -188,8 +188,8 @@ export default function VerbalReasoningTestPage() {
             Eduentry&rsquo;s verbal reasoning test adapts to your child&rsquo;s ability in real time, covering all
             six core question types — analogies, word codes, sequences, odd one out, logical deduction, and
             hidden words. The result is a{' '}
-            <strong className="text-gray-700">standardised score (mean 100, SD 15)</strong> and UK percentile rank
-            that is directly comparable to GL Assessment and CAT4 scores.
+            <strong className="text-gray-700">standardised score (mean 100, SD 15)</strong> and an estimated percentile.
+            It is not interchangeable with GL Assessment or CAT4 scores.
           </p>
           <div className="mb-6">
             <AuthorByline />
@@ -207,7 +207,7 @@ export default function VerbalReasoningTestPage() {
             <span className="hidden sm:inline">·</span>
             <span>~10–15 minutes</span>
             <span className="hidden sm:inline">·</span>
-            <span>Instant SAS score</span>
+            <span>Instant estimated score</span>
             <span className="hidden sm:inline">·</span>
             <span>Ages 6–18</span>
           </div>
@@ -264,9 +264,8 @@ export default function VerbalReasoningTestPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-3">What Score Does Your Child Get?</h2>
           <p className="text-gray-500 mb-6 leading-relaxed">
             After completing 15 adaptive verbal reasoning questions, Eduentry produces a{' '}
-            <strong className="text-gray-700">standardised score (SAS)</strong> using the same mean-100,
-            SD-15 scale as GL Assessment and CAT4. You also receive a UK percentile rank — showing what
-            percentage of same-age peers score lower — and a subject-level breakdown.
+            <strong className="text-gray-700">estimated score</strong> on a scale where 100 is average. You also
+            see an estimated percentile, taken from a standard bell curve, and a topic breakdown.
           </p>
           <div className="grid sm:grid-cols-3 gap-5 mb-5">
             {[
@@ -315,7 +314,7 @@ export default function VerbalReasoningTestPage() {
                 age: 'Ages 11–13',
                 label: 'CAT4 and secondary assessment',
                 desc: 'Verbal reasoning is assessed in CAT4 at school entry and in selective secondary school admissions. Scores now inform setting and subject choice.',
-                action: 'Use Eduentry to understand your CAT4 Verbal Reasoning Battery context.',
+                action: 'Use Eduentry to practise the kinds of questions found in verbal reasoning tests.',
               },
               {
                 age: 'Ages 14–18',
@@ -382,7 +381,7 @@ export default function VerbalReasoningTestPage() {
           <div className="max-w-xl">
             <h2 className="text-3xl font-bold text-white mb-3">Test your child&rsquo;s verbal reasoning now</h2>
             <p className="text-indigo-200 mb-8 text-lg leading-relaxed">
-              15 adaptive verbal reasoning questions. Instant SAS score (mean 100, SD 15) and UK percentile rank.
+              15 adaptive verbal reasoning questions. Estimated score (mean 100) and estimated percentile.
               Free for all ages 6–18 — no subscription, no account required.
             </p>
             <div className="flex flex-wrap gap-3">

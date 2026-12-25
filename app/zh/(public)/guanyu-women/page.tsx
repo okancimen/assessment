@@ -6,8 +6,8 @@ const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
   title: '关于我们 — 免费儿童学术评估平台',
-  description: '面向6–17岁学生的免费自适应评估平台。标准化分数与英国国家课程、PISA和IB标准对标，帮助家庭了解孩子的真实国际学术位置。',
-  keywords: ['Eduentry简介', '免费儿童评估平台', '国际学术基准', '自适应儿童测试', '6至17岁学术评估', '实习准备评估'],
+  description: '面向6–17岁学生的免费自适应学业评估：语文、数学和推理。报告包含估算分数和练习建议。',
+  keywords: ['Eduentry简介', '免费儿童评估平台', '自适应儿童测试', '6至17岁学术评估', '实习准备评估'],
   alternates: {
     canonical: `${BASE_URL}/zh/guanyu-women`,
     languages: ABOUT_LANGUAGES,
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: '关于我们 — 免费儿童学术评估平台',
-    description: '免费自适应学术评估，与英国、PISA和IB标准对标。标准化分数和国际百分位排名。',
+    description: '面向6–17岁学生的免费自适应学业评估：语文、数学和推理。报告包含估算分数和练习建议。',
     url: `${BASE_URL}/zh/guanyu-women`,
     locale: 'zh_CN',
     images: [{ url: `${BASE_URL}/zh/guanyu-women/opengraph-image`, width: 1200, height: 630, alt: '关于Eduentry' }],
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: '关于我们 — 免费儿童学术评估平台',
-    description: '免费自适应学术评估，与英国、PISA和IB标准对标。标准化分数和国际百分位排名。',
+    description: '面向6–17岁学生的免费自适应学业评估：语文、数学和推理。报告包含估算分数和练习建议。',
     images: [`${BASE_URL}/zh/guanyu-women/opengraph-image`],
   },
 }
@@ -44,7 +44,7 @@ const FAQ_SCHEMA = {
     { '@type': 'Question', name: 'Eduentry背后是谁？', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry由奥兹莱姆·奇门创立，她是一位拥有超过20年经验的教育专家，曾担任TED Istanbul College、ENKA Schools和Istanbul International Community School的英语教师、系主任及学校管理者。她持有国际市场营销硕士学位及哈佛大学教育研究生院证书。' } },
     { '@type': 'Question', name: 'Eduentry是免费的吗？', acceptedAnswer: { '@type': 'Answer', text: '是的。Eduentry完全免费——没有订阅费、隐藏费用或付费层级。学业测评、性格测评和实习准备度测评均免费提供。' } },
     { '@type': 'Question', name: 'Eduentry适合哪个年龄段？', acceptedAnswer: { '@type': 'Answer', text: '学业测评覆盖6至17岁。基于VIA模型的性格测评适用于6至20岁。实习准备度测评面向14岁及以上的学生。' } },
-    { '@type': 'Question', name: 'Eduentry与其他测评工具有何不同？', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry采用自适应测试技术（题目反应理论），根据每个孩子的水平实时校准题目难度。测评结果与国际标准（PISA、英国国家课程及IB）进行比对，并以标准化分数和全球百分位排名的形式呈现。' } },
+    { '@type': 'Question', name: 'Eduentry与其他测评工具有何不同？', acceptedAnswer: { '@type': 'Answer', text: '题目会根据孩子的回答变难或变易，可以在家免费完成。结果是在平均分为100的量表上的估算分数。这是一项参考性测评，并非基于全国儿童样本，也不能代替官方考试。' } },
   ],
 }
 
@@ -65,7 +65,7 @@ export default function GuanyuWomenPage() {
           关于Eduentry
         </h1>
         <p className="text-xl text-[#636366] leading-relaxed max-w-2xl">
-          Eduentry的使命是让每个孩子都能获得国际级别的学术基准测评——完全免费。
+          Eduentry的使命是让每个家庭都能免费了解孩子的学业强项和需要帮助的地方。
         </p>
       </div>
 
@@ -74,10 +74,10 @@ export default function GuanyuWomenPage() {
         <section>
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">我们的使命</h2>
           <p className="text-[#636366] leading-relaxed mb-4">
-            大多数家庭只了解孩子在班级中的相对位置，却不知道他们在全球同龄人中处于何种水平。竞争性学校、奖学金委员会和顶尖大学都以国际标准衡量学生——而家长通常直到申请截止日期临近才意识到这一点。
+            每位家长都想知道孩子在哪些方面表现出色，在哪些方面需要帮助。专业评估往往价格昂贵，许多家庭难以负担。
           </p>
           <p className="text-[#636366] leading-relaxed">
-            Eduentry的成立旨在消除这一信息差距。我们提供与PISA、GCSE和SAT使用相同心理测量科学的免费自适应评估，让任何家庭都能了解孩子真实的国际学术位置。
+            Eduentry为任何可以上网的家庭提供一个免费的起点：一项根据孩子回答调整难度的测评，以及一份说明强项和练习重点的报告。
           </p>
         </section>
 
@@ -99,10 +99,10 @@ export default function GuanyuWomenPage() {
         <section>
           <h2 className="text-3xl font-bold text-[#1d1d1f] mb-5 tracking-tight">科学基础</h2>
           <p className="text-[#636366] leading-relaxed mb-4">
-            Eduentry使用两参数逻辑模型（2PL）的项目反应理论（IRT）——与PISA、GCSE和SAT使用的模型相同。这意味着每道题目都经过难度和区分度参数的校准，系统在每次回答后实时更新学生的能力估计。
+            Eduentry使用两参数逻辑模型（2PL）的项目反应理论（IRT），这是教育测量中广泛使用的统计模型。计算分数时既考虑作答情况，也考虑题目的难度。
           </p>
           <p className="text-[#636366] leading-relaxed">
-            结果使用均值100、标准差15的标准化量表——这一量表与CAT4相同。
+            结果采用平均分100、标准差15的量表。分数为估算值，并非基于全国儿童样本。
           </p>
           <div className="mt-5">
             <Link href="/zh/fangfalun" className="text-[#4F46E5] font-semibold hover:underline text-sm">

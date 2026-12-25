@@ -158,8 +158,8 @@ export default function DemoQuiz() {
           {answered === QUESTIONS.length && (
             <>
               <p className="text-indigo-100 mb-8 text-sm">
-                The full assessment has 100 questions across all four subjects and produces a standardised score
-                benchmarked against international standards.
+                The full assessment has 60 questions across four subjects. It gives estimated scores
+                and shows what to practise next.
               </p>
               <Link
                 href="/auth/register"

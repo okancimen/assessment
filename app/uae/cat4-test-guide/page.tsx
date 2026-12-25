@@ -218,10 +218,9 @@ export default function Cat4TestGuidePage() {
 
         {/* CTA */}
         <section className="bg-gradient-to-br from-amber-500 to-orange-600 rounded-3xl p-10 text-center text-white">
-          <h2 className="text-2xl font-bold mb-3">See your child&rsquo;s CAT4-equivalent score</h2>
+          <h2 className="text-2xl font-bold mb-3">Practise reasoning questions before CAT4</h2>
           <p className="text-orange-100 mb-6 text-sm leading-relaxed max-w-md mx-auto">
-            Eduentry&rsquo;s free adaptive assessment measures verbal and non-verbal reasoning on the same mean-100,
-            SD-15 scale as CAT4. Get an instant standardised score and percentile.
+            Eduentry&rsquo;s free adaptive test includes verbal and non-verbal reasoning, two of the areas covered in CAT4. The score is an estimate and cannot be converted to a CAT4 score.
           </p>
           <Link href="/academic-assessment" className="inline-block bg-white text-orange-600 px-8 py-4 rounded-xl font-semibold hover:bg-orange-50 transition-colors">
             Start free assessment →

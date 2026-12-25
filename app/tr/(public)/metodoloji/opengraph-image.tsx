@@ -17,7 +17,7 @@ export default function Image() {
           2 Parametreli MYT · MAP Tahmini · Standartlaştırılmış Puanlar
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
-          <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>PISA ile aynı bilim</div>
+          <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Ders başına 15 soru</div>
           <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Ortalama 100, SS 15</div>
           <div style={{ background: '#e0e7ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Ücretsiz</div>
         </div>

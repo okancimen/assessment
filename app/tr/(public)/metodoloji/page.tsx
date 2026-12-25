@@ -15,14 +15,14 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: 'Eduentry nasıl çalışır — Uyarlanabilir IRT değerlendirme metodolojisi',
-    description: '2 parametreli MYT, MAP tahmini, standartlaştırılmış puan (ortalama 100, SS 15) ve İngiltere müfredatı, PISA, ABD ve IB ile uluslararası karşılaştırma.',
+    description: 'Uyarlanabilir sorular, 2 parametreli MYT ve MAP tahmini: puanlar nasıl hesaplanır, ne anlama gelir ve neyi göstermez.',
     url: `${BASE_URL}/tr/metodoloji`,
     locale: 'tr_TR',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Eduentry nasıl çalışır — Uyarlanabilir IRT değerlendirme metodolojisi',
-    description: '2 parametreli MYT, MAP tahmini, standartlaştırılmış puan (ortalama 100, SS 15) ve İngiltere müfredatı, PISA, ABD ve IB ile uluslararası karşılaştırma.',
+    description: 'Uyarlanabilir sorular, 2 parametreli MYT ve MAP tahmini: puanlar nasıl hesaplanır, ne anlama gelir ve neyi göstermez.',
     images: [`${BASE_URL}/tr/metodoloji/opengraph-image`],
   },
 }
@@ -41,9 +41,9 @@ const FAQ_SCHEMA = {
   '@type': 'FAQPage',
   mainEntity: [
     { '@type': 'Question', name: 'Uyarlamalı test nedir?', acceptedAnswer: { '@type': 'Answer', text: 'Uyarlamalı test, her soruyu çocuğun önceki yanıtlarına göre gerçek zamanlı olarak kalibre eden bir değerlendirme teknolojisidir. Geleneksel testlerin aksine, bu yöntem sabit bir soru seti kullanmaz; bunun yerine zorluk seviyesini her öğrencinin gerçek performansına göre ayarlar.' } },
-    { '@type': 'Question', name: 'Madde Tepki Teorisi (MTT) nedir?', acceptedAnswer: { '@type': 'Answer', text: 'Madde Tepki Teorisi (MTT), her soruyu güçlük, ayırt edicilik ve şans faktörü gibi istatistiksel özelliklere göre modelleyen bir ölçme teorisidir. Eduentry\'nin değerlendirmeleri, uluslararası benchmarklarla karşılaştırılabilir hassas yetenek tahminleri sunmak için MTT\'ye dayanmaktadır.' } },
-    { '@type': 'Question', name: 'Eduentry\'nin metodolojisi nasıl işler?', acceptedAnswer: { '@type': 'Answer', text: 'Çocuk her soruyu yanıtladıkça sistem, yetenek tahminini anlık olarak günceller ve bir sonraki sorunun güçlük seviyesini ayarlar. Bu süreç, çok daha az soruyla standart testlerden daha doğru ölçümler elde edilmesini sağlar.' } },
-    { '@type': 'Question', name: 'Değerlendirmeler uluslararası standartlarla uyumlu mu?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Eduentry\'nin sonuçları PISA, İngiltere Ulusal Müfredatı ve IB gibi uluslararası standartlarla karşılaştırılabilecek şekilde tasarlanmıştır. Standart skorlar ve küresel yüzdelik dilim sıralamaları sunulmaktadır.' } },
+    { '@type': 'Question', name: 'Madde Tepki Teorisi (MTT) nedir?', acceptedAnswer: { '@type': 'Answer', text: 'Madde Tepki Teorisi (MTT), çocuğun yetenek düzeyi ile bir soruyu doğru yanıtlama olasılığı arasındaki ilişkiyi modelleyen bir ölçme yaklaşımıdır. Eduentry, sorunun güçlüğünü ve ayırt ediciliğini dikkate alan 2 parametreli modeli kullanır.' } },
+    { '@type': 'Question', name: 'Eduentry\'nin metodolojisi nasıl işler?', acceptedAnswer: { '@type': 'Answer', text: 'Çocuk her soruyu yanıtladıkça sistem yetenek tahminini günceller ve bir sonraki sorunun güçlük seviyesini ayarlar. Her dersten 15 soru sorulur. Sonuç kesin bir ölçüm değil, bir tahmindir.' } },
+    { '@type': 'Question', name: 'Değerlendirmeler uluslararası standartlarla uyumlu mu?', acceptedAnswer: { '@type': 'Answer', text: 'Resmî olarak hayır. Rapor; İngiltere Ulusal Müfredatı, ABD sınıf seviyesi, PISA ve IB için kabaca bir karşılaştırma verir. Bunlar resmî sınavlardan dönüştürülmüş puanlar değildir. Puanlar ulusal veya uluslararası bir öğrenci örneklemine dayanmaz; yüzdelik dilim standart normal dağılım eğrisinden tahmin edilir.' } },
     { '@type': 'Question', name: 'VIA Karakter Güçleri çerçevesi nedir?', acceptedAnswer: { '@type': 'Answer', text: 'VIA Karakter Güçleri, Dr. Christopher Peterson ve Dr. Martin Seligman tarafından geliştirilen pozitif psikoloji çerçevesidir. 6 temel erdem altında gruplanmış 24 evrensel karakter özelliğini tanımlar: Bilgelik, Cesaret, İnsanlık, Adalet, Ölçülülük ve Aşkınlık. 190\'dan fazla ülkede araştırmacılar tarafından kullanılmaktadır.' } },
     { '@type': 'Question', name: 'Kişilik değerlendirmesi neden çocuk değil ebeveyn tarafından doldurulur?', acceptedAnswer: { '@type': 'Answer', text: 'Çocukların öz algıları — özellikle 6–13 yaş grubunda — hızla değişir ve tutarsız olabilir. Ebeveyn gözlemi, her gün çocuğu gören birinin nesnel bakış açısını yansıtır ve daha istikrarlı, doğru bir karakter profili ortaya çıkarır.' } },
   ],
@@ -76,7 +76,7 @@ export default function MetodolojiPage() {
         <div className="rounded-2xl border-2 border-[#4F46E5] bg-[#eef2ff] p-6">
           <p className="text-xs font-bold text-[#4F46E5] uppercase tracking-wider mb-2">Metodoloji 1</p>
           <h2 className="text-lg font-bold text-[#1d1d1f] mb-2">IRT Akademik Değerlendirme</h2>
-          <p className="text-sm text-[#6e6e73] leading-relaxed">Uyarlanabilir sorular ve 2PL MYT ile standartlaştırılmış akademik puan — ortalama 100, SS 15 ölçeğinde, uluslararası kıyaslamalı.</p>
+          <p className="text-sm text-[#6e6e73] leading-relaxed">Uyarlanabilir sorular ve 2PL MYT ile hesaplanan tahminî akademik puan (ortalaması 100, SS 15 olan ölçek).</p>
         </div>
         <div className="rounded-2xl border-2 border-violet-300 bg-violet-50 p-6">
           <p className="text-xs font-bold text-violet-600 uppercase tracking-wider mb-2">Metodoloji 2</p>
@@ -101,14 +101,12 @@ export default function MetodolojiPage() {
             o seviyede ölçüm hassasiyetini en üst düzeye çıkaracak bir sonraki soruyu seçer.
           </p>
           <p className="text-[#6e6e73] leading-relaxed mb-4">
-            Bu, doğru yanıt veren bir çocuğun daha zor sorular aldığı, zorlandığında ise daha kolay sorular aldığı anlamına gelir.
-            Sonuç: geleneksel sabit uzunluklu bir teste kıyasla aynı ölçüm hassasiyeti için daha az soru gerekmektedir.
+            Doğru yanıt veren bir çocuk daha zor, zorlanan bir çocuk daha kolay sorular alır. Böylece çok kolay veya çok zor sorulara daha az zaman harcanır.
           </p>
           <div className="bg-[#eef2ff] border border-[#c7d2fe] rounded-2xl p-6">
             <p className="text-sm font-semibold text-[#4F46E5] mb-2">Temel avantaj</p>
             <p className="text-[#1d1d1f] text-sm leading-relaxed">
-              15 soruluk uyarlanabilir bir test, 100 soruluk sabit bir testin hassasiyetiyle eşleşebilir;
-              çünkü her soru o özgün çocuk için en bilgilendirici olacak şekilde seçilir.
+              Sorular çocuğun düzeyine yakın tutulduğu için kısa bir test bile yararlı bir fikir verir. Yine de ders başına 15 soru kesin bir ölçüm değil, bir tahmin sağlar.
             </p>
           </div>
         </section>
@@ -117,8 +115,7 @@ export default function MetodolojiPage() {
         <section>
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Madde Yanıt Teorisi (MYT)</h2>
           <p className="text-[#6e6e73] leading-relaxed mb-4">
-            Eduentry, <strong className="text-[#1d1d1f]">2 parametreli lojistik model (2PL MYT)</strong> kullanır — PISA, büyük ölçekli
-            standartlaştırılmış değerlendirmeler ve profesyonel eğitim psikologları tarafından kullanılan modelin aynısı.
+            Eduentry, <strong className="text-[#1d1d1f]">2 parametreli lojistik modeli (2PL MYT)</strong> kullanır. Bu, eğitimde ölçmede yaygın kullanılan bir istatistiksel modeldir. Soruların güçlük ve ayırt edicilik değerlerini 10 güçlük seviyemize göre biz belirleriz; bu değerler geniş bir öğrenci grubunun yanıtlarından hesaplanmamıştır.
           </p>
           <p className="text-[#6e6e73] leading-relaxed mb-4">Her sorunun iki parametresi vardır:</p>
           <ul className="space-y-3 mb-4">
@@ -142,9 +139,7 @@ export default function MetodolojiPage() {
         <section>
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Puanlama ölçeği</h2>
           <p className="text-[#6e6e73] leading-relaxed mb-6">
-            Ham MYT yetenek tahminleri (θ),
-            <strong className="text-[#1d1d1f]"> ortalama 100 ve standart sapma 15</strong> olan standartlaştırılmış bir ölçeğe dönüştürülür —
-            CAT4, standartlaştırılmış 11+ testleri ve WISC, WASI gibi profesyonel bilişsel değerlendirmelerin kullandığı ölçek.
+            Ham MYT yetenek tahminleri (θ), <strong className="text-[#1d1d1f]">ortalaması 100 ve standart sapması 15</strong> olan bir ölçeğe dönüştürülür. CAT4 gibi testler de ortalaması 100 olan bir ölçek kullanır; ancak bu, puanların birbirinin yerine geçebileceği anlamına gelmez. Eduentry puanları ulusal bir öğrenci örneklemine dayanmaz ve 70 ile 130 arasında verilir.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
@@ -185,41 +180,40 @@ export default function MetodolojiPage() {
             </table>
           </div>
           <p className="text-xs text-[#6e6e73] mt-3">
-            Çocukların %68'i 85 ile 115 arasında puan alır (ortalamadan ±1 standart sapma dahilinde).
+            Yüzdelik dilimler standart normal dağılım eğrisinden hesaplanan tahminlerdir; testi gerçekten çözen çocukların sonuçlarından elde edilmemiştir.
           </p>
         </section>
 
         {/* International Benchmarks */}
         <section>
-          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Uluslararası kıyaslamalar</h2>
+          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Diğer eğitim sistemleriyle kabaca karşılaştırma</h2>
           <p className="text-[#6e6e73] leading-relaxed mb-6">
-            Eduentry her puan bandını uluslararası alanda tanınan dört eğitim çerçevesiyle eşleştirir;
-            ailelere çocuklarının performansına dair küresel bir bağlam sunar.
+            Rapor, genel puan bandına göre dört eğitim sistemi için kısa bir not ekler. Bu notlar yalnızca yaklaşık bir fikir verir; resmî sınavlardan dönüştürülmüş sonuçlar değildir.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
               {
                 flag: '🇬🇧',
                 name: 'İngiltere Ulusal Müfredatı',
-                detail: 'Puanlar şu kategorilere eşlenir: beklenen seviyenin altında / yaklaşıyor / ulaşıyor / üstünde / yüksek yetenekli. Gramer okuluna giriş için rekabetçi puanlar genellikle 115 ve üstünde.',
+                detail: 'Puan bandının, yaş grubu için beklenen düzeye göre neye işaret edebileceği. Resmî bir öğretmen değerlendirmesi veya 11+ sonucu değildir.',
                 color: 'border-blue-100 bg-blue-50',
               },
               {
                 flag: '🇺🇸',
                 name: 'ABD Sınıf Seviyeleri',
-                detail: 'Puanlar sınıf seviyesinin altında / yaklaşıyor / seviyesinde / üstünde / önemli ölçüde üstünde kategorilerine eşlenir; Common Core ve NAEP yeterlilik tanımlarıyla uyumlu.',
+                detail: 'Puan bandının sınıf seviyesine göre neye işaret edebileceği. Eyalet sınavlarına veya NWEA MAP sonuçlarına dayanmaz.',
                 color: 'border-violet-100 bg-violet-50',
               },
               {
                 flag: '🌍',
                 name: 'PISA (OECD)',
-                detail: 'Puanlar PISA 1–6 yeterlilik seviyelerine eşlenir. OECD ortalama performansı yaklaşık 3. Seviye\'ye karşılık gelir; standartlaştırılmış puan 100\'e yakın.',
+                detail: 'PISA, 15 yaşındaki öğrencilerden oluşan örneklemleri test eder ve çocuklara tek tek puan vermez. Bu yüzden rapordaki not yalnızca kaba bir karşılaştırmadır.',
                 color: 'border-emerald-100 bg-emerald-50',
               },
               {
                 flag: '🎓',
                 name: 'IB Programı',
-                detail: 'Puanlar IB Orta Yıllar Programına, IB Diploma Programı Standart Seviyesine veya Yüksek Seviye derslerine hazırlık düzeyini gösterir.',
+                detail: 'IB programları için genel bir fikir. Okulların kabul kararının yerini tutmaz.',
                 color: 'border-amber-100 bg-amber-50',
               },
             ].map(({ flag, name, detail, color }) => (
@@ -240,9 +234,9 @@ export default function MetodolojiPage() {
           <ul className="space-y-4 mb-6">
             {[
               { title: 'Standartlaştırılmış puan ve performans kategorisi', desc: 'Ortalama-100, SS-15 ölçeğinde bir puan; beş banddan birine yerleştirilmiş: Destek gerekiyor (70–84), Ortalamanın altında (85–94), Ortalama (95–109), Ortalamanın üstünde (110–119) veya Olağanüstü (120+).' },
-              { title: 'Küresel yüzdelik dilim sıralaması', desc: 'Öğrencinin tüm dünyadan aynı yaştaki akranlarına kıyasla nasıl bir performans sergilediği, yüzdelik dilim olarak ifade edilir (örn. ilk %10, ilk %25).' },
+              { title: 'Tahminî yüzdelik dilim', desc: 'Puanın, ortalaması 100 olan standart normal dağılım eğrisinde nereye denk geldiği (örn. ilk %10, ilk %25). Gerçek öğrencilerle yapılmış bir sıralama değildir.' },
               { title: 'Derse göre ayrıntılı dökümü', desc: 'Türkçe, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme için ayrı puanlar ve performans bantları.' },
-              { title: 'Uluslararası karşılaştırma', desc: 'İngiltere Ulusal Müfredatı seviyeleri, ABD sınıf eşdeğerleri, PISA yeterlilik seviyeleri ve IB programı hazırlık durumuna eşlenen puan.' },
+              { title: 'Diğer eğitim sistemleriyle kabaca karşılaştırma', desc: 'İngiltere Ulusal Müfredatı, ABD sınıf seviyesi, PISA ve IB için kısa ve yaklaşık notlar.' },
               { title: 'Yapay zeka tarafından oluşturulan kişiselleştirilmiş öneriler', desc: 'Öğrencinin performans profiline dayalı özgün çalışma önerileri; genel puanı iyileştirme olasılığı en yüksek alanlara odaklanır.' },
             ].map(({ title, desc }) => (
               <li key={title} className="flex gap-3">
@@ -351,13 +345,13 @@ export default function MetodolojiPage() {
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Şeffaflık</h2>
           <div className="space-y-4">
             <p className="text-[#6e6e73] leading-relaxed">
-              Eduentry, her öğrencinin akademik yeteneklerini doğru biçimde yansıtan güçlü ve uyarlanabilir bir değerlendirme yaklaşımı sunar.
+              Eduentry ücretsiz bir ön değerlendirmedir. Çocuğunuzun hangi alanlarda güçlü olduğunu ve nerede çalışmaya ihtiyaç duyduğunu görmenize yardımcı olur.
             </p>
             <p className="text-[#6e6e73] leading-relaxed">
-              Geleneksel değerlendirmeler çoğunlukla sabit soru setleriyle sınırlıdır; bu durum sonuçların öğrencinin gerçek yetenekten çok soruların güçlük düzeyinden etkilenmesine yol açabilir. Eduentry, her öğrencinin yanıtlarına göre soru güçlüğünü sürekli olarak ayarlayan yapay zeka destekli bir uyarlanabilir motor aracılığıyla bu sınırlamayı ortadan kaldırır. Böylece sonuçlar testin yapısından değil, öğrencinin gerçek potansiyelinden kaynaklanır.
+              Puanlar tahminîdir. Ders başına 15 soruya dayanır, ulusal bir öğrenci örneklemine dayanmaz ve yorgunluk veya dikkat dağınıklığı gibi nedenlerle değişebilir. Sorular yapay zekâ ile üretilir.
             </p>
             <p className="text-[#6e6e73] leading-relaxed">
-              Eduentry&apos;nin metodolojisi CAT4, GL Assessment ve WISC&apos;ten farklılık gösterse de sonuçlar, eğitim planlaması ve karar alma süreçleri için güvenilir ve uygulanabilir bir temel sağlar. Resmi tanı değerlendirmesinin gerektiği durumlarda Eduentry, yerleşik psikometrik araçları değerli bir şekilde tamamlar.
+              Eduentry; CAT4, GL Assessment veya WISC&apos;in yerini tutmaz ve puanları bu testlerin puanlarıyla değiştirilemez. IQ testi değildir ve öğrenme güçlüğü tanısı koyamaz. Önemli bir karar vermeden önce çocuğunuzun okuluyla veya bir uzmanla görüşün.
             </p>
           </div>
         </section>

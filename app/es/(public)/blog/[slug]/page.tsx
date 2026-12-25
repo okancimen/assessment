@@ -180,7 +180,7 @@ export default async function ESBlogPostPage({ params }: { params: Promise<{ slu
         <div className="space-y-4">
           {[
             { href: 'https://eduentry.ai/es', title: 'Evaluación de Preparación para Prácticas', desc: 'Test adaptativo gratuito de 34 preguntas para estudiantes de 14+. Informe personalizado e información de IA sobre tu carrera.' },
-            { href: '/es/metodologia', title: 'Nuestra Metodología de Evaluación', desc: 'Puntuación IRT adaptativa en la misma escala de media 100 que usa CAT4.' },
+            { href: '/es/metodologia', title: 'Nuestra Metodología de Evaluación', desc: 'Cómo funcionan las preguntas adaptativas y las puntuaciones, y qué no pueden decir.' },
             { href: '/es', title: 'Evaluación Académica', desc: 'De matemáticas a inglés, de razonamiento verbal a no verbal — test adaptativo gratuito para edades 6-17.' },
           ].map((link) => (
             <a key={link.href} href={link.href} className="flex items-start gap-3 group">

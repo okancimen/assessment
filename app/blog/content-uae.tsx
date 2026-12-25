@@ -105,8 +105,7 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
         <p className="text-gray-700 leading-relaxed mb-4">
           CAT4 reports Standard Age Scores (SAS) for each battery and a mean (overall) SAS.
           The SAS scale has a mean of 100 and a standard deviation of 15 — the same scale
-          used by IQ tests and most professional cognitive assessments. This makes the
-          scores directly comparable to other standardised assessments. For a full breakdown
+          used by IQ tests and most professional cognitive assessments. Scores from different tests still compare children with different groups, so they are not interchangeable. For a full breakdown
           of how the scale maps to percentiles, see our{' '}
           <Link href="/11-plus-sas-scores" className="text-indigo-600 hover:underline font-medium">SAS scores explained</Link> guide.
         </p>
@@ -534,10 +533,7 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           reasoning, and reading comprehension skills transfer across all assessment formats.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Using a standardised adaptive assessment (like Eduentry) before applying gives you
-          a baseline score on the same scale (mean 100, SD 15) used by CAT4, ISEE, and most
-          other standardised admissions tests. This tells you whether your child is likely
-          to be competitive at their target schools and which specific areas need the
+          A free adaptive assessment (like Eduentry) before applying gives you an estimated score in English, maths, verbal and non-verbal reasoning. It cannot be converted to a CAT4 or ISEE score. It can show which areas need the
           most preparation work before the admissions assessment.
         </p>
       </section>
@@ -674,11 +670,8 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           strong position.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A standardised assessment before the admissions round gives you objective data to work with.
-          Eduentry&apos;s free adaptive test produces a score on the same mean-100, SD-15 scale as CAT4
-          — directly comparable. It takes under an hour and requires no registration. Use it as a
-          starting point for realistic school targeting and to identify any cognitive areas worth
-          developing before the formal assessment.
+          A practice assessment before the admissions round can show stronger and weaker areas.
+          Eduentry&apos;s free adaptive test gives an estimated score that cannot be converted to a CAT4 score. It takes about 30–45 minutes and you can start without an account. Use it to find areas worth developing before the formal assessment.
         </p>
       </section>
 
@@ -810,10 +803,10 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Benchmarking Your Child&apos;s Academic Level in Dubai</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          School grades in Dubai vary significantly across curricula and schools. A student&apos;s readiness for GCSE or IB — measured against international peers rather than classmates — is best assessed through a standardised tool independent of school grades.
+          School grades in Dubai vary significantly across curricula and schools. An independent test can help show a student&apos;s readiness for GCSE or IB, alongside school grades.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Adaptive assessments in verbal reasoning, numerical reasoning, and spatial ability measure cognitive potential independent of curriculum. They show where a student sits globally and identify areas worth developing before high-stakes examinations.
+          Adaptive assessments in verbal reasoning, numerical reasoning, and spatial ability are less tied to one curriculum than school tests. They can show areas worth developing before high-stakes examinations.
         </p>
       </section>
 

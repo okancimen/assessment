@@ -263,7 +263,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun güçlü yönlerini keşfedin',
-      body: '6–17 yaş arası çocuklar için ücretsiz uyarlanabilir değerlendirme. Uluslararası kıyaslamalı standartlaştırılmış puan ve konu bazlı detaylı rapor.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -397,8 +397,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuzun dünya genelinde nerede durduğunu öğrenin',
-      body: 'Dubai dahil dünyanın herhangi bir yerindeki öğrenciler için ücretsiz uyarlanabilir değerlendirme. Uluslararası kıyaslamalı standartlaştırılmış puan ve konu bazlı detaylı rapor.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -419,7 +419,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     faqs: [
       {
         q: 'Çocuğumun dünya genelinde akademik olarak nerede durduğunu nasıl öğrenebilirim?',
-        a: "En doğrudan yol, küresel veya büyük ulusal bir kohortla karşılaştırılmış bir yüzdelik dilim puanı üreten standartlaştırılmış bir değerlendirmedir. Eduentry'nin uyarlanabilir değerlendirmesi, raporuna yerleşik PISA ve IB bağlamıyla birlikte İngiltere normlarına göre kalibre edilmiş bir standartlaştırılmış puan üretir. Ulusal okul notları çocuğunuzun sınıf veya yıl grubu içindeki yerini gösterir — standartlaştırılmış bir puan ise küresel dağılımdaki yerini ortaya koyar.",
+        a: "En doğrudan yol, küresel veya büyük ulusal bir kohortla karşılaştırılmış bir yüzdelik dilim puanı üreten standartlaştırılmış bir değerlendirmedir. Eduentry'nin uyarlanabilir değerlendirmesi tahminî puanlar ve PISA, İngiltere, ABD ve IB düzeyleriyle kabaca bir karşılaştırma verir; ulusal ya da uluslararası bir örnekleme dayanmaz. Ulusal okul notları çocuğunuzun sınıf veya yıl grubu içindeki yerini gösterir — standartlaştırılmış bir puan ise küresel dağılımdaki yerini ortaya koyar.",
       },
       {
         q: "Çocuğumun yaşı için 'iyi' bir PISA puanı nedir?",
@@ -440,7 +440,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun gerçekte nerede durduğunu öğrenin',
-      body: "Eduentry'nin ücretsiz uyarlanabilir değerlendirmesi, bir okul notu değil standartlaştırılmış bir puan ve küresel yüzdelik dilim karşılaştırması üretir. bir saat içinde çocuğunuzun gerçek konumunu anlayın.",
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeye başla',
       href: '/tr/akademik-degerlendirme',
     },
@@ -745,7 +745,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     title: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür? Ücretsiz Test Rehberi',
     shortTitle: 'Çocuğunuzun Akademik Seviyesi Nasıl Ölçülür?',
     description:
-      'Çocuğunuzun gerçek akademik seviyesini nasıl öğrenirsiniz? Okul notu yeterli mi? 6–17 yaş için ücretsiz, uluslararası kıyaslamalı değerlendirme.',
+      'Çocuğunuzun gerçek akademik seviyesini nasıl öğrenirsiniz? Okul notu yeterli mi? 6–17 yaş için ücretsiz uyarlanabilir değerlendirme.',
     tldr: 'Uluslararası akranlarla karşılaştırmanın en güvenilir yolu, büyük bir ulusal veya uluslararası örnekleme göre normlanmış standartlaştırılmış bir değerlendirmedir. Ortalama 100, standart sapma 15 olan ölçek, CAT4 ve GL Assessment\'ta kullanılan ölçekle aynıdır. Okul notları yalnızca sınıf içi sıralamayı yansıtır; standartlaştırılmış puan ise geniş dağılımdaki konumu ortaya koyar.',
 
     date: '2026-09-14',
@@ -756,11 +756,11 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       { q: 'Okul notu çocuğumun gerçek akademik seviyesini gösterir mi?', a: 'Kısmen evet, ama sınırlı ölçüde. Okul notu, öğrencinin kendi sınıfı ya da okulu içindeki göreli konumunu yansıtır — ancak ülke genelinde ya da uluslararası standartlarda nerede durduğunu göstermez. Aynı "A" notunu alan iki öğrenci, farklı okullarda ya da farklı ülkelerde oldukça farklı gerçek seviyeleri temsil edebilir. Uluslararası standartlaştırılmış bir değerlendirme, bu bağımsız ve kıyaslanabilir ölçümü sağlar.' },
       { q: 'Çocuğumun seviyesini ücretsiz nasıl öğrenebilirim?', a: 'Eduentry, 6-17 yaş arası çocuklar için tamamen ücretsiz bir uyarlanabilir değerlendirme sunar. Matematik, İngilizce, sözel akıl yürütme ve sayısal akıl yürütme alanlarını kapsar. Sınav bir saatten kısa sürer, kayıt gerekmez ve sonuçlar anında görüntülenir. Puan, PISA, İngiltere Ulusal Müfredatı ve IB standartlarına göre kalibre edilmiş bir yüzdelik dilim ile birlikte sunulur.' },
       { q: '6 yaşındaki çocuk için değerlendirme uygun mu?', a: 'Evet. Eduentry\'nin uyarlanabilir sistemi, soruları her çocuğun verdiği yanıtlara göre gerçek zamanlı olarak ayarlar — çok zor sorulardan sıkılan ya da çok kolay sorularla bunalan çocuğu önler. 6-7 yaş (KS1 / İlkokul 1-2. sınıf eşdeğeri) için tasarlanmış sorular, kelime oyunları ve görsel mantık problemleri içerir. Sınav çocuğa zorlayıcı gelsin ama bunaltmasın diye tasarlanmıştır.' },
-      { q: 'Sonuçlar nasıl yorumlanmalıdır?', a: 'Eduentry puanı 100 ortalamalı, 15 standart sapmalı bir ölçekte sunulur — CAT4 ile aynı format. 100 puan uluslararası ortalama anlamına gelir; 115 yaklaşık ilk %16, 130 ise yaklaşık ilk %2 anlamına gelir. Rapor, yalnızca toplam puanı değil; dört konu alanındaki alt puanları da göstererek hangi alanda güçlendirilmesi gerektiğini net biçimde ortaya koyar.' },
+      { q: 'Sonuçlar nasıl yorumlanmalıdır?', a: 'Eduentry puanı 100 ortalamalı, 15 standart sapmalı bir ölçekte sunulur ve tahminîdir. 100 puan ölçeğin ortalamasıdır; 115 yaklaşık ilk %16, 130 ise yaklaşık ilk %2 anlamına gelir. Rapor, yalnızca toplam puanı değil; dört konu alanındaki alt puanları da göstererek hangi alanda güçlendirilmesi gerektiğini net biçimde ortaya koyar.' },
     ],
     cta: {
       heading: 'Çocuğunuzun akademik seviyesini şimdi ölçün — ücretsiz',
-      body: '6-17 yaş arası çocuklar için bir saatten kısa süren uyarlanabilir değerlendirme. Uluslararası kıyaslamalı standartlaştırılmış puan ve konu bazlı detaylı rapor — kayıt gerekmez.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr',
     },
@@ -1080,7 +1080,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun bilişsel profilini keşfedin — ücretsiz',
-      body: 'Eduentry\'nin uyarlanabilir akademik değerlendirmesi, sözel, sayısal, çalışan bellek ve uzamsal becerileri uluslararası akranlarla kıyaslar. Bir saatten kısa sürer. Kayıt gerekmez.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1112,7 +1112,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuz geleceğe ne kadar hazır?',
-      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi, çocuğunuzun sözel akıl yürütme, sayısal beceri ve problem çözme performansını uluslararası akranlarıyla karşılaştırıyor — güçlü yönlerinin tam olarak nerede yattığını gösteriyor.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1159,7 +1159,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuz iş deneyimine hazır mı?',
-      body: 'Eduentry\'nin ücretsiz staj hazırlık değerlendirmesi 20 dakika sürer ve çocuğunuzun tam olarak nerede durduğunu gösterir — yetenek, alan bilgisi ve profesyonel beceriler — başvurularında kullanabileceği kişiselleştirilmiş bir raporla.',
+      body: 'Eduentry\'nin ücretsiz staj hazırlık değerlendirmesi 20 dakika sürer ve çocuğunuzun güçlü yönlerini ve geliştirebileceği alanları gösterir — yetenek, alan bilgisi ve profesyonel beceriler — başvurularında kullanabileceği kişiselleştirilmiş bir raporla.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: 'https://eduentry.ai/tr',
     },
@@ -1238,7 +1238,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun bilişsel profilini görün — ücretsiz',
-      body: '6–17 yaş için adaptif değerlendirme. Sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve İngilizce uluslararası kıyaslamalı olarak ölçülür — kayıt gerekmez.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1248,8 +1248,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     contentSlug: 'discover-child-strengths-free-academic-test',
     title: 'Çocuğunuzun Güçlü Yönleri: Ücretsiz Akademik Test — 1 Saatte Sonuç',
     shortTitle: 'Çocuğunuzun Akademik Güçlü Yönleri: Ücretsiz Test',
-    description: 'Ücretsiz adaptif test: sözel, sayısal ve görsel-uzamsal zekayı ayrı ayrı ölçer — 1 saatte uluslararası yüzdelik dilim raporu. Karne notları potansiyeli göstermez; bu test gösterir. 6–16 yaş.',
-    tldr: 'Sözel akıl yürütme, sayısal muhakeme ve görsel-uzamsal düşünmeyi bağımsız olarak ölçen ücretsiz adaptif test — bir saat içinde uluslararası yüzdelik dilim raporu. CAT ve IRT metodolojisiyle, CAT4 ve NWEA MAP ile aynı bilimsel temel.',
+    description: '6–16 yaş için ücretsiz uyarlanabilir test: sözel ve sözel olmayan akıl yürütme, matematik ve Türkçe. Yaklaşık 30–45 dakikada her alan için tahminî puan ve çalışılacak konular.',
+    tldr: 'Sözel ve sözel olmayan akıl yürütme, matematik ve Türkçe alanlarında ücretsiz uyarlanabilir test; yaklaşık 30–45 dakikada her alan için tahminî puan. Sonuçlar yol göstericidir, resmî puan değildir.',
     date: '2026-10-01',
     dateModified: '2026-11-04',
     readTime: '10 dk okuma',
@@ -1257,11 +1257,11 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     faqs: [
       {
         q: 'Çocuğumun güçlü ve zayıf yönleri nelerdir?',
-        a: 'Akademik güçlü ve zayıf yönler, okul notlarıyla değil standart bilişsel değerlendirmeyle en doğru şekilde belirlenir. Ücretsiz adaptif test; sözel akıl yürütme (dil kavrama, analoji), sayısal muhakeme (örüntü tanıma, matematiksel mantık) ve görsel-uzamsal düşünme (şekil analizi, zihinsel döndürme) alanlarını bağımsız olarak ölçer ve her alan için yüzdelik dilim puanı üretir. Bu, çocuğunuzun tam olarak nerede güçlü olduğunu, nerede desteğe ihtiyaç duyduğunu ve uluslararası akranlarıyla nasıl kıyaslandığını net biçimde gösterir.',
+        a: 'Tek bir nota değil, çocuğunuzun farklı alanlardaki durumuna bakın. Eduentry’nin ücretsiz uyarlanabilir testi sözel ve sözel olmayan akıl yürütme, matematik ve Türkçe alanlarının her biri için tahminî bir puan verir. Böylece hangi alanların daha güçlü olduğunu, hangilerinde çalışmanın yararlı olabileceğini görürsünüz.',
       },
       {
         q: 'Ücretsiz akademik test ne kadar sürer?',
-        a: 'En fazla bir saat. Adaptif format sayesinde her soru bir öncekinin cevabına göre ayarlanır ve 80 soruluk klasik bir testin ölçüm hassasiyetine çok daha az soruyla ulaşılır.',
+        a: 'Yaklaşık 30–45 dakika. Dört alanın her birinde 15 olmak üzere 60 soru vardır. Her soru önceki yanıtlara göre seçilir.',
       },
       {
         q: 'Hangi yaş grubu için uygundur?',
@@ -1277,19 +1277,19 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Adaptif test nedir, normal testten farkı nedir?',
-        a: 'Standart testte her çocuk aynı zorlukta aynı soruları görür. Bilgisayar Uyarlamalı Testte (CAT) her soru bir önceki yanıta göre seçilir: doğru yanıt daha zor soruya, zorluk daha kolay soruya yönlendirir. Sistem 25–35 soruda çocuğun gerçek yetenek düzeyini hassas biçimde belirler. Bu, CAT4, NWEA MAP ve dijital SAT\'ın arkasındaki metodolojinin aynısıdır.',
+        a: 'Standart testte her çocuk aynı soruları görür. Bilgisayar Uyarlamalı Testte (CAT) doğru yanıttan sonra daha zor, yanlış yanıttan sonra daha kolay bir soru gelir; böylece çocuk kendisine çok kolay ya da çok zor gelen sorularla daha az vakit geçirir. MAP Growth, CAT4 ve dijital SAT da her biri kendi yöntemiyle öğrenciye uyum sağlar.',
       },
       {
         q: 'Test bilimsel olarak geçerli mi?',
-        a: 'Evet. Her soru Madde Tepki Teorisi (IRT) ile kalibre edilmiştir; yani her sorunun güçlük, ayırt edicilik ve şans parametreleri istatistiksel olarak bilinmektedir. Puanlar, CAT4, NWEA MAP, PISA ve Cogat ölçekleriyle uyumlu uluslararası normlara göre yüzdelik dilimlere dönüştürülür.',
+        a: 'Test, yaygın kullanılan bir istatistik modeli olan Madde Tepki Teorisi’ni (IRT) kullanır; ancak sınırları vardır. Soruların zorluğunu biz belirliyoruz ve bu değerler büyük bir öğrenci grubunun sonuçlarıyla sınanmamıştır. Yüzdelik dilimler standart çan eğrisinden tahmin edilir. Sonuçları resmî ya da tanı koyan bir puan olarak değil, bir yol gösterici olarak değerlendirin.',
       },
       {
         q: 'Ücretsiz test çocuğumun üstün yetenekli olup olmadığını gösterir mi?',
-        a: 'Evet. Adaptif bilişsel değerlendirme, üstün yeteneklilikle en güçlü ilişkisi olan üç alanı ölçer: sözel akıl yürütme, sayısal muhakeme ve görsel-uzamsal düşünme. Her üç alanda 90. yüzdeliğin üzerinde puan alan bir çocuk, üstün yetenekli program değerlendirmesinden fayda sağlayabilir. Test bir saatten kısa sürer ve kayıt gerektirmez.',
+        a: 'Hayır. Ücretsiz bir çevrimiçi test üstün yetenek tanısı koyamaz. Yüksek tahminî puanlar, okulla ya da uzman bir psikologla resmî bir değerlendirme (örneğin WISC-V) hakkında konuşmak için bir neden olabilir.',
       },
       {
         q: 'Ücretsiz online test profesyonel değerlendirme kadar güvenilir mi?',
-        a: 'Güvenilirlik fiyata değil, metodolojiye bağlıdır. Testimiz, okullar tarafından profesyonel ortamda uygulanan CAT4 ve NWEA MAP ile aynı Bilgisayar Uyarlamalı Test (CAT) ve Madde Tepki Teorisi (IRT) çerçevelerini kullanmaktadır. Ölçüm hassasiyeti karşılaştırılabilir düzeydedir; fark, profesyonel değerlendirmenin standart denetimli ortamda uygulanmasıdır.',
+        a: 'Güvenilirlik fiyata değil, testin nasıl hazırlandığına bağlıdır. Testimiz uyarlanabilir sorular ve Madde Tepki Teorisi (IRT) kullanır; ancak soru zorluklarını biz belirliyoruz ve puanlar geniş bir öğrenci örneklemine dayanmıyor. CAT4 ve NWEA MAP büyük öğrenci gruplarıyla normlanmıştır, bu yüzden resmî bir karar gerekiyorsa onlar tercih edilmelidir. Testimiz güçlü yanları ve çalışılacak konuları görmek için uygundur.',
       },
       {
         q: 'Test raporu okul karnesinden hangi ek bilgileri verir?',
@@ -1297,7 +1297,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Güçlü yönlerim nelerdir, nasıl anlarım?',
-        a: 'Akademik güçlü yönlerinizi anlamanın en nesnel yolu, farklı bilişsel alanları bağımsız ölçen bir adaptif değerlendirmedir. Sözel akıl yürütmede yüksek puan, dil temelli derslerde ve yazılı anlatımda doğal bir avantajı işaret eder. Sayısal akıl yürütmede güç, matematik ve analitik problemlerde hız ve doğruluk anlamına gelir. Uzamsal güç ise görsel düşünme, mühendislik veya tasarım alanlarındaki potansiyeli gösterir. Ücretsiz test, her alanı uluslararası kıyaslamalı yüzdelik dilimiyle raporlar.',
+        a: 'Akademik güçlü yönlerinizi anlamanın en nesnel yolu, farklı bilişsel alanları bağımsız ölçen bir adaptif değerlendirmedir. Sözel akıl yürütmede yüksek puan, dil temelli derslerde ve yazılı anlatımda doğal bir avantajı işaret eder. Sayısal akıl yürütmede güç, matematik ve analitik problemlerde hız ve doğruluk anlamına gelir. Uzamsal güç ise görsel düşünme, mühendislik veya tasarım alanlarındaki potansiyeli gösterir. Ücretsiz test, her alan için tahminî bir puan verir.',
       },
       {
         q: 'Zayıf yönlerim nelerdir, nasıl geliştirebilirim?',
@@ -1306,7 +1306,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun güçlü yönlerini keşfedin — ücretsiz',
-      body: '6–16 yaş için adaptif değerlendirme. Sözel, sayısal ve uzamsal akıl yürütme uluslararası kıyaslamalı olarak ölçülür — anında rapor, kayıt gerekmez.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz testi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1346,7 +1346,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Çocuğumun gerçek akademik potansiyelini nasıl öğrenebilirim?',
-        a: 'Ücretsiz bir adaptif bilişsel değerlendirme, sözel muhakeme, sayısal muhakeme, görsel-uzamsal muhakeme ve işlem hızını bağımsız olarak ölçer ve her alan için uluslararası normlara göre kalibre edilmiş yüzdelik dilim skoru üretir. Okul notlarının aksine, çocuğunuzun neyi bildiğini bilişsel kapasitesinden ayırır. Eduentry akademik değerlendirmesi bir saatten kısa sürer ve herhangi bir hazırlık gerektirmez.',
+        a: 'Eduentry gibi ücretsiz bir uyarlanabilir değerlendirme sözel ve sözel olmayan akıl yürütme, matematik ve Türkçe alanlarında tahminî puanlar verir. Akıl yürütme puanları ile okul notları arasındaki fark, okulla konuşmak için iyi bir başlangıç olabilir. Yaklaşık 30–45 dakika sürer. Öğrenme güçlüğü tanısı koymaz; çalışma belleğini ya da işlem hızını ölçmez.',
       },
       {
         q: 'Çocuğum okulda düşük performans gösteriyorsa test yaptırmalı mıyım?',
@@ -1371,7 +1371,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun gerçek bilişsel profilini keşfedin — ücretsiz',
-      body: '6–16 yaş için adaptif değerlendirme. Sözel, sayısal, uzamsal muhakeme ve çalışma belleği uluslararası kıyaslamalı olarak ölçülür — anında rapor, kayıt gerekmez.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1476,7 +1476,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: "Çocuğumun güçlü yönlerine hangi yaz aktivitesinin uygun olduğunu nasıl bilirim?",
-        a: "Herhangi bir şey rezerve etmeden önce bir saatten kısa süren ücretsiz bilişsel değerlendirmeyi yapın. Uluslararası kıyaslamalı sözel, sayısal ve uzamsal yüzdelik puanlar üretir. Güçlü sözel profilli bir çocuk tartışma, yazma ve Model BM'de başarılı olur. Sayısal-uzamsal profil kodlama, mühendislik projeleri ve rekabetçi matematiğe yönlendirir.",
+        a: "Herhangi bir şey rezerve etmeden önce bir saatten kısa süren ücretsiz bilişsel değerlendirmeyi yapın. Dört alanda tahminî puanlar verir. Güçlü sözel profilli bir çocuk tartışma, yazma ve Model BM'de başarılı olur. Sayısal-uzamsal profil kodlama, mühendislik projeleri ve rekabetçi matematiğe yönlendirir.",
       },
       {
         q: 'Yaz aktiviteleri takip eden yılda okul başarısını artırır mı?',
@@ -1493,7 +1493,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Yaz başlamadan çocuğunuzun güçlü yönlerini keşfedin — ücretsiz',
-      body: '6–16 yaş için adaptif değerlendirme. Sözel, sayısal ve uzamsal akıl yürütme uluslararası kıyaslamalı olarak ölçülür — anında rapor, kayıt gerekmez.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz testi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1519,9 +1519,9 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       { q: 'Dijital SAT 2026\'da nasıl çalışır?', a: 'Dijital SAT, Çok Aşamalı Adaptif Test (MST) kullanır: Tüm öğrenciler aynı birinci modülü alır ve bu modüldeki performans, ikinci modülü belirler. Birinci modülde çok fazla hata yapan öğrenci daha kolay ikinci modüle yönlendirilir ve bu, maksimum puanlarını yaklaşık 1350 ile sınırlar.' },
       { q: 'Dünya genelinde ortalama IB diploma puanı nedir?', a: 'Dünya genelinde IB Diploma ortalama puanı 45 üzerinden yaklaşık 29–30\'dur. İngiltere\'nin elit üniversitelerine (Oxford, Imperial, UCL) hedefleyen öğrenciler genellikle 40+ puana ihtiyaç duyar.' },
       { q: 'Seçici okul kabulü için çocuğumun kaçıncı yüzdelikte olması gerekir?', a: 'Çoğu İngiltere gramer okulu için 84. yüzdelik veya üzeri (SAS 115+) gereklidir. En rekabetçi okullar için etkin giriş eşiği 97–99. yüzdeliktir. Uluslararası seçici kabuller için 90. yüzdelik genellikle minimum rekabetçi eşiktir.' },
-      { q: 'Çocuğumun uluslararası kıyaslamalara göre nerede durduğunu nasıl öğrenebilirim?', a: 'Eduentry\'nin ücretsiz adaptif değerlendirmesi, çocuğunuzu PISA, GCSE, SAT ve IB standartlarına göre dört bilişsel alanda kıyaslar. Ortalaması 100, standart sapması 15 olan bir standart puan ve uluslararası yüzdelik sıralaması üretir.' },
+      { q: 'Çocuğumun uluslararası kıyaslamalara göre nerede durduğunu nasıl öğrenebilirim?', a: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi dört alanda tahminî puan (ortalama 100, standart sapma 15) verir. Raporda PISA, İngiltere, ABD ve IB düzeyleriyle kabaca bir karşılaştırma vardır; bunlar resmî sınavlardan dönüştürülmüş sonuçlar değildir.' },
     ],
-    cta: { heading: 'Çocuğunuzun uluslararası konumunu görün', body: 'UK, ABD, PISA ve IB standartlarına göre standart puan ve yüzdelik sıralaması ile ücretsiz adaptif değerlendirme.', label: 'Ücretsiz değerlendirmeyi başlat', href: '/tr/akademik-degerlendirme' },
+    cta: { heading: 'Çocuğunuzun dört alandaki durumunu görün', body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.', label: 'Ücretsiz değerlendirmeyi başlat', href: '/tr/akademik-degerlendirme' },
   },
   {
     slug: 'standart-puan-nedir',
@@ -1573,12 +1573,12 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       { q: 'Büyüme takibi neden önemlidir?', a: 'MAP\'ın en değerli özelliklerinden biri büyüme takibidir. NWEA yalnızca durum için değil, büyüme için de normlar yayımlar. Matematikte güzden ilkbahara tipik büyüme: K–2. Sınıf yaklaşık 15–17 RIT puan; 3–5. Sınıf yaklaşık 10–15 RIT puan; 6–8. Sınıf yaklaşık 7–10 RIT puan. Bu normların üzerinde büyüyen bir çocuk hızlandırılmış büyüme göstermektedir.' },
       { q: 'Yüksek MAP puanı üstün yetenekli tanımlama için ne anlama gelir?', a: 'Pek çok bölgede yüksek MAP Growth puanı, üstün yetenekli yönlendirmeyi tetikleyen temel göstergelerden biridir. Yaygın eşikler bir veya daha fazla alanda 90 veya 95. yüzdeliktir. Çocuğunuzun MAP puanı bu eşiklerde veya üzerindeyse okuldan açıkça üstün yetenekli değerlendirme yönlendirmesi istemek yerinde olur.' },
       { q: 'Düşük MAP puanına ne yapmalıyım?', a: '25. yüzdeliğin altında MAP puanı veya normun önemli ölçüde altında büyüme eğrisi, çocuğunuzun ek akademik destek ihtiyacı olabileceğini gösterir. İlk adım, MAP sonucunun sınıf performansıyla tutarlı olup olmadığını anlamak için öğretmenle görüşmektir. MAP tek bir veri noktasıdır; sınıf performansı güçlüyse ama MAP puanları düşükse bu tutarsızlık incelenmeye değer.' },
-      { q: 'MAP puanları Eduentry gibi uluslararası değerlendirmelerle nasıl karşılaştırılır?', a: 'MAP\'ın RIT ölçeği doğrudan uluslararası standartlaştırılmış puanlarla (ortalama 100, SD 15) karşılaştırılamaz çünkü farklı ölçüm sistemleri kullanırlar. Ancak ikisi de adaptif testleri ve IRT kalibrasyonunu kullanan psikometrik olarak sağlam değerlendirmelerdir. Uluslararası konumlandırma için Eduentry gibi uluslararası normlarla kıyaslayan değerlendirmeler daha doğrudan karşılaştırma sağlar.' },
+      { q: 'MAP puanları Eduentry gibi uluslararası değerlendirmelerle nasıl karşılaştırılır?', a: 'MAP\'ın RIT ölçeği doğrudan uluslararası standartlaştırılmış puanlarla (ortalama 100, SD 15) karşılaştırılamaz çünkü farklı ölçüm sistemleri kullanırlar. İkisi de uyarlanabilir sorular kullanır; ancak MAP geniş bir öğrenci örneklemiyle normlanmıştır, Eduentry puanları ise tahminîdir. Bu yüzden biri diğerine çevrilemez.' },
       { q: 'MAP puanım neden yüzde doğru değil?', a: 'MAP Growth, bilgi kümesini K–12 süresince kapsayan eşit aralıklı bir ölçek olan RIT ölçeğini kullanır. Yüzde doğru, testin güçlük derecesine ve soruların seçimine bağlıdır — sabit bir referans noktası sağlamaz. RIT puanı ise adaptif olup hangi sorular seçilirse seçilsin aynı düzey bilgiyi her zaman aynı RIT değerinde ölçer.' },
     ],
     cta: {
-      heading: 'Çocuğunuzun uluslararası konumunu görün',
-      body: 'Uluslararası bilişsel değerlendirmelerin kullandığı ölçekle standart puan ve yüzdelik sıralaması içeren ücretsiz adaptif değerlendirme.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1687,12 +1687,12 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       { q: 'Sınır bölge nedir?', a: 'Çoğu okul, yayımlanan geçiş puanının iki ile dört SAS puanı her iki tarafında gayri resmi bir sınır bandı uygular. Bu banttaki çocuklar ikincil kriterlere (kardeş, mesafe) göre değerlendirilir. Sınır bölgede olmak başarısızlıkla aynı anlama gelmez.' },
       { q: 'Hangi sınav kurulları kullanılır?', a: 'GL Assessment (Kent, Essex, Hertfordshire ve birçok bireysel okul), ayrı kağıtlarda Sözel Akıl Yürütme, Sözel Olmayan Akıl Yürütme, İngilizce ve Matematik sınar ve SAS üretir. CEM (Durham Üniversitesi, Buckinghamshire ve diğerleri), soruları konu bazında etiketlemeden sözel yetenek, sayısal akıl yürütme ve uzamsal becerileri harmanlar.' },
       { q: '11+ itiraz süreci nasıl işler?', a: '11+\'dan sonra yer verilmezse bağımsız bir panele itiraz hakkınız vardır. İtirazlar iki gerekçeyle kabul edilebilir: idari kriterlerin uygulanmasındaki hata veya çocuğun okul büyüklüğü sınırlamasından daha ağır basan menfaatleri. Gramer okulu itirazları pratikte kazanılması daha zordur; ancak çocuğun sınav günü hasta olduğuna dair tıbbi kanıt gibi zorlayıcı kanıtlar varsa başarılı olabilir.' },
-      { q: 'Eduentry puanları gramer okulu 11+ ile nasıl ilişkilidir?', a: 'Eduentry, GL Assessment ile aynı standartlaştırılmış ölçeği (ortalama 100, standart sapma 15) kullanır. 115 Eduentry puanı çocuğu 84. yüzdeliğe yerleştirir — bu, Londra dışındaki çoğu gramer okulu için rekabetçi giriş aralığına karşılık gelir. 121 Eduentry puanı yaklaşık 92. yüzdeliğe karşılık gelir.' },
+      { q: 'Eduentry puanları gramer okulu 11+ ile nasıl ilişkilidir?', a: 'Eduentry puanlarının da ortalaması 100, standart sapması 15\'tir; ancak bunlar tahminîdir ve resmî 11+ puanlarının yerine geçmez. 115 Eduentry puanı, çocuğun 11+ sınavında 115 alacağı anlamına gelmez. Güçlü ve zayıf dersleri görmek ve ilerlemeyi izlemek için kullanın.' },
       { q: 'GL Assessment mi CEM mi daha zor?', a: 'CEM sınavının çoğu aile için GL Assessment\'tan daha zor olduğu düşünülür çünkü soruları konu bazında etiketlemez ve standart sözel akıl yürütme alıştırma kitaplarıyla hazırlanmak daha zordur. GL Assessment kategorilere ayrılmış soru türleriyle belirli bir sınava hazırlanmaya olanak tanır. Her iki format da giriş standardı aynı olup hedef okulunuzun hangi kurulu kullandığını bilmek, hazırlık materyali satın almadan önce temel adımdır.' },
     ],
     cta: {
-      heading: 'Çocuğunuzun gramer okulu şansını öğrenin',
-      body: 'İngiltere genelinde gramer okulu giriş sınavlarının kullandığı ölçekle standart puan ve yüzdelik sıralaması içeren ücretsiz adaptif değerlendirme.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1721,8 +1721,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       { q: 'Çocuğum deneme 11+ sınavına girmeli mi?', a: 'Evet — zamanlı koşullarda tam deneme sınavları en etkili hazırlık biçimlerinden biridir. Sınav dayanıklılığı oluşturur, sınav kaygısını azaltır ve zamansız pratik sırasında görünmez olan zaman yönetimi zayıflıklarını ortaya çıkarır. Gerçek sınavdan 2–3 ay önce en az 3–4 tam deneme yapılması hedeflenmelidir.' },
     ],
     cta: {
-      heading: 'Çocuğunuzun 11+ kıyaslamasını bugün alın',
-      body: 'Standartlaştırılmış puan, yüzdelik sıralaması ve yapay zeka destekli önerilerle İngilizce, Matematik, Sözel ve Sözel Olmayan Akıl Yürütme alanlarında ücretsiz adaptif değerlendirme.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz 11+ pratik testini başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1773,7 +1773,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun şu an nerede durduğunu öğrenin',
-      body: '6–17 yaş arası çocuklar için ücretsiz uyarlanabilir değerlendirme. Eleştirel düşünme, sözel ve sayısal akıl yürütme alanlarında uluslararası kıyaslamalı standartlaştırılmış puan.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1816,7 +1816,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     title: '11+ Sınavı Nedir? Seçici Lise (Gramer Okulu) Girişi için Tam Ebeveyn Rehberi',
     shortTitle: '11+ Sınavı Nedir? Eksiksiz Rehber',
     description: '11+ seçici lise (gramer okulu) sınavı hakkında eksiksiz ebeveyn rehberi: neler test edilir, puanlama nasıl çalışır, 3 büyük hata ve çocuğunuzun gerçek seviyesini nasıl ölçersiniz.',
-    tldr: '11+ sınavı; İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme olmak üzere dört alanı test eder — ancak müfredat bilgisini değil, akıl yürütme yeteneğini ölçer. Okul karnesi 11+ başarısının zayıf bir göstergesidir. En büyük üç hata: taban belirlenmeden pratik yapmak, ham yüzde puanlarını yorumlamak ve erken baskı oluşturmak. Çocuğunuzun gerçek 11+ seviyesini ölçmenin en doğru yolu, PISA ve GCSE\'nin kullandığı aynı psikometrik yöntem olan 2PL IRT uyarlanabilir değerlendirmedir.',
+    tldr: '11+ sınavı; İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme olmak üzere dört alanı test eder — ancak müfredat bilgisini değil, akıl yürütme yeteneğini ölçer. Okul karnesi 11+ başarısının zayıf bir göstergesidir. En büyük üç hata: taban belirlenmeden pratik yapmak, ham yüzde puanlarını yorumlamak ve erken baskı oluşturmak. Ücretsiz bir uyarlanabilir test hangi derslerden başlayacağınızı gösterebilir; gerçek sınava en yakın olan ise resmî deneme kitapçıklarıdır.',
     date: '2026-10-07',
     dateModified: '2026-10-07',
     readTime: '12 dk okuma',
@@ -1840,7 +1840,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuzun gerçek 11+ seviyesini ücretsiz öğrenin',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
       body: '6-17 yaş arası çocuklar için ücretsiz uyarlanabilir akademik değerlendirme. 11+\'da test edilen dört alanda — İngilizce, Matematik, Sözel ve Sözel Olmayan Akıl Yürütme — standart puan alın.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: 'https://eduentry.com/tr',
@@ -1913,8 +1913,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuzun uluslararası arenada nerede durduğunu görün',
-      body: 'Bilişsel değerlendirmeler tarafından uluslararası ölçekte kullanılan standartlaştırılmış puan ve yüzdelik sıralaması ile ücretsiz uyarlanabilir değerlendirme.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz Değerlendirmeyi Başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -1949,8 +1949,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuzun uluslararası arenada nerede durduğunu görün',
-      body: 'Dünya genelindeki üstün zekâ tanılamasında kullanılan standartlarla aynı kıyaslamalı — ücretsiz uyarlanabilir değerlendirme ile standartlaştırılmış puan ve yüzdelik sıralama.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz Değerlendirmeyi Başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2112,12 +2112,12 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Dubai\'deki lise öğrencisinin akademik seviyesini nasıl ölçebilirim?',
-        a: 'Uluslararası standartlarla kıyaslamalı bir ölçüm için adaptif akademik değerlendirmeler kullanılabilir. Eduentry\'nin ücretsiz değerlendirmesi, sözel, sayısal ve görsel-uzamsal alanları test ederek öğrencinin dünya genelindeki konumunu gösterir; özellikle Dubai gibi çok müfredatlı ortamlarda okul notu dışında bir referans noktası sağlar.',
+        a: 'Uluslararası standartlarla kıyaslamalı bir ölçüm için adaptif akademik değerlendirmeler kullanılabilir. Eduentry\'nin ücretsiz değerlendirmesi, sözel ve sözel olmayan alanlar ile matematik ve Türkçede tahminî puanlar verir; okul notunun yanında ek bir bilgi olarak kullanılabilir, resmî bir uluslararası karşılaştırma değildir.',
       },
     ],
     cta: {
-      heading: 'Dubai\'deki çocuğunuzun akademik seviyesini uluslararası standartlarla ölçün',
-      body: 'Ücretsiz adaptif değerlendirme — herhangi bir müfredattan, herhangi bir ülkeden erişilebilir. Sözel, sayısal ve görsel-uzamsal alanlarda standardize edilmiş puan ve ayrıntılı rapor.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2152,7 +2152,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'MAP testi yerine hangi ücretsiz alternatif kullanılabilir?',
-        a: 'Eduentry\'nin adaptif akademik değerlendirmesi, MAP ile aynı IRT altyapısını kullanır ve 6-17 yaş arası çocukları sözel akıl yürütme, sayısal akıl yürütme, matematik ve İngilizce alanlarında test eder. Puanlar PISA, CAT4 ve NWEA MAP ölçekleriyle uyumlu uluslararası normlara göre yüzdelik dilimlere dönüştürülür. Kayıt gerekmez, tamamen ücretsizdir ve bir saatten kısa sürer.',
+        a: 'Eduentry\'nin uyarlanabilir akademik değerlendirmesi 6–17 yaş arası çocuklara sözel akıl yürütme, sözel olmayan akıl yürütme, matematik ve Türkçe soruları sorar ve tahminî puanlar verir. Bu puanlar RIT puanına çevrilemez ve MAP sonucunun yerine geçmez. Ücretsizdir, yaklaşık 30–45 dakika sürer ve başlamak için hesap gerekmez.',
       },
       {
         q: 'MAP Growth ile MAP testi aynı şey mi?',
@@ -2160,8 +2160,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuzun MAP düzeyini ücretsiz ölçün',
-      body: 'Eduentry\'nin adaptif değerlendirmesi MAP ile aynı IRT metodolojisini kullanır. 6-17 yaş için ücretsiz — sözel, sayısal ve İngilizce alanlarında uluslararası kıyaslamalı puan.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2246,7 +2246,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'WISC-V randevusundan önce çocuğunuzun nerede durduğunu görün',
-      body: 'Sorular Türkçedir. Eduentry\'nin ücretsiz akademik değerlendirmesi sözel, sayısal ve akıl yürütme becerilerini uluslararası akran grubuyla karşılaştırır. Tam bir psikoeğitimsel değerlendirme talep etmeden önce çocuğunuzun profilini anlayın.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz akademik değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2412,8 +2412,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuzun tam olarak nerede durduğunu öğrenin — ulusal ve küresel düzeyde',
-      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi çocuğunuzu Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme\'de uluslararası bir akran grubuyla karşılaştırır. 30–45 dakika. Anında standartlaştırılmış puan ve yüzdelik dilim. Hesap gerekmez.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2444,8 +2444,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuzun küresel sıralamadaki yerini öğrenin — sadece ABD\'de değil',
-      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi çocuğunuzu uluslararası bir akran grubuyla karşılaştırır — PISA, İngiltere Ulusal Müfredatı ve IB standartlarına göre kalibre edilmiştir. 30–45 dakika. Hesap gerekmez.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Küresel kıyaslamayı başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2464,7 +2464,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     faqs: [
       {
         q: 'Çocuklar için en iyi ücretsiz çevrimiçi akademik değerlendirme hangisidir?',
-        a: 'Güçlü bir ücretsiz değerlendirme en az dört alanı (Matematik, İngilizce, Sözel Muhakeme, Sözel Olmayan Muhakeme) kapsar, IRT uyarlanabilir test kullanır ve ulusal ya da uluslararası normlara dayalı bir referans grubuna göre standartlaştırılmış puan bildirir. Eduentry, 6–17 yaş için tüm dört alanda ücretsiz uyarlanabilir değerlendirme sunar; uluslararası yüzdelik dilim verir, 30–45 dakika sürer ve hesap gerektirmez.',
+        a: 'Güçlü bir ücretsiz değerlendirme en az dört alanı (Matematik, İngilizce, Sözel Muhakeme, Sözel Olmayan Muhakeme) kapsar, IRT uyarlanabilir test kullanır ve ulusal ya da uluslararası normlara dayalı bir referans grubuna göre standartlaştırılmış puan bildirir. Eduentry, 6–17 yaş için tüm dört alanda ücretsiz uyarlanabilir değerlendirme sunar; puanları tahminîdir ve ulusal ya da uluslararası bir örnekleme dayanmaz; 30–45 dakika sürer ve hesap gerektirmez.',
       },
       {
         q: 'Ücretsiz bir çevrimiçi değerlendirme resmi bir değerlendirmenin yerini tutabilir mi?',
@@ -2480,8 +2480,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Ücretsiz uyarlanabilir akademik değerlendirme — dört alan, 25 dakika, anlık sonuçlar',
-      body: 'Eduentry, İngilizce, Matematik, Sözel Muhakeme ve Sözel Olmayan Muhakeme\'de IRT uyarlanabilir test kullanır. 6–17 yaş. Standartlaştırılmış puan (ortalama 100, SD 15) ve uluslararası yüzdelik dilim. Hesap, satın alma, kayıt gerekmez.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2512,12 +2512,12 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Çocuklar için ücretsiz çevrimiçi sözel ve sözel olmayan muhakeme testi var mı?',
-        a: 'Eduentry, Matematik ve İngilizce\'nin yanı sıra hem Sözel Muhakeme hem de Sözel Olmayan Muhakeme içeren ücretsiz uyarlanabilir değerlendirme sunar. 6–17 yaşı kapsar, 30–45 dakika sürer, uluslararası yüzdelik dilimleriyle standartlaştırılmış puanlar (ortalama 100, SD 15) üretir ve kayıt gerektirmez. Sorular Türkçedir; İngilizce sürümü de vardır. Sözel ve sözel olmayan bileşenler ayrı ayrı puanlandırılır.',
+        a: 'Eduentry, Matematik ve İngilizce\'nin yanı sıra hem Sözel Muhakeme hem de Sözel Olmayan Muhakeme içeren ücretsiz uyarlanabilir değerlendirme sunar. 6–17 yaşı kapsar, 30–45 dakika sürer, tahminî puanlar (ortalama 100, SD 15) verir ve kayıt gerektirmez. Sorular Türkçedir; İngilizce sürümü de vardır. Sözel ve sözel olmayan bileşenler ayrı ayrı puanlandırılır.',
       },
     ],
     cta: {
-      heading: 'Sözel ve sözel olmayan muhakemeyi ücretsiz test edin — 25 dakika, uluslararası yüzdelik dilim',
-      body: 'Eduentry\'nin uyarlanabilir değerlendirmesi tüm dört alanı kapsar: Türkçe, Matematik, Sözel Muhakeme ve Sözel Olmayan Muhakeme. 6–17 yaş. Hesap gerekmez. Sorular Türkçedir.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2588,8 +2588,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: '9 yaşındaki çocuğunuzun tam olarak nerede durduğunu öğrenin — ulusal ve uluslararası düzeyde',
-      body: 'Eduentry\'nin ücretsiz uyarlanabilir değerlendirmesi Matematik, İngilizce, Sözel ve Sözel Olmayan Muhakeme\'de standartlaştırılmış puanlar verir — uluslararası yüzdelik dilimle birlikte. 30–45 dakika. Hesap gerekmez. 6–17 yaş.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2802,7 +2802,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Çocuğunuzun gerçek profilini 1 saatte görün',
-      body: 'Adaptif akademik değerlendirmemiz 7–17 yaş çocukların sözel, sayısal ve akıl yürütme güçlerini uluslararası kıyaslamalı yüzdelik dilimlerle raporlar. Güçlü ve zayıf yönleri somut biçimde görmek için hesap açmak gerekmez.',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },
@@ -2845,8 +2845,8 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Çocuğunuz CAT4 ile aynı ölçekte nasıl bir konumda?',
-      body: 'Eduentry\'nin ücretsiz adaptif değerlendirmesi CAT4 ile aynı ortalama 100, standart sapma 15 ölçeğini kullanır ve Sözel Akıl Yürütme, Sayısal Akıl Yürütme ve Soyut Akıl Yürütme alanlarını kapsar. Bir saatten az sürer, kayıt gerekmez.',
+      heading: 'Çocuğunuzun dört alandaki durumunu görün',
+      body: '6–17 yaş için ücretsiz uyarlanabilir test: Türkçe, matematik, sözel ve sözel olmayan akıl yürütme. Yaklaşık 30–45 dakikada tahminî puanlar ve çalışılacak konular. Başlamak için hesap gerekmez.',
       label: 'Ücretsiz değerlendirmeyi başlat',
       href: '/tr/akademik-degerlendirme',
     },

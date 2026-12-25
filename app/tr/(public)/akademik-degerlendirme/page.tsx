@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: 'Uyarlamalı zorluk nasıl çalışır?',
-    a: "Yapay zekamız, Madde Tepki Teorisi'ni (IRT) kullanarak çocuğunuzun yanıtlarına göre soru zorluğunu gerçek zamanlı olarak ayarlar. Bu, sabit bir testten çok daha hassas bir yetenek tahmini sağlar.",
+    a: "Yapay zekamız, Madde Tepki Teorisi'ni (IRT) kullanarak çocuğunuzun yanıtlarına göre soru zorluğunu gerçek zamanlı olarak ayarlar.",
   },
   {
     q: 'Test ne kadar sürer?',
@@ -91,7 +91,7 @@ export default function TrAkademikDegerlendirmePage() {
             <span className="text-[#4F46E5]">Gerçek Seviyesini Öğrenin</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            Türkçe, Matematik, Sözel ve Sözel Olmayan Muhakemeyi kapsayan uyarlanabilir bir değerlendirme — İngiltere&apos;deki seçici okullarla aynı standart ölçekte puanlanır. Hesap gerekmez ve ilerlemeniz otomatik kaydedilir.
+            Türkçe, Matematik, Sözel ve Sözel Olmayan Muhakemeyi kapsayan uyarlanabilir bir değerlendirme. Hesap gerekmez ve ilerlemeniz otomatik kaydedilir.
           </p>
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-[#6e6e73] mb-5">
             {['Ücretsiz · kayıt gerekmez', 'Anında standardize skor', 'İstediğiniz zaman duraklatın', '6–17 yaş'].map((t) => (
@@ -115,7 +115,7 @@ export default function TrAkademikDegerlendirmePage() {
           <div className="grid sm:grid-cols-3 gap-6">
             {[
               { step: '1', title: 'Ad ve Yaş Girin', desc: 'Hesap gerekmez. Sadece çocuğunuzun adı ve yaşı yeterli.' },
-              { step: '2', title: 'Uyarlamalı Sorular', desc: "Yapay zeka, IRT kullanarak her soruyu çocuğunuzun gerçek seviyesine göre ayarlar." },
+              { step: '2', title: 'Uyarlamalı Sorular', desc: "Yapay zeka, IRT kullanarak her soruyu çocuğunuzun yanıtlarına göre ayarlar." },
               { step: '3', title: 'Anında Sonuçlar', desc: 'Genel standardize skor ve konu bazlı sonuçları hemen görün. Tam analiz için ücretsiz kayıt olun.' },
             ].map((s) => (
               <div key={s.step} className="bg-white rounded-3xl border border-[#d2d2d7] p-6">

@@ -151,8 +151,8 @@ export default function NonVerbalReasoningPage() {
           <h2 className="text-2xl font-bold text-gray-900">Non-verbal reasoning scores</h2>
           <p className="text-gray-700 leading-relaxed">
             NVR results are reported as a <strong>Standardised Age Score (SAS)</strong> — mean 100, SD 15. The
-            same scale is used in GL Assessment, CEM, and CAT4 Non-Verbal tests, so scores are directly
-            comparable across providers.
+            same scale is used in GL Assessment, CEM, and CAT4 Non-Verbal tests, but each provider uses its own
+            test and reference group, so the scores are not interchangeable.
           </p>
           <div className="rounded-xl border border-gray-100 overflow-hidden">
             <table className="w-full text-sm">
@@ -236,7 +236,7 @@ export default function NonVerbalReasoningPage() {
             ))}
             <Link href="/11-plus" className="border border-indigo-100 rounded-xl p-4 hover:border-indigo-300 hover:bg-indigo-50/40 transition-colors">
               <div className="font-semibold text-indigo-700 text-sm">← Back to 11+ hub</div>
-              <div className="text-xs text-gray-500 mt-1">Free practice tests with instant SAS scores</div>
+              <div className="text-xs text-gray-500 mt-1">Free practice tests with instant estimated scores</div>
             </Link>
           </div>
         </section>
@@ -245,8 +245,8 @@ export default function NonVerbalReasoningPage() {
         <section className="bg-emerald-600 rounded-3xl p-10 text-center text-white">
           <h2 className="text-2xl font-bold mb-3">Get your child&rsquo;s NVR score now</h2>
           <p className="text-emerald-100 mb-6 text-sm leading-relaxed max-w-md mx-auto">
-            Eduentry&rsquo;s adaptive test gives an instant standardised Non-Verbal Reasoning score
-            (mean 100, SD 15) — the same scale as GL Assessment 11+ and CAT4. Free, no subscription.
+            Eduentry&rsquo;s adaptive test gives an instant estimated score for Non-Verbal Reasoning
+            and shows which topics to practise. Free, no subscription.
           </p>
           <Link href="/academic-assessment" className="inline-block bg-white text-emerald-600 px-8 py-4 rounded-xl font-semibold hover:bg-emerald-50 transition-colors">
             Start free NVR assessment →

@@ -14,11 +14,11 @@ export default function Image() {
           Besplatnaya akademicheskaya ocenka dlya vsekh detey mira
         </div>
         <div style={{ fontSize: 26, color: '#6b7280', marginBottom: 48, maxWidth: 800 }}>
-          Besplatno · ИИ · 6-17 let · UK, PISA, IB standarty
+          Besplatno · ИИ · 6-17 let · 4 predmeta
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
           <div style={{ background: '#eef2ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Standartizirovannye bally</div>
-          <div style={{ background: '#eef2ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Mezhdunarodnyy benchmarking</div>
+          <div style={{ background: '#eef2ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>60 voprosov</div>
           <div style={{ background: '#eef2ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>4 predmeta</div>
         </div>
         <div style={{ position: 'absolute', bottom: 32, right: 60, fontSize: 20, color: '#9ca3af' }}>eduentry.com/ru/o-nas</div>

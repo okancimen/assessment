@@ -9,19 +9,19 @@ import { REVIEWER_SCHEMA, ReviewedByStamp, ReviewedByBox } from '@/components/bl
 
 export const metadata: Metadata = {
   title: { absolute: 'Standardised Score Guide (Mean 100, SD 15) | Eduentry' },
-  description: 'How Eduentry uses Item Response Theory to produce standardised academic scores (mean 100, SD 15) for ages 6–17, benchmarked internationally.',
-  keywords: 'Item Response Theory children, IRT adaptive assessment, standardised score children, MAP estimation, educational benchmarking methodology, adaptive testing UK',
+  description: 'How Eduentry uses Item Response Theory to estimate academic scores (mean 100, SD 15) for ages 6–17, what the scores mean and what they cannot tell you.',
+  keywords: 'Item Response Theory children, IRT adaptive assessment, standardised score children, MAP estimation, adaptive testing methodology, adaptive testing UK',
   alternates: { canonical: 'https://eduentry.com/methodology', languages: METHODOLOGY_LANGUAGES },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: 'Standardised Score Guide (Mean 100, SD 15) & IRT | Eduentry',
-    description: '2PL Item Response Theory, MAP estimation, standardised scoring (mean 100, SD 15) and international benchmarking against UK National Curriculum, PISA, US and IB frameworks.',
+    description: 'Adaptive questions, 2PL Item Response Theory and MAP estimation: how the scores are worked out, what they mean and what they cannot tell you. Ages 6–17.',
     url: 'https://eduentry.com/methodology',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Standardised Score Guide (Mean 100, SD 15) & IRT | Eduentry',
-    description: '2PL Item Response Theory, MAP estimation and international benchmarking against UK, PISA, US and IB frameworks. Ages 6–17.',
+    description: 'Adaptive questions, 2PL Item Response Theory and MAP estimation: how the scores are worked out, what they mean and what they cannot tell you. Ages 6–17.',
     images: ['https://eduentry.com/methodology/opengraph-image'],
   },
 }
@@ -39,7 +39,7 @@ const METHODOLOGY_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
   headline: '2PL IRT Adaptive Testing Methodology — How Eduentry Scores Work',
-  description: 'Technical explanation of how Eduentry uses 2-Parameter Logistic Item Response Theory and MAP estimation to produce standardised academic scores and international percentile rankings for children aged 6–17.',
+  description: 'How Eduentry uses 2-Parameter Logistic Item Response Theory and MAP estimation to produce estimated academic scores and percentiles for children aged 6–17, and the limits of those scores.',
   url: 'https://eduentry.com/methodology',
   datePublished: '2026-01-01T00:00:00+00:00',
   dateModified: '2026-12-09T00:00:00+00:00',
@@ -53,7 +53,6 @@ const METHODOLOGY_SCHEMA = {
     { '@type': 'Thing', name: 'Adaptive Testing' },
     { '@type': 'Thing', name: 'Maximum A Posteriori Estimation' },
     { '@type': 'Thing', name: 'Standardised Scoring' },
-    { '@type': 'Thing', name: 'International Academic Benchmarking' },
   ],
 }
 
@@ -64,27 +63,27 @@ const METHODOLOGY_FAQ_SCHEMA = {
     {
       '@type': 'Question',
       name: 'What is Item Response Theory (IRT)?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Item Response Theory (IRT) is a statistical framework that models the relationship between a person\'s latent ability and the probability of answering a question correctly. Unlike classical test theory, IRT accounts for question difficulty, discrimination, and guessing. Eduentry uses a 2-Parameter Logistic (2PL) model — the same model used in PISA, CAT4, and NFER standardised assessments.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Item Response Theory (IRT) is a statistical framework that relates a person\'s ability to the probability of answering a question correctly. Unlike a simple count of right answers, it takes the difficulty of each question into account. Eduentry uses a 2-Parameter Logistic (2PL) model, which uses each question\'s difficulty and discrimination.' },
     },
     {
       '@type': 'Question',
       name: 'How does Eduentry calculate a standardised score?',
-      acceptedAnswer: { '@type': 'Answer', text: 'After each session, Eduentry applies Maximum A Posteriori (MAP) estimation — a Bayesian method — to estimate a child\'s latent ability (θ) from their pattern of responses. This θ is then linearly transformed to a standardised scale with mean 100 and standard deviation 15, matching the scale used by NFER, GL Assessment, CAT4, and WISC-V.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Eduentry applies Maximum A Posteriori (MAP) estimation, a Bayesian method, to estimate a child\'s ability (θ) from their answers and the difficulty of the questions. This θ is then converted to a scale with mean 100 and standard deviation 15, reported from 70 to 130. The scores are estimates and are not based on a national sample of children.' },
     },
     {
       '@type': 'Question',
       name: 'How does Eduentry select question difficulty?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Questions are chosen adaptively so that each item difficulty matches the child\'s current estimated ability. This targets the point of maximum information gain — the same principle used in computer-adaptive tests like the Digital SAT and GRE. The result is a shorter, more precise assessment than a fixed-form test.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Each question\'s difficulty is chosen to match the child\'s current estimated ability, so less time goes on questions that are far too easy or far too hard. The difficulty moves by at most two levels at a time on a ten-level scale.' },
     },
     {
       '@type': 'Question',
       name: 'How accurate is Eduentry\'s standardised score?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Over 15 adaptive questions per subject, the Standard Error of Measurement (SEM) is approximately ±5–7 standardised score points. This is comparable to a short-form professional assessment. Scores should be interpreted as a meaningful diagnostic estimate rather than a single definitive number, and retesting after a period of practice will track genuine progress.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'With 15 questions per subject, the model\'s own margin of error is roughly 6 to 8 points either way for each subject. That figure comes from the statistical model, not from a trial with pupils. Treat the score as an estimate: a tired or distracted child can score lower.' },
     },
     {
       '@type': 'Question',
       name: 'How does Eduentry compare to CAT4, NFER, or GL Assessment?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Eduentry uses the same IRT methodology and standardised scoring scale as professional tools including CAT4 and GL Assessment. It is a free, accessible diagnostic designed to identify strengths and gaps and track progress. It is not a replacement for invigilated assessments used in formal school selection, but the standardised score is directly interpretable alongside professional results.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'CAT4, NFER and GL Assessment tests are standardised on large samples of pupils and are usually taken under supervision. Eduentry is a free practice benchmark taken at home. It also reports scores around an average of 100, but the scores are not interchangeable and Eduentry does not replace those tests.' },
     },
   ],
 }
@@ -105,9 +104,7 @@ export default function MethodologyPage() {
           <p className="text-sm font-semibold text-indigo-600 uppercase tracking-wide mb-3">Methodology</p>
           <h1 className="text-4xl font-bold text-gray-900 mb-4">How Eduentry&rsquo;s Adaptive Assessment Works</h1>
           <p className="text-xl text-gray-500 leading-relaxed mb-6">
-            Eduentry uses the same psychometric methodology as professional cognitive assessments —
-            Item Response Theory with adaptive questioning — to produce accurate, internationally
-            comparable scores for children aged 6–17.
+            Eduentry uses adaptive questions and Item Response Theory, a well-known statistical method in educational testing, to estimate how a child aged 6–17 is doing in four areas. This page explains how the scores are worked out and what they cannot tell you.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:items-center">
             <div className="flex items-center gap-2 text-xs text-gray-500">
@@ -137,15 +134,12 @@ export default function MethodologyPage() {
               the next question to provide maximum measurement precision at that level.
             </p>
             <p className="text-gray-600 leading-relaxed mb-4">
-              This means a child who answers correctly receives harder questions; a child who struggles
-              receives easier ones. The result: fewer questions are needed to achieve the same measurement
-              accuracy as a traditional fixed-length test.
+              This means a child who answers correctly receives harder questions; a child who struggles receives easier ones. Less time is spent on questions that are far too easy or far too hard.
             </p>
             <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6">
               <p className="text-sm font-semibold text-indigo-700 mb-2">Key benefit</p>
               <p className="text-gray-700 text-sm leading-relaxed">
-                A 15-question adaptive test can match the accuracy of a 100 question fixed test,
-                because every question is chosen to be maximally informative for that specific child.
+                Because the questions stay close to your child&apos;s level, a short test can still give a useful picture. Even so, 15 questions per subject give an estimate, not an exact measure.
               </p>
             </div>
           </section>
@@ -154,8 +148,7 @@ export default function MethodologyPage() {
           <section>
             <h2 className="text-2xl font-bold text-gray-900 mb-4">Item Response Theory (IRT)</h2>
             <p className="text-gray-600 leading-relaxed mb-4">
-              Eduentry uses the <strong>2-Parameter Logistic (2PL) IRT model</strong> — the same model
-              used by PISA, large-scale standardised assessments, and professional educational psychologists.
+              Eduentry uses the <strong>2-Parameter Logistic (2PL) IRT model</strong>, a statistical model widely used in educational testing. We set the difficulty and discrimination values ourselves, based on our ten difficulty levels. They have not been worked out from the answers of a large group of pupils.
             </p>
             <p className="text-gray-600 leading-relaxed mb-4">
               Each question has two parameters:
@@ -181,10 +174,7 @@ export default function MethodologyPage() {
           <section>
             <h2 className="text-2xl font-bold text-gray-900 mb-4">Scoring Scale</h2>
             <p className="text-gray-600 leading-relaxed mb-6">
-              Raw IRT ability estimates (θ) are transformed to a standardised scale with
-              <strong> mean 100 and standard deviation 15</strong> — the same scale used by
-              CAT4, the 11+ standardised tests, and professional cognitive assessments such as
-              WISC and WASI.
+              Raw IRT ability estimates (θ) are converted to a scale with <strong>mean 100 and standard deviation 15</strong>, reported from 70 to 130. Tests such as CAT4 also use a scale with an average of 100, but that does not make the scores interchangeable. Eduentry scores are not based on a national sample of children.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
@@ -231,41 +221,40 @@ export default function MethodologyPage() {
               </table>
             </div>
             <p className="text-xs text-gray-500 mt-3">
-              68% of children score between 85 and 115 (within ±1 standard deviation of the mean).
+              Percentiles are estimates taken from a standard bell curve, not from the results of children who have taken the test.
             </p>
           </section>
 
           {/* International Benchmarks */}
           <section>
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">International Benchmarks</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">Rough Comparison with Other School Systems</h2>
             <p className="text-gray-600 leading-relaxed mb-6">
-              Eduentry maps each score band to four internationally recognised educational frameworks,
-              giving families a global context for their child&apos;s performance.
+              The report adds a short note for four school systems, based on the overall score band. These notes are a rough guide. They are not results converted from the official tests.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
                 {
                   flag: '🇬🇧',
                   name: 'UK National Curriculum',
-                  detail: 'Scores map to: below expected standard / approaching / meeting / above expected / highly able. Competitive grammar school scores are typically 115+.',
+                  detail: 'What the score band may suggest compared with what is expected for that age. It is not an official teacher assessment or an 11+ result.',
                   color: 'border-blue-100 bg-blue-50',
                 },
                 {
                   flag: '🇺🇸',
                   name: 'US Grade Levels',
-                  detail: 'Scores map to: below / approaching / at / above / significantly above grade level, aligned to Common Core and NAEP proficiency descriptors.',
+                  detail: 'What the score band may suggest compared with grade level. It is not based on state tests or NWEA MAP results.',
                   color: 'border-violet-100 bg-violet-50',
                 },
                 {
                   flag: '🌍',
                   name: 'PISA (OECD)',
-                  detail: 'Scores map to PISA proficiency Levels 1–6. Average OECD performance corresponds to approximately Level 3, equivalent to a standardised score near 100.',
+                  detail: 'PISA tests samples of 15-year-olds and does not give scores to individual children, so the note in the report is only a rough comparison.',
                   color: 'border-emerald-100 bg-emerald-50',
                 },
                 {
                   flag: '🎓',
                   name: 'IB Programme',
-                  detail: 'Scores indicate readiness for IB Middle Years Programme, IB Standard Level, or IB Higher Level subjects in the Diploma Programme.',
+                  detail: 'A general idea for the IB programmes. It does not replace a school’s admissions decision.',
                   color: 'border-amber-100 bg-amber-50',
                 },
               ].map(({ flag, name, detail, color }) => (
@@ -284,11 +273,9 @@ export default function MethodologyPage() {
           <section>
             <h2 className="text-2xl font-bold text-gray-900 mb-4">What You Learn from the Results</h2>
             <p className="text-gray-700 leading-relaxed mb-6">
-              Unlike a traditional school test that grades a child against a local cohort, a student and their parent
-              who complete the Eduentry assessment will receive a comprehensive results screen and a printable report
-              showing exactly where the child stands globally.
+              When the test is finished, parents see a results screen and can print a report. It shows how the child did in each subject and what to work on next.
             </p>
-            <p className="text-gray-700 leading-relaxed mb-4 font-medium">Here is exactly what they will learn from the results:</p>
+            <p className="text-gray-700 leading-relaxed mb-4 font-medium">The results include:</p>
             <ul className="space-y-4 mb-6">
               <li className="flex gap-3">
                 <span className="mt-1 flex-shrink-0 w-5 h-5 rounded-full bg-indigo-100 flex items-center justify-center">
@@ -305,8 +292,7 @@ export default function MethodologyPage() {
                   <span className="w-2 h-2 rounded-full bg-indigo-500 block" />
                 </span>
                 <span className="text-gray-700 leading-relaxed">
-                  <strong>Global Percentile Ranking</strong> — how the child performs compared to same-age peers
-                  worldwide, expressed as a percentile (e.g. top 10%, top 25%).
+                  <strong>Estimated Percentile</strong> — where the score falls on a standard bell curve with an average of 100 (e.g. top 10%, top 25%). It is not a ranking against real pupils.
                 </span>
               </li>
               <li className="flex gap-3">
@@ -324,8 +310,7 @@ export default function MethodologyPage() {
                   <span className="w-2 h-2 rounded-full bg-indigo-500 block" />
                 </span>
                 <span className="text-gray-700 leading-relaxed">
-                  <strong>International Benchmarking</strong> — the score mapped to UK National Curriculum levels,
-                  US grade-level equivalents, PISA proficiency levels, and IB programme readiness.
+                  <strong>Rough Comparison with Other School Systems</strong> — short notes for the UK National Curriculum, US grade levels, PISA and the IB.
                 </span>
               </li>
               <li className="flex gap-3">
@@ -340,8 +325,7 @@ export default function MethodologyPage() {
               </li>
             </ul>
             <p className="text-gray-700 leading-relaxed">
-              Together, these five outputs give families a clear picture of their child&apos;s global standing,
-              specific weaknesses, and actionable steps to improve — all from a single 90-minute assessment.
+              Together, these five parts show your child&apos;s stronger and weaker areas and what to practise next. The full test has 60 questions and usually takes 30–45 minutes.
             </p>
             <p className="text-gray-700 leading-relaxed mt-4">
               Want to see all five on one page?{' '}
@@ -434,23 +418,13 @@ export default function MethodologyPage() {
             <h2 className="text-2xl font-bold text-gray-900 mb-4">Transparency</h2>
             <div className="space-y-4">
               <p className="text-gray-700 leading-relaxed">
-                Eduentry offers a robust and adaptive approach to student assessment, generating results that
-                provide an accurate representation of each learner&apos;s academic capabilities.
+                Eduentry is a free practice benchmark. It helps you see where your child is strong and where they need practice.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Traditional assessments are often limited by fixed question sets, where performance can be
-                unduly affected by the difficulty level of the questions rather than the student&apos;s actual
-                ability. Eduentry addresses this limitation through an AI-driven adaptive engine that
-                continuously adjusts question difficulty based on each student&apos;s responses, ensuring that
-                outcomes reflect true academic potential rather than the structure of the test itself. This
-                produces a consistent, fair, and meaningful measure of each learner&apos;s strengths and
-                developmental needs.
+                The scores are estimates. They come from 15 questions per subject, not from a national sample of children, and they can change if a child is tired or distracted. The questions are written by AI.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                While Eduentry&apos;s methodology differs from CAT4, GL Assessment, and WISC, its results
-                serve as a reliable and actionable basis for educational planning and decision-making. In cases
-                where formal diagnostic evaluation is required, Eduentry functions as a valuable complement to
-                established psychometric assessment tools.
+                Eduentry does not replace CAT4, GL Assessment or WISC, and its scores are not interchangeable with theirs. It is not an IQ test and cannot diagnose a learning difference. Before making an important decision, speak to your child&apos;s school or a qualified professional.
               </p>
             </div>
           </section>
@@ -468,7 +442,7 @@ export default function MethodologyPage() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { href: '/blog/what-is-a-standardised-score', label: 'What Is a Standardised Score?', desc: 'How mean-100, SD-15 scales work and what percentiles actually tell you.' },
-              { href: '/blog/global-academic-benchmarks-report-2026', label: 'Global Academic Benchmarks 2026', desc: 'How IRT-based scores compare across PISA, UK National Curriculum, and US grade levels.' },
+              { href: '/blog/global-academic-benchmarks-report-2026', label: 'Global Academic Benchmarks 2026', desc: 'What PISA, UK National Curriculum and US grade-level results show.' },
             ].map(({ href, label, desc }) => (
               <Link key={href} href={href} className="group border border-gray-100 rounded-xl p-5 hover:border-indigo-200 hover:bg-indigo-50/40 transition-colors flex flex-col">
                 <div className="font-semibold text-gray-900 text-sm leading-snug mb-2 group-hover:text-indigo-700 transition-colors">{label}</div>
@@ -480,7 +454,7 @@ export default function MethodologyPage() {
 
         {/* CTA */}
         <div className="mt-16 text-center bg-indigo-50 rounded-2xl border border-indigo-100 p-10">
-          <h2 className="text-2xl font-bold text-gray-900 mb-3">See your child&apos;s percentile ranking</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-3">See how your child is doing</h2>
           <p className="text-gray-600 mb-6">Free assessment · Ages 6–17 · Results in an hour</p>
           <CtaLink href="/auth/register" label="methodology_cta" className="inline-block bg-indigo-600 text-white font-semibold px-8 py-3 rounded-xl hover:bg-indigo-700 transition-colors">
             Start Free Assessment

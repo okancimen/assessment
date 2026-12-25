@@ -231,9 +231,9 @@ export default function NweaRitCalculatorPage() {
         {/* CTA */}
         <section className="bg-[#eef2ff] rounded-3xl border border-[#c7d2fe] p-6 flex flex-col sm:flex-row sm:items-center gap-4">
           <div className="flex-1">
-            <h2 className="text-base font-bold text-[#1d1d1f]">See how your child compares internationally</h2>
+            <h2 className="text-base font-bold text-[#1d1d1f]">Try a free test in four subjects</h2>
             <p className="text-sm text-[#6e6e73] mt-1">
-              A free adaptive benchmark across English, Maths, Verbal &amp; Non-Verbal Reasoning — standardised
+              Free adaptive questions in English, Maths, Verbal &amp; Non-Verbal Reasoning, with an estimated
               score and percentile in about 30–45 minutes. No account needed.
             </p>
           </div>

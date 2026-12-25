@@ -14,7 +14,7 @@ export default function Image() {
           Our Methodology
         </div>
         <div style={{ fontSize: 24, color: '#6b7280', lineHeight: 1.5, maxWidth: 780 }}>
-          2-PL IRT · PISA Scale · International References
+          Adaptive questions · 2-PL IRT · Estimated scores
         </div>
         <div style={{ position: 'absolute', bottom: 32, right: 60, fontSize: 20, color: '#9ca3af' }}>eduentry.com/ar/manhajiyya</div>
       </div>

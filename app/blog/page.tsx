@@ -83,7 +83,7 @@ export default function BlogIndexPage() {
             Practical guides on 11+ exam preparation, grammar school admissions, GCSE revision, gifted child testing, and work experience for secondary school students.
           </p>
           <p className="text-base text-gray-500 leading-relaxed max-w-2xl">
-            Also covering gifted and selective programmes in the US, Canada, Australia, Netherlands and UAE — benchmarked with standardised scores and international percentile data.
+            Also covering gifted and selective programmes in the US, Canada, Australia, Netherlands and UAE.
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
             <Link href="/11-plus" className="inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 bg-indigo-50 hover:bg-indigo-100 rounded-full px-4 py-2 transition-colors">

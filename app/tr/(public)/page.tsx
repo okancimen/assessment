@@ -7,12 +7,10 @@ const BASE_URL = 'https://eduentry.com'
 export const metadata: Metadata = {
   title: 'Akademik, Kişilik ve Staj Değerlendirme Platformu',
   description:
-    'Ücretsiz değerlendirmeler: uluslararası akademik kıyaslama (6–17 yaş), VIA karakter güçleri (6–20 yaş) ve lise öğrencileri için staj değerlendirmesi.',
+    'Ücretsiz testler: akademik değerlendirme (6–17 yaş), VIA karakter güçleri (6–20 yaş) ve lise öğrencileri için staj değerlendirmesi.',
   keywords: [
     'ücretsiz akademik değerlendirme çocuklar',
-    'uluslararası kıyaslama çocuklar İngiltere',
     'standartlaştırılmış puan yüzdelik dilim',
-    'uyarlanabilir değerlendirme PISA GCSE',
     '11+ hazırlık ücretsiz test',
     'akademik kıyaslama 6 17 yaş',
     'lise stajı',
@@ -93,7 +91,7 @@ const ACADEMIC_PROGRAM_SCHEMA_TR = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOccupationalProgram',
   name: 'Uyarlanabilir Akademik Değerlendirme — 6–17 Yaş',
-  description: 'Türkçe, Matematik, Sözel ve Sözel Olmayan Akıl Yürütme alanlarında UK, ABD, PISA ve IB standartlarıyla karşılaştırmalı ücretsiz uyarlanabilir değerlendirme.',
+  description: 'Türkçe, matematik, sözel ve sözel olmayan akıl yürütme alanlarında ücretsiz uyarlanabilir değerlendirme. Tahminî puanlar ve öneriler.',
   url: 'https://eduentry.com/tr',
   provider: { '@type': 'Organization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalCredentialAwarded: { '@type': 'EducationalOccupationalCredential', name: 'Akademik Değerlendirme Raporu', credentialCategory: 'certificate' },

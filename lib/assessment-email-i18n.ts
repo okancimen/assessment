@@ -52,7 +52,7 @@ export const EMAIL_STRINGS: Record<AssessmentLocale, AssessmentEmailStrings> = {
         subject: "{name} hasn't finished their assessment yet",
         heading: 'Just a quick nudge',
         intro: "{name} started their Eduentry assessment yesterday but didn't quite finish. It takes under an hour and they can pick up right where they left off.",
-        report: "Once complete, you'll receive a detailed report showing exactly where {name} stands — their strengths across verbal reasoning, numeracy, and problem-solving, and the areas where a little extra focus would make the biggest difference, benchmarked against children internationally.",
+        report: "Once complete, you'll receive a detailed report showing {name}'s stronger areas and the areas where a little extra focus would make the biggest difference.",
         note: 'No preparation needed — the assessment adjusts to their level automatically.',
       },
       {

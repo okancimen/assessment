@@ -303,7 +303,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: "Find out where your child stands before the placement",
-      body: "A free adaptive assessment gives your child a verified score across Verbal Reasoning, Maths, and Non-Verbal Reasoning — the same domains employers screen for. Takes 30–45 minutes. No account needed. Share the report with the host employer to show your child is serious.",
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -358,12 +358,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How do I find out where my child stands against international benchmarks?',
-        a: 'Eduentry\'s free adaptive assessment benchmarks your child against PISA, GCSE, SAT, and IB standards across four cognitive domains. It produces a standardised score (mean 100, SD 15) and international percentile rank — the same scale used by GL Assessment and CAT4 — so you can see exactly where your child stands globally, not just within their school or class.',
+        a: 'Eduentry\'s free adaptive assessment covers English, Maths, Verbal and Non-Verbal Reasoning and gives an estimated score (mean 100, SD 15) and percentile for each. The report includes a rough comparison with PISA, US, UK and IB levels. These are not converted results, and the scores are not based on an international sample of children.',
       },
     ],
     cta: {
-      heading: 'See where your child stands internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -432,7 +432,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Get your child\'s 11+ benchmark today',
-      body: 'Free adaptive assessment across English, Maths, Verbal and Non-Verbal Reasoning — with a standardised score, percentile ranking, and AI-generated recommendations.',
+      body: 'Free adaptive assessment across English, Maths, Verbal and Non-Verbal Reasoning — with estimated scores and AI-generated recommendations.',
       label: 'Start free 11+ practice test',
       href: '/academic-assessment',
     },
@@ -492,7 +492,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Get your child\'s standardised score',
-      body: 'Free adaptive assessment on the same mean-100, SD-15 scale used by GL Assessment and professional cognitive tests.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -553,7 +553,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Test your child\'s verbal reasoning today',
-      body: 'Free adaptive assessment across Verbal Reasoning, Non-Verbal Reasoning, English and Maths — with a standardised score and percentile ranking.',
+      body: 'Free adaptive assessment across Verbal Reasoning, Non-Verbal Reasoning, English and Maths — with estimated scores and the topics to practise next.',
       label: 'Start free 11+ practice test',
       href: '/academic-assessment',
     },
@@ -622,8 +622,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       { name: 'Complete timed mock papers and review every error', text: 'Do at least 3–4 full mock papers in the 8 weeks before the real exam. After each mock, review every incorrect answer together — understanding why matters more than the score.' },
     ],
     cta: {
-      heading: 'Know your child\'s grammar school chances',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — the same scale used by grammar school entrance exams across England.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -683,8 +683,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See how your child compares internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — the same scale used by cognitive assessments internationally.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -756,8 +756,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'MAP shows US norms. This shows the world.',
-      body: 'Eduentry benchmarks the same skills MAP measures — verbal, quantitative, and reasoning — against an international peer group. Free, under an hour. See exactly where your child stands beyond the US national average.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Get the international benchmark',
       href: '/academic-assessment',
     },
@@ -797,8 +797,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Find your child\'s RIT level before you start prep',
-      body: 'Eduentry\'s free adaptive assessment uses the same IRT technology as MAP Growth — adapted to your child\'s level in real time, scored on the same standardised scale. 30–45 minutes. No registration.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free adaptive assessment',
       href: '/academic-assessment',
     },
@@ -833,8 +833,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See how your child scores on the same reasoning skills GEP tests',
-      body: 'Eduentry\'s free adaptive assessment covers verbal reasoning, quantitative reasoning, and non-verbal (spatial) reasoning — the three domains of the GEP General Ability Test. 30–45 minutes. Benchmarked against international norms.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -870,7 +870,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Find out exactly where the gap is',
-      body: 'Eduentry\'s free adaptive assessment pinpoints your child\'s level across verbal reasoning, numeracy, and non-verbal reasoning — scored on the same standardised scale as MAP Growth.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free adaptive assessment',
       href: '/academic-assessment',
     },
@@ -972,7 +972,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Find the exact skill gap holding your child back',
-      body: 'Eduentry\'s free adaptive assessment identifies your child\'s level across numeracy and reasoning — adapted in real time to their performance, scored on the same standardised scale as MAP Growth.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1029,8 +1029,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See how your child compares internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1075,8 +1075,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       { name: 'In the final two weeks, stop introducing new material', text: 'No new question types or books. Light review only. Focus on sleep, routine, and confidence. Remind your child what the test is measuring — and that there is no way to fail.' },
     ],
     cta: {
-      heading: 'See how your child compares internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — the same benchmarks used in gifted identification worldwide.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1127,8 +1127,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See how your child compares internationally',
-      body: 'Free adaptive assessment covering verbal, mathematical, and abstract reasoning — standardised score and percentile ranking against an international peer group.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1161,12 +1161,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'My child gets good grades but I\'m worried they\'re not really on grade level. What should I do?',
-        a: 'Your concern is well-founded. School grades reflect performance against that school\'s or teacher\'s standards, which may not be normed against national benchmarks. A child can receive A grades at a school with below-average academic standards while performing below the 50th national percentile. And the reverse is true: a child at the 90th national percentile may receive B grades at a highly demanding school. Request your child\'s standardised test results (MAP, state test) from the school, or take a free online assessment that reports a national or international percentile.',
+        a: 'Your concern is well-founded. School grades reflect performance against that school\'s or teacher\'s standards, which may not be normed against national benchmarks. A child can receive A grades at a school with below-average academic standards while performing below the 50th national percentile. And the reverse is true: a child at the 90th national percentile may receive B grades at a highly demanding school. Request your child\'s standardised test results (MAP, state test) from the school, or try a free online practice test as a first look.',
       },
     ],
     cta: {
-      heading: 'Know exactly where your child stands — nationally and globally',
-      body: 'Eduentry\'s free adaptive assessment benchmarks your child across Math, English, Verbal and Non-Verbal Reasoning against an international peer group. 30–45 minutes. Instant standardised score and percentile. No registration required.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1197,8 +1197,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See where your child stands globally — not just in the US',
-      body: 'Eduentry\'s free adaptive assessment benchmarks your child against an international peer group — calibrated against PISA, UK National Curriculum, and IB standards. 30–45 minutes. No registration.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Get the global benchmark',
       href: '/academic-assessment',
     },
@@ -1217,7 +1217,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     faqs: [
       {
         q: 'What is the best free online academic assessment for children?',
-        a: 'A strong free assessment covers at least four domains (Math, English, Verbal Reasoning, Non-Verbal Reasoning), uses IRT adaptive testing, and reports a standardised score against a nationally or internationally normed reference group. Eduentry offers a free adaptive assessment across all four domains for ages 6–17, with an international percentile, taking 30–45 minutes, with no account required.',
+        a: 'A strong free assessment covers at least four domains (Math, English, Verbal Reasoning, Non-Verbal Reasoning), uses IRT adaptive testing, and reports a standardised score against a nationally or internationally normed reference group. Eduentry offers a free adaptive assessment across all four domains for ages 6–17, with estimated scores that are not based on a national or international sample, taking 30–45 minutes, with no account required.',
       },
       {
         q: 'Can a free online assessment replace a formal evaluation?',
@@ -1233,8 +1233,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Free adaptive academic assessment — four subjects, 25 minutes, instant results',
-      body: 'Eduentry uses IRT adaptive testing across English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score (mean 100, SD 15) and international percentile. No account, no purchase, no signup.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1265,12 +1265,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'Is there a free online verbal and non-verbal reasoning test for children?',
-        a: 'Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–17, takes 30–45 minutes, produces standardised scores (mean 100, SD 15) with international percentiles, and requires no registration. The verbal and non-verbal components are scored separately so you can see your child\'s profile across both domains.',
+        a: 'Eduentry offers a free adaptive assessment that includes both Verbal Reasoning and Non-Verbal Reasoning alongside Math and English. It covers ages 6–17, takes 30–45 minutes, produces standardised scores (mean 100, SD 15) that are estimates, and you can start without an account. The verbal and non-verbal components are scored separately so you can see your child\'s profile across both domains.',
       },
     ],
     cta: {
-      heading: 'Test verbal and non-verbal reasoning free — 25 minutes, international percentile',
-      body: 'Eduentry\'s adaptive assessment covers all four domains: English, Mathematics, Verbal Reasoning, and Non-Verbal Reasoning. Ages 6–17. Standardised score and international percentile. No account required.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1342,8 +1342,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Know exactly where your 9-year-old stands — nationally and internationally',
-      body: 'Eduentry\'s free adaptive assessment gives you standardised scores across Math, English, Verbal and Non-Verbal Reasoning — with an international percentile. 30–45 minutes. No registration required. Ages 6–17.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1379,8 +1379,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Benchmark your child internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — directly comparable to Cito and international PISA and IB benchmarks.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1423,8 +1423,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       { name: 'Plan for the brugklas assessment year if needed', text: 'If your child received a HAVO/VWO combined recommendation, the first year (brugklas) is a combined class. Placement in VWO or HAVO for Year 2 is decided by the school at the end of Year 1 based on performance.' },
     ],
     cta: {
-      heading: 'Benchmark your child internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1459,8 +1459,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Benchmark your child internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1495,8 +1495,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Benchmark your child internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1556,8 +1556,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'How does your child compare internationally?',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — directly comparable to the CAT4 scale used in UAE international schools.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1592,12 +1592,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How can I benchmark my child\'s academic level in Dubai?',
-        a: 'Standardised adaptive assessments in verbal reasoning, numerical reasoning, and spatial ability measure cognitive potential independently of school grades or curriculum. They show where a student sits against international peers and identify areas to develop before GCSE or IB begins. Eduentry\'s free assessment produces a score on the same mean-100, SD-15 scale as the CAT4 used in UAE school admissions.',
+        a: 'Standardised adaptive assessments in verbal reasoning, numerical reasoning, and spatial ability measure cognitive potential independently of school grades or curriculum. They can show stronger and weaker areas and identify areas to develop before GCSE or IB begins. Eduentry\'s free assessment gives estimated scores in four subjects. They cannot be converted to CAT4 scores.',
       },
     ],
     cta: {
-      heading: 'How does your child compare internationally?',
-      body: 'Free adaptive assessment — accessible from any curriculum, any country. Standardised score with global percentile ranking and subject-level report.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1632,8 +1632,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'How does your child compare internationally?',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — directly comparable to the CAT4 scale used in UAE international schools.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1668,8 +1668,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'How does your child compare internationally?',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — directly comparable to the CAT4 scale used in UAE international schools.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1704,8 +1704,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'How does your child compare internationally?',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1741,7 +1741,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Benchmark your child before applying',
-      body: 'Our free adaptive assessment gives your child a standardised score on the same mean-100, SD-15 scale as CAT4 — so you know exactly where they stand before the admissions round.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1777,8 +1777,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Benchmark your child against international standards',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1814,8 +1814,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Benchmark your child against international standards',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1859,8 +1859,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       { name: 'Prepare the full application package', text: 'Strong test scores are necessary but not sufficient at competitive schools. Prepare for interviews (most schools interview Year 7+ applicants), request school reports from current teachers, and document extracurricular activities and achievements.' },
     ],
     cta: {
-      heading: 'Benchmark your child against international standards',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1895,8 +1895,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Benchmark your child against international standards',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking against UK, US, PISA and IB standards.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1941,8 +1941,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       { name: 'Complete full timed practice sittings in the final 8 weeks', text: 'Simulate exam conditions: time the full paper, no breaks beyond what ACER allows, no access to notes. Review every error. In the final two weeks, maintain routine and confidence rather than introducing new material.' },
     ],
     cta: {
-      heading: 'See where your child stands internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — benchmarked against UK, US, PISA and IB standards for international context.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -1977,8 +1977,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See where your child stands internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — benchmarked against UK, US, PISA and IB standards for international context.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -2014,8 +2014,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See where your child stands internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — benchmarked against UK, US, PISA and IB standards for international context.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -2051,8 +2051,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'See where your child stands internationally',
-      body: 'Free adaptive assessment with a standardised score and percentile ranking — benchmarked against UK, US, PISA and IB standards for international context.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -2239,7 +2239,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Find out where your child stands — for free',
-      body: 'Eduentry\'s adaptive assessment tests ages 6–17 across maths, English, verbal and non-verbal reasoning, with a standardised score (mean 100). Get a global percentile rank within an hour.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start Free Assessment',
       href: '/academic-assessment',
     },
@@ -2287,7 +2287,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How do I compare my child to international standards at home?',
-        a: 'Use a standardised assessment aligned to the same mean-100, SD-15 scale used by major international benchmarks (CAT4, CogAT, GL Assessment). This gives a percentile rank comparable across countries. Our free adaptive assessment covers verbal reasoning, numerical reasoning, and English — subjects directly tested by international assessments — and produces an instant standardised score and percentile ranking.',
+        a: 'PISA does not give scores for individual children, so there is no exact answer. Tests such as CAT4 or CogAT compare a child with a large reference group; ask your child\'s school about them. Our free adaptive assessment gives estimated scores and a rough comparison with PISA, UK and IB levels, but not a world ranking.',
       },
       {
         q: 'Why do Asian education systems consistently outperform Western countries?',
@@ -2300,7 +2300,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Find out where your child actually stands',
-      body: 'Eduentry\'s free adaptive assessment produces a standardised score and global percentile comparison — not a school grade. Understand your child\'s real position within an hour.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -2339,7 +2339,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Benchmark your child\'s reasoning ability — free',
-      body: 'Eduentry\'s adaptive assessment covers the same skills as the OC test — abstract reasoning, verbal reasoning and maths — for ages 6–17. Get a standardised score and percentile rank within an hour.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start Free Assessment',
       href: 'https://eduentry.com',
     },
@@ -2407,8 +2407,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: 'free-11-plus-practice-test-online',
     title: 'Free 11+ Practice Test Online: Adaptive, Scored and Instant',
     shortTitle: 'Free 11+ Practice Tests Online',
-    description: 'Free adaptive 11+ practice test online in English, Maths, Verbal and Non-Verbal Reasoning, with an instant SAS showing grammar school readiness.',
-    tldr: 'A free adaptive 11+ practice test covering all four subjects (English, Maths, Verbal Reasoning, Non-Verbal Reasoning) produces a Standardised Age Score (SAS) on the same mean-100, SD-15 scale as GL Assessment. Most grammar school entry thresholds are SAS 111–121+. Adaptive tests adjust question difficulty in real time, measuring ability more accurately than fixed-difficulty practice papers.',
+    description: 'Free adaptive 11+ practice test online in English, Maths, Verbal and Non-Verbal Reasoning, with estimated scores and the topics to practise next.',
+    tldr: 'A free adaptive 11+ practice test covering all four subjects (English, Maths, Verbal Reasoning, Non-Verbal Reasoning) gives an estimated score for each subject. It is not an official 11+ score. Most grammar school entry thresholds are SAS 111–121+. Adaptive tests adjust question difficulty in real time, so fewer questions are far too easy or too hard.',
     date: '2026-09-11',
     dateModified: '2026-09-11',
     readTime: '8 min read',
@@ -2416,7 +2416,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     faqs: [
       {
         q: 'Is there a genuinely free 11+ practice test online?',
-        a: 'Yes — Eduentry offers a full adaptive 11+ practice test covering all four subjects (English, Maths, Verbal Reasoning and Non-Verbal Reasoning) completely free. The test produces a standardised age score (SAS) on the same scale as GL Assessment, so you can compare results directly to grammar school entry benchmarks. No payment, no trial period.',
+        a: 'Yes — Eduentry offers a full adaptive 11+ practice test covering all four subjects (English, Maths, Verbal Reasoning and Non-Verbal Reasoning) completely free. It gives an estimated score for each subject and shows which topics to practise. It is not an official 11+ score. No payment, no trial period.',
       },
       {
         q: 'How is an adaptive 11+ test different from a standard practice paper?',
@@ -2424,7 +2424,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What score does my child need to pass the 11+?',
-        a: 'There is no single pass mark — it varies by area and school. Most grammar schools require a Standardised Age Score (SAS) of 111–121+. Highly selective schools in areas like Buckinghamshire or Kent often require 118+. Your child\'s SAS from the Eduentry practice test is on the same scale, so you can compare directly to the published benchmarks for your target school.',
+        a: 'There is no single pass mark — it varies by area and school. Most grammar schools require a Standardised Age Score (SAS) of 111–121+. Highly selective schools in areas like Buckinghamshire or Kent often require 118+. Eduentry practice scores are estimates and cannot be compared directly with a school\'s published pass mark.',
       },
       {
         q: 'How long does the Eduentry 11+ practice test take?',
@@ -2436,19 +2436,19 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What subjects does the 11+ practice test cover?',
-        a: 'A full 11+ practice test covers four subjects: English (reading comprehension, vocabulary, grammar), Mathematics (arithmetic, fractions, algebra, geometry), Verbal Reasoning (word analogies, sequences, codes), and Non-Verbal Reasoning (figure matrices, series, analogies). The Eduentry adaptive test covers all four subjects and produces a separate standardised score for each, showing exactly where your child needs the most work.',
+        a: 'A full 11+ practice test covers four subjects: English (reading comprehension, vocabulary, grammar), Mathematics (arithmetic, fractions, algebra, geometry), Verbal Reasoning (word analogies, sequences, codes), and Non-Verbal Reasoning (figure matrices, series, analogies). The Eduentry adaptive test covers all four subjects and produces a separate standardised score for each, showing which subjects need the most work.',
       },
       {
         q: 'What is a standardised age score (SAS) and is it the same as the real 11+ score?',
-        a: 'A Standardised Age Score (SAS) is reported on a scale with mean 100 and standard deviation 15. It is exactly the same scale used by GL Assessment on the real 11+ exam. A practice test SAS of 115 is directly comparable to a real exam SAS of 115. This means you can use the practice test result to benchmark your child against the actual grammar school entry thresholds for your area.',
+        a: 'A Standardised Age Score (SAS) is reported on a scale with mean 100 and standard deviation 15 and is adjusted for age. A score from a practice test, including Eduentry, is only an estimate. A practice score of 115 does not mean a child would get 115 in the real exam, because the official score depends on the other children who sit it.',
       },
       {
         q: 'Can a free online 11+ test accurately measure my child\'s ability?',
-        a: 'An adaptive online test that uses Item Response Theory (IRT) to adjust question difficulty is genuinely accurate — it is the same methodology used by professional cognitive assessments. Fixed-difficulty practice papers are less accurate because they do not distinguish between a child who finds them too easy and one who finds them appropriately challenging. An adaptive test produces a more precise ability estimate across the full ability range.',
+        a: 'An adaptive online test adjusts the difficulty of the questions to the child, so it can show stronger and weaker topics quickly. It is still an estimate. For exam practice, official papers from GL Assessment or the school are the closest match to the real 11+.',
       },
       {
         q: 'What is the best free 11+ preparation resource?',
-        a: 'The most effective free resources combine a standardised benchmark test (to identify gaps), adaptive online practice (which adjusts to your child\'s level), and subject-specific workbooks. A single one-off practice paper tells you a raw score but not what it means; an adaptive benchmark test gives a standardised score directly comparable to grammar school thresholds, which is far more actionable for guiding preparation.',
+        a: 'The most effective free resources combine a standardised benchmark test (to identify gaps), adaptive online practice (which adjusts to your child\'s level), and subject-specific workbooks. A single one-off practice paper tells you a raw score but not what it means; an adaptive test takes question difficulty into account and shows which subjects to work on, which is more useful for guiding preparation.',
       },
       {
         q: 'Does my child need to create an account to take the free 11+ test?',
@@ -2560,7 +2560,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How do I share my child\'s cognitive assessment results with their school?',
-        a: 'Take the full standardised report to the first parents\' evening after the assessment. Present the data alongside your child\'s recent school grades and ask the teacher to help interpret discrepancies — where the cognitive score is significantly higher than school performance, there may be motivational, environmental, or specific learning factors worth investigating. Schools increasingly use standardised data (CAT4 in UK schools) for this purpose; an external assessment report on the same scale is a directly comparable and credible evidence base.',
+        a: 'Take the full standardised report to the first parents\' evening after the assessment. Present the data alongside your child\'s recent school grades and ask the teacher to help interpret discrepancies — where the cognitive score is significantly higher than school performance, there may be motivational, environmental, or specific learning factors worth investigating. Schools increasingly use standardised data (CAT4 in UK schools) for this purpose; an outside report can add useful information, but its scores are not interchangeable with the school\'s own test results.',
       },
     ],
     cta: {
@@ -2637,7 +2637,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'How future-ready is your child?',
-      body: 'Eduentry\'s free adaptive assessment benchmarks your child\'s verbal reasoning, numeracy, and problem-solving skills against peers internationally — and shows you exactly where their strengths lie for the careers that matter.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -2684,7 +2684,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Is your child ready for work experience?',
-      body: 'Eduentry\'s free internship readiness assessment takes 20 minutes and tells your child exactly where they stand — aptitude, domain knowledge, and professional skills — with a personalised report they can use in applications.',
+      body: 'Eduentry\'s free internship readiness assessment takes 20 minutes and shows your child their strengths and what to improve — aptitude, domain knowledge, and professional skills — with a personalised report they can use in applications.',
       label: 'Start free assessment',
       href: 'https://eduentry.ai/en',
     },
@@ -2780,8 +2780,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: 'discover-child-strengths-free-academic-test',
     title: "Discover Your Child's Academic Strengths: Free Adaptive Test — Results in 1 Hour",
     shortTitle: "Free Academic Test: Discover Your Child's Strengths",
-    description: "Grades measure recall, not cognitive potential. Our free adaptive test measures verbal, numerical and spatial reasoning separately — international percentile report. Ages 6–16, results in under an hour.",
-    tldr: "A free adaptive test measuring verbal reasoning, numerical reasoning, and visual-spatial thinking independently — giving parents an international-percentile report within an hour. Built on Computer Adaptive Testing (CAT) and Item Response Theory, the same methodology behind CAT4 and NWEA MAP.",
+    description: "Grades measure recall, not cognitive potential. Our free adaptive test gives separate estimated scores for English, maths, verbal and non-verbal reasoning. Ages 6–16, results in under an hour.",
+    tldr: 'A free adaptive test in verbal reasoning, non-verbal reasoning, maths and English, with an estimated score for each in about 30–45 minutes. The results are a guide, not an official score.',
     date: '2026-10-01',
     dateModified: '2026-12-23',
     readTime: '10 min read',
@@ -2789,11 +2789,11 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     faqs: [
       {
         q: "What are my child's academic strengths and weaknesses?",
-        a: "Academic strengths and weaknesses are best identified through a standardised cognitive assessment, not school grades alone. A free adaptive test measures verbal reasoning (language comprehension, analogies), numerical reasoning (pattern recognition, mathematical logic), and visual-spatial thinking (shape analysis, mental rotation) independently — producing a percentile score for each domain. This shows precisely where your child is strong, where they need support, and how they compare to age-matched peers internationally.",
+        a: 'Look at how your child does across several subjects rather than at one grade. Eduentry’s free adaptive test covers verbal reasoning, non-verbal reasoning, maths and English, and gives an estimated score for each. This shows which areas look stronger and which may need practice.',
       },
       {
         q: "How long does the free academic test take?",
-        a: "Within an hour. The adaptive format means every question adjusts to the previous answer, reaching the same measurement accuracy as an 80-question test in far fewer questions.",
+        a: 'About 30–45 minutes. There are 60 questions, 15 in each of four subjects. Each question is chosen based on the previous answers.',
       },
       {
         q: "What age range is it designed for?",
@@ -2809,28 +2809,28 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: "What is adaptive testing and how does it differ from a regular test?",
-        a: "In a standard test, every child sees the same questions at the same difficulty. In a Computer Adaptive Test (CAT), every question is selected based on the previous answer: correct answer → harder question; struggle → easier question. The system triangulates the child's true ability level precisely in 25–35 questions. This is the same methodology behind CAT4, NWEA MAP, and the digital SAT.",
+        a: 'In a standard test, every child sees the same questions. In a Computer Adaptive Test (CAT), a correct answer leads to a harder question and a wrong answer to an easier one, so children spend less time on questions that are far too easy or too hard. MAP Growth, CAT4 and the digital SAT also adapt to the pupil, each in its own way.',
       },
       {
         q: "Is the test scientifically valid?",
-        a: "Yes. Every question is calibrated using Item Response Theory (IRT), meaning each item's difficulty, discrimination, and guessing parameters are statistically known. Scores are converted to percentile ranks benchmarked against international norms aligned with CAT4, NWEA MAP, PISA, and Cogat scales.",
+        a: 'It uses a widely used statistical model, Item Response Theory (IRT), but it has limits. We set the difficulty of each question ourselves, and it has not been checked against results from a large group of pupils. Percentiles are estimated from a standard bell curve. Treat the results as a guide, not as an official or diagnostic score.',
       },
       {
         q: "Can a free test show whether my child is gifted?",
-        a: "Yes. An adaptive cognitive assessment measures the three domains most strongly associated with giftedness: verbal reasoning, numerical reasoning, and visual-spatial thinking. A child scoring above the 90th percentile across all three domains is a strong candidate for gifted programme consideration. The test takes under an hour and requires no registration.",
+        a: 'No. A free online test cannot identify giftedness. High estimated scores can be a reason to ask the school or a qualified psychologist about a formal assessment, such as CogAT or WISC-V.',
       },
       {
         q: "How accurate is a free online academic test compared to a professional assessment?",
-        a: "Accuracy depends on methodology, not price. This test uses Computer Adaptive Testing (CAT) and Item Response Theory (IRT) — the same frameworks used in CAT4 and NWEA MAP, which are administered professionally in schools. Measurement precision is comparable. The difference is that professional assessments are delivered in a standardised, supervised environment.",
+        a: 'It is less accurate. Professional tests such as CAT4 and NWEA MAP are standardised with large groups of pupils and given under supervised conditions. Eduentry scores are estimates with a margin of several points, taken at home. They help you see stronger and weaker subjects, and should not be the only basis for an important decision.',
       },
       {
         q: "What does the test report tell me that school reports don't?",
-        a: "School reports show grade-based performance relative to classmates. The cognitive assessment report shows three things a school report never can: (1) your child's ability level relative to age-matched peers internationally, not just their class; (2) the independent strength of each cognitive domain, so verbal and spatial strengths don't cancel each other out in an average; (3) which specific sub-skills within each domain to develop next.",
+        a: 'A school report shows grades against the school’s own expectations. This report gives an estimated score for each of four subjects, shows which topics were harder, and suggests what to practise next. The two work best together.',
       },
     ],
     cta: {
       heading: "Find your child's strengths — free",
-      body: "Adaptive assessment for ages 6–16. Verbal, numerical and spatial reasoning measured against international benchmarks — instant report, no registration.",
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free test',
       href: '/academic-assessment',
     },
@@ -2869,7 +2869,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How do I find out my child\'s true academic potential?',
-        a: 'A free adaptive cognitive assessment measures verbal reasoning, numerical reasoning, visual-spatial reasoning, and processing speed independently — producing a percentile score for each domain benchmarked against international norms. Unlike school grades, this separates what your child knows from what they are cognitively capable of. The Eduentry academic assessment takes under an hour and requires no prior preparation.',
+        a: 'A free adaptive assessment such as Eduentry covers verbal reasoning, non-verbal reasoning, maths and English, and gives an estimated score for each. A gap between reasoning scores and school grades can be a useful starting point for a conversation with the school. It takes about 30–45 minutes. It does not diagnose learning difficulties or measure working memory or processing speed.',
       },
       {
         q: 'Should I get my child tested if they underperform at school?',
@@ -2889,8 +2889,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Find out your child\'s true cognitive profile — free',
-      body: 'Adaptive assessment for ages 6–16. Verbal, numerical, spatial reasoning and working memory measured against international benchmarks — instant report, no registration.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -3001,7 +3001,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: "How do I know which summer activity suits my child's strengths?",
-        a: "Take the free cognitive assessment (done within an hour) before booking anything. It produces verbal, numerical, and spatial percentile scores benchmarked internationally. A child with a strong verbal profile thrives in debate, writing, and Model UN. A numerical-spatial profile points toward coding, engineering projects, and competitive maths. Matching activity to profile prevents wasted summer investment.",
+        a: "Take the free cognitive assessment (done within an hour) before booking anything. It gives estimated scores in four subjects. A child with a strong verbal profile thrives in debate, writing, and Model UN. A numerical-spatial profile points toward coding, engineering projects, and competitive maths. Matching activity to profile prevents wasted summer investment.",
       },
       {
         q: 'Do summer activities improve school performance the following year?',
@@ -3013,12 +3013,12 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How does a summer assessment help with school planning in September?',
-        a: 'A cognitive assessment taken in summer produces a verbal, numerical, and spatial percentile profile that identifies exactly which domain has a gap versus which is already strong. This tells you which subjects to invest in tutoring (the gap domain), which school activities to prioritise (the strong domain), and gives you objective data to share with teachers at the September parents\' evening — moving the conversation from vague impressions to specific, actionable information.',
+        a: 'An assessment taken in summer gives estimated scores that help you see stronger and weaker subjects. This can help you decide which subjects to invest in tutoring (the gap domain), which school activities to prioritise (the strong domain), and gives you objective data to share with teachers at the September parents\' evening — moving the conversation from vague impressions to specific, actionable information.',
       },
     ],
     cta: {
       heading: "Find your child's strengths before summer starts — free",
-      body: "Adaptive assessment for ages 6–16. Verbal, numerical and spatial reasoning measured against international benchmarks — instant report, no registration.",
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free test',
       href: '/academic-assessment',
     },
@@ -3085,8 +3085,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       { name: 'Manage exam week logistics and mental performance', text: 'Organise your exam timetable in advance. Sleep at least 8 hours the night before each exam — sleep deprivation impairs working memory significantly. Eat breakfast. Arrive early. Read every question fully before writing.' },
     ],
     cta: {
-      heading: 'Know your child\'s GCSE readiness today',
-      body: 'Free adaptive assessment in English, Maths, Verbal and Non-Verbal Reasoning — instant standardised score and percentile ranking against UK norms.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -3136,7 +3136,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Find out where your child stands today',
-      body: 'Free adaptive assessment for children aged 6–17. Standardised score in critical thinking, verbal and numerical reasoning — benchmarked internationally.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -3187,7 +3187,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     shortTitle: '11+ Exam Explained 2026: Scoring, SAS & Grammar School Entry',
     description:
       'The 11+ tests reasoning ability, not curriculum knowledge. How SAS scoring works, GL vs CEM formats, the 3 biggest prep mistakes, and how to benchmark accurately before spending on tutors.',
-    tldr: 'The 11+ tests English, Maths, Verbal Reasoning, and Non-Verbal Reasoning — but it measures reasoning ability, not curriculum knowledge. School grades are a poor predictor of 11+ performance. The three biggest preparation mistakes are drilling without a baseline, interpreting raw percentage marks, and creating early exam anxiety. The most accurate way to benchmark your child\'s real 11+ level is a 2PL IRT adaptive assessment — the same psychometric method used by PISA and GCSE.',
+    tldr: 'The 11+ tests English, Maths, Verbal Reasoning, and Non-Verbal Reasoning — but it measures reasoning ability, not curriculum knowledge. School grades are a poor predictor of 11+ performance. The three biggest preparation mistakes are drilling without a baseline, interpreting raw percentage marks, and creating early exam anxiety. A free adaptive test can show which subjects to start with; official practice papers are the closest match to the real exam.',
     date: '2026-10-07',
     dateModified: '2026-10-28',
     readTime: '12 min read',
@@ -3514,7 +3514,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'Check reasoning skills before the gifted screening window',
-      body: 'Eduentry\'s free academic assessment covers the same verbal, quantitative, and reasoning domains as CogAT — benchmarked internationally. Know exactly where your child\'s strengths are before the district\'s screening cycle begins.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free academic assessment',
       href: '/your-childs-potential',
     },
@@ -3549,8 +3549,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'Track your child\'s growth against international peers',
-      body: 'MAP measures US-national growth. Eduentry\'s free adaptive assessment benchmarks the same reasoning skills internationally — see where your child stands relative to peers in the UK, Singapore, and globally.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Get international benchmark',
       href: '/your-childs-potential',
     },
@@ -3674,7 +3674,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
     cta: {
       heading: 'See your child\'s real profile in 1 hour',
-      body: 'Our free adaptive assessment measures verbal, numerical, and reasoning strengths for children aged 7–17 against international comparative norms. No account needed.',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },
@@ -3725,8 +3725,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'MAP shows US norms — this shows the world',
-      body: 'Eduentry benchmarks the same reasoning skills MAP measures against an international peer group. Free, under an hour. See where your child stands beyond the US national average.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Get the international benchmark',
       href: '/academic-assessment',
     },
@@ -3770,8 +3770,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
     ],
     cta: {
-      heading: 'How does your child compare on the same scale?',
-      body: 'Eduentry\'s free adaptive assessment uses the same mean-100, SD-15 scale as CAT4 and covers Verbal, Numerical, and Abstract Reasoning. Under an hour, no registration needed.',
+      heading: 'See how your child is doing in four subjects',
+      body: 'A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.',
       label: 'Start free assessment',
       href: '/academic-assessment',
     },

@@ -6,8 +6,8 @@ const BASE_URL = 'https://eduentry.com'
 
 export const metadata: Metadata = {
   title: 'Hakkımızda: Ücretsiz Akademik Değerlendirme',
-  description: '6–17 yaş arası öğrenciler için ücretsiz uyarlanabilir değerlendirme platformu. Standartlaştırılmış puanlar PISA, GCSE ve IB standartlarıyla karşılaştırılır.',
-  keywords: ['Eduentry hakkında', 'çocuklar için ücretsiz değerlendirme platformu', 'uluslararası akademik kıyaslama', 'uyarlanabilir test çocuklar', 'akademik değerlendirme 6 17 yaş', 'lise staj değerlendirmesi'],
+  description: '6–17 yaş için ücretsiz uyarlanabilir akademik değerlendirme: Türkçe, matematik ve akıl yürütme. Tahminî puanlar ve öneriler içeren bir rapor alırsınız.',
+  keywords: ['Eduentry hakkında', 'çocuklar için ücretsiz değerlendirme platformu', 'uyarlanabilir test çocuklar', 'akademik değerlendirme 6 17 yaş', 'lise staj değerlendirmesi'],
   alternates: {
     canonical: `${BASE_URL}/tr/hakkimizda`,
     languages: ABOUT_LANGUAGES,
@@ -15,14 +15,14 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: 'Hakkımızda — Çocuklar için ücretsiz akademik değerlendirme',
-    description: 'Ücretsiz uyarlanabilir akademik değerlendirmeler İngiltere, PISA ve IB standartlarıyla karşılaştırılır. Standartlaştırılmış puanlar ve uluslararası yüzdelik dilim sıralamaları.',
+    description: '6–17 yaş için ücretsiz uyarlanabilir akademik değerlendirme: Türkçe, matematik ve akıl yürütme. Tahminî puanlar ve öneriler içeren bir rapor alırsınız.',
     url: `${BASE_URL}/tr/hakkimizda`,
     locale: 'tr_TR',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Hakkımızda — Çocuklar için ücretsiz akademik değerlendirme',
-    description: 'Ücretsiz uyarlanabilir akademik değerlendirmeler İngiltere, PISA ve IB standartlarıyla karşılaştırılır. Standartlaştırılmış puanlar ve uluslararası yüzdelik dilim sıralamaları.',
+    description: '6–17 yaş için ücretsiz uyarlanabilir akademik değerlendirme: Türkçe, matematik ve akıl yürütme. Tahminî puanlar ve öneriler içeren bir rapor alırsınız.',
     images: [`${BASE_URL}/tr/hakkimizda/opengraph-image`],
   },
 }
@@ -43,7 +43,7 @@ const FAQ_SCHEMA = {
     { '@type': 'Question', name: 'Eduentry\'nin arkasında kim var?', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry, TED İstanbul Koleji, ENKA Okulları ve İstanbul International Community School\'da 20 yılı aşkın deneyime sahip bir eğitim profesyoneli olan Özlem Çimen tarafından kurulmuştur. İşletme Yüksek Lisansı ve Harvard Graduate School of Education sertifikasına sahiptir.' } },
     { '@type': 'Question', name: 'Eduentry ücretsiz mi?', acceptedAnswer: { '@type': 'Answer', text: 'Evet. Eduentry tamamen ücretsizdir — abonelik, gizli ücret veya premium katman yoktur. Akademik değerlendirme, kişilik değerlendirmesi ve staj hazırlık değerlendirmesinin tamamı ücretsizdir.' } },
     { '@type': 'Question', name: 'Eduentry hangi yaş aralığını kapsar?', acceptedAnswer: { '@type': 'Answer', text: 'Akademik değerlendirme 6–17 yaş aralığını kapsar. VIA tabanlı kişilik değerlendirmesi 6–20 yaş içindir. Staj hazırlık değerlendirmesi ise 14 yaş ve üstü lise öğrencileri içindir.' } },
-    { '@type': 'Question', name: 'Eduentry diğer değerlendirme araçlarından farkı nedir?', acceptedAnswer: { '@type': 'Answer', text: 'Eduentry, soruları her çocuğun yetenek seviyesine gerçek zamanlı olarak kalibre etmek için uyarlanabilir değerlendirme teknolojisi kullanır. Sonuçlar PISA, İngiltere Ulusal Müfredatı ve IB standartlarıyla kıyaslanarak standart puanlar ve küresel yüzdelik dilimler halinde raporlanır.' } },
+    { '@type': 'Question', name: 'Eduentry diğer değerlendirme araçlarından farkı nedir?', acceptedAnswer: { '@type': 'Answer', text: 'Sorular çocuğun yanıtlarına göre kolaylaşır veya zorlaşır; testi evde ve ücretsiz çözebilirsiniz. Sonuçlar, ortalaması 100 olan bir ölçekte tahminî puanlar olarak verilir. Bu bir ön değerlendirmedir; ulusal bir öğrenci örneklemine dayanmaz ve resmî sınavların yerini tutmaz.' } },
   ],
 }
 
@@ -69,7 +69,7 @@ export default function HakkimizdaPage() {
           <span className="text-[#4F46E5]">ücretsiz akademik değerlendirme</span>
         </h1>
         <p className="text-xl text-[#6e6e73] max-w-2xl mx-auto leading-relaxed">
-          Eduentry, ebeveynlere çocuklarının akademik durumuna dair net ve uluslararası kıyaslamalı bir bakış açısı sunar — ücretsiz, bir saatten kısa sürede.
+          Eduentry, ebeveynlere çocuklarının akademik olarak güçlü olduğu ve desteğe ihtiyaç duyduğu alanları gösterir. Ücretsizdir ve bir saatten kısa sürer.
         </p>
       </div>
 
@@ -77,7 +77,7 @@ export default function HakkimizdaPage() {
       <section className="mb-16 bg-[#f5f5f7] rounded-2xl p-10">
         <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Misyonumuz</h2>
         <p className="text-[#6e6e73] leading-relaxed text-lg">
-          Her çocuk nerede durduğunu hak ediyor — yalnızca sınıf arkadaşlarına göre değil, İngiltere genelindeki ve uluslararası düzeydeki diğer çocuklarla karşılaştırmalı olarak. Profesyonel standartlaştırılmış değerlendirmeler geleneksel olarak pahalı ve erişilmez olmuştur. Eduentry, bu karşılaştırmayı internete erişimi olan her aile için ücretsiz, anında ve erişilebilir hâle getirir.
+          Her ebeveyn, çocuğunun nerede güçlü olduğunu ve nerede yardıma ihtiyaç duyduğunu bilmek ister. Profesyonel değerlendirmeler çoğu zaman pahalıdır. Eduentry, internet erişimi olan her aileye ücretsiz bir başlangıç noktası sunar.
         </p>
       </section>
 
@@ -89,17 +89,17 @@ export default function HakkimizdaPage() {
             {
               step: '01',
               title: 'Uyarlanabilir sorular',
-              body: 'Yapay zekamız öğrencinin yaşına göre kalibre edilmiş sorular üretir ve yanıtlara göre zorluğu gerçek zamanlı olarak ayarlar — PISA ve MAP değerlendirmelerinde kullanılan yaklaşımın aynısı.',
+              body: 'Yapay zekâmız öğrencinin yaşına uygun sorular üretir ve zorluğu yanıtlara göre ayarlar.',
             },
             {
               step: '02',
               title: 'IRT puanlaması',
-              body: 'Standartlaştırılmış puan üretmek için 2 parametreli Madde Yanıt Teorisi (MYT) kullanıyoruz (ortalama 100, SS 15) — yaş grupları ve oturumlar arasında istatistiksel olarak karşılaştırılabilir.',
+              body: 'Puanı 2 parametreli Madde Yanıt Teorisi (MYT) ile hesaplıyoruz: hem yanıtlar hem de soruların güçlüğü dikkate alınır. Ölçeğin ortalaması 100, standart sapması 15\'tir.',
             },
             {
               step: '03',
-              title: 'Uluslararası kıyaslamalar',
-              body: 'Puanlar, İngiltere Ulusal Müfredatı, PISA, ABD ortak müfredatı ve IB çerçevelerine dayalı yüzdelik dilimlere eşlenir — öğrencinin küresel düzeyde tam olarak nerede durduğunu görmek için.',
+              title: 'Anlaşılır sonuçlar',
+              body: 'Rapor her ders için tahminî bir puan ve yüzdelik dilim ile çalışılacak konuları gösterir. Diğer eğitim sistemleriyle karşılaştırmalar yalnızca kabaca bir fikir verir.',
             },
           ].map(({ step, title, body }) => (
             <div key={step} className="space-y-3">
@@ -117,7 +117,7 @@ export default function HakkimizdaPage() {
         <div className="grid sm:grid-cols-2 gap-6">
           {[
             { label: 'Türkçe', desc: 'Okuduğunu anlama, dilbilgisi, yazım, noktalama ve kelime bilgisi. Testin dilinde sorulur; İngilizce sürümü KS1–KS4 ve Cambridge IGCSE ile uyumludur.' },
-            { label: 'Matematik', desc: 'Sayı işlemleri, cebir, geometri, kesirler ve veri işleme — PISA sayısal ölçütleriyle karşılaştırmalı.' },
+            { label: 'Matematik', desc: 'Sayı işlemleri, cebir, geometri, kesirler ve veri işleme.' },
             { label: 'Sözel Akıl Yürütme', desc: 'Analoglar, kelime ilişkileri, diziler ve mantık — 11+, gramer okulu ve özel okul giriş sınavlarında değerlendirilen beceriler.' },
             { label: 'Sözel Olmayan Akıl Yürütme', desc: 'Örüntü tanıma, matrisler, diziler ve uzamsal akıl yürütme — dil bağımsız problem çözmeyi değerlendirir.' },
           ].map(({ label, desc }) => (

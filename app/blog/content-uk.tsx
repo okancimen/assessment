@@ -685,9 +685,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           which have gaps, and what their current standardised percentile position is.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          Eduentry covers all four 11+ subjects (English, Mathematics, Verbal Reasoning, Non-Verbal
-          Reasoning) and produces a standardised score on the same scale (mean 100, SD 15) used
-          by GL Assessment. Not sure what a standardised score means?{' '}
+          Eduentry covers all four 11+ subjects (English, Mathematics, Verbal Reasoning, Non-Verbal Reasoning) and gives an estimated score for each. The scores are not interchangeable with official 11+ scores. Not sure what a standardised score means?{' '}
           <Link href="/blog/what-is-a-standardised-score" className="text-indigo-600 hover:underline">
             Our guide to standardised scores
           </Link>{' '}
@@ -753,12 +751,10 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">The Standardised Scale</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Almost all UK standardised assessments — including GL Assessment&apos;s 11+, CAT4, NFER, and
-          Eduentry — use the same scale: a mean (average) of 100 and a standard deviation of 15.
+          Many UK standardised assessments, including GL Assessment&apos;s 11+, CAT4 and NFER, use the same scale: a mean (average) of 100 and a standard deviation of 15.
           This is sometimes called the &quot;standard score&quot; scale and it is the same scale used
           by Wechsler IQ tests, the Stanford-Binet, and most professional psychometric assessments.
-          This shared scale makes comparisons meaningful: a score of 115 on Eduentry and a score
-          of 115 on a CAT4 test represent the same relative position within the same-age population.
+          A score of 115 means a similar relative position on each of these tests, although each test compares children with its own reference group. Eduentry reports scores with the same average and spread, but they are estimates and are not based on a national sample of children.
         </p>
         <div className="grid sm:grid-cols-3 gap-4 mb-6">
           <div className="bg-indigo-50 rounded-xl p-5 text-center">
@@ -1273,7 +1269,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
           <p className="font-semibold text-gray-900 mb-1">Where does your child sit on this scale — right now?</p>
-          <p className="text-sm text-gray-600 leading-relaxed">Eduentry&apos;s free adaptive assessment gives your child a standardised score on the same GL Assessment scale (mean 100, SD 15) — so you know exactly where they stand before 11+ preparation begins.</p>
+          <p className="text-sm text-gray-600 leading-relaxed">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <Link href="/your-childs-potential" className="shrink-0 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-indigo-700 transition-colors whitespace-nowrap">
           See your child&apos;s score →
@@ -1352,16 +1348,11 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">How Eduentry Scores Relate to the 11+</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry uses the same standardised scale as GL Assessment (mean 100, standard deviation 15).
-          An Eduentry score of 115 places a child at the 84th percentile — which corresponds to
-          the competitive entry range for most grammar schools outside London. An Eduentry score
-          of 121 corresponds to approximately the 92nd percentile — competitive for the majority
-          of selective schools in England.
+          Eduentry scores also have an average of 100 and a standard deviation of 15, but they are estimates. An Eduentry score of 115 does not mean a child would score 115 on a GL Assessment paper, and it should not be read as being above or below a school&apos;s pass mark.
         </p>
         <p className="text-gray-700 leading-relaxed">
           The key caveat: Eduentry&apos;s questions are AI-generated and have not been empirically
-          normed on large populations. The score reflects the standardised scale, not a precise
-          GL Assessment SAS equivalent. Use Eduentry scores as a directional benchmark and a
+          normed on large populations. Use Eduentry scores as a directional benchmark and a
           progress-tracking tool — not as a definitive prediction of 11+ performance. For a full
           explanation of how standardised scores work and what percentiles mean,{' '}
           <Link href="/blog/what-is-a-standardised-score" className="text-indigo-600 hover:underline">
@@ -2557,7 +2548,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">How Eduentry Helps You Understand Your Child&apos;s Position</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          School reports tell you grades. Standardised assessments tell you where those grades sit in the real distribution. <Link href="https://eduentry.com" className="text-indigo-600 hover:underline font-medium">Eduentry</Link> provides free adaptive assessments for children and students that produce standardised scores with full percentile context — not just within the UK, but referenced against international benchmarks including PISA, IB, and CAT4 standards.
+          School reports tell you grades. Standardised assessments tell you where those grades sit in the real distribution. <Link href="https://eduentry.com" className="text-indigo-600 hover:underline font-medium">Eduentry</Link> provides free adaptive assessments for children and students that give estimated scores and a rough comparison with PISA, UK and IB levels. The scores are not based on a national or international sample.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           The assessment covers verbal reasoning, numerical reasoning, and non-verbal / spatial reasoning — the three domains that international cognitive research identifies as the strongest predictors of academic potential across subjects. Unlike a school exam, which tests curriculum knowledge, a reasoning assessment tests underlying ability: how a child thinks, not just what they have been taught.
@@ -3167,17 +3158,17 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Introducing Eduentry: Free, Science-Backed Benchmarking for Ages 6–17</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry is an adaptive assessment platform built specifically to give parents the individual-level information that PISA cannot. It uses Item Response Theory (IRT) — the same psychometric methodology underlying PISA and the major international assessments — to give every child a standardised score. The assessment adapts in real time to each child&apos;s responses, asking harder or easier questions based on performance, so it calibrates accurately across the full ability range from ages 6 to 17. A child at the 20th percentile gets an accurate score just as a child at the 95th percentile does.
+          Eduentry is an adaptive assessment platform built specifically to give parents the individual-level information that PISA cannot. It uses Item Response Theory (IRT), a statistical model widely used in educational testing, to give every child an estimated score. The assessment adapts in real time to each child&apos;s responses, asking harder or easier questions based on performance, for ages 6 to 17. The scores are not PISA results and are not based on an international sample.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The assessment covers four domains: mathematics, English literacy, verbal reasoning, and non-verbal reasoning. It is completed within an hour. At the end, parents receive a standardised score and a global percentile rank — not a school grade or a teacher&apos;s impression, but a precise position in the international distribution. The first assessment is completely free, with no registration required.
+          The assessment covers four domains: mathematics, English literacy, verbal reasoning, and non-verbal reasoning. It is completed within an hour. At the end, parents receive an estimated score and percentile for each subject, with suggestions on what to practise. The first assessment is completely free, with no registration required.
         </p>
         <ul className="space-y-4 mb-6">
           <Check>
-            <strong>Mathematics</strong> — tests numerical reasoning, problem-solving and quantitative thinking aligned to the PISA mathematics framework
+            <strong>Mathematics</strong> — tests numerical reasoning, problem-solving and quantitative thinking
           </Check>
           <Check>
-            <strong>English literacy</strong> — assesses reading comprehension and language skills using the same evaluative framework as PISA reading
+            <strong>English literacy</strong> — assesses reading comprehension and language skills
           </Check>
           <Check>
             <strong>Verbal reasoning</strong> — measures logical thinking applied to language, a strong predictor of academic potential across all subjects
@@ -3186,11 +3177,10 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Non-verbal reasoning</strong> — assesses abstract and spatial reasoning independent of language background
           </Check>
           <Check>
-            <strong>Global percentile rank</strong> — shows where your child stands relative to peers of the same age
+            <strong>Estimated percentile</strong> — read from a standard bell curve, not a ranking against real pupils
           </Check>
           <Check>
-            <strong>Adaptive technology</strong> — calibrates to your child&apos;s level in real time, providing an accurate score across the full ability range
-          </Check>
+            <strong>Adaptive technology</strong> — adjusts the difficulty to your child&apos;s answers</Check>
           <Check>
             <strong>Free, no registration required</strong> — the full benchmark assessment costs nothing and takes under an hour
           </Check>
@@ -3366,7 +3356,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           A standardised assessment in Year 2 or early Year 3 produces a reasoning profile — not a prediction, but a current picture of abstract reasoning, verbal comprehension, and mathematical thinking. That picture, revisited every few months during the preparation period, tells you whether the preparation is working and where to redirect effort.
         </p>
         <Callout color="emerald">
-          The OC test assesses the same reasoning skills as international benchmarks like PISA and CAT4. Eduentry&apos;s adaptive assessment is designed around the same framework — giving you a percentile for your child within an hour, free. You will know which of the three OC components needs the most attention before you spend a day on preparation.
+          The OC test assesses the same reasoning skills as international benchmarks like PISA and CAT4. Eduentry&apos;s free adaptive test covers verbal reasoning, non-verbal reasoning and maths, and gives an estimated score for each in about 30–45 minutes. It can help you see which area to work on first, but it does not predict an OC result.
         </Callout>
       </section>
 
@@ -3526,7 +3516,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Start with a diagnostic assessment:</strong> Before buying workbooks or starting a practice schedule, find out which question types your child finds hardest. A good adaptive tool (like Eduentry) will surface this automatically. A manual diagnostic can be done by working through one set of each question type and noting accuracy and time per type.
           </Check>
           <Check>
-            <strong>Prioritise adaptive practice over fixed-difficulty papers:</strong> Fixed-difficulty practice papers quickly become too easy as a child improves — they stop producing the cognitive challenge needed for continued gains. Adaptive tools adjust difficulty in real time, keeping your child in the productive zone of challenge. Eduentry adjusts NVR question difficulty automatically and reports scores on the same standardised age score (SAS) scale as GL Assessment.
+            <strong>Prioritise adaptive practice over fixed-difficulty papers:</strong> Fixed-difficulty practice papers quickly become too easy as a child improves — they stop producing the cognitive challenge needed for continued gains. Adaptive tools adjust difficulty in real time, keeping your child in the productive zone of challenge. Eduentry adjusts NVR question difficulty automatically and gives an estimated score.
           </Check>
           <Check>
             <strong>Short daily sessions outperform long weekend sessions:</strong> Twenty to thirty minutes of focused NVR practice five days per week produces better results than a two-hour session on Saturday. Cognitive skill consolidation happens between practice sessions, not just during them. Spacing matters.
@@ -3539,7 +3529,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           </Check>
         </ul>
         <Callout color="emerald">
-          Eduentry&apos;s adaptive 11+ assessment includes non-verbal reasoning with automatic difficulty adjustment. It reports a standardised age score (SAS) on the same scale as GL Assessment — so you know exactly where your child stands before the real test. The full benchmark assessment is free and takes under an hour.
+          Eduentry&apos;s adaptive 11+ assessment includes non-verbal reasoning with automatic difficulty adjustment. It gives an estimated score and shows which topics to practise. It is not an official 11+ score. The test is free and takes about 30–45 minutes.
         </Callout>
       </section>
 
@@ -3596,10 +3586,10 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
   'free-11-plus-practice-test-online': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        Most free 11+ resources online are either low-quality PDFs, outdated papers, or tools that charge after a free trial. What parents actually need is a real practice test — scored, adaptive, and benchmarked against the actual scale grammar schools use. This post explains what to look for in a free 11+ practice test, why adaptive testing produces better results than paper practice, and how to use a practice score to guide preparation.
+        Most free 11+ resources online are either low-quality PDFs, outdated papers, or tools that charge after a free trial. What parents actually need is a real practice test — scored, adaptive, and clear about which topics need work. This post explains what to look for in a free 11+ practice test, why adaptive testing produces better results than paper practice, and how to use a practice score to guide preparation.
       </p>
       <Callout color="indigo">
-        Eduentry&apos;s 11+ practice test is free, adaptive, and produces a Standardised Age Score on the same scale as GL Assessment — the exam board used by most grammar schools in England.
+        Eduentry&apos;s 11+ practice test is free and adaptive, and gives an estimated score for each subject. It is not an official 11+ score.
       </Callout>
 
       <section>
@@ -3663,7 +3653,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           Crucially, the SAS is <strong>age-adjusted</strong>. A 10-year-old and an 11-year-old answering exactly the same number of questions correctly will receive different SAS scores — the younger child scores higher because the same performance is more impressive relative to their peer group. This means the SAS is always a fair comparison, even when comparing children tested at different points in the school year.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Because Eduentry&apos;s practice test reports on the same SAS scale, you can compare your child&apos;s score directly to the published entry benchmarks for your target school — without any conversion or translation.
+          Eduentry&apos;s practice test also uses an average of 100, but its scores are estimates and are not age-standardised against a national sample. Use them to compare subjects and follow progress, not to check your child against a school&apos;s pass mark.
         </p>
       </section>
 
@@ -3709,7 +3699,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Conclusion</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The best 11+ preparation starts with an honest baseline. Weeks spent working on the wrong subjects — because you guessed at the gaps rather than measuring them — are weeks that could have been spent closing the gaps that actually matter. A free adaptive practice test gives you that baseline in 90 minutes, with a score on the same scale grammar schools use and a subject breakdown that tells you exactly where to focus.
+          The best 11+ preparation starts with an honest baseline. Weeks spent working on the wrong subjects — because you guessed at the gaps rather than measuring them — are weeks that could have been spent closing the gaps that actually matter. A free adaptive practice test gives you that baseline in about 30–45 minutes, with estimated scores and a subject breakdown that shows where to focus.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           There is no reason to delay. The earlier you know where your child stands, the more time you have to act on it. Start today.
@@ -4056,7 +4046,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
           <div className="flex-1">
             <p className="font-semibold text-gray-900 mb-1">Find out where your child stands — free</p>
-            <p className="text-sm text-gray-600">Eduentry&apos;s adaptive academic assessment benchmarks your child&apos;s verbal, numerical, and reasoning ability against international peers. Takes under an hour. No registration required.</p>
+            <p className="text-sm text-gray-600">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
           </div>
           <CtaLink href="/#academic" label="content_cta_academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
             Start free assessment
@@ -4459,7 +4449,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           This is particularly important because the professions on this list are, for the most part, highly competitive. The training pathways for medicine, surgery, architecture, and engineering require significant academic investment. Getting into the right A-level combinations, and then into the right university courses, requires a clear-eyed understanding of where a child&apos;s genuine strengths lie — ideally well before they are choosing GCSEs. A child who discovers at seventeen that their verbal reasoning is significantly stronger than their numerical aptitude has much less time to adjust their trajectory than a child who discovers this at twelve.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The most honest and actionable way to understand a child&apos;s academic profile is through a standardised assessment that goes beyond school grades — one that measures the underlying cognitive abilities that predict long-term academic performance and career success, benchmarked against peers nationally and internationally. This is precisely what Eduentry&apos;s free adaptive assessment does. It takes under an hour, and it produces a detailed profile of verbal reasoning, numeracy, and problem-solving strengths — the exact abilities that map most directly onto the automation-resistant careers in this article.
+          A useful way to understand a child&apos;s academic profile is to look beyond school grades, at reasoning as well as school subjects. Eduentry&apos;s free adaptive assessment can be a starting point. It takes about 30–45 minutes and gives estimated scores in English, maths, verbal and non-verbal reasoning.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           The world your child will enter as an adult is already being shaped by AI. The jobs that will be available, well-paid, and meaningful in 2040 are already visible in the data — and they are predominantly the jobs that require the distinctly human capabilities that no algorithm can replicate. Helping your child develop those capabilities is not a matter of guesswork. It starts with understanding clearly where they stand today.
@@ -4468,11 +4458,11 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           40% of global jobs will be disrupted by AI by 2030 (WEF Future of Jobs Report 2025) — but the 65 professions in this article score 0.0% automation probability. The question is not whether safe careers exist. It is whether your child is building towards one.
         </Callout>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry&apos;s free academic assessment benchmarks your child&apos;s verbal reasoning, numeracy, and problem-solving skills against peers nationally and internationally, and shows you exactly where their natural strengths lie. Whether your child is 6 or 17, understanding their cognitive profile is the most concrete step you can take right now to ensure their education is building towards a future that AI cannot take away.
+          Eduentry&apos;s free academic assessment gives estimated scores in verbal reasoning, non-verbal reasoning, maths and English, and shows which are your child&apos;s stronger areas. Whether your child is 6 or 17, understanding their cognitive profile is the most concrete step you can take right now to ensure their education is building towards a future that AI cannot take away.
         </p>
         <div className="bg-indigo-50 border border-indigo-200 rounded-2xl p-8 text-center">
           <p className="text-xl font-bold text-gray-900 mb-2">How future-ready is your child?</p>
-          <p className="text-gray-600 mb-6 max-w-xl mx-auto">Eduentry&apos;s free adaptive assessment benchmarks your child&apos;s verbal reasoning, numeracy, and problem-solving skills against peers internationally — and shows you exactly where their strengths lie for the careers that matter.</p>
+          <p className="text-gray-600 mb-6 max-w-xl mx-auto">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
           <CtaLink href="/#academic" label="content_cta_academic" className="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-8 py-3 rounded-full transition-colors">
             Start your child&apos;s free assessment
           </CtaLink>
@@ -4712,7 +4702,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">The Solution: Adaptive Assessment That Maps Strengths and Development Areas</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The education world is moving away from one-size-fits-all tests. Eduentry&apos;s AI-Powered Adaptive Testing methodology is built precisely for this moment.
+          The education world is moving away from one-size-fits-all tests. Eduentry&apos;s AI-Powered Adaptive Testing test adjusts the questions as your child answers.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Rather than sitting a traditional exam, the system adjusts in real time to each answer. When a child answers correctly, questions get harder; when they struggle, the system recalibrates. The result: a child&apos;s true cognitive profile — their ceiling and their strengths — emerges without anxiety, in a fraction of the time.
@@ -4724,7 +4714,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           <Bullet><strong>1. Verbal Reasoning</strong> — the ability to think in words: reading comprehension, logical inference, and precise use of language.</Bullet>
           <Bullet><strong>2. Non-Verbal Reasoning</strong> — reasoning with shapes, graphs, and visual patterns. This domain is the single most powerful early indicator of future success in software, engineering, design, and AI.</Bullet>
           <Bullet><strong>3. Mathematical Skills</strong> — numerical logic and the speed of analytic problem-solving.</Bullet>
-          <Bullet><strong>4. English Language Proficiency</strong> — your child&apos;s language skills measured against international standards: exactly where they stand globally, not just within their class.</Bullet>
+          <Bullet><strong>4. English Language Proficiency</strong> — reading, grammar and vocabulary.</Bullet>
         </ul>
 
         <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 my-6">
@@ -4777,7 +4767,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         Most parents searching for a free academic test start with school grades — but grades only show past performance within one school, one teacher, and one curriculum. A child scoring in the top 10% of their class may be operating well below their cognitive ceiling. Another child struggling with written work may have outstanding spatial reasoning that no teacher has yet surfaced. School grades cannot tell you either of these things.
       </p>
       <p className="text-gray-700 leading-relaxed">
-        Our free adaptive academic test measures verbal reasoning, numerical reasoning, and visual-spatial thinking independently — then benchmarks each score against international age norms. Within an hour, it produces a personalised cognitive profile that answers the question every parent actually needs answered: where is my child genuinely strong, and where do they need support?
+        Our free adaptive academic test covers verbal reasoning, non-verbal reasoning, maths and English, and gives an estimated score for each. Within an hour, it produces a personalised cognitive profile that answers the question every parent actually needs answered: where is my child genuinely strong, and where do they need support?
       </p>
 
       <section>
@@ -4786,7 +4776,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           This is the question parents ask most — and most never get a clear answer to, because school grades are the wrong instrument. Grades rank children against classmates within a specific school; they do not measure the cognitive profile that drives performance across all subjects.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          <strong>Academic strengths and weaknesses fall across three independent cognitive domains:</strong> verbal reasoning (language comprehension and analogy), numerical reasoning (pattern recognition and mathematical logic), and visual-spatial thinking (shape analysis and 3D relations). A free adaptive test produces a separate international percentile score for each — showing precisely where your child is strong and where focused support will make the greatest difference.
+          <strong>Academic strengths and weaknesses fall across three independent cognitive domains:</strong> verbal reasoning (language comprehension and analogy), numerical reasoning (pattern recognition and mathematical logic), and visual-spatial thinking (shape analysis and 3D relations). Eduentry&apos;s free adaptive test gives a separate estimated score for each subject, which helps you see where your child is stronger and where practice may help.
         </p>
         <ul className="space-y-4 mb-6">
           <Bullet>
@@ -4803,7 +4793,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           </Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed">
-          A free academic test measures all three domains independently and converts each to an international percentile rank. This moves beyond intuitive observations like &ldquo;good at maths, struggles with reading&rdquo; — giving you a standardised, comparable data point for each domain, benchmarked against children the same age globally.
+          A free test cannot give you a complete picture, but separate scores say more than &ldquo;good at maths, struggles with reading&rdquo;. They give you a starting point for deciding what to practise.
         </p>
       </section>
 
@@ -4841,37 +4831,21 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <ul className="space-y-3 mb-6">
           <Bullet>Correct answer → harder question</Bullet>
           <Bullet>Incorrect answer → the system recalibrates and adjusts</Bullet>
-          <Bullet>25–35 questions reach the same measurement precision as an 80-question paper test</Bullet>
+          <Bullet>15 questions in each of four subjects, 60 in total</Bullet>
         </ul>
         <p className="text-gray-700 leading-relaxed mb-6">
-          This is the same architecture used in <Link href="/blog/uae-cat4-test-guide" className="text-indigo-600 hover:underline">CAT4</Link> — the standard used by over 70% of UK independent schools — and <Link href="/blog/nwea-map-scores-explained" className="text-indigo-600 hover:underline">NWEA MAP</Link>, the most widely used adaptive assessment in North America.
+          Other tests also adapt to the pupil, each in its own way, for example <Link href="/blog/uae-cat4-test-guide" className="text-indigo-600 hover:underline">CAT4</Link> and <Link href="/blog/nwea-map-scores-explained" className="text-indigo-600 hover:underline">NWEA MAP</Link>.
         </p>
 
         <h3 className="text-lg font-semibold text-gray-900 mb-3">Item Response Theory (IRT)</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Every question has been calibrated using <strong>Item Response Theory (IRT)</strong>. This means the statistical properties of each item are precisely known: its difficulty parameter (b), discrimination parameter (a), and guessing parameter (c). Rather than producing a raw score, IRT produces an <strong>ability estimate (theta — θ)</strong> with a known confidence interval — the same approach used in the digital SAT and GRE.
+          The test uses <strong>Item Response Theory (IRT)</strong>, a statistical model widely used in educational testing. Instead of only counting right answers, it takes into account how hard each question was and produces an <strong>ability estimate</strong>. We set the difficulty of each question ourselves, on ten levels. It has not been checked against results from a large group of pupils.
         </p>
 
-        <h3 className="text-lg font-semibold text-gray-900 mb-3">International Norm Benchmarking</h3>
+        <h3 className="text-lg font-semibold text-gray-900 mb-3">What the Percentile Means</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The ability estimate is converted to a <strong>percentile rank</strong> against international age norms aligned with four reference frameworks:
+          The ability estimate is shown as a score with an average of 100, and the <strong>percentile</strong> is read from a standard bell curve. It is not a ranking against real pupils, and it cannot be converted to a CAT4, NWEA MAP, CogAT or PISA result.
         </p>
-        <div className="overflow-x-auto mb-6">
-          <table className="w-full text-sm border-collapse">
-            <thead>
-              <tr className="bg-gray-50">
-                <th className="text-left p-3 border border-gray-200 font-semibold">Reference Assessment</th>
-                <th className="text-left p-3 border border-gray-200 font-semibold">Domain</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td className="p-3 border border-gray-200">CAT4 (GL Assessment)</td><td className="p-3 border border-gray-200">Cognitive abilities</td></tr>
-              <tr><td className="p-3 border border-gray-200">NWEA MAP</td><td className="p-3 border border-gray-200">Reading &amp; Mathematics</td></tr>
-              <tr><td className="p-3 border border-gray-200">PISA</td><td className="p-3 border border-gray-200">Literacy &amp; Quantitative reasoning</td></tr>
-              <tr><td className="p-3 border border-gray-200">Cogat</td><td className="p-3 border border-gray-200">Verbal, quantitative, spatial reasoning</td></tr>
-            </tbody>
-          </table>
-        </div>
         <p className="text-gray-700 leading-relaxed">
           A <Link href="/blog/pisa-2025-global-education-crisis-what-parents-need-to-know" className="text-indigo-600 hover:underline">PISA 2025</Link> reports averages for countries, not for individual children. To see one child&apos;s reasoning ability you need an individual, standardised test.
         </p>
@@ -4880,7 +4854,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Does the Free Academic Test Measure?</h2>
         <p className="text-gray-700 leading-relaxed mb-6">
-          The test measures four cognitive domains independently. This independence matters: a child can be exceptional in one area and below norm in another — and the gap between the two is the most actionable insight the report produces.
+          The test gives a separate score in each of four subjects.
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
@@ -4893,7 +4867,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Visual-Spatial Reasoning —</strong> Shape analysis, mental rotation, spatial relationships, pattern completion. Strong correlation with STEM, engineering, architecture, design, and computing. Research identifies this as the most under-identified domain in standard school assessment.
           </Bullet>
           <Bullet>
-            <strong>Processing Speed &amp; Attention —</strong> How quickly and accurately information is processed. Interpreted alongside numerical reasoning: low speed with high reasoning may indicate exceptional thoroughness; a specific pattern may warrant specialist guidance.
+            <strong className="text-gray-900">English —</strong> Reading comprehension, grammar, spelling and vocabulary.
           </Bullet>
         </ul>
 
@@ -4909,11 +4883,10 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="space-y-5 mb-6">
           <Bullet>
-            <strong>Layer 1 — Profile Overview:</strong> A visual radar chart showing the percentile rank for each domain at a glance. Strengths and development areas are immediately visible without reading any numbers.
+            <strong>Layer 1 — Profile Overview:</strong> The estimated score and percentile for each subject. Strengths and development areas are immediately visible without reading any numbers.
           </Bullet>
           <Bullet>
-            <strong>Layer 2 — Domain Breakdown:</strong> The sub-skill distribution within each domain. For example, verbal reasoning may show 90th percentile on analogy but 65th on inference — pointing to a specific intervention target rather than a vague &ldquo;work on English.&rdquo;
-          </Bullet>
+            <strong>Layer 2 — Domain Breakdown:</strong> How your child did on the topics within each subject. For example, verbal reasoning may be strong on analogies but weaker on inference.</Bullet>
           <Bullet>
             <strong>Layer 3 — Development Recommendations:</strong> Resource types, learning strategies, and practical next steps matched to the child&apos;s profile. Includes guidance for school selection, exam preparation, and focused support.
           </Bullet>
@@ -4933,14 +4906,13 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Exam preparation strategy:</strong> <Link href="/blog/how-to-prepare-for-11-plus" className="text-indigo-600 hover:underline">11+ preparation</Link>, CAT4-based independent school entry, or international assessments each reward different profiles. The cognitive map tells you which format to prioritise.
           </Check>
           <Check>
-            <strong>Teacher communication:</strong> Arriving at a parents&apos; evening with standardised test data changes the conversation. &ldquo;93rd percentile in spatial reasoning&rdquo; is a different input than &ldquo;they seem bright but unfocused.&rdquo;
-          </Check>
+            <strong>Teacher communication:</strong> A report with topics can help you prepare questions for a parents&apos; evening. &ldquo;Analogies were easy, inference questions were hard&rdquo; is more useful than &ldquo;they seem bright but unfocused.&rdquo;</Check>
           <Check>
             <strong>Long-term academic planning:</strong> A profile taken at age 9 gives you three years of targeted investment before secondary school transition. Proactive planning consistently outperforms reactive response to dropping grades.
           </Check>
         </ul>
         <p className="text-gray-700 leading-relaxed">
-          Your child&apos;s development areas are not a record of failure — they are areas of potential waiting for the right kind of support. With the objective cognitive map this assessment provides, you move from reacting to grades to making strategic decisions grounded in data.
+          Your child&apos;s development areas are not a record of failure — they are areas of potential waiting for the right kind of support. With this report as one source of information, you can move from reacting to grades to making strategic decisions grounded in data.
         </p>
       </section>
 
@@ -5049,7 +5021,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Get a cognitive baseline first:</strong> Before booking tutors, before changing schools, before any intervention — understand which domain has the gap. Tutoring numerical reasoning when the real issue is working memory is expensive and ineffective. An adaptive assessment of under an hour produces the domain profile you need to act from evidence rather than assumption.
           </Check>
           <Check>
-            <strong>Share the data with the teacher:</strong> &ldquo;93rd percentile in spatial reasoning&rdquo; is a completely different conversation than &ldquo;seems bright but distracted.&rdquo; A cognitive report gives teachers actionable information — it changes how they scaffold tasks, how they seat the child, what adjustments they consider. Without it, teachers work from behaviour; with it, they work from ability.
+            <strong>Share the data with the teacher:</strong> &ldquo;Analogies were easy, inference questions were hard&rdquo; is more useful than &ldquo;they seem bright but unfocused.&rdquo; It gives the teacher something specific to respond to.
           </Check>
           <Check>
             <strong>Match support to the domain:</strong> Numerical weakness responds to pattern-based maths games and structured problem-solving practice — not more repetition of the same procedures that are not working. Verbal weakness responds differently to spatial weakness. Generic tutoring that does not target the specific domain is the most common waste of educational spend.
@@ -5062,7 +5034,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           </Check>
         </ul>
         <Callout>
-          <strong>Start with a free adaptive assessment that takes under an hour</strong> — it produces a four-domain cognitive profile benchmarked against international norms. No preparation needed. The report shows verbal reasoning, numerical reasoning, visual-spatial reasoning, and processing speed independently — giving you a complete picture of where your child stands, not just what they have been taught.
+          <strong>Start with a free adaptive assessment that takes under an hour</strong> — it gives estimated scores in four subjects. No preparation needed. The report shows verbal reasoning, non-verbal reasoning, maths and English separately, so you can see stronger and weaker areas. It does not diagnose learning difficulties.
         </Callout>
       </section>
 
@@ -5136,7 +5108,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What the Internship Readiness Assessment Measures</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The Eduentry internship readiness assessment uses Computer Adaptive Testing (CAT) and Item Response Theory (IRT) — the same methodology behind NWEA MAP and the digital SAT. Each question is selected in real time based on your previous answer, which means the system calibrates to your actual ability level rather than a fixed difficulty curve. The result is a measurement that is faster, more accurate, and less susceptible to lucky guessing than a conventional test.
+          The Eduentry internship readiness assessment uses Computer Adaptive Testing (CAT) and Item Response Theory (IRT). IRT is a statistical model widely used in educational testing. Each question is selected in real time based on your previous answer, which means the system calibrates to your actual ability level rather than a fixed difficulty curve. The result is a measurement that is faster, more accurate, and less susceptible to lucky guessing than a conventional test.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           The output is a sector-fit talent report — a percentile-ranked profile across four professional domains — that you can include in applications, share on LinkedIn, and use to target employers whose needs match your strengths.
@@ -5265,7 +5237,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Internship or work experience (age 14+):</strong> OECD research across 47 longitudinal studies shows students with structured work experience by 16 earn 5–10% more as adults and have measurably better employment outcomes. More importantly for summer: it develops executive function, ambiguity tolerance, and professional communication — skills school cannot teach. <Link href="/blog/how-to-find-internship-as-student" className="text-indigo-600 hover:underline">Eduentry&apos;s internship readiness assessment</Link> identifies which sector fits your child&apos;s cognitive profile before they commit to a placement.
           </Bullet>
           <Bullet>
-            <strong>Cognitive baseline assessment:</strong> Before investing in summer tutoring, get a domain-level profile. Under an hour, free, produces verbal/numerical/spatial percentile scores benchmarked internationally. Identifies exactly which domain has a gap versus which is already strong — so summer support is targeted, not scattered. This is the single highest-leverage action a parent can take before summer planning.
+            <strong>Cognitive baseline assessment:</strong> Before investing in summer tutoring, get a domain-level profile. Under an hour, free, gives estimated scores in four subjects and shows which topics are worth practising over the summer.
           </Bullet>
           <Bullet>
             <strong>Maths/logic enrichment (for numerical domain):</strong> AMC 8/10 preparation, Singapore maths workbooks, or competitive maths clubs. Distinguish from repetitive curriculum work — the goal is pattern-based reasoning development, not memorisation. A child who can see the structure underneath a problem is building something schools rarely test directly.
@@ -5674,7 +5646,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           <Check><strong>Ages 15–18:</strong> Internship and work experience, deepening financial literacy, network-building, independent learning projects</Check>
         </ul>
         <p className="text-gray-700 leading-relaxed">
-          Knowing where your child stands today is the first step to planning this journey. The free assessment below provides an internationally benchmarked starting point.
+          Knowing where your child stands today is the first step to planning this journey. The free assessment below gives estimated scores as a starting point.
         </p>
       </section>
 
@@ -6018,8 +5990,8 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Find your child&apos;s real 11+ level — free</p>
-          <p className="text-sm text-gray-600">Eduentry&apos;s adaptive assessment benchmarks verbal, numerical, and reasoning ability against international peers — the same psychometric method used by the 11+. Takes under an hour. No registration required.</p>
+          <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
+          <p className="text-sm text-gray-600">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <CtaLink href="/#academic" label="content_cta_academic" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
           Start free assessment
@@ -6131,18 +6103,18 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">The Psychometric Method Behind the Eduentry Assessment</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Eduentry uses <strong>2-Parameter Logistic Item Response Theory (2PL IRT)</strong> with Maximum A Posteriori (MAP) estimation — the same psychometric framework used by PISA, GCSE, CAT4, the Digital SAT, and most major professional cognitive assessments worldwide.
+          Eduentry uses <strong>2-Parameter Logistic Item Response Theory (2PL IRT)</strong> with Maximum A Posteriori (MAP) estimation. This is a statistical model widely used in educational testing.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          In practical terms: every question in the assessment bank has two calibrated parameters — its difficulty level and its discriminating power (how effective it is at separating children above and below the relevant ability threshold). After each response, MAP estimation updates the ability estimate based on the full pattern of correct and incorrect responses — not just a running count. The final score is placed on the standardised SAS scale (mean 100, SD 15) used by GL Assessment and most grammar school consortia.
+          In practical terms: every question has two values: how difficult it is, and how well it separates children above and below that level. We set these values ourselves from ten difficulty levels. They have not been checked against results from a large group of pupils. After each response, MAP estimation updates the ability estimate based on the full pattern of correct and incorrect responses — not just a running count. The final score is shown on a scale with a mean of 100 and an SD of 15.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          This means an Eduentry score of 115 is directly comparable to a GL Assessment score of 115 — not an approximation, but a mathematically equivalent measure on the same scale. It tells you, before any formal preparation has begun, exactly where your child currently stands relative to the grammar school threshold.
+          This means an Eduentry score is an estimate. A score of 115 is not the same as 115 from GL Assessment, and it does not tell you whether a child would pass. What it can show, before formal preparation begins, is which subjects are stronger and which need more work.
         </p>
 
       <div className="bg-indigo-50 border border-indigo-100 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Find out your child&apos;s real 11+ level — free</p>
+          <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
           <p className="text-sm text-gray-600">Adaptive academic assessment for children aged 6–17. Standardised scores in all four 11+ domains — English, Maths, Verbal Reasoning, Non-Verbal Reasoning.</p>
         </div>
         <CtaLink href="/11-plus" label="content_cta_11plus" className="flex-shrink-0 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors whitespace-nowrap">
@@ -6152,17 +6124,17 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3 mt-6">What the Assessment Report Shows</h3>
         <p className="text-gray-700 leading-relaxed mb-4">
-          The Eduentry assessment produces a personalised report for each child covering all four subjects. Each score is reported on the standardised SAS scale with a percentile rank, a strength/weakness breakdown by question type, and an explanation of what the score means relative to common grammar school thresholds. Parents can review a detailed{' '}
+          The Eduentry assessment produces a personalised report for each child covering all four subjects. Each score comes with an estimated percentile, a breakdown of stronger and weaker areas, and a short explanation of what the score means. Parents can review a detailed{' '}
           <Link href="/sample-report" className="text-indigo-600 hover:underline">
             sample assessment report
           </Link>{' '}
           to understand exactly what the output looks like before the child sits the assessment.
         </p>
         <ul className="space-y-3 mb-4">
-          <Check><strong>Standardised score in each subject</strong> — directly comparable to grammar school thresholds</Check>
+          <Check><strong>Estimated score in each subject</strong> — on a scale with an average of 100</Check>
           <Check><strong>Subject-by-subject percentile</strong> — shows which domains need most work</Check>
           <Check><strong>Strength and weakness breakdown</strong> — identifies specific question types that need attention</Check>
-          <Check><strong>AI-generated interpretation</strong> — plain-English explanation of what each score means for 11+ readiness</Check>
+          <Check><strong>AI-generated interpretation</strong> — plain-English explanation of what each score means</Check>
         </ul>
       </section>
 

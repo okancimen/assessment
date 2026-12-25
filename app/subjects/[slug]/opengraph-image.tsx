@@ -11,7 +11,7 @@ const SUBJECTS: Record<string, { label: string; tagline: string; bg: string; acc
     bg: '#eef2ff',
     accent: '#4F46E5',
     pillBg: '#e0e7ff',
-    pills: ['KS1–KS4', 'Cambridge IGCSE', 'PISA Reading'],
+    pills: ['KS1–KS4', 'Cambridge IGCSE', 'Ages 6–17'],
   },
   maths: {
     label: 'Mathematics',
@@ -19,7 +19,7 @@ const SUBJECTS: Record<string, { label: string; tagline: string; bg: string; acc
     bg: '#f0fdfa',
     accent: '#0D9488',
     pillBg: '#ccfbf1',
-    pills: ['KS1–KS4', 'PISA Numeracy', 'US Common Core'],
+    pills: ['KS1–KS4', 'Ages 6–17', 'US Common Core'],
   },
   'verbal-reasoning': {
     label: 'Verbal Reasoning',

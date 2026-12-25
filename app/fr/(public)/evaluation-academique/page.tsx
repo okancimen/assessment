@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: "Comment fonctionne la difficulté adaptative ?",
-    a: "Notre IA utilise la Théorie de Réponse à l'Item (TRI) pour ajuster la difficulté des questions en temps réel selon les réponses de votre enfant, offrant une estimation de capacité bien plus précise qu'un test fixe.",
+    a: "Notre IA utilise la Théorie de Réponse à l'Item (TRI) pour ajuster la difficulté des questions en temps réel selon les réponses de votre enfant.",
   },
   {
     q: "Combien de temps dure l'évaluation ?",
@@ -91,7 +91,7 @@ export default function FrEvaluationAcademiquePage() {
             <span className="text-[#4F46E5]">Académique de Votre Enfant</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            Une évaluation adaptative couvrant le français, les mathématiques, le raisonnement verbal et non-verbal — évaluée sur la même échelle standardisée que les écoles sélectives britanniques. Aucun compte requis, et votre progression est enregistrée automatiquement.
+            Une évaluation adaptative couvrant le français, les mathématiques, le raisonnement verbal et non-verbal. Aucun compte requis, et votre progression est enregistrée automatiquement.
           </p>
           <GuestAcademicStartForm locale="fr" />
           <p className="mt-3 text-sm text-[#6e6e73]">
@@ -110,7 +110,7 @@ export default function FrEvaluationAcademiquePage() {
           <div className="grid sm:grid-cols-3 gap-6">
             {[
               { step: '1', title: "Entrez le prénom et l'âge", desc: "Aucun compte requis. Juste le prénom et l'âge de votre enfant." },
-              { step: '2', title: 'Questions adaptatives', desc: "L'IA ajuste la difficulté en temps réel selon les réponses, ciblant le niveau réel de votre enfant." },
+              { step: '2', title: 'Questions adaptatives', desc: "L'IA ajuste la difficulté en temps réel selon les réponses de votre enfant." },
               { step: '3', title: 'Résultats instantanés', desc: "Consultez immédiatement le score global et par matière. Inscrivez-vous gratuitement pour l'analyse complète." },
             ].map((s) => (
               <div key={s.step} className="bg-white rounded-3xl border border-[#d2d2d7] p-6">

@@ -34,7 +34,7 @@ const SERVICE_LINKS = [
     tags: ['11+', 'Verbal Reasoning', 'Non-Verbal Reasoning'],
     href: '/11-plus',
     title: 'Free 11+ Practice Assessment',
-    desc: 'Adaptive 11+ test covering English, Maths, Verbal and Non-Verbal Reasoning. Standardised scores and percentile rankings.',
+    desc: 'Adaptive 11+ test covering English, Maths, Verbal and Non-Verbal Reasoning. Estimated scores and what to practise.',
   },
   {
     tags: ['Grammar Schools', 'Entry Requirements'],
@@ -46,7 +46,7 @@ const SERVICE_LINKS = [
     tags: ['Standardised Testing', 'International Benchmarks', 'PISA', 'Scores', 'Percentile', 'Child Development', 'Future of Work', 'Automation', 'Financial Literacy'],
     href: '/methodology',
     title: 'Our Assessment Methodology',
-    desc: 'Adaptive IRT scoring on the same mean-100 scale used by CAT4.',
+    desc: 'How the adaptive questions and scores work, and what the scores cannot tell you.',
   },
   {
     tags: ['NWEA MAP', 'RIT Scores'],
@@ -379,7 +379,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {mapBox !== 'inline' && (
           <div className="my-8 rounded-2xl bg-indigo-600 p-6 flex flex-col sm:flex-row items-center gap-4 justify-between not-prose">
             <div>
-              <p className="text-white font-bold text-lg mb-1">See how your child compares internationally</p>
+              <p className="text-white font-bold text-lg mb-1">See how your child is doing in four subjects</p>
               <p className="text-indigo-200 text-sm">Free adaptive assessment · no account needed · first score in ~10 min</p>
             </div>
             <CtaLink href="/academic-assessment" label={`blog_mid_cta_${slug}`} className="shrink-0 bg-white text-indigo-600 font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-50 transition-colors text-sm whitespace-nowrap">

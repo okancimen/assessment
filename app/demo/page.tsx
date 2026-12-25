@@ -71,8 +71,8 @@ export default function DemoPage() {
           </h1>
           <p className="text-xl text-gray-500 leading-relaxed">
             Answer the questions below to see exactly how Eduentry works — including the adaptive format,
-            instant feedback, and explanations. The full assessment covers 100 questions and produces a
-            standardised score benchmarked against international standards.
+            instant feedback, and explanations. The full assessment has 60 questions and gives an
+            estimated score for each subject.
           </p>
         </div>
 

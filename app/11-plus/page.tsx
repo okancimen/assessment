@@ -7,20 +7,20 @@ import CtaLink from '@/components/ui/CtaLink'
 import { AuthorByline } from '@/components/blog/Author'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Free 11+ Practice Test with Instant SAS Score | Eduentry' },
-  description: 'Free adaptive 11+ practice tests in verbal and non-verbal reasoning, English and maths, with instant standardised scores on the GL Assessment scale.',
+  title: { absolute: 'Free 11+ Practice Test with Instant Scores | Eduentry' },
+  description: 'Free adaptive 11+ practice tests in verbal and non-verbal reasoning, English and maths, with estimated scores and the topics to practise next.',
   keywords: '11 plus practice test free, 11+ verbal reasoning test, 11+ non-verbal reasoning free, free 11 plus test online, grammar school entrance test free, 11+ preparation UK, 11+ standardised score',
   alternates: { canonical: 'https://eduentry.com/11-plus', languages: { 'en-GB': 'https://eduentry.com/11-plus', 'x-default': 'https://eduentry.com/11-plus' } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: 'Free 11+ Practice Tests 2026: Standardised Scores for Grammar School Prep',
-    description: 'Adaptive 11+ practice tests with instant GL Assessment-scale standardised scores. Verbal reasoning, non-verbal reasoning, English and maths — free, no subscription.',
+    description: 'Adaptive 11+ practice tests with instant estimated scores. Verbal reasoning, non-verbal reasoning, English and maths — free, no subscription.',
     url: 'https://eduentry.com/11-plus',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Free 11+ Practice Tests 2026: Standardised Scores for Grammar School Prep',
-    description: 'Adaptive 11+ practice tests with instant GL Assessment-scale standardised scores. Free — no subscription required.',
+    description: 'Adaptive 11+ practice tests with instant estimated scores. Free — no subscription required.',
     images: ['https://eduentry.com/11-plus/opengraph-image'],
   },
 }
@@ -67,7 +67,7 @@ const FAQ_SCHEMA = {
       name: 'How is Eduentry different from other 11+ practice tests?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Eduentry uses adaptive testing powered by Item Response Theory (IRT) — the same methodology used in professional assessments like the Cognitive Abilities Test (CAT4). Questions automatically adjust in difficulty based on your child\'s responses, giving a more accurate measure of ability in fewer questions. You receive a standardised score (mean 100, SD 15) and a percentile ranking rather than just a pass/fail percentage.',
+        text: 'Eduentry adjusts the difficulty of the questions to your child\'s answers, using Item Response Theory (IRT). You receive an estimated score (mean 100, SD 15) and percentile for each of four subjects, not just a percentage of right answers. It is a practice benchmark and does not predict an 11+ result.',
       },
     },
     {
@@ -83,7 +83,7 @@ const FAQ_SCHEMA = {
       name: 'What is a good score on the 11+?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Most grammar schools require a standardised score of 111–121 or above (roughly the top 10–25% nationally), though this varies by school and region. On the Eduentry scale (mean 100, SD 15), a score of 115+ corresponds to approximately the 84th percentile or above.',
+        text: 'Most grammar schools require a standardised score of 111–121 or above (roughly the top 10–25% nationally), though this varies by school and region. Eduentry scores also use an average of 100, but they are estimates and are not interchangeable with official 11+ scores.',
       },
     },
     {
@@ -101,7 +101,7 @@ const COURSE_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'Course',
   name: '11+ Practice Test — Verbal & Non-Verbal Reasoning',
-  description: 'Free adaptive 11+ practice tests covering verbal reasoning, non-verbal reasoning, English and mathematics. Standardised scores and percentile rankings for grammar school preparation.',
+  description: 'Free adaptive 11+ practice tests covering verbal reasoning, non-verbal reasoning, English and mathematics. Estimated scores and percentiles for grammar school preparation.',
   url: 'https://eduentry.com/11-plus',
   provider: { '@type': 'EducationalOrganization', name: 'Eduentry', url: 'https://eduentry.com' },
   educationalLevel: 'Ages 9–11',
@@ -115,7 +115,7 @@ const WEB_APP_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'Eduentry 11+ Practice Test',
-  description: 'Free adaptive 11+ practice test covering verbal reasoning, non-verbal reasoning, English and maths — with standardised scores and percentile rankings on the GL Assessment scale.',
+  description: 'Free adaptive 11+ practice test covering verbal reasoning, non-verbal reasoning, English and maths — with estimated scores and the topics to practise next.',
   url: 'https://eduentry.com/11-plus',
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Web',
@@ -126,7 +126,7 @@ const WEB_APP_SCHEMA = {
     priceCurrency: 'GBP',
     availability: 'https://schema.org/InStock',
   },
-  featureList: 'Adaptive testing, Standardised scores (mean 100 SD 15), Percentile rankings, Verbal reasoning, Non-verbal reasoning, English, Mathematics',
+  featureList: 'Adaptive testing, Standardised scores (mean 100 SD 15), Estimated percentiles, Verbal reasoning, Non-verbal reasoning, English, Mathematics',
   inLanguage: 'en-GB',
 }
 
@@ -239,11 +239,11 @@ export default function ElevenPlusPage() {
               Free · No subscription · Ages 9–11
             </div>
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-5 leading-tight">
-              Find out exactly where your child stands —{' '}
-              <span className="text-indigo-600">before the 11+ does</span>
+              See which 11+ topics need work —{' '}
+              <span className="text-indigo-600">before the real test</span>
             </h1>
             <p className="text-lg text-gray-500 leading-relaxed mb-5 max-w-lg">
-              Most practice tests give you a percentage. Eduentry gives you a standardised score on the same scale as GL Assessment and CAT4 — so you know whether your child is actually on track for grammar school entry.
+              Most practice tests give you a percentage. Eduentry gives you an estimated score for each subject and shows which topics to practise. It does not predict an 11+ result.
             </p>
             <div className="mb-7">
               <AuthorByline />
@@ -281,7 +281,7 @@ export default function ElevenPlusPage() {
                   <div className="flex items-baseline gap-2.5">
                     <span className="text-5xl font-bold text-gray-900 tabular-nums">118</span>
                     <div>
-                      <div className="text-xs text-gray-400 leading-tight">standardised</div>
+                      <div className="text-xs text-gray-400 leading-tight">estimated</div>
                       <div className="text-xs text-gray-400 leading-tight">score</div>
                     </div>
                   </div>
@@ -289,7 +289,7 @@ export default function ElevenPlusPage() {
                 <div className="mb-4">
                   <div className="flex justify-between text-xs mb-1.5">
                     <span className="text-gray-400">Score distribution</span>
-                    <span className="font-semibold text-indigo-600">Top 12% nationally</span>
+                    <span className="font-semibold text-indigo-600">Top 12% (estimated)</span>
                   </div>
                   <div className="h-2.5 bg-gray-100 rounded-full overflow-hidden">
                     <div className="h-full rounded-full bg-gradient-to-r from-indigo-400 to-indigo-600" style={{ width: '79%' }} />
@@ -302,8 +302,8 @@ export default function ElevenPlusPage() {
                 </div>
                 <div className="grid grid-cols-2 gap-2 mb-4">
                   <div className="bg-emerald-50 border border-emerald-100 rounded-xl p-3">
-                    <div className="text-xs text-emerald-600 font-medium mb-0.5">Grammar school</div>
-                    <div className="text-sm font-bold text-emerald-800">✓ On track</div>
+                    <div className="text-xs text-emerald-600 font-medium mb-0.5">Strongest topic</div>
+                    <div className="text-sm font-bold text-emerald-800">Sequences</div>
                   </div>
                   <div className="bg-indigo-50 border border-indigo-100 rounded-xl p-3">
                     <div className="text-xs text-indigo-600 font-medium mb-0.5">Percentile</div>
@@ -329,14 +329,14 @@ export default function ElevenPlusPage() {
               </div>
             </div>
             <p className="text-xs text-center text-gray-400 mt-2.5">
-              GL Assessment scale · mean 100 · SD 15
+              Example report · average 100 · SD 15
             </p>
           </div>
         </section>
 
         {/* Comparison */}
         <section className="mb-16">
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">Not just a practice paper — a diagnostic</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">How it differs from a practice paper</h2>
           <p className="text-gray-500 mb-8">The difference isn&rsquo;t free vs. paid. It&rsquo;s in what the score actually tells you.</p>
           <div className="overflow-x-auto rounded-2xl border border-gray-100">
             <table className="w-full text-sm">
@@ -349,9 +349,9 @@ export default function ElevenPlusPage() {
               </thead>
               <tbody className="divide-y divide-gray-50">
                 {[
-                  ['Score format', '% correct only', 'Standardised score (mean 100, SD 15)'],
+                  ['Score format', '% correct only', 'Estimated score (mean 100, SD 15)'],
                   ['Difficulty', 'Fixed for every child', 'Adapts in real time using IRT'],
-                  ['National context', '—', 'Percentile rank vs. peers nationally'],
+                  ['Percentile', '—', 'Estimated from a standard bell curve'],
                   ['Time per subject', '45–60 min full paper', '~10–15 min · 15 adaptive questions'],
                   ['Cost', 'Free to £15/month', 'Free, always — no subscription'],
                 ].map(([feature, generic, ours]) => (
@@ -539,7 +539,7 @@ export default function ElevenPlusPage() {
           <div className="max-w-xl">
             <h2 className="text-3xl font-bold text-white mb-3">Start your child&rsquo;s free 11+ practice test</h2>
             <p className="text-indigo-200 mb-8 text-lg leading-relaxed">
-              Verbal reasoning, non-verbal reasoning, English and maths. Get a standardised score and percentile ranking in about 30–45 minutes — free, no subscription.
+              Verbal reasoning, non-verbal reasoning, English and maths. Get an estimated score and percentile in about 30–45 minutes — free, no subscription.
             </p>
             <div className="flex flex-wrap gap-3">
               <CtaLink href="/academic-assessment" label="11plus_bottom_cta" className="bg-white text-indigo-600 px-7 py-3.5 rounded-xl font-semibold hover:bg-indigo-50 transition-colors">

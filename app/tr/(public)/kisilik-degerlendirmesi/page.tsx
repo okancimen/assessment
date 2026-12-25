@@ -271,7 +271,7 @@ export default function KisilikDegerlendirmesiPage() {
             Duckworth ve Seligman&apos;ın (2005) araştırması öz disiplinin IQ&apos;dan daha iyi GPA öngörücüsü olduğunu; Park ve Peterson&apos;ın (2009) çalışması ise öğrenme sevgisini akademik başarıyla en güçlü ilişkili kişilik özelliği olarak belirledi. Karakterin akademik sonuçlarla bağlantısı, araştırmalar tarafından tutarlı biçimde doğrulanıyor.
           </p>
           <p className="text-base text-[#6e6e73] leading-relaxed mb-8">
-            Akademik değerlendirme çocuğunuzun <em>şu anda nerede olduğunu</em> gösterir — hangi konular güçlü, hangilerinde boşluk var, uluslararası kıyaslamada kaçıncı yüzdelikte. Kişilik değerlendirmesi ise çocuğunuzun <em>nasıl bir öğrenci olduğunu</em> gösterir — azim, merak, öz denetim, öğrenme sevgisi. İkisi birlikte çok daha eksiksiz bir tablo oluşturur.
+            Akademik değerlendirme çocuğunuzun <em>şu anda nerede olduğunu</em> gösterir — hangi konular güçlü, hangilerinde boşluk var. Kişilik değerlendirmesi ise çocuğunuzun <em>nasıl bir öğrenci olduğunu</em> gösterir — azim, merak, öz denetim, öğrenme sevgisi. İkisi birlikte çok daha eksiksiz bir tablo oluşturur.
           </p>
           <div className="grid sm:grid-cols-3 gap-5">
             {[
@@ -279,7 +279,7 @@ export default function KisilikDegerlendirmesiPage() {
                 dot: 'bg-blue-500',
                 title: 'Akademik Değerlendirme',
                 sub: 'Şu an nerede?',
-                desc: 'Sözel akıl yürütme, matematik, Türkçe — yaş normuna göre standartlaştırılmış puan ve uluslararası kıyaslama.',
+                desc: 'Sözel akıl yürütme, matematik, Türkçe — her alan için tahminî puan.',
                 href: '/tr/akademik-degerlendirme',
                 cta: 'Akademik Değerlendirmeyi Başlat →',
               },

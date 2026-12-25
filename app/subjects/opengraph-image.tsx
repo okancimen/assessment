@@ -14,7 +14,7 @@ export default function Image() {
           Free Adaptive Assessments by Subject
         </div>
         <div style={{ fontSize: 26, color: '#6b7280', marginBottom: 48, maxWidth: 800 }}>
-          Standardised scores and international percentile rankings · Ages 6–17
+          Estimated scores and what to practise · Ages 6–17
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
           <div style={{ background: '#eef2ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4F46E5', fontWeight: 600 }}>English</div>

@@ -213,7 +213,7 @@ export default function ElevenPlusSasScoresPage() {
             ))}
             <Link href="/11-plus" className="border border-indigo-100 rounded-xl p-4 hover:border-indigo-300 hover:bg-indigo-50/40 transition-colors">
               <div className="font-semibold text-indigo-700 text-sm">← Back to 11+ hub</div>
-              <div className="text-xs text-gray-500 mt-1">Free practice tests with instant SAS scores</div>
+              <div className="text-xs text-gray-500 mt-1">Free practice tests with instant estimated scores</div>
             </Link>
           </div>
         </section>
@@ -223,7 +223,7 @@ export default function ElevenPlusSasScoresPage() {
           <h2 className="text-2xl font-bold mb-3">See your child&rsquo;s SAS before the real 11+</h2>
           <p className="text-indigo-100 mb-6 text-sm leading-relaxed max-w-md mx-auto">
             A free adaptive assessment across Verbal Reasoning, Non-Verbal Reasoning, English and Maths — with an
-            instant standardised score and percentile. No account needed.
+            instant estimated score and percentile. No account needed.
           </p>
           <Link href="/academic-assessment" className="inline-block bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-indigo-50 transition-colors">
             Start free assessment →

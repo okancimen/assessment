@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: '自适应难度是如何运作的？',
-    a: '我们的AI采用项目反应理论（IRT），根据孩子的答题情况实时调整题目难度，比固定试卷能更精准地评估真实能力水平。',
+    a: '我们的AI采用项目反应理论（IRT），根据孩子的答题情况实时调整题目难度。',
   },
   {
     q: '测评需要多长时间？',
@@ -91,7 +91,7 @@ export default function ZhXueshuPingguPage() {
             <span className="text-[#4F46E5]">学业能力水平</span>
           </h1>
           <p className="text-lg text-[#6e6e73] mb-8 leading-relaxed">
-            一项自适应测评，涵盖语文、数学、语言推理与非语言推理——采用英国精英学校相同的标准化评分体系。无需账户，进度会自动保存。
+            一项自适应测评，涵盖语文、数学、语言推理与非语言推理。无需账户，进度会自动保存。
           </p>
           <GuestAcademicStartForm locale="zh" />
           <p className="mt-3 text-sm text-[#6e6e73]">
@@ -110,7 +110,7 @@ export default function ZhXueshuPingguPage() {
           <div className="grid sm:grid-cols-3 gap-6">
             {[
               { step: '1', title: '输入姓名和年龄', desc: '无需注册账号，只需填写孩子的姓名和年龄即可开始。' },
-              { step: '2', title: '自适应题目', desc: 'AI利用IRT实时调整题目难度，精准定位孩子的真实能力水平。' },
+              { step: '2', title: '自适应题目', desc: 'AI会根据孩子的回答实时调整题目难度。' },
               { step: '3', title: '即时结果', desc: '立即查看综合分数和各科目得分。注册免费账号可解锁完整分析。' },
             ].map((s) => (
               <div key={s.step} className="bg-white rounded-3xl border border-[#d2d2d7] p-6">

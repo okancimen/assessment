@@ -15,14 +15,14 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     title: 'Comment fonctionne Eduentry — Méthodologie d\'évaluation adaptative TRI',
-    description: 'TRI à 2 paramètres, estimation MAP, score standardisé (moyenne 100, ET 15) et comparaison internationale avec le programme britannique, PISA, US et IB.',
+    description: 'Questions adaptatives, TRI à 2 paramètres et estimation MAP : comment les scores sont calculés, ce qu’ils signifient et ce qu’ils ne disent pas.',
     url: `${BASE_URL}/fr/methodologie`,
     locale: 'fr_FR',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Comment fonctionne Eduentry — Méthodologie d\'évaluation adaptative TRI',
-    description: 'TRI à 2 paramètres, estimation MAP, score standardisé (moyenne 100, ET 15) et comparaison internationale avec le programme britannique, PISA, US et IB.',
+    description: 'Questions adaptatives, TRI à 2 paramètres et estimation MAP : comment les scores sont calculés, ce qu’ils signifient et ce qu’ils ne disent pas.',
     images: [`${BASE_URL}/fr/methodologie/opengraph-image`],
   },
 }
@@ -41,9 +41,9 @@ const FAQ_SCHEMA = {
   '@type': 'FAQPage',
   mainEntity: [
     { '@type': 'Question', name: "Qu'est-ce que l'évaluation adaptative ?", acceptedAnswer: { '@type': 'Answer', text: "L'évaluation adaptative est une technologie qui calibre chaque question en temps réel en fonction des réponses précédentes de l'enfant. Contrairement aux tests traditionnels à questions fixes, cette méthode ajuste le niveau de difficulté selon les performances réelles de chaque élève." } },
-    { '@type': 'Question', name: "Qu'est-ce que la Théorie de Réponse à l'Item (TRI) ?", acceptedAnswer: { '@type': 'Answer', text: "La Théorie de Réponse à l'Item (TRI) est une théorie de mesure qui modélise chaque question selon ses propriétés statistiques : difficulté, discrimination et facteur de chance. Les évaluations d'Eduentry s'appuient sur la TRI pour fournir des estimations de compétences précises et comparables aux repères internationaux." } },
-    { '@type': 'Question', name: "Comment fonctionne la méthodologie d'Eduentry ?", acceptedAnswer: { '@type': 'Answer', text: "À mesure que l'enfant répond à chaque question, le système met à jour l'estimation de compétence en temps réel et ajuste la difficulté de la question suivante. Cela permet d'obtenir des mesures plus précises que les tests standard avec beaucoup moins de questions." } },
-    { '@type': 'Question', name: 'Les évaluations sont-elles alignées sur les standards internationaux ?', acceptedAnswer: { '@type': 'Answer', text: "Oui. Les résultats d'Eduentry sont conçus pour être comparables aux standards internationaux tels que PISA, le Programme national britannique et l'IB. Des scores normalisés et des classements percentiles mondiaux sont fournis." } },
+    { '@type': 'Question', name: "Qu'est-ce que la Théorie de Réponse à l'Item (TRI) ?", acceptedAnswer: { '@type': 'Answer', text: "La Théorie de Réponse à l’Item (TRI) est une approche de mesure qui relie le niveau de l’enfant à la probabilité de bien répondre à une question. Eduentry utilise le modèle à 2 paramètres, qui tient compte de la difficulté et de la discrimination de chaque question." } },
+    { '@type': 'Question', name: "Comment fonctionne la méthodologie d'Eduentry ?", acceptedAnswer: { '@type': 'Answer', text: "À mesure que l’enfant répond, le système met à jour l’estimation de son niveau et ajuste la difficulté de la question suivante. Il y a 15 questions par matière. Le résultat est une estimation, pas une mesure exacte." } },
+    { '@type': 'Question', name: 'Les évaluations sont-elles alignées sur les standards internationaux ?', acceptedAnswer: { '@type': 'Answer', text: "Pas officiellement. Le rapport donne une comparaison approximative avec le programme national britannique, les niveaux scolaires américains, PISA et l’IB. Ce ne sont pas des scores convertis à partir des tests officiels. Les scores ne reposent pas sur un échantillon national ou international d’enfants, et le percentile est estimé à partir d’une courbe normale standard." } },
     { '@type': 'Question', name: "Qu'est-ce que le cadre VIA des forces de caractère ?", acceptedAnswer: { '@type': 'Answer', text: "Le cadre VIA des forces de caractère a été développé par les pionniers de la psychologie positive Dr. Christopher Peterson et Dr. Martin Seligman. Il identifie 24 traits de caractère universels regroupés sous 6 vertus fondamentales : Sagesse, Courage, Humanité, Justice, Tempérance et Transcendance. Il a été validé à travers les cultures et est utilisé par des chercheurs dans plus de 190 pays." } },
     { '@type': 'Question', name: "Pourquoi l'évaluation de personnalité est-elle complétée par les parents, pas l'enfant ?", acceptedAnswer: { '@type': 'Answer', text: "Les auto-perceptions des enfants — en particulier entre 6 et 13 ans — évoluent rapidement et peuvent être incohérentes. L'observation parentale reflète la perspective objective de celui qui voit l'enfant chaque jour, produisant un profil de caractère plus stable et précis." } },
   ],
@@ -76,7 +76,7 @@ export default function MethodologiePage() {
         <div className="rounded-2xl border-2 border-[#4F46E5] bg-[#eef2ff] p-6">
           <p className="text-xs font-bold text-[#4F46E5] uppercase tracking-wider mb-2">Méthodologie 1</p>
           <h2 className="text-lg font-bold text-[#1d1d1f] mb-2">Évaluation académique TRI</h2>
-          <p className="text-sm text-[#6e6e73] leading-relaxed">Score académique standardisé via des questions adaptatives et TRI 2PL — échelle moyenne 100, ET 15, avec comparaison internationale.</p>
+          <p className="text-sm text-[#6e6e73] leading-relaxed">Score scolaire estimé à partir de questions adaptatives et de la TRI 2PL, sur une échelle de moyenne 100 et d’écart-type 15.</p>
         </div>
         <div className="rounded-2xl border-2 border-violet-300 bg-violet-50 p-6">
           <p className="text-xs font-bold text-violet-600 uppercase tracking-wider mb-2">Méthodologie 2</p>
@@ -101,15 +101,12 @@ export default function MethodologiePage() {
             la prochaine question pour fournir une précision de mesure maximale à ce niveau.
           </p>
           <p className="text-[#6e6e73] leading-relaxed mb-4">
-            Cela signifie qu&apos;un enfant qui répond correctement reçoit des questions plus difficiles ; celui qui a des difficultés
-            reçoit des questions plus faciles. Résultat : moins de questions sont nécessaires pour atteindre la même précision de mesure
-            qu&apos;un test traditionnel à longueur fixe.
+            Un enfant qui répond juste reçoit des questions plus difficiles ; un enfant en difficulté reçoit des questions plus faciles. On passe ainsi moins de temps sur des questions trop faciles ou trop difficiles.
           </p>
           <div className="bg-[#eef2ff] border border-[#c7d2fe] rounded-2xl p-6">
             <p className="text-sm font-semibold text-[#4F46E5] mb-2">Avantage principal</p>
             <p className="text-[#1d1d1f] text-sm leading-relaxed">
-              Un test adaptatif de 15 questions peut égaler la précision d&apos;un test fixe de 100 questions,
-              car chaque question est choisie pour être maximalement informative pour cet enfant spécifique.
+              Comme les questions restent proches du niveau de l’enfant, un test court donne déjà une idée utile. Mais 15 questions par matière donnent une estimation, pas une mesure exacte.
             </p>
           </div>
         </section>
@@ -118,8 +115,7 @@ export default function MethodologiePage() {
         <section>
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Théorie de Réponse à l&apos;Item (TRI)</h2>
           <p className="text-[#6e6e73] leading-relaxed mb-4">
-            Eduentry utilise le <strong className="text-[#1d1d1f]">modèle logistique à 2 paramètres (2PL TRI)</strong> — le même modèle
-            utilisé par PISA, les évaluations standardisées à grande échelle et les psychologues éducatifs professionnels.
+            Eduentry utilise le <strong className="text-[#1d1d1f]">modèle logistique à 2 paramètres (TRI 2PL)</strong>, un modèle statistique très utilisé en évaluation scolaire. Nous fixons nous-mêmes les valeurs de difficulté et de discrimination selon nos 10 niveaux de difficulté ; elles n’ont pas été calculées à partir des réponses d’un grand groupe d’élèves.
           </p>
           <p className="text-[#6e6e73] leading-relaxed mb-4">Chaque question possède deux paramètres :</p>
           <ul className="space-y-3 mb-4">
@@ -143,9 +139,7 @@ export default function MethodologiePage() {
         <section>
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Échelle de scoring</h2>
           <p className="text-[#6e6e73] leading-relaxed mb-6">
-            Les estimations de compétence TRI brutes (θ) sont transformées en une échelle standardisée avec
-            <strong className="text-[#1d1d1f]"> moyenne 100 et écart-type 15</strong> — la même échelle utilisée par
-            CAT4, les tests standardisés du 11+ et les évaluations cognitives professionnelles comme WISC et WASI.
+            Les estimations de compétence (θ) sont converties sur une échelle de <strong className="text-[#1d1d1f]">moyenne 100 et d’écart-type 15</strong>. Des tests comme le CAT4 utilisent aussi une échelle de moyenne 100, mais les scores ne sont pas interchangeables pour autant. Ceux d’Eduentry ne reposent pas sur un échantillon national d’enfants et vont de 70 à 130.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
@@ -186,41 +180,40 @@ export default function MethodologiePage() {
             </table>
           </div>
           <p className="text-xs text-[#6e6e73] mt-3">
-            68% des enfants obtiennent un score entre 85 et 115 (dans ±1 écart-type de la moyenne).
+            Les percentiles sont des estimations calculées à partir d’une courbe normale standard, et non des résultats d’enfants ayant passé le test.
           </p>
         </section>
 
         {/* International Benchmarks */}
         <section>
-          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Références internationales</h2>
+          <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Comparaison approximative avec d’autres systèmes scolaires</h2>
           <p className="text-[#6e6e73] leading-relaxed mb-6">
-            Eduentry mappe chaque bande de score à quatre cadres éducatifs reconnus internationalement,
-            donnant aux familles un contexte mondial des performances de leur enfant.
+            Le rapport ajoute une courte note pour quatre systèmes scolaires, selon la bande du score global. Ces notes donnent un ordre d’idée ; ce ne sont pas des résultats convertis à partir des tests officiels.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
               {
                 flag: '🇬🇧',
                 name: 'Programme National britannique',
-                detail: 'Les scores sont mappés à : en dessous du niveau attendu / approchant / atteignant / au-dessus / très capable. Les scores compétitifs pour l\'accès aux grammar schools sont généralement 115+.',
+                detail: 'Ce que la bande peut suggérer par rapport au niveau attendu à cet âge. Ce n’est ni une évaluation officielle d’enseignant ni un résultat au 11+.',
                 color: 'border-blue-100 bg-blue-50',
               },
               {
                 flag: '🇺🇸',
                 name: 'Niveaux de classe américains',
-                detail: 'Les scores sont mappés à : en dessous / approchant / au / au-dessus / significativement au-dessus du niveau de classe, alignés avec le Common Core et les descripteurs de compétence NAEP.',
+                detail: 'Ce que la bande peut suggérer par rapport au niveau de la classe. Cela ne repose pas sur les examens des États ni sur des résultats NWEA MAP.',
                 color: 'border-violet-100 bg-violet-50',
               },
               {
                 flag: '🌍',
                 name: 'PISA (OCDE)',
-                detail: 'Les scores sont mappés aux niveaux de compétence PISA de 1 à 6. La performance moyenne de l\'OCDE correspond approximativement au Niveau 3, équivalent à un score standardisé proche de 100.',
+                detail: 'PISA évalue des échantillons d’élèves de 15 ans et ne donne pas de score à chaque enfant. La note du rapport n’est donc qu’une comparaison approximative.',
                 color: 'border-emerald-100 bg-emerald-50',
               },
               {
                 flag: '🎓',
                 name: 'Programme IB',
-                detail: 'Les scores indiquent la préparation au Programme des Années Intermédiaires du IB, au Niveau Standard du IB, ou aux matières de Niveau Supérieur du Programme du Diplôme.',
+                detail: 'Une idée générale pour les programmes de l’IB. Elle ne remplace pas la décision d’admission d’une école.',
                 color: 'border-amber-100 bg-amber-50',
               },
             ].map(({ flag, name, detail, color }) => (
@@ -241,9 +234,9 @@ export default function MethodologiePage() {
           <ul className="space-y-4 mb-6">
             {[
               { title: 'Score standardisé et catégorie de performance', desc: 'Un score sur l\'échelle moyenne-100, ET-15, classé dans l\'une des cinq bandes : Nécessite un soutien (70–84), En dessous de la moyenne (85–94), Dans la moyenne (95–109), Au-dessus de la moyenne (110–119) ou Exceptionnel (120+).' },
-              { title: 'Classement percentile mondial', desc: 'Comment l\'élève se comporte par rapport à ses pairs du même âge dans le monde entier, exprimé en percentile (ex. top 10%, top 25%).' },
+              { title: 'Percentile estimé', desc: 'La position du score sur une courbe normale standard de moyenne 100 (par ex. les 10 % ou 25 % supérieurs). Ce n’est pas un classement entre élèves réels.' },
               { title: 'Détail par matière', desc: 'Scores individuels et bandes de performance pour le Français, les Mathématiques, le Raisonnement Verbal et le Raisonnement Non Verbal.' },
-              { title: 'Comparaison internationale', desc: 'Le score mappé aux niveaux du Programme National britannique, aux équivalents de classe américains, aux niveaux de compétence PISA et à la préparation au programme IB.' },
+              { title: 'Comparaison approximative avec d’autres systèmes', desc: 'De courtes notes approximatives pour le programme national britannique, les niveaux américains, PISA et l’IB.' },
               { title: 'Recommandations personnalisées générées par IA', desc: 'Recommandations d\'étude spécifiques basées sur le profil de performance de l\'élève, mettant en évidence les domaines les plus susceptibles d\'améliorer le score global.' },
             ].map(({ title, desc }) => (
               <li key={title} className="flex gap-3">
@@ -352,13 +345,13 @@ export default function MethodologiePage() {
           <h2 className="text-2xl font-bold text-[#1d1d1f] mb-4">Transparence</h2>
           <div className="space-y-4">
             <p className="text-[#6e6e73] leading-relaxed">
-              Eduentry propose une approche d&apos;évaluation robuste et adaptative qui reflète avec précision les capacités académiques de chaque élève.
+              Eduentry est une évaluation indicative gratuite. Elle vous aide à voir les points forts de votre enfant et ce qu’il doit travailler.
             </p>
             <p className="text-[#6e6e73] leading-relaxed">
-              Les évaluations traditionnelles sont souvent limitées par des ensembles de questions fixes, ce qui peut faire que les résultats reflètent la difficulté du test plutôt que les véritables capacités de l&apos;élève. Eduentry élimine cette limitation grâce à un moteur adaptatif alimenté par l&apos;IA qui ajuste continuellement la difficulté des questions selon les réponses de chaque élève. Ainsi, les résultats reflètent le potentiel réel de l&apos;élève, et non la structure du test.
+              Les scores sont des estimations. Ils reposent sur 15 questions par matière, pas sur un échantillon national d’enfants, et peuvent varier si l’enfant est fatigué ou distrait. Les questions sont générées par IA.
             </p>
             <p className="text-[#6e6e73] leading-relaxed">
-              Bien que la méthodologie d&apos;Eduentry diffère de CAT4, GL Assessment et WISC, les résultats fournissent une base fiable et exploitable pour la planification éducative et la prise de décision. Lorsqu&apos;une évaluation diagnostique formelle est requise, Eduentry complète de manière précieuse les outils psychométriques établis.
+              Eduentry ne remplace pas le CAT4, GL Assessment ou le WISC, et ses scores ne sont pas interchangeables avec les leurs. Ce n’est pas un test de QI et il ne peut pas diagnostiquer un trouble de l’apprentissage. Avant toute décision importante, parlez-en à l’école ou à un professionnel.
             </p>
           </div>
         </section>

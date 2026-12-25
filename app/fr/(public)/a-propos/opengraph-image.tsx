@@ -14,7 +14,7 @@ export default function Image() {
           Évaluation académique gratuite pour tous les enfants du monde
         </div>
         <div style={{ fontSize: 26, color: '#6b7280', marginBottom: 48, maxWidth: 800 }}>
-          Gratuit · IA adaptative · 6–17 ans · Standards UK, PISA, IB
+          Gratuit · IA adaptative · 6–17 ans · 4 matières
         </div>
         <div style={{ display: 'flex', gap: 16 }}>
           <div style={{ background: '#eef2ff', borderRadius: 12, padding: '10px 22px', fontSize: 18, color: '#4f46e5', fontWeight: 600, display: 'flex' }}>Scores standardisés</div>

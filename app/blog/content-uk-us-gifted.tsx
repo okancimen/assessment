@@ -268,8 +268,8 @@ export const UK_CONTENT_US_GIFTED: Record<string, React.ReactNode> = {
 
       <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-6 flex flex-col sm:flex-row sm:items-center gap-4 mt-8">
         <div className="flex-1">
-          <p className="font-semibold text-gray-900 mb-1">Is your child on track to compete internationally?</p>
-          <p className="text-sm text-gray-600">MAP measures local national norms. Discover how your child ranks against top-tier international peers in English and Maths in under 45 minutes.</p>
+          <p className="font-semibold text-gray-900 mb-1">See how your child is doing in four subjects</p>
+          <p className="text-sm text-gray-600">A free adaptive test for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get estimated scores and what to practise next, in about 30–45 minutes. No account needed to start.</p>
         </div>
         <a
           href="/your-childs-potential"

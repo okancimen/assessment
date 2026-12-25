@@ -210,8 +210,7 @@ export default function DubaiGiftedSchoolsPage() {
         <section className="bg-gradient-to-br from-emerald-500 to-teal-600 rounded-3xl p-10 text-center text-white">
           <h2 className="text-2xl font-bold mb-3">Know your child&rsquo;s ability profile before school applications</h2>
           <p className="text-emerald-100 mb-6 text-sm leading-relaxed max-w-md mx-auto">
-            Eduentry&rsquo;s free adaptive test measures verbal and non-verbal reasoning on the same scale as CAT4,
-            giving you a standardised score and percentile to understand where your child stands.
+            Eduentry&rsquo;s free adaptive test includes verbal and non-verbal reasoning. You get an estimated score and percentile that show stronger and weaker areas. It cannot be converted to a CAT4 score.
           </p>
           <Link href="/academic-assessment" className="inline-block bg-white text-teal-600 px-8 py-4 rounded-xl font-semibold hover:bg-teal-50 transition-colors">
             Start free assessment →

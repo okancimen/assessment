@@ -36,18 +36,18 @@ const content: SampleReportContent = {
 
   insights: [
     { label: 'Karma profil', text: 'Güçlü Sözel Akıl Yürütme (122) genel puanı yukarı çekiyor, ancak Matematik (84) aşağı çekiyor — profilde belirgin güçlü ve zayıf alanlar var.' },
-    { label: 'Belirgin güç: Sözel', text: 'Sözel Akıl Yürütmede SAS 122, Alex\'i 10 yaş grubunda ilk %8\'e yerleştiriyor.' },
+    { label: 'Belirgin güç: Sözel', text: 'Sözel Akıl Yürütmede 122 puan, ölçeğimizde yaklaşık ilk %8 içinde yer alıyor.' },
     { label: 'Matematik ilgi bekliyor', text: 'Matematikte SAS 84, Destek gerekiyor bandında. Kesirler ve sözel problemlerde başarı %40 — düzenli günlük çalışmayla bu açık kapanabilir.' },
   ],
 
   intlHeading: 'Uluslararası bağlam',
   intl: {
-    uk:   ['İngiltere Ulusal Müfredatı', 'Genel olarak beklenen seviyede, ancak belirgin biçimde dengesiz bir profil — Sözel alan grammar school düzeyinde, Matematik yaşa göre beklenenin altında.'],
-    us:   ['ABD Sınıf Seviyesi', 'Genel olarak sınıf seviyesinde; ülke genelinde ilk %30–35 içinde, dersler arasında önemli farklılıklar var.'],
-    pisa: ['PISA (OECD)', 'PISA 3. Seviye — çoğu alanda sağlam bir performans, giderilmesi gereken belirli eksikler var.'],
+    uk:   ['İngiltere Ulusal Müfredatı', 'Genel olarak beklenen düzeyde, ancak profil dengesiz: Sözel güçlü, Matematik yaşı için beklenenin altında.'],
+    us:   ['ABD Sınıf Seviyesi', 'Genel olarak sınıf seviyesinde; dersler arasında büyük farklar var.'],
+    pisa: ['PISA (OECD)', 'Kabaca PISA 3. düzeye benzer; OECD ortalamasına yakın, üzerinde çalışılacak bazı eksikler var.'],
     ib:   ['IB Programı', 'IB için büyük olasılıkla uygun; ancak İleri Düzey (HL) Matematik seçilmeden önce matematik temellerinin güçlendirilmesi gerekir.'],
   },
-  intlFootnote: '{score} genel standart puanına dayanır · yol gösterici niteliktedir, tanı koymaz',
+  intlFootnote: '{score} genel puanına dayanır. Bunlar kabaca karşılaştırmalardır; resmî sınavlardan dönüştürülmüş sonuçlar değildir.',
 
   subjectsHeading: 'Ders puanları',
   correctOf: '{total} sorudan {raw} doğru',
@@ -74,7 +74,7 @@ const content: SampleReportContent = {
       priority: 'Koru ve Geliştir',
       scorePotential: '+3–5 SAS',
       headline: 'Bu gücü yarışmalara ve bulmacalara yönlendirin',
-      rationale: 'SAS 122 zaten Olağanüstü bandında ve ilk %8 içinde. Buradaki amaç eksik kapatmak değil, ileri taşımak — beceriyi baskı altında keskin tutmak ve ölçeğin en üstüne doğru zorlamak.',
+      rationale: 'SAS 122 zaten Olağanüstü bandında ve ölçeğimizde yaklaşık ilk %8 içinde. Buradaki amaç eksik kapatmak değil, ileri taşımak — beceriyi baskı altında keskin tutmak ve ölçeğin en üstüne doğru zorlamak.',
       actions: [
         'Okul içi veya ulusal bir kelime/bulmaca yarışmasına katılın — rekabet ortamı, normal çalışmanın ötesinde performansı keskinleştirir',
         'Yaş seviyesinin bir iki yıl üstündeki kitapları okuyun — bu, rahat tanıma yerine gerçek anlam çıkarımı gerektirir',
@@ -114,7 +114,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Standart puan nedir?',
-      a: 'Standart puan (SAS), ham puanı çocuğun karşılaştığı soruların zorluğuna göre düzeltir ve farklı oturumlar arasında adil karşılaştırma sağlar. Eduentry, GL Assessment ve CAT4 gibi yaygın değerlendirmelerle uyumlu olarak ortalaması 100, standart sapması 15 olan bir ölçek kullanır. 100 puan, çocuğun yaş grubunun tam ortalamasında olduğu anlamına gelir.',
+      a: 'Standart puan (SAS) yalnızca doğru sayısına değil, soruların zorluğuna da bakar. Eduentry, ortalaması 100 ve standart sapması 15 olan bir ölçek kullanır. GL Assessment ve CAT4 gibi testlerin ortalaması da 100’dür; ancak puanlar birbirinin yerine geçmez, çünkü Eduentry puanları tahminîdir ve ulusal bir öğrenci örneklemine dayanmaz.',
     },
     {
       q: 'Rapordaki yüzdelik dilim ne anlama geliyor?',
@@ -156,7 +156,7 @@ const content: SampleReportContent = {
   ctaButton: 'Ücretsiz değerlendirmeyi başlat →',
 
   aboutHeading: 'Bu değerlendirme hakkında',
-  aboutText: 'Puanlar MAP kestirimli 2 Parametreli Lojistik MYT modeliyle hesaplanır. Standart puan ölçeğinin ortalaması 100, standart sapması 15\'tir ve GL Assessment ile CAT4 normlarıyla uyumludur. Puanlar 70–130 aralığıyla sınırlandırılır. Sonuçlar yol gösterici niteliktedir, tanı koymaz.',
+  aboutText: 'Puanlar MAP kestirimli 2 Parametreli Lojistik MYT modeliyle, ortalaması 100 ve standart sapması 15 olan, 70–130 arası bir ölçekte hesaplanır. Tahminîdir ve ulusal bir öğrenci örneklemine dayanmaz. Sonuçlar yol gösterici niteliktedir, tanı koymaz.',
 }
 
 export default content
