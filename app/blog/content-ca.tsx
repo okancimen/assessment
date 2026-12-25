@@ -45,7 +45,7 @@ export const CA_CONTENT: Record<string, React.ReactNode> = {
                 ['Ontario', 'WISC-V + IPRC', 'IQ 130+ (Exceptionality)', 'Self-contained Gifted class'],
                 ['British Columbia', 'WISC-V / Woodcock-Johnson', 'IQ 130+ or 2+ SD', 'In-class support or pullout'],
                 ['Alberta', 'Multi-criteria (WISC + teacher + academic)', 'Top 2–3%', 'In-school or alternate programme'],
-                ['Quebec', 'Multi-criteria', 'Varies by school board', 'Classes d&apos;excellence (English boards)'],
+                ['Quebec', 'Multi-criteria', 'Varies by school board', 'Classes d\'excellence (English boards)'],
                 ['Manitoba', 'Multi-criteria', 'No single threshold', 'In-school enrichment'],
                 ['Saskatchewan', 'Multi-criteria', 'No single threshold', 'In-school differentiation'],
                 ['Nova Scotia', 'WISC-V / multi-criteria', 'IQ 130+ preferred', 'Pullout / itinerant GT teacher'],

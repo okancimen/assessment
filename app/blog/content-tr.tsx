@@ -5529,7 +5529,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <ul className="mt-4 space-y-2 text-sm text-gray-700 mb-4">
           {[
-            ['Standartlaştırılmış puan 130', '98. yüzdelik', 'Yaşıt çocukların ilk %2&apos;si'],
+            ['Standartlaştırılmış puan 130', '98. yüzdelik', 'Yaşıt çocukların ilk %2\'si'],
             ['Standartlaştırılmış puan 120', '91. yüzdelik', 'İlk %9'],
             ['Standartlaştırılmış puan 115', '84. yüzdelik', 'Rekabetçi gramer okulu aralığı'],
             ['Standartlaştırılmış puan 110', '75. yüzdelik', 'Ortalamanın üstü'],
@@ -5748,10 +5748,10 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Hangi Sınav Kurulları Kullanılır?</h2>
         <div className="grid sm:grid-cols-2 gap-4 mb-4">
           {[
-            { board: 'GL Assessment', areas: 'Kent, Essex, Hertfordshire, çoğu bireysel okul', notes: 'Aylık yaşa göre ayarlanmış Standartlaştırılmış Yaş Puanı (SAS) üretir. Sözel Akıl Yürütme, Sözel Olmayan Akıl Yürütme, İngilizce ve Matematik ayrı kağıtlarda sınanır. İngiltere&apos;de en yaygın kullanılan 11+ formatıdır.' },
+            { board: 'GL Assessment', areas: 'Kent, Essex, Hertfordshire, çoğu bireysel okul', notes: 'Aylık yaşa göre ayarlanmış Standartlaştırılmış Yaş Puanı (SAS) üretir. Sözel Akıl Yürütme, Sözel Olmayan Akıl Yürütme, İngilizce ve Matematik ayrı kağıtlarda sınanır. İngiltere\'de en yaygın kullanılan 11+ formatıdır.' },
             { board: 'CEM (Durham Üniversitesi)', areas: 'Buckinghamshire, bazı Birmingham okulları ve diğerleri', notes: 'Yaşa standardize edilmiş puan üretir. Sorular konuya göre etiketlenmeden sözel yeteneği, sayısal akıl yürütmeyi ve uzamsal akıl yürütmeyi harmanlar. Standart sözel akıl yürütme pratik kağıtlarıyla hazırlanmak kasıtlı olarak daha zordur.' },
             { board: 'ISEB Common Pre-Test', areas: 'Bağımsız okullar ve bazı seçici akademiler', notes: 'İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütmeyi ayrı ayrı sınar. Hem 11+ hem de 13+ girişi için kullanılır. Bilgisayar uyarlamalı format.' },
-            { board: 'Okul tarafından hazırlanan kağıtlar', areas: 'King Edward\'s Foundation (Birmingham), bazı Londra okulları', notes: 'Okul tarafından yazılmıştır. Tipik olarak Ulusal Müfredat&apos;ın çok üzerinde İngilizce ve Matematik sınar. Resmi pratik materyali olmadığından hazırlanması daha zordur.' },
+            { board: 'Okul tarafından hazırlanan kağıtlar', areas: 'King Edward\'s Foundation (Birmingham), bazı Londra okulları', notes: 'Okul tarafından yazılmıştır. Tipik olarak Ulusal Müfredat\'ın çok üzerinde İngilizce ve Matematik sınar. Resmi pratik materyali olmadığından hazırlanması daha zordur.' },
           ].map(({ board, areas, notes }) => (
             <div key={board} className="border border-gray-100 rounded-xl p-5">
               <div className="font-semibold text-gray-900 mb-1">{board}</div>
@@ -6785,7 +6785,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             {
               test: 'OLSAT (Otis-Lennon Okul Yetenek Testi)',
               battery: 'Sözel ve Sözel Olmayan',
-              prepApproach: 'Sözel bölüm: yönergeleri takip etme, zıt anlamlılar, cümle düzenleme, mantıksal seçim. Sözel olmayan bölüm: örüntü dizileri, sayı çıkarımı, şekilsel akıl yürütme. OLSAT sözel bölümü CogAT sözel bölümünden belirgin biçimde farklıdır — OLSAT&apos;a özgü materyallerle hazırlanın.',
+              prepApproach: 'Sözel bölüm: yönergeleri takip etme, zıt anlamlılar, cümle düzenleme, mantıksal seçim. Sözel olmayan bölüm: örüntü dizileri, sayı çıkarımı, şekilsel akıl yürütme. OLSAT sözel bölümü CogAT sözel bölümünden belirgin biçimde farklıdır — OLSAT\'a özgü materyallerle hazırlanın.',
             },
             {
               test: 'WISC-V (Wechsler Zekâ Ölçeği)',

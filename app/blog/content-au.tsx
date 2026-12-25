@@ -239,7 +239,7 @@ export const AU_CONTENT: Record<string, React.ReactNode> = {
               {[
                 ['Reading', 'Comprehension, vocabulary, inference, text structure', '27.5%'],
                 ['Mathematical Reasoning', 'Applied maths, number, measurement, problem solving', '27.5%'],
-                ['Thinking Skills', 'Abstract and verbal reasoning — the &quot;IQ-style&quot; component', '45%'],
+                ['Thinking Skills', 'Abstract and verbal reasoning — the "IQ-style" component', '45%'],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-4 font-semibold text-gray-900">{row[0]}</td>

@@ -1423,9 +1423,9 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
                 ['Henry Park Primary School', 'West'],
                 ['Nan Hua Primary School', 'South'],
                 ['Nanyang Primary School', 'West'],
-                ['Raffles Girls&apos; Primary School', 'Central'],
+                ['Raffles Girls\' Primary School', 'Central'],
                 ['Rosyth School', 'North-East'],
-                ['Singapore Chinese Girls&apos; School (Primary)', 'Central'],
+                ['Singapore Chinese Girls\' School (Primary)', 'Central'],
                 ['Tao Nan School', 'East'],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">

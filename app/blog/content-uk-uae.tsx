@@ -369,7 +369,7 @@ export const UK_CONTENT_UAE: Record<string, React.ReactNode> = {
               rank: '3',
               school: 'Repton School Dubai',
               khda: 'Outstanding',
-              why: 'A branch of the UK independent school Repton (founded 1557), Repton Dubai offers the combination of a strong British academic tradition and Dubai-specific enrichment. Gifted students benefit from small class sizes, access to Oxbridge preparation from Year 12, and a structured co-curricular programme. The school&apos;s non-verbal reasoning cohort consistently outperforms UK national norms.',
+              why: 'A branch of the UK independent school Repton (founded 1557), Repton Dubai offers the combination of a strong British academic tradition and Dubai-specific enrichment. Gifted students benefit from small class sizes, access to Oxbridge preparation from Year 12, and a structured co-curricular programme. The school\'s non-verbal reasoning cohort consistently outperforms UK national norms.',
               entry: 'CAT4 + English and Maths assessment. Apply 12 months ahead for standard entry; earlier for Foundation and Year 7.',
               fees: 'AED 65,000–82,000/year',
             },
