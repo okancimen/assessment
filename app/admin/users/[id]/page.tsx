@@ -138,8 +138,8 @@ export default async function AdminUserDetailPage({
       <div className="max-w-3xl space-y-6">
 
         <div className="flex items-center gap-3 mb-2">
-          <Link href="/admin" className="text-xs font-medium text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">
-            ← Overview
+          <Link href="/admin/users" className="text-xs font-medium text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">
+            ← All users
           </Link>
         </div>
 

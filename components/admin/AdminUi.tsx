@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { STAGE_LABELS, STAGE_STYLES, type Stage } from '@/lib/admin-review'
 import { ASSESSMENT_TYPE_LABELS, ASSESSMENT_TYPE_STYLES } from '@/lib/admin-format'
 
 export function AdminMain({ children }: { children: ReactNode }) {
@@ -70,6 +71,10 @@ const STATUS: Record<string, [string, string]> = {
 export function StatusBadge({ status }: { status: string }) {
   const [label, style] = STATUS[status] ?? STATUS.pending
   return <span className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium whitespace-nowrap ${style}`}>{label}</span>
+}
+
+export function StageBadge({ stage }: { stage: Stage }) {
+  return <span className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium whitespace-nowrap ${STAGE_STYLES[stage]}`}>{STAGE_LABELS[stage]}</span>
 }
 
 export function ProgressBar({ pct, status }: { pct: number; status: string }) {

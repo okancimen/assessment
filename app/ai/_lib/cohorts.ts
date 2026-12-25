@@ -18,6 +18,16 @@ function openCohort(now: number) {
   return { number: index + 1, start, deadline: start - DEADLINE_DAYS * DAY }
 }
 
+/** The next groups that have not started yet, for the admin cohort list. */
+export function upcomingCohorts(count: number, now = Date.now()) {
+  const today = Math.floor(now / DAY) * DAY
+  const first = Math.max(0, Math.ceil((today - FIRST_START) / (GAP_DAYS * DAY)))
+  return Array.from({ length: count }, (_, i) => ({
+    name: `Fellowship cohort ${first + i + 1}`,
+    start_date: new Date(FIRST_START + (first + i) * GAP_DAYS * DAY).toISOString().slice(0, 10),
+  }))
+}
+
 const DATE_LOCALE: Record<AssessmentLocale, string> = {
   en: 'en-GB', tr: 'tr-TR', es: 'es-ES', fr: 'fr-FR', ar: 'ar-EG-u-nu-latn', ru: 'ru-RU', zh: 'zh-CN',
 }

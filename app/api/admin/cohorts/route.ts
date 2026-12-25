@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { upcomingCohorts } from '@/app/ai/_lib/cohorts'
 import { apiError, withAdmin } from '@/lib/admin-api'
 import { logAdminAction } from '@/lib/admin-auth'
 import { parseCohort } from '@/lib/admin-cohorts'
@@ -12,7 +13,10 @@ export async function GET() {
     if (error) return apiError(error.message, 500)
 
     const count = (v: unknown) => (v as { count: number }[] | null)?.[0]?.count ?? 0
+    const dates = new Set((data ?? []).map((c) => c.start_date))
     return NextResponse.json({
+      // Groups the fellowship page offers that are not in this list yet.
+      missing: upcomingCohorts(4).filter((c) => !dates.has(c.start_date)),
       cohorts: (data ?? []).map(({ internship_profiles, university_profiles, ...c }) => ({
         ...c, candidate_count: count(internship_profiles) + count(university_profiles),
       })),

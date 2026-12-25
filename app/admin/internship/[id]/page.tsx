@@ -6,6 +6,9 @@ import Link from 'next/link'
 import { Download } from 'lucide-react'
 import { AdminMain, BUTTON, BUTTON_PLAIN, Card, FIELD, PageHeader, StatusBadge } from '@/components/admin/AdminUi'
 import { adminFetch, errorText } from '@/lib/admin-client'
+import { formatDate, formatDateTime } from '@/lib/admin-format'
+import { NOTE_MAX, STAGES, STAGE_LABELS, type Stage } from '@/lib/admin-review'
+import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
 import { INTERNSHIP_TRACKS, INTERNSHIP_TRACK_LABELS, type InternshipScores, type InternshipTrack } from '@/types'
 
 interface CandidateDetail {
@@ -24,8 +27,16 @@ interface CandidateDetail {
   cohorts: { id: string; name: string }[]
   isTest: boolean
   status: string
+  appliedAt: string
+  completedAt: string | null
+  locale: AssessmentLocale
+  review: { stage: Stage; note: string; updatedBy: string | null; updatedAt: string | null }
   scores: InternshipScores | null
   aiSummary: string | null
+}
+
+const LANGUAGES: Record<AssessmentLocale, string> = {
+  en: 'English', tr: 'Turkish', fr: 'French', es: 'Spanish', ar: 'Arabic', ru: 'Russian', zh: 'Chinese',
 }
 
 const LABEL = 'text-xs font-semibold text-[#64748B]'
@@ -51,6 +62,9 @@ export default function AdminCandidateDetailPage() {
   const [loadError, setLoadError] = useState('')
   const [track, setTrack] = useState('')
   const [cohort, setCohort] = useState('')
+  const [stage, setStage] = useState<Stage>('new')
+  const [note, setNote] = useState('')
+  const [confirmResend, setConfirmResend] = useState(false)
   const [busy, setBusy] = useState('')
   const [message, setMessage] = useState<{ text: string; error: boolean } | null>(null)
   const [confirmReset, setConfirmReset] = useState(false)
@@ -61,6 +75,8 @@ export default function AdminCandidateDetailPage() {
         setData(d)
         setTrack(d.assignedTrack ?? '')
         setCohort(d.cohortId ?? '')
+        setStage(d.review.stage)
+        setNote(d.review.note)
       })
       .catch((err) => setLoadError(errorText(err)))
   }, [id])
@@ -90,7 +106,9 @@ export default function AdminCandidateDetailPage() {
     )
   }
 
-  const { scores } = data
+  const { scores, review } = data
+  const parentNeeded = data.guardian ? !data.guardian.confirmedAt : data.age !== null && data.age < 18
+  const reviewChanged = stage !== review.stage || note.trim() !== review.note
 
   return (
     <AdminMain>
@@ -112,6 +130,9 @@ export default function AdminCandidateDetailPage() {
         <div className="lg:col-span-2 space-y-5">
           <Card title="Application">
             <div className="space-y-5">
+              <p className="text-sm text-[#475569]">
+                Applied {formatDate(data.appliedAt)}{data.completedAt && ` · finished the test ${formatDate(data.completedAt)}`} · test in {LANGUAGES[data.locale]}
+              </p>
               {data.email && <p className="text-sm"><a href={`mailto:${data.email}`} className="text-[#4F46E5] hover:underline break-all">{data.email}</a></p>}
               {(data.guardian || (data.age !== null && data.age < 18)) && (
                 <div>
@@ -124,6 +145,18 @@ export default function AdminCandidateDetailPage() {
                           ? `Agreed on ${new Date(data.guardian.confirmedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}`
                           : 'Has not agreed yet'}
                       </span>
+                      {!data.guardian.confirmedAt && (confirmResend ? (
+                        <span className="flex flex-wrap gap-2 mt-2">
+                          <button
+                            disabled={busy === 'resend'}
+                            onClick={() => run('resend', 'The parent email was sent again.', async () => { await post('resend-guardian'); setConfirmResend(false) })}
+                            className={BUTTON}
+                          >
+                            {busy === 'resend' ? 'Sending…' : 'Send email to parent'}
+                          </button>
+                          <button onClick={() => setConfirmResend(false)} className={BUTTON_PLAIN}>Cancel</button>
+                        </span>
+                      ) : <button onClick={() => setConfirmResend(true)} className={`${BUTTON_PLAIN} mt-2`}>Send the email again</button>)}
                     </p>
                   ) : <p className="mt-2 text-sm font-medium text-amber-700">No record. Get a parent&apos;s agreement before offering a place.</p>}
                 </div>
@@ -189,6 +222,36 @@ export default function AdminCandidateDetailPage() {
 
         <Card title="Manage">
           <div className="space-y-5">
+            <form
+              className="space-y-3 pb-5 border-b border-[#E2E6EF]"
+              onSubmit={(e) => {
+                e.preventDefault()
+                const saved = { stage, note: note.trim() }
+                void run('review', 'Decision and note saved.', async () => {
+                  await post('review', saved)
+                  setData((d) => d && { ...d, review: { ...saved, updatedBy: null, updatedAt: null } })
+                })
+              }}
+            >
+              <div>
+                <label htmlFor="stage" className={LABEL}>Decision</label>
+                <select id="stage" value={stage} onChange={(e) => setStage(e.target.value as Stage)} className={`${FIELD} w-full mt-1.5`}>
+                  {STAGES.map((s) => <option key={s} value={s}>{STAGE_LABELS[s]}</option>)}
+                </select>
+                {parentNeeded && (stage === 'offered' || stage === 'confirmed') && (
+                  <p className="mt-1.5 text-xs font-medium text-amber-700">A parent has not agreed yet.</p>
+                )}
+              </div>
+              <div>
+                <label htmlFor="note" className={LABEL}>Private note</label>
+                <textarea id="note" rows={4} maxLength={NOTE_MAX} value={note} onChange={(e) => setNote(e.target.value)} className={`${FIELD} w-full mt-1.5`} />
+              </div>
+              <button disabled={busy === 'review' || !reviewChanged} className={BUTTON}>{busy === 'review' ? 'Saving…' : 'Save'}</button>
+              <p className="text-xs text-[#64748B]">
+                Only admins see this. No email is sent to the student.
+                {review.updatedAt && <span className="block mt-0.5">Last saved {formatDateTime(review.updatedAt)}{review.updatedBy && ` by ${review.updatedBy}`}</span>}
+              </p>
+            </form>
             {data.kind === 'school' && (
               <div>
                 <label htmlFor="track" className={LABEL}>Track</label>

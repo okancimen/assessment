@@ -2,14 +2,16 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { ArrowLeft, Briefcase, ClipboardList, GraduationCap, LayoutDashboard, Users } from 'lucide-react'
+import { ArrowLeft, Briefcase, ClipboardList, Clock, GraduationCap, History, LayoutDashboard, Users } from 'lucide-react'
 
 const NAV = [
   { href: '/admin',            label: 'Overview',     icon: LayoutDashboard },
-  { href: '/admin/active',     label: 'Active', icon: Users },
+  { href: '/admin/users',      label: 'Users',        icon: Users },
+  { href: '/admin/active',     label: 'Active',       icon: Clock },
   { href: '/admin/guests',     label: 'Guests',       icon: ClipboardList },
   { href: '/admin/internship', label: 'Candidates',   icon: Briefcase },
   { href: '/admin/cohorts',    label: 'Cohorts',      icon: GraduationCap },
+  { href: '/admin/history',    label: 'History',      icon: History },
 ]
 
 /** A side menu on wide screens, and a scrolling bar across the top on phones and tablets. */
@@ -25,9 +27,7 @@ export default function AdminSidebar() {
 
       <nav aria-label="Admin" className="flex lg:flex-col gap-1 px-3 py-2 lg:py-5 overflow-x-auto lg:flex-1">
         {NAV.map(({ href, label, icon: Icon }) => {
-          const active = href === '/admin'
-            ? path === href || path.startsWith('/admin/users')
-            : path.startsWith(href)
+          const active = href === '/admin' ? path === href : path.startsWith(href)
           return (
             <Link
               key={href}

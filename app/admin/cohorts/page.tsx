@@ -13,6 +13,8 @@ interface Cohort {
   candidate_count: number
 }
 
+interface CohortList { cohorts: Cohort[]; missing: { name: string; start_date: string }[] }
+
 const EMPTY = { name: '', start_date: '', description: '' }
 
 function CohortForm({ initial = EMPTY, submitLabel, onSubmit, onCancel }: {
@@ -50,7 +52,7 @@ function CohortForm({ initial = EMPTY, submitLabel, onSubmit, onCancel }: {
           <input required type="date" value={values.start_date} onChange={set('start_date')} className={`${FIELD} block w-full mt-1`} />
         </label>
         <label className="text-xs font-medium text-[#475569]">Description (optional)
-          <input value={values.description} onChange={set('description')} placeholder="6-week summer placement, tech track only" className={`${FIELD} block w-full mt-1`} />
+          <input value={values.description} onChange={set('description')} placeholder="3 months, tech track only" className={`${FIELD} block w-full mt-1`} />
         </label>
       </div>
       {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
@@ -64,15 +66,30 @@ function CohortForm({ initial = EMPTY, submitLabel, onSubmit, onCancel }: {
 
 export default function AdminCohortsPage() {
   const [cohorts, setCohorts] = useState<Cohort[] | null>(null)
+  const [missing, setMissing] = useState<CohortList['missing']>([])
+  const [adding, setAdding] = useState(false)
   const [error, setError] = useState('')
   const [editing, setEditing] = useState<string | null>(null)
   const [confirming, setConfirming] = useState<string | null>(null)
 
-  const load = useCallback(() => adminFetch<{ cohorts: Cohort[] }>('/api/admin/cohorts')
-    .then((d) => { setCohorts(d.cohorts); setError('') })
+  const load = useCallback(() => adminFetch<CohortList>('/api/admin/cohorts')
+    .then((d) => { setCohorts(d.cohorts); setMissing(d.missing); setError('') })
     .catch((err) => setError(errorText(err))), [])
 
   useEffect(() => { void load() }, [load])
+
+  async function addMissing() {
+    setAdding(true)
+    let problem = ''
+    try {
+      for (const c of missing) await adminFetch('/api/admin/cohorts', 'POST', c)
+    } catch (err) {
+      problem = errorText(err)
+    }
+    await load() // also shows the ones that were added before a problem
+    if (problem) setError(problem)
+    setAdding(false)
+  }
 
   async function remove(id: string) {
     try {
@@ -92,6 +109,14 @@ export default function AdminCohortsPage() {
       <Card title="New cohort">
         <CohortForm submitLabel="Create cohort" onSubmit={async (v) => { await adminFetch('/api/admin/cohorts', 'POST', v); await load() }} />
       </Card>
+
+      {missing.length > 0 && (
+        <Card title="On the fellowship page, but not in this list" action={<button disabled={adding} onClick={addMissing} className={BUTTON}>{adding ? 'Adding…' : `Add ${missing.length === 1 ? 'it' : `all ${missing.length}`}`}</button>}>
+          <ul className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-[#475569]">
+            {missing.map((c) => <li key={c.start_date}><span className="font-medium text-[#0F172A]">{c.name}</span> · {formatDate(c.start_date)}</li>)}
+          </ul>
+        </Card>
+      )}
 
       {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
 

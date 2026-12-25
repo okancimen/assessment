@@ -6,6 +6,7 @@ import UsersTable from '@/components/admin/UsersTable'
 import { AdminAssessmentsChart, AdminGrowthChart } from '@/components/admin/AdminCharts'
 import { AdminMain, Card, PageHeader, Stats } from '@/components/admin/AdminUi'
 import { requireAdminPage } from '@/lib/admin-auth'
+import { loadAttention } from '@/lib/admin-attention'
 import { buildDaily, buildUserRows, inRange, loadActivity } from '@/lib/admin-data'
 import { formatRange, parseRange } from '@/lib/admin-format'
 import { loadGuests } from '@/lib/admin-guests'
@@ -18,10 +19,11 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
   const { from, to, fromISO, toISO } = parseRange(await searchParams)
   const db = createAdminClient()
 
-  const [data, guests, childDates] = await Promise.all([
+  const [data, guests, childDates, attention] = await Promise.all([
     loadActivity(db),
     loadGuests(db),
     db.from('children').select('id', { count: 'exact', head: true }).gte('created_at', fromISO).lte('created_at', toISO),
+    loadAttention(db),
   ])
   if (childDates.error) throw new Error(`Database error: ${childDates.error.message}`)
 
@@ -58,6 +60,19 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       <PageHeader title="Overview" subtitle={`${period} · days are UTC`}>
         <Suspense><DateRangePicker key={`${from}-${to}`} from={from} to={to} /></Suspense>
       </PageHeader>
+
+      {attention.length > 0 && (
+        <Card title="Needs attention" padded={false}>
+          <ul>
+            {attention.map((a) => (
+              <li key={a.text} className="flex items-center justify-between gap-4 px-4 sm:px-6 py-3 border-b border-[#E2E6EF] last:border-0 text-sm text-[#0F172A]">
+                {a.text}
+                <Link href={a.href} className="font-semibold text-[#4F46E5] hover:underline whitespace-nowrap">{a.link}</Link>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
 
       <Stats items={[
         { label: 'New registrations', value: newUsers.length },

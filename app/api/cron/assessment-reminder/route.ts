@@ -52,6 +52,7 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: error.message }, { status: 500 })
   }
 
+  let failed = 0 // emails that could not be sent, of every kind
   let sent = 0
   let skipped = 0
 
@@ -122,6 +123,7 @@ export async function GET(req: NextRequest) {
 
       sent++
     } catch (err) {
+      failed++
       console.error(`[cron/assessment-reminder] failed for ${a.id}`, err)
       skipped++
     }
@@ -161,6 +163,7 @@ export async function GET(req: NextRequest) {
         .eq('id', a.id)
       guestSent++
     } catch (err) {
+      failed++
       console.error(`[cron/assessment-reminder] guest reminder failed for ${a.id}`, err)
     }
   }
@@ -196,6 +199,7 @@ export async function GET(req: NextRequest) {
         .eq('id', profile.id)
       noChildSent++
     } catch (err) {
+      failed++
       console.error(`[cron/assessment-reminder] no-child email failed for ${profile.id}`, err)
     }
   }
@@ -234,10 +238,19 @@ export async function GET(req: NextRequest) {
         .eq('id', child.id)
       noAssessmentSent++
     } catch (err) {
+      failed++
       console.error(`[cron/assessment-reminder] no-assessment email failed for child ${child.id}`, err)
     }
   }
 
   console.log(`[cron/assessment-reminder] sent=${sent} skipped=${skipped} guestSent=${guestSent} noChildSent=${noChildSent} noAssessmentSent=${noAssessmentSent}`)
+
+  // Shown to admins under History.
+  const emails = sent + guestSent + noChildSent + noAssessmentSent
+  const { error: logError } = await supabase.from('cron_logs').insert({
+    job: 'assessment-reminder', submitted: emails, total: emails + failed, failed, duration_ms: Date.now() - now.getTime(),
+  })
+  if (logError) console.error('[cron/assessment-reminder] could not write the log', logError.message)
+
   return NextResponse.json({ sent, skipped, guestSent, noChildSent, noAssessmentSent })
 }
