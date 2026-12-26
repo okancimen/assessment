@@ -3,14 +3,14 @@ import { createHash } from 'crypto'
 /** What we know about a page that is in the sitemap. Times are ISO strings. */
 export interface IndexedPage {
   url: string
-  content_hash: string
+  content_hash: string | null // null: not opened yet
   changed_at: string
   sent_at: string | null
   refused_at: string | null
 }
 
 const time = (iso: string | null) => (iso ? new Date(iso).getTime() : 0)
-const isPost = (url: string) => /\/blog\/[^/]+$/.test(url)
+const isPost = (url: string) => /\/(blog|insights)\/[^/]+\/?$/.test(url)
 
 /**
  * Standing order: pages changed since Google last refused one, then the pages it
@@ -40,7 +40,7 @@ export function contentHash(html: string): string {
   const main = html.match(/<main[\s>][\s\S]*<\/main>/i)?.[0] ?? html
   const head = html.match(/<title>[\s\S]*?<\/title>/i)?.[0] ?? ''
   const text = (head + main)
-    .replace(/<(script|style|nav|svg|a)[\s>][\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<(script|style|nav|header|footer|svg|a)[\s>][\s\S]*?<\/\1>/gi, ' ')
     .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')

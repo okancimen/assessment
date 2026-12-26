@@ -1,0 +1,51 @@
+# Once a day: tells Google, Bing and Yandex about new and changed pages on all our sites.
+# What it does: scripts/indexing/run.mjs. Which sites: scripts/indexing/sites.json.
+# What was sent when: state.json on the indexing-state branch.
+name: Indexing
+
+on:
+  schedule:
+    - cron: '30 8 * * *' # 08:30 UTC, after Google's quota resets at midnight Pacific time
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only show the order, send nothing
+        type: boolean
+        default: true
+      limit:
+        description: Send at most this many pages to Google
+        default: '200'
+
+permissions:
+  contents: write # to save state.json on the indexing-state branch
+
+concurrency:
+  group: indexing
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: indexing-state
+          path: state
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Send new and changed pages
+        env:
+          GOOGLE_SERVICE_ACCOUNT_KEY: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+          LIMIT: ${{ inputs.limit || '200' }}
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/indexing/run.mjs state/state.json "--limit=$LIMIT" $DRY_RUN
+      - name: Save what was sent
+        if: ${{ !cancelled() && !inputs.dry_run }}
+        working-directory: state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || { git commit -qm "Indexing run $(date -u +%F)" && git push -q; }

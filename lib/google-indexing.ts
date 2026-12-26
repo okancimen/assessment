@@ -10,7 +10,7 @@ function b64url(input: string | Buffer): string {
   return buf.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '')
 }
 
-async function getAccessToken(): Promise<string> {
+export async function getAccessToken(): Promise<string> {
   const filePath = process.env.GOOGLE_SERVICE_ACCOUNT_KEY_FILE
   const raw = filePath ? readFileSync(filePath, 'utf8') : process.env.GOOGLE_SERVICE_ACCOUNT_KEY
   if (!raw) throw new Error('Neither GOOGLE_SERVICE_ACCOUNT_KEY nor GOOGLE_SERVICE_ACCOUNT_KEY_FILE is set')
