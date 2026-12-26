@@ -9,11 +9,13 @@ Setup:
   4. Download the service account JSON key and set SERVICE_ACCOUNT_FILE below.
 
 Usage:
-  python3 indexing_api.py           # auto-advances through queue using indexing_state.json
-  python3 indexing_api.py 200       # override: start at index 200 (also saves state)
+  python3 indexing_api.py           # sends the next pages in the queue
+  python3 indexing_api.py 200       # override: start at index 200
+  python3 indexing_api.py --list    # show today's order without sending anything
 
-The script persists its position in indexing_state.json. Each cron run advances by
-DAILY_LIMIT URLs; after the queue is exhausted it wraps back to 0 on the next run.
+Order: pages edited or added most recently, then pages Google refused because the
+daily quota was used up (kept in indexing_state.json), then the rest, newest first.
+Every page is opened before sending; pages that are not live are skipped.
 
 Note: Google Indexing API limit is 200 URL_UPDATED requests per day per service account.
 """
@@ -22,6 +24,10 @@ import json
 import re
 import subprocess
 import sys
+import time
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -40,17 +46,23 @@ RECENT_DAYS = 20          # only submit pages changed within this window
 
 REPO_ROOT = Path(__file__).parent
 SUBMITTED_FILE = REPO_ROOT / "indexing_submitted.json"  # URLs submitted this cycle
+STATE_FILE = REPO_ROOT / "indexing_state.json"          # URLs refused for quota, sent next
 
 
-def _load_submitted() -> set:
+def _load_submitted() -> dict[str, float]:
+    """URL -> time it was last sent, so a page changed after that counts as new again."""
     try:
-        return set(json.loads(SUBMITTED_FILE.read_text()))
-    except (FileNotFoundError, ValueError, json.JSONDecodeError):
-        return set()
+        data = json.loads(SUBMITTED_FILE.read_text())
+        if isinstance(data, list):  # older format: URLs without a time
+            sent = SUBMITTED_FILE.stat().st_mtime
+            return {u: sent for u in data}
+        return data
+    except (FileNotFoundError, ValueError):
+        return {}
 
 
-def _save_submitted(submitted: set) -> None:
-    SUBMITTED_FILE.write_text(json.dumps(sorted(submitted)))
+def _save_submitted(submitted: dict[str, float]) -> None:
+    SUBMITTED_FILE.write_text(json.dumps(submitted, indent=0, sort_keys=True))
 
 _LOCALE_POSTS = {
     "":   "app/blog/posts.ts",
@@ -175,10 +187,126 @@ def _all_blog_urls() -> list[str]:
     return urls
 
 
-def filter_recent(urls: list[str]) -> list[str]:
+# ── Newest first ──────────────────────────────────────────────────────────────
+# Standing rule: the most recently edited or added posts are always sent first.
+
+def _is_shallow() -> bool:
+    r = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=REPO_ROOT, capture_output=True, text=True)
+    return r.stdout.strip() != "false"
+
+
+def _block_times(rel_path: str, start: str) -> dict[str, float]:
+    """Slug -> time of the newest edited line in its block. `start` matches a block's first line."""
+    r = subprocess.run(["git", "blame", "--line-porcelain", rel_path], cwd=REPO_ROOT, capture_output=True, text=True)
+    times: dict[str, float] = {}
+    slug, when = None, 0.0
+    for line in r.stdout.splitlines():
+        if line.startswith("committer-time "):
+            when = float(line.split()[1])
+        elif line.startswith("\t"):
+            m = re.match(start, line[1:])
+            if m:
+                slug = m.group(1)
+            if slug:
+                times[slug] = max(times.get(slug, 0), when)
+    return times
+
+
+def _post_edit_times() -> dict[tuple[str, str], float]:
+    """(locale, slug) -> when the post's text or its title/description entry was last edited."""
+    if _is_shallow():  # git history is cut off, so line dates would be wrong
+        return {}
+    texts: dict[str, dict[str, float]] = {}
+    for path in sorted((REPO_ROOT / "app/blog").glob("content-*.tsx")):
+        name = path.stem.split("-")[1]
+        texts.setdefault(name if name in _LOCALE_POSTS else "", {}).update(
+            _block_times(f"app/blog/{path.name}", r"  ['\"]([a-z0-9][^'\"]*)['\"]:"))
+    times: dict[tuple[str, str], float] = {}
+    for locale, rel_path in _LOCALE_POSTS.items():
+        source = (REPO_ROOT / rel_path).read_text(encoding="utf-8")
+        content_slug = {}
+        for block in re.split(r"(?m)^\s+(?=slug:)", source)[1:]:
+            slug = re.match(r"slug:\s*['\"]([^'\"]+)", block)
+            other = re.search(r"\bcontentSlug:\s*['\"]([^'\"]+)", block)
+            if slug and other:
+                content_slug[slug.group(1)] = other.group(1)
+        for slug, when in _block_times(rel_path, r"\s+slug:\s*['\"]([^'\"]+)").items():
+            text = texts.get(locale, {})
+            times[(locale, slug)] = max(when, text.get(slug) or text.get(content_slug.get(slug, ""), 0))
+    return times
+
+
+def _file_times() -> dict[str, float]:
+    """app/ file -> time of its last commit, within RECENT_DAYS."""
+    r = subprocess.run(
+        ["git", "log", f"--since={RECENT_DAYS} days ago", "--name-only", "--pretty=format:@%ct", "--", "app"],
+        cwd=REPO_ROOT, capture_output=True, text=True,
+    )
+    times: dict[str, float] = {}
+    when = 0.0
+    for line in r.stdout.splitlines():
+        if line.startswith("@"):
+            when = float(line[1:])
+        elif line.strip():
+            path = line.strip().replace("(public)/", "")
+            times[path] = max(times.get(path, 0), when)
+    return times
+
+
+def change_times(urls: list[str]) -> dict[str, float]:
+    """URL -> when its content last changed (0 if not known)."""
+    dates, _ = _slug_dates()
+    edits, files = _post_edit_times(), _file_times()
+    times: dict[str, float] = {}
+    for url in urls:
+        post = post_key(url)
+        if post:
+            stated = dates.get(post)
+            times[url] = max(edits.get(post, 0), stated.timestamp() if stated else 0)
+            continue
+        path = re.sub(r"^https://[^/]+", "", url).strip("/")
+        if url.startswith("https://eduentry.ai"):
+            path = f"ai/{path}".rstrip("/")
+        times[url] = files.get(f"app/{path}/page.tsx" if path else "app/page.tsx", 0)
+    return times
+
+
+def post_key(url: str) -> tuple[str, str] | None:
+    """(locale, slug) for an eduentry.com blog post, otherwise None."""
+    m = re.fullmatch(re.escape(BASE_URL) + r"/(?:(tr|fr|es|ar|ru|zh)/)?blog/([^/]+)", url)
+    return (m.group(1) or "", m.group(2)) if m else None
+
+
+def newest_first(urls: list[str], times: dict[str, float]) -> list[str]:
+    """Latest change day first; within a day, posts before other pages, then latest time."""
+    def key(url: str):
+        when = times.get(url, 0)
+        return (-(when // 86400), post_key(url) is None, -when)
+    return sorted(urls, key=key)
+
+
+def _redirected_urls() -> set[str]:
+    """English posts that now redirect to another post: never send these."""
+    text = (REPO_ROOT / _LOCALE_POSTS[""]).read_text(encoding="utf-8")
+    m = re.search(r"REDIRECTED_EN_SLUGS = new Set\(\[(.*?)\]\)", text, re.S)
+    return {f"{BASE_URL}/blog/{s}" for s in re.findall(r"'([^']+)'", m.group(1))} if m else set()
+
+
+def filter_recent(urls: list[str], times: dict[str, float]) -> list[str]:
     dates, cutoff = _slug_dates()
-    git_files = _recent_git_files()
-    kept = [u for u in urls if _is_recent(u, dates, cutoff, git_files)]
+    git_files = {f.replace("(public)/", "") for f in _recent_git_files()}
+    skip = _redirected_urls()
+    known = {(locale, slug) for locale, slug in dates}
+
+    def keep(url: str) -> bool:
+        if url in skip:
+            return False
+        post = post_key(url)
+        if post:
+            return post in known and times.get(url, 0) >= cutoff.timestamp()
+        return _is_recent(url, dates, cutoff, git_files)
+
+    kept = [u for u in urls if keep(u)]
     removed = len(urls) - len(kept)
     print(f"Recent filter ({RECENT_DAYS}d): {len(urls)} → {len(kept)} URLs ({removed} removed as unchanged)\n")
     return kept
@@ -412,6 +540,11 @@ URLS_TO_SUBMIT = [
     f"{BASE_URL}/tr/hakkimizda",
     f"{BASE_URL}/tr/metodoloji",
     f"{BASE_URL}/tr/staj",
+    f"{BASE_URL}/uae/dubai-gifted-schools",
+    f"{BASE_URL}/11-plus-assessment",
+    f"{BASE_URL}/verbal-reasoning-test",
+    f"{BASE_URL}/non-verbal-reasoning-test",
+    f"{BASE_URL}/character-strengths-survey",
     # ── Static pages (ES) ─────────────────────────────────────────────────────
     f"{BASE_URL}/es",
     f"{BASE_URL}/es/blog",
@@ -778,12 +911,119 @@ URLS_TO_SUBMIT = [
 ]
 
 
-def submit_urls(start: int | None = None):
-    """Submit up to DAILY_LIMIT URLs, prioritising unsubmitted URLs first.
+def _load_refused() -> dict[str, float]:
+    """URL -> when Google last refused it because the daily quota was used up."""
+    try:
+        return json.loads(STATE_FILE.read_text()).get("refused", {})
+    except (FileNotFoundError, ValueError):
+        return {}
 
-    Successfully submitted URLs are tracked in SUBMITTED_FILE. Each run builds
-    the queue as [not yet submitted] + [already submitted this cycle], so new or
-    unindexed URLs always get priority. When every URL in the queue has been
+
+def _save_refused(refused: dict[str, float]) -> None:
+    STATE_FILE.write_text(json.dumps({"refused": refused}, indent=0, sort_keys=True))
+
+
+def refused_next(urls: list[str], times: dict[str, float], refused: dict[str, float]) -> list[str]:
+    """Standing rule: pages changed since the last refusal, then the refused pages, then the rest."""
+    last = max(refused.values(), default=0)
+
+    def rank(url: str) -> int:
+        if url in refused:
+            return 0 if times.get(url, 0) > refused[url] else 1
+        return 0 if times.get(url, 0) > last else 2
+    return sorted(urls, key=rank) if refused else urls
+
+
+def build_queue(all_urls: list[str], submitted: dict[str, float]) -> tuple[list[str], int]:
+    """The URLs to send, in order, and how many of them have not been sent since they changed."""
+    times = change_times(all_urls)
+    urls = newest_first(filter_recent(all_urls, times), times)
+    waiting = {u for u in urls if u not in submitted or times[u] > submitted[u]}
+    pending = refused_next([u for u in urls if u in waiting], times, _load_refused())
+    return pending + [u for u in urls if u not in waiting], len(pending)
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+_opener = urllib.request.build_opener(_NoRedirect)
+
+
+def live_problem(url: str) -> str | None:
+    """None if the page is live and open to Google, otherwise what is wrong with it."""
+    problem = ""
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; IndexCheck/1.0)"})
+            with _opener.open(req, timeout=20) as res:
+                robots = res.headers.get("X-Robots-Tag", "")
+                html = res.read().decode("utf-8", "ignore")
+            robots += " ".join(re.findall(r"<meta[^>]+name=[\"'](?:robots|googlebot)[\"'][^>]*>", html, re.I))
+            return "noindex" if "noindex" in robots.lower() else None
+        except urllib.error.HTTPError as e:
+            problem = f"redirects ({e.code})" if e.code in (301, 302, 303, 307, 308) else f"status {e.code}"
+            if e.code < 500 and e.code != 429:
+                return problem
+        except Exception as e:
+            problem = f"no answer ({type(e).__name__})"
+        time.sleep(2)
+    return problem
+
+
+def send(service, candidates: list[str], limit: int) -> tuple[list[str], list[str], list[str], int]:
+    """Send up to `limit` pages in order. Returns (sent, refused for quota, not live, other errors).
+
+    Every page is opened first and skipped if it is not live. When Google says the
+    quota is used up, sending stops and the rest of this run's pages count as refused.
+    """
+    batch: list[str] = []
+    not_live: list[str] = []
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for i in range(0, len(candidates), 50):
+            if len(batch) >= limit:
+                break
+            part = candidates[i : i + 50]
+            for url, problem in zip(part, pool.map(live_problem, part)):
+                if problem:
+                    not_live.append(url)
+                    print(f"  –  {url}\n       skipped, not live: {problem}")
+                else:
+                    batch.append(url)
+    batch = batch[:limit]
+    print(f"\n{len(batch)} pages are live, sending...\n")
+
+    sent, errors = [], 0
+    for n, url in enumerate(batch):
+        try:
+            response = service.urlNotifications().publish(body={"url": url, "type": "URL_UPDATED"}).execute()
+            notify_time = response.get("urlNotificationMetadata", {}).get("latestUpdate", {}).get("notifyTime", "–")
+            print(f"  ✓  {url}\n       notifyTime: {notify_time}")
+            sent.append(url)
+        except Exception as e:
+            print(f"  ✗  {url}\n       error: {e}")
+            if getattr(getattr(e, "resp", None), "status", None) in (429, "429") or "quota" in str(e).lower():
+                print(f"\nDaily quota used up: {len(batch) - n} pages go to the front of the next run.")
+                return sent, batch[n:], not_live, errors
+            errors += 1
+    return sent, [], not_live, errors
+
+
+def record_refused(sent: list[str], refused_now: list[str]) -> None:
+    """Forget refused pages that have now been sent and remember the new ones."""
+    refused = {u: t for u, t in _load_refused().items() if u not in set(sent)}
+    refused.update({u: time.time() for u in refused_now})
+    _save_refused(refused)
+
+
+def submit_urls(start: int | None = None):
+    """Submit up to DAILY_LIMIT URLs, the most recently changed first.
+
+    Successfully submitted URLs are tracked in SUBMITTED_FILE with the time they
+    were sent. The queue is [not sent since the last change] + [already sent this
+    cycle], each part newest first, so a post edited after it was sent goes back
+    to the front. When every URL in the queue has been
     submitted, the submitted set is cleared and the next cycle starts fresh.
     """
     try:
@@ -800,57 +1040,41 @@ def submit_urls(start: int | None = None):
 
     # Merge auto-generated blog URLs with manually listed non-blog URLs, deduplicated
     combined = list(dict.fromkeys(_all_blog_urls() + URLS_TO_SUBMIT))
-    urls = filter_recent(combined)
-    total = len(urls)
-
-    # Sort: unsubmitted URLs first, already-submitted ones at the end
     submitted = _load_submitted()
-    urls = [u for u in urls if u not in submitted] + [u for u in urls if u in submitted]
-
-    unsubmitted_count = sum(1 for u in urls if u not in submitted)
+    urls, unsubmitted_count = build_queue(combined, submitted)
+    total = len(urls)
     print(f"Total after filter: {total}  |  unsubmitted: {unsubmitted_count}  |  already submitted this cycle: {total - unsubmitted_count}\n")
 
     # Manual override: honour explicit start index (python3 indexing_api.py 50)
     if start is not None:
-        batch = urls[start : start + DAILY_LIMIT]
-        print(f"Manual override — submitting {len(batch)} URLs (index {start}–{start + len(batch) - 1})...\n")
-    else:
-        batch = urls[:DAILY_LIMIT]
-        print(f"Submitting {len(batch)} URLs...\n")
-
-    ok_urls, failed = [], 0
-
-    for url in batch:
-        try:
-            response = service.urlNotifications().publish(
-                body={"url": url, "type": "URL_UPDATED"}
-            ).execute()
-            notify_time = response.get("urlNotificationMetadata", {}).get(
-                "latestUpdate", {}
-            ).get("notifyTime", "–")
-            print(f"  ✓  {url}")
-            print(f"       notifyTime: {notify_time}")
-            ok_urls.append(url)
-        except Exception as e:
-            print(f"  ✗  {url}")
-            print(f"       error: {e}")
-            failed += 1
+        print(f"Manual override — starting at index {start}")
+    print(f"Checking that the pages are live (up to {DAILY_LIMIT})...\n")
+    ok_urls, refused, not_live, failed = send(service, urls[start or 0 :], DAILY_LIMIT)
+    record_refused(ok_urls, refused)
 
     # Update submitted set
-    submitted.update(ok_urls)
-    all_done = all(u in submitted for u in urls)
+    submitted.update({u: time.time() for u in ok_urls})
+    left = set(urls[:unsubmitted_count]) - set(ok_urls) - set(not_live)
+    all_done = not left
     if all_done:
         print(f"\nFull cycle complete — resetting submitted list for next cycle.")
-        _save_submitted(set())
+        _save_submitted({})
     else:
         _save_submitted(submitted)
-        remaining = sum(1 for u in urls if u not in submitted)
+        remaining = len(left)
         print(f"\nRemaining this cycle: {remaining} URLs.")
         print(f"  (cron will handle it automatically, or: python3 indexing_api.py)")
 
-    print(f"\nDone — {len(ok_urls)} submitted, {failed} failed.")
+    print(f"\nDone — {len(ok_urls)} submitted, {len(refused)} refused (quota), {len(not_live)} not live, {failed} failed.")
 
 
 if __name__ == "__main__":
+    if "--list" in sys.argv:  # show the order without sending anything
+        queue, pending = build_queue(list(dict.fromkeys(_all_blog_urls() + URLS_TO_SUBMIT)), _load_submitted())
+        when = change_times(queue)
+        for i, u in enumerate(queue[:DAILY_LIMIT]):
+            print(f"{i + 1:4}  {datetime.fromtimestamp(when[u]):%Y-%m-%d %H:%M}  {u}")
+        print(f"\n{pending} waiting, {len(queue)} in total. Nothing was sent.")
+        sys.exit()
     override = int(sys.argv[1]) if len(sys.argv) > 1 else None
     submit_urls(override)

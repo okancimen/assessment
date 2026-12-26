@@ -15,6 +15,8 @@ import sys
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
 
+from indexing_api import _load_refused, change_times, newest_first, record_refused, refused_next, send
+
 # ── Config ────────────────────────────────────────────────────────────────────
 SERVICE_ACCOUNT_FILE = "service_account.json"
 SCOPES = ["https://www.googleapis.com/auth/indexing"]
@@ -112,31 +114,17 @@ def submit_urls(start: int = 0):
 
     service = build("indexing", "v3", credentials=credentials)
 
-    batch = URLS_TO_SUBMIT[start : start + DAILY_LIMIT]
-    total = len(URLS_TO_SUBMIT)
+    # Standing rule: latest changes first, then pages refused for quota, then the rest
+    times = change_times(URLS_TO_SUBMIT)
+    urls = refused_next(newest_first(URLS_TO_SUBMIT, times), times, _load_refused())
+    total = len(urls)
     end = min(start + DAILY_LIMIT, total)
 
-    print(f"Total URLs: {total}")
-    print(f"Submitting {len(batch)} URLs (index {start}–{end - 1})...\n")
-    ok, failed = 0, 0
+    print(f"Total URLs: {total}. Checking that the pages are live...\n")
+    sent, refused, not_live, failed = send(service, urls[start:end], DAILY_LIMIT)
+    record_refused(sent, refused)
 
-    for url in batch:
-        try:
-            response = service.urlNotifications().publish(
-                body={"url": url, "type": "URL_UPDATED"}
-            ).execute()
-            notify_time = response.get("urlNotificationMetadata", {}).get(
-                "latestUpdate", {}
-            ).get("notifyTime", "–")
-            print(f"  ✓  {url}")
-            print(f"       notifyTime: {notify_time}")
-            ok += 1
-        except Exception as e:
-            print(f"  ✗  {url}")
-            print(f"       error: {e}")
-            failed += 1
-
-    print(f"\nDone — {ok} submitted, {failed} failed.")
+    print(f"\nDone — {len(sent)} submitted, {len(refused)} refused (quota), {len(not_live)} not live, {failed} failed.")
     if end < total:
         print(f"\nRemaining: {total - end} URLs. Run tomorrow with:")
         print(f"  python3 indexing_api_ai.py {end}")
