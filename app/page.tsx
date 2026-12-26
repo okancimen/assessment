@@ -2,8 +2,7 @@ import type { Metadata } from 'next'
 import HomePage from '@/components/landing/HomePage'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
-import { BLOG_POSTS } from '@/app/blog/posts'
-import { REDIRECTED_EN_SLUGS } from '@/lib/blog-alternates'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 
 export const metadata: Metadata = {
   title: { absolute: 'Eduentry: Free Academic & 11+ Assessment for Ages 6–18' },
@@ -191,12 +190,15 @@ const TOOLS = [
   { href: '/tools/map-scores-by-grade-level-2026', label: 'MAP scores by grade' },
   { href: '/us/cogat-score-lookup', label: 'CogAT score lookup' },
   { href: '/11-plus', label: '11+ practice assessment' },
+  { href: '/verbal-reasoning-test', label: 'Verbal reasoning test' },
+  { href: '/non-verbal-reasoning-test', label: 'Non-verbal reasoning test' },
+  { href: '/character-strengths-survey', label: 'Character strengths survey' },
   { href: '/grammar-schools', label: 'Grammar schools by area' },
   { href: '/your-childs-potential', label: 'What your child’s scores mean' },
 ]
 
 export default function LandingPage() {
-  const posts = BLOG_POSTS.filter((p) => !REDIRECTED_EN_SLUGS.has(p.slug)).slice(0, 3).map((p) => ({ slug: p.slug, title: p.shortTitle }))
+  const posts = LIVE_BLOG_POSTS.slice(0, 3).map((p) => ({ slug: p.slug, title: p.shortTitle }))
   return (
     <main className="min-h-screen bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_SCHEMA) }} />

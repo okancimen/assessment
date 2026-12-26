@@ -1,9 +1,9 @@
-import { BLOG_POSTS } from '@/app/blog/posts'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 
 const BASE = 'https://eduentry.com'
 
 export async function GET() {
-  const posts = [...BLOG_POSTS]
+  const posts = [...LIVE_BLOG_POSTS]
     .sort((a, b) => {
       const da = a.dateModified ?? a.date
       const db = b.dateModified ?? b.date

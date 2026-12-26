@@ -2,12 +2,12 @@ import type { Metadata } from 'next'
 import { seoTitle } from '@/app/ai/_lib/seo-title'
 import Link from 'next/link'
 import CtaLink from '@/components/ui/CtaLink'
-import { BLOG_POSTS } from '@/app/blog/posts'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 import { DATA_EMPLOYER_BRIEF, DATA_PREP_GUIDE } from '@/app/ai/track-prose-content'
 import InternshipGuestPreview from '@/components/ai/InternshipGuestPreview'
 
 const INTERNSHIP_TAGS = ['Internship', 'Career Development', 'Work Experience']
-const internshipPosts = BLOG_POSTS.filter(p => p.tags.some(t => INTERNSHIP_TAGS.includes(t))).slice(0, 2)
+const internshipPosts = LIVE_BLOG_POSTS.filter(p => p.tags.some(t => INTERNSHIP_TAGS.includes(t))).slice(0, 2)
 
 const BASE_URL = 'https://eduentry.ai'
 const TRACK_URL = `${BASE_URL}/data-analytics`

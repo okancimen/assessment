@@ -119,6 +119,7 @@ const nextConfig: NextConfig = {
       { source: '/home', destination: '/', permanent: true },
       // Legacy PHP endpoint from pre-Next.js site
       { source: '/api.php', destination: '/', permanent: true },
+      { source: '/index.php', destination: '/', permanent: true },
       // Strip /en/ prefix — English content lives at the root, not under /en/
       // Use :path+ (one-or-more) so /en alone is served by app/ai/en/page.tsx;
       // :path* (zero-or-more) produced an empty Location header for bare /en.

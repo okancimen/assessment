@@ -30,8 +30,7 @@ const BREADCRUMB_SCHEMA = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eduentry.com' },
-    { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://eduentry.com/tools' },
-    { '@type': 'ListItem', position: 3, name: 'CAT4 Score Lookup', item: URL },
+    { '@type': 'ListItem', position: 2, name: 'CAT4 Score Lookup', item: URL },
   ],
 }
 
@@ -166,8 +165,6 @@ export default function Cat4ScoreLookupPage() {
         <nav className="text-sm text-[#6e6e73] mb-8">
           <Link href="/" className="hover:text-[#1d1d1f]">Home</Link>
           <span className="mx-2">›</span>
-          <Link href="/tools" className="hover:text-[#1d1d1f]">Tools</Link>
-          <span className="mx-2">›</span>
           <span className="text-[#1d1d1f]">CAT4 Score Lookup</span>
         </nav>
 
@@ -274,7 +271,7 @@ export default function Cat4ScoreLookupPage() {
               { href: '/uae', title: 'UAE School Admissions Hub', desc: 'CAT4, Dubai gifted schools, KHDA guide' },
               { href: '/uae/cat4-test-guide', title: 'CAT4 Test Guide UAE 2026', desc: 'What UAE schools do with your child\'s scores' },
               { href: '/uae/dubai-gifted-schools', title: 'Dubai Gifted Schools 2026', desc: 'Which schools have gifted programmes' },
-              { href: '/tools/cogat-score-lookup', title: 'CogAT Score Lookup', desc: 'US CogAT SAS → percentile → gifted eligibility' },
+              { href: '/us/cogat-score-lookup', title: 'CogAT Score Lookup', desc: 'US CogAT SAS → percentile → gifted eligibility' },
             ].map(({ href, title, desc }) => (
               <Link key={href} href={href} className="border border-[#d2d2d7] rounded-xl p-4 hover:border-[#4F46E5]/30 transition-colors">
                 <div className="font-semibold text-[#1d1d1f] text-sm">{title}</div>

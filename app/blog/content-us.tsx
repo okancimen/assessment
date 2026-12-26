@@ -3074,7 +3074,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose">
           {[
-            { href: '/blog/early-internship-child-development-career', tag: 'Child Development', title: 'Why Internships at Early Ages Matter' },
+            { href: '/blog/how-to-help-child-get-work-experience', tag: 'Guide', title: 'How to Help Your Child Get Work Experience' },
             { href: '/blog/high-school-internship-benefits-university', tag: 'University Prep', title: 'Why High School Internships Matter for University Admissions' },
             { href: '/blog/how-to-get-internship-no-experience-high-school', tag: 'Application Guide', title: 'How to Get an Internship with No Experience' },
             { href: '/blog/how-to-get-tech-internship-before-university', tag: 'Tech Career', title: 'Tech Work Experience: How to Get a Placement Before University' },

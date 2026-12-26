@@ -77,7 +77,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       heading: '¿Está tu hijo preparado para sus primeras prácticas?',
       body: 'Evaluación adaptativa gratuita para estudiantes de instituto mayores de 14 años. Descubre su nivel de preparación en aptitud, conocimientos del sector y habilidades profesionales, con un informe de IA personalizado.',
       label: 'Iniciar evaluación gratuita',
-      href: '/apply',
+      href: 'https://eduentry.ai/es/apply',
     },
   },
   {
@@ -115,7 +115,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       heading: '¿Está tu hijo preparado para hacer prácticas?',
       body: 'Evaluación adaptativa gratuita para estudiantes de instituto mayores de 14 años. Obtén un informe de preparación personalizado en aptitud, conocimientos del sector y habilidades profesionales.',
       label: 'Iniciar evaluación gratuita',
-      href: '/apply',
+      href: 'https://eduentry.ai/es/apply',
     },
   },
   {
@@ -157,7 +157,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       heading: '¿Listo para demostrar tu preparación empresarial?',
       body: 'Evaluación adaptativa gratuita de 34 preguntas para estudiantes mayores de 14 años. Obtén un informe de preparación personalizado y presenta algo concreto en cada solicitud.',
       label: 'Solicitar gratis — área Empresa',
-      href: '/business',
+      href: 'https://eduentry.ai/es/empresa',
     },
   },
   {
@@ -199,7 +199,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       heading: '¿Listo para solicitar prácticas tecnológicas?',
       body: 'Evaluación adaptativa gratuita de 34 preguntas. Obtén tu informe de preparación tecnológica y presenta algo concreto en cada solicitud.',
       label: 'Solicitar gratis — área Tecnología',
-      href: '/tech',
+      href: 'https://eduentry.ai/es/tecnologia',
     },
   },
   {

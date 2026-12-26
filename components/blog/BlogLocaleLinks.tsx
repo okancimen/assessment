@@ -1,6 +1,5 @@
 import Link from 'next/link'
-import { REDIRECTED_EN_SLUGS } from '@/lib/blog-alternates'
-import { BLOG_POSTS } from '@/app/blog/posts'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 import { BLOG_POSTS_TR } from '@/app/blog/posts-tr'
 import { BLOG_POSTS_ES } from '@/app/blog/posts-es'
 import { BLOG_POSTS_FR } from '@/app/blog/posts-fr'
@@ -19,7 +18,7 @@ const MAPS: Record<Exclude<Loc, 'en'>, Map<string, string>> = {
   ru: new Map(BLOG_POSTS_RU.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug])),
   zh: new Map(BLOG_POSTS_ZH.filter(p => p.contentSlug).map(p => [p.contentSlug!, p.slug])),
 }
-const EN_SLUGS = new Set(BLOG_POSTS.map(p => p.slug).filter(s => !REDIRECTED_EN_SLUGS.has(s)))
+const EN_SLUGS = new Set(LIVE_BLOG_POSTS.map(p => p.slug))
 
 const META: Record<Loc, { flag: string; label: string; href: (s: string) => string }> = {
   en: { flag: '🇬🇧', label: 'English',  href: (s) => `/blog/${s}` },

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import OecdEvidence from '@/components/ai/OecdEvidence'
 import Image from 'next/image'
 import { INTERNSHIP_TRACKS, INTERNSHIP_TRACK_LABELS, INTERNSHIP_TRACK_DESCRIPTIONS } from '@/types'
-import { BLOG_POSTS } from '@/app/blog/posts'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 import { INSIGHT_SLUGS } from '@/app/ai/insights/content'
 import InternshipGuestPreview from '@/components/ai/InternshipGuestPreview'
 
@@ -90,7 +90,7 @@ const FAQS = [
   { q: 'Do I need to be a UK resident?',       a: 'No. The assessment and report are open to any student aged 14–18, wherever you live. Eduentry does not arrange internships: you apply to employers yourself, and work-permission rules depend on the country.' },
 ]
 
-const internshipPosts = BLOG_POSTS
+const internshipPosts = LIVE_BLOG_POSTS
   .filter(p => INSIGHT_SLUGS.includes(p.slug))
   .slice(0, 3)
 

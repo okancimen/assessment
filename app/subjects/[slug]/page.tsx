@@ -6,7 +6,7 @@ import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
 import CtaLink from '@/components/ui/CtaLink'
 import { SUBJECTS, type Slug } from '../data'
-import { BLOG_POSTS } from '@/app/blog/posts'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 
 const LIMITS_FAQ = {
   q: 'What can this test not tell me?',
@@ -121,7 +121,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ slug: 
   } : null
 
   const subjectBlogTags = SUBJECT_BLOG_TAGS[slug] ?? []
-  const relatedPosts = BLOG_POSTS
+  const relatedPosts = LIVE_BLOG_POSTS
     .filter(p =>
       p.tags.some(t => subjectBlogTags.includes(t)) &&
       !p.tags.some(t => COUNTRY_TAGS.includes(t))

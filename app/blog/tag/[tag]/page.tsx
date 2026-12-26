@@ -3,7 +3,7 @@ import { brandedTitle } from '@/lib/seo'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
-import { BLOG_POSTS } from '../../posts'
+import { LIVE_BLOG_POSTS } from '../../posts'
 import { slugToTag, getPostsByTag, getAllTagSlugs, TAG_META } from '../../tag-utils'
 import { notFound } from 'next/navigation'
 
@@ -36,7 +36,7 @@ export default async function TagPage({ params }: { params: Promise<{ tag: strin
   const tagName = slugToTag(tagSlug)
   if (!tagName) notFound()
 
-  const posts = getPostsByTag(tagName, BLOG_POSTS).sort((a, b) => b.date.localeCompare(a.date))
+  const posts = getPostsByTag(tagName, LIVE_BLOG_POSTS).sort((a, b) => b.date.localeCompare(a.date))
   if (posts.length === 0) notFound()
 
   const meta = TAG_META[tagName]

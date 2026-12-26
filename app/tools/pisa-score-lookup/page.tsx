@@ -30,8 +30,7 @@ const BREADCRUMB_SCHEMA = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eduentry.com' },
-    { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://eduentry.com/tools' },
-    { '@type': 'ListItem', position: 3, name: 'PISA Score Lookup', item: URL },
+    { '@type': 'ListItem', position: 2, name: 'PISA Score Lookup', item: URL },
   ],
 }
 
@@ -97,8 +96,6 @@ export default function PisaScoreLookupPage() {
         {/* Breadcrumb */}
         <nav className="text-sm text-[#6e6e73] mb-8">
           <Link href="/" className="hover:text-[#1d1d1f]">Home</Link>
-          <span className="mx-2">›</span>
-          <Link href="/tools" className="hover:text-[#1d1d1f]">Tools</Link>
           <span className="mx-2">›</span>
           <span className="text-[#1d1d1f]">PISA Score Lookup</span>
         </nav>
@@ -211,7 +208,7 @@ export default function PisaScoreLookupPage() {
           <h2 className="text-lg font-bold text-[#1d1d1f] mb-4">Related tools and guides</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {[
-              { href: '/tools/cogat-score-lookup', title: 'CogAT Score Lookup', desc: 'CogAT SAS → national percentile → gifted eligibility' },
+              { href: '/us/cogat-score-lookup', title: 'CogAT Score Lookup', desc: 'CogAT SAS → national percentile → gifted eligibility' },
               { href: '/tools/cat4-score-lookup', title: 'CAT4 Score Lookup', desc: 'CAT4 SAS → Stanine → percentile (UK & UAE)' },
               { href: '/tools/map-percentile-calculator', title: 'NWEA MAP Percentile Calculator', desc: 'RIT score by grade → national percentile' },
               { href: '/us', title: 'US Gifted Program Testing Hub', desc: 'CogAT, MAP, gifted identification guide' },

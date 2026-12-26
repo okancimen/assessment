@@ -28,6 +28,12 @@ const INTERNSHIP_PAGES: Record<string, string> = {
   '/ar/tadrib': '/ar',
   '/ru/stazhirovka': '/ru',
   '/zh/shixi': '/zh',
+  '/tech': '/tech',
+  '/business': '/business',
+  '/data-analytics': '/data-analytics',
+  '/digital-marketing': '/digital-marketing',
+  '/apply': '/apply',
+  '/work-experience': '/work-experience',
 }
 
 export async function proxy(request: NextRequest) {
@@ -156,45 +162,12 @@ export async function proxy(request: NextRequest) {
   } = await supabase.auth.getUser()
 
   const isAuthRoute = request.nextUrl.pathname.startsWith('/auth')
-  const isPublicRoute =
-    request.nextUrl.pathname === '/' ||
-    isAuthRoute ||
-    request.nextUrl.pathname.startsWith('/api') ||
-    /^\/[a-z]{2}(\/|$)/.test(request.nextUrl.pathname) ||
-    request.nextUrl.pathname.startsWith('/methodology') ||
-    request.nextUrl.pathname.startsWith('/about') ||
-    request.nextUrl.pathname.startsWith('/11-plus') ||
-    request.nextUrl.pathname.startsWith('/subjects') ||
-    request.nextUrl.pathname === '/uae' ||
-    request.nextUrl.pathname.startsWith('/uae/') ||
-    request.nextUrl.pathname === '/verbal-reasoning-test' ||
-    request.nextUrl.pathname === '/non-verbal-reasoning-test' ||
-    request.nextUrl.pathname === '/character-strengths-survey' ||
-    request.nextUrl.pathname.startsWith('/blog') ||
-    request.nextUrl.pathname.startsWith('/demo') ||
-    request.nextUrl.pathname.startsWith('/tools') ||
-    request.nextUrl.pathname.startsWith('/grammar-schools') ||
-    request.nextUrl.pathname.startsWith('/privacy') ||
-    request.nextUrl.pathname.startsWith('/terms') ||
-    request.nextUrl.pathname.startsWith('/search') ||
-    request.nextUrl.pathname.startsWith('/internship') ||
-    request.nextUrl.pathname.startsWith('/guardian/') ||
-    request.nextUrl.pathname.startsWith('/sample-report') ||
-    request.nextUrl.pathname.startsWith('/your-childs-potential') ||
-    request.nextUrl.pathname.startsWith('/personality-assessment') ||
-    request.nextUrl.pathname.startsWith('/assessment') ||
-    request.nextUrl.pathname.startsWith('/academic-assessment') ||
-    request.nextUrl.pathname.startsWith('/ai') ||
-    request.nextUrl.pathname === '/robots.txt' ||
-    request.nextUrl.pathname === '/sitemap.xml' ||
-    request.nextUrl.pathname === '/llms.txt' ||
-    request.nextUrl.pathname === '/llms-full.txt' ||
-    request.nextUrl.pathname === '/manifest.json' ||
-    request.nextUrl.pathname === '/ai-catalog.json' ||
-    request.nextUrl.pathname === '/blog/feed.xml' ||
-    request.nextUrl.pathname.startsWith('/.well-known/')
+  // Only these need a signed-in user here. Everything else is public or checks access itself,
+  // so an address that doesn't exist gets a real 404 instead of a redirect to the login page.
+  // Add any new signed-in-only section to this list.
+  const needsLogin = /^\/(?:admin|children|dashboard|results|strengths)(?:\/|$)/.test(request.nextUrl.pathname)
 
-  if (!user && !isPublicRoute) {
+  if (!user && needsLogin) {
     const url = request.nextUrl.clone()
     url.pathname = '/auth/login'
     return NextResponse.redirect(url)

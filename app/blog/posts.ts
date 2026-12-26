@@ -27,6 +27,16 @@ export interface BlogPostMeta {
   definedTerm?: string
 }
 
+// English posts that next.config.ts redirects elsewhere: keep them out of lists, feeds, the sitemap and hreflang
+export const REDIRECTED_EN_SLUGS = new Set([
+  'australia-oc-test-guide',
+  'business-work-experience-high-school-uk',
+  'business-work-experience-year-12',
+  'early-internship-child-development-career',
+  'oecd-teenage-part-time-work-benefits',
+  'oecd-teenage-work-experience-career-outcomes',
+])
+
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'test-anxiety-in-children-strengths',
@@ -185,7 +195,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       heading: 'Ready to prove your business readiness?',
       body: 'Free 34-question adaptive assessment for students aged 14+. Get a personalised readiness report — and something concrete to reference in every application.',
       label: 'Apply free — Business track',
-      href: '/business',
+      href: 'https://eduentry.ai/business',
     },
   },
   {
@@ -233,7 +243,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       heading: 'Ready to apply for a tech internship?',
       body: 'Free 34-question adaptive assessment. Get your Technology readiness report and something concrete to put in every application.',
       label: 'Apply free — Technology track',
-      href: '/tech',
+      href: 'https://eduentry.ai/tech',
     },
   },
   {
@@ -2091,7 +2101,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       heading: 'Ready for digital marketing work experience?',
       body: 'Free 34-question adaptive assessment. Get your Digital Marketing readiness report and something concrete to reference in every application.',
       label: 'Apply free — Digital Marketing track',
-      href: '/digital-marketing',
+      href: 'https://eduentry.ai/digital-marketing',
     },
   },
   {
@@ -2132,7 +2142,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       heading: 'Strengthen your business work experience applications',
       body: 'Free 34-question adaptive assessment for students aged 14+. Get a personalised business readiness report — and something credible to put in every application.',
       label: 'Apply free — Business track',
-      href: '/business',
+      href: 'https://eduentry.ai/business',
     },
   },
   {
@@ -2168,7 +2178,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       heading: 'Start building a profile that stands out.',
       body: 'Free 34-question adaptive assessment for students aged 14+. Get a verified readiness report across aptitude, domain knowledge, and workplace skills — the kind of evidence that strengthens every application.',
       label: 'Take the free assessment',
-      href: '/apply',
+      href: 'https://eduentry.ai/apply',
     },
   },
   {
@@ -2216,7 +2226,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       heading: 'Ready to prove your business readiness?',
       body: 'Free 34-question adaptive assessment for students aged 14+. Get a personalised business readiness report — and something concrete to put in every university application.',
       label: 'Apply free — Business track',
-      href: '/business',
+      href: 'https://eduentry.ai/business',
     },
   },
   {
@@ -3779,6 +3789,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
 ]
 
+/** Posts that have their own page (not redirected). Use this for anything that links to posts. */
+export const LIVE_BLOG_POSTS = BLOG_POSTS.filter((p) => !REDIRECTED_EN_SLUGS.has(p.slug))
+
 export function getPostBySlug(slug: string) {
   return BLOG_POSTS.find((p) => p.slug === slug)
 }
@@ -3786,7 +3799,7 @@ export function getPostBySlug(slug: string) {
 export function getRelatedPosts(slug: string, count = 5): BlogPostMeta[] {
   const post = getPostBySlug(slug)
   if (!post) return []
-  const others = BLOG_POSTS.filter(p => p.slug !== slug)
+  const others = LIVE_BLOG_POSTS.filter(p => p.slug !== slug)
   const scored = others
     .map(p => ({ p, score: p.tags.filter(t => post.tags.includes(t)).length }))
     .sort((a, b) => b.score - a.score)

@@ -1,12 +1,12 @@
 import type { MetadataRoute } from 'next'
-import { BLOG_POSTS } from './blog/posts'
+import { LIVE_BLOG_POSTS } from './blog/posts'
 import { BLOG_POSTS_ES } from './blog/posts-es'
 import { BLOG_POSTS_TR } from './blog/posts-tr'
 import { BLOG_POSTS_FR } from './blog/posts-fr'
 import { BLOG_POSTS_AR } from './blog/posts-ar'
 import { BLOG_POSTS_RU } from './blog/posts-ru'
 import { BLOG_POSTS_ZH } from './blog/posts-zh'
-import { REDIRECTED_EN_SLUGS, englishPostLanguages, localePostLanguages } from '@/lib/blog-alternates'
+import { englishPostLanguages, localePostLanguages } from '@/lib/blog-alternates'
 import { ABOUT_LANGUAGES, METHODOLOGY_LANGUAGES, POTENTIAL_LANGUAGES } from '@/lib/page-alternates'
 import { SAMPLE_REPORT_PATHS } from '@/components/sample-report/paths'
 
@@ -70,7 +70,7 @@ function maxDate(...dates: (string | undefined)[]): string {
   return dates.filter(Boolean).sort().at(-1) as string
 }
 
-const latestEN = maxDate(...BLOG_POSTS.map((p) => p.dateModified ?? p.date))
+const latestEN = maxDate(...LIVE_BLOG_POSTS.map((p) => p.dateModified ?? p.date))
 const latestES = maxDate(...BLOG_POSTS_ES.map((p) => p.dateModified ?? p.date))
 const latestTR = maxDate(...BLOG_POSTS_TR.map((p) => p.dateModified ?? p.date))
 const latestFR = maxDate(...BLOG_POSTS_FR.map((p) => p.dateModified ?? p.date))
@@ -203,7 +203,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'pisa-2025-turkiye-sonuclari-kacinci-sirada',
   ])
 
-  const blogPages: MetadataRoute.Sitemap = BLOG_POSTS.filter((post) => !REDIRECTED_EN_SLUGS.has(post.slug)).map((post) => {
+  const blogPages: MetadataRoute.Sitemap = LIVE_BLOG_POSTS.map((post) => {
     const s = post.slug
     return {
       url: `${BASE}/blog/${s}`,

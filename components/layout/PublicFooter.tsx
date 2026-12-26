@@ -53,7 +53,11 @@ export default function PublicFooter({ locale }: { locale?: string }) {
               <ul className="space-y-2.5">
                 <li><Link href="/subjects" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">All Subjects</Link></li>
                 <li><Link href="/11-plus" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">11+ Prep</Link></li>
+                <li><Link href="/11-plus-assessment" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">11+ Practice Assessment</Link></li>
+                <li><Link href="/verbal-reasoning-test" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Verbal Reasoning Test</Link></li>
+                <li><Link href="/non-verbal-reasoning-test" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Non-Verbal Reasoning Test</Link></li>
                 <li><Link href="/personality-assessment" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Personality Assessment</Link></li>
+                <li><Link href="/character-strengths-survey" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Character Strengths Survey</Link></li>
                 <li><Link href="/grammar-schools" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Grammar Schools</Link></li>
                 <li><Link href="/demo" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Try a Sample</Link></li>
                 <li><Link href="/sample-report" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Sample Report</Link></li>

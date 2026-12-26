@@ -1,4 +1,4 @@
-import { BLOG_POSTS } from '@/app/blog/posts'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 import { BLOG_POSTS_ES } from '@/app/blog/posts-es'
 import { BLOG_POSTS_TR } from '@/app/blog/posts-tr'
 import { BLOG_POSTS_FR } from '@/app/blog/posts-fr'
@@ -10,17 +10,8 @@ const BASE = 'https://eduentry.com'
 
 export type BlogLocale = 'es' | 'tr' | 'fr' | 'ar' | 'ru' | 'zh'
 
-// English posts that next.config.ts redirects elsewhere: keep them out of the sitemap and hreflang
-export const REDIRECTED_EN_SLUGS = new Set([
-  'australia-oc-test-guide',
-  'business-work-experience-high-school-uk',
-  'business-work-experience-year-12',
-  'early-internship-child-development-career',
-  'oecd-teenage-part-time-work-benefits',
-  'oecd-teenage-work-experience-career-outcomes',
-])
 
-const enPosts = new Map(BLOG_POSTS.filter((p) => !REDIRECTED_EN_SLUGS.has(p.slug)).map((p) => [p.slug, p]))
+const enPosts = new Map(LIVE_BLOG_POSTS.map((p) => [p.slug, p]))
 
 const LOCALE_POSTS: Record<BlogLocale, { slug: string; contentSlug?: string }[]> = {
   es: BLOG_POSTS_ES,

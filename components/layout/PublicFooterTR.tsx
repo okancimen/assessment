@@ -41,6 +41,7 @@ export default function PublicFooterTR() {
               <ul className="space-y-2.5">
                 <li><Link href="https://eduentry.ai/tr" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Staj Değerlendirmesi</Link></li>
                 <li><Link href="/internship/apply" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Hemen başvur</Link></li>
+                <li><Link href="/tr/staj" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Staj Rehberi</Link></li>
                 <li><Link href="/tr/blog" className="text-xs text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Blog</Link></li>
               </ul>
             </div>

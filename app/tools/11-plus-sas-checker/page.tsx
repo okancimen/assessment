@@ -30,8 +30,7 @@ const BREADCRUMB_SCHEMA = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://eduentry.com' },
-    { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://eduentry.com/tools' },
-    { '@type': 'ListItem', position: 3, name: '11+ SAS Checker', item: URL },
+    { '@type': 'ListItem', position: 2, name: '11+ SAS Checker', item: URL },
   ],
 }
 
@@ -161,8 +160,6 @@ export default function ElevenPlusSasCheckerPage() {
         {/* Breadcrumb */}
         <nav className="text-sm text-[#6e6e73] mb-8">
           <Link href="/" className="hover:text-[#1d1d1f]">Home</Link>
-          <span className="mx-2">›</span>
-          <Link href="/tools" className="hover:text-[#1d1d1f]">Tools</Link>
           <span className="mx-2">›</span>
           <span className="text-[#1d1d1f]">11+ SAS Checker</span>
         </nav>

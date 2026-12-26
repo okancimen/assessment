@@ -62,7 +62,7 @@ const SERVICE_LINKS = [
   },
   {
     tags: ['CogAT', 'Gifted Testing', 'Gifted Programs', 'US Education', 'MAP Growth'],
-    href: '/tools/cogat-score-lookup',
+    href: '/us/cogat-score-lookup',
     title: 'CogAT Score Percentile Lookup',
     desc: "Enter your child's Composite SAS to see the national percentile band and whether it meets gifted-programme thresholds. Based on CogAT age norms.",
   },

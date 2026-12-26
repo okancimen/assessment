@@ -456,7 +456,7 @@ export default function WorkExperiencePage() {
               {
                 title: 'OECD Research: The Hidden Power of Teenage Work Experience on Career Outcomes',
                 desc: 'What the OECD found about early experience of work and adult job outcomes, and what the research does not say.',
-                href: 'https://eduentry.com/blog/oecd-teenage-work-experience-career-outcomes',
+                href: 'https://eduentry.ai/insights/oecd-teenage-work-experience-career-outcomes',
                 tag: 'Research',
                 color: '#A78BFA',
               },

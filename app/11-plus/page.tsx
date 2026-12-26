@@ -399,7 +399,7 @@ export default function ElevenPlusPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-2">What score does your child need?</h2>
           <p className="text-gray-500 mb-6">
             Grammar schools typically require scores in the top 10–25% nationally. On the Eduentry scale
-            (see our <Link href="/11-plus-sas-scores" className="text-indigo-600 hover:underline font-medium">SAS scores explained</Link> guide):
+            (see our <Link href="/11-plus/sas-scores" className="text-indigo-600 hover:underline font-medium">SAS scores explained</Link> guide):
           </p>
           <div className="rounded-xl border border-gray-100 overflow-hidden">
             <table className="w-full text-sm">
@@ -499,6 +499,29 @@ export default function ElevenPlusPage() {
                 <div className="text-sm text-gray-500">{desc}</div>
               </Link>
             ))}
+          </div>
+        </section>
+
+        {/* Practice tests */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">Free 11+ practice tests</h2>
+          <p className="text-gray-500 mb-5">Questions get harder or easier as your child answers.</p>
+          <div className="grid sm:grid-cols-3 gap-4">
+            <Link href="/11-plus-assessment" className="border border-indigo-100 rounded-2xl p-5 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold mb-1 text-indigo-600">Free test</div>
+              <div className="font-bold text-gray-900 mb-1">11+ practice assessment</div>
+              <div className="text-sm text-gray-500">Verbal reasoning, non-verbal reasoning, English and Maths</div>
+            </Link>
+            <Link href="/verbal-reasoning-test" className="border border-indigo-100 rounded-2xl p-5 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold mb-1 text-indigo-600">Free test</div>
+              <div className="font-bold text-gray-900 mb-1">Verbal reasoning test</div>
+              <div className="text-sm text-gray-500">Analogies, codes, sequences and logic</div>
+            </Link>
+            <Link href="/non-verbal-reasoning-test" className="border border-indigo-100 rounded-2xl p-5 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold mb-1 text-indigo-600">Free test</div>
+              <div className="font-bold text-gray-900 mb-1">Non-verbal reasoning test</div>
+              <div className="text-sm text-gray-500">Patterns, matrices, sequences and rotation</div>
+            </Link>
           </div>
         </section>
 

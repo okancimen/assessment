@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import PublicNav from '@/components/layout/PublicNav'
 import PublicFooter from '@/components/layout/PublicFooter'
-import { BLOG_POSTS } from './posts'
+import { LIVE_BLOG_POSTS } from './posts'
 import BlogPostCard from './BlogPostCard'
 
 const BASE_URL = 'https://eduentry.com'
@@ -45,7 +45,7 @@ export default function BlogIndexPage() {
     ],
   }
 
-  const sortedPosts = [...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date))
+  const sortedPosts = [...LIVE_BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date))
 
   const itemList = {
     '@context': 'https://schema.org',
@@ -109,7 +109,7 @@ export default function BlogIndexPage() {
               'gifted-program-testing-guide',
               'high-school-internship-benefits-university',
             ].map((slug) => {
-              const post = BLOG_POSTS.find((p) => p.slug === slug)
+              const post = LIVE_BLOG_POSTS.find((p) => p.slug === slug)
               if (!post) return null
               return (
                 <Link

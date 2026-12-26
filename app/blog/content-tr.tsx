@@ -3698,6 +3698,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid sm:grid-cols-2 gap-4">
           {[
             { href: '/tr/blog/lise-staji-nasil-bulunur', tag: 'Rehber', title: 'Lise Stajı Nasıl Bulunur? Türkiye ve Yurt Dışı İçin Tam Rehber' },
+            { href: '/tr/staj', tag: 'Rehber', title: 'Staj Rehberi 2026: Başvuru, Defter ve Sigorta' },
             { href: '/tr/blog/staj-icin-cv-nasil-yazilir', tag: 'Rehber', title: 'Staj İçin CV Nasıl Yazılır: Lise Öğrencisi Adım Adım Rehberi' },
             { href: '/tr/blog/staj-mulakati-hazirlik-rehberi', tag: 'Rehber', title: 'Staj Mülakatına Nasıl Hazırlanılır: Tam Rehber' },
             { href: '/tr/blog/uluslararasi-staj-programlari', tag: 'Rehber', title: 'Uluslararası Staj Programları 2026: Erasmus+, AIESEC ve IAESTE' },
@@ -4155,6 +4156,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid sm:grid-cols-2 gap-4">
           {[
             { href: '/tr/blog/lise-staji-nasil-bulunur', tag: 'Rehber', title: 'Lise Stajı Nasıl Bulunur? Türkiye ve Yurt Dışı İçin Tam Rehber' },
+            { href: '/tr/staj', tag: 'Rehber', title: 'Staj Rehberi 2026: Başvuru, Defter ve Sigorta' },
             { href: '/tr/blog/staj-icin-cv-nasil-yazilir', tag: 'Rehber', title: 'Staj İçin CV Nasıl Yazılır: Lise Öğrencisi Adım Adım Rehberi' },
             { href: '/tr/blog/staj-defteri-nasil-doldurulur', tag: 'Rehber', title: 'Staj Defteri Nedir, Nereden Alınır, Kim İmzalar? Tam Rehber' },
             { href: '/tr/blog/staj-mulakati-hazirlik-rehberi', tag: 'Rehber', title: 'Staj Mülakatına Nasıl Hazırlanılır: Tam Rehber' },

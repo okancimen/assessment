@@ -7,7 +7,7 @@ import {
 } from '@/lib/personality-questions'
 import { generatePersonalitySummary } from '@/lib/claude/personality-summary'
 import { GRAMMAR_AREAS } from '@/app/grammar-schools/data'
-import { BLOG_POSTS } from '@/app/blog/posts'
+import { LIVE_BLOG_POSTS } from '@/app/blog/posts'
 import { BLOG_POSTS_ES } from '@/app/blog/posts-es'
 import { BLOG_POSTS_TR } from '@/app/blog/posts-tr'
 import { BLOG_POSTS_FR } from '@/app/blog/posts-fr'
@@ -15,8 +15,8 @@ import { BLOG_POSTS_AR } from '@/app/blog/posts-ar'
 import { BLOG_POSTS_RU } from '@/app/blog/posts-ru'
 import { BLOG_POSTS_ZH } from '@/app/blog/posts-zh'
 
-const LOCALE_POSTS: Record<string, typeof BLOG_POSTS> = {
-  en: BLOG_POSTS,
+const LOCALE_POSTS: Record<string, typeof LIVE_BLOG_POSTS> = {
+  en: LIVE_BLOG_POSTS,
   es: BLOG_POSTS_ES,
   tr: BLOG_POSTS_TR,
   fr: BLOG_POSTS_FR,

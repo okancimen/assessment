@@ -107,7 +107,7 @@ export const UAE_CONTENT: Record<string, React.ReactNode> = {
           The SAS scale has a mean of 100 and a standard deviation of 15 — the same scale
           used by IQ tests and most professional cognitive assessments. Scores from different tests still compare children with different groups, so they are not interchangeable. For a full breakdown
           of how the scale maps to percentiles, see our{' '}
-          <Link href="/11-plus-sas-scores" className="text-indigo-600 hover:underline font-medium">SAS scores explained</Link> guide.
+          <Link href="/11-plus/sas-scores" className="text-indigo-600 hover:underline font-medium">SAS scores explained</Link> guide.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100 mb-6">
           <table className="w-full text-sm">

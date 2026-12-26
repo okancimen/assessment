@@ -261,6 +261,8 @@ export default async function PersonalityAssessmentPage({
           <p className="mt-3 text-sm text-[#6e6e73]">
             Not sure yet?{' '}
             <Link href="/sample-report/personality" className="text-[#4F46E5] hover:underline font-medium">See a sample report</Link>
+            {' '}or read{' '}
+            <Link href="/character-strengths-survey" className="text-[#4F46E5] hover:underline font-medium">how the survey works</Link>
           </p>
           <p className="mt-1 text-sm text-[#6e6e73]">
             Already have an account?{' '}

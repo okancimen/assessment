@@ -186,7 +186,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       heading: 'İş dünyasına hazırlığını kanıtlamaya hazır mısın?',
       body: '14 yaş üstü öğrenciler için ücretsiz 34 soruluk uyarlanabilir değerlendirme. Kişiselleştirilmiş hazırlık raporu al — ve her başvuruda somut bir şey sun.',
       label: 'Ücretsiz başvur — İş Dünyası alanı',
-      href: '/business',
+      href: 'https://eduentry.ai/tr/is-dunyasi',
     },
   },
   {
@@ -228,7 +228,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       heading: 'Teknoloji stajı için başvurmaya hazır mısın?',
       body: 'Ücretsiz 34 soruluk uyarlanabilir değerlendirme. Teknoloji hazırlık raporu al ve her başvuruda somut bir şey sun.',
       label: 'Ücretsiz başvur — Teknoloji alanı',
-      href: '/tech',
+      href: 'https://eduentry.ai/tr/teknoloji',
     },
   },
   {
@@ -306,7 +306,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       heading: 'Teknoloji alanında staja hazır mısın?',
       body: 'Siber güvenlik dahil tüm teknoloji rollerini kapsayan ücretsiz uyarlanabilir değerlendirme. Kişiselleştirilmiş hazırlık raporu al ve her başvuruda somut bir şey sun.',
       label: 'Ücretsiz başvur — Teknoloji alanı',
-      href: '/tech',
+      href: 'https://eduentry.ai/tr/teknoloji',
     },
   },
   {
@@ -1989,7 +1989,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       heading: 'Dijital pazarlama iş deneyimine hazır mısın?',
       body: '14 yaş üstü öğrenciler için ücretsiz 34 soruluk uyarlanabilir değerlendirme. Dijital Pazarlama hazırlık raporunu al ve her başvuruda referans gösterebileceğin somut bir belgeye sahip ol.',
       label: 'Ücretsiz başvur — Dijital Pazarlama',
-      href: '/digital-marketing',
+      href: 'https://eduentry.ai/tr/dijital-pazarlama',
     },
   },
   {
@@ -2026,7 +2026,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       heading: 'İş dünyasına hazırlığını kanıtlamaya hazır mısın?',
       body: '14 yaş üstü öğrenciler için ücretsiz 34 soruluk uyarlanabilir değerlendirme. Kişiselleştirilmiş iş hazırlık raporunu al ve her üniversite başvurusuna somut bir şey ekle.',
       label: 'Ücretsiz başvur — İş Girişimi',
-      href: '/business',
+      href: 'https://eduentry.ai/tr/is-dunyasi',
     },
   },
   {

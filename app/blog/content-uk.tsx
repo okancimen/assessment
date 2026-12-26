@@ -1213,7 +1213,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           levels. Individual school cut-offs change year to year based on the cohort. Always
           check your target school&apos;s published admissions policy directly. For a full explanation
           of how SAS is calculated and what each score means in practice, see our{' '}
-          <Link href="/11-plus-sas-scores" className="text-indigo-600 hover:underline font-medium">interactive SAS scores guide</Link>.
+          <Link href="/11-plus/sas-scores" className="text-indigo-600 hover:underline font-medium">interactive SAS scores guide</Link>.
         </p>
         <div className="overflow-x-auto rounded-xl border border-gray-100">
           <table className="w-full text-sm">
@@ -1564,7 +1564,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           The evidence across developmental science, admissions data, and labour market research converges on a single conclusion: professional experience during secondary school — particularly between 14 and 16 — produces better cognitive development, stronger university applications, and more successful career trajectories than the same experience started later. The benefits are not modest. They are measurable in IQ-adjacent executive function scores, in university acceptance rates for competitive courses, in pre-graduation job offer rates, and in starting salary data.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          The practical question for families is not whether to pursue early professional experience — the research has settled that — but how to ensure that the experience is structured enough to produce genuine development, matched well enough to the student&apos;s aptitude and interests to be engaging, and documented clearly enough to support a compelling university application. A readiness assessment before the placement, combined with a reflective debrief after it, turns a work experience week into a genuinely transformative developmental milestone. For sector-specific guidance, see our guides to <a href="/blog/business-work-experience-high-school-uk" className="text-indigo-600 hover:underline font-medium">business work experience for UK students</a> and <a href="/blog/how-to-get-tech-internship-before-university" className="text-indigo-600 hover:underline font-medium">securing a tech internship before university</a>.
+          The practical question for families is not whether to pursue early professional experience — the research has settled that — but how to ensure that the experience is structured enough to produce genuine development, matched well enough to the student&apos;s aptitude and interests to be engaging, and documented clearly enough to support a compelling university application. A readiness assessment before the placement, combined with a reflective debrief after it, turns a work experience week into a genuinely transformative developmental milestone. For sector-specific guidance, see our guides to <a href="/blog/how-to-get-internship-no-experience-high-school" className="text-indigo-600 hover:underline font-medium">getting a first internship with no experience</a> and <a href="/blog/how-to-get-tech-internship-before-university" className="text-indigo-600 hover:underline font-medium">securing a tech internship before university</a>.
         </p>
       </section>
     </>
@@ -1573,7 +1573,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
   'high-school-internship-benefits-university': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        For most high school students, the word &ldquo;internship&rdquo; conjures images of coffee runs and photocopying. The reality, backed by a growing body of research, is considerably more significant. A structured work experience at 14 to 18 years of age produces measurable changes in personality, professional readiness, and — critically — university acceptance outcomes. This article examines the evidence across each of those dimensions, drawing on longitudinal studies, employer surveys, and university admissions data. For the full developmental neuroscience case for starting early, see our companion article on <a href="/blog/early-internship-child-development-career" className="text-indigo-600 hover:underline font-medium">why early internships matter for child development</a>.
+        For most high school students, the word &ldquo;internship&rdquo; conjures images of coffee runs and photocopying. The reality, backed by a growing body of research, is considerably more significant. A structured work experience at 14 to 18 years of age produces measurable changes in personality, professional readiness, and — critically — university acceptance outcomes. This article examines the evidence across each of those dimensions, drawing on longitudinal studies, employer surveys, and university admissions data.
       </p>
 
       <section>
@@ -1710,7 +1710,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           {[
             { href: '/blog/how-to-differentiate-yourself-at-15', tag: 'Guide', title: 'How to Stand Out in UCAS Applications' },
             { href: '/blog/how-to-get-tech-internship-before-university', tag: 'Guide', title: 'How to Get a Tech Internship Before University' },
-            { href: '/blog/business-work-experience-high-school-uk', tag: 'Guide', title: 'Business Work Experience for High School UK' },
+            { href: '/blog/how-to-help-child-get-work-experience', tag: 'Guide', title: 'How to Help Your Child Get Work Experience' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
@@ -1725,7 +1725,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
   'business-work-experience-high-school-uk': (
     <>
       <p className="text-lg text-gray-600 leading-relaxed">
-        The Confederation of British Industry surveys UK employers every year on what they look for when hiring. The answer has been consistent for a decade: work experience is the most important hiring factor, cited by 68% of employers — ahead of degree classification, university brand, and even A-level grades. For business roles specifically, the premium on prior commercial exposure is even higher. Yet fewer than one in three UK secondary school students complete a structured business work experience placement before their UCAS application closes. That gap is an opportunity — but only for students who close it first. The research on <a href="/blog/early-internship-child-development-career" className="text-indigo-600 hover:underline font-medium">why starting early matters developmentally</a> makes the case in detail — students who begin before 16 compound advantages that those starting at 17 or 18 cannot fully replicate.
+        The Confederation of British Industry surveys UK employers every year on what they look for when hiring. The answer has been consistent for a decade: work experience is the most important hiring factor, cited by 68% of employers — ahead of degree classification, university brand, and even A-level grades. For business roles specifically, the premium on prior commercial exposure is even higher. Yet fewer than one in three UK secondary school students complete a structured business work experience placement before their UCAS application closes. That gap is an opportunity — but only for students who close it first. The research on <a href="/blog/high-school-internship-benefits-university" className="text-indigo-600 hover:underline font-medium">why starting early matters</a> makes the case in detail — students who begin before 16 compound advantages that those starting at 17 or 18 cannot fully replicate.
       </p>
       <p className="text-gray-700 leading-relaxed">
         This guide covers everything you need to know about business work experience as a secondary school student in the UK: what it actually involves, the different types of placement available, how to find and secure one, how to perform well once you are there, and how a verified assessment score strengthens every application you make.
@@ -1965,7 +1965,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           {[
             { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internship Benefits for University' },
             { href: '/blog/how-to-get-internship-no-experience-high-school', tag: 'Guide', title: 'How to Get an Internship with No Experience' },
-            { href: '/blog/business-work-experience-high-school-uk', tag: 'Guide', title: 'Business Work Experience for High School UK' },
+            { href: '/blog/how-to-help-child-get-work-experience', tag: 'Guide', title: 'How to Help Your Child Get Work Experience' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
@@ -2177,7 +2177,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {[
             { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internship Benefits for University' },
-            { href: '/blog/business-work-experience-high-school-uk', tag: 'Guide', title: 'Business Work Experience for High School UK' },
+            { href: '/blog/how-to-find-internship-as-student', tag: 'Guide', title: 'How to Find an Internship as a Student' },
             { href: '/blog/how-to-help-child-get-work-experience', tag: 'Guide', title: 'How to Help Your Child Get Work Experience at 15' },
             { href: '/blog/digital-marketing-work-experience-student-reviews', tag: 'Guide', title: 'Digital Marketing Work Experience: Student Reviews' },
           ].map((link) => (
@@ -2804,7 +2804,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Continue Reading</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {[
-            { href: '/blog/business-work-experience-high-school-uk', tag: 'Guide', title: 'Business Work Experience for High School UK' },
+            { href: '/blog/how-to-get-internship-no-experience-high-school', tag: 'Guide', title: 'How to Get an Internship with No Experience' },
             { href: '/blog/how-to-find-internship-as-student', tag: 'Guide', title: 'How to Find an Internship as a Student' },
             { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internship Benefits for University' },
           ].map((link) => (
@@ -3002,7 +3002,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {[
             { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internship Benefits for University' },
-            { href: '/blog/business-work-experience-high-school-uk', tag: 'Guide', title: 'Business Work Experience for High School UK' },
+            { href: '/blog/how-to-find-internship-as-student', tag: 'Guide', title: 'How to Find an Internship as a Student' },
             { href: '/blog/how-to-start-business-at-16', tag: 'Guide', title: 'How to Start Business Life at 16' },
             { href: '/blog/digital-marketing-work-experience-student-reviews', tag: 'Guide', title: 'Digital Marketing Work Experience: Student Reviews' },
           ].map((link) => (
@@ -3214,7 +3214,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           {[
             { href: '/blog/pisa-2025-work-experience-student-readiness', tag: 'Analysis', title: 'PISA 2025 and Work Experience: What the Data Says About Future-Ready Students' },
             { href: '/blog/what-is-a-standardised-score', tag: 'Guide', title: 'What Is a Standardised Score? A Parent\'s Guide to Educational Assessment' },
-            { href: '/blog/early-internship-child-development-career', tag: 'Research', title: 'Why Early Internships Matter: Child Development and Career Outcomes' },
+            { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internship Benefits for University' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
@@ -4578,10 +4578,10 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {[
-            { href: '/blog/early-internship-child-development-career', tag: 'Research', title: 'Why Internships at Early Ages Matter: Development & Career Benefits' },
+            { href: '/blog/how-to-get-internship-no-experience-high-school', tag: 'Guide', title: 'How to Get an Internship with No Experience' },
             { href: '/blog/high-school-internship-benefits-university', tag: 'Guide', title: 'High School Internship Benefits for University Admissions' },
             { href: '/blog/how-to-get-tech-internship-before-university', tag: 'Guide', title: 'How to Get a Tech Internship Before University' },
-            { href: '/blog/oecd-teenage-part-time-work-benefits', tag: 'Research', title: 'Part-Time Jobs for Teenagers: OECD-Backed Benefits and How to Maximise Them' },
+            { href: '/blog/how-to-find-internship-as-student', tag: 'Guide', title: 'How to Find an Internship as a Student' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
@@ -4662,8 +4662,8 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {[
-            { href: '/blog/oecd-teenage-work-experience-career-outcomes', tag: 'Research', title: 'OECD: Teenage Work Experience Boosts Career Outcomes by 5–10%' },
-            { href: '/blog/early-internship-child-development-career', tag: 'Guide', title: 'Internships at Early Age: Child Development and Career Benefits' },
+            { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internship Benefits for University' },
+            { href: '/blog/how-to-get-tech-internship-before-university', tag: 'Guide', title: 'How to Get a Tech Internship Before University' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="border border-gray-100 rounded-xl p-5 hover:border-indigo-100 transition-colors">
               <div className="text-xs font-semibold text-indigo-600 mb-2">{link.tag}</div>
@@ -5189,7 +5189,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {[
-            { href: '/blog/oecd-teenage-work-experience-career-outcomes', tag: 'Research', title: 'OECD Research: Teenage Work Experience and Career Outcomes' },
+            { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internship Benefits for University' },
             { href: '/blog/pisa-2025-work-experience-student-readiness', tag: 'Guide', title: 'PISA 2025: Why Work Experience Is the Missing Answer' },
             { href: '/blog/65-jobs-ai-cannot-automate', tag: 'Guide', title: '65 Jobs AI Cannot Automate' },
           ].map((link) => (
@@ -5288,7 +5288,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {[
-            { href: '/blog/early-internship-child-development-career', tag: 'Research', title: 'Why Internships at Early Ages Matter for Child Development' },
+            { href: '/blog/how-to-help-child-get-work-experience', tag: 'Guide', title: 'How to Help Your Child Get Work Experience' },
             { href: '/blog/high-school-internship-benefits-university', tag: 'Research', title: 'High School Internships and University Admissions: The Evidence' },
             { href: '/blog/gifted-program-testing-guide', tag: 'Guide', title: 'Gifted Program Testing Guide: CAT4, CogAT and What the Scores Mean' },
             { href: '/blog/grammar-school-entry-requirements-2026', tag: 'Guide', title: 'Grammar School Entry Requirements 2026' },
@@ -5654,7 +5654,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="text-xl font-bold text-gray-900 mb-4">Related Guides</h2>
         <div className="grid sm:grid-cols-2 gap-4">
           {[
-            { href: '/blog/early-internship-child-development-career', tag: 'Research', title: 'Why Internships at Early Ages Matter: Child Development and Career Advantage' },
+            { href: '/blog/how-to-get-internship-no-experience-high-school', tag: 'Guide', title: 'How to Get an Internship with No Experience' },
             { href: '/blog/gifted-program-testing-guide', tag: 'Guide', title: 'Gifted Program Testing Guide: CAT4, CogAT and What the Scores Mean' },
             { href: '/blog/how-does-your-child-compare-globally', tag: 'Benchmarks', title: 'Where Does Your Child Stand Globally? International Academic Comparison' },
             { href: '/blog/high-school-internship-benefits-university', tag: 'University', title: 'High School Internships: Character, Preparation and University Admissions' },
@@ -6040,7 +6040,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             Our complete guide to standardised scores
           </Link>{' '}
           explains the SAS scale and percentile equivalents. For 11+ SAS specifically — what the number means, how it is calculated, and what score each area requires — see our{' '}
-          <Link href="/11-plus-sas-scores" className="text-indigo-600 hover:underline font-medium">interactive SAS scores guide</Link>.
+          <Link href="/11-plus/sas-scores" className="text-indigo-600 hover:underline font-medium">interactive SAS scores guide</Link>.
         </p>
       </section>
 
@@ -6812,7 +6812,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
           This document, stored somewhere accessible, becomes the raw material for every application, interview, and personal statement your child writes between 15 and 18. The specific detail it contains — the name of a project, a professional who made an observation, a decision your child watched being made — is the kind of evidence that makes a personal statement read as genuinely engaged. Without documentation, even excellent placements blur into vague recollections within six months.
         </p>
         <p className="text-gray-700 leading-relaxed">
-          For a student-facing version of this advice, see our guides to <Link href="/blog/business-work-experience-high-school-uk" className="text-indigo-600 hover:underline font-medium">business work experience for UK high school students</Link> and <Link href="/blog/how-to-get-tech-internship-before-university" className="text-indigo-600 hover:underline font-medium">tech work experience in Year 12</Link>.
+          For a student-facing version of this advice, see our guides to <Link href="/blog/how-to-get-internship-no-experience-high-school" className="text-indigo-600 hover:underline font-medium">getting a first internship with no experience</Link> and <Link href="/blog/how-to-get-tech-internship-before-university" className="text-indigo-600 hover:underline font-medium">tech work experience in Year 12</Link>.
         </p>
       </section>
     </>
