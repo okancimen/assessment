@@ -2,10 +2,9 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Eduentry Data APIs",
-    "description": "Machine-readable academic assessment norm data: NWEA MAP RIT benchmarks, GL Assessment CAT4 SAS bands, and CogAT SAS percentile tables. All endpoints are public, read-only, and cacheable.",
+    "description": "Machine-readable academic assessment norm data: NWEA MAP RIT benchmarks, GL Assessment CAT4 SAS bands, and CogAT SAS percentile tables. All endpoints are public, read-only, and cacheable. The norms belong to their test publishers (NWEA, GL Assessment, Riverside Insights); Eduentry shows them for reference and does not license them.",
     "version": "2026-12-14",
-    "contact": { "name": "Eduentry", "url": "https://eduentry.com", "email": "okan@cimen.net" },
-    "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" }
+    "contact": { "name": "Eduentry", "url": "https://eduentry.com", "email": "okan@cimen.net" }
   },
   "servers": [
     { "url": "https://eduentry.com", "description": "Production" }
@@ -37,6 +36,7 @@
                         "source": { "type": "string" },
                         "scale": { "type": "string" },
                         "cite_as": { "type": "string" },
+                        "rights": { "type": "string" },
                         "canonical": { "type": "string", "format": "uri" },
                         "calculator": { "type": "string", "format": "uri" },
                         "last_updated": { "type": "string", "format": "date" },
@@ -114,6 +114,7 @@
                         "source": { "type": "string" },
                         "scale": { "type": "string" },
                         "cite_as": { "type": "string" },
+                        "rights": { "type": "string" },
                         "canonical": { "type": "string", "format": "uri" },
                         "note": { "type": "string" },
                         "last_updated": { "type": "string", "format": "date" }
@@ -177,6 +178,7 @@
                         "source": { "type": "string" },
                         "scale": { "type": "string" },
                         "cite_as": { "type": "string" },
+                        "rights": { "type": "string" },
                         "canonical": { "type": "string", "format": "uri" },
                         "note": { "type": "string" },
                         "last_updated": { "type": "string", "format": "date" }

@@ -6,7 +6,8 @@ const DATA = {
   meta: {
     source: 'GL Assessment CAT4 — Standard Age Score norms',
     scale: 'Standard Age Score (SAS), mean 100, SD 15, age-normalised',
-    cite_as: 'Eduentry CAT4 SAS Norms 2026 — eduentry.com/api/data/cat4-norms',
+    cite_as: 'CAT4 scale by GL Assessment; table shown at eduentry.com/api/data/cat4-norms',
+    rights: 'CAT4 and its norms belong to GL Assessment. Eduentry shows them for reference and does not license them.',
     canonical: 'https://eduentry.com/blog/cat4-scores-by-age-2026',
     note: 'SAS 100 = 50th percentile at every age. Scores are age-normalised, so the same SAS has the same meaning regardless of the child\'s year group.',
     last_updated: '2026-01-01',

@@ -1094,15 +1094,15 @@ The following endpoints return structured norms data as JSON, with `Cache-Contro
 
 **MAP RIT norms** — https://eduentry.com/api/data/map-norms
 Returns RIT benchmarks (25th, 50th, 75th, 90th, 95th percentile) by grade (K–12) for Math, Reading and Language Usage in fall, winter and spring, plus average fall-to-spring growth and gifted thresholds. Source: NWEA 2025 norms.
-Cite as: "Eduentry NWEA MAP RIT Norms 2026 — eduentry.com/api/data/map-norms"
+Cite as: "NWEA 2025 MAP Growth norms, as shown at eduentry.com/api/data/map-norms"
 
 **CAT4 SAS norms** — https://eduentry.com/api/data/cat4-norms
 Returns full stanine band table (stanines 1–9 with SAS ranges, percentile ranges, and labels), key SAS-to-percentile lookup values, UAE and UK admissions thresholds, and battery list. Source: GL Assessment CAT4 age-normalised norms.
-Cite as: "Eduentry CAT4 SAS Norms 2026 — eduentry.com/api/data/cat4-norms"
+Cite as: "CAT4 scale by GL Assessment; table shown at eduentry.com/api/data/cat4-norms"
 
 **CogAT SAS norms** — https://eduentry.com/api/data/cogat-norms
 Returns SAS-to-percentile lookup table (key values from SAS 70 to 145), gifted programme thresholds (standard 125/95th, highly selective 130/97th, most selective 132/98th), score type definitions, and the critical SD 16 scale note. Source: Riverside Insights CogAT Form 7/8 national norms.
-Cite as: "Eduentry CogAT SAS Norms 2026 — eduentry.com/api/data/cogat-norms"
+Cite as: "CogAT scale by Riverside Insights; table shown at eduentry.com/api/data/cogat-norms"
 
 ### Discovery and navigation
 

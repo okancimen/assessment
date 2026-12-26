@@ -6,7 +6,8 @@ const DATA = {
   meta: {
     source: 'Riverside Insights CogAT Form 7/8 national norms',
     scale: 'Standard Age Score (SAS), mean 100, SD 16',
-    cite_as: 'Eduentry CogAT SAS Norms 2026 — eduentry.com/api/data/cogat-norms',
+    cite_as: 'CogAT scale by Riverside Insights; table shown at eduentry.com/api/data/cogat-norms',
+    rights: 'CogAT and its norms belong to Riverside Insights. Eduentry shows them for reference and does not license them.',
     canonical: 'https://eduentry.com/blog/cogat-scores-explained',
     calculator: 'https://eduentry.com/us/cogat-score-lookup',
     important_note: 'CogAT uses SD 16 (not SD 15). CogAT SAS 125 ≠ CAT4 SAS 125 or WISC-V 125. Always compare within the same scale.',
