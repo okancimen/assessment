@@ -714,7 +714,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       'Qu\'est-ce qu\'un score standardisé ? L\'échelle de moyenne 100 et d\'écart-type 15 utilisée par les tests 11+ et CAT4, expliquée.',
     tldr: 'Un score standardisé mesure comment votre enfant performe par rapport à d\'autres enfants du même âge, sur une échelle avec une moyenne de 100 et un écart-type de 15. Le CAT4 et le 11+ de GL Assessment utilisent cette échelle, mais les scores de tests différents ne sont pas interchangeables. Un score de 115 correspond au 84e percentile — au-dessus de la moyenne — quel que soit le test utilisé.',
     date: '2026-09-26',
-    dateModified: '2026-09-26',
+    dateModified: '2026-12-27',
     readTime: '7 min de lecture',
     tags: ['academic-testing'],
     faqs: [
@@ -1323,7 +1323,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: 'Tendances 2026 des tests standardisés internationaux : scores SAS, repères PISA/TIMSS, SAT numérique et seuils de percentiles pour les admissions sélectives.',
     tldr: 'À PISA 2025, la moyenne de l\'OCDE est de 463 en mathématiques, 461 en lecture et 482 en sciences. Le Royaume-Uni est au-dessus dans les trois matières (488, 494, 511). Singapour obtient 563 en mathématiques, soit 75 points de plus que le Royaume-Uni ; pour l\'OCDE, environ 20 points correspondent à une année d\'apprentissage.',
     date: '2026-06-16',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '9 min de lecture',
     tags: ['Tests Standardisés', 'Références Internationales', '11+', 'SAT Numérique', 'PISA', 'Écoles Sélectives', 'SAS', 'IB'],
     faqs: [

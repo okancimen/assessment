@@ -97,9 +97,10 @@ def _slug_dates():
             text = (REPO_ROOT / rel_path).read_text(encoding="utf-8")
         except FileNotFoundError:
             continue
-        for m in re.finditer(r"slug:\s*['\"]([^'\"]+)['\"]", text):
+        starts = list(re.finditer(r"\bslug:\s*['\"]([^'\"]+)['\"]", text))
+        for m, following in zip(starts, starts[1:] + [None]):
             slug = m.group(1)
-            snippet = text[m.start(): m.start() + 900]
+            snippet = text[m.start(): following.start() if following else len(text)]
             dm = re.search(r"dateModified:\s*['\"](\d{4}-\d{2}-\d{2})['\"]", snippet)
             d  = re.search(r"\bdate:\s*['\"](\d{4}-\d{2}-\d{2})['\"]", snippet)
             best = dm or d  # prefer dateModified; fall back to date
@@ -219,8 +220,9 @@ def _post_edit_times() -> dict[tuple[str, str], float]:
     texts: dict[str, dict[str, float]] = {}
     for path in sorted((REPO_ROOT / "app/blog").glob("content-*.tsx")):
         name = path.stem.split("-")[1]
-        texts.setdefault(name if name in _LOCALE_POSTS else "", {}).update(
-            _block_times(f"app/blog/{path.name}", r"  ['\"]([a-z0-9][^'\"]*)['\"]:"))
+        found = texts.setdefault(name if name in _LOCALE_POSTS else "", {})
+        for slug, when in _block_times(f"app/blog/{path.name}", r"  ['\"]([a-z0-9][^'\"]*)['\"]:").items():
+            found[slug] = max(found.get(slug, 0), when)  # a slug can be in more than one file
     times: dict[tuple[str, str], float] = {}
     for locale, rel_path in _LOCALE_POSTS.items():
         source = (REPO_ROOT / rel_path).read_text(encoding="utf-8")
@@ -262,7 +264,10 @@ def change_times(urls: list[str]) -> dict[str, float]:
         post = post_key(url)
         if post:
             stated = dates.get(post)
-            times[url] = max(edits.get(post, 0), stated.timestamp() if stated else 0)
+            when = stated.timestamp() if stated else 0
+            if when > time.time():  # dated today, but that day has not started yet in UTC
+                when -= 86400
+            times[url] = max(edits.get(post, 0), when)
             continue
         path = re.sub(r"^https://[^/]+", "", url).strip("/")
         if url.startswith("https://eduentry.ai"):

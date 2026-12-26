@@ -37,25 +37,34 @@ async function getAccessToken(): Promise<string> {
 
 export type IndexingType = 'URL_UPDATED' | 'URL_DELETED'
 
-export async function notifyUrl(url: string, type: IndexingType = 'URL_UPDATED'): Promise<void> {
-  const token = await getAccessToken()
+export async function notifyUrl(url: string, type: IndexingType = 'URL_UPDATED', token?: string): Promise<void> {
   const res = await fetch(ENDPOINT, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token ?? await getAccessToken()}` },
     body: JSON.stringify({ url, type }),
   })
+  if (res.status === 429) throw new QuotaError(`Indexing API 429: ${await res.text()}`)
   if (!res.ok) throw new Error(`Indexing API ${res.status}: ${await res.text()}`)
 }
 
-export interface IndexingResult { url: string; ok: boolean; error?: string }
+/** Google refused the page because the daily quota (200, shared by the whole Google project) is used up. */
+export class QuotaError extends Error {}
 
+export interface IndexingResult { url: string; ok: boolean; error?: string; quota?: boolean }
+
+/** Sends the pages in order. Stops at the first quota refusal: that page and all after it come back with `quota`. */
 export async function notifyUrls(urls: string[], type: IndexingType = 'URL_UPDATED'): Promise<IndexingResult[]> {
+  if (!urls.length) return []
+  const token = await getAccessToken()
   const results: IndexingResult[] = []
-  for (const url of urls) {
+  for (const [i, url] of urls.entries()) {
     try {
-      await notifyUrl(url, type)
+      await notifyUrl(url, type, token)
       results.push({ url, ok: true })
     } catch (err) {
+      if (err instanceof QuotaError) {
+        return [...results, ...urls.slice(i).map((u) => ({ url: u, ok: false, quota: true, error: 'daily quota used up' }))]
+      }
       results.push({ url, ok: false, error: String(err) })
     }
   }

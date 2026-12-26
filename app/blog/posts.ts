@@ -326,7 +326,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'International standardised testing 2026: SAS scores, PISA/TIMSS benchmarks, Digital SAT adaptive testing, and percentile thresholds for selective admissions.',
     tldr: 'In PISA 2025 the OECD average was 463 in maths, 461 in reading and 482 in science. The UK is above average in all three (488, 494, 511). Singapore scored 563 in maths, 75 points ahead of the UK; the OECD treats about 20 points as one year of learning gains, so that gap is worth more than three years.',
     date: '2026-06-16',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '9 min read',
     tags: ['Standardised Testing', 'International Benchmarks', '11+', 'Digital SAT', 'PISA', 'Grammar Schools', 'Percentile', 'SAS', 'CAT4', 'IB'],
     faqs: [
@@ -455,7 +455,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Score of 100 = average. 115 = 84th percentile. 130 = 98th percentile (grammar school range). Understand your child\'s standardised score exactly — what it means, what\'s strong, and how the 11+ and CAT4 use the same scale.',
     tldr: 'A standardised score of 100 is exactly average for age; 115 is the 84th percentile; 130 is the 98th percentile. For 11+ grammar school entry, most areas outside London require a Standardised Age Score (SAS) of 111–118; Barnet and Sutton selective schools require 121–132.',
     date: '2026-06-17',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '6 min read',
     tags: ['Standardised Testing', 'Scores', 'Percentile', 'Parent Guide'],
     faqs: [
@@ -1054,7 +1054,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     tldr: 'Effective preparation for US gifted tests (CogAT, OLSAT) focuses on abstract reasoning rather than content memorisation, since these tests measure cognitive ability not learned knowledge. The most trainable components are matrix reasoning, spatial reasoning, and non-verbal pattern recognition — all of which respond to structured practice.',
 
     date: '2026-06-17',
-    dateModified: '2026-11-18',
+    dateModified: '2026-12-27',
     readTime: '8 min read',
     tags: ['Gifted Testing', 'CogAT', 'NNAT', 'US Education', 'Preparation'],
     faqs: [
@@ -1099,7 +1099,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'CogAT percentiles by SAS: 100 is average, 121 is the 90th percentile and 132 is the 98th. See the full chart and the cut-offs gifted programs use.',
     tldr: 'The CogAT (Cognitive Abilities Test) reports a Standard Age Score (SAS) with a mean of 100 and a standard deviation of 16. A SAS of 116 places a child at approximately the 84th percentile; 132 is the 98th percentile. Most gifted programs require the 90th percentile or above, which corresponds to a CogAT SAS of approximately 121. The test has three batteries — Verbal, Quantitative, and Nonverbal — and a child\'s composite profile matters as much as the overall score.',
     date: '2026-10-17',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-27',
     readTime: '10 min read',
     tags: ['CogAT', 'NWEA MAP', 'Gifted Testing', 'US Education', 'Gifted Programs', 'SAS Score', 'Cognitive Abilities Test'],
     faqs: [
@@ -1293,7 +1293,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'CogAT measures reasoning ability (mean 100, SD 16); MAP measures curriculum mastery (RIT scale). How they\'re used together in gifted identification, what to do when scores diverge, and when to use each one.',
     tldr: 'The CogAT measures how your child reasons — the efficiency of their cognitive processing. MAP Growth and state achievement tests measure what your child has learned — curriculum mastery. Both matter for gifted identification, but they catch different things: a child with a high CogAT and modest MAP scores may be an underachiever with strong potential; a child with high MAP and modest CogAT may be a diligent learner who has maximised their curriculum exposure. Most gifted programmes require strong scores on both.',
     date: '2026-11-09',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-27',
     readTime: '8 min read',
     tags: ['CogAT', 'NWEA MAP', 'Achievement Testing', 'Gifted Programs', 'US Education'],
     faqs: [
@@ -2263,7 +2263,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     tldr: 'In PISA 2025 the OECD average in maths was 463. The UK scored 488: above the OECD average, but 75 points below Singapore (563) and 37 below Japan (525). The OECD treats about 20 PISA points as one year of learning gains.',
 
     date: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '10 min read',
     tags: ['International Benchmarks', 'PISA', 'Parent Guide', 'Standardised Testing', 'Assessment', 'Gifted Programs', 'Child Development'],
     faqs: [
@@ -3482,7 +3482,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'CogAT vs NWEA MAP for gifted identification: what each test measures, when districts use one or both, how scores compare, what to do when results conflict, and which programmes require which.',
     tldr: 'CogAT measures cognitive reasoning ability — how your child thinks. NWEA MAP measures academic achievement — what they have learned. Most gifted programmes use MAP for initial screening (typically 90th–95th percentile) and then require CogAT or WISC-V to confirm underlying cognitive ability. A high MAP score without a strong CogAT may reflect academic effort rather than giftedness; a high CogAT without high MAP may signal an underachieving gifted student.',
     date: '2026-10-26',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-27',
     readTime: '10 min read',
     tags: ['CogAT', 'NWEA MAP', 'Gifted Testing', 'US Education', 'Gifted Programs', 'RIT Scores', 'Assessment'],
     faqs: [

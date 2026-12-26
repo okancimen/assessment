@@ -212,7 +212,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'En PISA 2025, la media de la OCDE en matemáticas es 463. España obtiene 457 puntos, 6 por debajo de la media y 106 por debajo de Singapur (563). La OCDE considera que unos 20 puntos equivalen a un año de aprendizaje.',
 
     date: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '10 min de lectura',
     tags: ['Benchmarks internacionales', 'PISA', 'Guía para padres', 'Pruebas estandarizadas', 'Desarrollo infantil'],
     faqs: [
@@ -582,7 +582,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Puntuación 115 = percentil 84 | 130 = percentil 98. La escala estándar (media 100, DT 15) usada en 11+ y CAT4 — entiende el resultado de tu hijo en 5 minutos. Calculadora incluida.',
     tldr: 'Una puntuación estandarizada muestra el rendimiento de tu hijo en comparación con niños de su misma edad, en una escala con media 100 y desviación típica 15. Una puntuación de 115 equivale al percentil 84; una de 130 equivale al percentil 98. Los colegios selectivos y programas de superdotados usan esta escala — no los porcentajes de respuestas correctas — para tomar decisiones de admisión.',
     date: '2026-09-26',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-27',
     readTime: '7 min de lectura',
     tags: ['academic-testing'],
   },
@@ -1118,7 +1118,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Tendencias de los exámenes estandarizados internacionales en 2026: puntuaciones SAS, PISA/TIMSS, el SAT digital y los percentiles para admisiones selectivas.',
     tldr: 'En PISA 2025, la media de la OCDE es 463 en matemáticas, 461 en lectura y 482 en ciencias. El Reino Unido está por encima en las tres materias (488, 494, 511). Singapur obtiene 563 en matemáticas, 75 puntos más que el Reino Unido; la OCDE considera que unos 20 puntos equivalen a un año de aprendizaje.',
     date: '2026-06-16',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '9 min de lectura',
     tags: ['Pruebas Estandarizadas', 'Referencias Internacionales', '11+', 'SAT Digital', 'PISA', 'Colegios Selectivos', 'SAS', 'IB'],
     faqs: [
@@ -1487,7 +1487,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     shortTitle: 'CogAT vs. NWEA MAP para Superdotados: Diferencias Clave',
     description: 'CogAT vs NWEA MAP para identificación de superdotados: qué mide cada prueba, por qué los distritos usan ambas, correspondencia de puntuaciones y qué hacer cuando los resultados son contradictorios.',
     tldr: 'CogAT mide la capacidad de razonamiento cognitivo — cómo piensa tu hijo. NWEA MAP mide el rendimiento académico — qué ha aprendido. La mayoría de programas de superdotados usan MAP para el cribado inicial (percentil 90–95) y CogAT o WISC-V para confirmar la capacidad cognitiva subyacente. MAP alto con CogAT bajo suele reflejar esfuerzo académico intensivo; CogAT alto con MAP bajo puede indicar un superdotado de bajo rendimiento.',
-    date: '2026-10-26',
+    date: '2026-10-26', dateModified: '2026-12-27',
     readTime: '10 min de lectura',
     tags: ['CogAT', 'NWEA MAP', 'Test para Superdotados', 'Educación EE.UU.', 'Programas para Superdotados', 'Puntuaciones RIT', 'Evaluación'],
     faqs: [

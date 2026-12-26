@@ -413,7 +413,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     tldr: 'PISA 2025 matematikte OECD ortalaması 463, Türkiye 462 puan. Singapur (563) ile Türkiye arasında yaklaşık 100 puan var; OECD yaklaşık 20 puanı bir yıllık öğrenme kazanımına denk sayıyor. Ülke ortalaması çocuğunuzun düzeyini göstermez; bunun için bireysel ve standart bir değerlendirme gerekir.',
 
     date: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '10 dk okuma',
     tags: ['Uluslararası Kıyaslama', 'PISA', 'Ebeveyn Rehberi', 'Standartlaştırılmış Test', 'Çocuk Gelişimi'],
     faqs: [
@@ -1506,7 +1506,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: '2026 uluslararası sınav trendleri: SAS puanları, PISA/TIMSS kıyasları, adaptif Dijital SAT ve seçici okul kabulünde takip edilecek yüzdelik eşikler.',
     tldr: 'PISA 2025\'te OECD ortalaması matematikte 463, okumada 461, fende 482. Birleşik Krallık üç alanda da ortalamanın üzerinde (488, 494, 511). Singapur üç alanda da Birleşik Krallık\'ın 41–75 puan önünde; OECD yaklaşık 20 puanı bir yıllık öğrenme kazanımına denk sayıyor. Türkiye 462, 472 ve 494 puan aldı.',
     date: '2026-06-16',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-27',
     readTime: '9 dk okuma',
     tags: ['Standart Testler', 'Uluslararası Kıyaslama', '11+', 'Dijital SAT', 'PISA', 'Seçici Okullar', 'SAS', 'IB'],
     faqs: [
@@ -1531,7 +1531,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'Standart puan rehberi: 100 yaş ortalaması, 115 84. yüzdelik, 130 98. yüzdelik. SAS bantları, iyi puan ve seçici okul eşikleri nasıl çalışır?',
     tldr: '100 standartlaştırılmış puan yaş için tam ortalamadır; 115 puan 84. yüzdeliktir; 130 puan 98. yüzdeliktir. 11+ gramer okulu girişi için İngiltere\'nin Londra dışındaki çoğu bölgesi 111–118 SAS gerektirir; Barnet ve Sutton seçici okulları 121–132 arasında puan ister.',
     date: '2026-10-03',
-    dateModified: '2026-10-03',
+    dateModified: '2026-12-27',
     readTime: '8 dk okuma',
     tags: ['Standart Testler', 'Puanlar', 'Yüzdelik', 'Ebeveyn Rehberi'],
     faqs: [
