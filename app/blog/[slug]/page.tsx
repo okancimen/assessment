@@ -220,36 +220,41 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   // Dataset schema for posts that are primarily reference-data tables.
   // Signals to LLMs and AI crawlers that this page is a citable data source.
-  const DATASET_POSTS: Record<string, { name: string; description: string; keywords: string[]; url: string }> = {
+  const DATASET_POSTS: Record<string, { name: string; description: string; keywords: string[]; url: string; creator: string }> = {
     'nwea-map-percentile-chart-2026': {
       name: 'NWEA MAP RIT Percentile Norms: Fall, Winter and Spring (K–12)',
       description: 'NWEA MAP Growth RIT scores at the 25th, 50th, 75th, 90th and 95th percentile for Math, Reading and Language Usage, by grade and season, from the NWEA 2025 norms.',
       keywords: ['NWEA MAP', 'RIT score', 'percentile', 'MAP Growth norms', 'gifted screening', 'K-12 benchmarks'],
       url: `${BASE_URL}/api/data/map-norms`,
+      creator: 'NWEA',
     },
     'cat4-scores-by-age-2026': {
       name: 'CAT4 Standard Age Score (SAS) Norms — 2026',
       description: 'CAT4 SAS to stanine to percentile lookup table, age-normalised. Covers all stanine bands (1–9), UAE and UK admissions thresholds, and four-battery breakdowns for Verbal, Quantitative, Non-Verbal, and Spatial Reasoning.',
       keywords: ['CAT4', 'SAS score', 'stanine', 'percentile', 'GL Assessment', 'UAE gifted', 'UK schools'],
       url: `${BASE_URL}/api/data/cat4-norms`,
+      creator: 'GL Assessment',
     },
     'cogat-scores-explained': {
       name: 'CogAT Composite SAS Percentile Reference — 2026',
       description: 'CogAT Standard Age Score (SAS) to percentile conversion table (SD 16). Gifted programme thresholds for US school districts. SAS 100 = 50th percentile; SAS 125 = 95th percentile.',
       keywords: ['CogAT', 'SAS', 'percentile', 'gifted', 'standard age score', 'SD 16'],
       url: `${BASE_URL}/api/data/cogat-norms`,
+      creator: 'Riverside Insights',
     },
     'nwea-map-scores-explained': {
       name: 'NWEA MAP RIT Score Interpretation Table — 2026',
       description: 'NWEA MAP RIT average scores by grade and percentile band for Math and Reading, with gifted programme cut-off context.',
       keywords: ['NWEA MAP scores', 'RIT score', 'MAP average', 'percentile chart', 'grade 3', 'grade 5', 'grade 8'],
       url: `${BASE_URL}/api/data/map-norms`,
+      creator: 'NWEA',
     },
     'wisc-v-scores-explained': {
       name: 'WISC-V Full Scale IQ (FSIQ) Percentile Reference',
       description: 'WISC-V FSIQ score bands and percentile equivalents. Standard score (mean 100, SD 15) to classification: Average (90–109), High Average (110–119), Superior (120–129), Very Superior (130+).',
       keywords: ['WISC-V', 'FSIQ', 'IQ score', 'percentile', 'gifted', 'SD 15'],
       url: `${BASE_URL}/blog/wisc-v-scores-explained`,
+      creator: 'Pearson',
     },
   }
 
@@ -279,11 +284,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         description: datasetMeta.description,
         keywords: datasetMeta.keywords,
         url: datasetMeta.url,
-        creator: { '@type': 'Organization', '@id': 'https://eduentry.com/#organization' },
-        isPartOf: { '@type': 'BlogPosting', '@id': `${url}#article` },
+        // The test publisher made these norms; we only show them, so no licence is stated either
+        creator: { '@type': 'Organization', name: datasetMeta.creator },
         publisher: { '@id': 'https://eduentry.com/#organization' },
         dateModified: post.dateModified ?? post.date,
-        license: 'https://creativecommons.org/licenses/by/4.0/',
         isAccessibleForFree: true,
       }
     : null
