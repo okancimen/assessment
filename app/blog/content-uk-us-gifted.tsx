@@ -573,7 +573,7 @@ export const UK_CONTENT_US_GIFTED: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['CogAT', '97th–98th percentile composite (SAS ~125–130+)', 'Age Score (SAS) + Stanine per battery'],
+                ['CogAT', '94th–97th percentile composite (SAS ~125–130+)', 'Age Score (SAS) + Stanine per battery'],
                 ['NNAT', '95th–97th percentile (NAS ~122–128)', 'Naglieri Ability Score (NAS)'],
                 ['OLSAT (NYC G&T)', '90th %ile for Citywide; 97th for District programs', 'Scale Score + Percentile'],
                 ['WISC-V', 'FSIQ 130+ (98th percentile)', 'Full Scale IQ + five index scores'],

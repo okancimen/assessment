@@ -237,10 +237,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     },
     'cogat-scores-explained': {
       name: 'CogAT Composite SAS Percentile Reference — 2026',
-      description: 'CogAT Standard Age Score (SAS) to percentile conversion table (SD 16). Gifted programme thresholds for US school districts. SAS 100 = 50th percentile; SAS 125 = 95th percentile.',
+      description: 'CogAT Standard Age Score (SAS) to percentile conversion table (SD 16). Gifted programme thresholds for US school districts. SAS 100 = 50th percentile; SAS 125 = 94th percentile. Percentiles are calculated from a normal curve, not taken from the publisher tables.',
       keywords: ['CogAT', 'SAS', 'percentile', 'gifted', 'standard age score', 'SD 16'],
       url: `${BASE_URL}/api/data/cogat-norms`,
-      creator: 'Riverside Insights',
+      creator: 'Eduentry',
     },
     'nwea-map-scores-explained': {
       name: 'NWEA MAP RIT Score Interpretation Table — 2026',

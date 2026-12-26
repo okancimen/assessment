@@ -57,7 +57,7 @@ const CHILD_PAGES = [
 
 const KEY_FACTS = [
   { label: 'Main assessment tool', value: 'CAT4 (GL Assessment)', note: 'Used by most Dubai international schools' },
-  { label: 'CAT4 scale', value: 'Mean 100, SD 15 (SAS)', note: 'Same scale as UK 11+ and CogAT' },
+  { label: 'CAT4 scale', value: 'Mean 100, SD 15 (SAS)', note: 'Same scale as UK 11+; CogAT uses SD 16' },
   { label: 'Gifted threshold', value: 'SAS 115–120+ (84th–91st percentile)', note: 'Varies by school programme' },
   { label: 'School regulator', value: 'KHDA (Dubai) · ADEK (Abu Dhabi)', note: 'Inspection reports publicly available' },
   { label: 'Curriculum types', value: 'British, American, IB, MoE', note: 'Each has different entry processes' },
@@ -150,8 +150,8 @@ export default function UaeHubPage() {
             </div>
             <p>
               Each battery produces a Standardised Age Score (SAS) on the mean-100, SD-15 scale — the same
-              scale used in UK 11+ testing and the US CogAT. This makes cross-country comparisons straightforward
-              for children who have been tested in multiple countries.
+              scale used in UK 11+ testing. The US CogAT is close but uses an SD of 16, so its scores are not
+              exactly equivalent. Each test also compares children with its own reference group.
             </p>
           </div>
         </section>

@@ -717,7 +717,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is a Standardised Score?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          A standardised score is a number that shows how a child performed relative to a large reference group of children the same age, rather than as a percentage of questions answered correctly. Most educational assessments — including the 11+, CAT4, CogAT, and NWEA MAP — report results on a scale with a mean of 100 and a standard deviation of 15, so a score of 115 always means the same thing regardless of which test was taken or how hard it was.
+          A standardised score is a number that shows how a child performed relative to a large reference group of children the same age, rather than as a percentage of questions answered correctly. Many assessments, including the 11+ and CAT4, use a scale with a mean of 100 and a standard deviation of 15, where 115 is about the 84th percentile. Not every test does: CogAT uses a standard deviation of 16, and NWEA MAP uses a different scale called RIT. Always check which scale a score is on before you compare it.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           If your child has sat an educational assessment recently — an 11+ mock, a CAT4 test at school, or an online diagnostic — you have probably encountered a standardised score alongside the raw percentage. Most parents ignore the standardised score and focus on the percentage. That is the wrong instinct.
@@ -2446,7 +2446,7 @@ export const UK_CONTENT: Record<string, React.ReactNode> = {
             <strong>Digital SAT (US College Boards):</strong> Increasingly used as a global benchmark for pre-university ability. The median score for the top 10% of global applicants is approximately 1480+ out of 1600. For UK students considering US universities or international scholarships that reference SAT scores, this provides a useful external calibration.
           </Bullet>
           <Bullet>
-            <strong>Cognitive Assessment (CAT4 / CogAT):</strong> Used widely in UK independent schools, international schools, and selective state schools. Standardised Age Scores (SAS) have a mean of 100 and a standard deviation of 15. An SAS of 115 corresponds to approximately the 84th percentile; 130 to the 98th. These assessments test reasoning ability rather than curriculum knowledge — making them one of the cleanest cross-border comparators available.
+            <strong>Cognitive Assessment (CAT4 / CogAT):</strong> Used widely in UK independent schools, international schools, and selective state schools. Standardised Age Scores (SAS) have a mean of 100. The standard deviation is 15 on CAT4 and 16 on CogAT. On CAT4, an SAS of 115 corresponds to approximately the 84th percentile and 130 to the 98th; on CogAT the same scores are slightly lower, at about the 83rd and 97th. These assessments test reasoning ability rather than curriculum knowledge — making them one of the cleanest cross-border comparators available.
           </Bullet>
         </ul>
       </section>

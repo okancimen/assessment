@@ -29,15 +29,15 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: 'What is a good CogAT score?',
-    a: 'The national average Composite SAS is 100. A score of 110–120 is above average (roughly the 73rd–90th percentile). Most US gifted and talented programmes begin screening at the 95th percentile, which corresponds to a Composite SAS of approximately 125. Highly selective programmes may require SAS 130+ (97th percentile).',
+    a: 'The national average Composite SAS is 100. A score of 110–120 is above average (roughly the 73rd–89th percentile). Most US gifted and talented programmes begin screening at the 95th percentile, which corresponds to a Composite SAS of approximately 126. Highly selective programmes may require SAS 130+ (97th percentile).',
   },
   {
     q: 'What is a CogAT SAS score?',
-    a: 'SAS stands for Standard Age Score — the main composite score reported on the CogAT. It is age-normed with a mean of 100 and a standard deviation of 16, which means the same SAS has the same meaning regardless of grade. A child scoring 125 is at approximately the 95th percentile whether they are in Grade 2 or Grade 7.',
+    a: 'SAS stands for Standard Age Score — the main composite score reported on the CogAT. It is age-normed with a mean of 100 and a standard deviation of 16, which means the same SAS has the same meaning regardless of grade. A child scoring 125 is at approximately the 94th percentile whether they are in Grade 2 or Grade 7.',
   },
   {
     q: 'What CogAT score is needed for gifted programmes?',
-    a: 'Most districts that use CogAT for gifted identification screen at the 95th–98th percentile, corresponding to a Composite SAS of roughly 125–132. However, CogAT is typically just one input — many programmes also require a MAP Growth score, NNAT result, achievement test, or teacher recommendation. Exact criteria vary significantly by district and programme selectivity.',
+    a: 'Most districts that use CogAT for gifted identification screen at the 95th–98th percentile, corresponding to a Composite SAS of roughly 126–132. However, CogAT is typically just one input — many programmes also require a MAP Growth score, NNAT result, achievement test, or teacher recommendation. Exact criteria vary significantly by district and programme selectivity.',
   },
   {
     q: 'What is the difference between CogAT Verbal, Quantitative, and Non-Verbal scores?',

@@ -579,7 +579,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     contentSlug: 'what-is-a-standardised-score',
     title: '¿Qué es una puntuación estandarizada? Guía para padres sobre evaluación educativa',
     shortTitle: '¿Qué es una puntuación estandarizada? Guía para padres 2026',
-    description: 'Puntuación 115 = percentil 84 | 130 = percentil 98. La escala estándar (media 100, DT 15) usada en 11+, CAT4, CogAT y NWEA MAP — entiende el resultado de tu hijo en 5 minutos. Calculadora incluida.',
+    description: 'Puntuación 115 = percentil 84 | 130 = percentil 98. La escala estándar (media 100, DT 15) usada en 11+ y CAT4 — entiende el resultado de tu hijo en 5 minutos. Calculadora incluida.',
     tldr: 'Una puntuación estandarizada muestra el rendimiento de tu hijo en comparación con niños de su misma edad, en una escala con media 100 y desviación típica 15. Una puntuación de 115 equivale al percentil 84; una de 130 equivale al percentil 98. Los colegios selectivos y programas de superdotados usan esta escala — no los porcentajes de respuestas correctas — para tomar decisiones de admisión.',
     date: '2026-09-26',
     dateModified: '2026-11-20',
@@ -1123,7 +1123,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tags: ['Pruebas Estandarizadas', 'Referencias Internacionales', '11+', 'SAT Digital', 'PISA', 'Colegios Selectivos', 'SAS', 'IB'],
     faqs: [
       { q: '¿Cuál es una buena puntuación estandarizada para entrar en un colegio selectivo en el Reino Unido?', a: 'Para la mayoría de los colegios selectivos en Inglaterra, una Puntuación de Edad Estandarizada (SAS) de 115 o superior coloca al niño en el rango selectivo. Los colegios más competitivos de Londres requieren puntuaciones de 127–132, lo que corresponde al percentil 97–99.' },
-      { q: '¿Cómo se compara el examen 11+ del Reino Unido con los estándares académicos internacionales?', a: 'La escala SAS del 11+ del Reino Unido (media 100, DE 15) es directamente comparable a las evaluaciones cognitivas internacionales como CAT4, CogAT y WISC-V. Un SAS de 115 corresponde aproximadamente al percentil 84.' },
+      { q: '¿Cómo se compara el examen 11+ del Reino Unido con los estándares académicos internacionales?', a: 'La escala SAS del 11+ del Reino Unido (media 100, DE 15) es la misma que usan CAT4 y WISC-V. CogAT usa una desviación estándar de 16, así que sus puntuaciones no son exactamente equivalentes. Un SAS de 115 en el 11+ corresponde aproximadamente al percentil 84. Cada prueba compara al niño con su propio grupo de referencia.' },
       { q: '¿Cuál es la puntuación PISA promedio del Reino Unido?', a: 'En PISA 2025, el Reino Unido obtuvo 488 en matemáticas, 494 en lectura y 511 en ciencias, por encima de las medias de la OCDE (463, 461 y 482). En matemáticas está por detrás de Singapur (563), Japón (525) y Corea del Sur (522).' },
       { q: '¿Qué es una buena puntuación PISA para un niño?', a: 'PISA no da puntuaciones individuales. En la escala de matemáticas, unos 420 puntos marcan el nivel básico (nivel 2), 545 el inicio del nivel 4 y 607 el del nivel 5, el de alto rendimiento. La media de la OCDE en 2025 fue 463.' },
       { q: '¿Qué es una Puntuación de Edad Estandarizada (SAS) y cómo se calcula?', a: 'El SAS es una puntuación normalizada con media 100 y desviación estándar 15, ajustada por la edad exacta del niño en meses. Corrige la brecha de desarrollo entre los niños nacidos en otoño y los nacidos en verano dentro del mismo curso escolar.' },
@@ -1493,7 +1493,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     faqs: [
       { q: '¿Una puntuación MAP alta garantiza la entrada a programas de superdotados?', a: 'No. MAP mide lo que el niño ha aprendido (rendimiento); los programas de superdotados generalmente buscan evidencia de capacidad cognitiva excepcional. Un niño que alcanza el percentil 95 en MAP mediante tutorías intensivas puede no cumplir los requisitos si sus puntuaciones en CogAT están en el percentil 75. Los distritos que usan ambos tests buscan la combinación de alto rendimiento Y alta capacidad subyacente.' },
       { q: '¿Qué sucede cuando CogAT y MAP dan resultados contradictorios?', a: 'Hay dos patrones principales: (1) MAP alto, CogAT medio — suele indicar un estudiante de alto rendimiento por esfuerzo o tutorías, no por capacidad excepcional; generalmente no cumple el umbral para los programas GT más selectivos. (2) MAP medio, CogAT alto — perfil de superdotado de bajo rendimiento; suele requerir investigación sobre TDAH, dificultades de aprendizaje o desmotivación.' },
-      { q: '¿Qué puntuación CogAT califica para programas de superdotados?', a: 'La mayoría de distritos requieren una Puntuación de Edad Estándar (SAS) de 125 o más, que corresponde aproximadamente al percentil 95. La escala SAS tiene media 100 y desviación típica 16. Algunos programas de magnet muy selectivos exigen el percentil 97–99.' },
+      { q: '¿Qué puntuación CogAT califica para programas de superdotados?', a: 'La mayoría de distritos requieren una Puntuación de Edad Estándar (SAS) de 125 o más, que corresponde aproximadamente al percentil 94. La escala SAS tiene media 100 y desviación típica 16. Algunos programas de magnet muy selectivos exigen el percentil 97–99.' },
     ],
     cta: {
       heading: 'Comprueba las habilidades de razonamiento antes del periodo de cribado',

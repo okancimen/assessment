@@ -14,23 +14,23 @@ export interface SasBand {
 const BANDS: { min: number; max: number; band: SasBand }[] = [
   {
     min: 136, max: 999,
-    band: { key: 'p99p', range: '99th percentile and above', verdict: 'Top 1% — profoundly gifted range, well above most selective gifted programme thresholds.', color: 'text-emerald-700' },
+    band: { key: 'p99p', range: '99th percentile and above', verdict: 'About the top 1% — profoundly gifted range, well above most selective gifted programme thresholds.', color: 'text-emerald-700' },
   },
   {
     min: 128, max: 135,
-    band: { key: 'p99', range: '97th–99th percentile', verdict: 'Top 3% nationally — typically above the threshold used for selective gifted identification.', color: 'text-emerald-700' },
+    band: { key: 'p99', range: '96th–99th percentile', verdict: 'Top 4% nationally — typically above the threshold used for selective gifted identification.', color: 'text-emerald-700' },
   },
   {
     min: 125, max: 127,
-    band: { key: 'p97', range: '95th–97th percentile', verdict: "Top 5% nationally — most gifted programmes begin screening in this range.", color: 'text-emerald-600' },
+    band: { key: 'p97', range: '94th–95th percentile', verdict: "About the top 5–6% nationally — most gifted programmes begin screening in this range.", color: 'text-emerald-600' },
   },
   {
     min: 121, max: 124,
-    band: { key: 'p95', range: '90th–95th percentile', verdict: 'Top 10% nationally — well above average; many enrichment programmes screen at this level.', color: 'text-emerald-600' },
+    band: { key: 'p95', range: '90th–93rd percentile', verdict: 'Top 10% nationally — well above average; many enrichment programmes screen at this level.', color: 'text-emerald-600' },
   },
   {
     min: 111, max: 120,
-    band: { key: 'p90', range: '75th–90th percentile', verdict: 'Above average nationally.', color: 'text-blue-600' },
+    band: { key: 'p90', range: '75th–89th percentile', verdict: 'Above average nationally.', color: 'text-blue-600' },
   },
   {
     min: 100, max: 110,
@@ -53,6 +53,6 @@ export const SAS_BENCHMARKS = [
   { label: '50th', sas: 100 },
   { label: '75th', sas: 111 },
   { label: '90th', sas: 121 },
-  { label: '95th', sas: 125 },
+  { label: '95th', sas: 126 },
   { label: '99th', sas: 136 },
 ]

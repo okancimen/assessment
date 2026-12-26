@@ -112,7 +112,7 @@ export default function GiftedProgramTestingPage() {
                       This is the primary filter for gifted programme referral.
                     </p>
                     <p className="text-gray-700 text-sm mt-2">
-                      <strong>Typical threshold:</strong> Students scoring at or above the <strong>95th percentile</strong> (CogAT Composite SAS ≈ 125) are referred for further evaluation.
+                      <strong>Typical threshold:</strong> Students scoring at or above the <strong>95th percentile</strong> (CogAT Composite SAS ≈ 126) are referred for further evaluation.
                     </p>
                   </>
                 ),
@@ -183,7 +183,7 @@ export default function GiftedProgramTestingPage() {
               </thead>
               <tbody className="divide-y divide-gray-50">
                 {[
-                  ['CogAT Composite', 'SAS (mean 100, SD 16)', '95th percentile ≈ SAS 125'],
+                  ['CogAT Composite', 'SAS (mean 100, SD 16)', '95th percentile ≈ SAS 126'],
                   ['CogAT Composite (selective)', 'SAS', '98th percentile ≈ SAS 132+'],
                   ['NWEA MAP Math', 'RIT (grade-dependent)', '90th–95th percentile (see norms table)'],
                   ['NWEA MAP Reading', 'RIT (grade-dependent)', '90th–95th percentile (see norms table)'],

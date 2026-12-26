@@ -585,7 +585,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
             <strong>SAT Digital (Pruebas universitarias de EE. UU.):</strong> Usado cada vez más como referencia global de capacidad preuniversitaria. La mediana del 10% superior de los solicitantes globales es de aproximadamente 1480 sobre 1600.
           </Bullet>
           <Bullet>
-            <strong>Evaluación cognitiva (CAT4 / CogAT):</strong> Utilizado ampliamente en colegios independientes e internacionales del Reino Unido. Las Puntuaciones de Edad Estandarizadas (SAS) tienen una media de 100 y una desviación estándar de 15. Una SAS de 115 corresponde aproximadamente al percentil 84; 130, al percentil 98. Estas evaluaciones miden la capacidad de razonamiento, no el conocimiento curricular — lo que las convierte en uno de los comparadores más limpios entre países.
+            <strong>Evaluación cognitiva (CAT4 / CogAT):</strong> Utilizado ampliamente en colegios independientes e internacionales del Reino Unido. Las Puntuaciones de Edad Estandarizadas (SAS) tienen una media de 100. La desviación estándar es 15 en el CAT4 y 16 en el CogAT. En el CAT4, una SAS de 115 corresponde aproximadamente al percentil 84 y 130 al percentil 98; en el CogAT, las mismas puntuaciones quedan algo más abajo, cerca de los percentiles 83 y 97. Estas evaluaciones miden la capacidad de razonamiento, no el conocimiento curricular — lo que las convierte en uno de los comparadores más limpios entre países.
           </Bullet>
         </ul>
       </section>
@@ -1882,7 +1882,7 @@ export const ES_CONTENT: Record<string, React.ReactNode> = {
           Una puntuación estandarizada es un número que muestra cómo rindió tu hijo en comparación con un grupo de referencia grande de niños de la misma edad — no como un porcentaje de preguntas correctas, sino como una posición dentro de la distribución de resultados de su grupo de edad.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
-          La mayoría de las evaluaciones educativas estandarizadas — incluyendo el 11+ del Reino Unido, el CAT4, el CogAT y el NWEA MAP — presentan sus resultados en una escala con una media de 100 y una desviación típica de 15. Esto significa que una puntuación de 115 siempre tiene el mismo significado, independientemente del test concreto o de su dificultad.
+          Muchas evaluaciones, como el 11+ del Reino Unido y el CAT4, usan una escala con una media de 100 y una desviación típica de 15, en la que 115 equivale aproximadamente al percentil 84. No todas lo hacen: el CogAT usa una desviación típica de 16 y el NWEA MAP usa otra escala, llamada RIT. Compruebe siempre en qué escala está una puntuación antes de compararla.
         </p>
         <div className="grid sm:grid-cols-3 gap-4 mb-6">
           <div className="bg-indigo-50 rounded-xl p-5 text-center">

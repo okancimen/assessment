@@ -2027,7 +2027,7 @@ export const RU_CONTENT: Record<string, React.ReactNode> = {
           </Link>
           <Link href="/ru/blog/chto-takoe-standartizirovanny-ball" className="block p-4 bg-white border border-gray-200 rounded-xl hover:border-indigo-300 hover:shadow-sm transition-all">
             <p className="font-semibold text-gray-900 text-sm mb-1">Что такое стандартизированный балл?</p>
-            <p className="text-xs text-gray-500">Объясняем шкалу со средним 100 и стандартным отклонением 15: 11+, CAT4, CogAT и что означает балл 115.</p>
+            <p className="text-xs text-gray-500">Объясняем шкалу со средним 100 и стандартным отклонением 15 (11+, CAT4) и что означает балл 115.</p>
           </Link>
           <Link href="/ru/blog/test-cat4-polny-gid" className="block p-4 bg-white border border-gray-200 rounded-xl hover:border-indigo-300 hover:shadow-sm transition-all">
             <p className="font-semibold text-gray-900 text-sm mb-1">Тест CAT4: полный гид</p>

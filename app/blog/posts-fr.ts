@@ -711,7 +711,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     title: 'Qu\'est-ce qu\'un score standardisé ? Guide pour les parents sur l\'évaluation éducative',
     shortTitle: 'Qu\'est-ce qu\'un score standardisé ?',
     description:
-      'Qu\'est-ce qu\'un score standardisé ? L\'échelle de moyenne 100 et d\'écart-type 15 utilisée par les tests 11+, CAT4, CogAT et NWEA MAP, expliquée.',
+      'Qu\'est-ce qu\'un score standardisé ? L\'échelle de moyenne 100 et d\'écart-type 15 utilisée par les tests 11+ et CAT4, expliquée.',
     tldr: 'Un score standardisé mesure comment votre enfant performe par rapport à d\'autres enfants du même âge, sur une échelle avec une moyenne de 100 et un écart-type de 15. Le CAT4 et le 11+ de GL Assessment utilisent cette échelle, mais les scores de tests différents ne sont pas interchangeables. Un score de 115 correspond au 84e percentile — au-dessus de la moyenne — quel que soit le test utilisé.',
     date: '2026-09-26',
     dateModified: '2026-09-26',
@@ -1328,7 +1328,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     tags: ['Tests Standardisés', 'Références Internationales', '11+', 'SAT Numérique', 'PISA', 'Écoles Sélectives', 'SAS', 'IB'],
     faqs: [
       { q: 'Quel est un bon score standardisé pour entrer dans une école sélective au Royaume-Uni?', a: 'Pour la plupart des grammar schools en Angleterre, un Score d\'Âge Standardisé (SAS) de 115 ou plus place l\'enfant dans la fourchette sélective. Les écoles les plus compétitives de Londres exigent des scores de 127–132, ce qui correspond au percentile 97–99.' },
-      { q: 'Comment le 11+ britannique se compare-t-il aux standards académiques internationaux?', a: 'L\'échelle SAS du 11+ (moyenne 100, ET 15) est directement comparable aux évaluations cognitives internationales comme CAT4, CogAT et WISC-V. Un SAS de 115 correspond approximativement au 84e percentile.' },
+      { q: 'Comment le 11+ britannique se compare-t-il aux standards académiques internationaux?', a: 'L\'échelle SAS du 11+ (moyenne 100, ET 15) est la même que celle du CAT4 et du WISC-V. Le CogAT utilise un écart-type de 16, donc ses scores ne sont pas exactement équivalents. Au 11+, un SAS de 115 correspond approximativement au 84e percentile. Chaque test compare l\'enfant à son propre groupe de référence.' },
       { q: 'Quel est le score PISA moyen du Royaume-Uni?', a: 'À PISA 2025, le Royaume-Uni obtient 488 en mathématiques, 494 en lecture et 511 en sciences, au-dessus des moyennes de l\'OCDE (463, 461 et 482). En mathématiques, il est derrière Singapour (563), le Japon (525) et la Corée du Sud (522).' },
       { q: 'Qu\'est-ce qu\'un bon score PISA pour un enfant?', a: 'PISA ne donne pas de score individuel. Sur l\'échelle de mathématiques, environ 420 points correspondent au niveau de base (niveau 2), 545 au début du niveau 4 et 607 au début du niveau 5, celui des élèves très performants. La moyenne de l\'OCDE en 2025 est de 463.' },
       { q: 'Qu\'est-ce qu\'un Score d\'Âge Standardisé (SAS) et comment est-il calculé?', a: 'Un SAS est un score normalisé avec une moyenne de 100 et un écart-type de 15, ajusté pour l\'âge précis de l\'enfant en mois. Il corrige l\'écart de développement entre les enfants nés en automne et ceux nés en été dans la même année scolaire.' },

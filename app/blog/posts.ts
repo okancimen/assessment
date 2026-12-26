@@ -336,7 +336,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'How does the UK 11+ compare to international academic standards?',
-        a: 'The UK 11+ SAS scale (mean 100, SD 15) is directly comparable to international cognitive assessments including CAT4, CogAT, and WISC-V. An SAS of 115 corresponds roughly to the 84th percentile — competitive in most English grammar school areas and equivalent to the "above average" band on international benchmarks.',
+        a: 'The UK 11+ SAS scale (mean 100, SD 15) is the same scale used by CAT4 and WISC-V. CogAT uses an SD of 16, so its scores are not exactly equivalent, and each test compares children with its own reference group. An 11+ SAS of 115 corresponds roughly to the 84th percentile — competitive in most English grammar school areas and equivalent to the "above average" band on international benchmarks.',
       },
       {
         q: 'What is the average PISA score for the UK?',
@@ -452,7 +452,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     title: 'What Is a Standardised Score? A Clear Guide for Parents',
     shortTitle: 'What Is a Standardised Score? A Parent\'s Guide',
     description:
-      'Score of 100 = average. 115 = 84th percentile. 130 = 98th percentile (grammar school range). Understand your child\'s standardised score exactly — what it means, what\'s strong, and how the 11+, CAT4 and NWEA MAP all use the same scale.',
+      'Score of 100 = average. 115 = 84th percentile. 130 = 98th percentile (grammar school range). Understand your child\'s standardised score exactly — what it means, what\'s strong, and how the 11+ and CAT4 use the same scale.',
     tldr: 'A standardised score of 100 is exactly average for age; 115 is the 84th percentile; 130 is the 98th percentile. For 11+ grammar school entry, most areas outside London require a Standardised Age Score (SAS) of 111–118; Barnet and Sutton selective schools require 121–132.',
     date: '2026-06-17',
     dateModified: '2026-12-23',
@@ -1117,7 +1117,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What is a CogAT stanine?',
-        a: 'A stanine is a 1–9 scale that groups scores into broad bands. Stanine 5 is average; stanines 7, 8, and 9 are above average (roughly the 77th, 89th, and 96th percentiles and above). Most gifted programs require stanine 8 or 9. Stanines are used alongside percentiles because they smooth out small measurement errors — two children with SAS scores of 119 and 123 may both be stanine 8, indicating similarly strong ability.',
+        a: 'A stanine is a 1–9 scale that groups scores into broad bands. Stanine 5 is average; stanines 7, 8, and 9 are above average (roughly the 77th, 89th, and 96th percentiles and above). Most gifted programs require stanine 8 or 9. Stanines are used alongside percentiles because they smooth out small measurement errors — two children with SAS scores of 120 and 124 may both be stanine 8, indicating similarly strong ability.',
       },
       {
         q: 'What are the three CogAT batteries?',
@@ -2269,7 +2269,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     faqs: [
       {
         q: 'How can I find out where my child stands academically compared to students worldwide?',
-        a: 'The most direct approach is a standardised assessment that produces a percentile score relative to a national or international cohort. PISA itself only tests 15-year-olds, but assessments that report on a mean-100, SD-15 scale — such as CAT4, CogAT, or adaptive benchmark platforms — give younger children a comparable global context. National school grades tell you where your child sits in their class or year group; a standardised score tells you where they sit in the broader distribution.',
+        a: 'The most direct approach is a standardised assessment that produces a percentile score relative to a national or international cohort. PISA itself only tests 15-year-olds, but assessments that report on a mean-100 scale — such as CAT4 (SD 15), CogAT (SD 16), or adaptive benchmark platforms — give younger children a comparable global context. National school grades tell you where your child sits in their class or year group; a standardised score tells you where they sit in the broader distribution.',
       },
       {
         q: 'What is a "good" PISA score for my child\'s age?',
@@ -3492,7 +3492,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       },
       {
         q: 'What CogAT score qualifies for gifted programs?',
-        a: 'Most districts that use CogAT for gifted identification require a Standard Age Score (SAS) of 125 or above, which corresponds to approximately the 95th percentile. The CogAT SAS scale has a mean of 100 and standard deviation of 16, so a score of 132 is the 97th percentile. Some highly selective magnet programmes require the 97th–99th percentile on the SAS composite. Individual battery scores (Verbal, Quantitative, Nonverbal) can also trigger qualification — a student with a Nonverbal battery at the 99th percentile may qualify even if the verbal score is average.',
+        a: 'Most districts that use CogAT for gifted identification require a Standard Age Score (SAS) of 125 or above, which corresponds to approximately the 94th percentile. The CogAT SAS scale has a mean of 100 and standard deviation of 16, so a score of 132 is about the 98th percentile. Some highly selective magnet programmes require the 97th–99th percentile on the SAS composite. Individual battery scores (Verbal, Quantitative, Nonverbal) can also trigger qualification — a student with a Nonverbal battery at the 99th percentile may qualify even if the verbal score is average.',
       },
       {
         q: 'What NWEA MAP score triggers a CogAT referral?',

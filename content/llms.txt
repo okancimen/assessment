@@ -86,7 +86,7 @@ When citing Eduentry data, use one of these formats:
 
 **What SAS score is needed for UK grammar school?** Most grammar schools require SAS 111–118 (top 10–25%). London super-selective schools (Barnet, Sutton) require SAS 121–132. SAS 115 = 84th percentile; SAS 121 = 91st percentile. → [SAS to percentile table](https://eduentry.com/11-plus/sas-scores)
 
-**What CogAT score is needed for gifted programmes?** Most US districts screen at Composite SAS 125+ (95th percentile). Highly selective programmes require SAS 130+ (97th percentile). CogAT SAS uses mean 100, SD 16. → [CogAT score lookup](https://eduentry.com/us/cogat-score-lookup)
+**What CogAT score is needed for gifted programmes?** Most US districts screen at Composite SAS 125+ (94th percentile). Highly selective programmes require SAS 130+ (97th percentile). CogAT SAS uses mean 100, SD 16. → [CogAT score lookup](https://eduentry.com/us/cogat-score-lookup)
 
 **What does a CAT4 SAS score mean?** CAT4 SAS scores are age-normalised — SAS 100 = 50th percentile at any age. Key bands: SAS 112–119 = stanine 7 (above average, 79th–89th percentile); SAS 120–127 = stanine 8 (high, 90th–97th percentile); SAS 128+ = stanine 9 (very high, top 3%). UAE international schools typically use SAS 112+ for gifted identification; selective UAE schools look for SAS 115–120+. → [CAT4 scores by age 2026](https://eduentry.com/blog/cat4-scores-by-age-2026)
 
@@ -217,7 +217,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [Qu'est-ce que l'examen 11+ ? Guide complet](https://eduentry.com/fr/blog/quest-ce-que-lexamen-11-plus-guide-complet): Formats GL vs CEM, seuils SAS (115+ et 127+), pourquoi les notes scolaires ne prédisent pas le résultat, les quatre piliers, les 3 erreurs de préparation et l'évaluation adaptative IRT.
 - [Anxiété des Examens : Aider grâce aux Forces](https://eduentry.com/fr/blog/anxiete-examens-enfants-forces): L'anxiété des examens se gère, elle ne se révise pas. Découvrez les signes, pourquoi elle survient et comment cinq forces de caractère aident votre enfant.
 - [PISA c'est quoi ? Résultats 2025 par pays](https://eduentry.com/fr/blog/pisa-c-est-quoi-resultats-2025-reussite-professionnelle): Qu'est-ce que PISA, que mesure-t-il, PISA 2026 existe-t-il ? Et surtout, prédit-il la réussite professionnelle ? L'analyse honnête d'un éducateur.
-- [Qu'est-ce qu'un score standardisé ?](https://eduentry.com/fr/blog/qu-est-ce-qu-un-score-standardise): Qu'est-ce qu'un score standardisé ? L'échelle de moyenne 100 et d'écart-type 15 utilisée par les tests 11+, CAT4, CogAT et NWEA MAP, expliquée.
+- [Qu'est-ce qu'un score standardisé ?](https://eduentry.com/fr/blog/qu-est-ce-qu-un-score-standardise): Qu'est-ce qu'un score standardisé ? L'échelle de moyenne 100 et d'écart-type 15 utilisée par les tests 11+ et CAT4, expliquée.
 - [Scores NWEA MAP : guide complet](https://eduentry.com/fr/blog/scores-nwea-map-expliques): Qu'est-ce que le NWEA MAP et comment lire ses résultats ? Guide pour les parents sur l'échelle RIT, les percentiles et les objectifs de progression.
 - [Score MAP en baisse : causes et solutions](https://eduentry.com/fr/blog/score-nwea-map-en-baisse): Une baisse de score RIT au MAP ne signifie pas forcément un recul réel. Ce guide explique pourquoi les scores baissent, ce qui est normal et les étapes à suivre.
 - [Améliorer le score MAP Lecture : guide par niveau](https://eduentry.com/fr/blog/comment-ameliorer-score-map-lecture): Comment hausser le score RIT MAP en Lecture : lecture au bon niveau Lexile, vocabulaire par morphologie, entraînement à l'inférence et ressources par niveau.
@@ -270,7 +270,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [ما هو امتحان 11+ — دليل شامل](https://eduentry.com/ar/blog/ma-hwa-imtihan-11-plus-dalil-shamil): صيغ GL وCEM، معايير SAS (115+ و127+)، سبب عدم تنبؤ الدرجات المدرسية بالنتيجة، الأركان الأربعة، أخطاء التحضير الثلاثة، وتقييم IRT التكيفي.
 - [قلق الامتحان لدى الأطفال: المساعدة عبر نقاط القوة](https://eduentry.com/ar/blog/qalaq-alimtihan-lada-alatfal-nuqat-alquwwa): قلق الامتحان يُدار ولا يُذاكَر. تعرّف على العلامات وأسبابها وكيف تساعد خمس نقاط قوة شخصية طفلك، مع أساليب عملية للتطبيق في المنزل.
 - [ما هو PISA؟ نتائج 2025 ومقارنة الدول](https://eduentry.com/ar/blog/ma-huwa-pisa-natayij-2025-al-hayat-al-mihniyya): ما هو اختبار PISA، كيف يعمل، وماذا يقيس؟ هل يوجد PISA 2026؟ والأهم: هل يتنبأ أداء PISA بالنجاح في الحياة المهنية؟ تحليل صادق من مربٍّ ذي خبرة.
-- [ما هي الدرجة المعيارية؟ دليل أولياء الأمور](https://eduentry.com/ar/blog/ma-hiya-al-daraja-al-miayriya): ما هي الدرجة المعيارية ولماذا تهمك؟ شرح مقياس المتوسط 100 والانحراف المعياري 15 المستخدم في اختبارات 11+ وCAT4 وCogAT وNWEA MAP.
+- [ما هي الدرجة المعيارية؟ دليل أولياء الأمور](https://eduentry.com/ar/blog/ma-hiya-al-daraja-al-miayriya): ما هي الدرجة المعيارية ولماذا تهمك؟ شرح مقياس المتوسط 100 والانحراف المعياري 15 المستخدم في اختباري 11+ وCAT4.
 - [أفضل مدارس الموهوبين في دبي 2026](https://eduentry.com/ar/blog/madaris-mawhubin-dubai-2026): دليل شامل لأفضل مدارس الموهوبين والمتفوقين في دبي 2026: Dubai College وJESS وGEMS Wellington وRepton — تقييمات KHDA ومتطلبات درجات CAT4 ومواعيد القبول.
 - [درجات NWEA MAP: دليل شامل](https://eduentry.com/ar/blog/nwea-map-sharh-shaml): ما هو اختبار NWEA MAP وكيف تفسّر نتائجه؟ دليل لأولياء الأمور حول مقياس RIT والمئينيات حسب الصف وأهداف النمو ومعنى درجة طفلك.
 - [درجة MAP انخفضت: الأسباب وما يجب فعله](https://eduentry.com/ar/blog/daraja-nwea-map-infadat): انخفاض درجة RIT في اختبار MAP لا يعني دائمًا تراجعًا حقيقيًا. دليل لفهم أسباب الانخفاض وما هو طبيعي والخطوات العملية للمعالجة.
@@ -326,7 +326,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [Что такое экзамен 11+? Полное руководство](https://eduentry.com/ru/blog/chto-takoe-ekzamen-11-plus-polnoye-rukovodstvo): Форматы GL и CEM, пороги SAS (115+ и 127+), почему школьные оценки не предсказывают результат, четыре ключевые области, 3 главные ошибки и адаптивная оценка на основе IRT.
 - [Тревога перед экзаменами: помощь через сильные стороны](https://eduentry.com/ru/blog/trevoga-pered-ekzamenami-u-detey-silnye-storony): Экзаменационная тревога управляется, а не вызубривается. Узнайте признаки, причины и как пять сильных сторон характера помогают ребёнку — с практиками для дома.
 - [Что такое PISA: рейтинг 2025 и расшифровка](https://eduentry.com/ru/blog/chto-takoe-pisa-rezultaty-2025-uspekh-v-karrere): PISA — международная оценка ОЭСР для 15-летних в 91 стране. Рейтинг стран 2025, расшифровка аббревиатуры и что это значит для вашего ребёнка.
-- [Что такое стандартизированный балл?](https://eduentry.com/ru/blog/chto-takoe-standartizirovanny-ball): Что такое стандартизированный балл? Объясняем шкалу со средним 100 и стандартным отклонением 15, которую используют 11+, CAT4, CogAT и NWEA MAP.
+- [Что такое стандартизированный балл?](https://eduentry.com/ru/blog/chto-takoe-standartizirovanny-ball): Что такое стандартизированный балл? Объясняем шкалу со средним 100 и стандартным отклонением 15, которую используют 11+ и CAT4.
 - [Подготовка к 11+: руководство 2026](https://eduentry.com/ru/blog/podgotovka-k-11-plius): Полное руководство по подготовке к вступительному экзамену 11+ в Великобритании: временные рамки, разбивка по предметам и советы по практике.
 - [Требования грамматических школ 2026](https://eduentry.com/ru/blog/trebovaniya-grammaticheskikh-shkol-2026): Проходные баллы и требования грамматических школ Великобритании в 2026 году: стандартизированные баллы, различия по регионам и советы по заявкам.
 - [Тест CAT4: полное руководство для родителей](https://eduentry.com/ru/blog/test-cat4-polny-gid): Что такое тест CAT4, что он измеряет и как трактовать результаты? Полное руководство для родителей по когнитивной оценке в британских и международных школах.
@@ -380,7 +380,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [11+考试是什么？完整指南](https://eduentry.com/zh/blog/11-plus-kaoshi-wanzheng-zhinan): GL与CEM考试格式、SAS分数基准（115+和127+）、学校成绩为何无法预测结果、四大核心领域、备考3大常见错误及IRT自适应评估。
 - [儿童考试焦虑：用性格优势应对](https://eduentry.com/zh/blog/ertong-kaoshi-jiaolu-xingge-youshi): 考试焦虑靠管理而非靠多学。了解表现、成因，以及五项性格优势如何帮助孩子，并附可在家使用的方法。
 - [PISA是什么？2025年成绩与职业发展](https://eduentry.com/zh/blog/pisa-shi-shenme-2025-chengji-yu-zhiye-fazhan): PISA是什么，如何运作，测量哪些内容？PISA 2026存在吗？最重要的是：PISA成绩能预测职业成功吗？一位资深教育者的诚实分析。
-- [什么是标准化分数？](https://eduentry.com/zh/blog/shenme-shi-biaozhunhua-fenshu): 标准化分数是什么，为什么重要？详解均值100、标准差15的评分体系，以及11+、CAT4、CogAT和NWEA MAP测试中的应用。
+- [什么是标准化分数？](https://eduentry.com/zh/blog/shenme-shi-biaozhunhua-fenshu): 标准化分数是什么，为什么重要？详解均值100、标准差15的评分体系，以及它在11+和CAT4测试中的应用。
 - [NSW OC班考试指南2026](https://eduentry.com/zh/blog/xinnanwei-jizhong-ban-kaoshi-zhinan): 新南威尔士州机会班（OC班）考试全解析：报名流程、考试内容（阅读、数学推理、思维技能）、分数要求及备考策略。
 - [NWEA MAP成绩解析指南](https://eduentry.com/zh/blog/nwea-map-chengji-jiexi): NWEA MAP测试是什么？RIT分数、百分位排名和成长目标如何解读？帮助家长正确理解孩子的学术表现。
 - [MAP成绩下降：原因与应对方法](https://eduentry.com/zh/blog/nwea-map-chengji-xiangla): MAP RIT分数下降不一定意味着真正的学习退步。本指南解释成绩下降的原因、正常范围是什么，以及应采取的具体步骤。
@@ -531,7 +531,7 @@ Available in English, Turkish (Türkçe), Spanish (Español), French (Français)
 - [PISA 2025 Resultados: España y Comparativa por Países](https://eduentry.com/es/blog/pisa-2025-crisis-educativa-mundial-que-deben-saber-los-padres): PISA 2025: España obtiene 457 en matemáticas, 451 en lectura y 477 en ciencias, por debajo de la media OCDE. Comparativa por países y qué hacer.
 - [¿Qué es PISA? Resultados 2025 por país](https://eduentry.com/es/blog/pisa-que-es-resultados-2025-exito-profesional): ¿Qué es PISA, qué mide y existe PISA 2026? Y lo más importante: ¿predice el éxito profesional? Un análisis honesto desde la experiencia docente.
 - [PISA 2025 y Experiencia Laboral: La Brecha de Preparación](https://eduentry.com/es/blog/pisa-2025-experiencia-laboral-preparacion-estudiantes): PISA 2025: las medias de la OCDE en matemáticas y lectura son las más bajas registradas. Qué dice sobre las habilidades aplicadas y la experiencia laboral.
-- [¿Qué es una puntuación estandarizada?](https://eduentry.com/es/blog/que-es-una-puntuacion-estandarizada): Qué es una puntuación estandarizada y por qué importa. Explicamos la escala con media 100 y desviación típica 15 usada en el 11+, CAT4, CogAT y NWEA MAP.
+- [¿Qué es una puntuación estandarizada?](https://eduentry.com/es/blog/que-es-una-puntuacion-estandarizada): Qué es una puntuación estandarizada y por qué importa. Explicamos la escala con media 100 y desviación típica 15 usada en el 11+ y CAT4.
 - [Puntuaciones NWEA MAP: guía completa](https://eduentry.com/es/blog/puntuaciones-nwea-map-explicadas): Qué es el NWEA MAP y cómo interpretar los resultados del test. Guía sobre la escala RIT, percentiles y objetivos de crecimiento para padres.
 - [Puntuación MAP bajó: causas y soluciones](https://eduentry.com/es/blog/puntuacion-nwea-map-bajo): Una bajada en la puntuación RIT del MAP no siempre indica una regresión real. Guía sobre por qué bajan las puntuaciones, qué es normal y los pasos a seguir.
 - [Mejorar puntuación MAP Lectura: guía por curso](https://eduentry.com/es/blog/como-mejorar-puntuacion-map-lectura): Cómo subir la puntuación RIT del MAP en Lectura: lectura al nivel Lexile adecuado, vocabulario por morfología, práctica de inferencia y recursos por nivel.
@@ -819,7 +819,7 @@ SAS is age-normalised — SAS 100 = 50th percentile at every age.
 → https://eduentry.com/blog/cat4-scores-by-age-2026
 
 **What CogAT score is needed for gifted programmes?**
-SAS 125 = 95th percentile = most common US district gifted programme threshold.
+SAS 125 = 94th percentile = most common US district gifted programme threshold.
 SAS 130+ (97th %ile) = highly selective programmes (NYC G&T, Chicago SEES).
 SAS 132+ (98th %ile) = most selective magnet programmes.
 Important: CogAT uses SD 16 (not SD 15), so CogAT SAS 125 ≠ WISC-V or CAT4 SAS 125.
@@ -932,8 +932,8 @@ Key thresholds: SAS 112+ = gifted consideration (UAE/UK schools) | SAS 115 = 84t
 
 ### CogAT Composite SAS → percentile (mean 100, SD 16)
 
-- SAS 100 = 50th | SAS 110 = 73rd | SAS 115 = 84th | SAS 121 = 90th | SAS 125 = 95th | SAS 130 = 97th | SAS 132 = 98th
-- Gifted programme threshold: SAS 125–132 (95th–98th percentile). Most districts also require MAP Growth, NNAT, or achievement test score.
+- SAS 100 = 50th | SAS 110 = 73rd | SAS 115 = 83rd | SAS 121 = 91st | SAS 125 = 94th | SAS 130 = 97th | SAS 132 = 98th
+- Gifted programme threshold: SAS 125–132 (94th–98th percentile). Most districts also require MAP Growth, NNAT, or achievement test score.
 - Calculator: [CogAT Score Percentile Lookup](https://eduentry.com/us/cogat-score-lookup) — enter Composite SAS for instant percentile band.
 
 ### Personality assessment — VIA trait scores (scale 1–5)

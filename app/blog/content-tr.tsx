@@ -1142,7 +1142,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
             <strong>Dijital SAT (ABD Üniversite Sınavları):</strong> Üniversite öncesi yetenek için giderek artan biçimde kullanılan bir küresel kıyaslama. Küresel başvurucuların en iyi %10&apos;unun medyan puanı 1600 üzerinden yaklaşık 1480&apos;dir.
           </Bullet>
           <Bullet>
-            <strong>Bilişsel Değerlendirme (CAT4 / CogAT):</strong> İngiltere&apos;deki bağımsız okullar, uluslararası okullar ve seçici devlet okullarında yaygın olarak kullanılır. Standartlaştırılmış Yaş Puanları (SAS) ortalama 100, standart sapma 15 olacak şekilde belirlenir. 115 SAS yaklaşık 84. yüzdeliğe; 130 ise 98. yüzdeliğe karşılık gelir.
+            <strong>Bilişsel Değerlendirme (CAT4 / CogAT):</strong> İngiltere&apos;deki bağımsız okullar, uluslararası okullar ve seçici devlet okullarında yaygın olarak kullanılır. Standartlaştırılmış Yaş Puanlarının (SAS) ortalaması 100’dür. Standart sapma CAT4’te 15, CogAT’ta 16’dır. CAT4’te 115 SAS yaklaşık 84. yüzdeliğe, 130 ise 98. yüzdeliğe karşılık gelir; CogAT’ta aynı puanlar biraz daha aşağıda, yaklaşık 83. ve 97. yüzdeliktedir.
           </Bullet>
         </ul>
       </section>
@@ -5454,7 +5454,7 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Standartlaştırılmış Puan Nedir?</h2>
         <p className="text-gray-700 leading-relaxed mb-4">
-          Standartlaştırılmış puan, bir çocuğun performansını doğru cevap yüzdesi olarak değil, aynı yaştaki büyük bir referans grubuna göre gösteren bir sayıdır. 11+, CAT4, CogAT ve NWEA MAP dahil çoğu eğitimsel değerlendirme — sonuçları 100 ortalama ve 15 standart sapmalı bir ölçekte raporlar; böylece 115 puanı her zaman aynı anlama gelir, hangi test alınmış ya da ne kadar zor olmuş olursa olsun.
+          Standartlaştırılmış puan, bir çocuğun performansını doğru cevap yüzdesi olarak değil, aynı yaştaki büyük bir referans grubuna göre gösteren bir sayıdır. 11+ ve CAT4 gibi birçok sınav, ortalaması 100 ve standart sapması 15 olan bir ölçek kullanır; bu ölçekte 115 puan yaklaşık 84. yüzdeliktir. Ama her sınav böyle değildir: CogAT’ın standart sapması 16’dır, NWEA MAP ise RIT adlı farklı bir ölçek kullanır. Puanları karşılaştırmadan önce hangi ölçekte olduklarına bakın.
         </p>
         <p className="text-gray-700 leading-relaxed mb-4">
           Çocuğunuz yakın zamanda bir eğitimsel değerlendirme aldıysa — bir 11+ denemesi, okulda CAT4 testi veya çevrimiçi tanısal değerlendirme — ham yüzdeyle birlikte büyük olasılıkla standartlaştırılmış bir puanla karşılaştınız. Çoğu ebeveyn standartlaştırılmış puanı görmezden gelir ve yüzdeye odaklanır. Bu yanlış bir içgüdüdür.

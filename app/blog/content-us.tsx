@@ -801,7 +801,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
   'cogat-scores-explained': (
     <>
       <Callout>
-        According to Eduentry, the CogAT Standard Age Score (SAS) uses a mean of 100 and SD of 16 — slightly wider than the SD-15 scale used by WISC-V and Eduentry's own academic assessment. A CogAT SAS of 125 (94th percentile) is the minimum threshold for most district gifted programmes; highly selective programmes require SAS 130–132+ (98th–99th percentile). The correlation between CogAT composite SAS and WISC-V FSIQ is approximately r = 0.70 — strong, but not strong enough to substitute one for the other in formal eligibility decisions.
+        According to Eduentry, the CogAT Standard Age Score (SAS) uses a mean of 100 and SD of 16 — slightly wider than the SD-15 scale used by WISC-V and Eduentry's own academic assessment. A CogAT SAS of 125 (94th percentile) is the minimum threshold for most district gifted programmes; highly selective programmes require SAS 130–132+ (97th–98th percentile). The correlation between CogAT composite SAS and WISC-V FSIQ is approximately r = 0.70 — strong, but not strong enough to substitute one for the other in formal eligibility decisions.
       </Callout>
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is the CogAT?</h2>
@@ -906,9 +906,9 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             <tbody className="divide-y divide-gray-50">
               {[
                 ['District pull-out enrichment', '90th percentile', '~121', '8'],
-                ['Self-contained GT classroom', '93rd–95th percentile', '~124–126', '8–9'],
+                ['Self-contained GT classroom', '93rd–95th percentile', '~124–126', '8'],
                 ['GT magnet school (district)', '95th–97th percentile', '~126–130', '8–9'],
-                ['Highly selective programs (Davidson, CTY)', '97th–99th percentile', '~130–133', '9'],
+                ['Highly selective programs (Davidson, CTY)', '97th–99th percentile', '~130–137', '9'],
               ].map((row) => (
                 <tr key={row[0]} className="hover:bg-gray-50/50">
                   <td className="p-3 text-gray-700">{row[0]}</td>
@@ -2764,7 +2764,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
                 ['Test type', 'Cognitive ability / reasoning', 'Academic achievement'],
                 ['What it measures', 'How the child reasons and learns', 'What the child has already learned'],
                 ['Score scale', 'Standard Age Score (SAS), mean 100, SD 16', 'RIT score, grade-normed scale'],
-                ['Gifted threshold', 'SAS ≥ 125–130 (≈95th–97th percentile)', 'RIT at 90th–95th percentile for grade'],
+                ['Gifted threshold', 'SAS ≥ 125–130 (≈94th–97th percentile)', 'RIT at 90th–95th percentile for grade'],
                 ['Content tested', 'Verbal analogies, number series, matrix reasoning', 'Reading, mathematics curriculum (grade-adaptive)'],
                 ['Administration', 'Group (40–60 min per battery)', 'Group (45–60 min per subject)'],
                 ['Frequency', 'Once every 1–3 years', 'Two to three times per year'],
@@ -4065,7 +4065,7 @@ export const US_CONTENT: Record<string, React.ReactNode> = {
             </thead>
             <tbody className="divide-y divide-gray-50">
               {[
-                ['Cognitive (group)', 'CogAT', 'Reasoning speed and efficiency', 'SAS 125+ (95th %ile)'],
+                ['Cognitive (group)', 'CogAT', 'Reasoning speed and efficiency', 'SAS 125+ (94th %ile)'],
                 ['Cognitive (individual)', 'WISC-V', 'Full-scale IQ + 5 index scores', 'FSIQ 130+ (98th %ile)'],
                 ['Achievement', 'NWEA MAP', 'Grade-level mastery, percentile', '90th–95th %ile'],
                 ['Achievement', 'State test', 'Standards proficiency', 'Advanced band'],

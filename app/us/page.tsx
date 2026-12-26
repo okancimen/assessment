@@ -173,7 +173,7 @@ export default function UsHubPage() {
                 <li>Measures <strong>reasoning ability</strong> (Verbal, Quantitative, Non-Verbal)</li>
                 <li>Group-administered cognitive test</li>
                 <li>Score: Composite SAS, mean 100 SD 16</li>
-                <li>95th percentile ≈ SAS 125</li>
+                <li>95th percentile ≈ SAS 126</li>
                 <li>Primary screening tool for gifted identification</li>
                 <li>Does not measure curriculum achievement</li>
               </ul>
@@ -213,9 +213,9 @@ export default function UsHubPage() {
               <tbody className="divide-y divide-gray-50">
                 {[
                   ['CogAT SAS 132+', '98th+', 'Highly selective programs; may require WISC-V for formal ID', true],
-                  ['CogAT SAS 125–131', '95th–97th', 'Standard gifted programme eligibility in most districts', true],
-                  ['CogAT SAS 116–124', '86th–94th', 'Review required — many districts use 95th as the cut-off', false],
-                  ['CogAT SAS 100–115', '50th–84th', 'Average to above average — typically below gifted threshold', false],
+                  ['CogAT SAS 125–131', '94th–97th', 'Standard gifted programme eligibility in most districts', true],
+                  ['CogAT SAS 116–124', '84th–93rd', 'Review required — many districts use 95th as the cut-off', false],
+                  ['CogAT SAS 100–115', '50th–83rd', 'Average to above average — typically below gifted threshold', false],
                 ].map(([score, pct, note, highlight]) => (
                   <tr key={String(score)} className={highlight ? 'bg-indigo-50/40' : 'hover:bg-gray-50/50'}>
                     <td className="p-4 font-semibold text-gray-800 tabular-nums">{score}</td>
