@@ -10,7 +10,7 @@ Setup:
 
 Usage:
   python3 indexing_api.py           # sends the next pages in the queue
-  python3 indexing_api.py 200       # override: start at index 200
+  python3 indexing_api.py 50        # sends at most 50, from the top of the queue
   python3 indexing_api.py --list    # show today's order without sending anything
 
 Order: pages edited or added most recently, then pages Google refused because the
@@ -528,7 +528,6 @@ URLS_TO_SUBMIT = [
     f"{BASE_URL}/subjects",
     f"{BASE_URL}/about",
     f"{BASE_URL}/methodology",
-    f"{BASE_URL}/internship",
     f"{BASE_URL}/demo",
     f"{BASE_URL}/sample-report",
     f"{BASE_URL}/blog",
@@ -788,7 +787,6 @@ URLS_TO_SUBMIT = [
     f"{BASE_URL}/blog/nwea-map-test-prep",
     f"{BASE_URL}/blog/singapore-gep-test-guide",
     # ── Missing static pages ──────────────────────────────────────────────────
-    f"{BASE_URL}/11-plus-sas-scores",
     f"{BASE_URL}/personality-assessment",
     f"{BASE_URL}/sample-report/personality",
     f"{BASE_URL}/es/evaluacion-de-personalidad",
@@ -1017,8 +1015,18 @@ def record_refused(sent: list[str], refused_now: list[str]) -> None:
     _save_refused(refused)
 
 
-def submit_urls(start: int | None = None):
-    """Submit up to DAILY_LIMIT URLs, the most recently changed first.
+def limit_from_args() -> int:
+    """The number after the script name: how many pages to send at most (1 to DAILY_LIMIT)."""
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if not args:
+        return DAILY_LIMIT
+    if len(args) > 1 or not args[0].isdigit() or int(args[0]) < 1:
+        sys.exit("Give one whole number: how many pages to send at most. Nothing was sent.")
+    return min(int(args[0]), DAILY_LIMIT)
+
+
+def submit_urls(limit: int = DAILY_LIMIT):
+    """Submit up to `limit` URLs, the most recently changed first.
 
     Successfully submitted URLs are tracked in SUBMITTED_FILE with the time they
     were sent. The queue is [not sent since the last change] + [already sent this
@@ -1045,11 +1053,8 @@ def submit_urls(start: int | None = None):
     total = len(urls)
     print(f"Total after filter: {total}  |  unsubmitted: {unsubmitted_count}  |  already submitted this cycle: {total - unsubmitted_count}\n")
 
-    # Manual override: honour explicit start index (python3 indexing_api.py 50)
-    if start is not None:
-        print(f"Manual override — starting at index {start}")
-    print(f"Checking that the pages are live (up to {DAILY_LIMIT})...\n")
-    ok_urls, refused, not_live, failed = send(service, urls[start or 0 :], DAILY_LIMIT)
+    print(f"Checking that the pages are live (up to {limit})...\n")
+    ok_urls, refused, not_live, failed = send(service, urls, limit)
     record_refused(ok_urls, refused)
 
     # Update submitted set
@@ -1076,5 +1081,4 @@ if __name__ == "__main__":
             print(f"{i + 1:4}  {datetime.fromtimestamp(when[u]):%Y-%m-%d %H:%M}  {u}")
         print(f"\n{pending} waiting, {len(queue)} in total. Nothing was sent.")
         sys.exit()
-    override = int(sys.argv[1]) if len(sys.argv) > 1 else None
-    submit_urls(override)
+    submit_urls(limit_from_args())

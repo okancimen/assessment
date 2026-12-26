@@ -7,15 +7,15 @@ Setup:
 
 Usage:
   python3 indexing_api_ai.py        # submits all URLs (< 200 total)
+  python3 indexing_api_ai.py 50     # sends at most 50, from the top of the queue
 
 Note: Google Indexing API limit is 200 URL_UPDATED requests per day per service account.
 """
 
-import sys
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
 
-from indexing_api import _load_refused, change_times, newest_first, record_refused, refused_next, send
+from indexing_api import _load_refused, change_times, limit_from_args, newest_first, record_refused, refused_next, send
 
 # ── Config ────────────────────────────────────────────────────────────────────
 SERVICE_ACCOUNT_FILE = "service_account.json"
@@ -101,7 +101,7 @@ URLS_TO_SUBMIT = [
 ]
 
 
-def submit_urls(start: int = 0):
+def submit_urls(limit: int = DAILY_LIMIT):
     try:
         credentials = service_account.Credentials.from_service_account_file(
             SERVICE_ACCOUNT_FILE, scopes=SCOPES
@@ -118,18 +118,16 @@ def submit_urls(start: int = 0):
     times = change_times(URLS_TO_SUBMIT)
     urls = refused_next(newest_first(URLS_TO_SUBMIT, times), times, _load_refused())
     total = len(urls)
-    end = min(start + DAILY_LIMIT, total)
 
     print(f"Total URLs: {total}. Checking that the pages are live...\n")
-    sent, refused, not_live, failed = send(service, urls[start:end], DAILY_LIMIT)
+    sent, refused, not_live, failed = send(service, urls, limit)
     record_refused(sent, refused)
 
     print(f"\nDone — {len(sent)} submitted, {len(refused)} refused (quota), {len(not_live)} not live, {failed} failed.")
-    if end < total:
-        print(f"\nRemaining: {total - end} URLs. Run tomorrow with:")
-        print(f"  python3 indexing_api_ai.py {end}")
+    remaining = total - len(sent) - len(not_live)
+    if remaining:
+        print(f"\nNot sent in this run: {remaining} URLs.")
 
 
 if __name__ == "__main__":
-    start_index = int(sys.argv[1]) if len(sys.argv) > 1 else 0
-    submit_urls(start_index)
+    submit_urls(limit_from_args())
