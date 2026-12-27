@@ -15,7 +15,7 @@ interface AuditRow {
   id: string; admin_email: string | null; action: string; target_type: string; target_id: string | null
   details: Record<string, unknown> | null; created_at: string
 }
-interface JobRow { id: string; job: string; submitted: number; total: number; failed: number; created_at: string }
+interface JobRow { id: string; job: string; submitted: number; total: number; failed: number; errors: unknown; created_at: string }
 
 const ACTIONS: Record<string, string> = {
   create: 'Created', update: 'Changed', delete: 'Deleted', export: 'Exported', review: 'Set the decision for',
@@ -35,6 +35,13 @@ function detail({ action, details }: AuditRow) {
   if (action === 'review') return STAGE_LABELS[toStage(details?.stage)]
   if (action === 'export') return `${details?.rows ?? 0} rows`
   return typeof details?.name === 'string' ? details.name : ''
+}
+
+/** Why sends failed, each reason once. Jobs that keep no reasons return nothing. */
+function reasons(errors: unknown): string[] {
+  if (!Array.isArray(errors)) return []
+  const texts = errors.map((e) => (typeof e?.error === 'string' ? [e.kind, e.error].filter(Boolean).join(': ') : ''))
+  return [...new Set(texts.filter(Boolean))].slice(0, 3)
 }
 
 function Table({ heads, empty, children }: { heads: string[]; empty: string | null; children: ReactNode }) {
@@ -61,7 +68,7 @@ export default async function AdminHistoryPage({ searchParams }: { searchParams:
   const [audit, jobs] = await Promise.all([
     db.from('admin_audit_log').select('id, admin_email, action, target_type, target_id, details, created_at')
       .order('created_at', { ascending: false }).order('id').range(start, start + PAGE_SIZE),
-    db.from('cron_logs').select('id, job, submitted, total, failed, created_at').order('created_at', { ascending: false }).limit(20),
+    db.from('cron_logs').select('id, job, submitted, total, failed, errors, created_at').order('created_at', { ascending: false }).limit(20),
   ])
   const rows = (audit.data ?? []) as AuditRow[]
   const jobRows = (jobs.data ?? []) as JobRow[]
@@ -77,7 +84,9 @@ export default async function AdminHistoryPage({ searchParams }: { searchParams:
               <td className={`${TD} font-medium !text-[#0F172A]`}>{JOBS[j.job] ?? j.job}</td>
               <td className={`${TD} whitespace-nowrap`}>{formatDateTime(j.created_at)}</td>
               <td className={`${TD} tabular-nums`}>{j.submitted} of {j.total}</td>
-              <td className={`${TD} tabular-nums ${j.failed > 0 ? 'font-semibold !text-red-600' : ''}`}>{j.failed}</td>
+              <td className={`${TD} tabular-nums ${j.failed > 0 ? 'font-semibold !text-red-600' : ''}`}>{j.failed}
+                {reasons(j.errors).map((r) => <p key={r} className="max-w-md break-words text-xs font-normal">{r}</p>)}
+              </td>
             </tr>
           ))}
         </Table>

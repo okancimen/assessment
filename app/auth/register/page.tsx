@@ -32,7 +32,7 @@ function RegisterForm() {
     const { error } = await supabase.auth.signUp({
       email,
       password,
-      options: { data: { full_name: fullName } },
+      options: { data: { full_name: fullName, locale: 'en' } },
     })
 
     if (error) {

@@ -6,6 +6,7 @@ import InternshipClient from './InternshipClient'
 import { INTERNSHIP_STRINGS } from '@/lib/internship-i18n/test'
 import { getAssessmentStrings } from '@/lib/assessment-i18n'
 import { toAssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { loginHref } from '@/lib/login-redirect'
 
 export default async function QuestionPage({
   params,
@@ -48,7 +49,7 @@ export default async function QuestionPage({
     return <AssessmentClient assessmentId={id} urlGuestToken={urlToken} {...test} />
   }
 
-  if (!user) redirect('/auth/login')
+  if (!user) redirect(await loginHref(locale, `/assessment/${id}/question`))
 
   const child = assessment.children as unknown as { parent_id: string; student_user_id: string | null }
   const authorized = isInternship

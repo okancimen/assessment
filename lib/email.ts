@@ -1,8 +1,17 @@
 import { EMAIL_STRINGS } from '@/lib/assessment-email-i18n'
 import { fmt } from '@/lib/assessment-i18n/format'
-import type { AssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { assessmentPaths, type AssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { REMINDER_STRINGS, type ReminderStrings } from '@/lib/reminder-i18n'
 import { INTERNSHIP_STRINGS } from '@/lib/internship-i18n/test'
 import { GUARDIAN_MESSAGES } from '@/lib/internship-i18n/guardian'
+
+/**
+ * Resend refuses an address that starts with a dot. Gmail ignores dots before the @, so without
+ * them it is the same mailbox. Other providers may not, so their addresses are left as they are.
+ */
+function deliverable(address: string): string {
+  return /@(?:gmail|googlemail)\.com$/i.test(address) ? address.replace(/^\.+/, '') : address
+}
 
 async function sendEmail(to: string, subject: string, html: string): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY
@@ -11,7 +20,7 @@ async function sendEmail(to: string, subject: string, html: string): Promise<voi
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from, to, subject, html }),
+    body: JSON.stringify({ from, to: deliverable(to), subject, html }),
   })
   if (!res.ok) {
     const body = await res.text().catch(() => '')
@@ -64,60 +73,6 @@ const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://eduentry.com'
 const BTN = (href: string, label: string) =>
   `<a href="${href}" style="display:block;background:#4f46e5;color:#fff;text-decoration:none;text-align:center;padding:14px;border-radius:10px;font-weight:600;font-size:15px;margin-bottom:28px">${label}</a>`
 
-const FOOTER = `<p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry · If you no longer want reminders, simply complete or ignore this assessment.</p>`
-
-// ── No-child onboarding reminder ─────────────────────────────────────────────
-
-export async function sendNoChildReminderEmail(opts: {
-  to: string
-  name: string
-}): Promise<void> {
-  const addChildUrl  = `${SITE}/dashboard`
-  const sampleUrl    = `${SITE}/sample-report`
-  const n = opts.name
-
-  await sendEmail(
-    opts.to,
-    'See what your child is really capable of',
-    `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-      <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">You're one step away</h1>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${n}, you created an Eduentry account yesterday but haven't added your child yet. The assessment takes under an hour and gives you a report on English, maths, verbal and non-verbal reasoning, with what to practise next.</p>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Here's an example of what the report looks like:</p>
-      ${BTN(sampleUrl, 'View sample report →')}
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Ready to get started? Add your child and begin the assessment from your dashboard:</p>
-      ${BTN(addChildUrl, 'Add your child →')}
-      <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry · You're receiving this because you created an account. This is a one-time reminder.</p>
-    </div>`
-  )
-}
-
-// ── No-assessment reminder ───────────────────────────────────────────────────
-
-export async function sendNoAssessmentReminderEmail(opts: {
-  to: string
-  parentName: string
-  childName: string
-}): Promise<void> {
-  const dashboardUrl = `${SITE}/dashboard`
-  const sampleUrl    = `${SITE}/sample-report`
-  const p = opts.parentName
-  const c = opts.childName
-
-  await sendEmail(
-    opts.to,
-    `${c}'s assessment is ready to start`,
-    `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-      <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Ready when ${c} is</h1>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${p}, you added ${c} to Eduentry yesterday but haven't started their assessment yet. It takes under an hour, adapts to their level automatically, and gives you a report on English, maths, verbal and non-verbal reasoning, with what to practise next.</p>
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Here's what the report looks like when they're done:</p>
-      ${BTN(sampleUrl, 'View sample report →')}
-      <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Start the assessment from your dashboard any time:</p>
-      ${BTN(dashboardUrl, 'Start assessment →')}
-      <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry · This is a one-time reminder.</p>
-    </div>`
-  )
-}
-
 // ── Academic reminder emails ──────────────────────────────────────────────────
 
 /** One layout for the emails about a test. All text is escaped here, including the names people type. */
@@ -159,53 +114,58 @@ export async function sendAcademicReminderEmail(opts: {
   ], e.footer))
 }
 
-// ── Internship reminder emails ────────────────────────────────────────────────
+// ── Internship and fellowship reminder emails ─────────────────────────────────
 
+/** Applicants sign up on eduentry.ai. Step 0: the test has not been started. */
 export async function sendInternshipReminderEmail(opts: {
   to: string
   name: string
   assessmentId: string
-  reminderNumber: 1 | 2 | 3
+  step: 0 | 1 | 2 | 3
+  locale: AssessmentLocale
 }): Promise<void> {
-  const continueUrl = `${SITE}/assessment/${opts.assessmentId}/question`
-  const n = opts.name
+  const e = EMAIL_STRINGS[opts.locale]
+  const { student, footer, lastFooter } = REMINDER_STRINGS[opts.locale]
+  const m = opts.step === 0 ? student.notStarted : student.unfinished[opts.step - 1]
+  await sendEmail(opts.to, m.subject, testEmail(opts.locale, [
+    H1(m.heading),
+    P(`${fmt(e.hi, { parent: opts.name })} ${m.text}`),
+    LINK(`https://eduentry.ai/assessment/${opts.assessmentId}/question`, opts.step === 0 ? student.start : e.continueBtn),
+    ...(m.more ? [P(m.more)] : []),
+  ], opts.step === 0 ? footer : opts.step === 3 ? lastFooter : e.footer))
+}
 
-  const variants: Record<1 | 2 | 3, { subject: string; html: string }> = {
-    1: {
-      subject: `You haven't finished your internship assessment`,
-      html: `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-        <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Pick up where you left off</h1>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${n}, you started your Eduentry internship assessment yesterday but didn't quite finish. Your progress is saved — it should only take around 20 minutes to complete from where you left off.</p>
-        ${BTN(continueUrl, 'Continue assessment →')}
-        <p style="color:#6b7280;font-size:14px;margin:0 0 28px">Once you finish, you'll receive a full report showing your aptitude strengths, your track fit across Technology, Business, Data Analytics, and Digital Marketing — and the specific areas where you can improve before applying.</p>
-        ${FOOTER}
-      </div>`,
-    },
-    2: {
-      subject: `Your internship assessment is still waiting`,
-      html: `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-        <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Still time to finish</h1>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${n}, it's been a week since you started your assessment. Your progress is still saved — pick up right where you left off.</p>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Completing it gives you a detailed profile of your skills: where you're strongest, which internship track suits you best, and what to work on. Candidates who complete the assessment get matched to a track before the cohort closes.</p>
-        ${BTN(continueUrl, 'Continue assessment →')}
-        ${FOOTER}
-      </div>`,
-    },
-    3: {
-      subject: `Last reminder: your internship assessment expires soon`,
-      html: `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
-        <h1 style="font-size:20px;font-weight:700;margin:0 0 12px">Last reminder</h1>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Hi ${n}, this is our last reminder. Your in-progress assessment will be cleared after 30 days — after that you'd need to start from scratch.</p>
-        <p style="color:#6b7280;font-size:14px;margin:0 0 20px">Finishing takes around 20 minutes and gives you a complete breakdown of your aptitude scores, track fit, and improvement areas — everything you need to understand where you stand as a candidate.</p>
-        ${BTN(continueUrl, 'Complete your assessment →')}
-        <p style="color:#6b7280;font-size:13px;margin:0 0 28px">After this we won't send any further reminders.</p>
-        ${FOOTER}
-      </div>`,
-    },
-  }
+// ── Reminders to parents who have not started ─────────────────────────────────
 
-  const { subject, html } = variants[opts.reminderNumber]
-  await sendEmail(opts.to, subject, html)
+function notStartedEmail(locale: AssessmentLocale, m: ReminderStrings['noChild'], v: { parent: string; name: string }, path: string): string {
+  const e = EMAIL_STRINGS[locale]
+  const s = REMINDER_STRINGS[locale]
+  return testEmail(locale, [
+    H1(fmt(m.heading, v)),
+    P(`${fmt(e.hi, v)} ${fmt(m.text, v)}`),
+    LINK(`${SITE}${path}`, m.button),
+    P(s.sampleText),
+    LINK(`${SITE}${e.samplePath}`, e.sampleBtn),
+  ], s.footer)
+}
+
+export async function sendNoChildReminderEmail(opts: { to: string; name: string; locale: AssessmentLocale }): Promise<void> {
+  const m = REMINDER_STRINGS[opts.locale].noChild
+  await sendEmail(opts.to, m.subject, notStartedEmail(opts.locale, m, { parent: opts.name, name: '' }, assessmentPaths(opts.locale).dashboard))
+}
+
+/** With an assessmentId the button opens that test, otherwise the dashboard. */
+export async function sendNoAssessmentReminderEmail(opts: {
+  to: string
+  parentName: string
+  childName: string
+  assessmentId?: string
+  locale: AssessmentLocale
+}): Promise<void> {
+  const m = REMINDER_STRINGS[opts.locale].notStarted
+  const v = { parent: opts.parentName, name: opts.childName }
+  const path = opts.assessmentId ? `/assessment/${opts.assessmentId}/start` : assessmentPaths(opts.locale).dashboard
+  await sendEmail(opts.to, fmt(m.subject, v), notStartedEmail(opts.locale, m, v, path))
 }
 
 export async function sendGuestResumeReminderEmail(opts: {

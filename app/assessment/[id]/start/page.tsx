@@ -7,6 +7,8 @@ import { assessmentPaths, toAssessmentLocale } from '@/lib/assessment-i18n/local
 import { RichText } from '@/components/assessment/TestText'
 import StartActions from './StartActions'
 import { getAge } from '@/lib/utils'
+import { loginHref } from '@/lib/login-redirect'
+import { createAdminClient } from '@/lib/supabase/admin'
 
 const subjectIcons: Record<string, string> = {
   english: '📚',
@@ -23,7 +25,10 @@ export default async function AssessmentStartPage({
   const { id } = await params
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) redirect('/auth/login')
+  if (!user) {
+    const { data } = await createAdminClient().from('assessments').select('*').eq('id', id).maybeSingle()
+    redirect(await loginHref(data?.locale, `/assessment/${id}/start`))
+  }
 
   const { data: assessment } = await supabase
     .from('assessments')
