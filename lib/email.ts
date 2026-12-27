@@ -311,3 +311,21 @@ export async function sendAiCreditAlertEmail(opts: { to: string[]; problem: 'cre
   for (const r of results) if (r.status === 'rejected') console.error('[ai-credit-alert]', String(r.reason))
   return results.filter((r) => r.status === 'fulfilled').length
 }
+
+// ── Daily check alert (admins) ───────────────────────────────────────────────
+
+/** Returns how many of the addresses were sent to. */
+export async function sendHealthAlertEmail(opts: { to: string[]; problems: { kind: string; error: string }[] }): Promise<number> {
+  if (!process.env.RESEND_API_KEY) return 0
+  const items = opts.problems.map((p) => `<li style="margin:0 0 10px"><strong>${esc(p.kind)}:</strong> ${esc(p.error)}</li>`)
+  const html = `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px 24px;color:#111827">
+      <h1 style="font-size:20px;font-weight:700;margin:0 0 16px">Tests may not be working</h1>
+      <p style="color:#374151;font-size:14px;line-height:1.6;margin:0 0 16px">The daily check of eduentry.com found a problem:</p>
+      <ul style="color:#374151;font-size:14px;line-height:1.6;margin:0 0 24px;padding-left:20px">${items.join('')}</ul>
+      ${BTN(`${SITE}/academic-assessment`, 'Try a test →')}
+      <p style="color:#9ca3af;font-size:11px;text-align:center;margin:0">Eduentry Admin · Sent once a day while the problem lasts</p>
+    </div>`
+  const results = await Promise.allSettled(opts.to.map((email) => sendEmail(email, 'Eduentry: tests may not be working', html)))
+  for (const r of results) if (r.status === 'rejected') console.error('[health-check] email', String(r.reason))
+  return results.filter((r) => r.status === 'fulfilled').length
+}

@@ -28,7 +28,7 @@ const TARGETS: Record<string, string> = {
 }
 const JOBS: Record<string, string> = {
   'index-urls': 'Pages sent to Google', indexnow: 'Pages sent to Bing', 'assessment-reminder': 'Reminder emails',
-  ai_credit_alert: 'AI credit alert emails',
+  ai_credit_alert: 'AI credit alert emails', 'health-check': 'Daily check that tests work',
 }
 
 function detail({ action, details }: AuditRow) {
@@ -78,7 +78,7 @@ export default async function AdminHistoryPage({ searchParams }: { searchParams:
       <PageHeader title="History" subtitle="What admins changed, and what ran by itself · times are UTC" />
 
       <Card title="Automatic jobs" subtitle="Last 20 runs" padded={false}>
-        <Table heads={['Job', 'When', 'Sent', 'Failed']} empty={jobs.error ? `Could not load: ${jobs.error.message}` : jobRows.length ? null : 'No runs recorded yet.'}>
+        <Table heads={['Job', 'When', 'Done', 'Failed']} empty={jobs.error ? `Could not load: ${jobs.error.message}` : jobRows.length ? null : 'No runs recorded yet.'}>
           {jobRows.map((j) => (
             <tr key={j.id} className={ROW}>
               <td className={`${TD} font-medium !text-[#0F172A]`}>{JOBS[j.job] ?? j.job}</td>

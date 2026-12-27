@@ -1,7 +1,8 @@
-import { NextRequest, NextResponse } from 'next/server'
+import { after, NextRequest, NextResponse } from 'next/server'
 import { sendAcademicReminderEmail, sendInternshipReminderEmail, sendNoChildReminderEmail, sendNoAssessmentReminderEmail, sendGuestResumeReminderEmail } from '@/lib/email'
 import { getAssessmentStrings } from '@/lib/assessment-i18n'
 import { assessmentPaths, claimHref, toAssessmentLocale } from '@/lib/assessment-i18n/locales'
+import { runHealthCheck } from '@/lib/health-check'
 import { createAdminClient } from '@/lib/supabase/admin'
 
 const DAY = 24 * 60 * 60 * 1000
@@ -67,6 +68,9 @@ export async function GET(req: NextRequest) {
   if (!valid) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
+
+  // The daily check that tests work shares this schedule. It runs even if the reminders fail.
+  after(async () => { await runHealthCheck() })
 
   const db = createAdminClient()
   const now = new Date()
