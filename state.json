@@ -2,8 +2,8 @@
  "https://ai.edualist.com/": {
   "hash": "4231a2bbfa6ff447ff36d81e8f983e9d",
   "changed": "2026-12-27T13:07:44.527Z",
-  "sent": null,
-  "refused": "2026-12-27T15:35:35.661Z",
+  "sent": "2026-12-28T09:51:28.694Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://eduentry.ai/about": {
@@ -65,22 +65,22 @@
  "https://eduentry.ai/business": {
   "hash": "5fbdbdc2d43da582e48def27bfcafaa1",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.886Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://eduentry.ai/data-analytics": {
   "hash": "c23856aba2e9fe60bbb2e148a4d3b0c8",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.007Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://eduentry.ai/digital-marketing": {
   "hash": "d912fe6e95886dba409e35dc9264b5aa",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.120Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://eduentry.ai/en": {
@@ -352,8 +352,8 @@
  "https://eduentry.ai/tech": {
   "hash": "789e8686825b426fff86bebf1fde09f9",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.768Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://eduentry.ai/tr": {
@@ -534,8 +534,8 @@
  "https://eduentry.ai/work-experience": {
   "hash": "d85f9ba45d1d0e4213d54e1e8d65a243",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.235Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://eduentry.ai/work-experience/apply": {
@@ -597,15 +597,15 @@
  "https://eduentry.com": {
   "hash": "2d54f8ff96b4419372bbd238d792c9cc",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.803Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/11-plus": {
   "hash": "75dcd0525016134756acf640c48116e3",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.923Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/11-plus-assessment": {
@@ -667,8 +667,8 @@
  "https://eduentry.com/ar/blog": {
   "hash": "8265534cd318fd6611be484d0d280122",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.703Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/ar/blog/65-wazifa-amina-min-altamtil-bildhaka-alaishtinai": {
@@ -842,8 +842,8 @@
  "https://eduentry.com/ar/blog/ma-hiya-al-daraja-al-miayriya": {
   "hash": "293f99113b872f507b231bb3acf8f608",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.751Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/ar/blog/ma-huwa-pisa-natayij-2025-al-hayat-al-mihniyya": {
@@ -1101,8 +1101,8 @@
  "https://eduentry.com/blog": {
   "hash": "81d80e02e2c2293c5c3bbcce302cbfc2",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.532Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/11-plus-maths-guide": {
@@ -1115,64 +1115,64 @@
  "https://eduentry.com/blog/65-jobs-ai-cannot-automate": {
   "hash": "96de3172db412a42494c442fe1677abc",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.192Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/australia-acer-scholarship-exam": {
   "hash": "0c8c8d8bb820c88944e188e2b3bfdd01",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.359Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/australia-gate-gifted-program": {
   "hash": "d4e096ae30890aea9d698298588f37e9",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.481Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/australia-naplan-guide": {
   "hash": "d4bb11257f92c3084e884a3b704b511f",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.599Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/canada-french-immersion-selective-programs": {
   "hash": "160f771304d49ec0672ad48800480ab8",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.245Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/canada-gifted-program-identification": {
   "hash": "4844b7fc6ec4dc772b3c52fc25ec61d8",
   "changed": "2026-12-25T10:22:16.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.289Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/canada-ontario-gifted-testing-guide": {
   "hash": "3e1d31638a179690fb7c067c8917e318",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.042Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/canada-private-school-entrance-exams": {
   "hash": "26e65187dbbd005fc1b7ae5c378d0196",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.123Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/cat4-scores-by-age-2026": {
   "hash": "044aa0dd7d735cdb524a07c48f45098b",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.218Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/character-strengths-academic-success": {
@@ -1192,64 +1192,64 @@
  "https://eduentry.com/blog/child-strengths-weaknesses-age-guide-7-14": {
   "hash": "ccea0b33e4dc6069a7a98e9cecc35cb9",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.890Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/cogat-scores-explained": {
   "hash": "d55b40067be08642c98ecae0563a270d",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.211Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/cogat-vs-achievement-test": {
   "hash": "97147e66dc287d7809c6913df616ec62",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.331Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/cogat-vs-nwea-map-gifted": {
   "hash": "594ee706504f496a006a9c2e8b85dde6",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.588Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/digital-marketing-work-experience-student-reviews": {
   "hash": "874014fa520fd3d267c8c4cfee289d36",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.157Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/discover-child-strengths-free-academic-test": {
   "hash": "7e9ccaee4008d026c422fcd29c3efea2",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.424Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/discover-school-age-childs-hidden-strengths": {
   "hash": "7bf3cfe44dd1aacd0c2c2423f4048341",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.306Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/dubai-gifted-schools-2026": {
   "hash": "faecea5bb28ced9333e38ca2b20e99e2",
   "changed": "2026-12-25T10:22:16.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.175Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/dubai-high-school-gcse-ib-guide": {
   "hash": "ecc81a80d87db72e79abfc3f8b9d237d",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.653Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/finance-work-experience-sixth-form-uk": {
@@ -1262,85 +1262,85 @@
  "https://eduentry.com/blog/free-11-plus-practice-test-online": {
   "hash": "d91cc38a97489620e572e432e4fae8a7",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.953Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/free-online-academic-assessment-children": {
   "hash": "c021c9ebc7579d03dcf0a3b945e96213",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.833Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/gifted-program-testing-guide": {
   "hash": "d71e1f37dd23c452403403d0ed879e0e",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.881Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/global-academic-benchmarks-report-2026": {
   "hash": "7206356e412023bfcf6300325a11b518",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.861Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/good-academic-score-9-year-old": {
   "hash": "67eef3926a31453065da478f1689c5bb",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.070Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/grammar-school-entry-requirements-2026": {
   "hash": "619f3391083ae970d9257a7e3229a6f0",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.807Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/habits-to-avoid-future-unemployment": {
   "hash": "5493706ac0a40f6c8903e3638f651615",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.865Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/high-school-internship-benefits-university": {
   "hash": "1587938d71b89437925334767797eabc",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.458Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-does-your-child-compare-globally": {
   "hash": "b13b8514799c663c8e214a8e8cd4511f",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.468Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-differentiate-yourself-at-15": {
   "hash": "d5cac5c292af8cb5a3cb1b7a68483e3e",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.271Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-find-internship-as-a-student": {
   "hash": "8b306fd3e3655d4d74f6962e16da6e1d",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.096Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-find-internship-as-student": {
   "hash": "d58cc43902539c92d51ef4902467dfec",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.628Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-get-internship-no-experience-high-school": {
@@ -1353,22 +1353,22 @@
  "https://eduentry.com/blog/how-to-get-tech-internship-before-university": {
   "hash": "eae4e4698e07651302cf96ad6bb2d897",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.575Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-help-child-get-work-experience": {
   "hash": "bb7f7e7e8797cae5a2d066581f3a05f6",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.690Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-improve-map-math-score": {
   "hash": "5a21b153f5b9721a6fd24d952e9e84f2",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.349Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-improve-map-reading-score": {
@@ -1381,29 +1381,29 @@
  "https://eduentry.com/blog/how-to-prepare-for-11-plus": {
   "hash": "e601d63ac235f73107ad60fbfdce11d1",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.642Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-prepare-for-gcse": {
   "hash": "3331ce30fa3ecc6a68abaa2d903789fa",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.657Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-prepare-gifted-test": {
   "hash": "0d48424a5e470e271fe7d67d0979eed7",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.093Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-start-business-at-16": {
   "hash": "d32e280794cd0a76edf1375ea173e177",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.388Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/how-to-use-child-character-strengths-report": {
@@ -1416,99 +1416,99 @@
  "https://eduentry.com/blog/is-my-child-on-grade-level": {
   "hash": "b6f54d43bbe4675927a2b113b17f11a4",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.593Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/isee-ssat-private-school-guide": {
   "hash": "40835f3ce363ec1e82a1e81a613df665",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.475Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/map-score-global-benchmark": {
   "hash": "a65a26a56f1888a4460b3c2352f52b07",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.714Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/netherlands-cito-toets-guide": {
   "hash": "5325b89c9cf0841c91021f2e9bb91c35",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.187Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/netherlands-gifted-education-hoogbegaafd": {
   "hash": "da22760f246e4a8deeea9c85401a1df5",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.417Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/netherlands-international-school-admissions": {
   "hash": "58ccb51703453619032aa68c49f36713",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.535Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/netherlands-vwo-gymnasium-guide": {
   "hash": "4e78c1407cdd9f5fa8842546aaabd47d",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.303Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/non-verbal-reasoning-11-plus-guide": {
   "hash": "7a7d4d89dd32619571f94bb8eeb96b40",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.835Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/nsw-opportunity-class-test-guide": {
   "hash": "1320671749be77e0a159c62404b1e691",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.717Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/nwea-map-growth-norms": {
   "hash": "072db877fe4ea2b57964bf409e2db910",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.771Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/nwea-map-percentile-chart-2026": {
   "hash": "9aefadf9dc0e2508d2f1080e1e3415e9",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:46.007Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/nwea-map-score-dropped": {
   "hash": "f94ab1cd41c41f0d142340b359f0bb6b",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.236Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/nwea-map-scores-explained": {
   "hash": "f2772d60d26d55c22554962ba802fac5",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.002Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/nwea-map-test-prep": {
   "hash": "b79a0334c779cfd7ae55eb4945f1de1b",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.120Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/personality-vs-aptitude-test": {
@@ -1521,8 +1521,8 @@
  "https://eduentry.com/blog/pisa-2025-global-education-crisis-what-parents-need-to-know": {
   "hash": "29927cebd8a3a6cec0409173eebf6d88",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.506Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/pisa-2025-work-experience-student-readiness": {
@@ -1535,22 +1535,22 @@
  "https://eduentry.com/blog/singapore-gep-test-guide": {
   "hash": "a9d0df887242912cf699be5412f00049",
   "changed": "2026-12-25T10:22:16.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.058Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/smart-child-bad-grades": {
   "hash": "bd1455f3f17c3713d4fd561f9a7567d6",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.538Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/summer-activities-ambitious-children": {
   "hash": "e73fd4e19d663263694c0048e83de037",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.743Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/test-anxiety-in-children-strengths": {
@@ -1563,50 +1563,50 @@
  "https://eduentry.com/blog/uae-british-curriculum-school-admissions": {
   "hash": "bc4e09e484d693cea31cbb6ba278fdc1",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.772Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/uae-cat4-test-guide": {
   "hash": "ff75eb19090b65e3e16761ee3bcacfba",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.922Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/uae-gifted-programs-guide": {
   "hash": "4e2f232c317ec5e61202ec9edafa9386",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:43.890Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/uae-international-school-entrance-exams": {
   "hash": "25060363df45c19bb96d7a7f978eba7a",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:44.007Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/understanding-child-strengths-weaknesses-high-school": {
   "hash": "9a8febe15404c090aff03d18e37233fc",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:45.075Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/verbal-nonverbal-reasoning-test-children": {
   "hash": "c74cabe8982e538fd6ce539e730198ff",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:42.957Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/verbal-reasoning-11-plus-guide": {
   "hash": "02fdd511697ddd7589496e80a380e6aa",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.764Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/via-character-strengths-children": {
@@ -1619,15 +1619,15 @@
  "https://eduentry.com/blog/what-is-a-standardised-score": {
   "hash": "87dccb6259fd2f5c7ff4eec5a3e3a6cc",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.980Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/what-is-the-11-plus-exam-complete-guide": {
   "hash": "2dc936b93b4e625bf27eb8f8965626f0",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:33.982Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/blog/wisc-v-scores-explained": {
@@ -1661,8 +1661,8 @@
  "https://eduentry.com/es/blog": {
   "hash": "ed5f72390c2769ed7cb1d6beb48bf7b7",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.349Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/65-empleos-que-la-ia-no-puede-automatizar": {
@@ -1689,8 +1689,8 @@
  "https://eduentry.com/es/blog/cogat-vs-nwea-map-superdotados": {
   "hash": "093fbc68e9abe6bbab270828846d2892",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.050Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/como-ayudar-hijo-conseguir-experiencia-laboral": {
@@ -1738,8 +1738,8 @@
  "https://eduentry.com/es/blog/como-se-compara-tu-hijo-a-nivel-mundial": {
   "hash": "f6b5bf6a83fb5131c545e7802137a8c4",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.701Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/como-superar-entrevista-practicas": {
@@ -1787,8 +1787,8 @@
  "https://eduentry.com/es/blog/experiencia-empresarial-instituto-reino-unido": {
   "hash": "bcc83d2e2939460e685bf7b9bd664488",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.575Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/experiencia-laboral-empresarial-guia-completa": {
@@ -1843,8 +1843,8 @@
  "https://eduentry.com/es/blog/informe-referencias-academicas-globales-2026": {
   "hash": "42bcd1a7b76c1cb870dfed7427192814",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.933Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/inteligencia-artificial-futuro-trabajo-jovenes": {
@@ -1878,7 +1878,7 @@
  "https://eduentry.com/es/blog/pisa-2025-crisis-educativa-mundial-que-deben-saber-los-padres": {
   "hash": "339161fcac3f17ef3375fda6ec0c46b7",
   "changed": "2026-12-25T10:10:18.000Z",
-  "sent": null,
+  "sent": "2026-12-28T09:51:46.123Z",
   "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
@@ -1920,8 +1920,8 @@
  "https://eduentry.com/es/blog/practicas-instituto-beneficios-universidad": {
   "hash": "f4c019ea4abff791fabc055db36e1ca7",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.452Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/practicas-marketing-digital-instituto": {
@@ -1941,15 +1941,15 @@
  "https://eduentry.com/es/blog/practicas-tecnologia-antes-universidad": {
   "hash": "ff1b98a9f137ca5fdabbaa017f14a033",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.693Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/practicas-tempranas-desarrollo-infantil-carrera": {
   "hash": "1b2416814635bac787c278b384fdaf56",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.332Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/practicas-verano-reino-unido-estudiantes": {
@@ -1990,8 +1990,8 @@
  "https://eduentry.com/es/blog/que-es-una-puntuacion-estandarizada": {
   "hash": "6dc1888b44fe0516cccf7268e02c38df",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:30.817Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/es/blog/razonamiento-verbal-11-plus-guia": {
@@ -2088,8 +2088,8 @@
  "https://eduentry.com/fr/blog": {
   "hash": "3105a081f06925ed6ae5c50c6891aa66",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.585Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/fr/blog/65-metiers-a-labri-de-l-ia": {
@@ -2305,8 +2305,8 @@
  "https://eduentry.com/fr/blog/qu-est-ce-qu-un-score-standardise": {
   "hash": "be3daab0070e1d0bae00e42c78f0ec9b",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.517Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/fr/blog/quest-ce-que-lexamen-11-plus-guide-complet": {
@@ -2326,8 +2326,8 @@
  "https://eduentry.com/fr/blog/rapport-references-academiques-mondiales-2026": {
   "hash": "9ae16e8a310846e41374923773f7e35c",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.634Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/fr/blog/score-nwea-map-en-baisse": {
@@ -2494,8 +2494,8 @@
  "https://eduentry.com/grammar-schools": {
   "hash": "559bed32d3c889e79156dff310ea9a30",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.037Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/grammar-schools/berkshire": {
@@ -2592,8 +2592,8 @@
  "https://eduentry.com/personality-assessment": {
   "hash": "4d58fdd0496123f01bc4885adbaf537b",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.646Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/privacy": {
@@ -2620,8 +2620,8 @@
  "https://eduentry.com/ru/blog": {
   "hash": "f55ae4b4165ff4b9da6665af6f68eddf",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.821Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/ru/blog/65-professiy-zashchishchennykh-ot-ii": {
@@ -2669,8 +2669,8 @@
  "https://eduentry.com/ru/blog/chto-takoe-standartizirovanny-ball": {
   "hash": "4f7c1080325795fbd865fc52e2b3f6bf",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.869Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/ru/blog/cogat-vs-nwea-map-odarennost": {
@@ -2690,8 +2690,8 @@
  "https://eduentry.com/ru/blog/globalnyy-doklad-akademicheskikh-standartov-2026": {
   "hash": "6b3bb55406d949fadcc06342f8efdbf0",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.986Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/ru/blog/it-stazh-dlya-shkolnikov": {
@@ -2914,8 +2914,8 @@
  "https://eduentry.com/ru/blog/silnye-slabye-storony-rebenka-podgotovka-k-sredney-shkole": {
   "hash": "0258dd28efe57260aa7bc96629311cea",
   "changed": "2026-12-26T22:42:48.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.340Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/ru/blog/sily-kharaktera-i-akademicheskiy-uspekh": {
@@ -3089,15 +3089,15 @@
  "https://eduentry.com/tools/11-plus-sas-checker": {
   "hash": "b8fd3e086af7f900a2384eb81b69d7ac",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.270Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tools/cat4-score-lookup": {
   "hash": "74587aea3cc6bf0a931af32a49365f92",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.151Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tools/map-percentile-calculator": {
@@ -3124,8 +3124,8 @@
  "https://eduentry.com/tools/pisa-score-lookup": {
   "hash": "a6516b0d2f20b1a0ad528341f4441986",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:39.392Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr": {
@@ -3145,8 +3145,8 @@
  "https://eduentry.com/tr/blog": {
   "hash": "0203167ea439dcce12569aa667a42499",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.468Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/11-plus-sinavi-nedir-tam-rehber": {
@@ -3173,8 +3173,8 @@
  "https://eduentry.com/tr/blog/16-yasinda-is-hayatina-nasil-baslanir": {
   "hash": "a9b515da7c8016cf41b93d54a9969264",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.513Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/9-yasinda-iyi-akademik-puan-nedir": {
@@ -3243,8 +3243,8 @@
  "https://eduentry.com/tr/blog/cocugunuz-dunyada-nerede-duruyor": {
   "hash": "9ec60fbe5a1b3696a0de9631ce2dde06",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.172Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/cocugunuzun-akademik-seviyesi-nasil-olculur": {
@@ -3334,8 +3334,8 @@
  "https://eduentry.com/tr/blog/dijital-pazarlama-is-deneyimi-ogrenci-yorumlari": {
   "hash": "eaeaecd42310861bcb33d23bf7736c35",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.392Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/dijital-pazarlama-staji-nasil-bulunur": {
@@ -3397,8 +3397,8 @@
  "https://eduentry.com/tr/blog/gramer-okulu-giris-sartlari-2026": {
   "hash": "0e90306ed8c991f651783179a8f6e554",
   "changed": "2026-12-25T10:22:16.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.405Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/ib-diploma-nedir-turkiye-universite-avantaji": {
@@ -3411,8 +3411,8 @@
  "https://eduentry.com/tr/blog/is-deneyimi-lise-ingiltere": {
   "hash": "15a3aab9c8baa298d495aed3ddc471d4",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.807Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/is-deneyimine-nasil-hazirlanilir": {
@@ -3446,8 +3446,8 @@
  "https://eduentry.com/tr/blog/kuresel-akademik-kiyaslama-raporu-2026": {
   "hash": "7cc697439c3db50b931d12b0fb3c3efb",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.286Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/lise-staji-faydalari-universite": {
@@ -3565,8 +3565,8 @@
  "https://eduentry.com/tr/blog/siber-guvenlik-staji-nasil-bulunur": {
   "hash": "17e40806066ad5d40bf6754584f3f9ce",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.045Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/staj-belgesi-nasil-alinir": {
@@ -3579,8 +3579,8 @@
  "https://eduentry.com/tr/blog/staj-defteri-nasil-doldurulur": {
   "hash": "c79b68354d00316b0d1c77cd00e99254",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-22T13:36:25.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.160Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/staj-degerlendirme-formu": {
@@ -3642,29 +3642,29 @@
  "https://eduentry.com/tr/blog/standart-puan-nedir": {
   "hash": "ab26323e5191ec40d7e12bcf59e9719b",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:31.404Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/uluslararasi-staj-programlari": {
   "hash": "0e694ba9492bb004a3510b63709dda92",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": "2026-11-18T20:41:02.000Z",
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.274Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/universiteden-once-teknoloji-staji": {
   "hash": "fed10c0e1f608224a87f2f9678464e4e",
   "changed": "2026-12-26T21:38:45.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:34.926Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/ust-zeka-testine-nasil-hazirlanilir": {
   "hash": "1be90c3e79c04b793ec5cd125d61b94c",
   "changed": "2026-12-25T10:22:16.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:41.525Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/tr/blog/veri-analitigi-kariyer-rehberi": {
@@ -3768,8 +3768,8 @@
  "https://eduentry.com/uae": {
   "hash": "afcdb89c46cd6daa99ccea9c74957779",
   "changed": "2026-12-26T22:42:48.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.325Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/uae/cat4-test-guide": {
@@ -3796,22 +3796,22 @@
  "https://eduentry.com/us": {
   "hash": "4445c502d7d825e51fc3b0cb800aadc3",
   "changed": "2026-12-26T22:42:48.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.443Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/us/cogat-score-lookup": {
   "hash": "174ad2b17806143767a222bc4c71f2ac",
   "changed": "2026-12-26T22:42:48.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.568Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/us/gifted-program-testing": {
   "hash": "91914077ed3ca325b08ac35a3c95b17e",
   "changed": "2026-12-26T22:42:48.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.686Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/us/nwea-map-scores": {
@@ -3845,8 +3845,8 @@
  "https://eduentry.com/zh/blog": {
   "hash": "8db83ce37023955f19a1b7c41a0f1d98",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:40.940Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/zh/blog/11-plus-kaoshi-wanzheng-zhinan": {
@@ -3859,8 +3859,8 @@
  "https://eduentry.com/zh/blog/2026-nian-quanqiu-xueshu-biaozhun-baogao": {
   "hash": "9f2e9a6efddd19db1d375fc00af015e5",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.224Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/zh/blog/65-ge-ai-wu-fa-zidong-hua-de-zhiye": {
@@ -4083,8 +4083,8 @@
  "https://eduentry.com/zh/blog/shenme-shi-biaozhunhua-fenshu": {
   "hash": "486de433f45c74e0b85ffc623fe3ed6c",
   "changed": "2026-12-26T23:04:39.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:32.106Z",
+  "refused": null,
   "indexnow": "2026-12-26T23:16:48.000Z"
  },
  "https://eduentry.com/zh/blog/shixi-di-yi-tian": {
@@ -5644,8 +5644,8 @@
  "https://www.edualist.com/en/": {
   "hash": "53f8417149f4653bd87c749443b5fb9d",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:28.808Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/about/": {
@@ -5672,15 +5672,15 @@
  "https://www.edualist.com/en/ai-school-finder-dubai/": {
   "hash": "f2169765a9255cee12676fe7c3b18de2",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.388Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/": {
   "hash": "d55602ddefeb855d411177f73b412980",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.274Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/abu-dhabi-international-schools/": {
@@ -5735,8 +5735,8 @@
  "https://www.edualist.com/en/blog/before-moving-to-dubai/": {
   "hash": "09541992849bbb0a61f677119e5829ff",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.245Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/best-ap-schools-dubai/": {
@@ -5749,8 +5749,8 @@
  "https://www.edualist.com/en/blog/brighton-college-dubai-review/": {
   "hash": "cd5d474c98c20760b6e94a5744bea3dc",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.502Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/cat4-practice-test-sample-questions/": {
@@ -5833,8 +5833,8 @@
  "https://www.edualist.com/en/blog/dess-desc-dubai-review/": {
   "hash": "3439d5ec31ae93563ecad81a8d3fcd64",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.208Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/do-you-need-a-school-consultant-in-dubai/": {
@@ -5847,29 +5847,29 @@
  "https://www.edualist.com/en/blog/dubai-boarding-schools-guide/": {
   "hash": "ec43c3ece8dfe49c47fd7bf7740c01d0",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.643Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-british-school-review/": {
   "hash": "74a5fd648f6db354451c2791778eba9b",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.682Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-british-schools-a-level/": {
   "hash": "a01a0508fa27bdf0cb66c8d672d37746",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.851Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-college-review/": {
   "hash": "bde446c9f9e78290200f8ab911fd700d",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.026Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-construction-architecture-salaries/": {
@@ -5889,8 +5889,8 @@
  "https://www.edualist.com/en/blog/dubai-education-system/": {
   "hash": "b8ac64c638457cb7e20a8099ddf58563",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:23.873Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-finance-accounting-legal-salaries/": {
@@ -5938,36 +5938,36 @@
  "https://www.edualist.com/en/blog/dubai-international-schools-khda-fees-2026/": {
   "hash": "6e875e54bfd96ece9c0dd9aba8412552",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.287Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-khda-outstanding-schools/": {
   "hash": "9d8743a1cfabf9d7b7a2f9ab19748b13",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.011Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-neighbourhood-school-guide/": {
   "hash": "d73f51fb699a079221ec25156ec292bc",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.619Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-private-vs-government-school/": {
   "hash": "b177b55655f5a2625338d8834a837163",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.761Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-relocation-timeline-2027/": {
   "hash": "1c57de5b18a5dc56a7db58e2cbc90e7e",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:22.969Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-residence-visa-guide/": {
@@ -5994,8 +5994,8 @@
  "https://www.edualist.com/en/blog/dubai-school-comparison/": {
   "hash": "6b0d6a5015ea140ecb5d9478fa1fcd13",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.972Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-school-enrollment-documents-guide/": {
@@ -6008,15 +6008,15 @@
  "https://www.edualist.com/en/blog/dubai-school-fees-2026/": {
   "hash": "fa2e8d9a4ffb14f3e6056111cff64559",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.358Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-school-hidden-costs/": {
   "hash": "d31ac1ca1792bf60481c5db30baffb58",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.411Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-school-holidays/": {
@@ -6036,8 +6036,8 @@
  "https://www.edualist.com/en/blog/dubai-school-registration/": {
   "hash": "9609685fa048a89a1aef2bb6e174cfd2",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.972Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-school-scholarships/": {
@@ -6064,8 +6064,8 @@
  "https://www.edualist.com/en/blog/dubai-school-waiting-list/": {
   "hash": "36da69112b4af2ea8b8a3c186750b0d0",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.858Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-school-year-groups/": {
@@ -6118,11 +6118,11 @@
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/dubai-top-schools/": {
-  "hash": "4ea3a25554afe2cf92ff9e69ce498eab",
-  "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
-  "indexnow": "2026-12-27T13:07:44.527Z"
+  "hash": "3388cb464322517fabbad9d8e59195cc",
+  "changed": "2026-12-28T09:50:47.980Z",
+  "sent": "2026-12-28T09:51:22.519Z",
+  "refused": null,
+  "indexnow": "2026-12-28T09:50:47.980Z"
  },
  "https://www.edualist.com/en/blog/dubai-vs-abu-dhabi-cost-of-living/": {
   "hash": "2a87a7bc591eb5dfcca4dd275ed1922b",
@@ -6211,8 +6211,8 @@
  "https://www.edualist.com/en/blog/how-to-apply-dubai-school/": {
   "hash": "c02abae30503b853fd73bab4be5e98ff",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.613Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/how-to-pass-international-school-interview/": {
@@ -6225,15 +6225,15 @@
  "https://www.edualist.com/en/blog/ib-diploma-university-requirements/": {
   "hash": "5b18ddf3216d3b1e28b913e94ea395c9",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.444Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/ib-vs-a-level-vs-ap/": {
   "hash": "b21fadb967c59cb8991f835395eb37cf",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.204Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/international-education-cost/": {
@@ -6274,22 +6274,22 @@
  "https://www.edualist.com/en/blog/jumeirah-college-dubai-review/": {
   "hash": "0f3f5fb41e5ac40a17ba36287193378e",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.749Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/kings-school-dubai-review/": {
   "hash": "121b580bba315a79763be5ddee7922df",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.447Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/limited-english-child-dubai-school/": {
   "hash": "9d6ffb143b8402bd94d671d5927ce402",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.673Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/my-child-cant-learn-english/": {
@@ -6316,15 +6316,15 @@
  "https://www.edualist.com/en/blog/my-sons-english-was-good-enough/": {
   "hash": "81323ea2a4ddec6c1d0d581f9f75a61b",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.874Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/nord-anglia-dubai-review/": {
   "hash": "e53aef28b2667ed21fd2591598f936ac",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.216Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/pisa-2025-early-work-experience/": {
@@ -6372,8 +6372,8 @@
  "https://www.edualist.com/en/blog/repton-school-dubai-review/": {
   "hash": "0a802d549fe133eb7259ccc9109f476e",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.262Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/robert-kolej-fees-2026/": {
@@ -6386,8 +6386,8 @@
  "https://www.edualist.com/en/blog/safa-community-school-dubai-review/": {
   "hash": "9b01721bb2eafb47f9060e7490fc8592",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.988Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/school-enrolment-canada/": {
@@ -6428,15 +6428,15 @@
  "https://www.edualist.com/en/blog/searching-for-turkish-school-dubai/": {
   "hash": "7b9f36e0c20a38a8e2cc89a1e32edd6e",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:23.497Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/should-my-child-study-abroad/": {
   "hash": "c2d20a08248a715b5329efd79aca7946",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:23.756Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/shy-and-insecure-child/": {
@@ -6449,15 +6449,15 @@
  "https://www.edualist.com/en/blog/sunmarke-school-dubai-review/": {
   "hash": "4aa498c0a0de64ba4d345f20de76fc5a",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.797Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/swiss-international-scientific-school-dubai-review/": {
   "hash": "2c4c1309cfd8a6116176cec9527283cb",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:23.375Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/teen-moving-abroad-adjustment/": {
@@ -6491,8 +6491,8 @@
  "https://www.edualist.com/en/blog/turkey-vs-dubai-school-fees/": {
   "hash": "1156e9557157207931576f27f63a0874",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.055Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/turkish-families-dubai-school-guide/": {
@@ -6505,8 +6505,8 @@
  "https://www.edualist.com/en/blog/turkish-school-in-dubai/": {
   "hash": "e727dd86f315e14944188b4d55f53982",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.735Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/blog/turkish-school-in-germany/": {
@@ -6603,8 +6603,8 @@
  "https://www.edualist.com/en/blog/year-6-to-year-7-transition-dubai/": {
   "hash": "6a6d50b7947067dd92186eb707306dea",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.525Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/dubai-salary-calculator/": {
@@ -6617,8 +6617,8 @@
  "https://www.edualist.com/en/dubai/": {
   "hash": "e1d7f289702e0171ed23af459e2fec18",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.042Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/dubai/school-transfer/": {
@@ -6652,8 +6652,8 @@
  "https://www.edualist.com/en/international-school-fees-comparison/": {
   "hash": "f1ee0912bb704c337de418fb3df0b5e5",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.737Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/en/privacy-policy/": {
@@ -6694,8 +6694,8 @@
  "https://www.edualist.com/tr/blog/": {
   "hash": "c5465cf66ccbe19346cc92e3e995818e",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.161Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/abd-okul-kayit-rehberi/": {
@@ -6778,8 +6778,8 @@
  "https://www.edualist.com/tr/blog/brighton-college-dubai-incelemesi/": {
   "hash": "d377c2c2fa029f8ea35e7133d206978a",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.388Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/cat4-hazirligi-dubai/": {
@@ -6876,8 +6876,8 @@
  "https://www.edualist.com/tr/blog/cocugumu-yurtdisinda-okutmali-miyim/": {
   "hash": "7bde2f6ae44037c2b00c7dda6c9e21d2",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:23.638Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/cocugumun-guclu-yonleri/": {
@@ -6897,8 +6897,8 @@
  "https://www.edualist.com/tr/blog/dess-desc-dubai-incelemesi/": {
   "hash": "955cc0fbdfa9127cdb495c46781e5a81",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:38.090Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-amerikan-mufredat-ap-okullari/": {
@@ -6925,15 +6925,15 @@
  "https://www.edualist.com/tr/blog/dubai-british-school-incelemesi/": {
   "hash": "6d4e229abb0df6deb9f7086458b86b2a",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.565Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-college-incelemesi/": {
   "hash": "1a3ee6cde6071de416432fb5e8ef5ecd",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.912Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-eal-destekli-okullar/": {
@@ -6944,18 +6944,18 @@
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-egitim-sistemi/": {
-  "hash": "c4c978ce1dc8a88ff245af524072e06f",
-  "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
-  "indexnow": "2026-12-27T13:07:44.527Z"
+  "hash": "dae63537510a7818b5ddd9be999ccc83",
+  "changed": "2026-12-28T09:50:47.980Z",
+  "sent": "2026-12-28T09:51:22.663Z",
+  "refused": null,
+  "indexnow": "2026-12-28T09:50:47.980Z"
  },
  "https://www.edualist.com/tr/blog/dubai-en-iyi-uluslararasi-okullar/": {
-  "hash": "7e200fd28bf4277417d157ce0c41df35",
-  "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
-  "indexnow": "2026-12-27T13:07:44.527Z"
+  "hash": "d94fad79dd269b05630032181f953851",
+  "changed": "2026-12-28T09:50:47.980Z",
+  "sent": "2026-12-28T09:51:22.815Z",
+  "refused": null,
+  "indexnow": "2026-12-28T09:50:47.980Z"
  },
  "https://www.edualist.com/tr/blog/dubai-expat-cocuk-akademik-destek/": {
   "hash": "4ae9b56c8d1049cd57280c851c100e65",
@@ -6967,15 +6967,15 @@
  "https://www.edualist.com/tr/blog/dubai-gcse-nedir/": {
   "hash": "86b15aa88a68a61605b4082fa35a9a32",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.970Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-gelmeden-once-bilmeniz-gerekenler/": {
   "hash": "4e15360570cd5ecace4866cb70f78070",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.126Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-ib-ogrencileri-akademik-kocluk/": {
@@ -6988,8 +6988,8 @@
  "https://www.edualist.com/tr/blog/dubai-ib-okul-secimi/": {
   "hash": "b28f908d71f967daf17a0ad5f4a4623b",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.363Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-ib-okullari-mezun-basarisi/": {
@@ -7009,15 +7009,15 @@
  "https://www.edualist.com/tr/blog/dubai-ilkokul-ortaokul-gecisi/": {
   "hash": "888a3ca0734a9fcf16e6c9369f04b8f6",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:28.105Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-ingiliz-okullari-a-level/": {
   "hash": "05926bed7e8425d415bb3b64268477e7",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.736Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-international-academy-incelemesi/": {
@@ -7030,8 +7030,8 @@
  "https://www.edualist.com/tr/blog/dubai-khda-okul-dereceleri-ucret-karsilastirmasi/": {
   "hash": "3bbfdb2710136f5e57f9e92e709474fe",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.168Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-lise-secimi/": {
@@ -7100,8 +7100,8 @@
  "https://www.edualist.com/tr/blog/dubai-okul-basvuru-nasil-yapilir/": {
   "hash": "5f168f1f4923a2fd9319a58f7daf91dd",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.479Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-okul-basvuru-takvimi-2027/": {
@@ -7114,8 +7114,8 @@
  "https://www.edualist.com/tr/blog/dubai-okul-bekleme-listesi/": {
   "hash": "c8fca201d8be2f8e02d8c985dd7f3dae",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:24.733Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-okul-burs-imkanlari/": {
@@ -7135,8 +7135,8 @@
  "https://www.edualist.com/tr/blog/dubai-okul-gizli-maliyetler/": {
   "hash": "2bfae6b8596d770a597a99142953f2eb",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:27.992Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-okul-kaydi-apostil-rehberi/": {
@@ -7156,8 +7156,8 @@
  "https://www.edualist.com/tr/blog/dubai-okul-kayit-sezonu-ne-zaman-baslar/": {
   "hash": "b69593caa47eccac39a10965eb6d3037",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.091Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-okul-seciminde-5-hata/": {
@@ -7177,15 +7177,15 @@
  "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-2026/": {
   "hash": "7dd2e99de290a170b10381cf7cedc48c",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.213Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-okul-ucretleri-tl/": {
   "hash": "1f7f761ceb1cab739cec69fccfbcf510",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:28.464Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-okul-universite-yerlesim/": {
@@ -7219,15 +7219,15 @@
  "https://www.edualist.com/tr/blog/dubai-ozel-okul-mu-devlet-okulu-mu/": {
   "hash": "1bc99b32f22da618083e35ca62f45608",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.495Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-semt-okul-haritasi/": {
   "hash": "dbf95efab2d16b7f6d32706f832f0dbe",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:28.345Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-semt-rehberi/": {
@@ -7240,16 +7240,16 @@
  "https://www.edualist.com/tr/blog/dubai-tasima-takvimi-2027/": {
   "hash": "3dc74b12adf015e364724c784c468ac3",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:23.107Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-top-10-okullari/": {
-  "hash": "f986d9fe65d202e2f2bec9801d231cdf",
-  "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
-  "indexnow": "2026-12-27T13:07:44.527Z"
+  "hash": "8f27531159754f2688f686eafb979815",
+  "changed": "2026-12-28T09:50:47.980Z",
+  "sent": "2026-12-28T09:51:22.214Z",
+  "refused": null,
+  "indexnow": "2026-12-28T09:50:47.980Z"
  },
  "https://www.edualist.com/tr/blog/dubai-turk-aileler-okul-rehberi/": {
   "hash": "156b6472890f35bd91f33e3aabef6f48",
@@ -7261,8 +7261,8 @@
  "https://www.edualist.com/tr/blog/dubai-turk-okulu-var-mi/": {
   "hash": "2c5761a4e375b9e6e3fc3d9803e3d767",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.616Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-turk-toplulugu-mahalleler/": {
@@ -7275,22 +7275,22 @@
  "https://www.edualist.com/tr/blog/dubai-turkce-dil-koruma/": {
   "hash": "c9f15fce74f9936a1372878ee58d7577",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:28.581Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-yasam-maliyeti-2026/": {
   "hash": "c4542763e9a0f694b5a8515c9e2553e8",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:25.853Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/dubai-yatili-okul-rehberi/": {
   "hash": "481cd13e8423645ff27a3e9915334ca7",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:28.224Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/eal-nedir/": {
@@ -7401,8 +7401,8 @@
  "https://www.edualist.com/tr/blog/ib-alevel-amerikan-mufredat-karsilastirma/": {
   "hash": "5c45d31b2106d044c8d16364d1a52bd3",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.088Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/ib-de-zorlaniyorum-akademik-koc/": {
@@ -7415,8 +7415,8 @@
  "https://www.edualist.com/tr/blog/ib-diploma-universite-basvuru/": {
   "hash": "79ce1a0f086da2d9139c71f8646fb70b",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.326Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/ib-gecisinde-akademik-kocluk/": {
@@ -7436,8 +7436,8 @@
  "https://www.edualist.com/tr/blog/ingilizcesi-yetersiz-cocuk-dubai-okulu-uyum/": {
   "hash": "1060bd59e49546010d91eb2ecaba8103",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.558Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/ingiltere-devlet-ozel-okul/": {
@@ -7499,8 +7499,8 @@
  "https://www.edualist.com/tr/blog/jumeirah-college-dubai-incelemesi/": {
   "hash": "4937898690ff94e65efcf63d65c13d7f",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.630Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/kanada-okul-kayit-rehberi/": {
@@ -7527,8 +7527,8 @@
  "https://www.edualist.com/tr/blog/kings-school-dubai-incelemesi/": {
   "hash": "b9b99ddaa8ac791be27d0ff6ce5ae960",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.334Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/kizim-sinifin-zemininde-yatiyordu/": {
@@ -7569,8 +7569,8 @@
  "https://www.edualist.com/tr/blog/nord-anglia-dubai-incelemesi/": {
   "hash": "72ed121b7ffac0523d579011a47b417d",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:36.101Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/oglumun-ingilizcesi-iyiydi/": {
@@ -7632,8 +7632,8 @@
  "https://www.edualist.com/tr/blog/repton-school-dubai-incelemesi/": {
   "hash": "568d9a0d1f8b7bc04a58bdea69534fd7",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:37.140Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/robert-kolej-ucreti-2026/": {
@@ -7646,8 +7646,8 @@
  "https://www.edualist.com/tr/blog/safa-community-school-dubai-incelemesi/": {
   "hash": "2bc891a8271e46b03f8dbd76d1aeb03a",
   "changed": "2026-12-26T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:35.867Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/sunmarke-school-dubai-incelemesi/": {
@@ -7660,22 +7660,22 @@
  "https://www.edualist.com/tr/blog/swiss-international-scientific-school-dubai-incelemesi/": {
   "hash": "4594f51f1111ac63d017090a1b8fbfb7",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:23.238Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/turk-egitim-sisteminden-uluslararasi-okula-gecis/": {
   "hash": "afa34363ddaec8b73f5f2cc641fcb113",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.792Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/turkiye-dubai-okul-ucreti-karsilastirma/": {
   "hash": "b34a8ceb9af9af7a75b471decfd8401a",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:26.911Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/blog/turkiye-egitim-sistemi-neden-yetmiyor/": {
@@ -7786,15 +7786,15 @@
  "https://www.edualist.com/tr/dubai-okul-bulucu-edubot/": {
   "hash": "d183009856a2d065fbeab3d931a46b97",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.618Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/dubai/": {
   "hash": "cdd38f1742643bade67828549e649c7a",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:28.925Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/dubai/okul-degistirme/": {
@@ -7828,8 +7828,8 @@
  "https://www.edualist.com/tr/ozel-okul-ucretleri-karsilastirma-2026/": {
   "hash": "a84f92efa5245d272d3e67e862a0de73",
   "changed": "2026-12-27T00:00:00.000Z",
-  "sent": null,
-  "refused": "2026-12-27T13:07:44.527Z",
+  "sent": "2026-12-28T09:51:29.508Z",
+  "refused": null,
   "indexnow": "2026-12-27T13:07:44.527Z"
  },
  "https://www.edualist.com/tr/ucretsiz-seminer/": {
