@@ -1,4 +1,4 @@
-// Daily job for all our sites: tells Google, Bing and Yandex about new and changed pages.
+// Job for all our sites, a few times a day: tells Google, Bing and Yandex about new and changed pages.
 // Runs from .github/workflows/indexing.yml. Needs Node 22.18 or later.
 //
 //   node scripts/indexing/run.mjs <state.json> [--dry-run] [--limit=50]
@@ -44,6 +44,11 @@ async function get(url) {
 /** Every page in a sitemap, or in the sitemaps it points to: url -> date it states, if any. */
 async function readSitemap(url) {
   const xml = await get(url)
+  if (!/<(urlset|sitemapindex)[\s>]/.test(xml)) {
+    // Our web host's bot protection can answer "OK" with a page of its own.
+    const text = xml.replace(/<(script|style)[\s>][\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
+    throw new Error(`${url} answered with something else, probably bot protection: "${text.slice(0, 150)}"`)
+  }
   const pages = new Map()
   for (const [, tag, body] of xml.matchAll(/<(url|sitemap)>([\s\S]*?)<\/\1>/g)) {
     const loc = body.match(/<loc>\s*([^<]+?)\s*<\/loc>/)?.[1].replaceAll('&amp;', '&')
