@@ -15,5 +15,11 @@ Sitemap: https://eduentry.ai/sitemap.xml
 `
 
 export function GET() {
-  return new Response(BODY, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } })
+  return new Response(BODY, {
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+      // Cloudflare stores this file. Without a limit Next.js allows a year, so changes never show.
+      'Cache-Control': 'public, max-age=3600',
+    },
+  })
 }
