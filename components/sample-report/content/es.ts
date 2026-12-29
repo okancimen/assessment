@@ -126,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: '¿Para qué edades está diseñada la evaluación?',
-      a: 'La evaluación de Eduentry está diseñada para niños de 7 a 14 años, abarcando primaria y los primeros cursos de secundaria. Las preguntas y la dificultad inicial se eligen según la edad de tu hijo, y después la dificultad se adapta a sus respuestas.',
+      a: 'La evaluación de Eduentry está diseñada para niños y adolescentes de 6 a 17 años, y abarca primaria y secundaria. Las preguntas y la dificultad inicial se eligen según la edad de tu hijo, y después la dificultad se adapta a sus respuestas.',
     },
     {
       q: '¿Puedo compartir el informe con el profesor o el colegio de mi hijo?',

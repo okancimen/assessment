@@ -126,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'À quelle tranche d\'âge l\'évaluation s\'adresse-t-elle ?',
-      a: 'L\'évaluation Eduentry s\'adresse aux enfants de 7 à 14 ans, du primaire au début du secondaire. Les questions et la difficulté de départ sont choisies selon l\'âge de votre enfant, puis la difficulté s\'adapte à ses réponses.',
+      a: 'L\'évaluation Eduentry s\'adresse aux enfants et adolescents de 6 à 17 ans, du primaire à la fin du secondaire. Les questions et la difficulté de départ sont choisies selon l\'âge de votre enfant, puis la difficulté s\'adapte à ses réponses.',
     },
     {
       q: 'Puis-je partager le rapport avec l\'enseignant ou l\'école de mon enfant ?',

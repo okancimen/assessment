@@ -138,7 +138,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/tools/cat4-score-lookup`,          lastModified: '2026-12-09', changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/tools/11-plus-sas-checker`,        lastModified: '2026-12-09', changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/tools/pisa-score-lookup`,          lastModified: '2026-12-09', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${BASE}/sample-report`,   lastModified: '2026-10-04', changeFrequency: 'monthly', priority: 0.8, alternates: SAMPLE_REPORT_ALTERNATES },
+    { url: `${BASE}/sample-report`,   lastModified: '2026-12-29', changeFrequency: 'monthly', priority: 0.8, alternates: SAMPLE_REPORT_ALTERNATES },
     { url: `${BASE}/sample-report/personality`, lastModified: '2026-10-13', changeFrequency: 'monthly', priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}/blog`,
@@ -255,7 +255,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/es/informe-de-ejemplo-personalidad`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.es}`,
-      lastModified: '2026-12-23',
+      lastModified: '2026-12-29',
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
@@ -305,7 +305,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/tr/staj`, lastModified: '2026-11-10', changeFrequency: 'monthly' as const, priority: 0.8 },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.tr}`,
-      lastModified: '2026-12-23',
+      lastModified: '2026-12-29',
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
@@ -354,7 +354,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/fr/exemple-rapport-personnalite`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.fr}`,
-      lastModified: '2026-12-23',
+      lastModified: '2026-12-29',
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
@@ -403,7 +403,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/ar/namudhaj-taqrir-shakhsiya`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.ar}`,
-      lastModified: '2026-12-23',
+      lastModified: '2026-12-29',
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
@@ -452,7 +452,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/ru/primer-otcheta-lichnosti`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.ru}`,
-      lastModified: '2026-12-23',
+      lastModified: '2026-12-29',
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,
@@ -501,7 +501,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/zh/xingge-yangben-baogao`, lastModified: '2026-10-13', changeFrequency: 'monthly' as const, priority: 0.8, alternates: PERSONALITY_SAMPLE_ALTERNATES },
     {
       url: `${BASE}${SAMPLE_REPORT_PATHS.zh}`,
-      lastModified: '2026-12-23',
+      lastModified: '2026-12-29',
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       alternates: SAMPLE_REPORT_ALTERNATES,

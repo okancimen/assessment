@@ -126,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'Değerlendirme hangi yaş aralığı için tasarlandı?',
-      a: 'Eduentry değerlendirmesi 7–14 yaş arası çocuklar için tasarlanmıştır ve ilkokul ile ortaokulun ilk yıllarını kapsar. Sorular ve başlangıç zorluğu çocuğunuzun yaşına göre seçilir; zorluk daha sonra verdiği yanıtlara göre uyarlanır.',
+      a: 'Eduentry değerlendirmesi 6–17 yaş arası çocuklar için tasarlanmıştır ve ilkokul, ortaokul ve lise yıllarını kapsar. Sorular ve başlangıç zorluğu çocuğunuzun yaşına göre seçilir; zorluk daha sonra verdiği yanıtlara göre uyarlanır.',
     },
     {
       q: 'Raporu çocuğumun öğretmeni veya okuluyla paylaşabilir miyim?',

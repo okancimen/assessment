@@ -126,7 +126,7 @@ const content: SampleReportContent = {
     },
     {
       q: 'What age range is the assessment designed for?',
-      a: "Eduentry's assessment is designed for children aged 7 to 14, covering primary and early secondary school years. The questions and the starting difficulty are chosen for your child's age, and the difficulty then adapts to their answers.",
+      a: "Eduentry's assessment is designed for children aged 6 to 17, covering primary and secondary school years. The questions and the starting difficulty are chosen for your child's age, and the difficulty then adapts to their answers.",
     },
     {
       q: "Can I share the report with my child's teacher or school?",
