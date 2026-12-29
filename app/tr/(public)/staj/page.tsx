@@ -132,6 +132,10 @@ const PROCESS: PostLink[] = [
   { slug: 'staj-defteri-nasil-doldurulur', title: 'Staj Defteri Nasıl Doldurulur?', desc: 'Günlük format, örnek ifadeler, kim imzalar, staj fişi ve zarfı açıklamalı.' },
   { slug: 'staj-sigortasi-nedir', title: 'Staj Sigortası Nedir?', desc: 'Kim öder, neyi kapsar, emekliliğe etkisi — lise ve üniversite öğrencileri için.' },
   { slug: 'stajyer-maasi-ne-kadar', title: 'Stajyer Maaşı Ne Kadar?', desc: '2026 Türkiye staj ücreti, asgari ücret ile ilişkisi ve sektöre göre farklar.' },
+  { slug: 'zorunlu-staj-haklari', title: 'Zorunlu Staj Hakları', desc: 'Ücret, sigorta, çalışma saatleri ve izin: lise ve üniversite stajyerinin hakları.' },
+  { slug: 'staj-raporu-nasil-yazilir', title: 'Staj Raporu Nasıl Yazılır?', desc: 'Girişten sonuca bölüm bölüm yapı, örnek ifadeler ve sık yapılan hatalar.' },
+  { slug: 'staj-degerlendirme-formu', title: 'Staj Değerlendirme Formu Nasıl Doldurulur?', desc: 'Formu kim doldurur, hangi kriterler puanlanır? İşveren ve koordinatör rehberi.' },
+  { slug: 'staj-belgesi-nasil-alinir', title: 'Staj Belgesi Nereden ve Nasıl Alınır?', desc: 'Örnek belge metni ve işyerine gönderilecek e-posta.' },
 ]
 
 const WHY: PostLink[] = [
@@ -250,7 +254,7 @@ export default function TRStajPage() {
           {/* Section: Staj Sürecinde */}
           <section className="mb-10">
             <h2 className="text-xl font-bold text-gray-900 mb-1">Staj Sürecinde</h2>
-            <p className="text-sm text-gray-500 mb-4">Defteri, sigortası, ücreti</p>
+            <p className="text-sm text-gray-500 mb-4">Defter, rapor, belge, sigorta, ücret ve haklar</p>
             <PostGrid posts={PROCESS} />
           </section>
 

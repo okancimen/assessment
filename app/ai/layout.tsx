@@ -94,14 +94,6 @@ const SCHEMA = {
       description: 'Free internship readiness assessment for students aged 14–18 across Technology, Business, Data Analytics, and Digital Marketing tracks.',
       publisher: { '@id': 'https://eduentry.ai/#organization' },
       inLanguage: ['en', 'tr', 'es', 'fr', 'ar', 'ru', 'zh'],
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: {
-          '@type': 'EntryPoint',
-          urlTemplate: 'https://eduentry.ai/insights?q={search_term_string}',
-        },
-        'query-input': 'required name=search_term_string',
-      },
     },
   ],
 }

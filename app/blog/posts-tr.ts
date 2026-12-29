@@ -2602,13 +2602,13 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       'Staj raporu nasıl yazılır? Giriş, işyeri tanıtımı, yapılan görevler, kazanılan beceriler ve sonuç bölümleri. Üniversite zorunlu stajı için 2026 örnek yapısı, cümleler ve sık yapılan hatalar.',
     tldr: 'Staj raporu, staj süresinde yapılan işleri, kazanılan becerileri ve genel değerlendirmeyi belgeleyen formal bir yazıdır. Üniversite zorunlu stajlarında not almak için genellikle staj defteriyle birlikte teslim edilir. Rapor beş temel bölümden oluşur: giriş ve amaç, işyeri/kurum tanıtımı, yapılan görevler ve projeler, kazanılan beceriler ve gelişim, sonuç ve öz değerlendirme.',
     date: '2026-11-13',
-    dateModified: '2026-11-13',
-    readTime: '8 dk okuma',
+    dateModified: '2026-12-30',
+    readTime: '6 dk okuma',
     tags: ['Staj', 'Staj Raporu', 'Zorunlu Staj', 'Üniversite', 'Kariyer Rehberi'],
     faqs: [
       {
         q: 'Staj raporu kaç sayfa olmalıdır?',
-        a: 'Çoğu üniversite 5–15 sayfa arası bir uzunluk bekler; bölüme göre farklılık göstebilir. Kısa ama içerik dolu bir rapor, boş sözlerle dolu uzun bir rapordan her zaman daha iyidir. Raporun uzunluğunu bölüm staj yönergesinden veya staj koordinatöründen teyit edin; bazı fakülteler kesin sayfa sınırı belirlemektedir.',
+        a: 'Çoğu üniversite 5–15 sayfa arası bir uzunluk bekler; bölüme göre farklılık gösterebilir. Kısa ama içerik dolu bir rapor, boş sözlerle dolu uzun bir rapordan her zaman daha iyidir. Raporun uzunluğunu bölüm staj yönergesinden veya staj koordinatöründen teyit et; bazı fakülteler kesin sayfa sınırı belirlemektedir.',
       },
       {
         q: 'Staj raporunda hangi bölümler olmalıdır?',
@@ -2620,7 +2620,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       },
       {
         q: 'Staj raporu staj defterinden farkı nedir?',
-        a: 'Staj defteri günlük faaliyet kaydıdır — her çalışma günü doldurulur, kurum amiri tarafından imzalanır ve süreç odaklıdır. Staj raporu ise staj bitiminde yazılan, tüm deneyimi değerlendiren analitik bir özet belgesidir. Bazı bölümler yalnızca birini, bazıları her ikisini de ister; bölüm yönergesini kontrol edin.',
+        a: 'Staj defteri günlük faaliyet kaydıdır — her çalışma günü doldurulur, kurum amiri tarafından imzalanır ve süreç odaklıdır. Staj raporu ise staj bitiminde yazılan, tüm deneyimi değerlendiren analitik bir özet belgesidir. Bazı bölümler yalnızca birini, bazıları her ikisini de ister; bölüm yönergesini kontrol et.',
       },
       {
         q: 'Staj raporu hangi programa yazılır, nasıl teslim edilir?',

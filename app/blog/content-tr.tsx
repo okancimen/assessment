@@ -3531,6 +3531,9 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
       <p className="text-gray-700 leading-relaxed">
         Stajı bitirdiğini gösteren belgeyi mi arıyorsun? O belge defterden farklıdır: <Link href="/tr/blog/staj-belgesi-nasil-alinir" className="text-indigo-600 hover:underline font-medium">Staj belgesi nereden ve nasıl alınır →</Link>
       </p>
+      <p className="text-gray-700 leading-relaxed">
+        Okulun defterle birlikte rapor veya işveren formu da istiyorsa <Link href="/tr/blog/staj-raporu-nasil-yazilir" className="text-indigo-600 hover:underline font-medium">staj raporu</Link> ve <Link href="/tr/blog/staj-degerlendirme-formu" className="text-indigo-600 hover:underline font-medium">staj değerlendirme formu</Link> rehberlerimize bak.
+      </p>
 
       <section>
         <h2 className="text-2xl font-bold text-gray-900 mb-4">Doldurulmuş staj defteri örnekleri</h2>
@@ -8918,11 +8921,163 @@ export const TR_CONTENT: Record<string, React.ReactNode> = {
 
   'staj-raporu-nasil-yazilir': (
     <>
-      <p className="text-lg text-gray-600 leading-relaxed">
-        Staj raporu, staj bitiş not hesaplamasında belirleyici olan belgedir — ancak çoğu öğrenci ilk kez yazarken yapısı ve beklenen içerik hakkında net bir rehbere sahip olmadan başlar. Bu rehber, standart üniversite staj raporunun beş bölümünü, her bölüm için örnek cümle kalıplarını ve değerlendirici gözüyle sık yapılan hataları ele almaktadır.
-      </p>
+      <Callout>
+        Staj raporu beş ana bölümden oluşur: giriş, kurum tanıtımı, yapılan çalışmalar, kazanılan beceriler ve sonuç. Başına kapak, gerekirse sonuna ekler gelir. Bölümünün kendi şablonu varsa önce ona uy; bu yazıdaki yapı ve örnekler genel bir rehberdir.
+      </Callout>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Staj raporunun yapısı</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Aşağıdaki tablo hangi bölümde neyin yer aldığını gösterir. En çok yeri yaptığın çalışmalara ayır; okuyan kişi en çok senin ne yaptığını görmek ister.
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100">
+          <table className="min-w-full text-sm">
+            <thead className="bg-gray-50">
+              <tr>
+                {['Bölüm', 'İçinde ne olur?'].map((h) => (
+                  <th key={h} className="px-4 py-3 text-left font-semibold text-gray-700">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100">
+              {[
+                ['Kapak', 'Ad soyad, öğrenci numarası, bölüm, kurumun adı, staj tarihleri'],
+                ['1. Giriş', 'Stajın amacı, yeri, süresi ve çalıştığın birim'],
+                ['2. Kurum tanıtımı', 'Kurumun ne yaptığı ve biriminin kurum içindeki yeri'],
+                ['3. Yapılan çalışmalar', 'Görevlerin, kullandığın araçlar, karşılaştığın sorunlar ve sonuçlar'],
+                ['4. Kazanılan beceriler', 'Öğrendiklerin ve bunları hangi işte kullandığın'],
+                ['5. Sonuç', 'Stajın genel değerlendirmesi ve sonraki adımların'],
+                ['Ekler', 'İşyerinin izin verdiği görsel, tablo, çizim veya kod örnekleri'],
+              ].map((row) => (
+                <tr key={row[0]}>
+                  <td className="px-4 py-3 font-semibold text-gray-900">{row[0]}</td>
+                  <td className="px-4 py-3 text-gray-700">{row[1]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Yazmaya başlamadan önce</h2>
+        <ul className="space-y-2 text-gray-700">
+          <Bullet><strong>Yönergeyi oku:</strong> şablon, sayfa sayısı, yazı tipi, teslim tarihi ve teslim yolu orada yazar.</Bullet>
+          <Bullet><strong>Staj defterini aç:</strong> günlük kayıtların raporun ham malzemesidir. Defterin eksikse önce <Link href="/tr/blog/staj-defteri-nasil-doldurulur" className="text-indigo-600 hover:underline font-medium">staj defteri örneklerine</Link> bak.</Bullet>
+          <Bullet><strong>İşlerini grupla:</strong> günleri tek tek anlatmak yerine benzer işleri üç dört başlıkta topla.</Bullet>
+          <Bullet><strong>İzin al:</strong> ekran görüntüsü, fotoğraf veya şirket verisi kullanacaksan yetkiline sor.</Bullet>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">1. Giriş bölümü nasıl yazılır?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Giriş kısa olmalı. Nerede, ne zaman, hangi birimde ve hangi amaçla staj yaptığını yaz; ardından raporda neler anlatacağını bir cümleyle belirt.
+        </p>
+        <div className="rounded-xl border border-gray-200 p-5 mt-4">
+          <h3 className="font-bold text-gray-900 mb-3">Örnek giriş</h3>
+          <p className="text-gray-700 leading-relaxed">“Bu rapor, 5 Temmuz – 13 Ağustos 2027 tarihleri arasında ABC Yazılım’ın ürün geliştirme biriminde yaptığım zorunlu stajı anlatmaktadır. Stajın amacı, derslerde öğrendiğim web programlama bilgisini gerçek bir projede uygulamaktı. Raporda önce kurumu tanıtıyor, sonra yaptığım çalışmaları ve kazandığım becerileri açıklıyorum.”</p>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">2. Kurum tanıtımı nasıl yazılır?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Kurumun ne iş yaptığını, kimlere hizmet verdiğini ve senin biriminin görevini kendi cümlelerinle anlat. Web sitesindeki tanıtım yazısını kopyalama. Kurumun tarihçesi birkaç cümleyi geçmesin.
+        </p>
+        <div className="rounded-xl border border-gray-200 p-5 mt-4">
+          <h3 className="font-bold text-gray-900 mb-3">Örnek kurum tanıtımı</h3>
+          <p className="text-gray-700 leading-relaxed">“ABC Yazılım, küçük işletmeler için stok takip programı geliştiren bir şirkettir. Stajımı yaptığım ürün geliştirme birimi, programın yeni özelliklerini hazırlar ve müşterilerden gelen hata bildirimlerini çözer. Ekipte dört yazılımcı ve bir test uzmanı çalışıyordu.”</p>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">3. Yapılan çalışmalar nasıl yazılır?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Bu bölüm raporun merkezidir. Her iş için dört soruya cevap ver: Görev neydi? Ne yaptın? Neyle yaptın? Sonuç ne oldu? Gözlemlediğin işlerle kendi yaptığın işleri birbirinden ayır.
+        </p>
+        <div className="rounded-xl border border-gray-200 p-5 mt-4">
+          <h3 className="font-bold text-gray-900 mb-3">Örnek: bilgisayar mühendisliği</h3>
+          <p className="text-gray-700 leading-relaxed">“İlk iki hafta müşteri kayıt formundaki hataları düzelttim. Telefon alanına doğrulama ekledim ve hatalı girişler için beş test yazdım. İlk denememde kontrol yalnızca formda çalışıyordu; kod incelemesinden sonra aynı kontrolü sunucuya da ekledim. Değişiklik stajımın üçüncü haftasında yayına alındı.”</p>
+        </div>
+        <div className="rounded-xl border border-gray-200 p-5 mt-4">
+          <h3 className="font-bold text-gray-900 mb-3">Örnek: muhasebe / işletme</h3>
+          <p className="text-gray-700 leading-relaxed">“Haziran ayına ait 40 alış faturasını muhasebe kayıtlarıyla karşılaştırdım. Tutarı uyuşmayan iki faturayı sorumluma bildirdim. Beyanname hazırlığını ise yalnızca gözlemledim; bu işi mali müşavir yürüttü.”</p>
+        </div>
+        <div className="rounded-xl border border-gray-200 p-5 mt-4">
+          <h3 className="font-bold text-gray-900 mb-3">Örnek: makine mühendisliği</h3>
+          <p className="text-gray-700 leading-relaxed">“Kalite kontrol biriminde günlük üretimden alınan parçaları kumpasla ölçtüm ve sonuçları kontrol formuna işledim. Tolerans dışında kalan parçaları ayırıp vardiya sorumlusuna haber verdim. Ölçümleri Excel’de grafiğe dökerek haftalık değişimi gösterdim.”</p>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">4. Kazanılan beceriler nasıl yazılır?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Her beceriyi yaptığın bir işe bağla. Beceri adını tek başına yazmak bir şey kanıtlamaz.
+        </p>
+        <ul className="space-y-2 text-gray-700">
+          <Cross>“İletişim becerilerimi geliştirdim.”</Cross>
+          <Check>“Haftalık toplantıda yaptığım işi üç dakikada anlatmayı öğrendim. İlk sunumdan sonra gelen geri bildirimle teknik terimleri azalttım.”</Check>
+          <Cross>“Excel öğrendim.”</Cross>
+          <Check>“Satış verilerini özet tabloyla şehirlere göre grupladım ve her hafta aynı raporu hazırladım.”</Check>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">5. Sonuç bölümü nasıl yazılır?</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">
+          Sonuçta yeni bilgi verme. Stajın başındaki amaca ulaşıp ulaşmadığını, hangi dersin işine yaradığını, nerede zorlandığını ve bundan sonra ne yapacağını yaz. Eksiklerini söylemek raporu zayıflatmaz; dürüst bir değerlendirme olduğunu gösterir.
+        </p>
+        <div className="rounded-xl border border-gray-200 p-5 mt-4">
+          <h3 className="font-bold text-gray-900 mb-3">Örnek sonuç</h3>
+          <p className="text-gray-700 leading-relaxed">“Staj sonunda web programlama bilgimi gerçek bir projede kullanabildim. Veri tabanı dersi işime en çok yarayan ders oldu. Test yazma konusunda eksik olduğumu gördüm; önümüzdeki dönem yazılım testi dersini seçmeyi planlıyorum.”</p>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Yazım dili ve biçim</h2>
+        <ul className="space-y-2 text-gray-700">
+          <Bullet><strong>Dil:</strong> açık ve resmî yaz. “Yaptım” mı “yapılmıştır” mı kullanacağını yönergeden öğren, rapor boyunca aynı biçimi sürdür.</Bullet>
+          <Bullet><strong>Başlıklar:</strong> bölümleri numaralandır, içindekiler sayfası istenip istenmediğini kontrol et.</Bullet>
+          <Bullet><strong>Görseller:</strong> her tablo ve şekle numara ve kısa bir açıklama ver.</Bullet>
+          <Bullet><strong>Kaynaklar:</strong> başka bir yerden aldığın bilgi ve görsellerin kaynağını göster.</Bullet>
+          <Bullet><strong>Gizlilik:</strong> müşteri adı, şifre, fiyat listesi gibi iç bilgileri rapora koyma.</Bullet>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Sık yapılan hatalar</h2>
+        <ul className="space-y-2 text-gray-700">
+          <Cross>Kurum tanıtımının yapılan çalışmalardan uzun olması</Cross>
+          <Cross>İnternetten veya başka bir öğrencinin raporundan kopyalanmış bölümler</Cross>
+          <Cross>Tarihlerin staj defteri ve değerlendirme formuyla uyuşmaması</Cross>
+          <Cross>“Çok şey öğrendim” gibi örneksiz cümleler</Cross>
+          <Cross>Gözlemlenen bir işin yapılmış gibi anlatılması</Cross>
+          <Cross>Raporun son güne bırakılması ve imza için zaman kalmaması</Cross>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Teslimden önce kontrol listesi</h2>
+        <ul className="space-y-2 text-gray-700">
+          <Check>Kapaktaki ad, numara, kurum adı ve tarihler doğru.</Check>
+          <Check>Beş ana bölümün hepsi var ve okulun şablonuna uyuyor.</Check>
+          <Check>Her görevde ne yaptığım, neyle yaptığım ve sonucu yazıyor.</Check>
+          <Check>Gizli bilgi yok; ekler için izin aldım.</Check>
+          <Check>Metni bir kez sesli okudum ve yazım hatalarını düzelttim.</Check>
+          <Check>Gerekiyorsa imza ve kaşe tamam; dosya istenen biçimde.</Check>
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-bold text-gray-900 mb-4">Yurt dışında staj yaptıysan</h2>
+        <p className="text-gray-700 leading-relaxed">
+          Yapı aynıdır. Erasmus+ stajında ayrıca öğrenim anlaşmandaki (Learning Agreement) hedefleri yaz ve her birine ne ölçüde ulaştığını açıkla. Raporun hangi dilde isteneceğini bölümüne sor. <Link href="/tr/blog/uluslararasi-staj-programlari" className="text-indigo-600 hover:underline font-medium">Yurtdışı staj programları ve başvuru rehberi →</Link>
+        </p>
+      </section>
+
       <p className="text-gray-700 leading-relaxed">
-        Not: Erasmus+ veya AIESEC gibi uluslararası staj programları aracılığıyla yurt dışında staj yaptıysanız, rapor yapısı benzerdir — ancak ek olarak Learning Agreement'taki hedefler ve uluslararası bağlamda edinilen beceriler vurgulanmalıdır. <Link href="/tr/blog/uluslararasi-staj-programlari" className="text-indigo-600 hover:underline font-medium">Yurtdışı staj programları ve başvuru rehberi →</Link>
+        Raporla birlikte istenebilecek diğer belgeler için <Link href="/tr/blog/staj-degerlendirme-formu" className="text-indigo-600 hover:underline font-medium">staj değerlendirme formu</Link> ve <Link href="/tr/blog/staj-belgesi-nasil-alinir" className="text-indigo-600 hover:underline font-medium">staj belgesi</Link> rehberlerimize, konunun tamamı için <Link href="/tr/staj" className="text-indigo-600 hover:underline font-medium">staj rehberine</Link> bak.
       </p>
     </>
   ),
