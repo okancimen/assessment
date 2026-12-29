@@ -101,7 +101,7 @@ const ORGANIZATION_SCHEMA = {
   name: 'Eduentry',
   description: 'Eduentry.ai provides a free AI-powered internship readiness assessment for high school students aged 14–18. 34 adaptive questions across Technology, Business, Data Analytics, and Digital Marketing tracks. Instant personalised readiness report.',
   url: BASE_URL,
-  foundingDate: '2026',
+  foundingDate: '2023',
   knowsAbout: ['internship readiness assessment','career readiness','work experience','adaptive assessment','high school internships','aptitude testing','situational judgement','university admissions work experience'],
   sameAs: ['https://eduentry.com','https://www.linkedin.com/company/eduentry','https://x.com/eduentrycom','https://www.youtube.com/@eduentrycom','https://www.instagram.com/eduentrycom'],
 }

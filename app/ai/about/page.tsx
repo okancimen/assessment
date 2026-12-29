@@ -52,7 +52,7 @@ export default function AboutPage() {
     logo: `${BASE_URL}/icon.png`,
     description:
       'Eduentry builds adaptive assessment tools for students. Eduentry.ai provides free internship readiness assessment for UK secondary school students aged 14–18, measuring aptitude, domain knowledge, and workplace skills across four career tracks.',
-    foundingDate: '2026',
+    foundingDate: '2023',
     sameAs: ['https://eduentry.com'],
     contactPoint: [
       {

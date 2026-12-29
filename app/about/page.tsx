@@ -91,7 +91,7 @@ const ORGANIZATION_SCHEMA = {
   url: 'https://eduentry.com',
   logo: 'https://eduentry.com/icon.png',
   description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
-  foundingDate: '2026',
+  foundingDate: '2023',
   areaServed: 'Worldwide',
   sameAs: [
     'https://www.linkedin.com/company/eduentry',
@@ -113,7 +113,7 @@ const ABOUT_SCHEMA = {
     name: 'Eduentry',
     url: 'https://eduentry.com',
     description: 'Eduentry is a free adaptive assessment for ages 6–17 in English, Maths, Verbal and Non-Verbal Reasoning. You get a report with estimated scores and what to practise.',
-    foundingDate: '2026',
+    foundingDate: '2023',
     areaServed: 'Worldwide',
     educationalCredentialAwarded: 'Standardised academic assessment report',
     hasOfferCatalog: {

@@ -107,7 +107,7 @@ const ORGANIZATION_SCHEMA = {
   '@id': `${BASE_URL}/#organization`,
   name: 'Eduentry',
   url: BASE_URL,
-  foundingDate: '2026',
+  foundingDate: '2023',
   sameAs: ['https://eduentry.com'],
 }
 

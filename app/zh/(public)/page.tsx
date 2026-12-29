@@ -70,7 +70,7 @@ const ORGANIZATION_SCHEMA = {
   name: 'Eduentry',
   url: 'https://eduentry.com',
   logo: { '@type': 'ImageObject', url: 'https://eduentry.com/logo.png', width: 200, height: 60 },
-  foundingDate: '2026',
+  foundingDate: '2023',
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'support@eduentry.com' },
 }
 
