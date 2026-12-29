@@ -55,58 +55,58 @@ const TRACKS: Record<Locale, { href: string; label: string }[]> = {
 }
 
 const LABELS: Record<Locale, {
-  tracks: string; learn: string; account: string; legal: string
+  tracks: string; learn: string; about: string; account: string; legal: string
   howItWorks: string; blog: string; insights: string; fellowship: string
   signIn: string; applyFree: string
   cookies: string; privacy: string; terms: string; copyright: string
 }> = {
   en: {
-    tracks: 'Tracks', learn: 'Learn', account: 'Account', legal: 'Legal',
+    tracks: 'Tracks', learn: 'Learn', about: 'About', account: 'Account', legal: 'Legal',
     howItWorks: 'How it works', blog: 'Blog', insights: 'Insights', fellowship: 'Fellowship',
     signIn: 'Sign in', applyFree: 'Apply free',
     cookies: 'Cookie settings', privacy: 'Privacy', terms: 'Terms', copyright: '© 2026 Eduentry. All rights reserved.',
   },
   tr: {
-    tracks: 'Alanlar', learn: 'Keşfet', account: 'Hesap', legal: 'Hukuki',
+    tracks: 'Alanlar', learn: 'Keşfet', about: 'Hakkımızda', account: 'Hesap', legal: 'Hukuki',
     howItWorks: 'Nasıl çalışır', blog: 'Blog', insights: 'Görüşler', fellowship: 'İş Tecrübesi',
     signIn: 'Giriş yap', applyFree: 'Ücretsiz başvur',
     cookies: 'Çerez ayarları', privacy: 'Gizlilik', terms: 'Kullanım şartları', copyright: '© 2026 Eduentry. Tüm hakları saklıdır.',
   },
   es: {
-    tracks: 'Áreas', learn: 'Explorar', account: 'Cuenta', legal: 'Legal',
+    tracks: 'Áreas', learn: 'Explorar', about: 'Quiénes somos', account: 'Cuenta', legal: 'Legal',
     howItWorks: 'Cómo funciona', blog: 'Blog', insights: 'Insights', fellowship: 'Programa',
     signIn: 'Iniciar sesión', applyFree: 'Solicitar gratis',
     cookies: 'Configurar cookies', privacy: 'Privacidad', terms: 'Términos de uso', copyright: '© 2026 Eduentry. Todos los derechos reservados.',
   },
   fr: {
-    tracks: 'Filières', learn: 'Apprendre', account: 'Compte', legal: 'Mentions légales',
+    tracks: 'Filières', learn: 'Apprendre', about: 'À propos', account: 'Compte', legal: 'Mentions légales',
     howItWorks: 'Comment ça marche', blog: 'Blog', insights: 'Insights', fellowship: 'Programme',
     signIn: 'Se connecter', applyFree: 'Postuler gratuitement',
     cookies: 'Gérer les cookies', privacy: 'Confidentialité', terms: "Conditions d'utilisation", copyright: '© 2026 Eduentry. Tous droits réservés.',
   },
   ar: {
-    tracks: 'المسارات', learn: 'تعلم', account: 'الحساب', legal: 'قانوني',
+    tracks: 'المسارات', learn: 'تعلم', about: 'من نحن', account: 'الحساب', legal: 'قانوني',
     howItWorks: 'كيف يعمل', blog: 'المدونة', insights: 'Insights', fellowship: 'البرنامج المهني',
     signIn: 'تسجيل الدخول', applyFree: 'التقديم مجاناً',
     cookies: 'إعدادات ملفات الارتباط', privacy: 'الخصوصية', terms: 'الشروط والأحكام', copyright: '© 2026 Eduentry. جميع الحقوق محفوظة.',
   },
   ru: {
-    tracks: 'Направления', learn: 'Узнать больше', account: 'Аккаунт', legal: 'Правовые',
+    tracks: 'Направления', learn: 'Узнать больше', about: 'О нас', account: 'Аккаунт', legal: 'Правовые',
     howItWorks: 'Как это работает', blog: 'Блог', insights: 'Insights', fellowship: 'Программа',
     signIn: 'Войти', applyFree: 'Подать заявку',
     cookies: 'Настройки cookie', privacy: 'Конфиденциальность', terms: 'Условия использования', copyright: '© 2026 Eduentry. Все права защищены.',
   },
   zh: {
-    tracks: '方向', learn: '了解更多', account: '账户', legal: '法律',
+    tracks: '方向', learn: '了解更多', about: '关于我们', account: '账户', legal: '法律',
     howItWorks: '工作原理', blog: '博客', insights: '洞察', fellowship: '实践项目',
     signIn: '登录', applyFree: '免费申请',
     cookies: 'Cookie 设置', privacy: '隐私政策', terms: '使用条款', copyright: '© 2026 Eduentry. 版权所有。',
   },
 }
 
-const HOME: Record<Locale, string>       = { en: '/', tr: '/tr', es: '/es', fr: '/fr', ar: '/ar', ru: '/ru', zh: '/zh' }
+const HOME: Record<Locale, string>       = { en: '/en', tr: '/tr', es: '/es', fr: '/fr', ar: '/ar', ru: '/ru', zh: '/zh' }
 const BLOG: Record<Locale, string>       = { en: 'https://eduentry.com/blog', tr: 'https://eduentry.com/tr/blog', es: 'https://eduentry.com/es/blog', fr: 'https://eduentry.com/fr/blog', ar: 'https://eduentry.com/ar/blog', ru: 'https://eduentry.com/ru/blog', zh: 'https://eduentry.com/zh/blog' }
-const HOW: Record<Locale, string>        = { en: '/#how-it-works', tr: '/tr#how-it-works', es: '/es#how-it-works', fr: '/fr#how-it-works', ar: '/ar#how-it-works', ru: '/ru#how-it-works', zh: '/zh#how-it-works' }
+const HOW: Record<Locale, string>        = { en: '/en#how-it-works', tr: '/tr#how-it-works', es: '/es#how-it-works', fr: '/fr#how-it-works', ar: '/ar#how-it-works', ru: '/ru#how-it-works', zh: '/zh#how-it-works' }
 const INSIGHTS: Record<Locale, string>   = { en: '/insights', tr: '/tr/insights', es: '/insights', fr: '/insights', ar: '/insights', ru: '/insights', zh: '/insights' }
 
 export default function PublicFooterAI() {
@@ -141,6 +141,7 @@ export default function PublicFooterAI() {
               <li><Link href={BLOG[locale]}        className="text-xs text-white/70 hover:text-white transition-colors">{L.blog}</Link></li>
               <li><Link href={INSIGHTS[locale]}   className="text-xs text-white/70 hover:text-white transition-colors">{L.insights}</Link></li>
               <li><Link href={fellowshipPath(locale)} className="text-xs text-[#A78BFA]/70 hover:text-[#A78BFA] transition-colors">{L.fellowship}</Link></li>
+              <li><Link href="/about" className="text-xs text-white/70 hover:text-white transition-colors">{L.about}</Link></li>
             </ul>
           </div>
 

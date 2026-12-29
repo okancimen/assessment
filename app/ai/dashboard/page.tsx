@@ -75,7 +75,7 @@ export default async function DashboardPage() {
         {/* Header */}
         <div className="flex items-center justify-between mb-12">
           <div>
-            <Link href="/" className="text-sm text-white/30 hover:text-white/60 transition-colors font-mono">
+            <Link href="/en" className="text-sm text-white/30 hover:text-white/60 transition-colors font-mono">
               ← eduentry.ai
             </Link>
             <h1 className="text-3xl font-bold mt-3">

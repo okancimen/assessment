@@ -31,12 +31,12 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: `${BASE_URL}/en`,
-    languages: { 'en-GB': `${BASE_URL}/en`, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': BASE_URL },
+    languages: { 'en-GB': `${BASE_URL}/en`, tr: `${BASE_URL}/tr`, es: `${BASE_URL}/es`, fr: `${BASE_URL}/fr`, ar: `${BASE_URL}/ar`, ru: `${BASE_URL}/ru`, zh: `${BASE_URL}/zh`, 'x-default': `${BASE_URL}/en` },
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
     type: 'website',
-    url: BASE_URL,
+    url: `${BASE_URL}/en`,
     siteName: 'Eduentry.ai',
     locale: 'en_GB',
     alternateLocale: ['tr_TR', 'es_ES', 'fr_FR', 'ar_AE', 'ru_RU', 'zh_CN'],

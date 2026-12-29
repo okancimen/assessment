@@ -16,7 +16,7 @@ export default function TermsPage() {
 
       <div className="relative z-10 max-w-3xl mx-auto px-6 py-16">
         <div className="mb-10">
-          <Link href="/" className="text-sm text-white/30 hover:text-white/60 transition-colors font-mono">← eduentry.ai</Link>
+          <Link href="/en" className="text-sm text-white/30 hover:text-white/60 transition-colors font-mono">← eduentry.ai</Link>
         </div>
 
         <h1 className="text-4xl font-bold text-white mb-3">Terms of Service</h1>
@@ -96,7 +96,7 @@ export default function TermsPage() {
         </div>
 
         <div className="mt-16 pt-6 border-t border-white/[0.06] flex gap-4">
-          <Link href="/" className="text-xs text-white/25 hover:text-white/50 transition-colors font-mono">Home</Link>
+          <Link href="/en" className="text-xs text-white/25 hover:text-white/50 transition-colors font-mono">Home</Link>
           <Link href="/privacy" className="text-xs text-white/25 hover:text-white/50 transition-colors font-mono">Privacy</Link>
         </div>
       </div>

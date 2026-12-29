@@ -154,6 +154,9 @@ const nextConfig: NextConfig = {
         source: '/(.*)',
         headers: [{ key: 'Tdm-Reservation', value: '0' }],
       },
+      // Share images: fetchable by social sites and Google, but kept out of search results
+      { source: '/opengraph-image', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
+      { source: '/:path*/opengraph-image', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
       {
         // Point API crawlers at the OpenAPI spec
         source: '/api/data/:path*',

@@ -506,7 +506,7 @@ const ES: Record<TrackId, TrackData> = {
       intro: 'No necesitas un CV lleno de competiciones. Necesitas demostrar que puedes pensar como un tecnólogo — y eso es exactamente lo que mide esta evaluación.',
       profiles: [
         { title: 'El programador autodidacta', body: 'Has construido cosas por tu cuenta — Scratch, tutoriales de Python, mods de juegos, sitios web. Nunca has tenido unas prácticas formales pero sabes resolver problemas con tecnología. Esta evaluación te muestra dónde eres fuerte y qué te conviene mejorar.' },
-        { title: 'El estudiante de GCSE Computer Science', body: 'Estás estudiando (o a punto de estudiar) Informática en GCSE y quieres experiencia laboral real para complementar la teoría. Las preguntas del dominio están planteadas al mismo nivel conceptual — basadas en escenarios, no en memorización.' },
+        { title: 'El estudiante de Tecnología o Informática', body: 'Cursas Tecnología y Digitalización en la ESO, o una optativa de informática en Bachillerato, y quieres experiencia laboral real para complementar la teoría. Las preguntas del dominio están planteadas al mismo nivel conceptual — basadas en escenarios, no en memorización.' },
         { title: 'El resolvedor de problemas curioso', body: 'No has estudiado informática formalmente pero eres naturalmente analítico — disfrutas los puzzles, la lógica, descubrir cómo funcionan las cosas. Las fases de aptitud general fueron diseñadas pensando en ti. La curiosidad y el razonamiento importan aquí.' },
       ],
     },
@@ -525,7 +525,7 @@ const ES: Record<TrackId, TrackData> = {
       list: [
         { q: '¿Necesito saber programar para hacer el área Tecnología?', a: 'No — la evaluación mide el pensamiento computacional y el razonamiento lógico, no la sintaxis de programación. También puedes obtener un buen resultado sin experiencia en programación. Dicho esto, si ya has escrito código antes, las preguntas del dominio te resultarán más familiares.' },
         { q: '¿Qué tipos de empresas tecnológicas ofrecen prácticas a estudiantes de 14 a 18 años?', a: 'Algunas grandes empresas ofrecen programas de experiencia laboral para estudiantes de secundaria, y muchas empresas locales pequeñas aceptan estudiantes si se lo piden. Las fechas, las edades mínimas y los lugares cambian cada año, así que consulta la página de empleo de cada empresa. Eduentry no gestiona prácticas: la solicitud la haces tú directamente.' },
-        { q: '¿Cómo se compara el área Tecnología con el GCSE de Informática?', a: 'Las preguntas del dominio se basan en conceptos similares (algoritmos, datos, redes) pero están planteadas en forma de escenarios, no como examen. Aplicas el concepto a una situación laboral real. Los estudiantes que no han estudiado GCSE CS también pueden rendir bien — los escenarios están diseñados para ser accesibles.' },
+        { q: '¿Se parece a lo que se estudia en Tecnología en el instituto?', a: 'En parte. Algunos conceptos coinciden (algoritmos, datos, redes), pero aquí se plantean como situaciones de trabajo, no como un examen de temario. Si no has cursado ninguna asignatura de informática también puedes hacerlo bien: los escenarios incluyen el contexto necesario.' },
         { q: '¿Mi informe de preparación de Eduentry me ayudará con una solicitud universitaria de Informática?', a: 'Puedes usarlo como información de apoyo: te da algo concreto que contar sobre tus puntuaciones en cada área y lo que hiciste para mejorar. Es el resultado de nuestra propia prueba, no un título oficial, y no conocemos ninguna universidad o empresa que lo exija. Úsalo como preparación, junto a tus notas, proyectos y experiencia.' },
         { q: '¿Puedo repetir la evaluación si quiero una mejor puntuación?', a: 'Cada cuenta recibe una evaluación completa. Si no estás listo, nuestro blog tiene guías de preparación específicas para el área Tecnología.' },
       ],
@@ -539,6 +539,24 @@ const ES: Record<TrackId, TrackData> = {
       ],
     },
     blog: { heading: 'Lecturas recomendadas' },
+    employerBrief: {
+      heading: 'Cómo buscar tus primeras prácticas en tecnología si estás en el instituto.',
+      paragraphs: [
+        'Lo primero es saber qué puedes pedir. Con 14 o 15 años, lo habitual no son unas prácticas con contrato, sino una estancia corta de observación: unos días en una empresa, acordados a través del instituto. En algunas comunidades autónomas existen programas como 4.º ESO + Empresa, en los que el centro organiza la estancia con la empresa. Pregunta a tu tutor o al departamento de orientación si tu instituto participa y cuándo se cierran los plazos, porque suelen fijarse con meses de antelación. Las condiciones cambian según la comunidad, la edad y el centro.',
+        'No busques solo empresas de software. Casi cualquier organización tiene a alguien que se ocupa de la tecnología: una clínica que gestiona citas, una tienda con venta en línea, un ayuntamiento, una gestoría o el propio servicio informático de un colegio. Son sitios donde se reciben menos solicitudes que en una empresa conocida y donde es más fácil ver el trabajo completo: atender una incidencia, dar de alta a un usuario, revisar una copia de seguridad o corregir una página web.',
+        'Cuando escribas, cambia las frases generales por hechos. "Me apasiona la tecnología" no le dice nada a quien lo lee. "Hice un programa en Python que ordena mis apuntes por asignatura y tardé dos tardes en entender por qué borraba archivos" cuenta qué hiciste, qué falló y cómo lo resolviste. No importa que el proyecto sea pequeño: un juego en Scratch, una hoja de cálculo con fórmulas o una web de una sola página sirven si puedes explicar cómo funcionan.',
+        'Un correo de seis líneas suele bastar: quién eres y qué curso haces, qué te interesa de esa empresa en concreto, un ejemplo de algo que hayas hecho, las fechas en las que estás disponible y si tu instituto se encarga del convenio. Si eres menor de edad, añade el contacto de tu tutor o de tu familia. Si no contestan en una semana, un único recordatorio educado es razonable.',
+      ],
+    },
+    prepGuide: {
+      heading: 'Plan de cuatro semanas para preparar las preguntas de Tecnología.',
+      paragraphs: [
+        'Semana 1: algoritmos sin ordenador. Escribe en papel los pasos exactos para una tarea cotidiana, como encontrar el nombre más largo de una lista de clase. Después pásale las instrucciones a otra persona y pídele que las siga al pie de la letra. Donde se atasque, faltaba un paso. Repite el ejercicio con dos o tres tareas y apunta qué es una variable, una condición y un bucle con un ejemplo tuyo de cada uno.',
+        'Semana 2: leer código antes que escribirlo. Busca fragmentos cortos de Python, de cinco a diez líneas, y haz una tabla con el valor de cada variable después de cada línea. Predice el resultado, ejecuta el código y compara. Presta atención a los errores típicos: un bucle que da una vuelta de más, una comparación con el signo equivocado o un número guardado como texto. Las preguntas de depuración de la evaluación piden este mismo tipo de lectura.',
+        'Semana 3: redes, seguridad y diseño. Explica en voz alta qué ocurre desde que escribes una dirección en el navegador hasta que aparece la página, usando las palabras DNS, servidor y HTTP. Revisa tres mensajes sospechosos de tu correo e identifica qué los delata: el remitente, la urgencia o el enlace. INCIBE, el Instituto Nacional de Ciberseguridad, publica materiales gratuitos en español sobre este tema. Por último, abre una aplicación que uses a diario y anota dos decisiones de diseño que te ayuden y una que te estorbe.',
+        'Semana 4: decisiones y repaso. Practica preguntas de elección: para guardar los pedidos de una tienda, ¿conviene una hoja de cálculo o una base de datos? ¿Qué cambia si hay diez pedidos al mes o diez mil? Piensa también en un caso de ética, como una aplicación que pide acceso a tu ubicación sin necesitarlo, y qué exige la protección de datos. Dedica los dos últimos días a los conceptos que todavía no sepas explicar con tus palabras. Luego reserva unos 20 minutos sin interrupciones para hacer la evaluación, porque cada cuenta tiene un solo intento completo.',
+      ],
+    },
     finalCta: {
       h2: 'Tus prácticas tecnológicas empiezan aquí.',
       p: 'Evaluación gratuita de 34 preguntas. Informe de preparación con IA. No necesitas CV para empezar.',

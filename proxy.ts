@@ -71,7 +71,12 @@ export async function proxy(request: NextRequest) {
     // Root: redirect to the browser's preferred language
     if (pathname === '/') {
       const lang = detectLanguage(request.headers.get('accept-language'))
-      return NextResponse.redirect(new URL(`/${lang}`, request.url))
+      // English is the default (crawlers send no language), so that redirect is permanent and
+      // Google lists /en. no-store: a browser must not remember it if the language changes.
+      const response = NextResponse.redirect(new URL(`/${lang}`, request.url), lang === 'en' ? 308 : 307)
+      response.headers.set('Cache-Control', 'private, no-store')
+      response.headers.set('Vary', 'Accept-Language')
+      return response
     }
 
     // The blog lives on eduentry.com only: one copy of each post for Google

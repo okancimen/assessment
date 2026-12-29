@@ -21,7 +21,7 @@ export default function NotFound() {
 
         <div className="grid sm:grid-cols-2 gap-3 mb-12 text-left">
           {[
-            { href: '/',                  icon: '🏠', label: 'Home',             desc: 'Back to the start' },
+            { href: '/en',                 icon: '🏠', label: 'Home',             desc: 'Back to the start' },
             { href: '/tech',              icon: '💻', label: 'Technology track', desc: 'Coding · Algorithms · Cybersecurity' },
             { href: '/business',          icon: '📈', label: 'Business track',   desc: 'Market analysis · Finance · Strategy' },
             { href: '/data-analytics',    icon: '📊', label: 'Data Analytics',   desc: 'Charts · Statistics · SQL' },

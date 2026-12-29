@@ -38,7 +38,7 @@ export default function AboutPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: BASE_URL },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/en` },
       { '@type': 'ListItem', position: 2, name: 'About', item: PAGE_URL },
     ],
   }
@@ -87,7 +87,7 @@ export default function AboutPage() {
         <div className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] rounded-full bg-[#4F46E5] opacity-[0.06] blur-0 sm:blur-[120px]" />
         <div className="max-w-3xl mx-auto relative z-10">
           <nav className="text-sm text-white/40 mb-12">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
+            <Link href="/en" className="hover:text-white transition-colors">Home</Link>
             <span className="mx-2">/</span>
             <span className="text-white/80">About</span>
           </nav>
@@ -160,6 +160,18 @@ export default function AboutPage() {
           </section>
 
           <section className="border-t border-white/[0.06] pt-12">
+            <h2 className="text-2xl font-bold text-white mb-4">What a score can and cannot tell you</h2>
+            <p className="text-white/50 leading-relaxed mb-4">
+              A score shows how you did on one test on one day. It is useful for spotting a gap: a student with a high Aptitude score and a lower Domain Knowledge score, for example, usually needs to learn the vocabulary of the field, not to work on reasoning. It is also useful for finding something specific to say in an application about what you practised and why.
+            </p>
+            <p className="text-white/50 leading-relaxed">
+              It does not predict whether an employer will offer you a place, it is not a qualification, and we know of no university or employer that requires it. Your grades, projects and experience matter more. If you want to prepare first, our{' '}
+              <Link href="/insights" className="text-[#818CF8] hover:underline">guides for students</Link>
+              {' '}cover aptitude tests, work experience and applications.
+            </p>
+          </section>
+
+          <section className="border-t border-white/[0.06] pt-12">
             <h2 className="text-2xl font-bold text-white mb-4">Privacy and data</h2>
             <p className="text-white/50 leading-relaxed mb-4">
               Student data is processed in accordance with UK GDPR. Assessment answers and reports are stored in your account. We use service providers to run the site, including Anthropic’s AI for questions and reports; the privacy policy lists them and what they receive. Students control their own reports — employers and schools see only what students choose to share with them. We do not sell student data.
@@ -177,7 +189,12 @@ export default function AboutPage() {
               {' '}— an adaptive assessment platform used by families and schools for academic testing and university admissions preparation across the UK, the Netherlands, the UAE, Canada, and Australia.
             </p>
             <p className="text-white/50 leading-relaxed">
-              Eduentry.ai extends this expertise into the internship and early careers space, applying the same adaptive assessment methodology to a new problem: measuring and communicating the professional readiness of secondary school students to employers and schools at scale.
+              Eduentry.ai extends this expertise into the internship and early careers space, using the same adaptive approach to help secondary school students see how ready they are for a workplace.
+            </p>
+            <p className="text-white/50 leading-relaxed mt-4">
+              Eduentry is owned by Magenta Networks. Magenta Networks also runs a separate, fee-paying{' '}
+              <Link href="/work-experience" className="text-[#818CF8] hover:underline">fellowship programme</Link>
+              {' '}for students aged 14–22, who work on projects at companies in its own group. The assessment on this site is free whether or not you are interested in the fellowship.
             </p>
           </section>
 

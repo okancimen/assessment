@@ -9,6 +9,7 @@ Disallow: /dashboard
 Disallow: /assessment/
 Disallow: /auth/
 Disallow: /api/
+Disallow: /*?*_rsc=
 
 Sitemap: https://eduentry.ai/sitemap.xml
 `

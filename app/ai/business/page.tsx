@@ -100,7 +100,7 @@ export default function BusinessTrackPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: BASE_URL },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/en` },
       { '@type': 'ListItem', position: 2, name: 'Business Track', item: TRACK_URL },
     ],
   }
@@ -168,7 +168,7 @@ export default function BusinessTrackPage() {
         <div className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] rounded-full bg-[#7C3AED] opacity-[0.07] blur-0 sm:blur-[120px]" />
         <div className="max-w-5xl mx-auto relative z-10">
           <nav className="text-sm text-white/40 mb-12">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
+            <Link href="/en" className="hover:text-white transition-colors">Home</Link>
             <span className="mx-2">/</span>
             <span className="text-white/80">Business Track</span>
           </nav>
@@ -256,7 +256,7 @@ export default function BusinessTrackPage() {
 
           <p className="text-sm text-white/40 mt-8">
             Plus 24 questions across General Aptitude (verbal + numerical reasoning), Workplace Skills (situational judgement), and an Interest Profile to confirm your track fit.{' '}
-            <Link href="/" className="text-[#A78BFA] hover:underline">See the full assessment breakdown →</Link>
+            <Link href="/en" className="text-[#A78BFA] hover:underline">See the full assessment breakdown →</Link>
           </p>
         </div>
       </section>

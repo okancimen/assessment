@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { metadata as homeMetadata } from '../page'
 
 const BASE_URL = 'https://eduentry.ai'
 const PAGE_URL = `${BASE_URL}/en`
@@ -16,14 +17,12 @@ export const metadata: Metadata = {
       ar: `${BASE_URL}/ar`,
       ru: `${BASE_URL}/ru`,
       zh: `${BASE_URL}/zh`,
-      'x-default': BASE_URL,
+      'x-default': `${BASE_URL}/en`,
     },
   },
-  openGraph: {
-    url: PAGE_URL,
-    locale: 'en_GB',
-    alternateLocale: ['tr_TR', 'es_ES', 'fr_FR', 'ar_AE', 'ru_RU', 'zh_CN'],
-  },
+  // The page is the same as app/ai/page.tsx, so its share title and image are too
+  openGraph: homeMetadata.openGraph,
+  twitter: homeMetadata.twitter,
 }
 
 export { default } from '../page'

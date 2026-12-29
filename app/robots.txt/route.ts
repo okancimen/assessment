@@ -2,6 +2,9 @@
 // before the app runs, so eduentry.ai would get this version instead of its own.
 export const dynamic = 'force-static'
 
+// Share images are not blocked here: social sites and Google must be able to fetch them.
+// next.config.ts sends X-Robots-Tag: noindex for them instead.
+// _rsc addresses are Next.js background page loads, not pages.
 const BODY = `# All crawlers, including AI search and assistant crawlers, follow the same rules.
 User-agent: *
 Allow: /api/data/
@@ -11,8 +14,7 @@ Disallow: /dashboard/
 Disallow: /results/
 Disallow: /auth/
 Disallow: /api/
-Disallow: /*/opengraph-image
-Disallow: /opengraph-image
+Disallow: /*?*_rsc=
 
 User-agent: GoogleOther
 Allow: /
