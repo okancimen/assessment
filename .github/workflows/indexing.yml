@@ -1,14 +1,11 @@
-# Four times a day: tells Google, Bing and Yandex about new and changed pages on all our sites.
+# Twice a day: tells Google, Bing and Yandex about new and changed pages on all our sites.
 # What it does: scripts/indexing/run.mjs. Which sites: scripts/indexing/sites.json.
 # What was sent when: state.json on the indexing-state branch.
 name: Indexing
 
 on:
-  schedule:
-    # GitHub can start a run hours late, and our web host sometimes blocks GitHub's servers, so there
-    # are four chances a day. All come after Google's quota resets at midnight Pacific time (08:00 UTC
-    # in winter), and a run that finds the quota used up leaves its pages for the next one.
-    - cron: '47 8,12,16,20 * * *'
+  # Supabase starts this twice a day, at 08:10 and 14:10 UTC: supabase/migration_scheduled_jobs.sql.
+  # No schedule here: GitHub started those runs hours late or not at all.
   workflow_dispatch:
     inputs:
       dry_run:
