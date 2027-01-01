@@ -14,6 +14,7 @@ import { checkPage, indexingQueue, inParallel } from '../../lib/indexing-queue.t
 
 const DAILY_LIMIT = 200
 const PAGES_AT_ONCE = 4
+const RETRY_MINUTES = [3, 7] // waits before reading a sitemap again; the workflow stops after 30 minutes
 const INDEXNOW = 'https://api.indexnow.org/indexnow' // passes the pages on to Bing, Yandex and others
 
 const args = process.argv.slice(2)
@@ -59,13 +60,29 @@ async function readSitemap(url) {
   return pages
 }
 
+/** Our web host's bot protection sometimes blocks us for a short while, so wait and try again. */
+async function readSitemapPatiently(site) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const pages = await readSitemap(`${site}/sitemap.xml`)
+      if (!pages.size) throw new Error('the sitemap is empty')
+      if (attempt) summary.push(`- ${site}: the sitemap opened on try ${attempt + 1}`)
+      return pages
+    } catch (err) {
+      const minutes = RETRY_MINUTES[attempt]
+      if (!minutes) throw err
+      console.log(`${site}: could not read the sitemap (${err.message}). Trying again in ${minutes} minutes.`)
+      await new Promise((r) => setTimeout(r, minutes * 60_000))
+    }
+  }
+}
+
 async function checkSite({ site }) {
   let pages
   try {
-    pages = await readSitemap(`${site}/sitemap.xml`)
-    if (!pages.size) throw new Error('the sitemap is empty')
+    pages = await readSitemapPatiently(site)
   } catch (err) {
-    alarms.push(`${site}: could not read the sitemap (${err.message}). Skipped today.`)
+    alarms.push(`${site}: could not read the sitemap after ${RETRY_MINUTES.length + 1} tries (${err.message}). Skipped this time.`)
     return []
   }
   const urls = [...pages.keys()].filter((u) => siteOf(u)?.site === site)
