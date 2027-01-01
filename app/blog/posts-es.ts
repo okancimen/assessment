@@ -480,7 +480,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'PISA 2025 registró las medias de la OCDE más bajas hasta ahora en matemáticas (463) y lectura (461); ciencias se mantuvo bastante estable (482). España obtuvo 457, 451 y 477, por debajo de la media en las tres materias. Quienes usan IA para resumir, redactar o investigar obtienen unos 20 puntos menos en ciencias, una relación que no es necesariamente causal.',
 
     date: '2026-09-10',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '12 min de lectura',
     tags: ['PISA', 'Educación Global', 'Evaluación Académica', 'Matemáticas', 'Lectura'],
     faqs: [
@@ -505,7 +505,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     tldr: 'PISA es la evaluación de la OCDE a estudiantes de 15 años en matemáticas, lectura y ciencias. En 2025 participaron 91 países y economías; las medias de la OCDE fueron 463, 461 y 482, y España obtuvo 457, 451 y 477. PISA 2026 no existe: la próxima edición es PISA 2029.',
 
     date: '2026-09-21',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '11 min de lectura',
     tags: ['PISA', 'Desarrollo profesional', 'Evaluación académica', 'Prácticas', 'Guía para padres'],
     faqs: [
@@ -594,7 +594,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: `Grado 3 Matemáticas: media = ${mathRit(3, 50)} RIT · Grado 5 = ${mathRit(5, 50)} · Grado 8 = ${mathRit(8, 50)}. Tablas K–8 de Matemáticas y Lectura con las normas NWEA 2025.`,
     tldr: `El test NWEA MAP Growth mide el rendimiento académico de tu hijo en una escala RIT continua de kínder a 12.º grado. Un alumno de 3.º grado con RIT ${mathRit(3, 75)} en Matemáticas en otoño está en el percentil 75. El MAP se administra 2–3 veces al año y muchos distritos usan el percentil 95 o superior como umbral para derivaciones a programas de superdotados.`,
     date: '2026-09-26',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '7 min de lectura',
     tags: ['academic-testing'],
   },
@@ -666,7 +666,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Guía práctica para preparar las pruebas de acceso a programas para alumnos con altas capacidades: estrategias, materiales y calendario de preparación.',
     tldr: 'Los tests de superdotados como el CogAT, NNAT y OLSAT responden a la preparación específica; el WISC-V no. Empieza con una evaluación diagnóstica gratuita para establecer el percentil actual, luego practica el formato exacto del test de tu distrito durante 6–12 meses. La lectura amplia diaria es la palanca de mayor impacto para la batería verbal.',
     date: '2026-09-26',
-    dateModified: '2026-09-26',
+    dateModified: '2026-12-25',
     readTime: '8 min de lectura',
     tags: ['academic-testing'],
   },
@@ -678,7 +678,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'El Foro Económico Mundial prevé que la IA alterará el 40% de los empleos para 2030. Estas son 65 profesiones que la IA no puede automatizar.',
     tldr: 'Según datos de la Oficina de Estadísticas Laborales de EE.UU. y el análisis de probabilidad de automatización, 65 profesiones tienen una probabilidad de automatización del 0,0%. Comparten cuatro características que la IA no puede replicar: inteligencia emocional, capacidad de leer el entorno, trabajo creativo y alta variabilidad diaria en las tareas.',
     date: '2026-09-28',
-    dateModified: '2026-09-28',
+    dateModified: '2026-12-25',
     readTime: '11 min de lectura',
     tags: ['Futuro del Trabajo', 'Orientación Profesional', 'IA y Educación', 'Desarrollo Infantil'],
     faqs: [
@@ -875,7 +875,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Las notas no revelan el potencial real de tu hijo. Nuestro test adaptativo gratuito incluye lengua, matemáticas y razonamiento verbal y no verbal en menos de una hora.',
     tldr: 'Un test adaptativo gratuito de razonamiento verbal, razonamiento no verbal, matemáticas y lengua, con una puntuación estimada en cada área en unos 30–45 minutos. Es una orientación, no una puntuación oficial.',
     date: '2026-10-01',
-    dateModified: '2026-10-01',
+    dateModified: '2026-12-25',
     readTime: '10 min de lectura',
     tags: ['Test Académico Gratuito', 'Fortalezas del Niño', 'Evaluación Cognitiva', 'Test Adaptativo', 'Guía para Padres', 'Desarrollo Infantil'],
     faqs: [
@@ -1144,7 +1144,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       'Cómo preparar a tu hijo para el 11+ en casa: razonamiento verbal y no verbal, matemáticas e inglés, con un calendario de práctica de 18 meses.',
     tldr: 'La mayoría de las familias comienzan la preparación para el 11+ entre 12 y 18 meses antes del examen, que normalmente se realiza en septiembre u octubre del Year 6. La preparación efectiva es de 3–4 horas semanales en la fase inicial (Year 4–5), aumentando a 5–7 horas semanales en los últimos 3 meses, distribuidas en sesiones diarias de 20–30 minutos. Las cuatro materias evaluadas son Inglés, Matemáticas, Razonamiento Verbal y Razonamiento No Verbal.',
     date: '2026-10-03',
-    dateModified: '2026-10-03',
+    dateModified: '2026-12-24',
     readTime: '8 min de lectura',
     tags: ['11+', 'Colegios Selectivos', 'Preparación', 'Guía para Padres'],
     faqs: [
@@ -1205,7 +1205,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
       'Razonamiento verbal en el 11+: todos los tipos de preguntas con ejemplos resueltos, errores comunes que evitar y consejos para practicar en casa.',
     tldr: 'El razonamiento verbal en el 11+ evalúa el pensamiento lógico mediante palabras, no la habilidad lectora ni la escritura. Los tipos de preguntas incluyen analogías de palabras (CALIENTE:FRÍO como RÁPIDO:?), códigos, secuencias, palabras ocultas y sinónimos. Es distinto de la comprensión lectora en inglés y puede mejorarse mediante la práctica específica independientemente del nivel de lectura.',
     date: '2026-10-03',
-    dateModified: '2026-10-03',
+    dateModified: '2026-12-24',
     readTime: '7 min de lectura',
     tags: ['Razonamiento Verbal', '11+', 'Práctica', 'Tipos de Preguntas'],
     faqs: [
@@ -1334,7 +1334,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Guía completa del examen 11+ para padres: qué evalúa, cómo funciona la puntuación, los 3 errores más comunes y cómo medir el nivel real de tu hijo.',
     tldr: 'El examen 11+ evalúa inglés, matemáticas, razonamiento verbal y razonamiento no verbal — pero mide capacidad de razonamiento, no conocimientos del currículo. Las notas escolares no predicen bien el rendimiento en el 11+. Los tres errores más comunes son: practicar sin diagnóstico previo, interpretar porcentajes brutos y generar ansiedad prematura. Un test adaptativo gratuito puede mostrar por qué materias empezar; los exámenes de práctica oficiales son lo más parecido al examen real.',
     date: '2026-10-07',
-    dateModified: '2026-11-16',
+    dateModified: '2026-12-25',
     readTime: '12 min de lectura',
     tags: ['11+', 'Grammar Schools', 'Educación Reino Unido', 'Evaluación Académica', 'Guía para Padres', 'Preparación Examen'],
     faqs: [
@@ -1410,7 +1410,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Test de personalidad gratuito para niños de 6–20 años: qué es el VIA, cómo funciona, las 24 fortalezas de carácter en 6 virtudes, niveles por edad y cómo usar los resultados.',
     tldr: 'Según Eduentry, la evaluación de personalidad gratuita basada en VIA (6–20 años) se completa en unos 5 minutos, identifica las 3 Fortalezas Insignia y 2 Áreas de Crecimiento de tu hijo, y genera actividades de desarrollo personalizadas con IA. Sin cuenta necesaria.',
     date: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-24',
     readTime: '9 min de lectura',
     tags: ['Fortalezas de Carácter', 'Evaluación de Personalidad', 'VIA', 'Guía para Padres', 'Desarrollo Infantil'],
     faqs: [
@@ -1466,6 +1466,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Rangos del CI Escala Total (FSIQ) del WISC-V, los cinco índices (VCI, VSI, FRI, WMI, PSI), puntos de corte para programas de superdotados y cómo interpretar un perfil discrepante.',
     tldr: 'Un FSIQ de 130 o más en el WISC-V sitúa al niño en el percentil 98 y es el umbral estándar para la identificación de superdotados en la mayoría de distritos estadounidenses. Entre 120–129 es rango Superior (percentil 91–97). El test tiene cinco índices: Comprensión Verbal (VCI), Visuoespacial (VSI), Razonamiento Fluido (FRI), Memoria de Trabajo (WMI) y Velocidad de Procesamiento (PSI). La mayoría de programas usa el FSIQ como criterio principal.',
     date: '2026-10-26',
+    dateModified: '2026-12-24',
     readTime: '11 min de lectura',
     tags: ['WISC-V', 'Test de IQ', 'Test para Superdotados', 'Educación EE.UU.', 'Programas para Superdotados', 'Evaluación'],
     faqs: [
@@ -1528,6 +1529,7 @@ export const BLOG_POSTS_ES: BlogPostMeta[] = [
     description: 'Lo que los padres pueden hacer activamente para conseguir prácticas estructuradas para hijos de 14–16 años: usar la red profesional, elegir una buena colocación, preparar al alumno y documentar la experiencia para las solicitudes universitarias.',
     tldr: 'Los padres tienen más poder del que creen: un mensaje directo de un padre a un manager que conoce tiene una tasa de conversión mucho mayor que una solicitud en frío de un estudiante. Las mejores prácticas son aquellas que dan un encargo real con un entregable, no solo observación.',
     date: '2026-10-27',
+    dateModified: '2026-12-24',
     readTime: '10 min de lectura',
     tags: ['Prácticas', 'Experiencia Laboral', 'Desarrollo Profesional', 'Guía para Padres', 'Educación en el Reino Unido', 'Admisiones Universitarias'],
     faqs: [

@@ -51,7 +51,7 @@ const PROFILE_PAGE_SCHEMA = {
   name: 'Özlem Çimen — Founder of Eduentry',
   url: 'https://eduentry.com/about',
   dateCreated: '2026-01-01T00:00:00+00:00',
-  dateModified: '2026-10-09T00:00:00+00:00',
+  dateModified: '2026-12-25T00:00:00+00:00',
   mainEntity: {
     '@type': 'Person',
     '@id': 'https://eduentry.com/about#ozlem-cimen',

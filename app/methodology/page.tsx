@@ -42,7 +42,7 @@ const METHODOLOGY_SCHEMA = {
   description: 'How Eduentry uses 2-Parameter Logistic Item Response Theory and MAP estimation to produce estimated academic scores and percentiles for children aged 6–17, and the limits of those scores.',
   url: 'https://eduentry.com/methodology',
   datePublished: '2026-01-01T00:00:00+00:00',
-  dateModified: '2026-12-09T00:00:00+00:00',
+  dateModified: '2026-12-25T00:00:00+00:00',
   image: 'https://eduentry.com/methodology/opengraph-image',
   author: { '@id': 'https://eduentry.com/about#ozlem-cimen' },
   reviewer: { '@id': 'https://eduentry.com/about#assessment-methodology-team' },

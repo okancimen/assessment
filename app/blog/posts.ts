@@ -577,7 +577,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     tldr: 'According to admissions data from GL Assessment (used in Kent, Essex and Hertfordshire) and CEM (used in Buckinghamshire), the 11+ pass mark is approximately SAS 111–113 in Kent and Essex, and SAS 118 in Buckinghamshire. The most competitive London schools in Barnet and Sutton require SAS 121–132 — and even children scoring 125 may not receive an offer if higher-scoring applicants living closer fill available places first.',
 
     date: '2026-06-17',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-25',
     readTime: '7 min read',
     tags: ['Grammar Schools', '11+', 'Entry Requirements', '2026'],
     faqs: [
@@ -781,7 +781,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Targeted MAP prep raises RIT scores 3–6 points per season. What works: skill targeting at the right RIT band, vocabulary depth for Reading, fractions for Grades 4–7 Math — plus the 3 mistakes that waste prep time.',
     tldr: 'MAP Growth is an adaptive achievement test — test-taking tricks don\'t work. What raises RIT scores is genuine content mastery in the skills just above your child\'s current level. For Reading: vocabulary depth (morphology study) + daily reading at 100–200 Lexile above current level. For Math: fractions are the #1 barrier at Grades 4–7; use the NWEA Learning Continuum to target content at the next RIT band, not current grade level. Realistic improvement in one 12-16 week window: 3–6 RIT points.',
     date: '2026-10-20',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '10 min read',
     tags: ['NWEA MAP', 'Test Prep', 'US Education', 'RIT Scores', 'Assessment'],
     faqs: [
@@ -821,7 +821,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Singapore GEP selects the top 1% of Primary 3 students. Stage 1 August (English + Maths), Stage 2 October (GAT — reasoning, not curriculum). Nine GEP centres, results November. What preparation actually helps.',
     tldr: 'GEP selects approximately 1% of the Primary 3 cohort (~1,000 students). Stage 1 (August, all P3 students): English Language and Mathematics. Stage 2 (October, top ~5%): EL and Maths at a higher level, plus the General Ability Test (GAT) — a curriculum-independent test of verbal, quantitative, and spatial reasoning. Results in November. The GAT is the key differentiator and cannot be prepared for through syllabus study alone; the best long-term preparation is broad intellectual enrichment.',
     date: '2026-10-20',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '9 min read',
     tags: ['Singapore', 'GEP', 'Gifted Education', 'Assessment', 'Primary School'],
     faqs: [
@@ -1153,7 +1153,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       `MAP Math averages: Grade 3 = ${mathRit(3, 50)}, Grade 4 = ${mathRit(4, 50)}, Grade 5 = ${mathRit(5, 50)}. Benchmarks by grade, signs your child is ahead or behind, and what to do next.`,
     tldr: `"Grade level" is not a fixed point — it is a range. A child is "on grade level" if they score between the 25th and 75th national percentile on a standardised test. The national average fall MAP Math RIT score is ${mathRit(3, 50)} in Grade 3, ${mathRit(4, 50)} in Grade 4, and ${mathRit(5, 50)} in Grade 5. School grades are a poor proxy — a child can receive As while performing below the 50th national percentile. The most direct way to check is a standardised adaptive assessment.`,
     date: '2026-11-09',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '8 min read',
     tags: ['Grade Level', 'NWEA MAP', 'US Education', 'Academic Assessment', 'Child Development'],
     faqs: [
@@ -1189,7 +1189,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'MAP compares your child with US students only. In PISA 2025 the US scored 463 in maths, exactly the OECD average and 100 points behind Singapore.',
     tldr: 'MAP Growth benchmarks your child against US students only — not global peers. In PISA 2025 the US scored 463 in maths, exactly the OECD average and 22nd among OECD countries, while Singapore scored 563. An average US student is therefore close to the OECD average in maths but far behind the leading systems. There is no official conversion from MAP RIT scores to PISA.',
     date: '2026-11-09',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '8 min read',
     tags: ['NWEA MAP', 'PISA', 'International Education', 'Academic Assessment', 'US Education'],
     faqs: [
@@ -1257,7 +1257,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Verbal reasoning tests language-based thinking; non-verbal reasoning tests abstract pattern recognition without reading. How they\'re used in CogAT and UK 11+, what scores mean by age, and free online options.',
     tldr: 'Verbal reasoning tests language-based logical thinking (analogies, word relationships, sequences). Non-verbal reasoning tests abstract pattern recognition using shapes only — no reading required, making it the most culture-fair domain. Both are tested in CogAT, UK 11+, and ISEE. A child\'s verbal reasoning reflects language exposure and logical thinking; non-verbal reasoning reflects abstract thinking and spatial capacity. The gap between the two is often as informative as either score alone.',
     date: '2026-11-09',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-25',
     readTime: '8 min read',
     tags: ['Verbal Reasoning', 'Non-Verbal Reasoning', 'CogAT', 'Gifted Testing', 'Child Assessment'],
     faqs: [
@@ -1330,7 +1330,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       `Average MAP Math at age 9: ${mathRit(3, 50)} in Grade 3, ${mathRit(4, 50)} in Grade 4. Gifted range starts at ${mathRit(3, 90)} and ${mathRit(4, 90)}. Reading and reasoning benchmarks too.`,
     tldr: `A 9-year-old typically spans Grades 3–4. The national average fall MAP Math RIT is ${mathRit(3, 50)} in Grade 3 and ${mathRit(4, 50)} in Grade 4. A score of ${mathRit(3, 90)} in Grade 3 or ${mathRit(4, 90)} in Grade 4 is at the 90th national percentile, the threshold for gifted referral in most US districts. For Reading, the Grade 3 average is ${readingRit(3, 50)} (gifted range: ${readingRit(3, 90)}+) and the Grade 4 average is ${readingRit(4, 50)} (gifted range: ${readingRit(4, 90)}+). On a standardised reasoning assessment (mean 100, SD 15), a score of 119+ at age 9 is at the 90th percentile.`,
     date: '2026-11-09',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '8 min read',
     tags: ['Grade Level', 'NWEA MAP', 'Age 9', 'Gifted Programs', 'Academic Assessment'],
     faqs: [
@@ -1403,7 +1403,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'VWO entry in 2026: Doorstroomtoets score bands (545–550+ for VWO), how the schooladvies works, Gymnasium vs Atheneum, TTO, and the Amsterdam lottery explained.',
     tldr: 'According to DUO (Dienst Uitvoering Onderwijs), approximately 17–20% of Dutch students enter the VWO stream each year. VWO is the highest level of Dutch secondary education, spanning 6 years and qualifying students directly for university (wo). Gymnasium adds compulsory Latin and usually Ancient Greek. Entry requires a Doorstroomtoets score in the VWO band and a positive teacher recommendation (schooladvies).',
     date: '2026-06-17',
-    dateModified: '2026-11-16',
+    dateModified: '2026-11-18',
     readTime: '7 min read',
     tags: ['Netherlands', 'VWO', 'Gymnasium', 'Dutch Education', 'Secondary School'],
     faqs: [
@@ -2236,7 +2236,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'PISA 2025: OECD averages fell to 463 in maths and 461 in reading, the lowest on record. The UK is in the top 10. Scores by country and what parents can do.',
     tldr: 'PISA 2025 recorded the lowest OECD averages so far in maths (463) and reading (461); science was broadly stable at 482. The UK ranked in the top 10 in all three subjects (488, 494 and 511). Four Chinese jurisdictions led maths and science, and Singapore led reading.',
     date: '2026-09-10',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '14 min read',
     tags: ['PISA', 'Academic Benchmarking', 'Global Education', 'UK Education', 'Maths', 'Reading'],
     faqs: [
@@ -2322,7 +2322,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'NSW OC test 2026: taken in Year 3, for enriched Year 5–6 classes across 75 public schools. Tests Thinking Skills + Reading. ~4,200 places ranked by merit score. Typical cutoffs and how to prepare.',
     tldr: 'NSW Opportunity Classes run from Year 5 in public primary schools across NSW. The entry test is taken in Year 3 and covers two components: Thinking Skills and Reading. Offers are made on an ordered merit score combining both. Approximately 4,200 places are available annually across around 75 public schools.',
     date: '2026-09-11',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '11 min read',
     tags: ['NSW Education', 'OC Test', 'Selective Schools', 'Australia', 'Academic Assessment'],
     faqs: [
@@ -2361,7 +2361,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'Non-verbal reasoning for the 11+: question types (matrices, series, analogies, codes), techniques for each, common mistakes and free practice.',
     tldr: 'Non-verbal reasoning (NVR) in the 11+ tests logical thinking using shapes and patterns — independent of English language skill or curriculum knowledge. The main question types are figure matrices, series, analogies, codes, classification, and spatial rotation. NVR ability responds strongly to targeted practice: most children improve by 8–15 SAS points with 6–12 months of systematic preparation.',
     date: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-25',
     readTime: '10 min read',
     tags: ['11 Plus', 'Non-Verbal Reasoning', 'Grammar Schools', 'UK Education', 'Academic Assessment'],
     faqs: [
@@ -2420,7 +2420,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'Free adaptive 11+ practice test online in English, Maths, Verbal and Non-Verbal Reasoning, with estimated scores and the topics to practise next.',
     tldr: 'A free adaptive 11+ practice test covering all four subjects (English, Maths, Verbal Reasoning, Non-Verbal Reasoning) gives an estimated score for each subject. It is not an official 11+ score. Most grammar school entry thresholds are SAS 111–121+. Adaptive tests adjust question difficulty in real time, so fewer questions are far too easy or too hard.',
     date: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-25',
     readTime: '8 min read',
     tags: ['11 Plus', 'Practice Test', 'Grammar Schools', 'Free Assessment', 'UK Education'],
     faqs: [
@@ -2624,7 +2624,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: 'The WEF says 40% of jobs face AI disruption. Here are 65 professions with 0% automation probability and what they mean for your child\'s future.',
     tldr: 'Based on US Bureau of Labor Statistics employment data and automation probability scoring, 65 professions carry a 0.0% probability of automation. They share four traits AI cannot replicate: emotional intelligence, the ability to read a room, creative work, and high day-to-day task variability. Healthcare dominates the list, with nurse practitioners projected to grow 40% by 2034.',
     date: '2026-09-28',
-    dateModified: '2026-09-28',
+    dateModified: '2026-12-25',
     readTime: '11 min read',
     tags: ['Future of Work', 'Career Planning', 'AI and Education', 'Future-Proof Careers', 'Career Development', 'Child Development'],
     faqs: [
@@ -2793,7 +2793,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     description: "Grades measure recall, not cognitive potential. Our free adaptive test gives separate estimated scores for English, maths, verbal and non-verbal reasoning. Ages 6–16, results in under an hour.",
     tldr: 'A free adaptive test in verbal reasoning, non-verbal reasoning, maths and English, with an estimated score for each in about 30–45 minutes. The results are a guide, not an official score.',
     date: '2026-10-01',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '10 min read',
     tags: ['Free Academic Test', 'Child Strengths', 'Child Weaknesses', 'Cognitive Assessment', 'Adaptive Test', 'Parent Guide', 'CAT4', 'Child Development'],
     faqs: [
@@ -2853,7 +2853,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'School grades measure recall, not intelligence. 5 scientific reasons why bright children underperform — fluid reasoning, working memory, and curriculum mismatch — and what parents can do.',
     tldr: 'Smart children get bad grades when there is a mismatch between their cognitive profile and how school measures performance. School grades primarily measure crystallised intelligence — what has been memorised and reproduced — while many bright children have exceptional fluid intelligence: the ability to reason, spot patterns, and solve novel problems that standardised tests rarely capture.',
     date: '2026-10-01',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '9 min read',
     tags: ['Smart Child Bad Grades', 'Child Underperforming', 'Cognitive Assessment', 'Gifted Underachiever', 'Child Potential', 'Academic Performance', 'Working Memory', 'Parent Guide'],
     faqs: [
@@ -3159,7 +3159,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'No work experience? No problem. 5 practical steps to land a high school internship, showcase your skills, and enter the professional world — starting today.',
     tldr: 'The solution to the experience paradox is simple: employers are not looking for your past — they are looking for your potential. Mapping your skills, using a readiness report instead of an empty CV, exploring alternative experience routes, and sending a personalised application letter are the four steps that turn a high school student with no prior work history into a credible applicant.',
     date: '2026-10-06',
-    dateModified: '2026-10-06',
+    dateModified: '2026-10-28',
     readTime: '10 min read',
     tags: ['Internship', 'Career Development', 'Work Experience', 'High School', 'Preparation'],
     faqs: [
@@ -3199,7 +3199,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'The 11+ tests reasoning ability, not curriculum knowledge. How SAS scoring works, GL vs CEM formats, the 3 biggest prep mistakes, and how to benchmark accurately before spending on tutors.',
     tldr: 'The 11+ tests English, Maths, Verbal Reasoning, and Non-Verbal Reasoning — but it measures reasoning ability, not curriculum knowledge. School grades are a poor predictor of 11+ performance. The three biggest preparation mistakes are drilling without a baseline, interpreting raw percentage marks, and creating early exam anxiety. A free adaptive test can show which subjects to start with; official practice papers are the closest match to the real exam.',
     date: '2026-10-07',
-    dateModified: '2026-10-28',
+    dateModified: '2026-12-25',
     readTime: '12 min read',
     tags: ['11+', 'Grammar Schools', 'UK Education', 'Academic Assessment', 'Parent Guide', 'Exam Preparation'],
     faqs: [
@@ -3537,7 +3537,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'Expected fall-to-spring MAP growth: Grade 3 Math +15 points, Grade 5 Math +10, Grade 3 Reading +9. Every grade K–12, from the NWEA 2025 norms.',
     tldr: 'In the NWEA 2025 norms, average fall-to-spring growth in Math is about 17 RIT points in Kindergarten, 15 in Grade 3, 10 in Grade 5 and 7 in Grade 8. Reading growth slows sooner: 14 points in Kindergarten, 9 in Grade 3, 5 in Grade 5 and 2 in Grade 8. Individual gains vary widely around these averages.',
     date: '2026-10-28',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '9 min read',
     tags: ['NWEA MAP', 'RIT Scores', 'MAP Growth', 'US Education', 'Assessment', 'Parent Guide'],
     faqs: [
@@ -3750,7 +3750,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
       'CAT4 SAS 115 = 84th percentile · SAS 120 = 91st percentile · SAS 127 = 96th percentile. Full SAS-to-stanine-to-percentile table, four battery breakdowns, and what thresholds UK, UAE, and international schools actually use.',
     tldr: 'CAT4 SAS scores are age-normalised — SAS 100 is always the 50th percentile regardless of your child\'s age. Key thresholds: SAS 112+ enters stanine 7 (above average); SAS 120+ enters stanine 8 (high); SAS 127+ enters stanine 9 (very high). UAE international schools typically use SAS 112+ for gifted identification; UAE selective schools (Dubai College) look for SAS 115–120+. The four batteries (Verbal, Quantitative, Non-Verbal, Spatial) produce separate scores — the profile across batteries is often more informative than the mean SAS alone.',
     date: '2026-12-07',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-25',
     readTime: '6 min read',
     tags: ['CAT4', 'UAE', 'British Curriculum', 'Cognitive Testing', 'Assessment', 'SAS Score'],
     faqs: [

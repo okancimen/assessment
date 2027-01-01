@@ -1,0 +1,51 @@
+# When a page's text changes, its date in the sitemap must change too: Google uses it to decide what to read again.
+# Builds the site before and after the push, compares every page, and fails (GitHub sends an email) if a date was forgotten.
+# It does not stop a deploy. What it compares: scripts/page-dates.mjs.
+name: Sitemap dates
+
+on:
+  push:
+    branches: [main]
+    paths: ['app/**', 'components/**', 'lib/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: page-dates-${{ github.sha }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env: # placeholders: public pages do not need the database
+      NEXT_PUBLIC_SUPABASE_URL: http://127.0.0.1:9
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: none
+      SUPABASE_SERVICE_ROLE_KEY: none
+      ANTHROPIC_API_KEY: none
+      CRON_SECRET: none
+      NEXT_TELEMETRY_DISABLED: '1'
+      BEFORE: ${{ github.event.before }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Save every page, before and after
+        run: |
+          cp scripts/page-dates.mjs "$RUNNER_TEMP/page-dates.mjs"
+          for version in "$BEFORE" "$GITHUB_SHA"; do
+            git checkout -qf "$version"
+            npm ci --no-audit --no-fund
+            npx next build
+            node node_modules/next/dist/bin/next start -p 3977 > "$RUNNER_TEMP/server.log" 2>&1 &
+            server=$!
+            curl -s -o /dev/null --retry 30 --retry-delay 1 --retry-connrefused http://127.0.0.1:3977/robots.txt
+            node "$RUNNER_TEMP/page-dates.mjs" save 3977 "$RUNNER_TEMP/$version.json"
+            kill "$server"; wait "$server" || true
+          done
+      - name: Compare
+        run: node scripts/page-dates.mjs compare "$RUNNER_TEMP/$BEFORE.json" "$RUNNER_TEMP/$GITHUB_SHA.json" "$(git log -1 --format=%cs)"

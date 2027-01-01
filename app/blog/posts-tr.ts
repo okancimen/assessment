@@ -749,7 +749,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     tldr: 'Uluslararası akranlarla karşılaştırmanın en güvenilir yolu, büyük bir ulusal veya uluslararası örnekleme göre normlanmış standartlaştırılmış bir değerlendirmedir. Ortalama 100, standart sapma 15 olan ölçek, CAT4 ve GL Assessment\'ta kullanılan ölçekle aynıdır. Okul notları yalnızca sınıf içi sıralamayı yansıtır; standartlaştırılmış puan ise geniş dağılımdaki konumu ortaya koyar.',
 
     date: '2026-09-14',
-    dateModified: '2026-09-14',
+    dateModified: '2026-12-23',
     readTime: '9 dk okuma',
     tags: ['Akademik Değerlendirme', 'Ücretsiz Test', 'Ebeveyn Rehberi', 'Çocuk Gelişimi', 'PISA'],
     faqs: [
@@ -1045,7 +1045,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     tldr: 'Okul notları, öğrencilerin sınıf içindeki göreli başarısını ölçer — ancak altta yatan bilişsel profili ortaya koymaz. Sözel akıl yürütme, sayısal yetenek, çalışan bellek ve uzamsal beceri alanlarındaki güçlü ve zayıf yönleri lise öncesinde belirlemek, ebeveynlere ve öğretmenlere belirsiz bir karne yerine somut bir yol haritası sunar.',
 
     date: '2026-09-27',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '12 dk okuma',
     tags: ['Akademik Değerlendirme', 'Çocuk Gelişimi', 'Lise Hazırlığı', 'Bilişsel Profil'],
     faqs: [
@@ -1093,7 +1093,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: '%0 otomasyon riski taşıyan 65 mesleğin tam listesi: sağlık, yaratıcı alanlar ve mühendislik. Dünya Ekonomik Forumu verileri — çocuğunuz için YKS\'de hangi bölüm, hangi kariyer.',
     tldr: 'ABD Çalışma İstatistikleri Bürosu verileri ve otomasyon olasılığı analizine göre 65 meslek %0,0 otomasyon olasılığı taşıyor. Bu meslekler dört ortak özelliği paylaşıyor: duygusal zeka, ortamı okuma becerisi, yaratıcı çalışma ve yüksek günlük görev değişkenliği. Sağlık en büyük kategoriyi oluşturuyor; uzman hemşirelik 2034\'e kadar %40 büyümesi bekleniyor.',
     date: '2026-09-28',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-25',
     readTime: '11 dk okuma',
     tags: ['Geleceğin Meslekleri', 'Kariyer Planlaması', 'Yapay Zeka ve Eğitim', 'Çocuk Gelişimi'],
     faqs: [
@@ -1251,7 +1251,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: '6–16 yaş için ücretsiz uyarlanabilir test: sözel ve sözel olmayan akıl yürütme, matematik ve Türkçe. Yaklaşık 30–45 dakikada her alan için tahminî puan ve çalışılacak konular.',
     tldr: 'Sözel ve sözel olmayan akıl yürütme, matematik ve Türkçe alanlarında ücretsiz uyarlanabilir test; yaklaşık 30–45 dakikada her alan için tahminî puan. Sonuçlar yol göstericidir, resmî puan değildir.',
     date: '2026-10-01',
-    dateModified: '2026-11-04',
+    dateModified: '2026-12-25',
     readTime: '10 dk okuma',
     tags: ['Ücretsiz Akademik Test', 'Çocuk Güçlü Yönleri', 'Çocuk Zayıf Yönleri', 'Bilişsel Değerlendirme', 'Adaptif Test', 'Veli Rehberi', 'Çocuk Gelişimi'],
     faqs: [
@@ -1320,7 +1320,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       'Zeki çocuğunuz neden düşük not alıyor? Sıkılma, çalışan bellek yükü, ezber sistemi, kaygı ve öğretmen uyumu — 5 bilimsel neden + her biri için ebeveyn stratejileri.',
     tldr: 'Zeki çocuklar, bilişsel profilleri ile okulun performansı ölçme biçimi arasındaki uyumsuzluk nedeniyle kötü notlar alır. Okul notları ağırlıklı olarak kristalize zekayı ölçer — ezberlenmiş ve yeniden üretilmiş bilgiyi — oysa pek çok parlak çocuk olağanüstü akıcı zekaya sahiptir: standart testlerin nadiren yakaladığı mantık yürütme, örüntü bulma ve yeni problemleri çözme yeteneği.',
     date: '2026-10-01',
-    dateModified: '2026-10-20',
+    dateModified: '2026-12-23',
     readTime: '9 dk okuma',
     tags: ['Zeki Çocuk Başarısızlık', 'Çocuk Potansiyeli', 'Bilişsel Değerlendirme', 'Üstün Zekâ', 'Akademik Performans', 'Çalışma Belleği', 'Veli Rehberi', 'Okul Başarısı', 'Zeki Öğrenci'],
     faqs: [
@@ -1627,7 +1627,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'MAP Okuma RIT puanını artırmak için kanıta dayalı stratejiler: Lexile düzeyine uygun okuma, morfem temelli sözcük öğretimi, çıkarım çalışması ve grade bazlı kaynaklar.',
     tldr: 'NWEA araştırmalarına göre günde 30+ dakika zevk için okuyan çocuklar yılda 3–4 RIT puan daha fazla kazanır. En etkili iki müdahale: mevcut Lexile düzeyinin 100–200 üzerinde okuma ve morfem temelli sözcük öğretimi. RIT 200\'ün üzerinde MAP Okuma\'da en sık ölçülen beceri çıkarımdır — metinde açıkça belirtilmeyenleri anlayabilmektir.',
     date: '2026-10-22',
-    dateModified: '2026-10-22',
+    dateModified: '2026-11-04',
     readTime: '11 dk okuma',
     tags: ['NWEA MAP', 'RIT Puanları', 'Okuma', 'ABD Eğitimi', 'Değerlendirme', 'Ebeveyn Rehberi'],
     faqs: [
@@ -1651,7 +1651,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'MAP Matematik RIT puanını artırmak için sınıfa göre stratejiler: kesir engeli, orantısal akıl yürütme, RIT bandına göre kaynaklar ve 12 haftalık iyileştirme planı.',
     tldr: 'NWEA öğrenme yoğunluğu araştırmalarına göre kesir akıcılığı 4–7. Sınıf öğrencilerinde (RIT 195–220) en yaygın büyüme engelidir. RIT 195\'in altında sayı hissi ve işlem akıcılığı kısıtlayıcıdır. RIT 220\'nin üzerinde orantısal akıl yürütme ve cebirsel düşünme sonraki kademeyi açar. Gerçekçi hedefli iyileştirme: 12–16 haftalık odaklı pencerede 3–6 RIT puan.',
     date: '2026-10-22',
-    dateModified: '2026-10-22',
+    dateModified: '2026-11-04',
     readTime: '11 dk okuma',
     tags: ['NWEA MAP', 'RIT Puanları', 'Matematik', 'ABD Eğitimi', 'Değerlendirme', 'Ebeveyn Rehberi'],
     faqs: [
@@ -1675,7 +1675,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: '2026\'da İngiltere\'de grammar school (seçici lise) için hangi puan gerekir? Bölgelere göre SAS eşikleri, yüzdelik kıyasları ve lise giriş şartları bu rehberde.',
     tldr: 'Kent ve Essex\'te 11+ seçici kayıt geçiş puanı yaklaşık SAS 111–113\'tür. Buckinghamshire\'da (CEM) eşik yaklaşık SAS 118\'dir. Barnet ve Sutton\'daki en rekabetçi Londra okulları SAS 121–132 gerektirir — ve yüksek puan alan çocuklar bile daha yüksek puan alan başvuru sahipleri yakın mesafede yaşıyorsa yer alamayabilir.',
     date: '2026-10-03',
-    dateModified: '2026-10-03',
+    dateModified: '2026-12-25',
     readTime: '8 dk okuma',
     tags: ['Gramer Okulları', '11+', 'Giriş Şartları', '2026'],
     faqs: [
@@ -1818,7 +1818,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: '11+ seçici lise (gramer okulu) sınavı hakkında eksiksiz ebeveyn rehberi: neler test edilir, puanlama nasıl çalışır, 3 büyük hata ve çocuğunuzun gerçek seviyesini nasıl ölçersiniz.',
     tldr: '11+ sınavı; İngilizce, Matematik, Sözel Akıl Yürütme ve Sözel Olmayan Akıl Yürütme olmak üzere dört alanı test eder — ancak müfredat bilgisini değil, akıl yürütme yeteneğini ölçer. Okul karnesi 11+ başarısının zayıf bir göstergesidir. En büyük üç hata: taban belirlenmeden pratik yapmak, ham yüzde puanlarını yorumlamak ve erken baskı oluşturmak. Ücretsiz bir uyarlanabilir test hangi derslerden başlayacağınızı gösterebilir; gerçek sınava en yakın olan ise resmî deneme kitapçıklarıdır.',
     date: '2026-10-07',
-    dateModified: '2026-10-07',
+    dateModified: '2026-12-25',
     readTime: '12 dk okuma',
     tags: ['11+', 'Gramer Okulu', 'İngiltere Eğitim', 'Akademik Değerlendirme', 'Ebeveyn Rehberi', 'Sınav Hazırlığı'],
     faqs: [
@@ -1927,7 +1927,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'Üstün zekâ testine hazırlanılabilir mi? CogAT, OLSAT ve NNAT için neyin geliştirilebileceğini ve pratikle yanıt veren becerilerin nasıl kazandırılacağını ele alır.',
     tldr: 'ABD üstün zekâ testlerine (CogAT, OLSAT) hazırlanmak soyut akıl yürütmeye odaklanır çünkü bu testler öğrenilmiş bilgi yerine bilişsel yeteneği ölçer. En geliştirilebilir bileşenler matris akıl yürütme, uzamsal akıl yürütme ve sözel olmayan örüntü tanımadır — bunların tümü yapılandırılmış pratikle gelişim gösterir.',
     date: '2026-10-07',
-    dateModified: '2026-10-07',
+    dateModified: '2026-12-25',
     readTime: '8 dk okuma',
     tags: ['Üstün Zekâ Testi', 'CogAT', 'NNAT', 'ABD Eğitimi', 'Hazırlık'],
     faqs: [
@@ -2130,7 +2130,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
       `MAP (NWEA MAP Growth) testi: 5. sınıf ortalaması mat RIT ${mathRit(5, 50)}, okuma ${readingRit(5, 50)}. 10. sınıf: mat ${mathRit(10, 50)}, okuma ${readingRit(10, 50)}. RIT puanı nasıl okunur, hangi uluslararası okullarda uygulanır, PISA ve CAT4\'ten farkı — Türkiye rehberi 2025–26.`,
     tldr: 'MAP (Measures of Academic Progress), NWEA\'nın geliştirdiği adaptif akademik değerlendirme sistemidir. RIT (Rasch Unit) puanlaması kullanır; her doğru yanıt bir sonraki soruyu zorlaştırır. 5 milyondan fazla öğrenciye normlanan sistem, öğrencinin gerçek öğrenme düzeyini sınıf ortalamasından bağımsız olarak ölçer. PISA ile aynı madde tepki teorisi (IRT) altyapısını paylaşır.',
     date: '2026-10-20',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '9 dk okuma',
     tags: ['MAP Testi', 'NWEA MAP', 'Akademik Değerlendirme', 'Uluslararası Okul', 'RIT Puanı', 'Adaptif Test', 'Ebeveyn Rehberi'],
     faqs: [
@@ -2426,7 +2426,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'MAP puanı çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır. PISA 2025 matematikte ABD 463, Türkiye 462, OECD 463, Singapur 563 puan aldı.',
     tldr: `MAP Growth çocuğunuzu yalnızca ABD öğrencileriyle karşılaştırır — küresel akranlarıyla değil. PISA 2025\'te ABD matematikte 463 puanla OECD ülkeleri arasında 22. sırada ve tam OECD ortalamasında. Türkiye 462 puanla hemen ardında. Çocuğunuz uluslararası üniversiteye veya küresel kariyere hedef koyuyorsa yalnızca ABD normları hikâyenin tamamını anlatmaz.`,
     date: '2026-11-09',
-    dateModified: '2026-12-24',
+    dateModified: '2026-12-25',
     readTime: '8 dk okuma',
     tags: ['NWEA MAP', 'PISA', 'Uluslararası Eğitim', 'Akademik Değerlendirme', 'ABD Eğitimi'],
     faqs: [
@@ -2815,7 +2815,7 @@ export const BLOG_POSTS_TR: BlogPostMeta[] = [
     description: 'CAT4 SAS 115 = 84. yüzdelik dilim · SAS 120 = 91. yüzdelik dilim · SAS 127 = 96. yüzdelik dilim. Tam SAS → stanin → yüzdelik dilim tablosu ve İngiltere, BAE ve uluslararası okulların hangi eşikleri kullandığı.',
     tldr: 'CAT4 SAS puanları yaşa göre normalleştirilmiştir — SAS 100, çocuğunuzun yaşından bağımsız olarak her zaman 50. yüzdelik dilime karşılık gelir. Temel eşikler: SAS 112+, stanin 7\'ye girer (ortalamanın üzeri); SAS 120+, stanin 8\'e girer (yüksek); SAS 127+, stanin 9\'a girer (çok yüksek). BAE uluslararası okulları genellikle üstün zekalı tanımlaması için SAS 112+ kullanır; BAE seçici okullar (Dubai College gibi) SAS 115–120+ arar. Dört pil (Sözel, Sayısal, Sözel Olmayan, Uzamsal) ayrı puanlar üretir — piller arasındaki profil genellikle ortalama SAS\'tan daha açıklayıcıdır.',
     date: '2026-12-07',
-    dateModified: '2026-12-24',
+    dateModified: '2026-12-25',
     readTime: '6 dk okuma',
     tags: ['CAT4', 'BAE', 'Bilişsel Test', 'SAS Puanı', 'Değerlendirme', 'İngiliz Müfredatı'],
     faqs: [

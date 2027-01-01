@@ -644,7 +644,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     tldr: 'PISA 2025 enregistre les moyennes OCDE les plus basses jamais mesurées en mathématiques (463) et en lecture (461) ; les sciences restent globalement stables (482). La France obtient 458, 456 et 483. Les élèves qui utilisent l\'IA pour résumer, rédiger ou rechercher ont environ 20 points de moins en sciences, un lien qui n\'est pas forcément causal.',
 
     date: '2026-09-10',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '12 min de lecture',
     tags: ['PISA', 'Éducation Mondiale', 'Évaluation Académique', 'Mathématiques', 'Lecture'],
     faqs: [
@@ -669,7 +669,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     tldr: 'PISA est l\'enquête de l\'OCDE sur les compétences des élèves de 15 ans en mathématiques, lecture et sciences. En 2025, 91 pays et économies ont participé ; les moyennes OCDE sont de 463, 461 et 482, et la France obtient 458, 456 et 483. PISA 2026 n\'existe pas : le prochain cycle est PISA 2029.',
 
     date: '2026-09-21',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '11 min de lecture',
     tags: ['PISA', 'Développement professionnel', 'Évaluation académique', 'Stage', 'Guide parents'],
     faqs: [
@@ -747,7 +747,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       'Qu\'est-ce que le NWEA MAP et comment lire ses résultats ? Guide pour les parents sur l\'échelle RIT, les percentiles et les objectifs de progression.',
     tldr: `Le NWEA MAP Growth est un test adaptatif utilisé dans les écoles américaines et certains établissements internationaux. Les scores RIT (Rasch Unit) mesurent le niveau absolu de l\'enfant sur une échelle continue de la maternelle à la terminale. Un élève de CM2 avec un RIT de mathématiques de ${mathRit(5, 75)} en automne se situe au 75e percentile pour son niveau. En mathématiques, la progression moyenne de l\'automne au printemps est de 10 à 15 points RIT du CE2 au CM2.`,
     date: '2026-09-26',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '7 min de lecture',
     tags: ['academic-testing'],
     faqs: [
@@ -801,7 +801,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: 'Comment hausser le score RIT MAP en Lecture : lecture au bon niveau Lexile, vocabulaire par morphologie, entraînement à l\'inférence et ressources par niveau.',
     tldr: 'Selon les recherches NWEA, les enfants qui lisent par plaisir 30 minutes ou plus par jour gagnent 3 à 4 points RIT supplémentaires par an. Les deux interventions les plus efficaces : lire 100 à 200 Lexile au-dessus du niveau actuel et l\'enseignement explicite du vocabulaire par morphologie. Au-dessus de RIT 200, l\'inférence est la compétence la plus testée sur MAP Lecture.',
     date: '2026-10-22',
-    dateModified: '2026-10-22',
+    dateModified: '2026-11-04',
     readTime: '11 min de lecture',
     tags: ['academic-testing'],
     faqs: [
@@ -823,7 +823,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: 'Comment hausser le score RIT MAP en Mathématiques : franchir la barrière des fractions, raisonnement proportionnel, ressources par bande RIT et plan de 12 semaines.',
     tldr: 'Selon les recherches de progression d\'apprentissage NWEA, la maîtrise des fractions est le principal obstacle de croissance pour les élèves du CM2 à la 5e (RIT 195–220). En dessous de RIT 195, le sens des nombres et la fluidité opératoire sont le goulot d\'étranglement. Au-dessus de RIT 220, le raisonnement proportionnel et algébrique déverrouille le niveau suivant.',
     date: '2026-10-22',
-    dateModified: '2026-10-22',
+    dateModified: '2026-11-04',
     readTime: '11 min de lecture',
     tags: ['academic-testing'],
     faqs: [
@@ -946,7 +946,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     tldr: 'Les notes scolaires mesurent la performance relative en classe — elles ne révèlent pas le profil cognitif sous-jacent de l\'enfant. Identifier les forces et faiblesses en raisonnement verbal, aptitude numérique, mémoire de travail et raisonnement spatial avant le lycée offre aux parents une feuille de route ciblée, bien plus utile qu\'un bulletin de notes vague.',
 
     date: '2026-09-27',
-    dateModified: '2026-09-27',
+    dateModified: '2026-12-25',
     readTime: '12 min de lecture',
     tags: ['Évaluation académique', 'Développement de l\'enfant', 'Préparation lycée', 'Profil cognitif'],
     faqs: [
@@ -982,7 +982,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: 'Selon le Forum économique mondial, l\'IA perturbera 40% des emplois d\'ici 2030. Voici 65 métiers que l\'IA ne peut pas automatiser.',
     tldr: 'Selon les données du Bureau of Labor Statistics américain et l\'analyse des probabilités d\'automatisation, 65 métiers ont une probabilité d\'automatisation de 0,0%. Ils partagent quatre caractéristiques que l\'IA ne peut pas reproduire : l\'intelligence émotionnelle, la lecture de la situation, le travail créatif et une forte variabilité quotidienne des tâches.',
     date: '2026-09-28',
-    dateModified: '2026-09-28',
+    dateModified: '2026-12-25',
     readTime: '11 min de lecture',
     tags: ['Avenir du Travail', 'Orientation Professionnelle', 'IA et Éducation', 'Développement de l\'Enfant'],
     faqs: [
@@ -1141,7 +1141,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: "Les notes ne montrent pas le potentiel de votre enfant. Notre test adaptatif gratuit porte sur le français, les mathématiques et le raisonnement verbal et non verbal, en moins d’une heure.",
     tldr: 'Un test adaptatif gratuit en raisonnement verbal, raisonnement non verbal, mathématiques et français, avec un score estimé pour chacun en 30 à 45 minutes environ. C’est une indication, pas un score officiel.',
     date: '2026-10-01',
-    dateModified: '2026-10-01',
+    dateModified: '2026-12-25',
     readTime: '10 min de lecture',
     tags: ['Test Académique Gratuit', 'Forces de l\'Enfant', 'Évaluation Cognitive', 'Test Adaptatif', 'Guide Parents', 'Développement Enfant'],
     faqs: [
@@ -1202,7 +1202,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       'Votre enfant est intelligent, mais son bulletin ne le montre pas. Pourquoi les notes ne mesurent pas les capacités et comment révéler son vrai potentiel.',
     tldr: 'Les enfants intelligents ont de mauvaises notes quand il y a un décalage entre leur profil cognitif et la façon dont l\'école mesure la performance. Les notes scolaires mesurent principalement l\'intelligence cristallisée — les connaissances mémorisées et restituées — tandis que beaucoup d\'enfants brillants ont une intelligence fluide exceptionnelle : la capacité de raisonner, détecter des patterns et résoudre des problèmes nouveaux que les examens standardisés capturent rarement.',
     date: '2026-10-01',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-25',
     readTime: '9 min de lecture',
     tags: ['Enfant Intelligent Mauvaises Notes', 'Sous-Performance Scolaire', 'Évaluation Cognitive', 'Surdoué Sous-Performant', 'Potentiel Enfant', 'Réussite Scolaire', 'Mémoire de Travail', 'Guide Parents'],
     faqs: [
@@ -1349,7 +1349,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       "Un été utile pour les enfants performants de 9 à 16 ans : stages, évaluations, programmes d'enrichissement et un plan en 3 étapes selon leurs forces.",
     tldr: "Les étés non structurés creusent l'écart de réussite — mais le mauvais été structuré tue la motivation intrinsèque. La réponse est intentionnelle, variée et adaptée au profil cognitif de l'enfant. Commencez par une évaluation gratuite de moins d’une heure pour savoir quel domaine développer avant de réserver quoi que ce soit.",
     date: '2026-10-01',
-    dateModified: '2026-10-01',
+    dateModified: '2026-12-25',
     readTime: '10 min de lecture',
     tags: ["Activités d'Été", 'Enfant Surdoué Été', "Stage d'Été", 'Enrichissement Académique', 'Lycéen', 'Développement Enfant', "Planification d'Été", 'Évaluation Cognitive'],
     faqs: [
@@ -1600,7 +1600,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
       'Guide complet de l\'examen 11+ pour les parents : ce qu\'il évalue, comment fonctionne la notation, les 3 erreurs les plus fréquentes et le niveau de votre enfant.',
     tldr: 'L\'examen 11+ évalue l\'anglais, les mathématiques, le raisonnement verbal et non verbal — mais il mesure les capacités de raisonnement, pas les connaissances du programme. Les notes scolaires sont un mauvais indicateur de la réussite au 11+. Les trois erreurs les plus fréquentes sont : s\'entraîner sans diagnostic préalable, interpréter les pourcentages bruts et créer une pression prématurée. Un test adaptatif gratuit peut montrer par quelles matières commencer ; les annales officielles restent le plus proche de l\'examen.',
     date: '2026-10-07',
-    dateModified: '2026-10-07',
+    dateModified: '2026-12-25',
     readTime: '12 min de lecture',
     tags: ['11+', 'Grammar Schools', 'Éducation UK', 'Évaluation Académique', 'Guide Parents', 'Préparation Examen'],
     faqs: [
@@ -1677,7 +1677,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: "Test de personnalité gratuit pour enfants de 6–20 ans : qu'est-ce que le VIA, comment fonctionne-t-il, les 24 forces de caractère en 6 vertus, niveaux par âge et comment utiliser les résultats.",
     tldr: "Selon Eduentry, l'évaluation de personnalité gratuite basée sur VIA (6–20 ans) se complète en environ 5 minutes, identifie les 3 Forces Signature et 2 Domaines de croissance, et génère des activités personnalisées par IA. Aucun compte nécessaire.",
     date: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-24',
     readTime: '9 min de lecture',
     tags: ['Forces de Caractère', 'Évaluation de Personnalité', 'VIA', 'Guide Parents', 'Développement Enfant'],
     faqs: [
@@ -1733,6 +1733,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: 'Plages du QI Échelle Totale (FSIQ) du WISC-V, les cinq indices (VCI, VSI, FRI, WMI, PSI), seuils par type de programme pour surdoués et comment interpréter un profil discordant.',
     tldr: 'Un FSIQ de 130 ou plus au WISC-V place l\'enfant au 98e percentile et constitue le seuil standard d\'identification des surdoués dans la plupart des districts américains. Entre 120 et 129 correspond à la plage Supérieure (91e–97e percentile). Le test comporte cinq indices : Compréhension Verbale (VCI), Visuospatial (VSI), Raisonnement Fluide (FRI), Mémoire de Travail (WMI) et Vitesse de Traitement (PSI). La plupart des programmes utilisent le FSIQ comme critère principal.',
     date: '2026-10-26',
+    dateModified: '2026-12-24',
     readTime: '11 min de lecture',
     tags: ['WISC-V', 'Test de QI', 'Test pour Surdoués', 'Éducation États-Unis', 'Programmes pour Surdoués', 'Évaluation'],
     faqs: [
@@ -1755,6 +1756,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: 'CogAT vs NWEA MAP pour l\'identification des surdoués : ce que chaque test mesure, pourquoi les districts utilisent les deux, correspondance des scores et que faire quand les résultats sont contradictoires.',
     tldr: 'Le CogAT mesure la capacité de raisonnement cognitif — comment pense votre enfant. Le MAP mesure les acquis académiques — ce qu\'il a appris. La plupart des programmes pour surdoués utilisent le MAP pour le dépistage initial (90e–95e percentile) et le CogAT ou le WISC-V pour confirmer la capacité cognitive sous-jacente. Un MAP élevé avec un CogAT moyen reflète souvent un effet de soutien scolaire intensif ; un CogAT élevé avec un MAP moyen peut indiquer un surdoué sous-performant.',
     date: '2026-10-26',
+    dateModified: '2026-12-25',
     readTime: '10 min de lecture',
     tags: ['CogAT', 'NWEA MAP', 'Test pour Surdoués', 'Éducation États-Unis', 'Programmes pour Surdoués', 'Scores RIT', 'Évaluation'],
     faqs: [
@@ -1794,6 +1796,7 @@ export const BLOG_POSTS_FR: BlogPostMeta[] = [
     description: 'Ce que les parents peuvent faire activement pour décrocher un stage structuré pour un enfant de 14–16 ans : utiliser son réseau professionnel, choisir un bon placement, préparer l\'élève et documenter l\'expérience pour les candidatures universitaires.',
     tldr: 'Les parents ont plus de pouvoir qu\'ils ne le croient : un message direct d\'un parent à un manager qu\'il connaît a un taux de conversion bien supérieur à une candidature à froid d\'un étudiant. Les meilleurs stages sont ceux qui donnent une vraie mission avec un livrable, pas seulement de l\'observation.',
     date: '2026-10-27',
+    dateModified: '2026-12-24',
     readTime: '10 min de lecture',
     tags: ['Stage', 'Expérience Professionnelle', 'Développement de Carrière', 'Guide Parents', 'Éducation au Royaume-Uni', 'Admissions Universitaires'],
     faqs: [
